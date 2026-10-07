@@ -8,8 +8,8 @@ Hardware: Apple M1, 8 cores, 8 GB RAM (no CUDA GPU → MD will be short, see DEC
 | 0 Read repo + mutation stats | DONE | 200 genomes→381 DHPS copies; 372 folP(282aa); 8 polymorphic sites | ~2 min |
 | 1 Structure prep | DONE | 1AJ0 (E.coli DHPS, 2.0Å, SAN+PH2); 91.8% id to Salmonella; WT vs V256A built | ~10 min |
 | 2 Docking (Vina) | DONE | SAN redock best 2.17Å; SMX WT −6.37±0.03 vs V256A −6.35±0.04 kcal/mol (ns) | ~25 min |
-| 3 Interaction (PLIP/PyMOL) | IN PROGRESS | waiting pymol env | |
-| 4 MD (OpenMM) | pending | md env building | |
+| 3 Interaction (PLIP/PyMOL) | DONE | identical fingerprint WT=MUT: Hbond Arg220, hydrophobic Pro64/Lys221 | ~5 min |
+| 4 MD (OpenMM) | IN PROGRESS | md env built; launching equil+short production | |
 | 5 Synthesis | pending | | |
 
 ## Log

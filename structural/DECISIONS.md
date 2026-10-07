@@ -64,3 +64,9 @@ OpenBabel receptor PDBQT prep is adequate.
 WT −6.37 ± 0.03 vs V256A −6.35 ± 0.04 kcal/mol (3 seeds); ΔΔG ≈ 0.02 kcal/mol, within Vina noise. Consistent
 with the biology: V256A lies ~8 Å from SMX and is not a resistance determinant (resistance = acquired sul,
 D0.1). Reported as a clean negative result, not spun as an effect.
+
+## D3.1 — Interaction analysis (PLIP) result
+Best SMX pose (seed1) profiled with PLIP in WT and V256A complexes. **Identical interaction fingerprint**:
+H-bond to Arg220, hydrophobic contacts to Pro64 and Lys221 — all canonical pABA-pocket residues. V256A does
+not perturb the SMX contact pattern (mutation ~8 Å away), matching the docking negative result. PyMOL
+(open-source, headless) figures: figures/pose_wt.png, pose_mut.png (+ .pse sessions); pterin shown yellow.

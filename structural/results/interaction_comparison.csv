@@ -1,0 +1,4 @@
+type,resnr,restype,in_WT,in_MUT
+hydrophobic,64,PRO,True,True
+hbond,220,ARG,True,True
+hydrophobic,221,LYS,True,True
