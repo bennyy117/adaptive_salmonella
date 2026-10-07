@@ -1,0 +1,37 @@
+name: dhps-struct
+# Structural analysis of SMX binding to Salmonella DHPS (folP) — WT vs variant.
+# Target platform: osx-arm64 (Apple M1). Channels ordered for reproducibility.
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  # --- core numeric / IO ---
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - requests
+  - matplotlib
+  # --- sequence work (Phase 0/1) ---
+  - biopython
+  - mafft
+  # --- structure prep (Phase 1) ---
+  - pdbfixer
+  - openmm
+  # --- ligand prep + docking (Phase 2) ---
+  - rdkit
+  - openbabel
+  - vina            # AutoDock Vina + python bindings
+  - meeko           # ligand/receptor PDBQT prep
+  # --- interaction analysis + viz (Phase 3) ---
+  - plip
+  - pymol-open-source
+  # --- MD force fields + analysis (Phase 4) ---
+  - openmmforcefields
+  - ambertools      # antechamber/GAFF2 backend for openmmforcefields
+  - mdanalysis
+  - mdtraj
+  - pip
+  - pip:
+      - pdb2pqr      # protonation at pH 7.4 (fallback / cross-check vs pdbfixer)

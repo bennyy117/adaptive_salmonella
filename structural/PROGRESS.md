@@ -1,0 +1,21 @@
+# PROGRESS — Structural DHPS/SMX study
+
+Autonomous run. Branch `structural-dhps`. Started 2026-10-07.
+Hardware: Apple M1, 8 cores, 8 GB RAM (no CUDA GPU → MD will be short, see DECISIONS).
+
+| Phase | Status | Notes | Wall-time |
+|---|---|---|---|
+| 0 Read repo + mutation stats | DONE | 200 genomes→381 DHPS copies; 372 folP(282aa); 8 polymorphic sites | ~2 min |
+| 1 Structure prep | pending | | |
+| 2 Docking (Vina) | pending | | |
+| 3 Interaction (PLIP/PyMOL) | pending | | |
+| 4 MD (OpenMM) | pending | | |
+| 5 Synthesis | pending | | |
+
+## Log
+- 2026-10-07: created branch `structural-dhps`, `structural/` tree, `environment.yml`.
+- 2026-10-07: launched `conda env create` (env `dhps-struct`) in background → `logs/env_create.log`.
+- 2026-10-07: confirmed internet OK (BV-BRC API 200, RCSB 200). Old scratchpad seq caches gone → must re-fetch.
+- 2026-10-07: PHASE 0 done. folP consensus (282 aa) = WT target. Top folP polymorphisms: V256A (11.6%),
+  A107T (8.6%), A109T (1.3%), P186L (0.5%). These are natural polymorphisms; none known to confer resistance
+  (resistance in this dataset = acquired sul, see DECISIONS D0.1). Binding-pocket proximity decided in Phase 1.

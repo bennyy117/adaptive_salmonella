@@ -1,0 +1,73 @@
+{
+  "n_folp_source_genomes": 200,
+  "n_genomes_with_dhps": 200,
+  "total_dhps_copies": 381,
+  "length_distribution": {
+    "282": 372,
+    "279": 6,
+    "271": 2,
+    "171": 1
+  },
+  "modal_length": 282,
+  "n_folp_copies": 372,
+  "n_polymorphic_positions": 8,
+  "top_variants": [
+    {
+      "position": 256,
+      "consensus_aa": "V",
+      "variant_aa": "A",
+      "count": 43,
+      "freq": 0.1156
+    },
+    {
+      "position": 107,
+      "consensus_aa": "A",
+      "variant_aa": "T",
+      "count": 32,
+      "freq": 0.086
+    },
+    {
+      "position": 109,
+      "consensus_aa": "A",
+      "variant_aa": "T",
+      "count": 5,
+      "freq": 0.0134
+    },
+    {
+      "position": 186,
+      "consensus_aa": "P",
+      "variant_aa": "L",
+      "count": 2,
+      "freq": 0.0054
+    },
+    {
+      "position": 108,
+      "consensus_aa": "R",
+      "variant_aa": "K",
+      "count": 1,
+      "freq": 0.0027
+    },
+    {
+      "position": 150,
+      "consensus_aa": "E",
+      "variant_aa": "D",
+      "count": 1,
+      "freq": 0.0027
+    },
+    {
+      "position": 180,
+      "consensus_aa": "E",
+      "variant_aa": "A",
+      "count": 1,
+      "freq": 0.0027
+    },
+    {
+      "position": 224,
+      "consensus_aa": "V",
+      "variant_aa": "I",
+      "count": 1,
+      "freq": 0.0027
+    }
+  ],
+  "consensus_sha_len": 282
+}
