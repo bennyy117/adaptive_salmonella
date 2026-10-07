@@ -29,11 +29,14 @@ SMX_SMILES = open(f"{DATA}/smx.smi").read().strip()
 PH2_SMILES = "C1C(=NC2=C(N1)N=C(NC2=O)N)CO"  # RCSB chemcomp PH2 (7,8-dihydropterin), C7H9N5O2
 
 def mol_from_pose(pose_pdb, smiles, name):
-    """RDKit mol with docked/crystal coords + correct bond orders (template) + Hs -> openff Molecule."""
+    """RDKit mol with docked/crystal coords + correct bond orders (template) + Hs -> openff Molecule.
+    Round-trips through a MolBlock to strip PDB residue metadata, else added Hs land in a separate
+    residue and the OpenFF template matcher splits the ligand into two unmatchable residues."""
     pose = Chem.MolFromPDBFile(pose_pdb, removeHs=True, sanitize=False)
     templ = Chem.MolFromSmiles(smiles)
     mol = AllChem.AssignBondOrdersFromTemplate(templ, pose)
     mol = Chem.AddHs(mol, addCoords=True)
+    mol = Chem.MolFromMolBlock(Chem.MolToMolBlock(mol), removeHs=False)  # drop PDB hierarchy -> 1 residue
     sdf = f"{OUT}/{name}.sdf"; w = Chem.SDWriter(sdf); w.write(mol); w.close()
     offmol = Molecule.from_rdkit(mol, allow_undefined_stereo=True)
     offmol.name = name
@@ -122,7 +125,10 @@ if not resumed:
     t0 = time.time(); sim.step(2000); dt = time.time() - t0
     ns_per_day = (2000 * 0.004 / 1000) / (dt / 86400)
     budget_ns = ns_per_day * (BUDGET_H / 24.0)
-    PROD_NS = float(max(1.0, min(50.0, budget_ns)))
+    if os.environ.get("PROD_NS"):
+        PROD_NS = float(os.environ["PROD_NS"])        # explicit override for a deterministic run length
+    else:
+        PROD_NS = float(max(1.0, min(50.0, budget_ns)))
     PROD_STEPS = int(PROD_NS * 1000 / 0.004)
     json.dump(dict(tag=tag, platform=pname, n_atoms=n_atoms, ns_per_day=round(ns_per_day, 2),
                    budget_hours=BUDGET_H, production_ns=round(PROD_NS, 2), seed=SEED,
@@ -130,6 +136,9 @@ if not resumed:
                    ionic_strength_M=0.15),
               open(f"{OUT}/meta.json", "w"), indent=2)
     print(f"[{tag}] benchmark {ns_per_day:.1f} ns/day -> production {PROD_NS:.1f} ns ({PROD_STEPS} steps)", flush=True)
+    if os.environ.get("SMOKE"):
+        print(f"[{tag}] SMOKE test OK (build+equil+benchmark passed); exiting before production.", flush=True)
+        sys.exit(0)
 
 # reporters (append if resuming)
 sim.reporters.append(app.DCDReporter(dcd, 5000, append=resumed))

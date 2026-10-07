@@ -1,0 +1,7 @@
+=== WT MD start Wed Oct  7 13:49:38 +07 2026 ===
+[13:49:39] WARNING: More than one matching pattern found - picking one
+
+[wt] SMX 28 atoms, PH2 23 atoms
+[wt] complex atoms before solvent: 4357
+[wt] solvated atoms: 42438; platform=OpenCL
+[wt] minimizing...

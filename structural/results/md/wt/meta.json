@@ -1,0 +1,14 @@
+{
+  "tag": "wt",
+  "platform": "OpenCL",
+  "n_atoms": 42438,
+  "ns_per_day": 53.64,
+  "budget_hours": 4.0,
+  "production_ns": 8.94,
+  "seed": 20261007,
+  "ff": "ff14SB/GAFF2/TIP3P",
+  "timestep_fs": 4,
+  "hmr_amu": 3,
+  "temperature_K": 310,
+  "ionic_strength_M": 0.15
+}

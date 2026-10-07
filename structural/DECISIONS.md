@@ -70,3 +70,14 @@ Best SMX pose (seed1) profiled with PLIP in WT and V256A complexes. **Identical 
 H-bond to Arg220, hydrophobic contacts to Pro64 and Lys221 — all canonical pABA-pocket residues. V256A does
 not perturb the SMX contact pattern (mutation ~8 Å away), matching the docking negative result. PyMOL
 (open-source, headless) figures: figures/pose_wt.png, pose_mut.png (+ .pse sessions); pterin shown yellow.
+
+## D4.1 — MD protocol & length
+**Hardware probe:** Apple M1, OpenMM platforms = Reference/CPU/**OpenCL**. OpenCL (M1 GPU) benchmark on the
+solvated 42,438-atom system = **53.6 ns/day** (4 fs timestep + HMR 3 amu). Per the OpenCL policy tier
+(10–20 ns), chosen **10 ns production per complex, 1 replicate** (WT + V256A), run sequentially (~4.5 h each,
+~9–10 h total; single M1 GPU can't efficiently run two OpenCL jobs at once, and 8 GB RAM is tight).
+**Force field:** AMBER ff14SB (protein), GAFF2 + AM1-BCC (SMX, PH2 via antechamber/openmmforcefields),
+TIP3P water, 0.15 M NaCl, 310 K, Langevin + Monte Carlo barostat. Steps: minimize → NVT 100 ps → NPT 100 ps
+→ 10 ns production. Checkpoint every 100 ps (resumable), DCD every 20 ps. Seed 20261007.
+**Limitation:** single replicate (ideal = 3) and 10 ns is short — a qualitative trial, not converged sampling.
+Reported as such. MM/GBSA deferred (optional) given the single-replicate short trajectory.

@@ -11,3 +11,19 @@ Single `dhps-struct` env (conda-forge+bioconda with pymol+ambertools+openmmforce
 rdkit, openbabel, vina, meeko, mdanalysis, mdtraj, biopython, matplotlib), then incrementally add plip +
 pymol-open-source; (b) separate MD force-field pieces (ambertools/openmmforcefields) if (a) can't hold them.
 environment.yml kept as the full intended spec; actual install logged here.
+
+## I2 — MD env missing pkg_resources (setuptools) (2026-10-07)
+`dhps-md` (python 3.10) lacked `pkg_resources`; openmmforcefields imports it. **Fix:** `pip install "setuptools<81"`
+into dhps-md (pin avoids the >=81 removal). RESOLVED.
+
+## I3 — GAFF template matcher split SMX ligand into two residues (2026-10-07)
+Root cause of "No template found for residue LIG / Did not recognize residue UNL": the docked pose PDB already
+carried 3 explicit H with PDB residue metadata; `Chem.AddHs(addCoords=True)` added the remaining H as atoms
+WITHOUT that metadata, so `OFFMol.to_topology().to_openmm()` split the 28-atom ligand into residues UNL(20)+UNK(8).
+The OpenFF matcher compares per-residue graphs → neither 20- nor 8-atom residue matched the 28-atom template.
+**Fix:** round-trip the RDKit mol through a MolBlock (`MolFromMolBlock(MolToMolBlock(mol))`) to strip PDB
+hierarchy → single residue (28 atoms). Verified: SystemGenerator.create_system OK. RESOLVED.
+Also note: `Modeller.addSolvent(system_generator.forcefield)` calls the bare `forcefield.createSystem`; once the
+ligand is a single matchable residue this works fine.
+
+## I4 — redock RMSD marginal (2.17 A) — see DECISIONS D2.1 (accepted, documented, not an error)
