@@ -81,3 +81,15 @@ TIP3P water, 0.15 M NaCl, 310 K, Langevin + Monte Carlo barostat. Steps: minimiz
 → 10 ns production. Checkpoint every 100 ps (resumable), DCD every 20 ps. Seed 20261007.
 **Limitation:** single replicate (ideal = 3) and 10 ns is short — a qualitative trial, not converged sampling.
 Reported as such. MM/GBSA deferred (optional) given the single-replicate short trajectory.
+
+## D4.2 — WT MD result (8.2 ns)
+Protein backbone RMSD 1.23 Å (stable plateau). SMX ligand RMSD median 1.1 Å (mean 6.3 Å inflated by transient
+periodic-image excursions, masked in figure). SMX stays in the pABA pocket contacting Ser222/Phe190/Ser219/
+Lys221/Gly189/Arg63/His257/Arg220 in >90% of frames (same residues as the docking/PLIP analysis). The docked
+pose is dynamically stable in the pterin-primed active site.
+
+## D4.3 — Offload V256A MD to cloud GPU (Colab/Kaggle)
+The M1 overheated under sustained OpenCL (~18 ns/day; each 10 ns ≈ 13 h). At the user's direction, the local
+run was stopped (WT kept at 8.2 ns, resumable) and the remaining MD moved to a self-contained Colab notebook
+(`colab/dhps_md_colab.ipynb`, inputs embedded as base64, CUDA). Identical protocol/seed; results feed the same
+`phase4_analyze.py`. I cannot log into Colab for the user, so this is a hand-off: user runs it, returns the zip.

@@ -1,0 +1,53 @@
+{
+  "wt": {
+    "n_frames": 400,
+    "prot_rmsd_mean": 1.232,
+    "prot_rmsd_last": 1.456,
+    "lig_rmsd_mean": 6.304,
+    "lig_rmsd_median": 1.112,
+    "lig_rmsd_last": 1.46,
+    "smx_protein_hbond_occupancy": 3.703,
+    "top_contacts": [
+      {
+        "resname": "SER",
+        "resid": 222,
+        "frac_frames": 0.932
+      },
+      {
+        "resname": "SER",
+        "resid": 219,
+        "frac_frames": 0.93
+      },
+      {
+        "resname": "PHE",
+        "resid": 190,
+        "frac_frames": 0.93
+      },
+      {
+        "resname": "LYS",
+        "resid": 221,
+        "frac_frames": 0.93
+      },
+      {
+        "resname": "GLY",
+        "resid": 189,
+        "frac_frames": 0.927
+      },
+      {
+        "resname": "HIS",
+        "resid": 257,
+        "frac_frames": 0.925
+      },
+      {
+        "resname": "ARG",
+        "resid": 63,
+        "frac_frames": 0.925
+      },
+      {
+        "resname": "ARG",
+        "resid": 220,
+        "frac_frames": 0.892
+      }
+    ]
+  }
+}

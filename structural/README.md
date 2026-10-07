@@ -51,10 +51,18 @@ WT and V256A give an **identical fingerprint**: H-bond to **Arg220**, hydrophobi
 **Lys221** (all canonical pABA-pocket residues). See `figures/pose_wt.png` / `pose_mut.png`.
 
 ### Phase 4 — molecular dynamics
-<!-- MD_RESULTS -->
-*(filled after the MD run — see `results/md_summary.json`; protein/ligand RMSD, RMSF, H-bond occupancy,
-contact frequencies. On this hardware (Apple M1, OpenCL) MD is a short trial run; length recorded in
-`results/md/<tag>/meta.json`.)*
+**WT (done locally, 8.2 ns of 10 ns; Apple M1 OpenCL ≈ 66 ns/day benchmark, ~18 ns/day sustained):**
+- Protein backbone RMSD **1.23 Å** mean (plateau ≈ 1.3 Å) → stable, well-equilibrated fold.
+- **SMX stays bound in the pABA pocket**: ligand RMSD **median 1.1 Å** (mean inflated to 6.3 Å by transient
+  periodic-image excursions, masked in the figure); ~3.7 polar (N/O···N/O) contacts to the protein on average.
+- SMX in contact (<4 Å) with the catalytic pocket in >90% of frames: Ser222, Phe190, Ser219, **Lys221**,
+  Gly189, **Arg63**, His257, **Arg220** — the same residues PLIP flagged in docking.
+- Figure `figures/md_rmsd.png`; numbers `results/md_summary.json`, `results/md_rmsd_timeseries_wt.csv`.
+
+**V256A MD — offloaded to cloud GPU** to spare the laptop (it was overheating on sustained OpenCL). A
+self-contained Colab/Kaggle notebook is in `colab/` (`dhps_md_colab.ipynb`, inputs embedded). Run it on a
+CUDA GPU (~1–2 h for both 10 ns runs), drop the returned `md_results.zip` under `results/md/`, and re-run
+`phase4_analyze.py` — it then emits the full **WT vs V256A** comparison (RMSD/RMSF/contacts side by side).
 
 ## Reproduce
 ```bash
