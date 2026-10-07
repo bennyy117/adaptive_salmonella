@@ -19,4 +19,48 @@ mutant pair — the scientifically correct setup for comparing docking scores (s
 **Secondary arm (if time allows).** Also contrast native folP vs acquired Sul (sul1/sul2) as the *true*
 susceptible-vs-resistant DHPS pair in this data, for context. Lower priority than the point-mutant arm.
 
-(Further decisions appended as phases proceed.)
+## D1.1 — Structure scaffold = PDB 1AJ0 (E. coli DHPS ternary complex)
+**Chosen.** 1AJ0: E. coli dihydropteroate synthase, X-ray 2.0 Å, single chain A (282 aa), bound with
+**SAN (sulfanilamide, a sulfonamide)** in the pABA site, **PH2 (7,8-dihydropterin)** in the pterin site,
+plus SO4. Alternatives considered (phase1_candidates.csv): 5U0V-series E. coli DHPS (1.7 Å, pterin-based
+inhibitors but no sulfonamide), 1AJ2 (pterin-PPi only), Klebsiella 5UMG (only glycerol), ESMFold de-novo model.
+**Why 1AJ0.** It is the only top hit with BOTH a real sulfonamide and a pterin bound — so (a) the SAN pose
+defines the SMX docking box exactly, (b) SAN can be redocked to validate Vina (Phase 2 RMSD<2 Å), (c) the
+biologically relevant pterin-primed active site is captured. E. coli is the closest well-resolved homolog;
+**Salmonella folP consensus is 91.8% identical to 1AJ0 and the pocket residues are fully conserved**
+(R63, T62, K221, S219, R220, F190, F189, H257, R255, M139, N115, D185…; see pocket_residues.csv), so the
+scaffold represents the Salmonella active site faithfully. Building a Salmonella ESMFold model was kept as a
+fallback only (no experimental ligand to redock against).
+
+## D1.2 — Keep the pterin (PH2) in the pocket; dock SMX into the pABA/SAN subsite
+**Decision.** Retain PH2 (dihydropterin) in the receptor for docking and MD; remove SAN (we replace it with
+SMX), SO4 and crystallographic waters. **Why.** DHPS is an ordered mechanism: the pterin substrate binds
+first and SMX/sulfonamides compete with pABA in the adjacent subsite of the *pterin-primed* enzyme. Docking
+SMX into the pterin-occupied pocket is the mechanistically correct state and matches the ternary 1AJ0 geometry.
+
+## D1.3 — WT/mutant pair = Val256 (WT) vs V256A (mutant)
+**Decision.** WT = consensus folP (Val256); mutant = V256A, introduced on the 1AJ0 scaffold (same numbering).
+**Why.** V256A is the most frequent folP polymorphism in the project data (43/372 copies, 11.6%; Phase 0).
+Per the Phase-0 selection rule, since **no** folP polymorphism lies within 5 Å of the ligand (closest overall
+is the rare P186L at 6.7 Å, n=2), the most frequent variant is chosen. Residue 256 sits in the active-site
+loop flanked by pocket residues **Arg255** (3.31 Å to PH2) and **His257** (3.67 Å to SAN); Val256's own side
+chain is ~8.3 Å from the ligands.
+**LIMITATION (stated everywhere).** V256A is NOT a known/characterised sulfonamide-resistance mutation. In
+this dataset sulfonamide resistance comes from acquired sul genes (D0.1), not folP SNPs. This arm therefore
+measures the structural/energetic effect of a real but most likely phenotypically-neutral folP polymorphism
+near the active-site loop — a methods exercise, not a resistance claim.
+
+## D2.1 — Docking box, redock validation, and SMX docking protocol
+**Box.** Centred on the crystallographic SAN (pABA/sulfonamide subsite) at [41.37, 8.45, 2.15]. A 20 Å cube
+let SAN redock to a wrong surface site (RMSD 11 Å), so the box was shrunk. **16 Å cube + exhaustiveness 32**
+gave the best SAN redock = **2.17 Å** (14 Å → 2.39 Å). This is marginally above the 2.0 Å target; SAN is a
+small, near-symmetric fragment with few anchoring contacts, so ~2.2 Å is an acceptable near-native redock and
+is reported honestly rather than tuned to pass. The validated 16 Å box was then used for SMX.
+**SMX docking.** 3 seeds (1,2,3) per receptor, exhaustiveness 32. Poses land 1.6–4.7 Å from the SAN site
+(in-pocket). PH2 (pterin) kept rigid in the receptor. Vina scores by atom type (not partial charge), so the
+OpenBabel receptor PDBQT prep is adequate.
+
+## D2.2 — Result: V256A does not change SMX docking affinity (negative result)
+WT −6.37 ± 0.03 vs V256A −6.35 ± 0.04 kcal/mol (3 seeds); ΔΔG ≈ 0.02 kcal/mol, within Vina noise. Consistent
+with the biology: V256A lies ~8 Å from SMX and is not a resistance determinant (resistance = acquired sul,
+D0.1). Reported as a clean negative result, not spun as an effect.

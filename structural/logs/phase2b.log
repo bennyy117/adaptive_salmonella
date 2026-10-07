@@ -1,0 +1,21 @@
+box center [41.37, 8.45, 2.15] size [20.0, 20.0, 20.0]
+receptors: {'wt': '/Users/nloan/Downloads/salmonella/structural/data/rec_wt.pdbqt', 'mut': '/Users/nloan/Downloads/salmonella/structural/data/rec_mut.pdbqt'}
+  SAN redock attempt 0: box=[16, 16, 16] exh=32 top_affinity=-4.92 RMSD=2.17
+  SAN redock attempt 1: box=[14, 14, 14] exh=48 top_affinity=-4.93 RMSD=2.39
+  SAN redock attempt 2: box=[20.0, 20.0, 20.0] exh=16 top_affinity=-5.80 RMSD=11.15
+validation best: {'attempt': 0, 'box': [16, 16, 16], 'exhaustiveness': 32, 'top_affinity': -4.922, 'rmsd': 2.1716060458061497}
+SMX docking box=[16, 16, 16] exhaustiveness=32
+  SMX wt seed1: -6.41 kcal/mol  (pose->pocket 4.7 A)
+  SMX wt seed2: -6.36 kcal/mol  (pose->pocket 1.6 A)
+  SMX wt seed3: -6.35 kcal/mol  (pose->pocket 1.6 A)
+  SMX mut seed1: -6.39 kcal/mol  (pose->pocket 4.7 A)
+  SMX mut seed2: -6.32 kcal/mol  (pose->pocket 1.6 A)
+  SMX mut seed3: -6.33 kcal/mol  (pose->pocket 1.6 A)
+
+=== SMX docking affinity (kcal/mol, lower=better) ===
+           mean    std    min
+receptor                     
+mut      -6.348  0.035 -6.388
+wt       -6.372  0.031 -6.408
+
+PHASE 2b done.

@@ -1,0 +1,51 @@
+{
+  "best": {
+    "attempt": 0,
+    "box": [
+      16,
+      16,
+      16
+    ],
+    "exhaustiveness": 32,
+    "top_affinity": -4.922,
+    "rmsd": 2.1716060458061497
+  },
+  "all_attempts": [
+    {
+      "attempt": 0,
+      "box": [
+        16,
+        16,
+        16
+      ],
+      "exhaustiveness": 32,
+      "top_affinity": -4.922,
+      "rmsd": 2.1716060458061497
+    },
+    {
+      "attempt": 1,
+      "box": [
+        14,
+        14,
+        14
+      ],
+      "exhaustiveness": 48,
+      "top_affinity": -4.927,
+      "rmsd": 2.389471394567122
+    },
+    {
+      "attempt": 2,
+      "box": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "exhaustiveness": 16,
+      "top_affinity": -5.8,
+      "rmsd": 11.146554722505881
+    }
+  ],
+  "target_rmsd": 2.0,
+  "passed": false,
+  "note": "SAN (sulfanilamide) is a small, near-symmetric fragment with few anchoring contacts; best redock RMSD used to validate pocket + box for SMX docking."
+}
