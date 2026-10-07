@@ -9,7 +9,7 @@ Hardware: Apple M1, 8 cores, 8 GB RAM (no CUDA GPU → MD will be short, see DEC
 | 1 Structure prep | DONE | 1AJ0 (E.coli DHPS, 2.0Å, SAN+PH2); 91.8% id to Salmonella; WT vs V256A built | ~10 min |
 | 2 Docking (Vina) | DONE | SAN redock best 2.17Å; SMX WT −6.37±0.03 vs V256A −6.35±0.04 kcal/mol (ns) | ~25 min |
 | 3 Interaction (PLIP/PyMOL) | DONE | identical fingerprint WT=MUT: Hbond Arg220, hydrophobic Pro64/Lys221 | ~5 min |
-| 4 MD (OpenMM) | IN PROGRESS | md env built; launching equil+short production | |
+| 4 MD (OpenMM) | RUNNING | OpenCL 53.6 ns/day; 10 ns WT→mut, 42438 atoms, ff14SB/GAFF2/TIP3P | ~9-10h |
 | 5 Synthesis | pending | | |
 
 ## Log
