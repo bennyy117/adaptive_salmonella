@@ -105,7 +105,17 @@ def run(tag):
     print(f"[{tag}] DONE", flush=True)
 
 if __name__ == "__main__":
+    import traceback
     tags = sys.argv[1:] or ["wt", "mut"]
+    os.makedirs("md", exist_ok=True)
+    failed = False
     for t in tags:
-        run(t)
-    print("ALL MD DONE")
+        try:
+            run(t)
+        except Exception:
+            failed = True
+            os.makedirs(f"md/{t}", exist_ok=True)
+            tb = traceback.format_exc()
+            open(f"md/{t}/error.log", "w").write(tb)   # travels back inside md_results.zip
+            print(f"[{t}] FAILED — wrote md/{t}/error.log\n{tb}", flush=True)
+    print("ALL MD DONE" if not failed else "MD FINISHED WITH ERRORS (see md/*/error.log)")
