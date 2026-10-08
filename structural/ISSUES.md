@@ -42,3 +42,8 @@ mamba was compiled for a newer CUDA than Colab's GPU driver supports. (Captured 
 **Fix:** (1) install cell detects the driver's CUDA version from `nvidia-smi` and sets `CONDA_OVERRIDE_CUDA`
 + `cuda-version<=<ver>` so conda selects a matching OpenMM build; (2) run_md_colab.py now tries platforms
 CUDA→OpenCL→CPU, falling through on errors. If it still fails in a reused session, use a fresh runtime.
+
+## I7 — Colab out-of-RAM/disk (2026-10-08)
+`openff-toolkit` pulls openff-nagl → pytorch-lightning/torch (multi-GB) which blew Colab RAM/disk (and caused
+I5). **Fix:** install **`openff-toolkit-base`** (slim, no nagl/torch; GAFF charges still via ambertools
+antechamber) + smaller water box (PADDING_NM=0.8) + short production (PROD_NS=3). Much lighter & faster.

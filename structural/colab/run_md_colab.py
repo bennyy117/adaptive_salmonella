@@ -20,6 +20,7 @@ from openff.toolkit import Molecule
 
 IN = "inputs"; SEED = 20261007
 PROD_NS = float(os.environ.get("PROD_NS", "10"))
+PADDING_NM = float(os.environ.get("PADDING_NM", "1.0"))  # shrink to 0.8 for a lighter/faster box
 PH2_SMILES = "C1C(=NC2=C(N1)N=C(NC2=O)N)CO"
 SMX_SMILES = open(f"{IN}/smx.smi").read().strip()
 
@@ -78,7 +79,7 @@ def run(tag):
         forcefield_kwargs=dict(constraints=app.HBonds, rigidWater=True, removeCMMotion=True,
                                hydrogenMass=3.0 * unit.amu),
         periodic_forcefield_kwargs={"nonbondedMethod": app.PME})
-    model.addSolvent(sysgen.forcefield, model="tip3p", padding=1.0 * unit.nanometer,
+    model.addSolvent(sysgen.forcefield, model="tip3p", padding=PADDING_NM * unit.nanometer,
                      ionicStrength=0.15 * unit.molar, neutralize=True)
     n_atoms = model.topology.getNumAtoms()
     system = sysgen.create_system(model.topology)

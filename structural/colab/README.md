@@ -30,4 +30,5 @@ Same notebook; enable a GPU accelerator. On Kaggle condacolab also works, or ins
 - Expect a CUDA T4 to run ~150–400 ns/day for this 42k-atom system → ~1–2 h for both 10 ns runs
   (vs ~13 h each throttled on the M1 OpenCL locally).
 - The run is checkpointed (`prod.chk`); if the Colab runtime drops, just re-run the MD cell to resume.
-- Set `PROD_NS=5` in the MD cell for a quicker trial.
+- Defaults are now **light**: `PROD_NS=3` ns + `PADDING_NM=0.8` nm water box, and `openff-toolkit-base`
+  (no torch/nagl) to cut RAM/disk. Bump `PROD_NS=10` / `PADDING_NM=1.0` for a fuller run if resources allow.

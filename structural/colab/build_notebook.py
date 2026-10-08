@@ -40,9 +40,10 @@ m = re.search(r"CUDA Version: (\\d+\\.\\d+)", smi)
 cuda_ver = m.group(1) if m else "12.2"
 print("driver CUDA version:", cuda_ver)
 os.environ["CONDA_OVERRIDE_CUDA"] = cuda_ver   # forces conda to pick a compatible openmm build
+# openff-toolkit-BASE avoids the heavy nagl/pytorch chain (saves RAM+disk, and dodges the matplotlib crash)
 subprocess.run(f'CONDA_OVERRIDE_CUDA={cuda_ver} mamba install -y -c conda-forge '
                f'"cuda-version<={cuda_ver}" openmm openmmforcefields ambertools rdkit '
-               f'openff-toolkit openbabel mdtraj', shell=True, check=True)
+               f'openff-toolkit-base openbabel mdtraj', shell=True, check=True)
 subprocess.run('pip -q install "setuptools<81"', shell=True, check=True)  # pkg_resources for openmmforcefields
 import openmm; print("OpenMM", openmm.version.version,
                      "| platforms:", [openmm.Platform.getPlatform(i).getName()
@@ -58,9 +59,10 @@ import openmm; print("OpenMM", openmm.version.version,
          "print('wrote run_md_colab.py')"),
     md("### Cell 4 — run MD (both complexes, 10 ns each). Resumable if the runtime drops (re-run)."),
     code("""import os
-os.environ['PROD_NS'] = '10'           # change to 5 for a quicker trial
+os.environ['PROD_NS'] = '3'            # short/light trial; bump to 10 for a fuller run
+os.environ['PADDING_NM'] = '0.8'       # smaller water box -> less RAM, faster
 os.environ['MPLBACKEND'] = 'Agg'       # avoid Colab's inline matplotlib backend crashing the subprocess
-!MPLBACKEND=Agg python run_md_colab.py wt mut"""),
+!MPLBACKEND=Agg PROD_NS=$PROD_NS PADDING_NM=$PADDING_NM python run_md_colab.py wt mut"""),
     md("### Cell 5 — zip results and download"),
     code("""import shutil
 shutil.make_archive('md_results', 'zip', 'md')
