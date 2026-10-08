@@ -14,6 +14,11 @@
         "frac_frames": 0.932
       },
       {
+        "resname": "LYS",
+        "resid": 221,
+        "frac_frames": 0.93
+      },
+      {
         "resname": "SER",
         "resid": 219,
         "frac_frames": 0.93
@@ -24,14 +29,14 @@
         "frac_frames": 0.93
       },
       {
-        "resname": "LYS",
-        "resid": 221,
-        "frac_frames": 0.93
-      },
-      {
         "resname": "GLY",
         "resid": 189,
         "frac_frames": 0.927
+      },
+      {
+        "resname": "ARG",
+        "resid": 63,
+        "frac_frames": 0.925
       },
       {
         "resname": "HIS",
@@ -40,13 +45,59 @@
       },
       {
         "resname": "ARG",
-        "resid": 63,
-        "frac_frames": 0.925
+        "resid": 220,
+        "frac_frames": 0.892
+      }
+    ]
+  },
+  "mut": {
+    "n_frames": 8,
+    "prot_rmsd_mean": 0.716,
+    "prot_rmsd_last": 0.746,
+    "lig_rmsd_mean": 1.388,
+    "lig_rmsd_median": 1.211,
+    "lig_rmsd_last": 1.981,
+    "smx_protein_hbond_occupancy": 3.125,
+    "top_contacts": [
+      {
+        "resname": "SER",
+        "resid": 222,
+        "frac_frames": 1.0
+      },
+      {
+        "resname": "LYS",
+        "resid": 221,
+        "frac_frames": 1.0
+      },
+      {
+        "resname": "GLY",
+        "resid": 189,
+        "frac_frames": 1.0
       },
       {
         "resname": "ARG",
-        "resid": 220,
-        "frac_frames": 0.892
+        "resid": 63,
+        "frac_frames": 0.875
+      },
+      {
+        "resname": "PRO",
+        "resid": 64,
+        "frac_frames": 0.875
+      },
+      {
+        "resname": "PHE",
+        "resid": 190,
+        "frac_frames": 0.875
+      },
+      {
+        "resname": "ARG",
+        "resid": 235,
+        "frac_frames": 0.75
+      },
+      {
+        "resname": "THR",
+        "resid": 147,
+        "frac_frames": 0.75
       }
     ]
   }

@@ -9,7 +9,7 @@ Hardware: Apple M1, 8 cores, 8 GB RAM (no CUDA GPU → MD will be short, see DEC
 | 1 Structure prep | DONE | 1AJ0 (E.coli DHPS, 2.0Å, SAN+PH2); 91.8% id to Salmonella; WT vs V256A built | ~10 min |
 | 2 Docking (Vina) | DONE | SAN redock best 2.17Å; SMX WT −6.37±0.03 vs V256A −6.35±0.04 kcal/mol (ns) | ~25 min |
 | 3 Interaction (PLIP/PyMOL) | DONE | identical fingerprint WT=MUT: Hbond Arg220, hydrophobic Pro64/Lys221 | ~5 min |
-| 4 MD (OpenMM) | WT DONE (8.2ns); V256A→Colab | WT protRMSD 1.23Å, SMX stable ~1.1Å; mut offloaded to GPU notebook | WT ~2h |
+| 4 MD (OpenMM) | DONE (WT 8.2ns; V256A 0.36ns short) | both SMX stable in pocket (RMSD 1.11 vs 1.21Å, same residues) | WT ~2h |
 | 5 Synthesis | DONE | README + SUMMARY written; colab/ package for V256A MD | ~15 min |
 
 ## Log

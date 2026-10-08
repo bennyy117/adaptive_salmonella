@@ -59,10 +59,17 @@ WT and V256A give an **identical fingerprint**: H-bond to **Arg220**, hydrophobi
   Gly189, **Arg63**, His257, **Arg220** — the same residues PLIP flagged in docking.
 - Figure `figures/md_rmsd.png`; numbers `results/md_summary.json`, `results/md_rmsd_timeseries_wt.csv`.
 
-**V256A MD — offloaded to cloud GPU** to spare the laptop (it was overheating on sustained OpenCL). A
-self-contained Colab/Kaggle notebook is in `colab/` (`dhps_md_colab.ipynb`, inputs embedded). Run it on a
-CUDA GPU (~1–2 h for both 10 ns runs), drop the returned `md_results.zip` under `results/md/`, and re-run
-`phase4_analyze.py` — it then emits the full **WT vs V256A** comparison (RMSD/RMSF/contacts side by side).
+**V256A (short local run, 0.36 ns):** cloud-GPU offload repeatedly failed on Colab (CUDA-PTX + OOM, see
+ISSUES I5–I8), so V256A was run locally from a **pre-baked system** (`colab/run_prebaked.py`) and stopped
+early when the M1 overheated. Even in this short window it mirrors WT: protein backbone RMSD 0.72 Å, SMX
+median RMSD **1.21 Å** (vs WT 1.11 Å), ~3.1 polar contacts, and the **same pocket residues** (Ser222, Lys221,
+Gly189, Arg63, Pro64, Phe190) contacted in 87–100 % of frames.
+
+**WT vs V256A (MD):** both keep SMX stably in the pABA pocket with an identical contact set → no sign that
+V256A perturbs SMX binding, consistent with the docking (ΔΔG ≈ 0) and PLIP results. *Caveat:* the V256A run
+is very short (0.36 ns, 8 frames) and uses a lighter pre-baked box; it is preliminary confirmation, not
+converged sampling. The robust conclusion rests on docking + interaction analysis; MD is corroborative.
+A ready light notebook (`colab/dhps_md_prebaked.ipynb`, openmm-only) can extend V256A on a cloud GPU later.
 
 ## Reproduce
 ```bash

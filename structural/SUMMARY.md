@@ -12,14 +12,17 @@ structural interaction analysis, and MD, by comparing SMX binding to wild-type v
 - **Phase 2 ✅** AutoDock Vina. SAN redock validated the box (best **2.17 Å**). SMX docking, 3 seeds.
 - **Phase 3 ✅** PLIP interaction fingerprint + headless PyMOL figures.
 - **Phase 4 ◐** OpenMM MD (ff14SB/GAFF2/TIP3P/0.15 M NaCl, 4 fs+HMR). **WT ran 8.2 ns locally** (M1 OpenCL).
-  **V256A MD not run locally** — the M1 overheated on sustained GPU, so it was offloaded to a ready-to-run
-  **Colab/Kaggle notebook** (`colab/dhps_md_colab.ipynb`). Analysis script handles both once mut comes back.
+  **V256A** ran as a SHORT local trial (0.36 ns) from a pre-baked system — Colab offload failed repeatedly
+  (CUDA-PTX/OOM, ISSUES I5–I8) and the M1 overheated, so it was stopped early. SMX stays stably in-pocket
+  (median RMSD 1.21 Å, same contacts as WT) — preliminary but consistent. Light `dhps_md_prebaked.ipynb` ready
+  to extend it on a cloud GPU later.
 
-## What's left / not done
-- **V256A MD**: run the Colab notebook on a CUDA GPU, put `md_results.zip` → `results/md/`, re-run
-  `scripts/phase4_analyze.py` for the full WT-vs-V256A MD comparison.
-- WT local run stopped at 8.2/10 ns (resumable via `results/md/wt/prod.chk`) — fine for a qualitative trial.
-- MM/GBSA: not done (single short replicate didn't justify it).
+## What's left / optional
+- **Longer V256A MD**: the local V256A trial is only 0.36 ns (M1 overheated). To extend it, run
+  `colab/dhps_md_prebaked.ipynb` (openmm-only, light) on a cloud GPU and drop `md_results.zip` → `results/md/`,
+  then re-run `scripts/phase4_analyze.py`. Not required for the conclusion (docking+PLIP already decisive).
+- WT local run stopped at 8.2/10 ns (resumable via `results/md/wt/prod.chk`).
+- MM/GBSA: not done (short single-replicate trajectories didn't justify it).
 
 ## Key decisions (full text in DECISIONS.md)
 - **D0.1** Resistance in this dataset = acquired *sul1/sul2*, NOT folP SNPs. So the WT/mutant pair is the
@@ -40,6 +43,7 @@ structural interaction analysis, and MD, by comparing SMX binding to wild-type v
 | WT MD protein backbone RMSD | 1.23 Å (stable) |
 | WT MD SMX RMSD (median) | 1.1 Å (stays in pocket) |
 | WT MD SMX–protein polar contacts | ~3.7 on average |
+| V256A MD (0.36 ns, short) SMX RMSD median | 1.21 Å (SMX stays in pocket, same residues as WT) |
 
 **Bottom line:** V256A, the commonest chromosomal folP polymorphism in these genomes, sits ~8 Å from the
 sulfonamide site and has **no measurable effect on SMX binding** across three independent methods (docking

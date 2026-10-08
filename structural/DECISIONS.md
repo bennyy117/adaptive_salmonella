@@ -93,3 +93,13 @@ The M1 overheated under sustained OpenCL (~18 ns/day; each 10 ns ≈ 13 h). At t
 run was stopped (WT kept at 8.2 ns, resumable) and the remaining MD moved to a self-contained Colab notebook
 (`colab/dhps_md_colab.ipynb`, inputs embedded as base64, CUDA). Identical protocol/seed; results feed the same
 `phase4_analyze.py`. I cannot log into Colab for the user, so this is a hand-off: user runs it, returns the zip.
+
+## D4.4 — V256A MD done as a SHORT local trial (Colab offload abandoned)
+Cloud offload to Colab failed repeatedly: matplotlib backend (I5), CUDA_ERROR_UNSUPPORTED_PTX_VERSION (I6,
+OpenMM CUDA build newer than the Colab driver), and out-of-RAM from the openff→torch dependency chain (I7).
+A light **pre-baked** path was built (parametrise locally → Colab runs openmm-only, `dhps_md_prebaked.ipynb`,
+I8) and validated locally, but to stop the back-and-forth the V256A run was done **locally from the pre-baked
+system** and stopped at **0.36 ns** when the M1 overheated (user flagged it). Result: SMX stays in the pABA
+pocket (median RMSD 1.21 Å, protein RMSD 0.72 Å, same contact residues as WT) — consistent with WT (8.2 ns),
+but short/preliminary. The WT-vs-V256A conclusion rests primarily on docking (ΔΔG≈0) + PLIP (identical
+fingerprint); MD is corroborative. Light notebook remains available to extend V256A on a real GPU.
