@@ -35,3 +35,10 @@ pytorch_lightning → torchmetrics → matplotlib. matplotlib crashed with
 exports `MPLBACKEND=module://matplotlib_inline...`, invalid when `run_md_colab.py` runs as a `!python`
 subprocess (no IPython). **Fix:** force `os.environ["MPLBACKEND"]="Agg"` at the very top of run_md_colab.py
 (before any import) and `MPLBACKEND=Agg` on the run cell. Notebook regenerated. RESOLVED (MD itself was fine).
+
+## I6 — Colab CUDA PTX mismatch (2026-10-08)
+`CUDA_ERROR_UNSUPPORTED_PTX_VERSION (222)` at Context creation: the conda-forge OpenMM CUDA build pulled by
+mamba was compiled for a newer CUDA than Colab's GPU driver supports. (Captured via the new md/*/error.log.)
+**Fix:** (1) install cell detects the driver's CUDA version from `nvidia-smi` and sets `CONDA_OVERRIDE_CUDA`
++ `cuda-version<=<ver>` so conda selects a matching OpenMM build; (2) run_md_colab.py now tries platforms
+CUDA→OpenCL→CPU, falling through on errors. If it still fails in a reused session, use a fresh runtime.

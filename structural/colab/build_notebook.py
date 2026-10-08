@@ -32,10 +32,17 @@ try:
 except Exception:
     !pip -q install condacolab
     import condacolab; condacolab.install()   # <-- kernel restarts here; then Run all again"""),
-    md("### Cell 2 — install MD packages (conda)"),
-    code("""import sys, subprocess
-subprocess.run("mamba install -y -c conda-forge openmm openmmforcefields ambertools rdkit "
-               "openff-toolkit openbabel mdtraj", shell=True, check=True)
+    md("### Cell 2 — install MD packages (conda, CUDA build matched to the Colab driver)"),
+    code("""import subprocess, re, os
+# Match the OpenMM CUDA build to the GPU driver, else CUDA_ERROR_UNSUPPORTED_PTX_VERSION.
+smi = subprocess.run("nvidia-smi", shell=True, capture_output=True, text=True).stdout
+m = re.search(r"CUDA Version: (\\d+\\.\\d+)", smi)
+cuda_ver = m.group(1) if m else "12.2"
+print("driver CUDA version:", cuda_ver)
+os.environ["CONDA_OVERRIDE_CUDA"] = cuda_ver   # forces conda to pick a compatible openmm build
+subprocess.run(f'CONDA_OVERRIDE_CUDA={cuda_ver} mamba install -y -c conda-forge '
+               f'"cuda-version<={cuda_ver}" openmm openmmforcefields ambertools rdkit '
+               f'openff-toolkit openbabel mdtraj', shell=True, check=True)
 subprocess.run('pip -q install "setuptools<81"', shell=True, check=True)  # pkg_resources for openmmforcefields
 import openmm; print("OpenMM", openmm.version.version,
                      "| platforms:", [openmm.Platform.getPlatform(i).getName()

@@ -23,12 +23,29 @@ PROD_NS = float(os.environ.get("PROD_NS", "10"))
 PH2_SMILES = "C1C(=NC2=C(N1)N=C(NC2=O)N)CO"
 SMX_SMILES = open(f"{IN}/smx.smi").read().strip()
 
-def pick_platform():
-    names = [mm.Platform.getPlatform(i).getName() for i in range(mm.Platform.getNumPlatforms())]
-    for p in ("CUDA", "OpenCL", "CPU"):
-        if p in names:
-            return mm.Platform.getPlatformByName(p), p
-    return mm.Platform.getPlatformByName("Reference"), "Reference"
+def available_platforms():
+    return [mm.Platform.getPlatform(i).getName() for i in range(mm.Platform.getNumPlatforms())]
+
+def make_simulation(topology, system, integ):
+    """Try CUDA -> OpenCL -> CPU; fall through on errors like CUDA_ERROR_UNSUPPORTED_PTX_VERSION
+    (OpenMM CUDA build newer than the GPU driver)."""
+    names = available_platforms()
+    order = [p for p in ("CUDA", "OpenCL", "CPU") if p in names] or ["Reference"]
+    last = None
+    for pname in order:
+        try:
+            plat = mm.Platform.getPlatformByName(pname)
+            props = {"Precision": "mixed"} if pname == "CUDA" else {}
+            sim = app.Simulation(topology, system, integ, plat, props)
+            print(f"  using platform {pname}", flush=True)
+            return sim, pname
+        except Exception as e:
+            print(f"  platform {pname} failed: {str(e)[:120]}", flush=True)
+            last = e
+            integ = mm.LangevinMiddleIntegrator(310 * unit.kelvin, 1.0 / unit.picosecond,
+                                                0.004 * unit.picoseconds)
+            integ.setRandomNumberSeed(SEED)
+    raise last
 
 def mol_from_pose(pose_pdb, smiles, name, outdir):
     pose = Chem.MolFromPDBFile(pose_pdb, removeHs=True, sanitize=False)
@@ -46,7 +63,6 @@ def smx_pose_pdb(tag, outdir):
 
 def run(tag):
     out = f"md/{tag}"; os.makedirs(out, exist_ok=True)
-    platform, pname = pick_platform()
     smx = mol_from_pose(smx_pose_pdb(tag, out), SMX_SMILES, "SMX", out)
     ph2 = mol_from_pose(f"{IN}/ph2_cofactor.pdb", PH2_SMILES, "PH2", out)
     prot = app.PDBFile(f"{IN}/rec_{tag}.pdb")
@@ -68,7 +84,7 @@ def run(tag):
     system = sysgen.create_system(model.topology)
     integ = mm.LangevinMiddleIntegrator(310 * unit.kelvin, 1.0 / unit.picosecond, 0.004 * unit.picoseconds)
     integ.setRandomNumberSeed(SEED)
-    sim = app.Simulation(model.topology, system, integ, platform)
+    sim, pname = make_simulation(model.topology, system, integ)
     sim.context.setPositions(model.positions)
     chk = f"{out}/prod.chk"; resumed = False
     if os.path.exists(chk):
