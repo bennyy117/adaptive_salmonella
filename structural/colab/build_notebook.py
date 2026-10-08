@@ -52,7 +52,8 @@ import openmm; print("OpenMM", openmm.version.version,
     md("### Cell 4 — run MD (both complexes, 10 ns each). Resumable if the runtime drops (re-run)."),
     code("""import os
 os.environ['PROD_NS'] = '10'           # change to 5 for a quicker trial
-!python run_md_colab.py wt mut"""),
+os.environ['MPLBACKEND'] = 'Agg'       # avoid Colab's inline matplotlib backend crashing the subprocess
+!MPLBACKEND=Agg python run_md_colab.py wt mut"""),
     md("### Cell 5 — zip results and download"),
     code("""import shutil
 shutil.make_archive('md_results', 'zip', 'md')

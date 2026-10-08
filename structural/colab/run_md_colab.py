@@ -6,7 +6,10 @@ Inputs expected in ./inputs/ :  rec_wt.pdb rec_mut.pdb ph2_cofactor.pdb smx.smi
 Outputs in ./md/<tag>/ :  equil.pdb prod.dcd prod.chk md.log meta.json   (resumable via prod.chk)
 Force field: ff14SB / GAFF2(AM1-BCC) / TIP3P / 0.15 M NaCl, 310 K, 4 fs + HMR. Seed fixed.
 """
-import os, sys, json, time, subprocess
+import os
+os.environ["MPLBACKEND"] = "Agg"  # Colab sets MPLBACKEND=module://matplotlib_inline... which crashes
+                                   # matplotlib when this runs as a subprocess (pulled in via openff.nagl).
+import sys, json, time, subprocess
 import numpy as np
 from rdkit import Chem
 from rdkit.Chem import AllChem

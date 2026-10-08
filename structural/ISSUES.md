@@ -27,3 +27,11 @@ Also note: `Modeller.addSolvent(system_generator.forcefield)` calls the bare `fo
 ligand is a single matchable residue this works fine.
 
 ## I4 — redock RMSD marginal (2.17 A) — see DECISIONS D2.1 (accepted, documented, not an error)
+
+## I5 — Colab MD crashed: matplotlib backend (2026-10-08)
+On Colab (python 3.13), `from openff.toolkit import Molecule` lazily loads the NAGL toolkit wrapper →
+pytorch_lightning → torchmetrics → matplotlib. matplotlib crashed with
+`ValueError: Key backend: 'module://matplotlib_inline.backend_inline' is not a valid value` because Colab
+exports `MPLBACKEND=module://matplotlib_inline...`, invalid when `run_md_colab.py` runs as a `!python`
+subprocess (no IPython). **Fix:** force `os.environ["MPLBACKEND"]="Agg"` at the very top of run_md_colab.py
+(before any import) and `MPLBACKEND=Agg` on the run cell. Notebook regenerated. RESOLVED (MD itself was fine).
