@@ -47,3 +47,10 @@ CUDA→OpenCL→CPU, falling through on errors. If it still fails in a reused se
 `openff-toolkit` pulls openff-nagl → pytorch-lightning/torch (multi-GB) which blew Colab RAM/disk (and caused
 I5). **Fix:** install **`openff-toolkit-base`** (slim, no nagl/torch; GAFF charges still via ambertools
 antechamber) + smaller water box (PADDING_NM=0.8) + short production (PROD_NS=3). Much lighter & faster.
+
+## I8 — RESOLUTION: prebaked light notebook (2026-10-08)
+`openff-toolkit-base` was overridden back to full `openff-toolkit-0.19.0` by openmmforcefields' dependency,
+re-pulling torch → Colab OOM (kernel restart 1/5). **Definitive fix:** `prebake_systems.py` builds & serializes
+the solvated, GAFF-parametrised systems LOCALLY (38,904 atoms, 0.8 nm box; bundle only 1.27 MB gzipped), and
+`dhps_md_prebaked.ipynb` has Colab install ONLY `openmm` (CUDA matched via CONDA_OVERRIDE_CUDA) to run them.
+No openff/ambertools/torch on Colab → no OOM, no PTX error. Smoke-tested locally end-to-end (prod.dcd written).

@@ -32,3 +32,11 @@ Same notebook; enable a GPU accelerator. On Kaggle condacolab also works, or ins
 - The run is checkpointed (`prod.chk`); if the Colab runtime drops, just re-run the MD cell to resume.
 - Defaults are now **light**: `PROD_NS=3` ns + `PADDING_NM=0.8` nm water box, and `openff-toolkit-base`
   (no torch/nagl) to cut RAM/disk. Bump `PROD_NS=10` / `PADDING_NM=1.0` for a fuller run if resources allow.
+
+## ⭐ RECOMMENDED: the LIGHT prebaked notebook (`dhps_md_prebaked.ipynb`)
+If the full notebook runs out of RAM (it installs openff/ambertools/torch), use **`dhps_md_prebaked.ipynb`**
+instead. The SMX+PH2 systems are **pre-parametrised locally** (`prebake_systems.py` → `prebaked.tar.gz`,
+embedded in the notebook), so Colab installs **only `openmm`** — tiny RAM, fast, and the CUDA build is matched
+to the driver (no PTX error). Default 3 ns/complex. Same ff14SB/GAFF2/TIP3P/0.15 M NaCl, seed, analysis path.
+Validated end-to-end locally (loads system, runs, writes prod.dcd). Rebuild with `prebake_systems.py` then
+`build_prebaked_notebook.py` if inputs change.
