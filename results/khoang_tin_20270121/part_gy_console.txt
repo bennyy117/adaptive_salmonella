@@ -1,0 +1,29 @@
+ban ghi dung duoc: 936 | trai 180 | doi chung 756
+ti le co o sai: trai 0.2222 (40/180) | doi chung 0.1296 (98/756) | ti so ti le 1.714
+
+diem (tinh lai, phai khop console dem 51):
+  p 0.0311 (quan the ngoai cohort, phan giai duoc (407/13.080)) -> phan dong gop 0.0217
+  p 0.0285 (ca co so du lieu, phan giai duoc (426/14.933)) -> phan dong gop 0.0200
+  p 0.0431 (co trong so theo kha nang co bang thuoc) -> phan dong gop 0.0299
+
+=== Bootstrap THEO BAN GHI, 20000 lan, lay lai trong tung nhom
+  lan dung duoc: 20000/20000 | ti so ti le: trung vi 1.716 | khoang 1.206 toi 2.366
+  p 0.0311 -> phan dong gop 0.0217 | khoang 95 phan tram 0.0064 toi 0.0407
+  p 0.0285 -> phan dong gop 0.0200 | khoang 95 phan tram 0.0058 toi 0.0375
+  p 0.0431 -> phan dong gop 0.0299 | khoang 95 phan tram 0.0088 toi 0.0556
+
+=== Bootstrap THEO DU AN (cluster), 20000 lan | tong du an 17 | du an co ca hai nhom 13
+  lan dung duoc: 20000/20000 | ti so ti le: trung vi 1.684 | khoang 0.938 toi 2.981
+  p 0.0311 -> khoang 95 phan tram -0.0019 toi 0.0580
+  p 0.0285 -> khoang 95 phan tram -0.0018 toi 0.0535
+  p 0.0431 -> khoang 95 phan tram -0.0027 toi 0.0787
+
+GY1: ca ba khoang (theo ban ghi) khong chua 0: True
+GY2: bien tren cua khoang voi p 0,0285 la 0.0375 | nguong 0,06 -> dat
+GY3: khoang theo du an rong hon theo ban ghi o ca ba p: True
+     p 0.0311: ban ghi 0.0344 | du an 0.0600
+     p 0.0285: ban ghi 0.0316 | du an 0.0552
+     p 0.0431: ban ghi 0.0468 | du an 0.0814
+GY4: khoang theo du an voi p 0,0285 (-0.0018 toi 0.0535) chua 0: True
+
+TONG KET: {'GY1': 'DAT', 'GY2': 'DAT', 'GY3': 'DAT', 'GY4': 'DAT'}

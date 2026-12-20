@@ -1,0 +1,4 @@
+hoi cuu True: 69 bo gen chua soi, chon 40
+hoi cuu False: 104 bo gen chua soi, chon 40
+o: 293 | bo gen: 80
+bo gen co luot doc Illumina: 80 tren 80 | thieu: []

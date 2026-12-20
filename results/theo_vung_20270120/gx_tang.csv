@@ -1,0 +1,11 @@
+tang,o_som,o_muon,a,b,c,d,bo_sot,dung
+Region 1,36,17,0,36,0,17,0,False
+Region 10,23,24,2,21,0,24,2,True
+Region 2,31,32,2,29,1,31,3,True
+Region 3,44,39,8,36,0,39,8,True
+Region 4,88,89,8,80,7,82,15,True
+Region 5,64,84,3,61,0,84,3,True
+Region 6,41,24,6,35,0,24,6,True
+Region 7,12,38,0,12,0,38,0,False
+Region 8,35,80,0,35,1,79,1,True
+Region 9,39,81,0,39,0,81,0,False

@@ -1,0 +1,9 @@
+cohort,error,sequencing,genomes_with_error,genomes,share
+Internal,Resistant cell without genes,Retrospective,15,416,0.036057692307692304
+Internal,Resistant cell without genes,Prompt,1,751,0.0013315579227696406
+Internal,False alarm,Retrospective,2,416,0.004807692307692308
+Internal,False alarm,Prompt,5,751,0.006657789613848202
+External,Resistant cell without genes,Retrospective,11,1530,0.00718954248366013
+External,Resistant cell without genes,Prompt,1,782,0.0012787723785166241
+External,False alarm,Retrospective,47,1530,0.03071895424836601
+External,False alarm,Prompt,3,782,0.0038363171355498722

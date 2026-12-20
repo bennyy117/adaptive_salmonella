@@ -1,0 +1,21 @@
+genome_id,so_mau,nam,kieu_hinh,ho_NAL,gyrB,qnr_khong_gyrA_parC,ho
+GCA_006722665.1_PDT000353990.1,2015AM-3719,2015,ACSuTCot,oqx,False,False,aadA aph blaTEM cmlA dfrA floR oqx sul tet
+GCA_008530475.1_PDT000231336.2,2015AM-0880,2015,No resistance detected,qnr,False,True,qnr
+GCA_010823805.1_PDT000641478.1,2016AM-1006,2016,SSuT,qnr,False,True,aph qnr sul tet
+GCA_011266945.1_PDT000664485.1,2016AM-2166,2016,ACSuTCipCot,qnr,False,True,aac aac6Ib-cr aadA aph arr blaOXA cat dfrA floR qnr sul tet
+GCA_010841795.1_PDT000663807.1,2016AM-2296,2016,ACSSuT,qnr,False,True,aadA blaCARB floR qnr sul tet
+GCA_010841865.1_PDT000663431.1,2016AM-2327,2016,ACSSuTCxGenCot,qnr,False,True,aac aadA aph arr blaSHV blaTEM cat dfrA ere qnr sul tet
+GCA_011270645.1_PDT000669786.1,2016AM-2363,2016,No resistance detected,qnr,False,True,qnr
+GCA_011209365.1_PDT000672878.1,2016AM-3206,2016,No resistance detected,qnr,False,True,aph qnr sul tet
+GCA_006502515.1_PDT000247424.2,2017AM-2318,2017,ACSSuAuCxFoxCot,qnr,False,True,aadA ant blaCARB blaFOX cat cmlA dfrA mph msr qnr sul
+GCA_006610045.1_PDT000360512.1,2018AM-0620,2018,ACSSuTAuCxFoxCot,qnr,False,True,aadA aph blaCMY dfrA floR qnr sul tet
+GCA_006609215.1_PDT000359032.1,2018AM-0767,2018,ASSuTCxCot,qnr,False,True,aadA ant blaCTX-M dfrA qnr sul tet
+GCA_003919755.1_PDT000392180.1,2018AM-1040,2018,No resistance detected,qnr,False,True,qnr
+GCA_005469775.1_PDT000415560.1,2018AM-2243,2018,ACSSuTCx,qnr,False,True,aadA ant blaCTX-M blaTEM cat qnr sul tet
+GCA_016289835.1_PDT000405018.1,2018AM-3787,2018,CT,qnr,False,True,aph floR qnr tet
+GCA_008970235.1_PDT000603643.1,2019AM-2232,2019,SuT,qnr,False,True,qnr sul tet
+GCA_013508615.1_PDT000784177.1,2020AM-1132,2020,No resistance detected,qnr,False,True,qnr
+GCA_018573905.1_PDT001048815.1,2021AM-1029,2021,T,qnr,False,True,aph qnr tet
+GCA_020234855.1_PDT001142200.1,2021AM-1816,2021,No resistance detected,qnr,False,True,qnr
+GCA_019570655.1_PDT001107763.1,2021AM-1858,2021,ACSuT,qnr,False,True,aadA blaCARB floR qnr sul tet
+GCA_019738195.1_PDT001115389.1,2021AM-2053,2021,ACSuT,qnr,False,True,aadA aph blaTEM floR qnr sul tet

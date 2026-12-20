@@ -1,0 +1,5 @@
+nhan,ti_so,gia,nguon
+gradient boosting,1.011,0.053,"dot khac, nhan cu"
+class weighted likelihood,1.0660731151722729,0.02740141109506936,"HAM, nhan dung"
+pooled cross lineage plus weights,1.2469356410864711,0.2752524450568611,"HAM, nhan dung"
+relaxed proportional odds,1.922,0.677,"dot khac, nhan cu"

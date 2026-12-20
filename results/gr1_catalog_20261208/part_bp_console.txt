@@ -1,0 +1,56 @@
+luat v2 them SPT cho 7 allele: aadA1, aadA12, aadA16, aadA2, aadA22, aadA5, aadA7
+luat v2 bo AZM khoi 1 allele: estX-3
+
+============================== v1 so voi v2, muoi bay thuoc (muoi sau cua dot BA cong spectinomycin)
+       o_nhan  khang  FN_v1  FN_v2  FP_v1  FP_v2  sai_v1  sai_v2  doi
+thuoc                                                                
+AMP      2121    526     10     10      8      8      18      18    0
+AUG       428     53      0      0      0      0       0       0    0
+AXO      1807    177      8      8      4      4      12      12    0
+CHL      2099     99      2      2      8      8      10      10    0
+FIS      1709    255     11     11     12     12      23      23    0
+FOX      1797    159      2      2      6      6       8       8    0
+TET      2110    874     19     19     10     10      29      29    0
+NAL      1839     54      5      5      6      6      11      11    0
+GEN      2056    266      7      7     39     39      46      46    0
+TIO      1803    168      2      2      4      4       6       6    0
+CTX       299     19      0      0      1      1       1       1    0
+SXT      1809     36      1      1     10     10      11      11    0
+TMP       299     10      0      0      5      5       5       5    0
+AZM      1342      3      0      0      7      4       7       4   -3
+KAN       584     27      2      2      3      3       5       5    0
+STR      1438    608     33     33     56     56      89      89    0
+SPT       264     16     16      0      0      0      16       0  -16
+
+gop muoi sau thuoc cua dot BA: o sai 281 sang 278 (-3)
+gop muoi bay thuoc (cong SPT): 297 sang 278 (-19)
+
+============================== theo serovar (luat khong hoc tu nhan, day chi la cach chia de nhin)
+    serovar  sai_v1  sai_v2  doi
+     Anatum      54      54    0
+Enteritidis      43      43    0
+ Heidelberg      34      31   -3
+   Infantis      88      73  -15
+   Kentucky      17      16   -1
+ Montevideo      28      28    0
+    Newport       6       6    0
+  Saintpaul      27      27    0
+
+============================== cham du doan
+BP1 du doan: ti le bao nham spectinomycin khong qua 0,10 -> 0.0000 (0 tren 248 o nhay) -> dat
+BP2 du doan (duoc thong tin san): o bo sot spectinomycin con khong qua 2 -> 0 (v1 la 16) -> dat
+BP3 du doan: siet macrolide bo it nhat 3 o bao nham AZM, khong them bo sot -> bao nham 7 sang 4, bo sot 0 sang 0 -> dat
+BP4 du doan: tong o sai tren muoi sau thuoc giam it nhat 10 -> +3 -> TRUOT
+BP5 du doan: it nhat 6 tren 8 serovar giam hoac giu nguyen -> 8 -> dat
+BP6 du doan: cot streptomycin khong doi mot o nao -> 89 sang 89 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) spectinomycin: 264 o co nhan, 16 khang. Bo gen mang aadA hoac ant(3''): 16; trong so ay 16 khang.
+    tuc luat moi goi duong 16 o, dung 16, sai 0
+(b) cac allele bi bo khoi AZM va so o bao nham tung gay:
+    estX-3: 3 bo gen mang
+(c) o sai theo thuoc, chenh v2 tru v1 (chi cac thuoc doi):
+       sai_v1  sai_v2  doi
+thuoc                     
+AZM         7       4   -3
+SPT        16       0  -16

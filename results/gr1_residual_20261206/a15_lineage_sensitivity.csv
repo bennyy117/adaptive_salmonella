@@ -1,0 +1,5 @@
+tap,n,nQ,nP,pi,lo,hi,dc_Q,dc_P,hieu_luc
+FN2+ voi Q goc,11,187,915,0.07,0.0,0.28,1.0,0.0,True
+"17 bo gen FN trong, Q goc",17,187,915,0.04,0.0,0.17,1.0,0.0,True
+"17 bo gen FN trong, Q2 (khong CMY, khong CARB)",17,86,915,0.06,0.0,0.27,0.8300000000000001,0.07,True
+FN2+ voi Q2,11,86,915,0.1,0.0,0.43,0.86,0.04,True

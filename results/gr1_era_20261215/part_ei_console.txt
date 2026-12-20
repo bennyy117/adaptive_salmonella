@@ -1,0 +1,27 @@
+cohort noi bo: 1167 bo gen, 83 nhom sinh doi, 30 nhom co tu hai bo gen tro len
+============================== EI1, EI2, EI3: khoang cach giua hai ben cua cap lech nhan
+thuoc              luoi  vach  cap_lech  cap_trung  tv_bac_luoi  tv_pha_loang  ti_le_ke  tv_bac_trung_nhan  ti_le_ben_thap
+  AMP          1/2/4/32  32.0     10836     409281          3.0           5.0    0.0033                0.0          0.8837
+  AUG        1/2/4/8/32  32.0       923     417052          4.0           5.0    0.0163                0.0          0.9220
+  AXO 0.25/4/8/16/32/64   4.0       914     419203          3.0           6.0    0.0000                0.0          1.0000
+  CHL          2/4/8/32  32.0      1820     411912          1.0           2.0    0.5522                0.0          0.0077
+  FIS  16/32/64/128/256 256.0      6369     413748          3.0           3.0    0.0011                1.0          0.4360
+  FOX        1/2/4/8/32  32.0       913     418233          3.0           4.0    0.0230                0.0          0.0482
+  TET           4/16/32  16.0      8131     408336          2.0           3.0    0.0000                0.0          1.0000
+
+phan bo khoang cach bac luoi cua cap lech nhan, theo thuoc:
+  AMP: 1:36 2:1224 3:9576
+  AUG: 1:15 2:9 3:48 4:851
+  AXO: 3:914
+  CHL: 1:1005 2:801 3:14
+  FIS: 0:14 1:7 2:182 3:3389 4:2777
+  FOX: 1:21 2:168 3:680 4:44
+  TET: 2:8131
+
+gop bay thuoc: 29906 cap lech nhan | trung vi bac luoi 3.0 | ti le ke nhau 0.0362 | ti le ben khong khang o day luoi 0.7459
+so thuoc du 10 cap de cham rieng: 7 tren 7 | so thuoc co trung vi bac luoi tu 2: 6
+============================== cham du doan
+EI1 (tin 85): DAT | trung vi bac luoi gop 3.0, can tu 2
+EI2 (tin 70): DAT | ti le cap ke nhau 0.0362, can duoi 0,25
+EI3 (tin 60): TRUOT | 6 tren 7 thuoc du cap co trung vi tu 2
+EI4 (tin 60): DAT | ben khong khang o day luoi 0.7459, can tren 0,60

@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3664709	PRJNA292661	SAMN05201828	18:z4,z23:-		CVM N39853	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N39853	590.12904	doi_chung	SRR3664715
+SRR3664710	PRJNA292661	SAMN05201829	Enteritidis		CVM N39854	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N39854	590.12904	doi_chung	SRR3664715
+SRR3664714	PRJNA292661	SAMN05202019	Heidelberg		CVM N39858	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N39858	590.12904	doi_chung	SRR3664715
+SRR3664715	PRJNA292661	SAMN05201833	Kentucky		CVM N39860	Salmonella enterica subsp. enterica serovar Kentucky	CVM N39860	590.12904	doi_chung	SRR3664715
+SRR3664723	PRJNA292661	SAMN05201839	Heidelberg		CVM N40364	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N40364	590.12904	doi_chung	SRR3664715
+SRR3664726	PRJNA292661	SAMN02699310	Brandenburg		CVM N40367	Salmonella enterica subsp. enterica serovar Brandenburg	CVM N40367	590.12904	doi_chung	SRR3664715
+SRR3664727	PRJNA292661	SAMN02699311	Typhimurium var. 5-		CVM N40368	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N40368	590.12904	doi_chung	SRR3664715
+SRR3664703	PRJNA292661	SAMN05201822	18:z4,z23:-		CVM N39847	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N39847	590.12904	doi_chung	SRR3664715
+SRR3664706	PRJNA292661	SAMN05201825	Enteritidis		CVM N39850	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N39850	590.12904	doi_chung	SRR3664715
+SRR3664713	PRJNA292661	SAMN05201832	Kentucky		CVM N39857	Salmonella enterica subsp. enterica serovar Kentucky	CVM N39857	590.12904	doi_chung	SRR3664715
+SRR3664718	PRJNA292661	SAMN02699308	Kentucky		CVM N39863	Salmonella enterica subsp. enterica serovar Kentucky	CVM N39863	590.12904	doi_chung	SRR3664715
+SRR3664721	PRJNA292661	SAMN02699309	Schwarzengrund		CVM N39866	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N39866	590.12904	doi_chung	SRR3664715
+SRR3664705	PRJNA292661	SAMN05201824	Typhimurium var. 5-		CVM N39849	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N39849	590.12904	doi_chung	SRR3664715
+SRR3664707	PRJNA292661	SAMN05201826	Heidelberg		CVM N39851	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N39851	590.12904	doi_chung	SRR3664715
+SRR3664708	PRJNA292661	SAMN05201827	18:z4,z23:-		CVM N39852	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N39852	590.12904	doi_chung	SRR3664715
+SRR3664716	PRJNA292661	SAMN05201834	Kentucky		CVM N39861	Salmonella enterica subsp. enterica serovar Kentucky	CVM N39861	590.12904	doi_chung	SRR3664715
+SRR3664722	PRJNA292661	SAMN05201838	4,12:i:-		CVM N40363	Salmonella enterica subsp. enterica serovar 4,12:i:-	CVM N40363	590.12904	doi_chung	SRR3664715
+SRR3664712	PRJNA292661	SAMN05201831	Enteritidis		CVM N39856	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N39856	590.12904	doi_chung	SRR3664715
+SRR3664717	PRJNA292661	SAMN05201835	Typhimurium var. 5-		CVM N39862	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N39862	590.12904	doi_chung	SRR3664715
+SRR3664720	PRJNA292661	SAMN05201837	Typhimurium var. 5-		CVM N39865	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N39865	590.12904	doi_chung	SRR3664715
+SRR3664725	PRJNA292661	SAMN02950159			CVM N40366	Salmonella enterica	CVM N40366	590.12904	doi_chung	SRR3664715
+SRR3664704	PRJNA292661	SAMN05201823	Heidelberg		CVM N39848	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N39848	590.12904	doi_chung	SRR3664715
+SRR3664711	PRJNA292661	SAMN05201830	Saintpaul		CVM N39855	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N39855	590.12904	doi_chung	SRR3664715
+SRR3664719	PRJNA292661	SAMN05201836	Typhimurium var. 5-		CVM N39864	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N39864	590.12904	doi_chung	SRR3664715
+SRR3664724	PRJNA292661	SAMN05201840	Kentucky		CVM N40365	Salmonella enterica subsp. enterica serovar Kentucky	CVM N40365	590.12904	doi_chung	SRR3664715

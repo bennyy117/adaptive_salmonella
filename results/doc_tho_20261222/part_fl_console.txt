@@ -1,0 +1,41 @@
+bo gen ngoai co ket qua: 34 tren 36 | bi loai vi do phu kem: ['590.12643']
+thieu ket qua: ['149539.886', '611.422']
+
+bo_sot: 21 o | {'vang': 21}
+
+dung_khang: 9 o | {'co mat': 9}
+
+sinh_doi_khong_khang: 13 o | {'vang': 13}
+
+chi tiet o bo sot:
+    bo_gen     serovar   nhom thuoc trang_thai ho_tim_thay  do_phu  doc ho_trong_luat
+ 590.12350    Infantis bo_sot   AMP       vang                 0.0    0              
+ 590.14838 Enteritidis bo_sot   AMP       vang                 0.0    0              
+ 590.12900   Saintpaul bo_sot   AMP       vang                 0.0    0              
+  58712.80      Anatum bo_sot   AMP       vang                 0.0    0              
+ 590.14838 Enteritidis bo_sot   AXO       vang                 0.0    0              
+ 590.15276 Enteritidis bo_sot   AXO       vang                 0.0    0              
+  58712.80      Anatum bo_sot   CHL       vang                 0.0    0              
+ 590.14838 Enteritidis bo_sot   FIS       vang                 0.0    0              
+ 590.16068 Enteritidis bo_sot   FIS       vang                 0.0    0              
+ 590.16138 Enteritidis bo_sot   FIS       vang                 0.0    0              
+  58712.80      Anatum bo_sot   FIS       vang                 0.0    0              
+108619.182     Newport bo_sot   FIS       vang                 0.0    0              
+108619.181     Newport bo_sot   FIS       vang                 0.0    0              
+ 590.14838 Enteritidis bo_sot   FOX       vang                 0.0    0              
+ 590.14838 Enteritidis bo_sot   TET       vang                 0.0    0              
+ 590.16068 Enteritidis bo_sot   TET       vang                 0.0    0              
+ 590.16138 Enteritidis bo_sot   TET       vang                 0.0    0              
+ 590.13676   Saintpaul bo_sot   TET       vang                 0.0    0              
+ 590.15818      Anatum bo_sot   TET       vang                 0.0    0              
+ 590.12900   Saintpaul bo_sot   TET       vang                 0.0    0              
+  58712.80      Anatum bo_sot   TET       vang                 0.0    0              
+
+bo gen bo sot phan tich duoc: 11 | co gene bat ky: []
+do phu lon nhat ho trong luat o doi chung duong: [1.33, 1.07, 1.25, 0.84, 1.32, 0.88, 1.23, 0.53, 1.2]
+doi chung am co gene cua lop thuoc: 0 tren 13
+============================== cham du doan
+FL1 (tin 65): DAT | ti le o bo sot co gene 0.0000, can duoi 0,25
+FL2 (tin 60): DAT | 0 bo gen bo sot co gene bat ky, can nhieu nhat 2
+FL3 (tin 80): DAT | 9 tren 9 doi chung duong dat 0,5
+FL4 (tin 75): DAT | 0 doi chung am co gene

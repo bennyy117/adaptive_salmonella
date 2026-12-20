@@ -1,0 +1,65 @@
+=== 74 o, 10 thuoc, 8 serovar ===
+
+NHAT QUAN nhanh A voi dot HR tren 74 o: lech lon nhat 0.0000  -> KHOP
+NHAT QUAN nhanh C voi dot HR tren 74 o: lech lon nhat 0.0000  -> KHOP
+
+=== Hai cong thuc nguong tren CUNG nhanh A ===
+  cong thuc du an : do phu 0.8579, so muc 2.2675
+  cong thuc chuan : do phu 0.8511, so muc 2.1925
+  chenh do phu +0.0068, so o khac nhau 13 / 74
+
+=== CHAN NGHIEM SUY BIEN (tap bang toan bo luoi tren hon 50% quan sat) ===
+  bo 11 / 74 o; con 63 o
+  azithromycin/Kentucky, streptomycin/Heidelberg, streptomycin/Kentucky, streptomycin/Saintpaul, amoxicillin/clavulanic acid/Heidelberg, amoxicillin/clavulanic acid/Saintpaul, ciprofloxacin/Heidelberg, ciprofloxacin/Saintpaul, gentamicin/Heidelberg, cefoxitin/Kentucky, sulfisoxazole/Kentucky
+
+=== Do phu, bon nhanh cong nhanh A theo cong thuc chuan ===
+                              phu_A  phu_A_sach   phu_B   phu_C   phu_D
+thuoc                                                                  
+amoxicillin/clavulanic acid  0.8904      0.8767  0.9178  0.8767  0.9041
+azithromycin                 0.8536      0.8523  0.9262  0.9495  0.9560
+cefoxitin                    0.8981      0.8952  0.9086  0.9086  0.9123
+ceftiofur                    0.9037      0.8972  0.9384  0.8677  0.9587
+chloramphenicol              0.8261      0.8261  0.9118  0.9281  0.9612
+ciprofloxacin                0.8851      0.8851  0.9617  0.8979  0.9532
+gentamicin                   0.8794      0.8782  0.9316  0.8933  0.9072
+nalidixic acid               0.8010      0.8010  0.8727  0.9150  0.9246
+streptomycin                 0.8538      0.8385  0.8231  0.8654  0.8115
+sulfisoxazole                0.8994      0.8939  0.9657  0.9116  0.9315
+
+=== So muc trung binh ===
+                             rong_A  rong_A_sach  rong_B  rong_C  rong_D
+thuoc                                                                   
+amoxicillin/clavulanic acid  3.3288       3.2192  4.7260  2.9315  3.7260
+azithromycin                 1.7604       1.7034  2.5907  2.4469  2.7202
+cefoxitin                    2.0245       1.9963  2.6290  2.1933  2.3621
+ceftiofur                    1.6811       1.6424  2.2803  1.7518  2.1107
+chloramphenicol              1.4284       1.4284  2.2533  1.7430  2.0600
+ciprofloxacin                2.0085       1.9787  3.3872  3.8638  2.4000
+gentamicin                   2.3005       2.2993  3.4756  2.4130  2.7448
+nalidixic acid               1.6387       1.6387  2.6996  1.8884  2.0995
+streptomycin                 4.9346       4.6000  4.3846  5.3154  4.0654
+sulfisoxazole                2.3514       2.3282  3.2796  1.9967  2.5436
+
+=== Co mau hieu dung (ti le so voi so diem hieu chuan) ===
+                              ess_B   ess_D
+thuoc                                      
+amoxicillin/clavulanic acid  0.1692  0.1863
+azithromycin                 0.1784  0.1622
+cefoxitin                    0.2050  0.2150
+ceftiofur                    0.2059  0.1650
+chloramphenicol              0.2172  0.1899
+ciprofloxacin                0.4084  0.3666
+gentamicin                   0.3113  0.2588
+nalidixic acid               0.1507  0.1892
+streptomycin                 0.2436  0.2196
+sulfisoxazole                0.2382  0.1675
+
+=== CHAM DU DOAN ===
+HT1 B nang do phu so voi A chuan tren tu 6 thuoc: 9 / 10 -> DAT
+     trung binh: A chuan 0.8644  B 0.9158  C 0.9014  D 0.9220
+HT2 B KHONG dat toi do phu cua C: 0.9158 vs 0.9014 -> TRUOT
+HT3 gia do rong cua B nho hon cua C: +0.8871 vs +0.3709 -> TRUOT
+HT5 D hon C ve do phu: 0.9220 vs 0.9014 -> DAT
+HT4 co mau hieu dung duoi 50% tren tu 6 thuoc: 10 / 10 -> DAT
+     trung vi co mau hieu dung: B 0.2115  D 0.1895
+HT6 o co mau hieu dung nho thi B it nang duoc: rho -0.198 p 0.1195 -> TRUOT

@@ -1,0 +1,6 @@
+genome,serovar,nam,nguon_nhan,n_ho,ho,trong_ho_gene
+590.14817,Saintpaul,2004,MIC,4,aadA ant blaTEM sul,False
+28901.8326,Newport,2014,kieu_hinh,0,(khong ho nao),True
+58712.82,Anatum,2009,kieu_hinh,1,dfrA,False
+58712.64,Anatum,2008,kieu_hinh,8,aac aadA aph blaTEM dfrA mph sul tet,False
+28901.24543,Infantis,2016,kieu_hinh,5,aph blaCTX-M blaTEM sul tet,False

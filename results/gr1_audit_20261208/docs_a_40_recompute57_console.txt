@@ -1,0 +1,111 @@
+danh muc goc: {'AMP': 12, 'AUG': 6, 'AXO': 10, 'FOX': 7, 'CHL': 3, 'FIS': 1, 'TET': 1, 'CIP': 5, 'NAL': 4, 'GEN': 2} | tong cap 51
+cohort ngoai: 2518 bo gen, 30 ho, 8 serovar | nhan theo thuoc {'AMP': 2121, 'AUG': 428, 'AXO': 1807, 'CHL': 2099, 'FIS': 1709, 'FOX': 1797, 'TET': 2110, 'CIP': 694, 'NAL': 1839, 'GEN': 2056}
+khang theo thuoc: {'AMP': 526, 'AUG': 53, 'AXO': 177, 'CHL': 99, 'FIS': 255, 'FOX': 159, 'TET': 874, 'CIP': 1, 'NAL': 54, 'GEN': 266}
+nguon nhan (MIC so voi kieu hinh ghi san cua phong thi nghiem) theo thuoc:
+            AMP  AUG   AXO   CHL   FIS   FOX   TET  CIP   NAL   GEN
+MIC        1409    0  1408  1390  1298  1398  1401    0  1409  1379
+kieu_hinh   712  428   399   709   411   399   709  694   430   677
+
+============================== A. slide 2 (method): bon cap, nen
+  (blaHERA, AXO): n_don 23 | R_don 0 | p_don 0.00000 | Wilson [0.0000; 0.1431] | liet_sai True | thieu False
+  (gyrA, CIP): n_don 93 | R_don 0 | p_don 0.00000 | Wilson [0.0000; 0.0397] | liet_sai True | thieu False
+  (aph, GEN): n_don 317 | R_don 16 | p_don 0.05047 | Wilson [0.0313; 0.0804] | liet_sai True | thieu False
+  (ant, GEN): n_don 24 | R_don 21 | p_don 0.87500 | Wilson [0.6900; 0.9566] | liet_sai False | thieu True
+       n_nen  R_nen     p_nen  phan_tram
+thuoc                                   
+AMP     1598     11  0.006884       0.69
+AUG      376      1  0.002660       0.27
+AXO     1611      8  0.004966       0.50
+CHL     1994      2  0.001003       0.10
+FIS     1453     11  0.007571       0.76
+FOX     1634      2  0.001224       0.12
+TET     1245     19  0.015261       1.53
+CIP      596      0  0.000000       0.00
+NAL     1784      5  0.002803       0.28
+GEN     1481     28  0.018906       1.89
+  nen khang tu 0.00 toi 1.89 phan tram tren 10 thuoc (slide: 0,1 toi 1,9)
+  cap liet sai: [('blaHERA', 'AXO'), ('gyrA', 'CIP'), ('aph', 'GEN')] | cap thieu: [('ant', 'GEN')]
+  Fisher hai phia, (blaHERA, AXO) 0/23 so voi nen 8/1611: p = 1
+  Fisher hai phia, (gyrA, CIP) 0/93 so voi nen 0/596: p = 1
+  Fisher hai phia, (aph, GEN) 16/317 so voi nen 28/1481: p = 0.00229
+  tap don (aph, GEN): 317 bo gen, 16 khang | trong so khang, mang ant: 15 | trong tap don, mang ant: 15
+  aph ma khong aac, khong ant: 302 bo gen, 1 khang = 0.0033 [0.0006; 0.0185]
+  nguon nhan cua tap don (blaHERA, AXO): {'MIC': 22, 'kieu_hinh': 1}
+  nguon nhan cua tap don (gyrA, CIP): {'kieu_hinh': 93}
+  nguon nhan cua tap don (aph, GEN): {'MIC': 233, 'kieu_hinh': 84}
+  nguon nhan cua tap don (ant, GEN): {'MIC': 21, 'kieu_hinh': 3}
+
+============================== B. slide 3 va 5: luat goc, luat sua trong mau, luat sua ngoai mau (giu lai mot serovar)
+  luat goc, gop 10 thuoc: {'FN': 87, 'FP': 511, 'TP': 2377, 'TN': 13685} | bo sot 0.0353 | bao nham 0.0360 | F1 0.8883
+  GEN duoi luat goc: goi khang 575 lan, sai 337 (slide: 575 va 337)
+  luat sua TRONG mau: {'FN': 67, 'FP': 97, 'TP': 2397, 'TN': 14099}
+    giu lai Anatum: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Enteritidis: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Heidelberg: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Infantis: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Kentucky: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Montevideo: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Newport: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu [('ant', 'GEN')]
+    giu lai Saintpaul: liet sai [('aph', 'GEN'), ('blaHERA', 'AXO'), ('gyrA', 'CIP')] | thieu []
+  gop ngoai mau, danh muc goc: FN 87 FP 511 | bo sot 0.0353 | bao nham 0.0360 | F1 0.8883
+  gop ngoai mau, danh muc sua: FN 89 FP 95 | bo sot 0.0361 | bao nham 0.0067 | F1 0.9627
+  (slide 5: goc 87 o 0,0353 | 511 o 0,0360 | 0,8883; sua 89 o 0,0361 | 95 o 0,0067 | 0,9627)
+
+============================== C. slide 9 (nothing_left): phep quet them mot ho
+  (1) CHON VA CHAM TREN TOAN BO DU LIEU (dung nghia dong thu ba cua bang tren slide), bat dau tu danh muc SUA:
+      AMP: F1 0.9819 -> 0.9829 | loi +0.0010 | ho blaFOX
+      AUG: F1 0.9905 -> 1.0000 | loi +0.0095 | ho blaFOX
+      AXO: F1 0.9657 -> 0.9687 | loi +0.0029 | ho parC
+      CHL: F1 0.9510 -> 0.9510 | loi +0.0000 | ho None
+      FIS: F1 0.9550 -> 0.9550 | loi +0.0000 | ho None
+      FOX: F1 0.9752 -> 0.9783 | loi +0.0032 | ho parC
+      TET: F1 0.9833 -> 0.9833 | loi +0.0000 | ho None
+      CIP: F1 0.3333 -> 0.3333 | loi +0.0000 | ho None
+      NAL: F1 0.8991 -> 0.9091 | loi +0.0100 | ho blaCTX-M
+      GEN: F1 0.9165 -> 0.9165 | loi +0.0000 | ho None
+  (2) chon va cham tren toan bo du lieu, bat dau tu danh muc GOC:
+      AMP: F1 0.9819 -> 0.9829 | loi +0.0010 | ho blaFOX
+      AUG: F1 0.9905 -> 1.0000 | loi +0.0095 | ho blaFOX
+      AXO: F1 0.9062 -> 0.9091 | loi +0.0029 | ho parC
+      CHL: F1 0.9510 -> 0.9510 | loi +0.0000 | ho None
+      FIS: F1 0.9550 -> 0.9550 | loi +0.0000 | ho None
+      FOX: F1 0.9752 -> 0.9783 | loi +0.0032 | ho parC
+      TET: F1 0.9833 -> 0.9833 | loi +0.0000 | ho None
+      CIP: F1 0.0202 -> 0.0202 | loi +0.0000 | ho None
+      NAL: F1 0.8991 -> 0.9091 | loi +0.0100 | ho blaCTX-M
+      GEN: F1 0.5660 -> 0.5988 | loi +0.0329 | ho ant
+  (3) chon tren bay serovar, cham tren serovar thu tam, bat dau tu danh muc GOC (day moi la nguon cua 0,0156):
+      GEN, giu lai Anatum: ho chon ant | F1 0.8148 -> 0.8148 | loi +0.0000
+      GEN, giu lai Enteritidis: ho chon ant | F1 0.0000 -> 0.0000 | loi +0.0000
+      GEN, giu lai Heidelberg: ho chon ant | F1 0.8027 -> 0.8161 | loi +0.0133
+      GEN, giu lai Infantis: ho chon ant | F1 0.6176 -> 0.6176 | loi +0.0000
+      GEN, giu lai Kentucky: ho chon ant | F1 0.1042 -> 0.1042 | loi +0.0000
+      GEN, giu lai Montevideo: ho chon ant | F1 0.5455 -> 0.5455 | loi +0.0000
+      GEN, giu lai Newport: ho chon ant | F1 0.2353 -> 0.2353 | loi +0.0000
+      GEN, giu lai Saintpaul: ho chon ant | F1 0.7947 -> 0.9059 | loi +0.1112
+      loi trung binh 8 serovar, GEN: +0.0156  (slide ghi 0,0156 voi nhan 'chon va cham tren toan bo du lieu')
+
+============================== D. slide 10 (fis)
+  FIS: 1709 nhan | 255 khang | mang sul 256 | khang khong sul 11 | sul khong khang 12
+  so ho gene khac mang theo: 11 ca bo sot trung binh 1.000, trung vi 0.0 | nen (khong sul, khong khang, n 1442) trung binh 1.167, trung vi 1.0
+  so bo gen khong mang ho nao: bo sot 7/11 | nen 546/1442 = 0.379
+  them mot ho vao sul, cuu duoc bao nhieu trong 11 ca (dem thang):
+      [('aph', 3, 'FP 277'), ('blaTEM', 2, 'FP 231'), ('tet', 2, 'FP 604'), ('aac', 1, 'FP 114'), ('aadA', 1, 'FP 111'), ('dfrA', 1, 'FP 20'), ('fosA', 1, 'FP 320')] | so ho cuu duoc it nhat mot ca: 7
+
+============================== E. slide 6 (internal): cohort noi bo, doc thang source_samples.csv
+  1167 bo gen | nhan {'AMP': 1167, 'AUG': 1099, 'AXO': 1167, 'CHL': 1156, 'FIS': 1167, 'FOX': 1159, 'TET': 1163, 'CIP': 1167, 'NAL': 1167, 'GEN': 1167} | khang {'AMP': 199, 'AUG': 71, 'AXO': 71, 'CHL': 115, 'FIS': 207, 'FOX': 63, 'TET': 195, 'CIP': 6, 'NAL': 28, 'GEN': 13}
+  token Cip(I/R) (khong tinh la khang): 0 bo gen
+  danh muc goc: FN 46 FP 162 | danh muc sua: FN 46 FP 66  (slide: 46 va 162; 46 va 66)
+  GEN goc: FN 1 FP 95 TP 12 | F1 0.2000
+  GEN sua: FN 1 FP 6 TP 12 | F1 0.7742
+  bao nham bien mat (o) 99 | bao nham MOI 3 | ca khang bi bo sot MOI 0 | rong 96  (slide: 'chin muoi sau o bao nham bien mat')
+
+============================== F. deck 60 slide 9 (still): 60 so voi 50 o cohort ngoai, voi danh muc LOSO thay cho danh muc trong mau
+  41 o | ca khang 2350
+  mo hinh o nguong 0,5: bo sot 126 | bao nham 70
+  danh muc sua TRONG mau (cach cua part_ab): luat bo sot 50 | mo hinh khop ngan sach 60  (slide: 50 va 60)
+  danh muc sua NGOAI mau (LOSO, nhu slide 5 cua deck 57 doi hoi): luat bo sot 72, bao nham 71 | mo hinh khop ngan sach 82, bao nham 81
+  cho thua: trong mau 76 -> 10 o (86.8 phan tram la nguong) | LOSO 54 -> 10 o (81.5 phan tram la nguong)
+  cac o ma hai danh muc khac nhau:
+thuoc   serovar  R  FN05  FP05  FN_luat_trong_mau  FP_luat_trong_mau  FN_khop_trong_mau  FN_luat_loso  FP_luat_loso  FN_khop_loso  FP_khop_loso
+  GEN Saintpaul 78     4     1                  2                  2                  2            24             0            24             0

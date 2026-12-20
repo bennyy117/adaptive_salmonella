@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "runner_pid": 97718,
+  "started_utc": "2026-10-17T13:14:37Z",
+  "architecture": "GR1 two-layer GCN",
+  "epochs": 200,
+  "threads": 2,
+  "phases": [
+    {
+      "task": "classification",
+      "returncode": 0,
+      "log": "/Users/nloan/Downloads/salmonella/results/gr1_gcn/classification_training.log"
+    },
+    {
+      "task": "regression",
+      "returncode": 0,
+      "log": "/Users/nloan/Downloads/salmonella/results/gr1_gcn/regression_training.log"
+    }
+  ],
+  "active_task": "regression",
+  "finished_utc": "2026-10-18T11:21:13Z"
+}

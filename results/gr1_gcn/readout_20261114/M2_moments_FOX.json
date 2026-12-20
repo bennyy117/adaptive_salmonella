@@ -1,0 +1,95 @@
+{
+  "config": "M2_moments",
+  "drug": "FOX",
+  "moments": [
+    "mean",
+    "std",
+    "max"
+  ],
+  "normalize": true,
+  "weight_mode": "uniform",
+  "use_edges": true,
+  "best_epoch": 18,
+  "epochs": 200,
+  "seed": 42,
+  "tau_prior": 0.061274509876966476,
+  "parameters": 42497,
+  "elapsed_seconds": 1629.0278072357178,
+  "validation": {
+    "bce": 0.10603780305793142,
+    "auroc": 0.8597402597402597,
+    "average_precision": 0.7576484647913219,
+    "n": 117,
+    "n_pos": 7,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 6,
+      "fp": 2,
+      "fn": 1,
+      "tn": 108,
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.8,
+      "accuracy": 0.9743589743589743,
+      "vme": 0.14285714285714285,
+      "me": 0.01818181818181818
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 6,
+      "fp": 4,
+      "fn": 1,
+      "tn": 106,
+      "precision": 0.6,
+      "recall": 0.8571428571428571,
+      "f1": 0.7058823529411765,
+      "accuracy": 0.9572649572649573,
+      "vme": 0.14285714285714285,
+      "me": 0.03636363636363636
+    },
+    "max_probability": 0.7220232486724854
+  },
+  "train": {
+    "bce": 0.105493837565768,
+    "auroc": 0.9393080939947781,
+    "average_precision": 0.7194327394515819,
+    "n": 816,
+    "n_pos": 50,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 41,
+      "fp": 23,
+      "fn": 9,
+      "tn": 743,
+      "precision": 0.640625,
+      "recall": 0.82,
+      "f1": 0.7192982456140351,
+      "accuracy": 0.9607843137254902,
+      "vme": 0.18,
+      "me": 0.030026109660574413
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 43,
+      "fp": 40,
+      "fn": 7,
+      "tn": 726,
+      "precision": 0.5180722891566265,
+      "recall": 0.86,
+      "f1": 0.6466165413533834,
+      "accuracy": 0.9424019607843137,
+      "vme": 0.14,
+      "me": 0.05221932114882506
+    },
+    "max_probability": 0.9829334020614624
+  },
+  "diagnostics": {
+    "head_units": 64,
+    "units_dead_on_all_graphs": 0,
+    "active_units_with_positive_output_weight": 32,
+    "positive_weight_units_dead": 0,
+    "sigmoid_final_bias": 0.508963440350559,
+    "max_probability_cohort": 0.9829334020614624
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

@@ -1,0 +1,5 @@
+cohort,buoc,n_o,R,FN,FP,ti_le_bo_sot
+noi bo,truoc khi loc,8078,921,38,11,0.04126
+noi bo,sau khi loc,1638,859,2,5,0.00233
+ngoai cohort,truoc khi loc,12071,2143,54,48,0.0252
+ngoai cohort,sau khi loc,9453,2021,10,40,0.00495

@@ -1,0 +1,75 @@
+1167 bo gen | 4073 cot | cu 454 | moi 713
+============================== L2, C=1
+bo sot gop o thoi ky cu, tung hat:
+     bo_sot05_du_co  bo_sot05_cat_co  bo_sot05_vuot  bo_sot_than_du_co  bo_sot_than_cat_co  bo_sot_than_vuot
+hat                                                                                                         
+0            0.1525           0.1937         0.2639             0.1211              0.1308             0.155
+1            0.1453           0.1768         0.2639             0.1283              0.1525             0.155
+2            0.1550           0.1719         0.2639             0.1211              0.1380             0.155
+3            0.1501           0.1768         0.2639             0.1090              0.1380             0.155
+4            0.1501           0.1646         0.2639             0.1211              0.1380             0.155
+5            0.1380           0.1889         0.2639             0.1332              0.1404             0.155
+6            0.1646           0.1646         0.2639             0.1186              0.1308             0.155
+7            0.1380           0.1985         0.2639             0.1259              0.1671             0.155
+8            0.1525           0.1792         0.2639             0.1429              0.1574             0.155
+9            0.1477           0.1719         0.2639             0.1380              0.1574             0.155
+trung binh 10 hat: {'bo_sot05_du_co': 0.1494, 'bo_sot05_cat_co': 0.1787, 'bo_sot05_vuot': 0.2639, 'bo_sot_than_du_co': 0.1259, 'bo_sot_than_cat_co': 0.145, 'bo_sot_than_vuot': 0.155}
+  gia cua co tap huan luyen o nguong than: +0.0191 [+0.0094; +0.0303]
+  khoang cach voi nhanh DU CO  (cach dot Y so): +0.0291 [+0.0165; +0.0373]
+  khoang cach voi nhanh CAT CO (cach dung):    +0.0099 [-0.0034; +0.0242]
+AC1 du doan: cat co bo sot nhieu hon du co tu 0,015 o nguong than -> +0.0191 -> dat
+AC2 du doan: khoang cach voi nhanh cat co duoi 0,015 -> +0.0099 -> dat
+AC3 du doan: khoang 10 toi 90 phan vi chua so khong -> [-0.0034; +0.0242] -> dat
+  nguong that tha: vuot 0.1895 | cat co 0.1742 | du co 0.1587
+AC6 du doan: khoang cach o nguong that tha trong khoang 0,00 toi 0,06 -> +0.0153 -> dat
+  AP trung binh theo thuoc: du co 0.9330 | cat co 0.9149 | vuot 0.8910
+AC7 du doan: chenh AP do cat co chiem tu mot nua chenh do vuot thoi ky -> 0.0181 tren 0.0421 = 43.1% -> TRUOT
+  (phu, 100 hat, khong chot truoc) khoang cach voi cat co: +0.0151 [-0.0061; +0.0327]
+============================== L1, C=1
+bo sot gop o thoi ky cu, tung hat:
+     bo_sot05_du_co  bo_sot05_cat_co  bo_sot05_vuot  bo_sot_than_du_co  bo_sot_than_cat_co  bo_sot_than_vuot
+hat                                                                                                         
+0            0.1162           0.1186         0.1259             0.0944              0.1017            0.1017
+1            0.1065           0.1065         0.1259             0.0944              0.1017            0.1017
+2            0.1065           0.1283         0.1259             0.0993              0.1090            0.1017
+3            0.1065           0.1332         0.1259             0.0944              0.1065            0.1017
+4            0.1162           0.1114         0.1259             0.1017              0.1041            0.1017
+5            0.1090           0.1211         0.1259             0.0969              0.1017            0.1017
+6            0.1162           0.1162         0.1259             0.1041              0.1090            0.1017
+7            0.1138           0.1114         0.1259             0.0944              0.0969            0.1017
+8            0.1114           0.1186         0.1259             0.0993              0.0969            0.1017
+9            0.1090           0.1186         0.1259             0.0993              0.0993            0.1017
+trung binh 10 hat: {'bo_sot05_du_co': 0.1111, 'bo_sot05_cat_co': 0.1184, 'bo_sot05_vuot': 0.1259, 'bo_sot_than_du_co': 0.0978, 'bo_sot_than_cat_co': 0.1027, 'bo_sot_than_vuot': 0.1017}
+  gia cua co tap huan luyen o nguong than: +0.0048 [-0.0002; +0.0099]
+  khoang cach voi nhanh DU CO  (cach dot Y so): +0.0039 [-0.0002; +0.0073]
+  khoang cach voi nhanh CAT CO (cach dung):    -0.0010 [-0.0073; +0.0048]
+AC4 du doan: voi L1, khoang cach voi nhanh cat co duoi 0,015 -> -0.0010 -> dat
+  nguong that tha: vuot 0.1323 | cat co 0.1357 | du co 0.1297
+  AP trung binh theo thuoc: du co 0.9640 | cat co 0.9563 | vuot 0.9537
+  (phu, 100 hat, khong chot truoc) khoang cach voi cat co: -0.0015 [-0.0134; +0.0097]
+============================== AC5 o bi bo sot them co phai la o khang ma trong gene
+     n_them  n_thieu    R  R_thieu  ti_le_them  muc_nen  giau_gap
+hat                                                              
+0        20        1  413       29      0.0500   0.0702      0.71
+1        16        0  413       29      0.0000   0.0702      0.00
+2        21        0  413       29      0.0000   0.0702      0.00
+3        20        1  413       29      0.0500   0.0702      0.71
+4        17        0  413       29      0.0000   0.0702      0.00
+5        19        0  413       29      0.0000   0.0702      0.00
+6        19        0  413       29      0.0000   0.0702      0.00
+7        15        1  413       29      0.0667   0.0702      0.95
+8        12        0  413       29      0.0000   0.0702      0.00
+9        16        0  413       29      0.0000   0.0702      0.00
+muc nen o khang ma trong gene: 0.0702 | trong cac o bi bo sot them: 0.0171 (3 tren 175 o, gop 10 hat)
+AC5 du doan: giau gap tu hai lan -> 0.24 lan -> TRUOT
+
+so o bi bo sot them theo thuoc (L2, gop 10 hat):
+       n_them  n_them_thieu_gene
+thuoc                           
+AMP        12                  0
+AUG        27                  0
+AXO        29                  0
+CHL        29                  0
+FIS        23                  0
+FOX        11                  0
+TET        44                  3

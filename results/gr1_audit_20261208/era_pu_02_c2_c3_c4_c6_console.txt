@@ -1,0 +1,88 @@
+[nap] 1167 bo gen | accessory (1167, 18125) dtype uint8 | dai 1..99%: 4073 cot | ho gene (1167, 30)
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+============================== A. nhanh khac thoi ky (khong co hat nao)
+  accessory 4.073 cot, kiem tren cu: R 413 FN 109 FP 19 TP 304 | bo sot gop 0.2639 | F1 gop 0.8261 | bo sot tb 7 thuoc 0.3229 | FN tung thuoc [27, 13, 12, 11, 16, 9, 21]
+  accessory 4.073 cot, kiem tren moi: R 508 FN 84 FP 87 TP 424 | bo sot gop 0.1654 | F1 gop 0.8322 | bo sot tb 7 thuoc 0.1681 | FN tung thuoc [20, 7, 9, 11, 13, 7, 17]
+  ho gene 30 cot, kiem tren cu: R 413 FN 39 FP 6 TP 374 | bo sot gop 0.0944 | F1 gop 0.9433 | bo sot tb 7 thuoc 0.0751 | FN tung thuoc [17, 2, 1, 4, 7, 0, 8]
+  ho gene 30 cot, kiem tren moi: R 508 FN 32 FP 8 TP 476 | bo sot gop 0.0630 | F1 gop 0.9597 | bo sot tb 7 thuoc 0.0855 | FN tung thuoc [6, 9, 4, 4, 1, 7, 1]
+  ban goc (part_p/part_s): accessory cu 109/413 FP 19, moi 84/508 FP 87; ho gene cu 39/413, moi 32/508
+   [4 giay]
+============================== B. nhanh ngau nhien, DUNG 10 hat cua part_s (default_rng(1000 + hat), hoan vi theo thu tu 7 thuoc)
+  [hat cua S] accessory 4.073 cot, kiem tren cu: bo sot ngau nhien tb 0.1489 (0.1380 toi 0.1671) | khac thoi ky 0.2639 | khoang cach GOP +0.1150 (+0.0969 toi +0.1259) | khoang cach TB THEO THUOC +0.1610 (+0.1298 toi +0.1811) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [69, 57, 63, 62, 57, 63, 65, 64, 57, 58]
+  [hat cua S] accessory 4.073 cot, kiem tren moi: bo sot ngau nhien tb 0.1596 (0.1496 toi 0.1772) | khac thoi ky 0.1654 | khoang cach GOP +0.0057 (-0.0118 toi +0.0157) | khoang cach TB THEO THUOC +0.0044 (-0.0099 toi +0.0150) | so hat co khoang cach gop <= 0: 2 | FN ngau nhien tung hat [90, 79, 78, 80, 86, 83, 80, 83, 76, 76]
+  [hat cua S] ho gene 30 cot, kiem tren cu: bo sot ngau nhien tb 0.0809 (0.0799 toi 0.0823) | khac thoi ky 0.0944 | khoang cach GOP +0.0136 (+0.0121 toi +0.0145) | khoang cach TB THEO THUOC +0.0091 (+0.0073 toi +0.0102) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [33, 34, 33, 34, 33, 33, 34, 33, 33, 34]
+  [hat cua S] ho gene 30 cot, kiem tren moi: bo sot ngau nhien tb 0.0392 (0.0354 toi 0.0413) | khac thoi ky 0.0630 | khoang cach GOP +0.0238 (+0.0217 toi +0.0276) | khoang cach TB THEO THUOC +0.0386 (+0.0365 toi +0.0415) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [19, 20, 18, 21, 20, 20, 21, 20, 19, 21]
+  ban goc (part_s_console): accessory cu +0.1150 (+0.0969 toi +0.1259), tb thuoc +0.1610 (+0.1298 toi +0.1811);
+     accessory moi +0.0057 (-0.0118 toi +0.0157); ho gene cu +0.0136 (+0.0121 toi +0.0145); ho gene moi +0.0238 (+0.0217 toi +0.0276)
+   [167 giay]
+============================== C. nhanh ngau nhien, 10 cach chia TU VIET (phan tang theo nhan x thoi ky, hat 7000..7009)
+  [hat tu viet] accessory 4.073 cot, kiem tren cu: bo sot ngau nhien tb 0.1421 (0.1332 toi 0.1598) | khac thoi ky 0.2639 | khoang cach GOP +0.1218 (+0.1041 toi +0.1308) | khoang cach TB THEO THUOC +0.1722 (+0.1340 toi +0.1905) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [65, 56, 66, 55, 55, 55, 58, 57, 61, 59]
+  [hat tu viet] accessory 4.073 cot, kiem tren moi: bo sot ngau nhien tb 0.1598 (0.1457 toi 0.1713) | khac thoi ky 0.1654 | khoang cach GOP +0.0055 (-0.0059 toi +0.0197) | khoang cach TB THEO THUOC +0.0035 (-0.0065 toi +0.0191) | so hat co khoang cach gop <= 0: 2 | FN ngau nhien tung hat [83, 82, 82, 84, 87, 79, 79, 74, 80, 82]
+  [hat tu viet] ho gene 30 cot, kiem tren cu: bo sot ngau nhien tb 0.0806 (0.0775 toi 0.0823) | khac thoi ky 0.0944 | khoang cach GOP +0.0138 (+0.0121 toi +0.0169) | khoang cach TB THEO THUOC +0.0088 (+0.0073 toi +0.0117) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [32, 32, 32, 34, 34, 34, 34, 34, 34, 33]
+  [hat tu viet] ho gene 30 cot, kiem tren moi: bo sot ngau nhien tb 0.0390 (0.0374 toi 0.0394) | khac thoi ky 0.0630 | khoang cach GOP +0.0240 (+0.0236 toi +0.0256) | khoang cach TB THEO THUOC +0.0389 (+0.0387 toi +0.0401) | so hat co khoang cach gop <= 0: 0 | FN ngau nhien tung hat [20, 20, 20, 19, 20, 20, 20, 20, 19, 20]
+   [447 giay]
+============================== D. doi chung cat co, 10 hat (8000..8009), GOP theo o
+   (tap kiem = thoi ky E chia 5 phan; tap huan luyen = mau ngau nhien tu ca hai thoi ky, tru phan dang kiem,
+    cat xuong dung so bo gen cua thoi ky kia: 713 khi kiem tren cu, 454 khi kiem tren moi)
+  accessory 4.073 cot, kiem tren cu: bo sot cat co tb 0.1765 (0.1550 toi 0.1937) | khac thoi ky 0.2639 | khoang cach GOP so voi cat co +0.0874 (+0.0702 toi +0.1090) | phan do co tap huan luyen (cat co tru du co) +0.0276 | FN cat co tung hat [75, 75, 73, 70, 75, 68, 73, 80, 64, 76]
+  accessory 4.073 cot, kiem tren moi: bo sot cat co tb 0.1884 (0.1713 toi 0.2047) | khac thoi ky 0.1654 | khoang cach GOP so voi cat co -0.0230 (-0.0394 toi -0.0059) | phan do co tap huan luyen (cat co tru du co) +0.0287 | FN cat co tung hat [100, 94, 87, 90, 104, 97, 90, 100, 101, 94]
+  ho gene 30 cot, kiem tren cu: bo sot cat co tb 0.0872 (0.0775 toi 0.0944) | khac thoi ky 0.0944 | khoang cach GOP so voi cat co +0.0073 (+0.0000 toi +0.0169) | phan do co tap huan luyen (cat co tru du co) +0.0063 | FN cat co tung hat [36, 32, 38, 36, 34, 37, 39, 35, 37, 36]
+  ho gene 30 cot, kiem tren moi: bo sot cat co tb 0.0837 (0.0768 toi 0.0925) | khac thoi ky 0.0630 | khoang cach GOP so voi cat co -0.0207 (-0.0295 toi -0.0138) | phan do co tap huan luyen (cat co tru du co) +0.0445 | FN cat co tung hat [45, 39, 41, 44, 43, 41, 40, 47, 39, 46]
+   [751 giay]
+============================== E. dung lai MOT lan chia cua part_p (default_rng(20261208), cung trinh tu rut so), accessory
+  kiem tren cu: ngau nhien FN 56 gop 0.1356 tb thuoc 0.1497 | cat co FN 74 gop 0.1792 tb thuoc 0.1814 | khac thoi ky FN 109 gop 0.2639 tb thuoc 0.3229
+     khoang cach so voi ngau nhien: TB THEO THUOC +0.1732 | GOP +0.1283 || so voi cat co: tb theo thuoc +0.1415 | gop +0.0847
+  kiem tren moi: ngau nhien FN 82 gop 0.1614 tb thuoc 0.1593 | cat co FN 102 gop 0.2008 tb thuoc 0.1988 | khac thoi ky FN 84 gop 0.1654 tb thuoc 0.1681
+     khoang cach so voi ngau nhien: TB THEO THUOC +0.0088 | GOP +0.0039 || so voi cat co: tb theo thuoc -0.0307 | gop -0.0354
+  ban goc (part_p_console): cu ngau nhien 56 (0.1356; tb thuoc 0.1497), cat co 74 (0.1792; 0.1814), khac thoi ky 109 (0.2639; 0.3229)
+     P1 +0.1732 va +0.1415 la TRUNG BINH THEO THUOC cua mot lan chia
+   [807 giay]
+============================== F. bootstrap theo bo gen cho khoang cach gop (mo hinh giu nguyen, chi lay mau lai tap kiem)
+  accessory 4.073 cot, kiem tren cu: khoang cach gop +0.1150 | bootstrap 95% theo bo gen [+0.0708; +0.1619] | 120 bo gen co it nhat mot o khang (trung binh 3.44 o khang moi bo gen) | bo gen bi bo sot nhieu hon khi vuot thoi ky 30, it hon 6
+  accessory 4.073 cot, kiem tren moi: khoang cach gop +0.0057 | bootstrap 95% theo bo gen [-0.0229; +0.0342] | 128 bo gen co it nhat mot o khang (trung binh 3.97 o khang moi bo gen) | bo gen bi bo sot nhieu hon khi vuot thoi ky 18, it hon 20
+  ho gene 30 cot, kiem tren cu: khoang cach gop +0.0136 | bootstrap 95% theo bo gen [+0.0044; +0.0254] | 120 bo gen co it nhat mot o khang (trung binh 3.44 o khang moi bo gen) | bo gen bi bo sot nhieu hon khi vuot thoi ky 7, it hon 0
+  ho gene 30 cot, kiem tren moi: khoang cach gop +0.0238 | bootstrap 95% theo bo gen [+0.0077; +0.0434] | 128 bo gen co it nhat mot o khang (trung binh 3.97 o khang moi bo gen) | bo gen bi bo sot nhieu hon khi vuot thoi ky 10, it hon 2
+   [807 giay]
+============================== G. luat tra gene theo thoi ky (C3)
+  luat, danh muc SUA, cu: R 413 FN 29 FP 4 TP 384 | bo sot gop 0.0702 | F1 gop 0.9588 | F1 tb 7 thuoc 0.9692 | FN tung thuoc [11, 2, 0, 2, 6, 0, 8] FP tung thuoc [0, 0, 0, 0, 2, 0, 2]
+  luat, danh muc SUA, moi: R 508 FN 9 FP 7 TP 499 | bo sot gop 0.0177 | F1 gop 0.9842 | F1 tb 7 thuoc 0.9837 | FN tung thuoc [1, 3, 1, 1, 1, 1, 1] FP tung thuoc [2, 0, 0, 0, 3, 0, 2]
+  luat, danh muc GOC, cu: R 413 FN 29 FP 4 TP 384 | bo sot gop 0.0702 | F1 gop 0.9588 | F1 tb 7 thuoc 0.9692 | FN tung thuoc [11, 2, 0, 2, 6, 0, 8] FP tung thuoc [0, 0, 0, 0, 2, 0, 2]
+  luat, danh muc GOC, moi: R 508 FN 9 FP 8 TP 499 | bo sot gop 0.0177 | F1 gop 0.9833 | F1 tb 7 thuoc 0.9821 | FN tung thuoc [1, 3, 1, 1, 1, 1, 1] FP tung thuoc [2, 0, 1, 0, 3, 0, 2]
+  ban goc: luat cu FN 29 FP 4 F1 0.9588 | moi FN 9 FP 7 F1 0.9842
+  so voi tung nhanh hoc (F1 gop; nhanh ngau nhien = trung binh, nho nhat, lon nhat qua 10 hat cua S):
+    accessory 4.073 cot, cu: luat 0.9588 | khac thoi ky 0.8261 | ngau nhien tb 0.8928 (20 cach chia, lon nhat 0.9040) | luat hon ca hai: True
+    accessory 4.073 cot, moi: luat 0.9842 | khac thoi ky 0.8322 | ngau nhien tb 0.8719 (20 cach chia, lon nhat 0.8848) | luat hon ca hai: True
+    ho gene 30 cot, cu: luat 0.9588 | khac thoi ky 0.9433 | ngau nhien tb 0.9505 (20 cach chia, lon nhat 0.9525) | luat hon ca hai: True
+    ho gene 30 cot, moi: luat 0.9842 | khac thoi ky 0.9597 | ngau nhien tb 0.9731 (20 cach chia, lon nhat 0.9751) | luat hon ca hai: True
+  tung thuoc, F1 cua luat so voi nhanh hoc tot nhat (trong: khac thoi ky va trung binh 10 hat ngau nhien, hai khong gian):
+    cu AMP: luat F1 0.9399 (FN 11, FP 0) | nhanh hoc tot nhat 0.9186 (ho gene 30 cot ngau nhien) -> luat hon
+    cu AUG: luat F1 0.9615 (FN 2, FP 0) | nhanh hoc tot nhat 0.9615 (ho gene 30 cot khac thoi ky) -> luat hon
+    cu AXO: luat F1 1.0000 (FN 0, FP 0) | nhanh hoc tot nhat 0.9804 (ho gene 30 cot khac thoi ky) -> luat hon
+    cu CHL: luat F1 0.9792 (FN 2, FP 0) | nhanh hoc tot nhat 0.9640 (ho gene 30 cot ngau nhien) -> luat hon
+    cu FIS: luat F1 0.9592 (FN 6, FP 2) | nhanh hoc tot nhat 0.9586 (ho gene 30 cot ngau nhien) -> luat hon
+    cu FOX: luat F1 1.0000 (FN 0, FP 0) | nhanh hoc tot nhat 1.0000 (ho gene 30 cot khac thoi ky) -> luat hon
+    cu TET: luat F1 0.9444 (FN 8, FP 2) | nhanh hoc tot nhat 0.9444 (ho gene 30 cot khac thoi ky) -> luat hon
+    moi AMP: luat F1 0.9854 (FN 1, FP 2) | nhanh hoc tot nhat 0.9626 (ho gene 30 cot ngau nhien) -> luat hon
+    moi AUG: luat F1 0.9647 (FN 3, FP 0) | nhanh hoc tot nhat 0.9647 (ho gene 30 cot ngau nhien) -> luat hon
+    moi AXO: luat F1 0.9888 (FN 1, FP 0) | nhanh hoc tot nhat 0.9535 (ho gene 30 cot ngau nhien) -> luat hon
+    moi CHL: luat F1 0.9924 (FN 1, FP 0) | nhanh hoc tot nhat 0.9736 (ho gene 30 cot ngau nhien) -> luat hon
+    moi FIS: luat F1 0.9815 (FN 1, FP 3) | nhanh hoc tot nhat 0.9815 (ho gene 30 cot khac thoi ky) -> luat hon
+    moi FOX: luat F1 0.9880 (FN 1, FP 0) | nhanh hoc tot nhat 0.9756 (ho gene 30 cot ngau nhien) -> luat hon
+    moi TET: luat F1 0.9854 (FN 1, FP 2) | nhanh hoc tot nhat 0.9854 (ho gene 30 cot khac thoi ky) -> luat hon
+  so o (thoi ky x thuoc) ma mot nhanh hoc hon luat ve F1: 0 tren 14
+   [807 giay]
+============================== H. 109 o mo hinh accessory danh roi khi doan nguoc ve thoi ky cu, luat bat duoc bao nhieu (C4)
+  AMP: R 97 | mo hinh bo sot 27 | trong do luat bat duoc 16 | luat bo sot 11 | o bo sot co diem tu 0,4 toi 0,5: 3
+  AUG: R 27 | mo hinh bo sot 13 | trong do luat bat duoc 11 | luat bo sot 2 | o bo sot co diem tu 0,4 toi 0,5: 3
+  AXO: R 26 | mo hinh bo sot 12 | trong do luat bat duoc 12 | luat bo sot 0 | o bo sot co diem tu 0,4 toi 0,5: 1
+  CHL: R 49 | mo hinh bo sot 11 | trong do luat bat duoc 9 | luat bo sot 2 | o bo sot co diem tu 0,4 toi 0,5: 1
+  FIS: R 100 | mo hinh bo sot 16 | trong do luat bat duoc 10 | luat bo sot 6 | o bo sot co diem tu 0,4 toi 0,5: 0
+  FOX: R 21 | mo hinh bo sot 9 | trong do luat bat duoc 9 | luat bo sot 0 | o bo sot co diem tu 0,4 toi 0,5: 0
+  TET: R 93 | mo hinh bo sot 21 | trong do luat bat duoc 13 | luat bo sot 8 | o bo sot co diem tu 0,4 toi 0,5: 1
+  gop: R 413 | mo hinh bo sot 109 | luat bat duoc 80 (73.4%) | luat bo sot 29 | o bo sot ma bo gen khong mang ho gene nao 26 | o bo sot co diem trong [0,4; 0,5): 9
+  ban goc (part_p6_console): 109 o bo sot, luat goi dung khang o 80, tuc 73.4%; luat bo sot 29; 26 o trong ho gene
+  nguong 0.3: mo hinh bo sot 89 | luat bat duoc 60 (67.4%)
+  nguong 0.4: mo hinh bo sot 100 | luat bat duoc 71 (71.0%)
+  nguong 0.5: mo hinh bo sot 109 | luat bat duoc 80 (73.4%)
+  nguong 0.6: mo hinh bo sot 113 | luat bat duoc 84 (74.3%)
+   [807 giay]

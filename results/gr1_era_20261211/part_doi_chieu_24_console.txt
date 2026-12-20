@@ -1,0 +1,27 @@
+doi chieu dem truoc:
+  dot AZ (dem thu tam): san lech nhan tu 131 cap BioSample = 0.0033
+  dot DM (dem thu hai muoi ba), muc 30 ho gene, nhom luat am:
+   thuoc  R_ngoai  auc_ngoai  bat_duoc
+     AMP       11      0.440       0.0
+     FIS       11      0.614       0.0
+     TET       19      0.428       0.0
+    gop: dien tich ROC 0.4811, bat duoc 0 tren 41
+  dot CX (dem thu hai muoi hai), GCN nut ho gene, trung binh nam thuoc theo hat:
+    {'CX hat 2026': 0.9614, 'CX hat 42': 0.9609, 'CX hat 7': 0.9611} | bien do 0.0005
+  dot DB (dem thu hai muoi hai): blaCARB co o 46 bo gen cohort ngoai, khong bo nao duoc do AUG
+    nhom co nhan AUG: {'a mang blaCARB': 0, 'b beta lactamase khac': 89, 'c khong co ho nao': 339}
+
+dem 24: 24 du doan, 24 phep thu that, 8 truot
+do tin trung binh 65.8 phan tram, ti le dat 0.6667, truot ky vong 8.2, Brier 0.2056
+
+theo dot:
+       du_doan  dat
+round              
+DO           4    2
+DP           4    4
+DQ           4    2
+DR           4    1
+DS           4    3
+DT           4    4
+
+dem 2 toi 24: 397 phep thu that, 128 truot, do tin trung binh 61.5, ti le dat 0.6776

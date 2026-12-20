@@ -1,0 +1,14 @@
+ban ghi: 349 | quet duoc gene: 349 | trai serovar: 21
+
+GR1: trai co o sai 9/21 (0.429) | khop 53/328 (0.162)
+     ti so ti le 2.65 | ti so chenh 3.89 | p mot phia 5.052e-03
+
+GR2: bo gen trai quet duoc 21 | hop mot ban ghi trong muoi vi tri o moi o phan biet: 2 (0.095)
+     590.13919 | hang xom 590.13912 (lech -1) | o phan biet 3
+     590.14660 | hang xom 590.14710 (lech +9) | o phan biet 4
+
+GR3: doi chung 100 ban ghi khop: 0 ban hop mot ban ghi gan do
+
+GR4: khong du ca hop (2)
+
+TONG KET: {'GR1': 'DAT', 'GR2': 'TRUOT', 'GR3': 'DAT', 'GR4': 'KHONG PHAI PHEP THU'}

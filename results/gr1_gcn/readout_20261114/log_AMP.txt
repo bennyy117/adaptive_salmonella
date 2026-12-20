@@ -1,0 +1,95 @@
+/Users/nloan/Downloads/salmonella/code/gr1_readout/readout_model.py:103: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+M1_norm_AMP 1 train 0.54941 val bce 0.65218 val F1@.5 0.0 best 1 9s
+M1_norm_AMP 20 train 0.23823 val bce 0.231 val F1@.5 0.8205 best 18 163s
+M1_norm_AMP 40 train 0.22424 val bce 0.20671 val F1@.5 0.75 best 37 337s
+M1_norm_AMP 60 train 0.2092 val bce 0.29442 val F1@.5 0.8293 best 45 501s
+M1_norm_AMP 80 train 0.20959 val bce 0.14041 val F1@.5 0.8947 best 80 657s
+M1_norm_AMP 100 train 0.19599 val bce 0.29148 val F1@.5 0.9231 best 96 814s
+M1_norm_AMP 120 train 0.19141 val bce 0.18769 val F1@.5 0.9231 best 115 1009s
+M1_norm_AMP 140 train 0.17975 val bce 0.29995 val F1@.5 0.8182 best 115 1201s
+M1_norm_AMP 160 train 0.17976 val bce 0.35494 val F1@.5 0.7347 best 115 1373s
+M1_norm_AMP 180 train 0.17071 val bce 0.23715 val F1@.5 0.8333 best 115 1547s
+M1_norm_AMP 200 train 0.17886 val bce 0.27465 val F1@.5 0.8372 best 115 1723s
+DONE M1_norm_AMP {"val_bce": 0.13110841364942044, "val_f1": 0.9230769230769231, "val_ap": 0.9142520456770058}
+M3_weighted_AMP 1 train 0.54737 val bce 0.63149 val F1@.5 0.0 best 1 10s
+M3_weighted_AMP 20 train 0.19487 val bce 0.18716 val F1@.5 0.8947 best 11 205s
+M3_weighted_AMP 40 train 0.17467 val bce 0.29851 val F1@.5 0.6667 best 11 393s
+M3_weighted_AMP 60 train 0.15496 val bce 0.2361 val F1@.5 0.8108 best 11 586s
+M3_weighted_AMP 80 train 0.13278 val bce 0.34556 val F1@.5 0.6222 best 11 788s
+M3_weighted_AMP 100 train 0.12898 val bce 0.87218 val F1@.5 0.4138 best 11 983s
+M3_weighted_AMP 120 train 0.1022 val bce 0.24514 val F1@.5 0.8 best 11 1150s
+M3_weighted_AMP 140 train 0.09665 val bce 0.42049 val F1@.5 0.6667 best 11 1336s
+M3_weighted_AMP 160 train 0.09518 val bce 0.29671 val F1@.5 0.8 best 11 1489s
+M3_weighted_AMP 180 train 0.10134 val bce 1.66528 val F1@.5 0.4 best 11 1645s
+M3_weighted_AMP 200 train 0.08532 val bce 0.27438 val F1@.5 0.7429 best 11 1801s
+DONE M3_weighted_AMP {"val_bce": 0.15121742777335337, "val_f1": 0.8333333333333334, "val_ap": 0.9122200892350325}
+M2_moments_AMP 1 train 0.55422 val bce 0.6343 val F1@.5 0.0 best 1 10s
+M2_moments_AMP 20 train 0.21302 val bce 0.20985 val F1@.5 0.8718 best 14 174s
+M2_moments_AMP 40 train 0.20058 val bce 0.15911 val F1@.5 0.8947 best 33 332s
+M2_moments_AMP 60 train 0.17374 val bce 0.39725 val F1@.5 0.6667 best 33 496s
+M2_moments_AMP 80 train 0.16187 val bce 0.43852 val F1@.5 0.3846 best 33 652s
+M2_moments_AMP 100 train 0.16283 val bce 0.49645 val F1@.5 0.4776 best 33 805s
+M2_moments_AMP 120 train 0.13498 val bce 0.18609 val F1@.5 0.8333 best 33 957s
+M2_moments_AMP 140 train 0.12681 val bce 1.56417 val F1@.5 0.3478 best 33 1114s
+M2_moments_AMP 160 train 0.11188 val bce 0.31935 val F1@.5 0.7111 best 33 1280s
+M2_moments_AMP 180 train 0.11738 val bce 0.33393 val F1@.5 0.6923 best 33 1447s
+M2_moments_AMP 200 train 0.10673 val bce 0.63171 val F1@.5 0.4615 best 33 1617s
+DONE M2_moments_AMP {"val_bce": 0.15139357809327605, "val_f1": 0.8947368421052632, "val_ap": 0.8775258552008152}
+A2_M3_noedge_AMP 1 train 0.51308 val bce 0.60699 val F1@.5 0.0 best 1 4s
+A2_M3_noedge_AMP 20 train 0.18428 val bce 0.42149 val F1@.5 0.0952 best 14 79s
+A2_M3_noedge_AMP 40 train 0.15216 val bce 0.21916 val F1@.5 0.6452 best 22 147s
+A2_M3_noedge_AMP 60 train 0.13107 val bce 0.22084 val F1@.5 0.8182 best 22 213s
+A2_M3_noedge_AMP 80 train 0.13285 val bce 0.52229 val F1@.5 0.3333 best 22 294s
+A2_M3_noedge_AMP 100 train 0.11171 val bce 0.95083 val F1@.5 0.481 best 22 394s
+A2_M3_noedge_AMP 120 train 0.08036 val bce 2.51653 val F1@.5 0.396 best 22 489s
+A2_M3_noedge_AMP 140 train 0.07924 val bce 0.30991 val F1@.5 0.8421 best 22 571s
+A2_M3_noedge_AMP 160 train 0.07221 val bce 0.32339 val F1@.5 0.8421 best 22 651s
+A2_M3_noedge_AMP 180 train 0.06156 val bce 0.82283 val F1@.5 0.5152 best 22 731s
+A2_M3_noedge_AMP 200 train 0.0638 val bce 0.39724 val F1@.5 0.7727 best 22 815s
+DONE A2_M3_noedge_AMP {"val_bce": 0.15885307926398057, "val_f1": 0.8717948717948718, "val_ap": 0.8748885849622002}
+A1_M2_noedge_AMP 1 train 0.53982 val bce 0.57745 val F1@.5 0.0 best 1 4s
+A1_M2_noedge_AMP 20 train 0.19409 val bce 0.16639 val F1@.5 0.8333 best 20 77s
+A1_M2_noedge_AMP 40 train 0.17118 val bce 1.48092 val F1@.5 0.3101 best 33 160s
+A1_M2_noedge_AMP 60 train 0.1477 val bce 1.41649 val F1@.5 0.3175 best 33 241s
+A1_M2_noedge_AMP 80 train 0.13077 val bce 0.21931 val F1@.5 0.7647 best 33 323s
+A1_M2_noedge_AMP 100 train 0.11776 val bce 2.91595 val F1@.5 0.0 best 33 408s
+A1_M2_noedge_AMP 120 train 0.08688 val bce 0.39238 val F1@.5 0.6207 best 33 491s
+A1_M2_noedge_AMP 140 train 0.0827 val bce 0.28261 val F1@.5 0.7059 best 33 572s
+A1_M2_noedge_AMP 160 train 0.08053 val bce 1.71935 val F1@.5 0.0 best 33 654s
+/Users/nloan/Downloads/salmonella/code/gr1_readout/run_ladder.py:56: RuntimeWarning: overflow encountered in exp
+  prob = 1 / (1 + np.exp(-logits))
+A1_M2_noedge_AMP 180 train 0.07953 val bce 0.6318 val F1@.5 0.5714 best 33 737s
+A1_M2_noedge_AMP 200 train 0.07506 val bce 0.55361 val F1@.5 0.3333 best 33 815s
+DONE A1_M2_noedge_AMP {"val_bce": 0.13249467147721183, "val_f1": 0.8947368421052632, "val_ap": 0.9289130351390582}
+M0_native_AMP 1 train 0.63064 val bce 0.50181 val F1@.5 0.0 best 1 9s
+M0_native_AMP 20 train 0.45838 val bce 0.45432 val F1@.5 0.0 best 20 158s
+M0_native_AMP 40 train 0.46167 val bce 0.45155 val F1@.5 0.0 best 36 318s
+M0_native_AMP 60 train 0.44829 val bce 0.44507 val F1@.5 0.0 best 59 471s
+M0_native_AMP 80 train 0.44882 val bce 0.44148 val F1@.5 0.0 best 75 647s
+M0_native_AMP 100 train 0.43626 val bce 0.42267 val F1@.5 0.0 best 100 806s
+M0_native_AMP 120 train 0.41579 val bce 0.39503 val F1@.5 0.0 best 120 967s
+M0_native_AMP 140 train 0.38157 val bce 0.35135 val F1@.5 0.0 best 140 1124s
+M0_native_AMP 160 train 0.39808 val bce 0.31554 val F1@.5 0.0 best 159 1284s
+M0_native_AMP 180 train 0.34806 val bce 0.33675 val F1@.5 0.6471 best 178 1437s
+M0_native_AMP 200 train 0.35358 val bce 0.2845 val F1@.5 0.5517 best 194 1595s
+DONE M0_native_AMP {"val_bce": 0.2834038838871524, "val_f1": 0.5517241379310345, "val_ap": 0.7391762814498882}
+      config drug  best_epoch  val_bce  val_auroc   val_ap  val_f1_050  val_recall_050  val_precision_050  val_f1_prior  val_recall_prior  val_vme_050  val_me_050  train_f1_050  dead_head_units  max_prob_cohort
+A1_M2_noedge  AUG           5 0.150293   0.946602 0.756284    0.800000        0.714286           0.909091      0.727273          0.857143     0.285714    0.009709      0.697674                0         0.946662
+A2_M3_noedge  AUG          17 0.169350   0.920943 0.755788    0.814815        0.785714           0.846154      0.774194          0.857143     0.214286    0.019417      0.851485                0         0.992049
+   M0_native  AUG         199 0.231362   0.911234 0.767890    0.133333        0.071429           1.000000      0.553191          0.928571     0.928571    0.000000      0.176991               36         0.501045
+     M1_norm  AUG          37 0.152709   0.970874 0.802368    0.720000        0.642857           0.818182      0.685714          0.857143     0.357143    0.019417      0.732558                0         0.978445
+  M2_moments  AUG           5 0.142650   0.973648 0.801567    0.814815        0.785714           0.846154      0.650000          0.928571     0.214286    0.019417      0.757009                0         0.978654
+ M3_weighted  AUG           8 0.166148   0.950069 0.737221    0.636364        0.500000           0.875000      0.727273          0.857143     0.500000    0.009709      0.705202                0         0.943561
+A1_M2_noedge  CHL          20 0.228708   0.904586 0.585854    0.545455        0.461538           0.666667      0.625000          0.769231     0.538462    0.028846      0.670886                1         0.985993
+A2_M3_noedge  CHL          78 0.230417   0.875740 0.650114    0.444444        0.307692           0.800000      0.473684          0.692308     0.692308    0.009615      0.794702                0         1.000000
+   M0_native  CHL         193 0.292256   0.832840 0.450409    0.000000        0.000000           0.000000      0.512821          0.769231     1.000000    0.000000      0.000000               38         0.434351
+     M1_norm  CHL         140 0.190407   0.911243 0.717817    0.720000        0.692308           0.750000      0.555556          0.769231     0.307692    0.028846      0.662791                0         0.999784
+  M2_moments  CHL          43 0.207169   0.880178 0.726192    0.636364        0.538462           0.777778      0.540541          0.769231     0.461538    0.019231      0.625850                0         0.955648
+ M3_weighted  CHL          45 0.207263   0.920858 0.637738    0.615385        0.615385           0.615385      0.555556          0.769231     0.384615    0.048077      0.770053                0         0.999883
+     M1_norm  AMP         115 0.131108   0.948454 0.914252    0.923077        0.900000           0.947368      0.900000          0.900000     0.100000    0.010309      0.798535                0         0.999062
+ M3_weighted  AMP          11 0.151217   0.947938 0.912220    0.833333        0.750000           0.937500      0.837209          0.900000     0.250000    0.010309      0.813953                0         0.989397
+  M2_moments  AMP          33 0.151394   0.945876 0.877526    0.894737        0.850000           0.944444      0.900000          0.900000     0.150000    0.010309      0.810409                0         0.990427
+A2_M3_noedge  AMP          22 0.158853   0.946392 0.874889    0.871795        0.850000           0.894737      0.857143          0.900000     0.150000    0.020619      0.850746                0         0.999878
+A1_M2_noedge  AMP          33 0.132495   0.968557 0.928913    0.894737        0.850000           0.944444      0.863636          0.950000     0.150000    0.010309      0.802768                0         0.999630
+   M0_native  AMP         194 0.283404   0.906186 0.739176    0.551724        0.400000           0.888889      0.765957          0.900000     0.600000    0.010309      0.406091               41         0.523420

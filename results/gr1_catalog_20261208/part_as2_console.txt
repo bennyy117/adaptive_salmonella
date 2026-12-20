@@ -1,0 +1,40 @@
+bang nhan 2675 khoa | cap khoa dung nhau khi doc thanh so thuc: 13 cap (26 khoa), bo
+co du bon vi tri QRDR: ghep cu 2264 | ghep sua 2292
+
+tap cham chinh, ghep sua: 1514 bo gen (ghep cu 1.518) | trong cohort 1478 | bi rot 36
+============================== bang 1, n_qd so voi lop MIC CIP, ghep sua
+lop_MIC     S   I  R
+n_qd                
+0        1495   3  0
+1           1  14  1
+--- trong cohort
+lop_MIC     S   I  R
+n_qd                
+0        1459   3  0
+1           1  14  1
+--- bi rot
+lop_MIC   S  I  R
+n_qd             
+0        36  0  0
+
+AS1, ghep sua: trung lop MIC 0.9967 (1509 tren 1514) -> dat
+AS2, ghep sua: do nhay 0.8333 (15/18), do dac hieu 0.9993 (1495/1496) -> TRUOT
+AS3, ghep sua: 0 tren 1 bo gen khang co n_qd tu 2 -> TRUOT
+AS4, ghep sua: 1 tren 16 bo gen mot yeu to la khang -> dat
+AS5, ghep sua: 8 tren 9 bo gen mot dot bien la khong nhay -> dat
+AS6, ghep sua: NAL mot dot bien 9/9 = 1.0000; chi PMQR 2/7 = 0.2857 -> dat
+
+============================== nhom khang theo chu (khong co lop MIC), ghep sua
+87 bo gen | co du bon vi tri: 0 | vi tri co gia tri: {'gyrA_83': 76, 'gyrA_87': 0, 'parC_80': 76, 'parC_84': 6}
+gyrA_83  gyrA_87  parC_80  parC_84
+F        -        I        -          70
+-        -        -        -          10
+Y        -        S        E           5
+F        -        -        -           1
+-        -        S        E           1
+
+============================== cac bo gen lech o tap cham chinh, ghep sua
+  khong nhay ma n_qd bang 0: ['28901.8326', '28901.8380', '590.14817']
+  nhay ma n_qd bang 1: ['28901.8249']
+  n_qd bang 1 ma khang: ['590.17045']
+  n_qd tu 2: []

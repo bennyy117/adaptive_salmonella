@@ -1,0 +1,337 @@
+thuoc,cham,alpha,nhanh,n_te,n_R,kha_thi,lam,n_goi,n_bo_sot
+amoxicillin/clavulanic acid,Anatum,0.05,P,172,5,True,0.663060608142657,162.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.05,WL,172,5,True,0.7769285734858664,161.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.05,WLP,172,5,True,0.7769285734858664,161.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.1,P,172,5,True,0.6516385190016742,162.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.1,WL,172,5,True,0.663060608142657,162.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.1,WLP,172,5,True,0.663060608142657,162.0,0.0
+amoxicillin/clavulanic acid,Anatum,0.1,KN,172,5,True,,161.0,0.0
+amoxicillin/clavulanic acid,Enteritidis,0.05,P,245,4,True,0.7918276276977867,235.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,0.05,WL,245,4,True,0.9200821890890525,228.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,0.05,WLP,245,4,True,0.9200821890890525,228.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,0.1,P,245,4,True,0.2384992313579212,243.0,3.0
+amoxicillin/clavulanic acid,Enteritidis,0.1,WL,245,4,True,0.7918276276977867,235.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,0.1,WLP,245,4,True,0.7918276276977867,235.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,0.1,KN,245,4,True,,228.0,1.0
+amoxicillin/clavulanic acid,Heidelberg,0.05,P,338,38,True,0.7066473409952491,287.0,2.0
+amoxicillin/clavulanic acid,Heidelberg,0.05,WL,338,38,True,0.8636025332622264,243.0,1.0
+amoxicillin/clavulanic acid,Heidelberg,0.05,WLP,338,38,True,0.8636025332622264,243.0,1.0
+amoxicillin/clavulanic acid,Heidelberg,0.1,P,338,38,True,0.6770639105859475,296.0,2.0
+amoxicillin/clavulanic acid,Heidelberg,0.1,WL,338,38,True,0.6770639105859475,296.0,2.0
+amoxicillin/clavulanic acid,Heidelberg,0.1,WLP,338,38,True,0.6770639105859475,296.0,2.0
+amoxicillin/clavulanic acid,Heidelberg,0.1,KN,338,38,True,,60.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.05,P,98,11,True,0.6708265469758274,87.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.05,WL,98,11,True,0.7775233512028171,83.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.05,WLP,98,11,True,0.7775233512028171,83.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.1,P,98,11,True,0.6190889040577885,87.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.1,WL,98,11,True,0.6190889040577885,87.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.1,WLP,98,11,True,0.6190889040577885,87.0,0.0
+amoxicillin/clavulanic acid,Infantis,0.1,KN,98,11,True,,79.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.05,P,245,40,True,0.7612063341004811,203.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.05,WL,245,40,True,0.7733109949212458,203.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.05,WLP,245,40,True,0.7733109949212458,203.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.1,P,245,40,True,0.5725089271217965,205.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.1,WL,245,40,True,0.5725089271217965,205.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.1,WLP,245,40,True,0.5725089271217965,205.0,0.0
+amoxicillin/clavulanic acid,Kentucky,0.1,KN,245,40,True,,161.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.05,P,110,4,True,0.7162181618526037,104.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.05,WL,110,4,True,0.8252437827986994,102.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.05,WLP,110,4,True,0.8252437827986994,102.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.1,P,110,4,True,0.5322700286123099,104.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.1,WL,110,4,True,0.7162181618526037,104.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.1,WLP,110,4,True,0.7162181618526037,104.0,0.0
+amoxicillin/clavulanic acid,Montevideo,0.1,KN,110,4,True,,102.0,0.0
+amoxicillin/clavulanic acid,Newport,0.05,P,69,33,True,0.7115956207961716,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.05,WL,69,33,True,0.8330362260492914,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.05,WLP,69,33,True,0.8330362260492914,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.1,P,69,33,True,0.6976946587173622,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.1,WL,69,33,True,0.6976946587173622,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.1,WLP,69,33,True,0.6976946587173622,37.0,1.0
+amoxicillin/clavulanic acid,Newport,0.1,KN,69,33,True,,36.0,1.0
+amoxicillin/clavulanic acid,Saintpaul,0.05,P,338,17,True,0.7442230136225758,168.0,1.0
+amoxicillin/clavulanic acid,Saintpaul,0.05,WL,338,17,True,0.7442230136225758,168.0,1.0
+amoxicillin/clavulanic acid,Saintpaul,0.05,WLP,338,17,True,0.7442230136225758,168.0,1.0
+amoxicillin/clavulanic acid,Saintpaul,0.1,P,338,17,True,0.12248602625164608,330.0,10.0
+amoxicillin/clavulanic acid,Saintpaul,0.1,WL,338,17,True,0.12248602625164608,330.0,10.0
+amoxicillin/clavulanic acid,Saintpaul,0.1,WLP,338,17,True,0.12248602625164608,330.0,10.0
+amoxicillin/clavulanic acid,Saintpaul,0.1,KN,338,17,True,,140.0,0.0
+chloramphenicol,Anatum,0.05,P,178,0,True,0.8341805092372432,177.0,0.0
+chloramphenicol,Anatum,0.05,WL,178,0,True,0.8341805092372432,177.0,0.0
+chloramphenicol,Anatum,0.05,WLP,178,0,True,0.8341805092372432,177.0,0.0
+chloramphenicol,Anatum,0.1,P,178,0,True,0.012067257440306327,178.0,0.0
+chloramphenicol,Anatum,0.1,WL,178,0,True,0.8341805092372432,177.0,0.0
+chloramphenicol,Anatum,0.1,WLP,178,0,True,0.8341805092372432,177.0,0.0
+chloramphenicol,Anatum,0.1,KN,178,0,True,,178.0,0.0
+chloramphenicol,Enteritidis,0.05,P,245,0,True,0.8755807244582974,243.0,0.0
+chloramphenicol,Enteritidis,0.05,WL,245,0,True,0.8755807244582974,243.0,0.0
+chloramphenicol,Enteritidis,0.05,WLP,245,0,True,0.8755807244582974,243.0,0.0
+chloramphenicol,Enteritidis,0.1,P,245,0,True,0.01267910878521674,244.0,0.0
+chloramphenicol,Enteritidis,0.1,WL,245,0,True,0.8755807244582974,243.0,0.0
+chloramphenicol,Enteritidis,0.1,WLP,245,0,True,0.8755807244582974,243.0,0.0
+chloramphenicol,Enteritidis,0.1,KN,245,0,True,,244.0,0.0
+chloramphenicol,Heidelberg,0.05,P,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.05,WL,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.05,WLP,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.1,P,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.1,WL,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.1,WLP,342,7,True,0.03978246070112683,338.0,3.0
+chloramphenicol,Heidelberg,0.1,KN,342,7,True,,300.0,0.0
+chloramphenicol,Infantis,0.05,P,128,22,True,0.8638500486172865,104.0,0.0
+chloramphenicol,Infantis,0.05,WL,128,22,True,0.8638500486172865,104.0,0.0
+chloramphenicol,Infantis,0.05,WLP,128,22,True,0.8638500486172865,104.0,0.0
+chloramphenicol,Infantis,0.1,P,128,22,True,0.017603919491815504,107.0,1.0
+chloramphenicol,Infantis,0.1,WL,128,22,True,0.8638500486172865,104.0,0.0
+chloramphenicol,Infantis,0.1,WLP,128,22,True,0.8638500486172865,104.0,0.0
+chloramphenicol,Infantis,0.1,KN,128,22,True,,106.0,0.0
+chloramphenicol,Kentucky,0.05,P,245,0,True,0.3991983612587408,245.0,0.0
+chloramphenicol,Kentucky,0.05,WL,245,0,True,0.3991983612587408,245.0,0.0
+chloramphenicol,Kentucky,0.05,WLP,245,0,True,0.3991983612587408,245.0,0.0
+chloramphenicol,Kentucky,0.1,P,245,0,True,0.01984261941646898,245.0,0.0
+chloramphenicol,Kentucky,0.1,WL,245,0,True,0.3991983612587408,245.0,0.0
+chloramphenicol,Kentucky,0.1,WLP,245,0,True,0.3991983612587408,245.0,0.0
+chloramphenicol,Kentucky,0.1,KN,245,0,True,,223.0,0.0
+chloramphenicol,Montevideo,0.05,P,121,2,True,0.9071224537336355,115.0,0.0
+chloramphenicol,Montevideo,0.05,WL,121,2,True,0.9071224537336355,115.0,0.0
+chloramphenicol,Montevideo,0.05,WLP,121,2,True,0.9071224537336355,115.0,0.0
+chloramphenicol,Montevideo,0.1,P,121,2,True,0.014867604798755917,119.0,0.0
+chloramphenicol,Montevideo,0.1,WL,121,2,True,0.9071224537336355,115.0,0.0
+chloramphenicol,Montevideo,0.1,WLP,121,2,True,0.9071224537336355,115.0,0.0
+chloramphenicol,Montevideo,0.1,KN,121,2,True,,118.0,0.0
+chloramphenicol,Newport,0.05,P,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.05,WL,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.05,WLP,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.1,P,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.1,WL,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.1,WLP,80,35,True,0.801541646868255,45.0,0.0
+chloramphenicol,Newport,0.1,KN,80,35,True,,45.0,0.0
+chloramphenicol,Saintpaul,0.05,P,338,0,True,0.7839678235786814,335.0,0.0
+chloramphenicol,Saintpaul,0.05,WL,338,0,True,0.7839678235786814,335.0,0.0
+chloramphenicol,Saintpaul,0.05,WLP,338,0,True,0.7839678235786814,335.0,0.0
+chloramphenicol,Saintpaul,0.1,P,338,0,True,0.014375298357293538,338.0,0.0
+chloramphenicol,Saintpaul,0.1,WL,338,0,True,0.7839678235786814,335.0,0.0
+chloramphenicol,Saintpaul,0.1,WLP,338,0,True,0.7839678235786814,335.0,0.0
+chloramphenicol,Saintpaul,0.1,KN,338,0,True,,330.0,0.0
+gentamicin,Anatum,0.05,P,178,7,True,0.3105786886306634,171.0,0.0
+gentamicin,Anatum,0.05,WL,178,7,True,0.9741667816981305,165.0,0.0
+gentamicin,Anatum,0.05,WLP,178,7,True,0.9741667816981305,165.0,0.0
+gentamicin,Anatum,0.1,P,178,7,True,0.17352109805714883,171.0,0.0
+gentamicin,Anatum,0.1,WL,178,7,True,0.4345155913125675,171.0,0.0
+gentamicin,Anatum,0.1,WLP,178,7,True,0.4345155913125675,171.0,0.0
+gentamicin,Anatum,0.1,KN,178,7,True,,170.0,0.0
+gentamicin,Enteritidis,0.05,P,245,1,True,0.3172063780058539,243.0,1.0
+gentamicin,Enteritidis,0.05,WL,245,1,True,0.9754038048814496,226.0,1.0
+gentamicin,Enteritidis,0.05,WLP,245,1,True,0.9754038048814496,226.0,1.0
+gentamicin,Enteritidis,0.1,P,245,1,True,0.14827542093666626,243.0,1.0
+gentamicin,Enteritidis,0.1,WL,245,1,True,0.4266689364550541,243.0,1.0
+gentamicin,Enteritidis,0.1,WLP,245,1,True,0.4266689364550541,243.0,1.0
+gentamicin,Enteritidis,0.1,KN,245,1,True,,243.0,1.0
+gentamicin,Heidelberg,0.05,P,342,123,True,0.7733266661191521,181.0,1.0
+gentamicin,Heidelberg,0.05,WL,342,123,True,0.9733072015864369,4.0,1.0
+gentamicin,Heidelberg,0.05,WLP,342,123,True,0.9733072015864369,4.0,1.0
+gentamicin,Heidelberg,0.1,P,342,123,True,0.12495682405854125,216.0,5.0
+gentamicin,Heidelberg,0.1,WL,342,123,True,0.7733266661191521,181.0,1.0
+gentamicin,Heidelberg,0.1,WLP,342,123,True,0.7733266661191521,181.0,1.0
+gentamicin,Heidelberg,0.1,KN,342,123,True,,142.0,1.0
+gentamicin,Infantis,0.05,P,128,20,True,0.3425289763900634,102.0,4.0
+gentamicin,Infantis,0.05,WL,128,20,True,0.9733943861216661,90.0,0.0
+gentamicin,Infantis,0.05,WLP,128,20,True,0.9733943861216661,90.0,0.0
+gentamicin,Infantis,0.1,P,128,20,True,0.3425289763900634,102.0,4.0
+gentamicin,Infantis,0.1,WL,128,20,True,0.3425289763900634,102.0,4.0
+gentamicin,Infantis,0.1,WLP,128,20,True,0.3425289763900634,102.0,4.0
+gentamicin,Infantis,0.1,KN,128,20,True,,97.0,0.0
+gentamicin,Kentucky,0.05,P,245,9,True,0.3623070948451971,236.0,0.0
+gentamicin,Kentucky,0.05,WL,245,9,True,0.9742269515023069,196.0,0.0
+gentamicin,Kentucky,0.05,WLP,245,9,True,0.9742269515023069,196.0,0.0
+gentamicin,Kentucky,0.1,P,245,9,True,0.22880878854566714,236.0,0.0
+gentamicin,Kentucky,0.1,WL,245,9,True,0.40227790113420436,236.0,0.0
+gentamicin,Kentucky,0.1,WLP,245,9,True,0.40227790113420436,236.0,0.0
+gentamicin,Kentucky,0.1,KN,245,9,True,,217.0,0.0
+gentamicin,Montevideo,0.05,P,121,13,True,0.3513005668378114,92.0,1.0
+gentamicin,Montevideo,0.05,WL,121,13,True,0.4068890678377763,92.0,1.0
+gentamicin,Montevideo,0.05,WLP,121,13,True,0.4068890678377763,92.0,1.0
+gentamicin,Montevideo,0.1,P,121,13,True,0.16769695198609724,92.0,1.0
+gentamicin,Montevideo,0.1,WL,121,13,True,0.3513005668378114,92.0,1.0
+gentamicin,Montevideo,0.1,WLP,121,13,True,0.3513005668378114,92.0,1.0
+gentamicin,Montevideo,0.1,KN,121,13,True,,92.0,1.0
+gentamicin,Newport,0.05,P,80,5,True,0.29945690831098754,75.0,0.0
+gentamicin,Newport,0.05,WL,80,5,True,0.9761862882511114,36.0,0.0
+gentamicin,Newport,0.05,WLP,80,5,True,0.9761862882511114,36.0,0.0
+gentamicin,Newport,0.1,P,80,5,True,0.24651789036705718,75.0,0.0
+gentamicin,Newport,0.1,WL,80,5,True,0.29945690831098754,75.0,0.0
+gentamicin,Newport,0.1,WLP,80,5,True,0.29945690831098754,75.0,0.0
+gentamicin,Newport,0.1,KN,80,5,True,,41.0,0.0
+gentamicin,Saintpaul,0.05,P,338,78,True,0.21037276686476078,280.0,25.0
+gentamicin,Saintpaul,0.05,WL,338,78,True,0.9783929385054388,125.0,1.0
+gentamicin,Saintpaul,0.05,WLP,338,78,True,0.9783929385054388,125.0,1.0
+gentamicin,Saintpaul,0.1,P,338,78,True,0.08284683454288164,294.0,34.0
+gentamicin,Saintpaul,0.1,WL,338,78,True,0.5237585769935731,246.0,3.0
+gentamicin,Saintpaul,0.1,WLP,338,78,True,0.5237585769935731,246.0,3.0
+gentamicin,Saintpaul,0.1,KN,338,78,True,,244.0,2.0
+nalidixic acid,Anatum,0.05,P,178,3,True,0.9681854388097538,5.0,0.0
+nalidixic acid,Anatum,0.05,WL,178,3,True,0.9356230080430394,129.0,0.0
+nalidixic acid,Anatum,0.05,WLP,178,3,True,0.9681854388097538,5.0,0.0
+nalidixic acid,Anatum,0.1,P,178,3,True,0.9588553103721866,123.0,0.0
+nalidixic acid,Anatum,0.1,WL,178,3,True,0.9356230080430394,129.0,0.0
+nalidixic acid,Anatum,0.1,WLP,178,3,True,0.9588553103721866,123.0,0.0
+nalidixic acid,Anatum,0.1,KN,178,3,True,,177.0,2.0
+nalidixic acid,Enteritidis,0.05,P,245,0,True,0.9463690964827834,2.0,0.0
+nalidixic acid,Enteritidis,0.05,WL,245,0,True,0.9399661784786938,3.0,0.0
+nalidixic acid,Enteritidis,0.05,WLP,245,0,True,0.9463690964827834,2.0,0.0
+nalidixic acid,Enteritidis,0.1,P,245,0,True,0.9399661784786938,3.0,0.0
+nalidixic acid,Enteritidis,0.1,WL,245,0,True,0.9399661784786938,3.0,0.0
+nalidixic acid,Enteritidis,0.1,WLP,245,0,True,0.9399661784786938,3.0,0.0
+nalidixic acid,Enteritidis,0.1,KN,245,0,True,,245.0,0.0
+nalidixic acid,Heidelberg,0.05,P,342,0,True,0.9725455003455118,126.0,0.0
+nalidixic acid,Heidelberg,0.05,WL,342,0,True,0.9725455003455118,126.0,0.0
+nalidixic acid,Heidelberg,0.05,WLP,342,0,True,0.9725455003455118,126.0,0.0
+nalidixic acid,Heidelberg,0.1,P,342,0,True,0.9269809289572577,295.0,0.0
+nalidixic acid,Heidelberg,0.1,WL,342,0,True,0.9725455003455118,126.0,0.0
+nalidixic acid,Heidelberg,0.1,WLP,342,0,True,0.9725455003455118,126.0,0.0
+nalidixic acid,Heidelberg,0.1,KN,342,0,True,,308.0,0.0
+nalidixic acid,Infantis,0.05,P,128,10,False,,,
+nalidixic acid,Infantis,0.05,WL,128,10,True,0.6305146667438833,115.0,1.0
+nalidixic acid,Infantis,0.05,WLP,128,10,False,,,
+nalidixic acid,Infantis,0.1,P,128,10,True,0.9328479198624816,23.0,1.0
+nalidixic acid,Infantis,0.1,WL,128,10,True,0.6305146667438833,115.0,1.0
+nalidixic acid,Infantis,0.1,WLP,128,10,True,0.9328479198624816,23.0,1.0
+nalidixic acid,Infantis,0.1,KN,128,10,True,,119.0,1.0
+nalidixic acid,Kentucky,0.05,P,245,0,True,0.9345472039431373,37.0,0.0
+nalidixic acid,Kentucky,0.05,WL,245,0,True,0.8873273917786452,152.0,0.0
+nalidixic acid,Kentucky,0.05,WLP,245,0,True,0.9345472039431373,37.0,0.0
+nalidixic acid,Kentucky,0.1,P,245,0,True,0.8873273917786452,152.0,0.0
+nalidixic acid,Kentucky,0.1,WL,245,0,True,0.8873273917786452,152.0,0.0
+nalidixic acid,Kentucky,0.1,WLP,245,0,True,0.8873273917786452,152.0,0.0
+nalidixic acid,Kentucky,0.1,KN,245,0,True,,191.0,0.0
+nalidixic acid,Montevideo,0.05,P,121,0,True,0.958103912703143,8.0,0.0
+nalidixic acid,Montevideo,0.05,WL,121,0,True,0.958103912703143,8.0,0.0
+nalidixic acid,Montevideo,0.05,WLP,121,0,True,0.958103912703143,8.0,0.0
+nalidixic acid,Montevideo,0.1,P,121,0,True,0.9449287414690445,10.0,0.0
+nalidixic acid,Montevideo,0.1,WL,121,0,True,0.958103912703143,8.0,0.0
+nalidixic acid,Montevideo,0.1,WLP,121,0,True,0.958103912703143,8.0,0.0
+nalidixic acid,Montevideo,0.1,KN,121,0,True,,121.0,0.0
+nalidixic acid,Newport,0.05,P,80,2,True,0.9835005246596945,2.0,0.0
+nalidixic acid,Newport,0.05,WL,80,2,True,0.9747139119532531,5.0,0.0
+nalidixic acid,Newport,0.05,WLP,80,2,True,0.9835005246596945,2.0,0.0
+nalidixic acid,Newport,0.1,P,80,2,True,0.9835005246596945,2.0,0.0
+nalidixic acid,Newport,0.1,WL,80,2,True,0.9747139119532531,5.0,0.0
+nalidixic acid,Newport,0.1,WLP,80,2,True,0.9835005246596945,2.0,0.0
+nalidixic acid,Newport,0.1,KN,80,2,True,,79.0,1.0
+nalidixic acid,Saintpaul,0.05,P,338,8,False,,,
+nalidixic acid,Saintpaul,0.05,WL,338,8,True,0.903517279507438,83.0,0.0
+nalidixic acid,Saintpaul,0.05,WLP,338,8,False,,,
+nalidixic acid,Saintpaul,0.1,P,338,8,True,0.9521638853251039,5.0,0.0
+nalidixic acid,Saintpaul,0.1,WL,338,8,True,0.903517279507438,83.0,0.0
+nalidixic acid,Saintpaul,0.1,WLP,338,8,True,0.9521638853251039,5.0,0.0
+nalidixic acid,Saintpaul,0.1,KN,338,8,True,,319.0,0.0
+cefoxitin,Anatum,0.05,P,178,5,True,0.192640056149207,173.0,0.0
+cefoxitin,Anatum,0.05,WL,178,5,True,0.20684255857490372,173.0,0.0
+cefoxitin,Anatum,0.05,WLP,178,5,True,0.20684255857490372,173.0,0.0
+cefoxitin,Anatum,0.1,P,178,5,True,0.192640056149207,173.0,0.0
+cefoxitin,Anatum,0.1,WL,178,5,True,0.192640056149207,173.0,0.0
+cefoxitin,Anatum,0.1,WLP,178,5,True,0.192640056149207,173.0,0.0
+cefoxitin,Anatum,0.1,KN,178,5,True,,173.0,0.0
+cefoxitin,Enteritidis,0.05,P,245,2,True,0.2323667564035261,243.0,1.0
+cefoxitin,Enteritidis,0.05,WL,245,2,True,0.3186425795874812,243.0,1.0
+cefoxitin,Enteritidis,0.05,WLP,245,2,True,0.3186425795874812,243.0,1.0
+cefoxitin,Enteritidis,0.1,P,245,2,True,0.1912054585667356,243.0,1.0
+cefoxitin,Enteritidis,0.1,WL,245,2,True,0.2323667564035261,243.0,1.0
+cefoxitin,Enteritidis,0.1,WLP,245,2,True,0.2323667564035261,243.0,1.0
+cefoxitin,Enteritidis,0.1,KN,245,2,True,,243.0,1.0
+cefoxitin,Heidelberg,0.05,P,342,35,True,0.041825964258016074,338.0,32.0
+cefoxitin,Heidelberg,0.05,WL,342,35,True,0.07954030269111224,333.0,27.0
+cefoxitin,Heidelberg,0.05,WLP,342,35,True,0.07954030269111224,333.0,27.0
+cefoxitin,Heidelberg,0.1,P,342,35,True,0.03843553157649943,338.0,32.0
+cefoxitin,Heidelberg,0.1,WL,342,35,True,0.07954030269111224,333.0,27.0
+cefoxitin,Heidelberg,0.1,WLP,342,35,True,0.07954030269111224,333.0,27.0
+cefoxitin,Heidelberg,0.1,KN,342,35,True,,282.0,0.0
+cefoxitin,Infantis,0.05,P,128,16,True,0.1560092252707736,112.0,0.0
+cefoxitin,Infantis,0.05,WL,128,16,True,0.23398902039719424,112.0,0.0
+cefoxitin,Infantis,0.05,WLP,128,16,True,0.23398902039719424,112.0,0.0
+cefoxitin,Infantis,0.1,P,128,16,True,0.1560092252707736,112.0,0.0
+cefoxitin,Infantis,0.1,WL,128,16,True,0.1560092252707736,112.0,0.0
+cefoxitin,Infantis,0.1,WLP,128,16,True,0.1560092252707736,112.0,0.0
+cefoxitin,Infantis,0.1,KN,128,16,True,,109.0,0.0
+cefoxitin,Kentucky,0.05,P,245,35,True,0.1478964980292885,205.0,0.0
+cefoxitin,Kentucky,0.05,WL,245,35,True,0.21276914115737738,205.0,0.0
+cefoxitin,Kentucky,0.05,WLP,245,35,True,0.21276914115737738,205.0,0.0
+cefoxitin,Kentucky,0.1,P,245,35,True,0.11729113441627927,205.0,0.0
+cefoxitin,Kentucky,0.1,WL,245,35,True,0.1478964980292885,205.0,0.0
+cefoxitin,Kentucky,0.1,WLP,245,35,True,0.1478964980292885,205.0,0.0
+cefoxitin,Kentucky,0.1,KN,245,35,True,,205.0,0.0
+cefoxitin,Montevideo,0.05,P,121,5,True,0.07628530355790104,116.0,0.0
+cefoxitin,Montevideo,0.05,WL,121,5,True,0.10094833307445034,116.0,0.0
+cefoxitin,Montevideo,0.05,WLP,121,5,True,0.10094833307445034,116.0,0.0
+cefoxitin,Montevideo,0.1,P,121,5,True,0.07628530355790104,116.0,0.0
+cefoxitin,Montevideo,0.1,WL,121,5,True,0.07628530355790104,116.0,0.0
+cefoxitin,Montevideo,0.1,WLP,121,5,True,0.07628530355790104,116.0,0.0
+cefoxitin,Montevideo,0.1,KN,121,5,True,,116.0,0.0
+cefoxitin,Newport,0.05,P,79,37,True,0.13578470385629426,43.0,1.0
+cefoxitin,Newport,0.05,WL,79,37,True,0.1813894600903895,43.0,1.0
+cefoxitin,Newport,0.05,WLP,79,37,True,0.1813894600903895,43.0,1.0
+cefoxitin,Newport,0.1,P,79,37,True,0.13578470385629426,43.0,1.0
+cefoxitin,Newport,0.1,WL,79,37,True,0.13578470385629426,43.0,1.0
+cefoxitin,Newport,0.1,WLP,79,37,True,0.13578470385629426,43.0,1.0
+cefoxitin,Newport,0.1,KN,79,37,True,,43.0,1.0
+cefoxitin,Saintpaul,0.05,P,338,7,True,0.2399376023031447,330.0,0.0
+cefoxitin,Saintpaul,0.05,WL,338,7,True,0.2399376023031447,330.0,0.0
+cefoxitin,Saintpaul,0.05,WLP,338,7,True,0.2399376023031447,330.0,0.0
+cefoxitin,Saintpaul,0.1,P,338,7,True,0.17369706972250898,330.0,0.0
+cefoxitin,Saintpaul,0.1,WL,338,7,True,0.2399376023031447,330.0,0.0
+cefoxitin,Saintpaul,0.1,WLP,338,7,True,0.2399376023031447,330.0,0.0
+cefoxitin,Saintpaul,0.1,KN,338,7,True,,291.0,0.0
+sulfisoxazole,Anatum,0.05,P,175,3,True,0.11805286021060217,172.0,0.0
+sulfisoxazole,Anatum,0.05,WL,175,3,True,0.16290153927359108,172.0,0.0
+sulfisoxazole,Anatum,0.05,WLP,175,3,True,0.16290153927359108,172.0,0.0
+sulfisoxazole,Anatum,0.1,P,175,3,True,0.09872282575422078,172.0,0.0
+sulfisoxazole,Anatum,0.1,WL,175,3,True,0.09872282575422078,172.0,0.0
+sulfisoxazole,Anatum,0.1,WLP,175,3,True,0.09872282575422078,172.0,0.0
+sulfisoxazole,Anatum,0.1,KN,175,3,True,,172.0,0.0
+sulfisoxazole,Enteritidis,0.05,P,228,3,True,0.1018031523209247,226.0,3.0
+sulfisoxazole,Enteritidis,0.05,WL,228,3,True,0.1462765139041192,226.0,3.0
+sulfisoxazole,Enteritidis,0.05,WLP,228,3,True,0.1462765139041192,226.0,3.0
+sulfisoxazole,Enteritidis,0.1,P,228,3,True,0.1018031523209247,226.0,3.0
+sulfisoxazole,Enteritidis,0.1,WL,228,3,True,0.1018031523209247,226.0,3.0
+sulfisoxazole,Enteritidis,0.1,WLP,228,3,True,0.1018031523209247,226.0,3.0
+sulfisoxazole,Enteritidis,0.1,KN,228,3,True,,226.0,3.0
+sulfisoxazole,Heidelberg,0.05,P,310,77,True,0.08197790790793219,263.0,31.0
+sulfisoxazole,Heidelberg,0.05,WL,310,77,True,0.08197790790793219,263.0,31.0
+sulfisoxazole,Heidelberg,0.05,WLP,310,77,True,0.08197790790793219,263.0,31.0
+sulfisoxazole,Heidelberg,0.1,P,310,77,True,0.0642810280441568,271.0,39.0
+sulfisoxazole,Heidelberg,0.1,WL,310,77,True,0.07850359719828234,264.0,32.0
+sulfisoxazole,Heidelberg,0.1,WLP,310,77,True,0.07850359719828234,264.0,32.0
+sulfisoxazole,Heidelberg,0.1,KN,310,77,True,,218.0,1.0
+sulfisoxazole,Infantis,0.05,P,126,28,True,0.13986132172207527,97.0,0.0
+sulfisoxazole,Infantis,0.05,WL,126,28,True,0.15204186405829795,97.0,0.0
+sulfisoxazole,Infantis,0.05,WLP,126,28,True,0.15204186405829795,97.0,0.0
+sulfisoxazole,Infantis,0.1,P,126,28,True,0.11078451545339171,97.0,0.0
+sulfisoxazole,Infantis,0.1,WL,126,28,True,0.11598987021257487,97.0,0.0
+sulfisoxazole,Infantis,0.1,WLP,126,28,True,0.11598987021257487,97.0,0.0
+sulfisoxazole,Infantis,0.1,KN,126,28,True,,97.0,0.0
+sulfisoxazole,Kentucky,0.05,P,238,10,True,0.15155725038332338,228.0,0.0
+sulfisoxazole,Kentucky,0.05,WL,238,10,True,0.15155725038332338,228.0,0.0
+sulfisoxazole,Kentucky,0.05,WLP,238,10,True,0.15155725038332338,228.0,0.0
+sulfisoxazole,Kentucky,0.1,P,238,10,True,0.1431382245843358,228.0,0.0
+sulfisoxazole,Kentucky,0.1,WL,238,10,True,0.15155725038332338,228.0,0.0
+sulfisoxazole,Kentucky,0.1,WLP,238,10,True,0.15155725038332338,228.0,0.0
+sulfisoxazole,Kentucky,0.1,KN,238,10,True,,187.0,0.0
+sulfisoxazole,Montevideo,0.05,P,115,12,True,0.08360961247469492,101.0,0.0
+sulfisoxazole,Montevideo,0.05,WL,115,12,True,0.08861137806321912,101.0,0.0
+sulfisoxazole,Montevideo,0.05,WLP,115,12,True,0.08861137806321912,101.0,0.0
+sulfisoxazole,Montevideo,0.1,P,115,12,True,0.05857379939594795,101.0,0.0
+sulfisoxazole,Montevideo,0.1,WL,115,12,True,0.05904416891561049,101.0,0.0
+sulfisoxazole,Montevideo,0.1,WLP,115,12,True,0.05904416891561049,101.0,0.0
+sulfisoxazole,Montevideo,0.1,KN,115,12,True,,99.0,0.0
+sulfisoxazole,Newport,0.05,P,68,33,True,0.10715720546257455,35.0,0.0
+sulfisoxazole,Newport,0.05,WL,68,33,True,0.141976084717639,35.0,0.0
+sulfisoxazole,Newport,0.05,WLP,68,33,True,0.141976084717639,35.0,0.0
+sulfisoxazole,Newport,0.1,P,68,33,True,0.08125141082254664,35.0,0.0
+sulfisoxazole,Newport,0.1,WL,68,33,True,0.08995850196776332,35.0,0.0
+sulfisoxazole,Newport,0.1,WLP,68,33,True,0.08995850196776332,35.0,0.0
+sulfisoxazole,Newport,0.1,KN,68,33,True,,35.0,0.0
+sulfisoxazole,Saintpaul,0.05,P,304,61,True,0.13042247416820318,243.0,1.0
+sulfisoxazole,Saintpaul,0.05,WL,304,61,True,0.14791408040336265,243.0,1.0
+sulfisoxazole,Saintpaul,0.05,WLP,304,61,True,0.14791408040336265,243.0,1.0
+sulfisoxazole,Saintpaul,0.1,P,304,61,True,0.09640470238200471,243.0,1.0
+sulfisoxazole,Saintpaul,0.1,WL,304,61,True,0.11142375227004424,243.0,1.0
+sulfisoxazole,Saintpaul,0.1,WLP,304,61,True,0.11142375227004424,243.0,1.0
+sulfisoxazole,Saintpaul,0.1,KN,304,61,True,,243.0,1.0

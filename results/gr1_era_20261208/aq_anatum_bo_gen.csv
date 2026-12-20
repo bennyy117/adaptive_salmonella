@@ -1,0 +1,350 @@
+genome_id,nam,nhom,n_ban_ghi,n_bo_bon,n_dong_khac,chu_ky,cac_bo_bon,source,geo,mlst,n_ho,ho,nhan_TET,luat_TET
+590.13907,2002.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.14050,2002.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.15445,2003.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.13715,2005.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17460,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,4,aph blaCMY blaTEM tet,1.0,1
+590.14993,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15026,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15076,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.15113,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16976,2007.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,4,aac aadA blaTEM sul,0.0,0
+590.16338,2006.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.15023,2007.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.3,2013.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13060,2013.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+58712.4,2013.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13077,2013.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+58712.5,2013.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,MLST.senterica_achtman_2.64,0,,0.0,0
+590.16990,2014.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.16660,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12256,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12250,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12261,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.12189,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12193,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,dfrA,0.0,0
+590.12188,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.15615,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.8988,2014.0,E,1,1,1,Broth dilution | Trek Diagnostic Systems | CLSI | (trong),Broth dilution | Trek Diagnostic Systems | CLSI | (trong),(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+590.16699,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+28901.9083,2014.0,E,1,1,1,Broth dilution | Trek Diagnostic Systems | CLSI | (trong),Broth dilution | Trek Diagnostic Systems | CLSI | (trong),(trong),North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13369,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+28901.9169,2014.0,E,1,1,1,Broth dilution | Trek Diagnostic Systems | CLSI | (trong),Broth dilution | Trek Diagnostic Systems | CLSI | (trong),(trong),North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13971,,ngoai_thieu_nam,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.9233,2014.0,E,1,1,1,Broth dilution | Trek Diagnostic Systems | CLSI | (trong),Broth dilution | Trek Diagnostic Systems | CLSI | (trong),(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12379,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12502,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.16340,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.16713,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,3,aac aadA sul,0.0,0
+590.12540,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12543,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12535,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12301,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12299,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12318,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12319,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12315,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12321,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12325,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12328,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12334,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.17265,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,blaCMY tet,1.0,1
+590.17320,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,blaCMY tet,1.0,1
+590.12459,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,dfrA,0.0,0
+590.12462,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12464,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12404,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12399,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12405,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12408,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,dfrA tet,1.0,1
+590.12411,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12367,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17463,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.17477,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,blaCMY tet,1.0,1
+590.12236,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12482,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12239,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12276,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12272,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12585,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12579,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,dfrA,1.0,0
+590.12452,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12432,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.2167,1,tet,1.0,1
+590.12597,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12437,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,0,,0.0,0
+590.12444,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+58712.8,2012.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,MLST.senterica_achtman_2.64,4,aac aadA blaTEM tet,1.0,1
+590.12823,2012.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,4,aac aadA blaTEM tet,1.0,1
+58712.9,2011.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,,0,,0.0,0
+590.13727,,ngoai_thieu_nam,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12818,2012.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,4,aac aadA blaTEM tet,1.0,1
+58712.10,2012.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | CLSI | 2015 || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,North America,MLST.senterica_achtman_2.64,0,,0.0,0
+590.14723,2012.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12484,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12455,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12352,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12342,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12340,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,0,,0.0,0
+590.12341,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12355,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,blaCMY tet,1.0,1
+590.12235,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12345,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12223,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.3140,3,blaTEM sul tet,1.0,1
+590.12490,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12568,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12575,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12475,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.13842,2008.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12550,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.12548,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12556,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12553,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12555,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12560,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12561,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.12562,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12512,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12514,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12309,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12311,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12310,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12516,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.12279,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12615,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12610,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12619,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,,1,tet,1.0,1
+590.12606,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12599,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12634,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15872,2009.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12624,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.16726,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16837,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.16924,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.16956,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16969,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17022,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17038,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17045,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.17058,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.17074,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17084,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.17116,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.11961,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.11963,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12056,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12058,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12078,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13700,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13764,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13877,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.13954,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14001,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14013,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14044,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14177,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14206,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14252,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14316,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14480,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14512,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14641,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14712,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14795,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.14835,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15010,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,,1,tet,1.0,1
+590.15068,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15223,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15312,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15554,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.Salmonella_enterica.3205,1,tet,1.0,1
+590.15724,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15762,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.15818,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,0,,1.0,0
+590.15929,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16225,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16259,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16301,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.3221,1,tet,1.0,1
+590.16429,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16535,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,,1,tet,1.0,1
+590.16691,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16771,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16795,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,2,qnr tet,1.0,1
+590.16951,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.16995,2014.0,E,2,2,2,nhieu,Broth dilution | Thermo Fisher Scientific | (trong) | (trong) || Broth dilution | Trek Diagnostic Systems | CLSI | 2015,(trong)+28784677,,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12662,2009.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+590.12349,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,1,tet,1.0,1
+590.12822,2012.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,4,aac aadA blaTEM tet,1.0,1
+28901.8715,2012.0,E,1,1,1,Broth dilution | Trek Diagnostic Systems | CLSI | (trong),Broth dilution | Trek Diagnostic Systems | CLSI | (trong),(trong),North America,MLST.senterica_achtman_2.64,4,aac aadA blaTEM tet,1.0,1
+590.12329,2015.0,E,1,1,1,Broth dilution | Thermo Fisher Scientific | (trong) | (trong),Broth dilution | Thermo Fisher Scientific | (trong) | (trong),(trong),,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.8249,2014.0,E,1,1,1,Broth dilution | (trong) | CLSI | (trong),Broth dilution | (trong) | CLSI | (trong),(trong),,MLST.senterica_achtman_2.64,1,gyrA,0.0,0
+58712.61,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.88,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,,0,,0.0,0
+58712.87,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.86,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.85,2007.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.84,2014.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.83,2007.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,1,dfrA,0.0,0
+58712.82,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,1,dfrA,1.0,0
+58712.81,2007.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.80,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,1.0,0
+58712.79,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.78,2011.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,8,aac aph arr blaTEM ere floR sul tet,0.0,1
+58712.77,2010.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.76,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.74,2011.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.75,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.73,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.72,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.71,2012.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.70,2009.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.69,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.62,2011.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.68,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.67,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.65,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,12,aac aadA aph arr blaSHV blaTEM cat dfrA ere gyrA sul tet,1.0,1
+58712.66,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.64,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,8,aac aadA aph blaTEM dfrA mph sul tet,1.0,1
+58712.63,2008.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.97,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,12,aac aadA aph arr blaSHV blaTEM cat dfrA ere qnr sul tet,1.0,1
+58712.96,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.95,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+58712.94,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.59,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.92,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.60,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,1,tet,1.0,1
+58712.93,2015.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.91,2014.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.90,2013.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+58712.89,2013.0,E,1,1,1,"Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015","Broth dilution | Thermo Fisher Scientific | CLSI, NARMS | 2015",(trong),North America,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22299,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22300,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21575,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22298,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22296,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21573,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22291,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22292,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22290,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22289,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22287,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22285,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22284,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22282,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21580,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22286,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22281,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22256,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22255,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22254,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22252,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22251,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22249,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22248,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22247,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22245,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22243,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22242,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22241,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22240,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22238,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22237,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22235,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22236,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22234,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23798,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22232,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22230,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22205,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22206,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22202,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22199,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22196,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22191,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22192,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.23675,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.23289,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21926,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23246,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23237,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21838,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21813,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21808,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23211,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21806,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23210,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23212,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23209,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23208,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23207,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21805,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23206,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23205,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23203,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23202,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23200,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23199,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21807,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23198,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23197,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23196,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21804,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23195,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23194,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.21803,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23193,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23192,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23191,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23190,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23189,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23187,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23183,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23178,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23166,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23154,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23150,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23151,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23149,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23147,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22915,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23141,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23140,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23139,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23137,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23138,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23135,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23136,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23134,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23133,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23131,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23130,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23129,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23128,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23127,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23125,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23126,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23124,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23123,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23119,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23121,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23122,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23120,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23117,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23118,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23115,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23116,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.23114,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22971,2017.0,ngoai_tu_2017,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,7,aac aph blaCTX-M floR qnr sul tet,1.0,1
+28901.22204,2018.0,ngoai_tu_2017,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22502,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22501,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22498,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22499,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22470,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22459,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.Salmonella_enterica.64,0,,0.0,0
+28901.22500,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22442,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22428,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22497,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.22496,2016.0,L,1,1,1,Agar dilution | (trong) | CLSI | 2018,Agar dilution | (trong) | CLSI | 2018,(trong),Oceania,MLST.senterica_achtman_2.64,0,,0.0,0
+28901.31715,2022.0,ngoai_tu_2017,0,0,0,(khong ban ghi),(khong ban ghi),(khong ban ghi),North America,64,0,,,0
+28901.32476,2022.0,ngoai_tu_2017,0,0,0,(khong ban ghi),(khong ban ghi),(khong ban ghi),North America,64,0,,,0

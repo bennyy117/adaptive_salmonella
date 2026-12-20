@@ -1,0 +1,25 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+chat luong ban lap rap theo nhom (so k-mer 31 doc nhat cua ban lap rap):
+           count          mean        50%        min        max
+nhom                                                           
+doi_chung  756.0  4.862544e+06  4866738.5  4447428.0  9647117.0
+trai       180.0  4.843795e+06  4841523.5  4460823.0  5553387.0
+  trung vi cua nhom doi_chung, trieu k-mer: 4.87
+  trung vi cua nhom trai, trieu k-mer: 4.84
+
+so o kiem duoc va o sai theo nhom:
+           ban_ghi  co_o_sai  o_sai  bao_nham  bo_sot
+nhom                                                 
+doi_chung      756        98  124.0      11.0   113.0
+trai           180        40  102.0      30.0    72.0
+
+ti le ban ghi co o sai: trai 0.2222 | doi chung 0.1296 | hieu +0.0926
+phan dong gop uoc luong cua ban ghi trai vao ban ghi co o sai trong quan the (ti le trai 2,85 phan tram): 0.0200
+cach tinh: (ti le trai) nhan (hieu hai ti le) chia (ti le co o sai chung). Chi la uoc luong tho, khong phai phep thu.
+
+theo du an co su co hay khong (nhom trai):
+             ban_ghi  co_o_sai
+du_an_su_co                   
+False            136        34
+True              44         6

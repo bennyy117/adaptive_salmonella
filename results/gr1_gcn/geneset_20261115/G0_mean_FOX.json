@@ -1,0 +1,90 @@
+{
+  "rung": "G0_mean",
+  "drug": "FOX",
+  "seed": 42,
+  "epochs": 200,
+  "best_epoch": 174,
+  "tau_prior": 0.061274509876966476,
+  "parameters": 2242,
+  "elapsed_seconds": 12.932961225509644,
+  "torch_version": "2.5.1",
+  "n_vocabulary": 4016,
+  "embedding_dim": 64,
+  "set_size_median": 863.0,
+  "set_size_max": 1280,
+  "accessory_sha256": "795435f0208aca44057c20d1aac3760c3045f0963f820bc020c1148da8fc2165",
+  "use_set": true,
+  "attention": {
+    "attention": false
+  },
+  "wide": false,
+  "shuffle": false,
+  "train": {
+    "bce": 0.0031644837494526406,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "n": 816,
+    "n_pos": 50,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "tn": 766,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "vme": 0.0,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 50,
+      "fp": 3,
+      "fn": 0,
+      "tn": 763,
+      "precision": 0.9433962264150944,
+      "recall": 1.0,
+      "f1": 0.970873786407767,
+      "accuracy": 0.9963235294117647,
+      "vme": 0.0,
+      "me": 0.0039164490861618795
+    },
+    "max_probability": 0.9999681711196899
+  },
+  "validation": {
+    "bce": 0.002420593335185773,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "n": 117,
+    "n_pos": 7,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "tn": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "vme": 0.0,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0,
+      "tn": 109,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333,
+      "accuracy": 0.9914529914529915,
+      "vme": 0.0,
+      "me": 0.00909090909090909
+    },
+    "max_probability": 0.9998842477798462
+  }
+}

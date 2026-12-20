@@ -1,0 +1,18 @@
+o: 48, O_tat_ca: 48
+1. tung o: 768 dong da so
+2. bang tong: 22 dong da so
+3. theo thuoc: 132 dong da so
+4. cham: {'HAH1': 'dat', 'HAH2': 'truot', 'HAH3': 'truot', 'HAH4': 'truot', 'HAH5': 'dat', 'HAH6': 'dat', 'HAH7': 'dat', 'HAH8': 'dat', 'HAH9': 'dat', 'HAH10': 'dat'}
+5. so cai: 10 dong
+6. D1: 9999 quan sat, lech 0
+7. kha thi: 48 o da so
+8. khop lai gentamicin/Heidelberg/chia: lech lon nhat 0.00e+00
+8. khop lai gentamicin/Heidelberg/gop: lech lon nhat 0.00e+00
+8. khop lai chloramphenicol/Newport/chia: lech lon nhat 0.00e+00
+8. khop lai chloramphenicol/Newport/gop: lech lon nhat 0.00e+00
+8b. nhan: {('sulfisoxazole', 'lech'): 227, ('sulfisoxazole', 'quy_uoc'): 0, ('sulfisoxazole', 'kiem_duyet'): 227, ('cefoxitin', 'lech'): 10, ('cefoxitin', 'quy_uoc'): 132, ('cefoxitin', 'kiem_duyet'): 142}
+8c. hieu chuan so voi thu: 19 dong da so
+8d. phan tich phu: 32 dong da so, 16 o
+9. tom tat: 183 con so da so
+
+TAT CA KHOP

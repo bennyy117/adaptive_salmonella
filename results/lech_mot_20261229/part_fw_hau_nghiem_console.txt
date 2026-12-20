@@ -1,0 +1,35 @@
+tham chieu NC_010067.1: Salmonella enterica subsp. arizonae serovar 62:z4,z23:-, complete sequence
+tham chieu NC_003197.2: Salmonella enterica subsp. enterica serovar Typhimurium str. LT2, complete genome
+
+do chua k-mer tham chieu trong ban lap rap (ti le k-mer cua tham chieu co mat):
+  590.12643: arizonae RSK2980 0.8000 | LT2 0.1825 | E. coli K-12 0.0145
+  590.12896: arizonae RSK2980 0.8000 | LT2 0.1825 | E. coli K-12 0.0146
+  doi chung: LT2 chua 0.1989 k-mer cua arizonae
+
+ST -> serovar (tu ban ghi ngoai chuoi, it nhat hai ban ghi, 70 phan tram): {'11': 'Enteritidis', '15': 'Heidelberg', '19': 'Typhimurium', '27': 'Saintpaul', '32': 'Infantis', '152': 'Kentucky', '869': '?', '1973': '?'}
+
+chuoi ban ghi (so SRR tang cung so hieu BV-BRC):
+   bo_gen              strain                   ghi   st so_kmer         kieu_bo_gen          ghi_n_cong_1  khop_n  khop_n_cong_1
+590.12886 enterica SRR3664697              Kentucky  152  136059            Kentucky           Typhimurium    True          False
+590.12887 enterica SRR3664698           Typhimurium   19  192654         Typhimurium           Typhimurium    True           True
+590.12888 enterica SRR3664699           Typhimurium   19  192588         Typhimurium           Typhimurium    True           True
+590.12889 enterica SRR3664700           Typhimurium   19  193200         Typhimurium           Typhimurium    True           True
+590.12890 enterica SRR3664701           Typhimurium   19  193662         Typhimurium    (khong co ban ghi)    True          False
+590.12892 enterica SRR3664703 khac:IIIa 18:z4,z23:-   15  155623          Heidelberg            Heidelberg   False           True
+590.12893 enterica SRR3664704            Heidelberg   19  193352         Typhimurium           Typhimurium   False           True
+590.12894 enterica SRR3664705           Typhimurium   11  145416         Enteritidis           Enteritidis   False           True
+590.12895 enterica SRR3664706           Enteritidis   15  155677          Heidelberg            Heidelberg   False           True
+590.12896 enterica SRR3664707            Heidelberg  869   36600        IIIa (k-mer) khac:IIIa 18:z4,z23:-   False           True
+590.12897 enterica SRR3664708 khac:IIIa 18:z4,z23:-  869   36585        IIIa (k-mer) khac:IIIa 18:z4,z23:-    True           True
+590.12898 enterica SRR3664709 khac:IIIa 18:z4,z23:-   11  145324         Enteritidis           Enteritidis   False           True
+590.12899 enterica SRR3664710           Enteritidis   27  165818           Saintpaul             Saintpaul   False           True
+590.12900 enterica SRR3664711             Saintpaul 1973  145422 Enteritidis (k-mer)           Enteritidis   False           True
+590.12901 enterica SRR3664712           Enteritidis  152  135992            Kentucky              Kentucky   False           True
+590.12902 enterica SRR3664713              Kentucky   15  155603          Heidelberg            Heidelberg   False           True
+590.12903 enterica SRR3664714            Heidelberg   32  142185            Infantis              Kentucky   False          False
+590.12904 enterica SRR3664715              Kentucky  152  135960            Kentucky              Kentucky    True           True
+590.12905 enterica SRR3664716              Kentucky  152  136084            Kentucky           Typhimurium    True          False
+590.12906 enterica SRR3664717           Typhimurium   19  193287         Typhimurium    (khong co ban ghi)    True          False
+
+trong doan 590.12892 toi 590.12903 (12 ban ghi): bo gen khop ban ghi cua chinh no 1, khop ban ghi n cong 1 11 tren 12 co ban ghi ke tiep
+ngoai doan, trong 590.12886 toi 590.12906 (8 ban ghi): khop chinh no 8, khop n cong 1 4

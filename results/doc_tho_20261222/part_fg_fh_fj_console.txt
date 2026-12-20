@@ -1,0 +1,92 @@
+so bo gen co ket qua: 50 tren 50
+bo gen co duoi 50 doc ung ho mdsA cong mdsB (bi loai): khong
+
+============================== moi o, theo nhom
+
+bo_sot: 38 o
+trang_thai
+vang      34
+co mat     4
+
+dung_khang: 10 o
+trang_thai
+co mat    10
+
+sinh_doi_khong_khang: 19 o
+trang_thai
+vang      17
+co mat     2
+
+chi tiet cac o bo sot:
+                        bo_gen   nhom thuoc trang_thai ho_tim_thay  do_phu  doc ho_trong_luat  khong_allele
+GCA_009280255.1_PDT000195197.2 bo_sot   AUG     co mat      blaPSE  1.6022  157                       False
+GCA_008433925.1_PDT000220838.2 bo_sot   AUG     co mat      blaPSE  2.5830  321                       False
+GCA_006502515.1_PDT000247424.2 bo_sot   AUG     co mat      blaPSE  1.4868  191                       False
+GCA_016301685.1_PDT000382072.1 bo_sot   AUG     co mat      blaPSE 18.6578 1953                       False
+GCA_006132935.1_PDT000232672.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_007042725.1_PDT000232683.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_006133735.1_PDT000232859.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010134855.1_PDT000275496.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010134955.1_PDT000275520.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010176895.1_PDT000280956.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010178175.1_PDT000281685.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_007480505.1_PDT000283282.2 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010449795.1_PDT000650954.1 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010729975.1_PDT000658568.1 bo_sot   AMP       vang              0.0000    0                        True
+GCA_011203135.1_PDT000671081.1 bo_sot   AMP       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   AUG       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   AXO       vang              0.0000    0                        True
+GCA_010176895.1_PDT000280956.2 bo_sot   CHL       vang              0.0000    0                        True
+GCA_010791675.1_PDT000651276.1 bo_sot   CHL       vang              0.0000    0                       False
+GCA_010462165.1_PDT000657028.1 bo_sot   CHL       vang              0.0000    0                        True
+GCA_007046125.1_PDT000234129.2 bo_sot   FIS       vang              0.0000    0                        True
+GCA_006258735.1_PDT000280513.2 bo_sot   FIS       vang              0.0000    0                        True
+GCA_010176895.1_PDT000280956.2 bo_sot   FIS       vang              0.0000    0                        True
+GCA_010178175.1_PDT000281685.2 bo_sot   FIS       vang              0.0000    0                        True
+GCA_007480505.1_PDT000283282.2 bo_sot   FIS       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   FIS       vang              0.0000    0                        True
+GCA_010841385.1_PDT000663444.1 bo_sot   FIS       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   FOX       vang              0.0000    0                        True
+GCA_006132935.1_PDT000232672.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_007042725.1_PDT000232683.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_006133735.1_PDT000232859.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_007046165.1_PDT000234124.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_006258735.1_PDT000280513.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_010176895.1_PDT000280956.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_010178175.1_PDT000281685.2 bo_sot   TET       vang              0.0000    0                        True
+GCA_010462165.1_PDT000657028.1 bo_sot   TET       vang              0.0000    0                        True
+GCA_010841385.1_PDT000663444.1 bo_sot   TET       vang              0.0000    0                        True
+
+============================== FG
+ti le o bo sot co gene trong doc tho: 0.1053 (4/38)
+bo gen bo sot khong allele co gene bat ky trong doc tho: 0 tren 16: []
+o co mat ma ho tim thay nam trong danh muc du an: 0 tren 4
+do phu chuan (tren trieu doc): trung vi bo sot 0.1881, doi chung 0.1844, ti so 1.020
+
+============================== FH
+do phu lon nhat cua ho trong luat o 10 doi chung duong: [1.38, 1.05, 1.34, 2.61, 1.19, 1.27, 0.83, 1.32, 2.19, 1.05]
+doi chung am co gene cua lop thuoc: 2 tren 19
+doc ung ho mdsA cong mdsB nho nhat tren 50 bo gen: 285
+doi chung duong co ho lap rap ma doc tho khong thay: []
+
+============================== FJ
+cap chi co trong doc tho: 3
+                        bo_gen                 nhom    ho  do_phu  cung_ho_du_an_voi_mot_ho_lap_rap
+GCA_008433925.1_PDT000220838.2               bo_sot floR2   0.373                              True
+GCA_011270415.1_PDT000669789.1 sinh_doi_khong_khang floR2   0.209                              True
+GCA_016301685.1_PDT000382072.1               bo_sot floR2   1.991                              True
+ho lap rap goi ma doc tho khong thay: 0 []
+============================== cham du doan
+FG1 (tin 70): DAT | ti le o bo sot co gene 0.1053, can duoi 0,25
+FG2 (tin 65): DAT | 0 bo gen khong allele co gene trong doc tho, can nhieu nhat 2
+FG3 (tin 60): TRUOT | 0 tren 4 ho tim thay co trong danh muc
+FG4 (tin 50): DAT | ti so do phu chuan bo sot tren doi chung 1.020
+FH1 (tin 88): DAT | 10 tren 10 doi chung duong dat 0,5
+FH2 (tin 80): TRUOT | 2 doi chung am co gene
+FH3 (tin 70): DAT | doc ung ho mds nho nhat 285
+FH4 (tin 60): DAT | 0 doi chung duong thieu ho lap rap trong doc tho
+FJ1 (tin 65): DAT | 3 cap chi co trong doc tho, can duoi 5
+FJ2 (tin 60): DAT | 0 ho lap rap khong thay trong doc tho
+FJ3 (tin 55): TRUOT | moi cap chi co trong doc tho co do phu duoi 1,0
+FJ4 (tin 40): TRUOT | 0 o bo sot mang vet

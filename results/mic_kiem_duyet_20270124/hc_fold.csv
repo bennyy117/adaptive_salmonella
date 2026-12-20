@@ -1,0 +1,113 @@
+thuoc,serovar,n_te,n_tr,lam_B2,lam_M1
+amoxicillin/clavulanic acid,Anatum,172,1443,1.0,1.0
+amoxicillin/clavulanic acid,Enteritidis,245,1370,1.0,0.1
+amoxicillin/clavulanic acid,Heidelberg,338,1277,1.0,1.0
+amoxicillin/clavulanic acid,Infantis,98,1517,1.0,0.1
+amoxicillin/clavulanic acid,Kentucky,245,1370,1.0,1.0
+amoxicillin/clavulanic acid,Montevideo,110,1505,1.0,1.0
+amoxicillin/clavulanic acid,Newport,69,1546,1.0,1.0
+amoxicillin/clavulanic acid,Saintpaul,338,1277,1.0,0.1
+ampicillin,Anatum,178,1499,1.0,0.1
+ampicillin,Enteritidis,245,1432,0.1,0.1
+ampicillin,Heidelberg,342,1335,0.1,0.1
+ampicillin,Infantis,128,1549,1.0,0.1
+ampicillin,Kentucky,245,1432,1.0,0.1
+ampicillin,Montevideo,121,1556,1.0,0.1
+ampicillin,Newport,80,1597,1.0,0.1
+ampicillin,Saintpaul,338,1339,0.1,0.1
+azithromycin,Anatum,156,807,0.1,1.0
+azithromycin,Enteritidis,143,820,1.0,1.0
+azithromycin,Heidelberg,149,814,0.1,1.0
+azithromycin,Infantis,108,855,0.1,0.1
+azithromycin,Kentucky,189,774,1.0,1.0
+azithromycin,Montevideo,63,900,10.0,10.0
+azithromycin,Newport,52,911,1.0,1.0
+azithromycin,Saintpaul,103,860,0.1,1.0
+cefoxitin,Anatum,178,1498,1.0,1.0
+cefoxitin,Enteritidis,245,1431,1.0,1.0
+cefoxitin,Heidelberg,342,1334,1.0,1.0
+cefoxitin,Infantis,128,1548,1.0,1.0
+cefoxitin,Kentucky,245,1431,1.0,1.0
+cefoxitin,Montevideo,121,1555,1.0,1.0
+cefoxitin,Newport,79,1597,1.0,1.0
+cefoxitin,Saintpaul,338,1338,0.1,0.1
+ceftiofur,Anatum,178,1497,0.1,1.0
+ceftiofur,Enteritidis,245,1430,0.1,0.1
+ceftiofur,Heidelberg,342,1333,0.1,1.0
+ceftiofur,Infantis,127,1548,1.0,1.0
+ceftiofur,Kentucky,245,1430,0.1,0.1
+ceftiofur,Montevideo,121,1554,0.1,1.0
+ceftiofur,Newport,79,1596,0.1,1.0
+ceftiofur,Saintpaul,338,1337,0.1,1.0
+ceftriaxone,Anatum,178,1497,0.1,0.1
+ceftriaxone,Enteritidis,245,1430,0.1,0.1
+ceftriaxone,Heidelberg,342,1333,0.1,0.1
+ceftriaxone,Infantis,127,1548,1.0,0.1
+ceftriaxone,Kentucky,245,1430,0.1,0.1
+ceftriaxone,Montevideo,121,1554,0.1,0.1
+ceftriaxone,Newport,79,1596,0.1,0.1
+ceftriaxone,Saintpaul,338,1337,1.0,1.0
+chloramphenicol,Anatum,178,1499,1.0,1.0
+chloramphenicol,Enteritidis,245,1432,1.0,1.0
+chloramphenicol,Heidelberg,342,1335,1.0,10.0
+chloramphenicol,Infantis,128,1549,1.0,1.0
+chloramphenicol,Kentucky,245,1432,1.0,1.0
+chloramphenicol,Montevideo,121,1556,1.0,1.0
+chloramphenicol,Newport,80,1597,1.0,1.0
+chloramphenicol,Saintpaul,338,1339,1.0,1.0
+ciprofloxacin,Anatum,178,1499,1.0,0.1
+ciprofloxacin,Enteritidis,245,1432,0.1,0.1
+ciprofloxacin,Heidelberg,342,1335,0.1,0.1
+ciprofloxacin,Infantis,128,1549,0.1,0.1
+ciprofloxacin,Kentucky,245,1432,0.1,0.1
+ciprofloxacin,Montevideo,121,1556,0.1,0.1
+ciprofloxacin,Newport,80,1597,0.1,0.1
+ciprofloxacin,Saintpaul,338,1339,0.1,0.1
+gentamicin,Anatum,178,1499,0.1,0.1
+gentamicin,Enteritidis,245,1432,0.1,0.1
+gentamicin,Heidelberg,342,1335,1.0,0.1
+gentamicin,Infantis,128,1549,1.0,1.0
+gentamicin,Kentucky,245,1432,1.0,1.0
+gentamicin,Montevideo,121,1556,0.1,1.0
+gentamicin,Newport,80,1597,1.0,0.1
+gentamicin,Saintpaul,338,1339,0.1,0.1
+nalidixic acid,Anatum,178,1499,1.0,1.0
+nalidixic acid,Enteritidis,245,1432,1.0,1.0
+nalidixic acid,Heidelberg,342,1335,0.1,0.1
+nalidixic acid,Infantis,128,1549,0.1,1.0
+nalidixic acid,Kentucky,245,1432,1.0,0.1
+nalidixic acid,Montevideo,121,1556,1.0,1.0
+nalidixic acid,Newport,80,1597,1.0,0.1
+nalidixic acid,Saintpaul,338,1339,1.0,0.1
+streptomycin,Anatum,154,844,1.0,1.0
+streptomycin,Enteritidis,87,911,1.0,1.0
+streptomycin,Heidelberg,201,797,1.0,1.0
+streptomycin,Infantis,89,909,1.0,0.1
+streptomycin,Kentucky,213,785,1.0,1.0
+streptomycin,Montevideo,73,925,1.0,1.0
+streptomycin,Newport,61,937,1.0,1.0
+streptomycin,Saintpaul,120,878,1.0,1.0
+sulfisoxazole,Anatum,175,1389,1.0,1.0
+sulfisoxazole,Enteritidis,228,1336,10.0,1.0
+sulfisoxazole,Heidelberg,310,1254,10.0,10.0
+sulfisoxazole,Infantis,126,1438,1.0,1.0
+sulfisoxazole,Kentucky,238,1326,1.0,1.0
+sulfisoxazole,Montevideo,115,1449,1.0,1.0
+sulfisoxazole,Newport,68,1496,1.0,1.0
+sulfisoxazole,Saintpaul,304,1260,1.0,1.0
+tetracycline,Anatum,178,1499,1.0,0.1
+tetracycline,Enteritidis,245,1432,1.0,0.1
+tetracycline,Heidelberg,342,1335,1.0,1.0
+tetracycline,Infantis,128,1549,1.0,0.1
+tetracycline,Kentucky,245,1432,1.0,0.1
+tetracycline,Montevideo,121,1556,1.0,0.1
+tetracycline,Newport,80,1597,1.0,1.0
+tetracycline,Saintpaul,338,1339,0.1,0.1
+trimethoprim/sulfamethoxazole,Anatum,172,1443,1.0,0.1
+trimethoprim/sulfamethoxazole,Enteritidis,245,1370,1.0,0.1
+trimethoprim/sulfamethoxazole,Heidelberg,338,1277,1.0,0.1
+trimethoprim/sulfamethoxazole,Infantis,98,1517,1.0,0.1
+trimethoprim/sulfamethoxazole,Kentucky,245,1370,1.0,0.1
+trimethoprim/sulfamethoxazole,Montevideo,110,1505,1.0,0.1
+trimethoprim/sulfamethoxazole,Newport,69,1546,1.0,0.1
+trimethoprim/sulfamethoxazole,Saintpaul,338,1277,1.0,0.1

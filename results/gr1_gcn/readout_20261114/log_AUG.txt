@@ -1,0 +1,89 @@
+/Users/nloan/Downloads/salmonella/code/gr1_readout/readout_model.py:103: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+M1_norm_AUG 1 train 0.49806 val bce 0.62795 val F1@.5 0.0 best 1 9s
+M1_norm_AUG 20 train 0.18953 val bce 0.18543 val F1@.5 0.72 best 13 163s
+M1_norm_AUG 40 train 0.16525 val bce 0.17594 val F1@.5 0.6957 best 37 338s
+M1_norm_AUG 60 train 0.15406 val bce 0.18244 val F1@.5 0.8 best 37 502s
+M1_norm_AUG 80 train 0.14583 val bce 0.19753 val F1@.5 0.6957 best 37 658s
+M1_norm_AUG 100 train 0.14831 val bce 0.23766 val F1@.5 0.7857 best 37 815s
+M1_norm_AUG 120 train 0.14164 val bce 0.27402 val F1@.5 0.7857 best 37 1011s
+M1_norm_AUG 140 train 0.13658 val bce 0.24408 val F1@.5 0.5714 best 37 1205s
+M1_norm_AUG 160 train 0.12949 val bce 0.31742 val F1@.5 0.3333 best 37 1378s
+M1_norm_AUG 180 train 0.11038 val bce 0.2859 val F1@.5 0.8462 best 37 1551s
+M1_norm_AUG 200 train 0.11132 val bce 0.24223 val F1@.5 0.8 best 37 1729s
+DONE M1_norm_AUG {"val_bce": 0.15270860888000226, "val_f1": 0.72, "val_ap": 0.8023675134389421}
+M3_weighted_AUG 1 train 0.48424 val bce 0.59668 val F1@.5 0.0 best 1 9s
+M3_weighted_AUG 20 train 0.15232 val bce 0.18215 val F1@.5 0.6667 best 8 207s
+M3_weighted_AUG 40 train 0.12481 val bce 0.1973 val F1@.5 0.7692 best 8 395s
+M3_weighted_AUG 60 train 0.10322 val bce 0.70711 val F1@.5 0.4 best 8 590s
+M3_weighted_AUG 80 train 0.07888 val bce 0.22214 val F1@.5 0.6364 best 8 793s
+M3_weighted_AUG 100 train 0.0703 val bce 0.25945 val F1@.5 0.6923 best 8 986s
+M3_weighted_AUG 120 train 0.06259 val bce 1.32714 val F1@.5 0.3038 best 8 1154s
+M3_weighted_AUG 140 train 0.06122 val bce 0.3159 val F1@.5 0.6957 best 8 1340s
+M3_weighted_AUG 160 train 0.0683 val bce 0.4527 val F1@.5 0.5 best 8 1493s
+M3_weighted_AUG 180 train 0.05561 val bce 0.37595 val F1@.5 0.6923 best 8 1650s
+M3_weighted_AUG 200 train 0.04266 val bce 0.39756 val F1@.5 0.6154 best 8 1810s
+DONE M3_weighted_AUG {"val_bce": 0.16614827590110975, "val_f1": 0.6363636363636364, "val_ap": 0.7372214655599748}
+M2_moments_AUG 1 train 0.49634 val bce 0.60211 val F1@.5 0.0 best 1 9s
+M2_moments_AUG 20 train 0.15669 val bce 0.17641 val F1@.5 0.8667 best 5 173s
+M2_moments_AUG 40 train 0.14782 val bce 0.37741 val F1@.5 0.6667 best 5 330s
+M2_moments_AUG 60 train 0.12374 val bce 0.25326 val F1@.5 0.8 best 5 494s
+M2_moments_AUG 80 train 0.10895 val bce 0.22752 val F1@.5 0.72 best 5 649s
+M2_moments_AUG 100 train 0.09989 val bce 0.23233 val F1@.5 0.7143 best 5 803s
+M2_moments_AUG 120 train 0.09799 val bce 0.22797 val F1@.5 0.6923 best 5 954s
+M2_moments_AUG 140 train 0.09885 val bce 0.28101 val F1@.5 0.7407 best 5 1110s
+M2_moments_AUG 160 train 0.08985 val bce 0.4294 val F1@.5 0.64 best 5 1278s
+M2_moments_AUG 180 train 0.08663 val bce 0.49364 val F1@.5 0.7586 best 5 1444s
+M2_moments_AUG 200 train 0.08239 val bce 0.34709 val F1@.5 0.7143 best 5 1616s
+DONE M2_moments_AUG {"val_bce": 0.14265028406412172, "val_f1": 0.8148148148148148, "val_ap": 0.8015669912098483}
+A2_M3_noedge_AUG 1 train 0.44916 val bce 0.51182 val F1@.5 0.0 best 1 4s
+A2_M3_noedge_AUG 20 train 0.12244 val bce 0.21863 val F1@.5 0.5 best 17 74s
+A2_M3_noedge_AUG 40 train 0.08095 val bce 0.20824 val F1@.5 0.8889 best 17 142s
+A2_M3_noedge_AUG 60 train 0.07844 val bce 0.31623 val F1@.5 0.7407 best 17 208s
+A2_M3_noedge_AUG 80 train 0.06996 val bce 0.42932 val F1@.5 0.4762 best 17 288s
+A2_M3_noedge_AUG 100 train 0.06325 val bce 0.42515 val F1@.5 0.5806 best 17 390s
+A2_M3_noedge_AUG 120 train 0.05514 val bce 0.53096 val F1@.5 0.4 best 17 484s
+A2_M3_noedge_AUG 140 train 0.05004 val bce 0.84988 val F1@.5 0.5455 best 17 564s
+A2_M3_noedge_AUG 160 train 0.04349 val bce 0.51673 val F1@.5 0.6667 best 17 642s
+A2_M3_noedge_AUG 180 train 0.03746 val bce 0.65291 val F1@.5 0.25 best 17 721s
+A2_M3_noedge_AUG 200 train 0.02547 val bce 0.57077 val F1@.5 0.72 best 17 805s
+DONE A2_M3_noedge_AUG {"val_bce": 0.16935002523609716, "val_f1": 0.8148148148148148, "val_ap": 0.7557878407897406}
+A1_M2_noedge_AUG 1 train 0.47741 val bce 0.46827 val F1@.5 0.0 best 1 4s
+A1_M2_noedge_AUG 20 train 0.13994 val bce 3.21844 val F1@.5 0.2154 best 5 78s
+A1_M2_noedge_AUG 40 train 0.09853 val bce 0.41382 val F1@.5 0.0 best 5 159s
+A1_M2_noedge_AUG 60 train 0.0767 val bce 1.30105 val F1@.5 0.0 best 5 239s
+A1_M2_noedge_AUG 80 train 0.05319 val bce 1.23284 val F1@.5 0.0 best 5 319s
+/Users/nloan/Downloads/salmonella/code/gr1_readout/run_ladder.py:56: RuntimeWarning: overflow encountered in exp
+  prob = 1 / (1 + np.exp(-logits))
+A1_M2_noedge_AUG 100 train 0.05215 val bce 0.30169 val F1@.5 0.7407 best 5 403s
+A1_M2_noedge_AUG 120 train 0.05305 val bce 2.93765 val F1@.5 0.0 best 5 485s
+A1_M2_noedge_AUG 140 train 0.04945 val bce 0.58878 val F1@.5 0.6154 best 5 566s
+A1_M2_noedge_AUG 160 train 0.05059 val bce 8.38483 val F1@.5 0.224 best 5 647s
+A1_M2_noedge_AUG 180 train 0.02886 val bce 1.1273 val F1@.5 0.0 best 5 731s
+A1_M2_noedge_AUG 200 train 0.03373 val bce 4.33257 val F1@.5 0.28 best 5 807s
+DONE A1_M2_noedge_AUG {"val_bce": 0.150292846127453, "val_f1": 0.8, "val_ap": 0.7562844419210879}
+M0_native_AUG 1 train 0.61798 val bce 0.44774 val F1@.5 0.0 best 1 8s
+M0_native_AUG 20 train 0.37429 val bce 0.36779 val F1@.5 0.0 best 19 158s
+M0_native_AUG 40 train 0.36563 val bce 0.36016 val F1@.5 0.0 best 40 317s
+M0_native_AUG 60 train 0.36005 val bce 0.35476 val F1@.5 0.0 best 60 470s
+M0_native_AUG 80 train 0.35445 val bce 0.35052 val F1@.5 0.0 best 80 646s
+M0_native_AUG 100 train 0.34732 val bce 0.34472 val F1@.5 0.0 best 99 806s
+M0_native_AUG 120 train 0.3402 val bce 0.33833 val F1@.5 0.0 best 117 967s
+M0_native_AUG 140 train 0.30514 val bce 0.31849 val F1@.5 0.0 best 139 1125s
+M0_native_AUG 160 train 0.29879 val bce 0.26701 val F1@.5 0.0 best 160 1284s
+M0_native_AUG 180 train 0.26023 val bce 0.24495 val F1@.5 0.0 best 180 1438s
+M0_native_AUG 200 train 0.24747 val bce 0.23565 val F1@.5 0.1333 best 199 1596s
+DONE M0_native_AUG {"val_bce": 0.23136208021742666, "val_f1": 0.13333333333333333, "val_ap": 0.7678896941501984}
+      config drug  best_epoch  val_bce  val_auroc   val_ap  val_f1_050  val_recall_050  val_precision_050  val_f1_prior  val_recall_prior  val_vme_050  val_me_050  train_f1_050  dead_head_units  max_prob_cohort
+A1_M2_noedge  CHL          20 0.228708   0.904586 0.585854    0.545455        0.461538           0.666667      0.625000          0.769231     0.538462    0.028846      0.670886                1         0.985993
+A2_M3_noedge  CHL          78 0.230417   0.875740 0.650114    0.444444        0.307692           0.800000      0.473684          0.692308     0.692308    0.009615      0.794702                0         1.000000
+   M0_native  CHL         193 0.292256   0.832840 0.450409    0.000000        0.000000           0.000000      0.512821          0.769231     1.000000    0.000000      0.000000               38         0.434351
+     M1_norm  CHL         140 0.190407   0.911243 0.717817    0.720000        0.692308           0.750000      0.555556          0.769231     0.307692    0.028846      0.662791                0         0.999784
+  M2_moments  CHL          43 0.207169   0.880178 0.726192    0.636364        0.538462           0.777778      0.540541          0.769231     0.461538    0.019231      0.625850                0         0.955648
+ M3_weighted  CHL          45 0.207263   0.920858 0.637738    0.615385        0.615385           0.615385      0.555556          0.769231     0.384615    0.048077      0.770053                0         0.999883
+     M1_norm  AUG          37 0.152709   0.970874 0.802368    0.720000        0.642857           0.818182      0.685714          0.857143     0.357143    0.019417      0.732558                0         0.978445
+ M3_weighted  AUG           8 0.166148   0.950069 0.737221    0.636364        0.500000           0.875000      0.727273          0.857143     0.500000    0.009709      0.705202                0         0.943561
+  M2_moments  AUG           5 0.142650   0.973648 0.801567    0.814815        0.785714           0.846154      0.650000          0.928571     0.214286    0.019417      0.757009                0         0.978654
+A2_M3_noedge  AUG          17 0.169350   0.920943 0.755788    0.814815        0.785714           0.846154      0.774194          0.857143     0.214286    0.019417      0.851485                0         0.992049
+A1_M2_noedge  AUG           5 0.150293   0.946602 0.756284    0.800000        0.714286           0.909091      0.727273          0.857143     0.285714    0.009709      0.697674                0         0.946662
+   M0_native  AUG         199 0.231362   0.911234 0.767890    0.133333        0.071429           1.000000      0.553191          0.928571     0.928571    0.000000      0.176991               36         0.501045

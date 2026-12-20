@@ -1,0 +1,31 @@
+o,nhanh,k,gia_tri
+Coverage,split conformal,2,0.8650507697346872
+Coverage,split conformal,3,0.8478413302614445
+Coverage,split conformal,4,0.8637612877895563
+Coverage,split conformal,5,0.8713263727764888
+Coverage,split conformal,7,0.8765420560747663
+Coverage,pooled cross lineage,2,0.9262388818297331
+Coverage,pooled cross lineage,3,0.8937526969362803
+Coverage,pooled cross lineage,4,0.8914212910532276
+Coverage,pooled cross lineage,5,0.9089252336448598
+Coverage,pooled cross lineage,7,0.9114018691588786
+Coverage,pooled plus weighted,2,0.9581321473951715
+Coverage,pooled plus weighted,3,0.9463489475955315
+Coverage,pooled plus weighted,4,0.9293601359003397
+Coverage,pooled plus weighted,5,0.9378971962616822
+Coverage,pooled plus weighted,7,0.935607476635514
+Share of sets covering the whole grid,split conformal,2,0.0
+Share of sets covering the whole grid,split conformal,3,0.0013522989081438445
+Share of sets covering the whole grid,split conformal,4,0.0
+Share of sets covering the whole grid,split conformal,5,0.008797370456303171
+Share of sets covering the whole grid,split conformal,7,0.013925233644859814
+Share of sets covering the whole grid,pooled cross lineage,2,0.08202033036848792
+Share of sets covering the whole grid,pooled cross lineage,3,0.06501414393249269
+Share of sets covering the whole grid,pooled cross lineage,4,0.025339750849377122
+Share of sets covering the whole grid,pooled cross lineage,5,0.010140186915887849
+Share of sets covering the whole grid,pooled cross lineage,7,0.007009345794392522
+Share of sets covering the whole grid,pooled plus weighted,2,0.3748411689961881
+Share of sets covering the whole grid,pooled plus weighted,3,0.30268015534352977
+Share of sets covering the whole grid,pooled plus weighted,4,0.14481879954699883
+Share of sets covering the whole grid,pooled plus weighted,5,0.129018691588785
+Share of sets covering the whole grid,pooled plus weighted,7,0.07327102803738315

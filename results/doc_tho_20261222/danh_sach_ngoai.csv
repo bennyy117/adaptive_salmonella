@@ -1,0 +1,49 @@
+bo_gen,thuoc,nhom,ho_trong_luat,tap_allele,sinh_doi_cua,sra,samn,serovar
+590.12350,AMP,bo_sot,,,,SRR3056931,SAMN04370507,Infantis
+590.14838,AMP,bo_sot,,,,SRR3182552,SAMN04217429,Enteritidis
+590.12900,AMP,bo_sot,,,,SRR3664711,SAMN05201830,Saintpaul
+149539.886,AMP,bo_sot,,,,,SAMN06050730,Enteritidis
+58712.80,AMP,bo_sot,,,,,SAMN08514400,Anatum
+590.14838,AXO,bo_sot,,,,SRR3182552,SAMN04217429,Enteritidis
+590.15276,AXO,bo_sot,,,,SRR3184189,SAMN04255154,Enteritidis
+58712.80,CHL,bo_sot,,,,,SAMN08514400,Anatum
+590.12643,FIS,bo_sot,,,,SRR3136894,SAMN04255122,Heidelberg
+590.14838,FIS,bo_sot,,,,SRR3182552,SAMN04217429,Enteritidis
+590.16068,FIS,bo_sot,,,,SRR3194564,SAMN04218090,Enteritidis
+590.16138,FIS,bo_sot,,,,SRR3194571,SAMN04218109,Enteritidis
+58712.80,FIS,bo_sot,,,,,SAMN08514400,Anatum
+108619.182,FIS,bo_sot,,,,,SAMN08514440,Newport
+108619.181,FIS,bo_sot,,,,,SAMN08514433,Newport
+590.14838,FOX,bo_sot,,,,SRR3182552,SAMN04217429,Enteritidis
+590.12643,TET,bo_sot,,,,SRR3136894,SAMN04255122,Heidelberg
+590.14838,TET,bo_sot,,,,SRR3182552,SAMN04217429,Enteritidis
+590.16068,TET,bo_sot,,,,SRR3194564,SAMN04218090,Enteritidis
+590.16138,TET,bo_sot,,,,SRR3194571,SAMN04218109,Enteritidis
+590.13676,TET,bo_sot,,,,SRR3224091,SAMN02894147,Saintpaul
+590.15818,TET,bo_sot,,,,SRR3295878,SAMN04577425,Anatum
+590.12900,TET,bo_sot,,,,SRR3664711,SAMN05201830,Saintpaul
+149539.886,TET,bo_sot,,,,,SAMN06050730,Enteritidis
+58712.80,TET,bo_sot,,,,,SAMN08514400,Anatum
+590.13233,AMP,dung_khang,blaTEM,aac(3)-VIa aadA1 blaTEM-1 sul1,,SRR3146662,SAMN04255133,Saintpaul
+28901.22512,AMP,dung_khang,blaCTX-M,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A),,SRR14145361,SAMN18620154,Infantis
+590.15512,AMP,dung_khang,blaTEM,aadA2 ant(2'')-Ia blaTEM-1 sul1,,SRR1257301,SAMN02640930,Saintpaul
+590.12873,TET,dung_khang,tet,aph(3'')-Ib aph(6)-Id tet(B),,SRR3664683,SAMN05201806,Kentucky
+590.12822,AMP,dung_khang,blaTEM,aac(3)-IId aadA1 blaTEM-1 tet(A),,SRR3664632,SAMN05201769,Anatum
+590.13559,TET,dung_khang,tet,mcr-9.1 tet(B),,SRR1805680,SAMN02777820,Saintpaul
+590.16060,AMP,dung_khang,blaTEM,aadA2 ant(2'')-Ia blaTEM-1 sul1,,SRR2533584,SAMN02777783,Saintpaul
+590.14331,AMP,dung_khang,blaHERA,aac(3)-VIa aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 ble fosA7 sul1 tet(B),,SRR2085784,SAMN03276099,Heidelberg
+108619.51,AMP,dung_khang,blaCMY,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A),,,SAMN04394805,Newport
+611.422,AMP,dung_khang,blaCMY,blaCMY-2 fosA7,,,SAMN12648954,Heidelberg
+108619.17,FIS,sinh_doi_khong_khang,,,108619.181,SRR2567031,SAMN03894229,Newport
+108619.149,FIS,sinh_doi_khong_khang,,,108619.182,,SAMN08514299,Newport
+590.13217,AMP,sinh_doi_khong_khang,,,149539.886,SRR1181525,SAMN02640779,Enteritidis
+28901.22202,AMP,sinh_doi_khong_khang,,,58712.80,SRR14142890,SAMN18617624,Anatum
+595.46,AMP,sinh_doi_khong_khang,,,590.12350,SRR3664606,SAMN02699279,Infantis
+590.14165,FIS,sinh_doi_khong_khang,,,590.12643,SRR3664861,SAMN05201948,Heidelberg
+590.12780,AMP,sinh_doi_khong_khang,,,590.12900,SRR3606700,SAMN04255315,Saintpaul
+590.16179,TET,sinh_doi_khong_khang,,,590.13676,SRR3111265,SAMN04224330,Saintpaul
+590.13400,AMP,sinh_doi_khong_khang,,,590.14838,SRR1181547,SAMN02640791,Enteritidis
+590.13188,AXO,sinh_doi_khong_khang,,,590.15276,SRR3665100,SAMN05201586,Enteritidis
+28901.22499,TET,sinh_doi_khong_khang,,,590.15818,SRR14143506,SAMN18618156,Anatum
+590.13475,FIS,sinh_doi_khong_khang,,,590.16068,SRR3932949,SAMN05416443,Enteritidis
+590.13509,FIS,sinh_doi_khong_khang,,,590.16138,SRR3664811,SAMN05201909,Enteritidis

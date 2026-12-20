@@ -1,0 +1,108 @@
+U1 noi duoc: noi bo 1167/1167 = 1.0000, ngoai 2518/2675 = 0.9413
+bo gen ngoai khong noi duoc, theo serovar: {'Kentucky': 100, 'Infantis': 19, 'Saintpaul': 12, 'Enteritidis': 9, 'Heidelberg': 7, 'Montevideo': 6, 'Newport': 3, 'Anatum': 1}
+U2 qac o noi bo: U-AMR 0.0000, U-AMR+stress 0.0900; o ngoai U-AMR+stress 0.1426
+
+U5 NCBI so voi chu giai lai theo ten product, bo gen ngoai noi duoc:
+  family   ncbi  reannot_product  agree  ndaro_old
+ blaCARB 0.0183           0.0183 1.0000     0.0183
+  blaCMY 0.0683           0.0683 1.0000     0.0687
+blaCTX-M 0.0203           0.0203 1.0000     0.0203
+  blaFOX 0.0004           0.0004 1.0000        NaN
+ blaHERA 0.0091           0.0095 0.9996     0.0095
+  blaOXA 0.0004           0.0004 1.0000     0.0004
+  blaSHV 0.0008           0.0008 1.0000     0.0008
+  blaTEM 0.1358           0.1354 0.9996     0.1358
+     cat 0.0020           0.0020 1.0000     0.0020
+    cmlA 0.0028           0.0028 1.0000     0.0028
+    floR 0.0659           0.0659 1.0000     0.0659
+     sul 0.1763           0.1767 0.9996     0.0488
+     tet 0.3884           0.3888 0.9996     0.3896
+
+===== U3 chuyen vao Typhimurium, du moi ho, khong bo khong che =====
+vme
+space   U-AMR  U-AMR+stress  hai_pipeline_sul_va
+drug                                            
+AMP    0.1457        0.1457               0.4724
+AUG    0.0704        0.0704               0.0704
+AXO    0.0704        0.0704               0.0563
+CHL    0.0435        0.0435               0.0348
+FIS    0.0435        0.0531               0.6473
+FOX    0.0317        0.0317               0.0317
+TET    0.0462        0.0462               0.0513
+me
+space   U-AMR  U-AMR+stress  hai_pipeline_sul_va
+drug                                            
+AMP    0.0041        0.0041               0.0000
+AUG    0.0000        0.0000               0.0000
+AXO    0.0009        0.0009               0.0000
+CHL    0.0154        0.0038               0.0067
+FIS    0.0052        0.0052               0.0010
+FOX    0.0000        0.0000               0.0000
+TET    0.0041        0.0041               0.0010
+ap
+space   U-AMR  U-AMR+stress  hai_pipeline_sul_va
+drug                                            
+AMP    0.9363        0.9398               0.9476
+AUG    0.9773        0.9728               0.9647
+AXO    0.9725        0.9724               0.9733
+CHL    0.9777        0.9780               0.9803
+FIS    0.9645        0.9618               0.9586
+FOX    0.9799        0.9799               0.9737
+TET    0.9556        0.9549               0.9526
+                         ap     vme      me
+space                                      
+U-AMR                0.9663  0.0645  0.0043
+U-AMR+stress         0.9657  0.0659  0.0026
+hai_pipeline_sul_va  0.9644  0.1949  0.0013
+
+trong so, chuyen vao Typhimurium:
+       space drug  intercept                                                                              top
+       U-AMR  AMP     -5.147 blaCMY +6.98, blaTEM +6.51, floR +3.46, blaCARB +1.76, aadA +1.62, blaHERA +1.52
+       U-AMR  FIS     -5.501       sul +6.73, aadA +2.48, gyrA -1.68, blaCTX-M -1.34, ant +1.19, blaCMY +1.17
+U-AMR+stress  AMP     -5.200  blaCMY +7.04, blaTEM +6.60, floR +3.39, blaCARB +1.83, blaHERA +1.40, qac +1.34
+U-AMR+stress  FIS     -5.456       sul +5.92, qac +2.58, gyrA -2.04, blaCTX-M -1.44, blaCMY +1.33, aadA +1.26
+
+===== U6 chieu nguoc =====
+nhan broth: VME
+space   U-AMR  U-AMR+stress  hai_pipeline_sul_va
+drug                                            
+AMP    0.2637        0.2857               0.0549
+AUG    0.0294        0.0294               0.0000
+AXO    0.1282        0.1282               0.1026
+CHL    0.0323        0.0323               0.0645
+FIS    0.0930        0.0930               0.0930
+FOX    0.0303        0.0303               0.0000
+TET    0.0068        0.0068               0.0068
+                         ap     vme      me
+space                                      
+U-AMR                0.9676  0.0834  0.0048
+U-AMR+stress         0.9645  0.0865  0.0048
+hai_pipeline_sul_va  0.9544  0.0460  0.0048
+nhan all: VME
+space   U-AMR  U-AMR+stress  hai_pipeline_sul_va
+drug                                            
+AMP    0.1507        0.1562               0.0257
+AUG    0.0233        0.0233               0.0058
+AXO    0.3045        0.3045               0.3004
+CHL    0.5567        0.5567               0.5644
+FIS    0.0143        0.0143               0.0119
+FOX    0.0233        0.0233               0.0058
+TET    0.0095        0.0095               0.0063
+                         ap     vme      me
+space                                      
+U-AMR                0.8978  0.1546  0.0086
+U-AMR+stress         0.8973  0.1554  0.0096
+hai_pipeline_sul_va  0.9102  0.1315  0.0087
+
+===== phan xu A5 =====
+         code  value  passed     rule
+    U1_noi_bo 1.0000    True  >= 0.95
+     U1_ngoai 0.9413    True  >= 0.90
+           U2 0.0900   False  >= 0.10
+           U5 0.9996    True  >= 0.97
+U3_trung_binh 0.0645    True  <= 0.08
+       U3_FIS 0.0435    True  <= 0.10
+       U3_AMP 0.1457    True  <= 0.15
+           U3 1.0000    True    ca ba
+           U4 0.9663    True >= 0.955
+           U6 0.0834   False  <= 0.08

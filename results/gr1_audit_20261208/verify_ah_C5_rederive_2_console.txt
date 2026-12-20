@@ -1,0 +1,114 @@
+cohort: N = 1167, cu (2015-2016) = 454, muc nen = 0.389032
+token kieu hinh: ['A', 'Au', 'Azm', 'C', 'Cip', 'Col', 'Cot', 'Cx', 'Fox', 'Gen', 'Nal', 'S', 'Su', 'T', 'Tio']
+token du doan cua NARMS: ['A', 'Au', 'Azm', 'C', 'Cip(I/R)', 'Cot', 'Cx', 'Ery', 'Fos', 'Fox', 'Gen', 'Hyg', 'Kan', 'Lin', 'Nal', 'Rif', 'S', 'Su', 'T', 'Tio', 'Tmp', 'To']
+
+theo lop: khang kieu hinh | co gene (cot determinant) | hut | thua || NARMS du doan khang | hut | thua
+  BL: 199 | 188 | 12 | 1 || 188 | 12 | 1
+  C: 115 | 112 | 3 | 0 || 112 | 3 | 0
+  Su: 207 | 202 | 8 | 3 || 202 | 8 | 3
+  T: 195 | 186 | 10 | 1 || 186 | 10 | 1
+  Gen: 13 | 16 | 3 | 6 || 18 | 2 | 7
+  Cot: 23 | 24 | 1 | 2 || 22 | 3 | 2
+
+=== S20: bo gen co it nhat mot lop khang (6 lop) ma cot determinant cua NARMS khong giai thich ===
+     Specimen ID   nam Region Name Resistance Pattern    lop_hut                                                                                                                       Resistance Determinants
+13   2015AM-0169  2015    Region 6                AST       BL T                                                                                                                      No determinants detected
+12   2015AM-0170  2015    Region 6                 AT       BL T                                                                                                                      No determinants detected
+15   2015AM-0171  2015    Region 6                AST       BL T                                                                                                                      No determinants detected
+28   2015AM-0361  2015    Region 2                SSu         Su                                                                                                                      No determinants detected
+27   2015AM-0362  2015    Region 2                  T          T                                                                                                                      No determinants detected
+47   2015AM-0648  2015    Region 4    ACSSuTCipNalCot        Cot                                                                                 aadA2 blaCARB-2 floR gyrA(87) gyrB(466) parC(84) sul1 tet(G) 
+115  2015AM-1935  2015   Region 10              ASGen     BL Gen                                                                                                                      No determinants detected
+176  2015AM-2808  2015    Region 4               SSuT       Su T                                                                                                                      No determinants detected
+185  2015AM-3013  2015    Region 3             ACSSuT  BL C Su T                                                                                                                      No determinants detected
+189  2015AM-3278  2015    Region 3              ASSuT    BL Su T                                                                                                                      No determinants detected
+188  2015AM-3339  2015   Region 10                  A         BL                                                                                                                      No determinants detected
+218  2015AM-3587  2015    Region 4                ASu      BL Su                                                                                                                      No determinants detected
+286  2016AM-1392  2016    Region 5                 AS         BL                                                                                                                      No determinants detected
+285  2016AM-1393  2016    Region 5               SSuT       Su T                                                                                                                      No determinants detected
+300  2016AM-2327  2016    Region 6     ACSSuTCxGenCot        Gen  aac(6')-Ib-cr aac(6')-Ib3 aac(6')-IIc aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaSHV-12 blaTEM-1B catA2 dfrA19 ere(A) qnrB2 sul1 sul2 tet(D) 
+351  2016AM-2416  2016    Region 4                  A         BL                                                                                                                      No determinants detected
+352  2016AM-2417  2016    Region 4                  A         BL                                                                                                                      No determinants detected
+455  2016AM-3908  2016    Region 4      ACSSuTAuCxFox          C                                                                                                                         blaCMY-2 sul2 tet(A) 
+773  2019AM-1167  2019    Region 6            SSuTGen   Su T Gen                                                                                                                      No determinants detected
+864  2019AM-3554  2019    Region 4      ACSSuTAuCxFox  BL C Su T                                                                                                                      No determinants detected
+so bo gen: 20 | phan bo so lop hut: {1: 9, 2: 7, 3: 2, 4: 2}
+theo nam: {2015: 12, 2016: 6, 2019: 2} | cu: 18 tren 20
+cot determinant trong: 17 tren 20
+theo vung: {'Region 4': 7, 'Region 6': 5, 'Region 2': 2, 'Region 10': 2, 'Region 3': 2, 'Region 5': 2}
+
+=== so sanh cac dinh nghia ===
+S20 (6 lop, cot determinant): 20 bo gen, cu 18, theo nam {2015: 12, 2016: 6, 2019: 2}
+S19 (6 lop, Gen tinh ca aac(6')-IIc): 19 bo gen, cu 17, theo nam {2015: 12, 2016: 5, 2019: 2}
+     chi S20: ['2016AM-2327'] | chi tap nay: []
+S21n (6 lop, theo du doan cua NARMS): 21 bo gen, cu 18, theo nam {2015: 12, 2016: 6, 2017: 1, 2019: 2}
+     chi S20: [] | chi tap nay: ['2017AM-2318']
+S18 (4 lop, cot determinant): 18 bo gen, cu 16, theo nam {2015: 11, 2016: 5, 2019: 2}
+     chi S20: ['2015AM-0648', '2016AM-2327'] | chi tap nay: []
+A21 (co o bo sot theo luat sua, 7 thuoc): 21 bo gen, cu 18, theo nam {2015: 12, 2016: 6, 2017: 1, 2018: 1, 2019: 1}
+     chi S20: ['2015AM-0648', '2016AM-2327', '2019AM-1167'] | chi tap nay: ['2015AM-0658', '2016AM-2553', '2017AM-2318', '2018AM-2717']
+S17 (giu 34 o khong gene = A21 giao S18): 17 bo gen, cu 16, theo nam {2015: 11, 2016: 5, 2019: 1}
+     chi S20: ['2015AM-0648', '2016AM-2327', '2019AM-1167'] | chi tap nay: []
+
+=== p theo tung khung tham chieu ===
+--- S20 (6 lop, cot determinant): 18/20
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 3.159e-06, 2 phia 3.159e-06 | sieu boi (= Fisher) 1 phia 2.634e-06, 2 phia 2.634e-06
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 1.181e-04, 2 phia 1.536e-04 | sieu boi (= Fisher) 1 phia 6.631e-05, 2 phia 8.532e-05
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 1.181e-04, 2 phia 1.536e-04 | sieu boi (= Fisher) 1 phia 6.631e-05, 2 phia 8.532e-05
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 1.181e-04, 2 phia 1.536e-04 | sieu boi (= Fisher) 1 phia 6.631e-05, 2 phia 8.532e-05
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 1.035e-04, 2 phia 1.442e-04 | sieu boi (= Fisher) 1 phia 6.121e-05, 2 phia 8.467e-05
+--- S19 (6 lop, Gen tinh ca aac(6')-IIc): 17/19
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 7.335e-06, 2 phia 7.335e-06 | sieu boi (= Fisher) 1 phia 6.252e-06, 2 phia 6.252e-06
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 2.208e-04, 2 phia 2.864e-04 | sieu boi (= Fisher) 1 phia 1.334e-04, 2 phia 1.711e-04
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 2.208e-04, 2 phia 2.864e-04 | sieu boi (= Fisher) 1 phia 1.334e-04, 2 phia 1.711e-04
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 2.208e-04, 2 phia 2.864e-04 | sieu boi (= Fisher) 1 phia 1.334e-04, 2 phia 1.711e-04
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 1.952e-04, 2 phia 2.697e-04 | sieu boi (= Fisher) 1 phia 1.233e-04, 2 phia 1.691e-04
+--- S21n (6 lop, theo du doan cua NARMS): 18/21
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 1.399e-05, 2 phia 1.399e-05 | sieu boi (= Fisher) 1 phia 1.182e-05, 2 phia 1.182e-05
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 3.968e-04, 2 phia 6.134e-04 | sieu boi (= Fisher) 1 phia 2.479e-04, 2 phia 3.807e-04
+--- S18 (4 lop, cot determinant): 16/18
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 1.694e-05, 2 phia 1.694e-05 | sieu boi (= Fisher) 1 phia 1.473e-05, 2 phia 1.473e-05
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.107e-04, 2 phia 5.315e-04 | sieu boi (= Fisher) 1 phia 2.656e-04, 2 phia 3.398e-04
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.107e-04, 2 phia 5.315e-04 | sieu boi (= Fisher) 1 phia 2.656e-04, 2 phia 3.398e-04
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.107e-04, 2 phia 5.315e-04 | sieu boi (= Fisher) 1 phia 2.656e-04, 2 phia 3.398e-04
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 3.660e-04, 2 phia 5.022e-04 | sieu boi (= Fisher) 1 phia 2.459e-04, 2 phia 3.346e-04
+--- A21 (co o bo sot theo luat sua, 7 thuoc): 18/21
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 1.399e-05, 2 phia 1.399e-05 | sieu boi (= Fisher) 1 phia 1.182e-05, 2 phia 1.182e-05
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 4.494e-04, 2 phia 6.401e-04 | sieu boi (= Fisher) 1 phia 2.684e-04, 2 phia 3.776e-04
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 3.968e-04, 2 phia 6.134e-04 | sieu boi (= Fisher) 1 phia 2.479e-04, 2 phia 3.807e-04
+--- S17 (giu 34 o khong gene = A21 giao S18): 16/17
+   [ca cohort] nen 454/1167 = 0.3890 | nhi thuc 1 phia 2.966e-06, 2 phia 2.966e-06 | sieu boi (= Fisher) 1 phia 2.549e-06, 2 phia 2.549e-06
+   [khang >=1 trong 7 thuoc chinh (Concl)] nen 120/248 = 0.4839 | nhi thuc 1 phia 8.360e-05, 2 phia 9.669e-05 | sieu boi (= Fisher) 1 phia 5.111e-05, 2 phia 5.866e-05
+   [khang >=1 trong 4 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 8.360e-05, 2 phia 9.669e-05 | sieu boi (= Fisher) 1 phia 5.111e-05, 2 phia 5.866e-05
+   [khang >=1 trong 6 lop (pattern)] nen 120/248 = 0.4839 | nhi thuc 1 phia 8.360e-05, 2 phia 9.669e-05 | sieu boi (= Fisher) 1 phia 5.111e-05, 2 phia 5.866e-05
+   [Resistance Pattern khac rong] nen 132/275 = 0.4800 | nhi thuc 1 phia 7.401e-05, 2 phia 8.887e-05 | sieu boi (= Fisher) 1 phia 4.726e-05, 2 phia 5.641e-05
+
+doi chieu scipy tren S20 (18/20): binomtest 1 phia 3.1591e-06 | 2 phia 3.1591e-06 | hypergeom.sf 2.6343e-06
+Fisher 2x2 trong 248 bo gen khang 7 thuoc: [[18,2],[102,126]] 1 phia 6.6311e-05 | 2 phia 8.5318e-05
+Fisher 2x2 ca cohort: [[18,2],[436,711]] 1 phia 2.6343e-06 | 2 phia 2.6343e-06
+
+mo phong rut 20 bo gen khong hoan lai tu ca cohort, 80,000,000 lan: 211 lan >= 18 -> p = 2.638e-06
+mo phong nhi thuc n = 20, p = 0.3890, 80,000,000 lan: 222 lan >= 18 -> p = 2.775e-06
+mo phong rut 20 tu 248 bo gen khang (cu 120), 20,000,000 lan: 1341 lan -> p = 6.705e-05
+
+=== theo nam: S20 va S17 tren bo gen khang 7 thuoc va tren ca cohort ===
+        n  khang7  S20  S17  ti_le_khang  S20_tren_khang  S20_tren_n
+nam                                                                 
+2015  217      56   12   11       0.2581          0.2143      0.0553
+2016  237      64    6    5       0.2700          0.0938      0.0253
+2017  118      23    0    0       0.1949          0.0000      0.0000
+2018  165      31    0    0       0.1879          0.0000      0.0000
+2019  135      27    2    1       0.2000          0.0741      0.0148
+2020  144      21    0    0       0.1458          0.0000      0.0000
+2021  102      15    0    0       0.1471          0.0000      0.0000
+2022   49      11    0    0       0.2245          0.0000      0.0000
+ti le khang: cu 120/454 = 0.2643 | moi 128/713 = 0.1795
+ti le bo gen S20 tren bo gen khang: cu 18/120 = 0.1500 | moi 2/128 = 0.0156
+ti le bo gen S20 tren ca cohort: cu 18/454 = 0.0396 | moi 2/713 = 0.0028
+
+da luu verify_ah_C5_rederive_2_pvalues.csv, verify_ah_C5_rederive_2_20_genomes.csv, verify_ah_C5_rederive_2_membership.csv

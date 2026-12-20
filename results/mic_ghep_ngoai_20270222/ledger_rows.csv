@@ -1,0 +1,12 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAL,HAL1,91,80,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"R bo sot 70/2172 = 0,0322, vach 0,05"
+HAL,HAL2,91,75,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"R bo sot sulfisoxazole 21/1088 = 0,0193, vach 0,05"
+HAL,HAL3,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,R bo sot 70 ca so voi quy tac 49
+HAL,HAL4,91,65,truot,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"ghep bo sot 41/2172 = 0,0189, vach 0,0150"
+HAL,HAL5,91,80,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"mat chac 32/14683 = 0,0022, vach 0,02"
+HAL,HAL6,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"gia 32/29 = 1,10 loi goi moi ca, vach 10"
+HAL,HAL7,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"troi o 7 tren 7 thuoc; gia tren ca nhay lon nhat 0,0014"
+HAL,HAL8,91,65,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"troi o 10 tren 10 nhom; gia tren ca nhay lon nhat 0,0015 (Senftenberg)"
+HAL,HAL9,91,85,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,ghep 41 so voi S 81
+HAL,HAL10,91,60,truot,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"doi chung ghep bo sot 24/502 = 0,0478, vach 0,03"
+HAL,HAL11,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"S bo sot 81/2172 = 0,0373, vach 0,05"

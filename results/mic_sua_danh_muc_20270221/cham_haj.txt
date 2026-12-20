@@ -1,0 +1,45 @@
+=== nhat quan: loi goi cua duong ong phai trung voi da luu ===
+  co trong so: bo sot 0.0222 (phai 0,0222), dam quyet 0.7504 (phai 0,7504)
+
+=== HAE lam lai voi danh muc may ===
+  nen          mang 607 ca, bo sot 21 (0.0346) | thieu 24 ca, bo sot  9 (0.3750) | ti so 10.8
+  co_trong_so  mang 607 ca, bo sot  6 (0.0099) | thieu 24 ca, bo sot  8 (0.3333) | ti so 33.7
+  trong 14 ca con bi bo sot, THIEU co che: 8
+  cac ca thieu co che bi bo sot, theo thuoc va dong:
+thuoc                        cham       
+amoxicillin/clavulanic acid  Enteritidis    1
+cefoxitin                    Enteritidis    1
+gentamicin                   Enteritidis    1
+                             Heidelberg     1
+                             Saintpaul      2
+nalidixic acid               Infantis       1
+                             Newport        1
+
+=== QUY TAC GENE theo danh muc may ===
+                      thuoc    n  n_khang  n_chac  n_bo_sot
+amoxicillin/clavulanic acid 1615      152    1476        16
+                  cefoxitin 1676      132    1527         1
+            chloramphenicol 1677       66    1609         0
+              ciprofloxacin 1677        2    1652         0
+             nalidixic acid 1677       23    1652         3
+                 gentamicin 1677      256    1369         4
+  gop: dam quyet 0.9286 (9285), bo sot 0.0380 (24)
+  duong ong co trong so: dam quyet 0.7504, bo sot 0.0222 (14)
+  danh doi: bo 1782 loi goi chac de bat them 10 ca khang = 178 xet nghiem moi ca
+
+=== HAF lam lai (bo hai dong, don vi bo gene) ===
+  nen          gop           mang 607/0.0727  thieu 24/0.3810  ti so 5.2
+  nen          Saintpaul     mang  98/0.0233  thieu 13/0.2198  ti so 9.4
+  nen          bay dong kia  mang 509/0.0822  thieu 11/0.5714  ti so 6.9
+  co_trong_so  gop           mang 607/0.0157  thieu 24/0.3631  ti so 23.1
+  co_trong_so  Saintpaul     mang  98/0.0015  thieu 13/0.1868  ti so 128.2
+  co_trong_so  bay dong kia  mang 509/0.0185  thieu 11/0.5714  ti so 30.9
+
+=== CHAM ===
+HAJ1 thieu cao hon mang: 0.3333 vs 0.0099 -> DAT
+HAJ2 ti so tu 10: 33.7 -> DAT
+HAJ3 trong so cat nhom mang nhieu hon nhom thieu: 0.714 vs 0.111 -> DAT
+HAJ4 doi chac te hon 48 (tuc tren 48): 178 -> DAT
+HAJ5 quy tac dam quyet tu 0,9035: 0.9286 -> DAT
+HAJ6 bay dong kia, thieu cao hon mang: 0.5714 vs 0.0185 -> DAT  (n thieu 11)
+tang Saintpaul: thieu 13, mang 98, nguong 15 moi ben -> KHONG PHAI PHEP THU

@@ -1,0 +1,49 @@
+============================== bat doi xung A = muc phat thoi ky cu tru muc phat thoi ky moi
+                                     phat_cu  phat_moi       A    dau
+cau             nguong                                               
+L1 C trung thuc 0,5                   0.0218    0.0630 -0.0412     am
+                khop nen huan luyen   0.0024    0.0177 -0.0153     am
+                khop nen that         0.0048    0.0551 -0.0503     am
+                than                  0.0000    0.0591 -0.0591     am
+L1 C=3          0,5                   0.0073    0.0610 -0.0538     am
+                khop nen huan luyen   0.0024    0.0197 -0.0173     am
+                khop nen that         0.0000    0.0669 -0.0669     am
+                than                 -0.0073    0.0689 -0.0762     am
+L2 C=1          0,5                   0.1186    0.0079  0.1108  duong
+                khop nen huan luyen   0.0169    0.0374 -0.0205     am
+                khop nen that         0.0387    0.0236  0.0151  duong
+                than                  0.0363    0.0374 -0.0011     am
+
+dot P bao A chung +0,164 (muc phat +0,1732 va +0,0088)
+
+============================== dai luong khong qua mo hinh
+thoi ky cu 454 bo gen, 120 khang it nhat mot thuoc | thoi ky moi 713 bo gen, 128 khang
+ti le kieu gene chua tung thay o thoi ky kia: thoi ky cu 0.2333 | thoi ky moi 0.2031
+so kieu gene khac nhau trong nhom khang: cu 42 | moi 42 | chung 18
+ti le khang gop bay thuoc: thoi ky cu 0.1321 | thoi ky moi 0.1026 | chenh +0.0295
+
+============================== cham du doan
+BG1 du doan: voi L1 C chon trung thuc o nguong 0,5, A am -> -0.0412 -> dat
+BG2 du doan: voi L2 o cat khop nen that, |A| nho hon mot nua |A| o nguong 0,5 -> 0.0151 so voi 0.0554 (|A| o 0,5 la 0.1108) -> dat
+BG3 (khong phai phep thu moi) du doan: luat bo sot nhieu hon o thoi ky cu -> 0,0702 so voi 0,0177 -> dat
+BG4 du doan: ti le kieu gene chua tung thay cao hon o thoi ky cu -> 0.2333 so voi 0.2031 -> dat
+BG5 du doan: dau cua A khong dong nhat trong 12 o -> {'am': np.int64(10), 'duong': np.int64(2)} -> dat
+BG6 du doan: |A| lon nhat o L2 nguong 0,5 -> lon nhat la ('L2 C=1', '0,5') voi |A| 0.1108 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) muc phat hai thoi ky cho tung cau hinh o nguong 0,5, dat canh luat tra gene:
+   L2 C=1: phat cu +0.1186, phat moi +0.0079, A +0.1108
+   L1 C trung thuc: phat cu +0.0218, phat moi +0.0630, A -0.0412
+   L1 C=3: phat cu +0.0073, phat moi +0.0610, A -0.0538
+   luat tra gene: phat 0 o ca hai thoi ky (khong huan luyen), bo sot 0,0702 va 0,0177
+(b) kieu gene chua tung thay, tinh rieng cho bo gen khang va bo gen nhay:
+   khang: cu 0.2333 | moi 0.2031
+   nhay: cu 0.0090 | moi 0.0154
+(c) bo gen trong ho gene (khong mang ho nao) theo thoi ky: cu 344 tren 454, moi 572 tren 713
+
+============================== cac hieu so, in ro de phep soat so deck doi chieu duoc
+kieu gene chua tung thay, cu tru moi: +0.0302
+cung dai luong ay o nhom nhay, cu tru moi: -0.0064
+ti le khang gop bay thuoc, cu tru moi: +0.0295
+bo sot cua luat tra gene, cu tru moi: +0.0525
+dot P bao bat doi xung A: +0.164 (viet bang dau cham cho phep soat so)

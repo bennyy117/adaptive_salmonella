@@ -1,0 +1,14 @@
+thuoc bac_mat  cap_lech  tv_luoi_co_nhan  tv_luoi_day  ke_luoi_co_nhan  ke_luoi_day
+  AMP   khong     10836              3.0          3.0           0.0033       0.0033
+  AUG      16       923              4.0          5.0           0.0163       0.0000
+  AXO   khong       914              3.0          3.0           0.0000       0.0000
+  CHL      16      1820              1.0          2.0           0.5522       0.0000
+  FIS   khong      6369              3.0          3.0           0.0011       0.0011
+  FOX      16       913              3.0          4.0           0.0230       0.0000
+  TET       8      8131              2.0          3.0           0.0000       0.0000
+
+gop bay thuoc: 29906 cap lech nhan | ti le ke nhau tren luoi co nhan 0.0362 | tren luoi day 0.0014
+so thuoc mat it nhat mot bac vi du an bo o trung gian: 4
+so thuoc co trung vi duoi 2 tren luoi co nhan: 1 | tren luoi day: 0
+
+CHL: tren luoi co nhan trung vi 1 va 0.5522 cap ke nhau; tren luoi day trung vi 2 va 0.0000 cap ke nhau

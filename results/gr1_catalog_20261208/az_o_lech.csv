@@ -1,0 +1,6 @@
+biosample,thuoc,khoa_1,nhan_1,nguon_1,khoa_2,nhan_2,nguon_2,allele_giong,allele_chenh
+SAMN02699250,STR,590.14173,1,MIC,611.70,0,chu,True,
+SAMN02699256,STR,590.14418,1,MIC,611.77,0,chu,True,
+SAMN03894293,TET,115981.17,0,cu,590.15385,1,cu,True,
+SAMN03988349,STR,28901.9101,0,chu,590.16940,1,MIC,True,
+SAMN05201950,STR,28901.8897,0,chu,590.14216,1,MIC,True,

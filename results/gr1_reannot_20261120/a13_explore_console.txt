@@ -1,0 +1,23 @@
+drug     serovar  n_all  R_all  n_clean  R_clean  prev_all_ext  prev_clean_ext
+ AMP Typhimurium   2518    544      580       91         0.216           0.157
+ AUG Typhimurium   2518    172      339       34         0.068           0.100
+ AXO Typhimurium   2518    243      341       39         0.097           0.114
+ CHL Typhimurium   2518    388      577       31         0.154           0.054
+ FIS Typhimurium   2518    419      340       43         0.166           0.126
+ FOX Typhimurium   2518    172      341       33         0.068           0.097
+ TET Typhimurium   2518    950      577      146         0.377           0.253
+      prev_all_ext  prev_clean_ext
+drug                              
+AMP          0.216           0.158
+AUG          0.063           0.095
+AXO          0.088           0.109
+CHL          0.139           0.052
+FIS          0.160           0.123
+FOX          0.062           0.092
+TET          0.377           0.254
+drug     serovar  n_pos_full  n_miss_sach  n_miss_full
+ AMP    Infantis          54            5           30
+ AMP Typhimurium         199           90           29
+ CHL Typhimurium         115           59            5
+ FIS  Heidelberg          89           18            1
+ FIS Typhimurium         207           38            9

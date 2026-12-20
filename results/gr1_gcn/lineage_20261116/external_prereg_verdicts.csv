@@ -1,0 +1,12 @@
+check,value,target,passed
+H1a precision CMY on FOX >= 0.85,0.989010989010989,0.85,True
+H1b recall CMY on FOX >= 0.60,0.989010989010989,0.6,True
+H2a precision CMY on AXO >= 0.85,0.978021978021978,0.85,True
+H2b recall AXO < recall FOX,0.6544117647058824,0.989010989010989,True
+H3a precision CMY on AMP >= 0.85,0.989010989010989,0.85,True
+H3a precision CMY on AUG >= 0.85,0.989010989010989,0.85,True
+H3b recall AMP < recall FOX,0.2773497688751926,0.989010989010989,True
+H3b recall AUG < recall FOX,0.9523809523809523,0.989010989010989,True
+H4 precision FloR on CHL >= 0.85,1.0,0.85,True
+H5a precision CTX-M on AXO >= 0.85,0.7580645161290323,0.85,False
+H5b FOX resistance among CTX-M without CMY < 0.50,0.0,0.5,True

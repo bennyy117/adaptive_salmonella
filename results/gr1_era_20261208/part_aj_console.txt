@@ -1,0 +1,72 @@
+2518 bo gen ngoai | co nam 2463
+7 serovar du dieu kien: ['Anatum', 'Enteritidis', 'Heidelberg', 'Infantis', 'Montevideo', 'Newport', 'Saintpaul']
+
+24 o moi hinh phat
+    serovar              chieu thuoc  n_tr  n_duong  ti_le_huan  so_nam  phan_nam_lon   R  ti_le_kiem  bo_sot_mh  bo_sot_luat
+     Anatum huan muon kiem som   AMP   130        1      0.0077       3        0.9846  17      0.0791     1.0000       0.1176
+     Anatum huan muon kiem som   TET   130        1      0.0077       3        0.9846 146      0.6791     1.0000       0.0274
+Enteritidis huan muon kiem som   AMP   129       11      0.0853       5        0.5969  23      0.1173     0.8696       0.0870
+Enteritidis huan muon kiem som   TET   125       21      0.1680       4        0.6000  18      0.0923     0.2778       0.2778
+Enteritidis huan som kiem muon   AMP   196       23      0.1173      22        0.2194  11      0.0853     0.0909       0.0000
+Enteritidis huan som kiem muon   TET   195       18      0.0923      22        0.2205  21      0.1680     0.7619       0.0000
+ Heidelberg huan muon kiem som   AMP   163       58      0.3558       7        0.3926  56      0.3218     0.3036       0.0000
+ Heidelberg huan muon kiem som   AXO   163       16      0.0982       7        0.3926  18      0.1034     0.5000       0.0000
+ Heidelberg huan muon kiem som   FIS   163       39      0.2393       7        0.3926  37      0.2606     0.0000       0.0000
+ Heidelberg huan muon kiem som   FOX   163       16      0.0982       7        0.3926  18      0.1034     0.5000       0.0000
+ Heidelberg huan muon kiem som   TET   160       69      0.4313       7        0.4000  87      0.5000     0.0345       0.0345
+ Heidelberg huan som kiem muon   AMP   174       56      0.3218       8        0.1724  58      0.3558     0.0000       0.0000
+ Heidelberg huan som kiem muon   AXO   174       18      0.1034       8        0.1724  16      0.0982     0.2500       0.0000
+ Heidelberg huan som kiem muon   FIS   142       37      0.2606       6        0.2113  39      0.2393     0.2051       0.0513
+ Heidelberg huan som kiem muon   FOX   174       18      0.1034       8        0.1724  16      0.0982     0.2500       0.0000
+ Heidelberg huan som kiem muon   TET   174       87      0.5000       8        0.1724  69      0.4313     0.0145       0.0145
+   Infantis huan som kiem muon   AMP   172       28      0.1628      11        0.2209  14      0.3500     0.0714       0.0000
+   Infantis huan som kiem muon   TET   170       62      0.3647      11        0.2235  15      0.3750     0.0000       0.0000
+  Saintpaul huan muon kiem som   AMP   133       79      0.5940       7        0.2256 114      0.5846     0.1053       0.0175
+  Saintpaul huan muon kiem som   FIS   133       15      0.1128       7        0.2256  45      0.2795     0.1556       0.0222
+  Saintpaul huan muon kiem som   TET   133       92      0.6917       7        0.2256 128      0.6564     0.0234       0.0234
+  Saintpaul huan som kiem muon   AMP   195      114      0.5846       8        0.3436  79      0.5940     0.0506       0.0253
+  Saintpaul huan som kiem muon   FIS   161       45      0.2795       6        0.4161  15      0.1128     0.0000       0.0000
+  Saintpaul huan som kiem muon   TET   195      128      0.6564       8        0.3436  92      0.6917     0.0109       0.0109
+
+============================== AJ1 so ca khang trong tap huan luyen co doc duoc khong
+  n_duong        Spearman -0.7645 [-0.9085; -0.4891]
+  ti_le_huan     Spearman -0.7648 [-0.9222; -0.4571]
+  so_nam         Spearman -0.4016 [-0.7454; +0.0488]
+  phan_nam_lon   Spearman +0.3504 [-0.1313; +0.7214]
+AJ1 du doan: n_duong tuong quan nghich tu am 0,5 -> -0.7645 -> dat
+
+============================== AJ2 AJ3 luat canh bao: n_duong duoi k thi dung luat
+phat    R  luon_mh  luon_luat  luon_mh_ti  luon_luat_ti  canh_bao_k5  canh_bao_k5_ti  no_k5  canh_bao_k10  canh_bao_k10_ti  no_k10  canh_bao_k20  canh_bao_k20_ti  no_k20  canh_bao_k50  canh_bao_k50_ti  no_k50
+  L2 1152      288         28      0.2500        0.0243          131          0.1137      2           131           0.1137       2            65           0.0564       9            57           0.0495      15
+  L1 1152      209         28      0.1814        0.0243           52          0.0451      2            52           0.0451       2            49           0.0425       9            47           0.0408      15
+AJ2 du doan: canh bao k=10 bo sot it hon luon dung mo hinh -> 131 so voi 288 o -> dat
+AJ3 du doan: canh bao k=10 van bo sot nhieu hon luon dung luat -> 131 so voi 28 o -> dat
+
+============================== AJ4 phan_nam_lon co them gi ngoai n_duong khong
+  hang so        +0.2698 [+0.1875; +0.3434]
+  n_duong        -0.1408 [-0.2382; -0.0832]
+  phan_nam_lon   +0.1807 [+0.0426; +0.2471]
+AJ4 du doan: he so cua phan_nam_lon chua so khong -> [+0.0426; +0.2471] -> TRUOT
+
+============================== AJ5 noi bo, luat canh bao co no lan nao khong
+thuoc thoi_ky_kiem  n_tr  n_duong  ti_le_huan
+  AMP           cu   713      102      0.1431
+  AMP          moi   454       97      0.2137
+  AUG           cu   685       44      0.0642
+  AUG          moi   414       27      0.0652
+  AXO           cu   713       45      0.0631
+  AXO          moi   454       26      0.0573
+  CHL           cu   706       66      0.0935
+  CHL          moi   450       49      0.1089
+  FIS           cu   713      107      0.1501
+  FIS          moi   454      100      0.2203
+  FOX           cu   710       42      0.0592
+  FOX          moi   449       21      0.0468
+  TET           cu   712      102      0.1433
+  TET          moi   451       93      0.2062
+AJ5 du doan: khong o noi bo nao co n_duong duoi 10 -> 0 o -> dat
+
+AJ6 du doan: tu 2 o ngoai cohort co n_duong duoi 10 -> 2 o -> dat
+serovar              chieu thuoc  n_tr  n_duong   R  ti_le_kiem  bo_sot_mh  bo_sot_luat
+ Anatum huan muon kiem som   AMP   130        1  17      0.0791        1.0       0.1176
+ Anatum huan muon kiem som   TET   130        1 146      0.6791        1.0       0.0274

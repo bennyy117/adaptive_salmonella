@@ -1,0 +1,120 @@
+nhan,cach_A,thuoc_A,cach_B,thuoc_B,ban_ghi,bo_gen,cham_bay_thuoc_B
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family) @ Aminoglycoside 9-nucleotidyltransferase (EC 2.7.7.-) => ANT(9)-I,khong ky hieu,KHONG GAN,B: san pham '(AadA family)',STR,5522,5521,False
+tet(A),bang allele,TET,bang allele,TET,3817,1811,False
+aph(3'')-Ib,bang allele,STR,bang allele,STR,3141,1560,False
+aph(6)-Id,bang allele,STR,bang allele,STR,2997,1500,False
+tet(B),bang allele,TET,bang allele,TET,2402,1205,False
+sul2,bang allele,FIS,bang allele,FIS,2162,1079,True
+sul1,bang allele,FIS,bang allele,FIS,1884,877,True
+qacE,bang NCBI cuc bo,,bang NCBI cuc bo,,1832,835,False
+blaTEM,bang allele,AMP,bang allele,AMP,1800,883,False
+blaCMY,bang allele,AMP AUG AXO CTX FOX TIO,bang allele,AMP AUG AXO CTX FOX TIO,1595,804,True
+aadA1,bang allele,STR,bang allele,STR,1433,692,False
+[san pham] Fosfomycin resistance protein FosA,khong ky hieu,KHONG GAN,B: san pham 'Fosfomycin resistance protein FosA',,1209,1047,False
+fosA7,bang allele,,bang allele,,954,903,False
+aadA,goc ho aadA,STR,goc ho aadA,STR,775,775,False
+aph(3')-Ia,bang allele,KAN,bang allele,KAN,698,355,False
+floR,bang allele,CHL,bang allele,CHL,603,264,True
+aadA2,bang allele,STR,bang allele,STR,541,251,False
+"[san pham] Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X",khong ky hieu,KHONG GAN,"B: san pham 'AAC(3)-II,III,IV,VI,VIII,IX,X'",GEN,439,439,True
+aac(3)-VIa,bang allele,GEN,bang allele,GEN,439,439,True
+tet(C),bang allele,TET,bang allele,TET,401,200,False
+ble,bang allele,,bang allele,,342,172,False
+aph(3')-IIa,bang allele,KAN,bang allele,KAN,341,171,False
+aph(6)-Ic,bang allele,STR,bang allele,STR,338,170,False
+aac(3)-IId,bang allele,GEN,bang allele,GEN,264,129,True
+blaPSE,bang allele,AMP,bang allele,AMP,243,86,False
+dfrA1,bang allele,SXT TMP,bang allele,SXT TMP,226,68,False
+aac(3)-IVa,bang allele,GEN,bang allele,GEN,215,82,True
+aph(4)-Ia,bang allele,,bang allele,,215,81,False
+ant(2'')-Ia,bang allele,GEN KAN,bang allele,GEN KAN,212,106,True
+mph(A),bang allele,AZM,bang allele,AZM,205,63,False
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family),khong ky hieu,KHONG GAN,B: san pham '(AadA family)',STR,201,122,False
+blaCTX-M-65,bang allele,AMP AXO CTX TIO,bang allele,AMP AXO CTX TIO,163,49,False
+qnrA,bang NCBI cuc bo,CIP NAL,bang NCBI cuc bo,CIP NAL,152,43,True
+dfrA14,bang allele,SXT TMP,bang allele,SXT TMP,125,54,False
+fosA7.2,bang allele,,bang allele,,118,118,False
+blaHER,bang NCBI cuc bo,AMP,bang NCBI cuc bo,AMP,114,57,False
+qnrB,bang NCBI cuc bo,CIP NAL,bang NCBI cuc bo,CIP NAL,92,42,True
+gyrA,khong gan,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,79,78,True
+tet(G),bang allele,TET,bang allele,TET,77,39,False
+[san pham] DNA gyrase subunit A (EC 5.99.1.3),khong ky hieu,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,66,65,True
+[san pham] Dihydrofolate reductase (EC 1.5.1.3),khong ky hieu,KHONG GAN,B: san pham 'Dihydrofolate reductase',SXT TMP,64,61,False
+fosA3,bang allele,,bang allele,,61,22,False
+grdA,bang allele,GEN,bang allele,GEN,55,55,True
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => APH(3'')-Ia (AadA family) @ Aminoglycoside 9-nucleotidyltransferase (EC 2.7.7.-) => ANT(9)-I,khong ky hieu,KHONG GAN,B: san pham '(AadA family)',STR,55,55,False
+"[san pham] Tetracycline resistance, MFS efflux pump => Tet(A)",khong ky hieu,KHONG GAN,B: san pham 'Tet(A)',TET,44,22,False
+dfrA12,bang allele,SXT TMP,bang allele,SXT TMP,40,21,False
+[san pham] small multidrug resistance family (SMR) protein,khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,39,39,False
+sul3,bang allele,FIS,bang allele,FIS,36,18,True
+[san pham] Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I,khong ky hieu,KHONG GAN,B: san pham 'APH(3')-I',KAN,36,34,False
+cmlA5,bang allele,CHL,bang allele,CHL,33,17,True
+"[san pham] Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family",khong ky hieu,KHONG GAN,B: san pham 'FloR family',CHL,32,32,True
+aac(6')-Ib,bang NCBI cuc bo,GEN,bang NCBI cuc bo,GEN,31,30,True
+[san pham] Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II,khong ky hieu,KHONG GAN,B: san pham 'AAC(6')-Ib/AAC(6')-II',GEN KAN,29,29,True
+[san pham] Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family,khong ky hieu,KHONG GAN,B: san pham 'CMY/CMY-2/CFE/LAT family',AMP AUG AXO CTX FOX TIO,29,26,True
+qacL,bang NCBI cuc bo,,bang NCBI cuc bo,,28,14,False
+cmlA1,bang allele,CHL,bang allele,CHL,23,12,True
+aadA7,bang allele,STR,bang allele,STR,22,10,False
+[san pham] hypothetical protein,khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,19,10,False
+[san pham] Sensor protein BasS/PmrB (activates BasR/PmrA),khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,18,18,False
+bleO,bang allele,,bang allele,,18,9,False
+blaTEM-135,bang allele,AMP,bang allele,AMP,16,5,False
+"[san pham] Tetracycline resistance, ribosomal protection type => Tet(M)",khong ky hieu,KHONG GAN,B: san pham 'Tet(M)' khong co ung vien,KHONG GAN,14,7,False
+"[san pham] Macrolide resistance, MFS efflux pump => Mef(B)",khong ky hieu,KHONG GAN,B: san pham 'Mef(B)' khong co ung vien,KHONG GAN,12,11,False
+lnu(G),bang allele,,bang allele,,12,6,False
+ere(A),bang allele,AZM,bang allele,AZM,12,5,False
+tet(D),bang allele,TET,bang allele,TET,11,7,False
+catA1,bang allele,CHL,bang allele,CHL,11,7,True
+blaSHV-12,bang allele,AMP AXO CTX TIO,bang allele,AMP AXO CTX TIO,8,5,False
+arr,bang allele,,bang allele,,8,6,False
+aac(3)-IIg,bang allele,GEN,bang allele,GEN,7,5,True
+qac,bang NCBI cuc bo,,bang NCBI cuc bo,,7,7,False
+aac(6')-IIc,bang allele,GEN KAN,bang allele,GEN KAN,7,5,True
+catA2,bang allele,CHL,bang allele,CHL,6,4,True
+dfrA19,bang allele,SXT TMP,bang allele,SXT TMP,6,4,False
+"[san pham] Transcriptional regulator, AcrR family",khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,6,6,False
+aac(3)-Id,bang allele,GEN,bang allele,GEN,6,2,True
+qnrS1,bang allele,CIP NAL,bang allele,CIP NAL,6,2,True
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => APH(3'')-Ia (AadA family),khong ky hieu,KHONG GAN,B: san pham '(AadA family)',STR,5,3,False
+qnrB2,bang allele,CIP NAL,bang allele,CIP NAL,5,3,True
+"[san pham] Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)",khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,4,4,False
+aadA5,bang allele,STR,bang allele,STR,4,2,False
+mph(E),bang allele,AZM,bang allele,AZM,4,2,False
+blaCTX-M-14,bang allele,AMP AXO CTX TIO,bang allele,AMP AXO CTX TIO,4,1,False
+dfrA15,bang allele,SXT TMP,bang allele,SXT TMP,4,2,False
+msr(E),bang allele,AZM,bang allele,AZM,4,2,False
+[san pham] Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10,khong ky hieu,KHONG GAN,B: san pham 'QnrB',CIP NAL,4,3,True
+[san pham] Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein,khong ky hieu,KHONG GAN,B: san pham 'Sulfonamide resistance protein',FIS,3,3,True
+"[san pham] Chloramphenicol resistance, MFS efflux pump => CmlA family",khong ky hieu,KHONG GAN,B: san pham 'CmlA family',CHL,3,2,True
+[san pham] Subclass B3 beta-lactamase (EC 3.5.2.6),khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,3,3,False
+blaOXA-2,bang allele,AMP,bang allele,AMP,3,2,False
+bla,bang allele,AMP,bang allele,AMP,3,1,False
+armA,bang NCBI cuc bo,GEN,bang NCBI cuc bo,GEN,2,1,True
+qacG2,bang NCBI cuc bo,,bang NCBI cuc bo,,2,1,False
+blaVIM-2,bang NCBI cuc bo,AMP AUG AXO CTX FOX MEM TIO,bang NCBI cuc bo,AMP AUG AXO CTX FOX MEM TIO,2,1,True
+dfrB3,bang allele,SXT TMP,bang allele,SXT TMP,2,1,False
+"[san pham] Tetracycline resistance, tetracycline-inactivating enzyme => Tet(X)",khong ky hieu,KHONG GAN,B: san pham 'Tet(X)' khong co ung vien,KHONG GAN,2,1,False
+[san pham] 23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(42),khong ky hieu,KHONG GAN,B: san pham 'Erm(42)' khong co ung vien,KHONG GAN,2,1,False
+[san pham] Lincosamide nucleotidyltransferase => Lnu(A),khong ky hieu,KHONG GAN,B: san pham 'Lnu(A)' khong co ung vien,KHONG GAN,2,1,False
+[san pham] Class A beta-lactamase (EC 3.5.2.6) => TEM family,khong ky hieu,KHONG GAN,B: san pham 'TEM family',AMP,2,1,False
+blaCTX-M-55,bang allele,AMP AXO CTX TIO,bang allele,AMP AXO CTX TIO,2,1,False
+aac(6')-Il,bang NCBI cuc bo,KAN,bang NCBI cuc bo,KAN,2,1,False
+aac(3)-Ia,bang NCBI cuc bo,GEN,bang NCBI cuc bo,GEN,2,1,True
+[san pham] Pentapeptide repeat protein QnrB family,khong ky hieu,KHONG GAN,B: san pham 'QnrB',CIP NAL,2,1,True
+fosA7.5,bang allele,,bang allele,,2,1,False
+mcr-1.1,bang allele,,bang allele,,2,1,False
+blaFOX,bang NCBI cuc bo,AMP AUG AXO CTX FOX TIO,bang NCBI cuc bo,AMP AUG AXO CTX FOX TIO,2,1,True
+dfrA17,bang allele,SXT TMP,bang allele,SXT TMP,2,1,False
+blaCTX-M-1,bang NCBI cuc bo,AMP AXO CTX TIO,bang NCBI cuc bo,AMP AXO CTX TIO,2,1,False
+[san pham] Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id,khong ky hieu,KHONG GAN,B: san pham 'APH(6)-Ic/APH(6)-Id',STR,1,1,False
+[san pham] DNA gyrase subunit B (EC 5.99.1.3),khong ky hieu,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,1,1,True
+[san pham] DNA topoisomerase IV subunit A (EC 5.99.1.3),khong ky hieu,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,1,1,True
+[san pham] Vancomycin (or other glycopeptides) response regulator VanR => VanF/M-type,khong ky hieu,KHONG GAN,khong ky hieu,KHONG GAN,1,1,False
+[san pham] Class C beta-lactamase (EC 3.5.2.6) => BlaEC family,khong ky hieu,KHONG GAN,B: san pham 'BlaEC family' khong co ung vien,KHONG GAN,1,1,False
+dfrA,bang NCBI cuc bo,SXT TMP,bang NCBI cuc bo,SXT TMP,1,1,False
+blaR1,bang NCBI cuc bo,AMP,bang NCBI cuc bo,AMP,1,1,False
+parC,khong gan,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,1,1,True
+gyrB,khong gan,KHONG GAN,B: gene QRDR khong ghi dot bien,CIP NAL,1,1,True
+vanR,bang NCBI cuc bo,,bang NCBI cuc bo,,1,1,False
+vanY,bang NCBI cuc bo,,bang NCBI cuc bo,,1,1,False

@@ -1,0 +1,11 @@
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L2 | hat 0..9
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 20s
+  AUG: kiem 414 | khang 27 | huan vuot 685 | co nhan 1099 | 40s
+  AXO: kiem 454 | khang 26 | huan vuot 713 | co nhan 1167 | 58s
+  CHL: kiem 450 | khang 49 | huan vuot 706 | co nhan 1156 | 86s
+  FIS: kiem 454 | khang 100 | huan vuot 713 | co nhan 1167 | 128s
+  FOX: kiem 449 | khang 21 | huan vuot 710 | co nhan 1159 | 149s
+  TET: kiem 451 | khang 93 | huan vuot 712 | co nhan 1163 | 199s
+ghi ac_ad_probs_L2_0_10.npz sau 199s
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L2 | hat 10..39
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 238s

@@ -1,0 +1,40 @@
+bo gen bo sot: 33 | can lay thong so cho 1352 bo gen (bo sot va sinh doi)
+lay duoc thong so cho 1352 bo gen
+    bo_gen     serovar  so_sinh_doi  hieu_do_dai  hieu_contig  khong_allele
+108619.181     Newport          209    -102691.0         13.0          True
+108619.182     Newport          209    -102801.0          8.0          True
+149539.886 Enteritidis          246     -10303.5        -25.0          True
+  58712.80      Anatum          196     -66908.5          5.0          True
+  58712.82      Anatum            3     100981.0         60.0         False
+ 590.12350    Infantis          193      49433.0          6.0          True
+ 590.12643  Heidelberg            3    -176858.0         19.0          True
+ 590.12649  Heidelberg          120      24749.0         -4.0         False
+ 590.12694   Saintpaul           47      28145.0         -4.0         False
+ 590.12900   Saintpaul           52     -30074.0          1.5          True
+ 590.13318   Saintpaul           81      33836.0         19.0         False
+ 590.13337   Saintpaul           24      -1739.0         -2.0         False
+ 590.13676   Saintpaul           52     -92948.0         -6.0          True
+ 590.13721  Heidelberg           10       5058.0          0.5         False
+ 590.13986   Saintpaul           47      27646.0         28.0         False
+ 590.14538  Heidelberg           11       2606.0         -2.0         False
+ 590.14592   Saintpaul           24     -17313.0          0.5         False
+ 590.14838 Enteritidis          246     -56095.5         10.0          True
+ 590.14845   Saintpaul           24      34876.0          8.5         False
+ 590.15276 Enteritidis          246     -16124.5         81.0          True
+ 590.15385  Montevideo          128      24543.5          7.0         False
+ 590.15812   Saintpaul           24       1992.0         -7.0         False
+ 590.15818      Anatum          196      22358.5        -16.0          True
+ 590.16068 Enteritidis          246       -184.5         -3.0          True
+ 590.16138 Enteritidis          246     -57729.5         20.0          True
+    611.83  Heidelberg            6       -516.0        102.0         False
+
+so bo gen co hieu voi sinh doi: 26
+trung vi hieu do dai -350 bp | ngan hon 14 tren 26 | Wilcoxon mot phia p 0.2577
+trung vi hieu so contig 5.5 | it contig hon 9 tren 26
+  khong mang allele = True: 13 bo gen, trung vi hieu do dai -56096 bp
+  khong mang allele = False: 13 bo gen, trung vi hieu do dai 24544 bp
+============================== cham du doan
+FK1 (tin 60): DAT | trung vi hieu do dai -350 bp
+FK2 (tin 50): TRUOT | Wilcoxon mot phia p 0.2577
+FK3 (tin 55): TRUOT | trung vi hieu so contig 5.5
+FK4 (tin 45): TRUOT | trung vi hieu do dai -350 bp, can tu am 5.115 tro xuong

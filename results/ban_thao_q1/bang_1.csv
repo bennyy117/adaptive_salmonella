@@ -1,0 +1,3 @@
+cohort,genomes,serovars,collection_years,drugs,labelled_cells,resistant_cells,allele_free_genomes,missed_cells,false_alarm_cells,wrong_cells,error_rate
+Internal,1167,Typhimurium 1167,2015 to 2022,7,8078,921,915,38,11,49,0.0061
+External,2518,Anatum 349; Newport 347; Heidelberg 343; Enteritidis 341; Saintpaul 338; Infantis 331; Kentucky 250; Montevideo 219,1949 to 2024,7,12071,2143,984,54,71,125,0.0104

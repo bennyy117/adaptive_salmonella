@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.9427312775330396,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "auroc": 0.6875449317038103,
+  "tp": 0,
+  "fp": 0,
+  "fn": 26,
+  "tn": 428,
+  "threshold": 0.5,
+  "n": 454,
+  "n_R": 26,
+  "drug": "FOX",
+  "task": "classification",
+  "best_epoch": 198,
+  "best_val_loss": 0.21185767493197616,
+  "final_test_loss": 0.21263867798815214,
+  "epochs": 200,
+  "n_train": 642,
+  "n_val": 71,
+  "elapsed_seconds": 558.5124926567078,
+  "torch_version": "2.12.1+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "scaler": {
+    "mean": [
+      46.94102057970343,
+      326.50134669193795,
+      386.6236625510069
+    ],
+    "scale": [
+      28.86655440922589,
+      90.82333550495174,
+      238.72479787434995
+    ],
+    "n_train_nodes": 474691
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

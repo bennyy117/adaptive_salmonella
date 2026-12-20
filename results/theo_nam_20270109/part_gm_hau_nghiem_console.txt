@@ -1,0 +1,41 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+tat ca du an ngoai ba du an da biet, xep theo so ban ghi trai:
+                        so  trai     ti_le
+bioproject_accession                      
+PRJNA230403           5362   166  0.030959
+PRJNA183848            432    27  0.062500
+PRJNA183851            700    24  0.034286
+PRJNA183847            343    21  0.061224
+PRJNA292666            661    14  0.021180
+PRJNA183850            531    10  0.018832
+PRJNA287785             78     9  0.115385
+PRJNA203445              7     6  0.857143
+PRJNA319593           1916     4  0.002088
+PRJNA242614            352     4  0.011364
+PRJEB18618              49     2  0.040816
+PRJNA278886              5     2  0.400000
+
+ti le trai chung ngoai ba du an: 0.0228
+
+nam du an cua GM3: co ban ghi va ti le trai so voi ti le chung
+  PRJNA230403: 166/5362 = 0.0310 | gap 1.36 lan ti le chung
+  PRJNA183848: 27/432 = 0.0625 | gap 2.74 lan ti le chung
+  PRJNA183851: 24/700 = 0.0343 | gap 1.50 lan ti le chung
+  PRJNA183847: 21/343 = 0.0612 | gap 2.69 lan ti le chung
+  PRJNA292666: 14/661 = 0.0212 | gap 0.93 lan ti le chung
+
+thong ke quan sat 252 | hoan vi: trung binh 210.9, do lech 7.2, lon nhat 236
+nghia la: neu bo gen trai rai deu theo co du an thi nam du an nhieu nhat chi gom khoang 211 ban ghi trai, khong phai 252.
+
+mot du an mot dong: ti le trai cua du an lon nhat theo so ban ghi
+                        so  trai     ti_le
+bioproject_accession                      
+PRJNA230403           5362   166  0.030959
+PRJNA319593           1916     4  0.002088
+PRJNA183851            700    24  0.034286
+PRJNA292666            661    14  0.021180
+PRJNA183850            531    10  0.018832
+PRJNA183848            432    27  0.062500
+PRJNA242614            352     4  0.011364
+PRJNA183847            343    21  0.061224

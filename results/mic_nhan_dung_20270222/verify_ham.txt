@@ -1,0 +1,28 @@
+=== 1. nhan tu du lieu tho ===
+  so dau '>=' trong du lieu: 0
+  HO cu: 80 o, tong ca khang 631
+  HO moi: 80 o, tong ca khang 868
+  HS cu: 80 o, tong ca khang 631
+  HS moi: 80 o, tong ca khang 868
+  HY cu: 51 o, tong ca khang 589
+  HY moi: 51 o, tong ca khang 826
+  bay thuoc nghien cuu: khang 631 -> 868, doc chinh xac 173 -> 173
+=== 2. tai lap va phan khong dung nhan ===
+  HO: D1 lech 0, D2 lech 0
+  HS: D1 lech 0, D2 lech 0
+  HY: D1 lech 0, D2 lech 0
+=== 3. con so dau bai, cu va moi ===
+  119 / 119 dong cu doi moi khop
+=== 4. du doan ===
+  17 phep thu, 1 truot (['HAM2']); du bao 4.35; ket luan lat: []
+=== 5. khop lai tu dau hai o ===
+  HY sulfisoxazole Heidelberg 00: phu 0.7771 rong 1.9363 chac 0.7516 bo sot 0.0260 (tep 0.7771 1.9363 0.7516 0.0260)
+  HY sulfisoxazole Heidelberg 01: phu 0.7134 rong 1.7962 chac 0.7516 bo sot 0.0260 (tep 0.7134 1.7962 0.7516 0.0260)
+  HO sulfisoxazole Saintpaul cheo: vme 0.0164 (1 / 61), chac 0.7993 (tep 0.0164, 0.7993)
+=== 6. so ban tom tat trich dan ===
+  133 so trich da kiem
+  70 dong bang cu doi moi trong ban tom tat da kiem
+
+TAT CA KHOP
+exit 0
+Mon Dec 14 21:40:18 SEAST 2026

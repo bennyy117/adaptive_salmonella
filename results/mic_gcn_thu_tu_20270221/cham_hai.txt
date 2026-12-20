@@ -1,0 +1,115 @@
+=== 74 o, 10 thuoc, 8 serovar ===
+
+G0 nhanh lin so voi nhanh A cua HAB: 74 o chung (HAB 74, HAI 74)
+   ll      lech lon nhat 2.66e-15, lech NaN 0
+   ll_tr   lech lon nhat 7.44e-15, lech NaN 0
+   EA      lech lon nhat 0.00e+00, lech NaN 0
+   dung    lech lon nhat 0.00e+00, lech NaN 0
+   vd1     lech lon nhat 0.00e+00, lech NaN 0
+   chac    lech lon nhat 0.00e+00, lech NaN 0
+   bo_sot  lech lon nhat 0.00e+00, lech NaN 0
+   phu     lech lon nhat 0.00e+00, lech NaN 0
+   rong    lech lon nhat 0.00e+00, lech NaN 0
+   vd2     lech lon nhat 0.00e+00, lech NaN 0
+   -> KHOP, cai dat dung
+
+THAM CHIEU HAB tinh lai: bo sot 0.1080 -> 0.0540, dam quyet 0.8577 -> 0.8549, gia 0.053, ti so be rong 1.011, log hop ly tot len 4 / 10 thuoc
+
+=== log hop ly giu lai theo thuoc, KHONG loc ===
+                             ll_lin  ll_mlp  ll_gcn  ll_xao  ll_don
+thuoc                                                              
+nalidixic acid              -0.9714 -0.9414 -0.8790 -0.8864 -0.8989
+azithromycin                -0.9469 -0.9868 -0.9406 -1.0479 -1.0118
+streptomycin                -1.5413 -1.5784 -1.5058 -1.3984 -1.4545
+amoxicillin/clavulanic acid -0.6926 -0.6137 -0.9105 -0.6618 -0.6090
+chloramphenicol             -0.8942 -0.9022 -0.9729 -1.0434 -0.8713
+ciprofloxacin               -0.6901 -0.6669 -0.6687 -0.6683 -0.6333
+gentamicin                  -1.0320 -1.0630 -1.3091 -1.2837 -1.0822
+ceftiofur                   -0.7488 -0.7351 -0.8818 -0.8616 -0.7301
+cefoxitin                   -1.0827 -1.0598 -1.2448 -1.1038 -1.0407
+sulfisoxazole               -1.0640 -1.0640 -1.1893 -1.3046 -1.1622
+
+=== do dong thuan thiet yeu theo thuoc, KHONG loc ===
+                             EA_lin  EA_mlp  EA_gcn  EA_xao  EA_don
+thuoc                                                              
+nalidixic acid               0.9879  0.9873  0.9910  0.9879  0.9922
+azithromycin                 0.9917  0.9917  0.9875  0.9865  0.9885
+streptomycin                 0.9074  0.8778  0.8944  0.8852  0.9093
+amoxicillin/clavulanic acid  0.9101  0.9418  0.8862  0.9101  0.9180
+chloramphenicol              0.9975  0.9975  0.9956  0.9869  0.9975
+ciprofloxacin                0.0032  0.0189  0.0095  0.0221  0.0189
+gentamicin                   0.9410  0.9505  0.9152  0.9295  0.9362
+ceftiofur                    0.9935  0.9954  0.9941  0.9856  0.9928
+cefoxitin                    0.9475  0.9545  0.9482  0.9545  0.9570
+sulfisoxazole                0.9770  0.9807  0.9467  0.9183  0.9578
+
+=== P2 (cheo dong cong trong so): do phu va so muc theo thuoc, KHONG loc ===
+                             phuw_lin  phuw_mlp  phuw_gcn  phuw_xao  phuw_don  rongw_lin  rongw_mlp  rongw_gcn  rongw_xao  rongw_don
+thuoc                                                                                                                               
+nalidixic acid                  0.913     0.903     0.931     0.919     0.906      2.057      1.996      2.107      2.049      2.052
+azithromycin                    0.944     0.945     0.933     0.926     0.954      2.655      2.600      2.502      2.457      2.777
+streptomycin                    0.913     0.907     0.959     0.909     0.913      4.902      4.893      5.120      4.872      4.804
+amoxicillin/clavulanic acid     0.966     0.966     0.968     0.960     0.971      5.730      5.540      6.077      4.910      5.069
+chloramphenicol                 0.962     0.956     0.942     0.949     0.964      2.060      1.957      1.888      2.118      2.045
+ciprofloxacin                   0.943     0.950     0.943     0.931     0.940      4.199      3.631      3.388      3.461      2.587
+gentamicin                      0.938     0.932     0.927     0.960     0.929      3.739      3.774      3.366      4.107      3.879
+ceftiofur                       0.961     0.952     0.946     0.891     0.937      2.150      2.117      2.417      2.273      2.218
+cefoxitin                       0.925     0.926     0.932     0.930     0.929      2.916      2.791      3.459      3.101      2.839
+sulfisoxazole                   0.961     0.964     0.927     0.983     0.957      3.620      3.582      3.924      3.887      3.819
+
+=== so voi tuyen tinh (P1 giong HAB cho be rong va bo sot; P2 la cach khuyen nghi) ===
+     so_thuoc  dem_ll  dem_ll_khong_loc  ll_tb_lin   ll_tb  ll_gop_lin  ll_gop  ea_gop_lin  ea_gop  dem_ea  o_loi  loi_tb_o
+mlp      10.0     6.0               6.0    -1.0003 -1.0040     -0.9512 -0.9440      0.9428  0.9454     6.0   42.0   -0.0020
+gcn      10.0     4.0               4.0    -1.0003 -1.0786     -0.9512 -1.0438      0.9428  0.9359     4.0   24.0   -0.0858
+xao      10.0     4.0               4.0    -1.0003 -1.0528     -0.9512 -1.0221      0.9428  0.9330     2.0   29.0   -0.0621
+don      10.0     7.0               7.0    -1.0003 -0.9844     -0.9512 -0.9357      0.9428  0.9429     5.0   41.0    0.0172
+     ti_so_rong  bo_sot_lin  bo_sot  chac_lin    chac     gia  gia_hab  ti_so_rongw  bo_sotw_lin  bo_sotw  chacw_lin   chacw   giaw
+mlp      0.9517       0.108  0.0505    0.8577  0.8650 -0.1262   0.1262       0.9827       0.0348   0.0279     0.7739  0.7846    NaN
+gcn      0.9480       0.108  0.1341    0.8577  0.8713     NaN   0.5202       0.9916       0.0348   0.0540     0.7739  0.7901    NaN
+xao      0.9837       0.108  0.2247    0.8577  0.8936     NaN   0.3077       1.0076       0.0348   0.1080     0.7739  0.7835    NaN
+don      0.9662       0.108  0.0418    0.8577  0.8928 -0.5300   0.5300       0.9445       0.0348   0.0209     0.7739  0.8120 -2.735
+     phu_gop_lin  phu_gop  phuw_gop_lin  phuw_gop  khoang_khop_lin  khoang_khop
+mlp       0.8686   0.8769        0.9419    0.9381           0.2439       0.2915
+gcn       0.8686   0.8697        0.9419    0.9375           0.2439       0.3865
+xao       0.8686   0.8764        0.9419    0.9337           0.2439       0.3619
+don       0.8686   0.8928        0.9419    0.9379           0.2439       0.2848
+
+=== do thi: gcn so voi hai doi chung va so voi mlp (log hop ly, loc cap) ===
+         so_thuoc  dem  chenh_tb  chenh_o_trung_vi
+gcn_xao      10.0  5.0   -0.0258            0.0402
+gcn_don      10.0  3.0   -0.0942            0.0551
+gcn_mlp      10.0  3.0   -0.0746            0.0751
+   nhieu hat giong: trung vi |ll gcn - ll gcn hat 2| moi o = 0.0151
+   do thi xao giu lai trung binh 0.523 so canh cua do thi that (lan khop chinh); so canh do thi that trung binh 29.8
+
+=== so voi tang cuong gradient (HAB): tuong quan loi theo o, so thuoc hon B ===
+     rho_loi       p  dem_hon_tang_cuong  so_thuoc
+mlp   0.2721  0.0190                 6.0      10.0
+gcn   0.1611  0.1704                 4.0      10.0
+xao   0.3120  0.0068                 4.0      10.0
+don   0.3917  0.0006                 5.0      10.0
+
+=== Hinh 5: duong giua bon phep chua, gia = 0.712 x ti so -0.686 ===
+   mlp: ti so be rong 0.952, bo sot 0.1080 -> 0.0505, gia -0.126 (duong du bao -0.008)
+   gcn: ti so be rong 0.948, bo sot 0.1080 -> 0.1341, gia nan (duong du bao -0.011)
+   xao: ti so be rong 0.984, bo sot 0.1080 -> 0.2247, gia nan (duong du bao 0.015)
+   don: ti so be rong 0.966, bo sot 0.1080 -> 0.0418, gia -0.530 (duong du bao 0.002)
+
+=== CHAM DU DOAN ===
+HAI1 gcn KHONG nang log hop ly giu lai tren tu 6 thuoc: 4 / 10 -> DAT
+HAI2 mlp KHONG nang log hop ly giu lai tren tu 6 thuoc: 6 / 10 -> TRUOT
+HAI3 gcn KHONG hon do thi xao tren tu 7 thuoc: hon tren 5 / 10, chenh trung binh -0.0258 -> DAT
+HAI4 do thi rong hon gcn tren tu 6 thuoc: don hon tren 7 / 10, chenh gcn tru don trung binh -0.0942 -> DAT
+HAI5 do dong thuan gop cua gcn cach tuyen tinh khong qua 0,01: 0.9359 so voi 0.9428 -> DAT
+HAI6 ti so be rong P1 cua gcn trong [0,95; 1,10]: 0.948 -> TRUOT
+HAI7 do phu P2 cua gcn cach tuyen tinh khong qua 0,03 tren tu 8 thuoc: 8 / 10 -> DAT
+HAI8 gcn giam bo sot it nhat 0,01 thi gia nam trong 0,15 cua duong Hinh 5: gia nan, duong -0.011, bo sot giam +0.0261 -> KHONG_PHAI_PHEP_THU
+HAI9 gcn ha ti le bo sot gop P1 duoi tuyen tinh: 0.1080 -> 0.1341 -> TRUOT
+HAI10 loi theo o cua gcn tuong quan duong voi loi cua tang cuong, rho tren 0,20: 0.161 (p 0.17) -> TRUOT
+
+=== QUY TAC DOC ===
+   mlp: bieu dien hoc KHONG giup theo quy tac chot truoc
+   gcn: bieu dien hoc KHONG giup theo quy tac chot truoc
+   xao: bieu dien hoc KHONG giup theo quy tac chot truoc
+   don: bieu dien hoc GIUP theo quy tac chot truoc
+   cau truc do thi KHONG cho thay quan trong (can gcn hon CA HAI doi chung tren tu 7 thuoc)

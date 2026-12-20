@@ -1,0 +1,4 @@
+code,value,passed,rule
+A20.1,0.03072654698899585,False,<= 0.020
+A20.2,3.0,True,<= 4/6
+A20_p,0.125,True,mo ta

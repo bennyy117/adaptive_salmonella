@@ -31,6 +31,19 @@ Notebook & Role \\ \hline
 \end{tabular}
 \end{table}
 
+\section{Graph-Branch Code and Experiment Directories}
+
+The graph experiments of Chapter~\ref{ch:graph} are plain Python packages rather than notebooks,
+and each experiment directory holds a \texttt{PLAN.md} frozen before the runs together with a
+\texttt{SUMMARY\_VI.md} written after them; Table~\ref{tab:graphcode} maps every step to its
+script and output directory. Two details matter for re-running them. The graph convolutional
+network requires \texttt{torch} and \texttt{torch\_geometric} and runs on CPU, whereas the
+spectral-filter, nested-selection, rewiring-null and coverage experiments require
+\texttt{scikit-learn} and \texttt{scipy}; the project keeps these in two separate virtual
+environments on purpose, so that a script cannot silently depend on both. Fixed random seeds are
+stated in Table~\ref{tab:recipe}, and the checkpoints with their fitted feature scalers are stored
+under \texttt{results/gr1\_gcn/models/}.
+
 \section{Environment and Execution}
 
 The notebooks run on Google Colab or a Python environment with \texttt{numpy}, \texttt{pandas}, \texttt{scikit-learn} \cite{pedregosa2011scikit}, \texttt{xgboost}, \texttt{scipy} and \texttt{requests}. Each notebook downloads the required data itself, performs feature selection on the training set only, and saves results as CSV files. The tables and figures in Chapter~\ref{ch:results} are generated directly from these CSV files.

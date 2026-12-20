@@ -1,0 +1,42 @@
+   ... AMP xong, 1s
+   ... AUG xong, 1s
+   ... AXO xong, 1s
+   ... CHL xong, 2s
+   ... FIS xong, 2s
+   ... FOX xong, 3s
+   ... TET xong, 3s
+   ... NAL xong, 3s
+   ... GEN xong, 4s
+thuoc  o_gop  o_ca_hai  doi_nhan  R_gop  FN_luat_gop  FP_luat_gop  FN_mh_gop  FP_mh_gop  R_du_an  FN_luat_du_an  FP_luat_du_an  FN_mh_du_an  FP_mh_du_an  FN_luat_du_an_cung_tap  FN_luat_gop_cung_tap
+  AMP   2121      2121         0    526           10            8         14          8      526             10              8           14            8                      10                    10
+  AUG   1838       428         0    270          108            2         53         10       53              0              0            1            0                       0                     0
+  AXO   1808      1807         0    178            9            4         11          5      177              8              4           10            5                       8                     8
+  CHL   2119      2099         0    119           21            8         22          8       99              2              8            4            6                       2                     2
+  FIS   1709      1709         0    255           11           12         11         12      255             11             12           11           12                      11                    11
+  FOX   1808      1797         0    170           11            6         12          6      159              2              6            3            6                       2                     2
+  TET   2118      2110         0    882           25           10         25         10      874             19             10           19           10                      19                    19
+  NAL   1839      1839         0     54            5            6          8          0       54              5              6            8            0                       5                     5
+  GEN   2091      2056         0    301            7           39         14         22      266              7             39           11           22                       7                     7
+
+gop chin thuoc | nhan gop trung gian: luat 207+95=302, mo hinh 170+81=251 | nhan du an: luat 157, mo hinh 150
+o doi nhan 0 tren 15966 o co ca hai | bo sot cua luat tren cung tap: du an 64, gop 64
+
+============================== cham du doan
+CI1 du doan: nhan gop, luat it tong loi hon mo hinh -> 302 so voi 251 -> TRUOT
+CI2 du doan: o doi nhan nhieu nhat 3 phan tram -> 0.0000 -> dat
+CI3 du doan: bo sot cua luat tang duoi mot nua tren cung tap -> 64 sang 64 -> dat
+
+xong, 4s
+
+============================== HAU NGHIEM (sau khi cham): ca duong AUG theo nhan gop ma luat bo sot, o cohort ngoai
+bo sot 108 tren 270 ca duong
+   blaCARB    bo sot mang   1 | ca am mang    1
+   blaCMY     bo sot mang   0 | ca am mang    2
+   blaCTX-M   bo sot mang   0 | ca am mang    8
+   blaFOX     bo sot mang   0 | ca am mang    0
+   blaHERA    bo sot mang  17 | ca am mang    6
+   blaOXA     bo sot mang   0 | ca am mang    0
+   blaSHV     bo sot mang   0 | ca am mang    2
+   blaTEM     bo sot mang  93 | ca am mang  199
+MIC lon nhat cua cac ca bo sot: {16.0: 93, 32.0: 15}
+serovar cua ca bo sot: {'Saintpaul': 83, 'Heidelberg': 19, 'Enteritidis': 3, 'Montevideo': 2, 'Newport': 1}

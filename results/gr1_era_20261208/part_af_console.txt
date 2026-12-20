@@ -1,0 +1,33 @@
+1167 bo gen noi bo | 4073 cot | cu 454 | moi 713
+============================== AF1 va AF2 noi bo, chia theo thoi ky
+                R  bo_sot_luat  bo_sot_05  bo_sot_khop  bo_sot_pv  bo_sot_hop_k1  bo_sot_hop_k5
+phat thoi_ky                                                                                   
+L1   cu       413       0.0702     0.1259       0.1017     0.0969         0.0702         0.0702
+     moi      508       0.0177     0.1634       0.1122     0.1122         0.0177         0.0177
+L2   cu       413       0.0702     0.2639       0.1622     0.1453         0.0702         0.0702
+     moi      508       0.0177     0.1654       0.1594     0.1555         0.0177         0.0177
+
+so o bao nham:
+              FP_luat  FP_05  FP_khop  FP_pv  FP_hop_k1  FP_hop_k5
+phat thoi_ky                                                      
+L1   cu             4      8       17     40          8         24
+     moi            7     31       55     57         14         42
+L2   cu             4     19       42     60          8         24
+     moi            7     87       79     79         14         42
+
+AF1 du doan: L1 khop ngan sach van bo sot nhieu hon luat o ca hai chieu -> cu 42 so voi 29, moi 57 so voi 9 -> dat
+AF2 du doan: L1 cat o phan vi o thoi ky cu cach 0,1041 khong qua 0,02 -> 0.0969, lech 0.0072 -> dat
+AF3 du doan: hop o ngan sach k bang so bao nham cua luat vot duoi 8 tren 29 o -> vot 0 o -> dat
+============================== AF4 cac o cua 18 bo gen khang ma trong gene khong thay gi
+20 bo gen | o thoi ky cu 18
+         o_kt  luat_bo_sot_kt  hop_vot_kt  o_khac  luat_bo_sot_khac  hop_vot_khac
+thoi_ky                                                                          
+cu         42              27           0     371                 2             0
+moi         9               7           0     499                 2             0
+AF4 du doan: hop o ngan sach gap nam vot duoi mot nua so o kháng cua 18 bo gen ay -> vot 0 tren 27 o -> dat
+============================== AF5 cohort ngoai, 30 cot ho gene, L1 so voi L2
+       o     R  FN_luat  FN_khop  FP_khop  FN_05  bo_sot_khop  bo_sot_luat
+phat                                                                      
+L1    41  2350       50       79      102     95       0.0336       0.0213
+L2    41  2350       50       60       83    126       0.0255       0.0213
+AF5 du doan: L1 va L2 khop ngan sach lech duoi 5 o -> 19 o -> TRUOT

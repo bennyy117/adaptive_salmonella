@@ -1,0 +1,48 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_identity_amr.py:60: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_identity_amr.py:60: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+   ... AMP xong, dien tich ROC du 0.9722
+   ... AUG xong, dien tich ROC du 0.9681
+   ... AXO xong, dien tich ROC du 1.0000
+   ... CHL xong, dien tich ROC du 0.9289
+   ... FOX xong, dien tich ROC du 0.9432
+
+AMP: ba ho quan trong nhat
+    ho  bo_gen_kiem_mang  muc_quan_trong
+blaCMY                14          0.0358
+blaTEM                11          0.0067
+  aadA                22          0.0000
+
+AUG: ba ho quan trong nhat
+     ho  bo_gen_kiem_mang  muc_quan_trong
+ blaCMY                14          0.0898
+blaCARB                14          0.0071
+   aadA                23          0.0003
+
+AXO: ba ho quan trong nhat
+    ho  bo_gen_kiem_mang  muc_quan_trong
+blaCMY                13          0.3711
+   ant                 1          0.0315
+   tet                36          0.0000
+
+CHL: ba ho quan trong nhat
+    ho  bo_gen_kiem_mang  muc_quan_trong
+blaCMY                11          0.0015
+blaTEM                 8          0.0004
+   ant                 0          0.0000
+
+FOX: ba ho quan trong nhat
+    ho  bo_gen_kiem_mang  muc_quan_trong
+blaCMY                13          0.3812
+  aadA                17          0.0010
+   tet                35          0.0006
+
+bo het ho gene, muc tut theo thuoc: {'AMP': 0.1215, 'AUG': 0.3691, 'AXO': 0.3653, 'CHL': 0.0767, 'FOX': 0.4305} | trung binh 0.2726
+
+============================== cham du doan
+CV1 du doan: blaCMY dung dau o AXO va FOX -> AXO ['blaCMY'], FOX ['blaCMY'] -> dat
+CV2 du doan: floR dung dau o CHL -> ['blaCMY'] -> TRUOT
+CV3 du doan: AMP dung dau la blaTEM, blaCARB hoac blaCMY -> ['blaCMY'] -> dat
+CV4 du doan: bo het ho gene tut it nhat 0,05 -> 0.2726 -> dat
+CV5 du doan: blaCARB trong hai ho dau o AUG -> ['blaCMY', 'blaCARB'] -> dat

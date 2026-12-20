@@ -1,0 +1,81 @@
+thuoc,cham,tv,lech_dinh
+amoxicillin/clavulanic acid,Enteritidis,0.45625,2.0
+amoxicillin/clavulanic acid,Heidelberg,0.22793170103092786,0.0
+amoxicillin/clavulanic acid,Infantis,0.7052896725440806,2.0
+amoxicillin/clavulanic acid,Kentucky,0.6569264069264069,2.0
+amoxicillin/clavulanic acid,Saintpaul,0.4061004784688995,0.0
+ampicillin,Montevideo,0.03897849462365595,0.0
+ampicillin,Saintpaul,0.09949832775919736,0.0
+azithromycin,Anatum,0.1615001913509376,0.0
+azithromycin,Enteritidis,0.11683542895293206,0.0
+azithromycin,Heidelberg,0.21523680268787396,0.0
+azithromycin,Infantis,0.11752911658686767,0.0
+azithromycin,Kentucky,0.2774501157535002,0.0
+azithromycin,Montevideo,0.20155902004454343,0.0
+azithromycin,Newport,0.05116909522195867,0.0
+azithromycin,Saintpaul,0.08666492959182517,0.0
+cefoxitin,Anatum,0.729390335457033,1.0
+cefoxitin,Enteritidis,0.20180597417236398,0.0
+cefoxitin,Heidelberg,0.340776864526744,0.0
+cefoxitin,Infantis,0.664167906859953,1.0
+cefoxitin,Kentucky,0.17635248537323733,0.0
+cefoxitin,Montevideo,0.1344145457966788,0.0
+cefoxitin,Newport,0.32018687527162104,0.0
+cefoxitin,Saintpaul,0.11484337349397589,0.0
+ceftiofur,Anatum,0.12467875103525414,0.0
+ceftiofur,Enteritidis,0.1652532594900196,0.0
+ceftiofur,Heidelberg,0.10977967889370675,0.0
+ceftiofur,Infantis,0.2143660839863371,0.0
+ceftiofur,Kentucky,0.5028636511552229,1.0
+ceftiofur,Montevideo,0.07103057259463819,0.0
+ceftiofur,Newport,0.0533910533910534,0.0
+ceftiofur,Saintpaul,0.20274929748613957,0.0
+ceftriaxone,Heidelberg,0.12328458942632173,0.0
+ceftriaxone,Infantis,0.2958459979736575,0.0
+ceftriaxone,Kentucky,0.2869047619047619,0.0
+ceftriaxone,Newport,0.31654054054054054,1.0
+chloramphenicol,Anatum,0.1460397409641888,0.0
+chloramphenicol,Enteritidis,0.13419949959304248,0.0
+chloramphenicol,Heidelberg,0.17297210870597754,0.0
+chloramphenicol,Infantis,0.24468905205424052,0.0
+chloramphenicol,Kentucky,0.6379585326953748,1.0
+chloramphenicol,Montevideo,0.20638201226436523,0.0
+chloramphenicol,Newport,0.283054483054483,1.0
+chloramphenicol,Saintpaul,0.19782834136521682,0.0
+ciprofloxacin,Anatum,0.3493688639551192,0.0
+ciprofloxacin,Enteritidis,0.18674566600833883,0.0
+ciprofloxacin,Heidelberg,0.08970099667774085,0.0
+ciprofloxacin,Infantis,0.27638888888888885,0.0
+ciprofloxacin,Montevideo,0.11821086261980829,0.0
+ciprofloxacin,Saintpaul,0.12819787985865727,0.0
+gentamicin,Anatum,0.073021454642571,0.0
+gentamicin,Enteritidis,0.21645021645021645,0.0
+gentamicin,Heidelberg,0.08920373204324433,0.0
+gentamicin,Infantis,0.14855072463768118,0.0
+gentamicin,Kentucky,0.1269310038383723,0.0
+gentamicin,Montevideo,0.28716051390470004,0.0
+gentamicin,Newport,0.11707470702315634,0.0
+gentamicin,Saintpaul,0.10952380952380955,0.0
+nalidixic acid,Anatum,0.24077867679877316,0.0
+nalidixic acid,Enteritidis,0.2214827332206768,0.0
+nalidixic acid,Heidelberg,0.22944773280719527,0.0
+nalidixic acid,Infantis,0.14317631521021354,0.0
+nalidixic acid,Kentucky,0.4472319713448011,1.0
+nalidixic acid,Montevideo,0.034283809288245266,0.0
+nalidixic acid,Newport,0.17370088719898608,0.0
+nalidixic acid,Saintpaul,0.06507849580138735,0.0
+streptomycin,Anatum,0.48981937602627257,3.0
+streptomycin,Enteritidis,0.9327172162710915,4.0
+streptomycin,Heidelberg,0.3151504329970538,0.0
+streptomycin,Infantis,0.3443798449612403,3.0
+streptomycin,Kentucky,0.4479568854568855,3.0
+streptomycin,Montevideo,0.2588059295525636,3.0
+streptomycin,Saintpaul,0.39955352209181527,3.0
+sulfisoxazole,Anatum,0.055462184873949584,1.0
+sulfisoxazole,Enteritidis,0.05535070862358877,1.0
+sulfisoxazole,Heidelberg,0.17771520734807683,1.0
+sulfisoxazole,Infantis,0.09042033235581617,1.0
+sulfisoxazole,Kentucky,0.15556689887100653,1.0
+sulfisoxazole,Montevideo,0.023352999016715833,1.0
+sulfisoxazole,Newport,0.23342886761387885,1.0
+sulfisoxazole,Saintpaul,0.3301788929773741,1.0

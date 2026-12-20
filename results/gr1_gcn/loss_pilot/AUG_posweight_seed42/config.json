@@ -1,0 +1,48 @@
+{
+  "drug": "AUG",
+  "model_seed": 42,
+  "minibatch_order_seed": 42,
+  "epochs": 200,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "loss": "BCEWithLogitsLoss(pos_weight=n_negative/n_positive)",
+  "n_train_negative": 719,
+  "n_train_positive": 97,
+  "pos_weight": 7.412371134020619,
+  "checkpoint_selection": "minimum unweighted validation BCE",
+  "threshold": 0.5,
+  "torch_version": "2.5.1",
+  "threads": 2,
+  "source_sha256": {
+    "data/gr1_gcn/graphs.npz": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60",
+    "data/gr1_gcn/splits.json": "c8396ab607accb052d5dcbc2a090bef9fcb4065085c3eb8fa2575f8b55ef1412",
+    "results/gr1_gcn/models/classification_AUG_best.pt": "9125456609faedecbdc705a88f93b7616b1186147935af24f73e4c732f672ded",
+    "results/gr1_gcn/classification_AUG_metrics.json": "1543989999de5666d8525a8090c709ad7fcfc1158a5a0a15ca76f4780cbc34c8",
+    "results/gr1_gcn/classification_AUG_history.csv": "343a39a7af10259f8b8d93ea6bafbdbe86878fdf5dc4fb3192d24c4ade5bdd37",
+    "results/gr1_gcn/diagnostics/classification_by_split.csv": "fd2dcc45edffbd3dcb037f28474999a6cae5ac5602c3043f680713247ac107e9",
+    "results/gr1_gcn/manifest.json": "56fe573119b84ecddef2fb15ad786dcc2a3fda1af188978c5e195175dffea618",
+    "code/gr1_gcn/train.py": "dda82fca01543395ba359263d138a5b6fdbc5f28c199bd3245e9f77590e381de",
+    "code/gr1_gcn/seed_pilot.py": "f70f0fae487be57d596ba09f9c25eda61a15e360f4a391daa57156f6949fcb6b",
+    "code/gr1_gcn/audit_results.py": "d11dd6817de504ee14a91ca82fd5e55d7d2713a5834081141691fd7e7893223b",
+    "code/gr1_gcn/diagnose.py": "955cf7d4d26293a87822d0f5331ee6c54e537959ecc4aad3e99b7ede70521ea1",
+    "code/gr1_gcn/loss_followup.py": "bbf8834625fd2382c11c572a482fbc6e28f4f468b4788738d0b6636f373a320b",
+    "results/gr1_gcn/loss_pilot/AUG_posweight_seed42/PLAN.md": "77fa7b9f7e1a56028f3859b7b03014715bc32ff01d0aa2f161f8c513b7a077e5",
+    "code/gr1_gcn/loss_pilot.py": "30592a293651f4a31baa7ade086443d6754090eb2e8969a3c0b8e2b6960fa929",
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/final_manifest.json": "4543fcb596a1b92489b47310272d961ddba0d7fa558bc85d4a7a63fb41e76a03",
+    "results/gr1_gcn/loss_followup_20261107/PLAN.md": "4b8c1b418aa368664d1087abdb00d940396f4b38eb89e38b31abf89446920fed"
+  },
+  "original_test_evaluation": false,
+  "scaler": {
+    "mean": [
+      47.04301219393133,
+      326.51299280117865,
+      386.7885331705049
+    ],
+    "scale": [
+      28.909883913422316,
+      90.79395347603555,
+      238.83647215385423
+    ],
+    "n_train_nodes": 604317
+  }
+}

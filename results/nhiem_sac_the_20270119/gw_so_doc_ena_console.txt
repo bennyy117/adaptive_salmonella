@@ -1,0 +1,6 @@
+luot: 46 | doc tu 590.000 tro len: 44 | duoi 590.000: 2
+                        bo_gen       luot                 nhom  so_doc  so_doc_kho nguon  ti_le  tep_het_that
+GCA_003767445.1_PDT000400730.1 SRR8145231           dung_khang  478409      479036   ENA 0.9987          True
+GCA_006309185.1_PDT000275165.2 SRR6434076 sinh_doi_khong_khang  378842      379152   ENA 0.9992          True
+
+luot ngan vi tep het that: 2/2 | luot nghi bi cat: 0

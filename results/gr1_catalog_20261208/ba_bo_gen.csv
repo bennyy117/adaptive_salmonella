@@ -1,0 +1,2519 @@
+,serovar,n_nhan,n_sot,n_nham,trong_allele,thuoc_sot,allele
+590.13096,Kentucky,9,0,0,True,,khong
+590.13069,Heidelberg,9,0,0,False,,fosA7
+590.13027,Enteritidis,9,0,0,True,,khong
+590.13120,Enteritidis,9,0,0,True,,khong
+590.13217,Enteritidis,9,0,0,True,,khong
+590.13243,Enteritidis,9,0,0,True,,khong
+590.13191,Enteritidis,9,0,0,True,,khong
+590.13271,Enteritidis,9,0,0,True,,khong
+590.13365,Saintpaul,9,0,0,False,,tet(B)
+590.13206,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13390,Kentucky,9,0,0,True,,khong
+590.13456,Kentucky,8,0,0,True,,khong
+590.13430,Heidelberg,9,0,0,False,,fosA7
+590.13400,Enteritidis,9,0,0,True,,khong
+590.13438,Enteritidis,9,0,0,True,,khong
+590.13500,Saintpaul,9,0,0,False,,tet(B)
+590.13671,Heidelberg,9,0,0,False,,fosA7
+590.13768,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 gyrA_S83F sul1
+590.13565,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.13657,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13636,Kentucky,9,0,0,True,,khong
+590.13698,Saintpaul,9,0,0,False,,tet(B)
+590.13805,Kentucky,9,0,0,True,,khong
+590.13608,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13825,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13725,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13884,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 fosA7 sul2 tet(A)
+590.13907,Anatum,9,0,0,True,,khong
+590.13916,Heidelberg,9,0,0,False,,blaTEM-1 fosA7
+590.14050,Anatum,9,0,0,True,,khong
+590.14091,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(6)-Id fosA7 tet(B)
+590.14261,Saintpaul,9,0,0,False,,tet(B)
+590.14228,Heidelberg,10,1,0,False,STR,fosA7
+590.14343,Heidelberg,9,0,0,False,,fosA7
+590.14394,Saintpaul,9,0,0,False,,tet(B)
+590.14442,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 fosA7 sul1 sul2 tet(A)
+590.14538,Heidelberg,10,1,0,False,TET,aac(3)-VIa aadA1 fosA7 sul1
+590.14555,Heidelberg,9,0,0,False,,fosA7
+590.14668,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.14687,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.14504,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.14785,Newport,9,0,0,True,,khong
+590.14915,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 gyrA_S83F sul1 tet(A)
+590.15040,Saintpaul,7,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 gyrA_S83F sul1 tet(A)
+590.14994,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.15153,Enteritidis,9,0,0,True,,khong
+590.15279,Enteritidis,9,0,0,True,,khong
+590.15341,Enteritidis,9,0,0,True,,khong
+590.15137,Newport,10,0,0,False,,aadA2 aph(3'')-Ib aph(6)-Id blaCMY-2 dfrA12 floR sul1 sul2 tet(A)
+590.15235,Enteritidis,9,0,0,True,,khong
+590.15197,Enteritidis,9,0,0,True,,khong
+590.15560,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.15523,Saintpaul,9,0,0,True,,khong
+590.15512,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15430,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaTEM-1 sul1 tet(B)
+590.15445,Anatum,9,0,0,True,,khong
+590.15591,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15766,Enteritidis,9,0,0,True,,khong
+590.15867,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.15893,Montevideo,9,0,0,False,,fosA7
+590.15933,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.16084,Infantis,9,0,0,True,,khong
+590.17877,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.16566,Saintpaul,9,0,0,False,,tet(B)
+590.16773,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.16796,Saintpaul,9,0,0,False,,mcr-9.1 tet(B)
+590.17540,Newport,10,0,0,False,,aadA2 aph(3'')-Ib aph(6)-Id blaCMY-2 dfrA12 floR sul1 sul2 tet(A)
+590.17531,Newport,10,0,0,False,,aadA2 aph(3'')-Ib aph(6)-Id blaCMY-2 dfrA12 floR sul1 sul2 tet(A)
+590.17527,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.13181,Heidelberg,10,0,0,False,,fosA7
+590.13080,Heidelberg,10,0,0,False,,fosA7
+590.13171,Heidelberg,10,0,0,False,,fosA7
+590.13052,Kentucky,10,0,0,True,,khong
+590.12649,Heidelberg,10,1,0,False,TET,fosA7
+590.13015,Kentucky,10,0,0,True,,khong
+590.12976,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.12988,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.12964,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13106,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13129,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 fosA7 sul1
+590.13221,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13332,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM blaTEM-1 ble fosA7 sul1 tet(A) tet(B)
+590.13337,Saintpaul,10,1,0,False,TET,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13256,Heidelberg,9,0,0,False,,aac(3)-IVa aph(4)-Ia fosA7
+590.13291,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.13275,Heidelberg,9,0,0,False,,fosA7
+590.13918,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(A) tet(B)
+590.13443,Newport,10,0,0,True,,khong
+590.13663,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id blaTEM blaTEM-1 fosA7 sul1 sul2
+590.13938,Heidelberg,10,0,0,False,,fosA7
+590.13715,Anatum,10,0,0,False,,tet(C)
+590.13530,Heidelberg,10,0,0,False,,fosA7
+590.13341,Heidelberg,10,0,0,False,,fosA7
+590.13477,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13628,Newport,10,0,0,True,,khong
+590.13640,Newport,10,0,0,True,,khong
+590.13811,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13880,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13504,Kentucky,10,0,0,True,,khong
+590.13689,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13758,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13786,Heidelberg,10,0,0,False,,fosA7
+590.13747,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13996,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.14202,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.14162,Saintpaul,10,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id sul2 tet(B)
+590.14492,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.14405,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14223,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.14592,Saintpaul,11,1,0,False,TET,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14622,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14248,Heidelberg,10,0,0,False,,fosA7
+590.14542,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR fosA7 sul2 tet(A)
+590.14472,Newport,11,0,0,False,,aadA5 aph(3'')-Ib aph(6)-Id blaCMY-2 blaTEM-1 dfrA17 floR sul1 sul2 tet(A)
+590.14338,Heidelberg,10,0,0,False,,fosA7
+590.14739,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14913,Saintpaul,10,2,1,False,AMP FIS,aph(3'')-Ib aph(6)-Id tet(A)
+590.15363,Montevideo,10,0,0,False,,aac(3)-VIa aadA1 sul1
+590.15193,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15178,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15206,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15158,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15372,Montevideo,11,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1
+590.15440,Enteritidis,10,0,0,True,,khong
+590.15826,Montevideo,10,0,0,False,,fosA7
+590.15854,Montevideo,10,0,0,True,,khong
+590.15863,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15976,Montevideo,11,0,0,False,,aac(3)-VIa aadA1
+590.16444,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16772,Newport,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.14002,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 tet(B)
+590.14072,Saintpaul,10,0,0,True,,khong
+590.17418,Newport,10,0,0,True,,khong
+590.17453,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.17460,Anatum,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 blaTEM-1 tet(B)
+590.12646,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.12650,Kentucky,11,1,0,False,STR,mcr-9.1 tet(B)
+590.12971,Saintpaul,10,0,0,True,,khong
+590.12986,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.13022,Heidelberg,9,0,0,False,,fosA7
+590.13032,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13105,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13194,Saintpaul,8,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.13246,Montevideo,10,0,1,False,,aac(6')-Ib4 aadA1
+590.13374,Heidelberg,9,0,0,False,,fosA7
+590.13380,Kentucky,9,0,0,True,,khong
+590.13391,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13420,Heidelberg,10,0,0,False,,aadA2 ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaTEM-1 fosA7 sul1 tet(B)
+590.13503,Heidelberg,10,0,0,False,,aadA2 ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaTEM-1 fosA7 sul1 tet(B)
+590.13520,Montevideo,10,0,1,False,,aac(6')-Ib4 aadA1
+590.13563,Heidelberg,9,0,0,False,,fosA7
+590.13587,Kentucky,10,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13601,Heidelberg,9,0,0,False,,fosA7
+590.13618,Heidelberg,9,0,0,False,,fosA7
+590.13646,Heidelberg,9,0,0,False,,fosA7
+590.13408,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13679,Heidelberg,10,0,0,False,,fosA7
+590.13703,Newport,10,0,0,True,,khong
+590.13721,Heidelberg,10,1,0,False,TET,blaCMY-2 fosA7
+590.13783,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13820,Enteritidis,10,0,5,False,,aac(3)-VIa aadA1 aadA2 blaCARB-2 blaTEM-1 floR sul1 tet(G)
+590.13912,Enteritidis,10,0,0,True,,khong
+590.13962,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13978,Kentucky,10,0,0,True,,khong
+590.14085,Enteritidis,10,0,0,True,,khong
+590.14121,Saintpaul,9,0,0,True,,khong
+590.14198,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.14207,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14245,Infantis,10,0,1,False,,dfrA51
+590.14349,Heidelberg,10,0,1,False,,fosA7 tet(B)
+590.14475,Saintpaul,9,0,0,True,,khong
+590.14482,Saintpaul,9,0,0,True,,khong
+590.14500,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 gyrA_S83F sul1
+590.14514,Enteritidis,9,0,0,False,,blaTEM-1
+590.14586,Saintpaul,9,0,0,True,,khong
+590.14665,Enteritidis,9,0,0,True,,khong
+590.14749,Enteritidis,9,0,0,False,,blaCMY-2
+590.14817,Saintpaul,9,1,2,False,NAL,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14826,Saintpaul,9,0,0,False,,gyrA_S83F
+590.14834,Saintpaul,9,0,0,False,,gyrA_S83F
+590.14940,Saintpaul,10,1,4,False,GEN,aph(3')-Ia blaCMY-2 sul2 tet(A)
+590.14993,Anatum,10,0,0,False,,tet(B)
+590.15184,Saintpaul,10,0,1,False,,aadA2 ant(2'')-Ia blaTEM-1 gyrA_S83F sul1
+590.15364,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.15422,Enteritidis,10,0,0,True,,khong
+590.15462,Enteritidis,10,0,0,True,,khong
+590.15518,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.16748,Montevideo,9,0,0,False,,fosA7
+590.16935,Montevideo,10,0,0,True,,khong
+590.17150,Montevideo,9,0,0,False,,fosA7
+590.13296,Enteritidis,10,0,0,True,,khong
+590.13338,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13372,Heidelberg,10,0,0,False,,fosA7
+590.13388,Montevideo,10,0,0,False,,grdA
+590.13417,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13448,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 sul1 tet(B)
+590.13553,Heidelberg,10,0,0,False,,aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.13559,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13795,Heidelberg,10,0,0,False,,fosA7
+590.13809,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13893,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13925,Kentucky,10,0,0,True,,khong
+590.13956,Saintpaul,10,0,0,False,,tet(B)
+590.13965,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13993,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14004,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14022,Montevideo,10,0,0,False,,fosA7
+590.14058,Enteritidis,10,0,0,True,,khong
+590.14077,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14089,Infantis,9,0,0,True,,khong
+590.14103,Montevideo,10,0,0,False,,fosA7
+590.17794,Montevideo,10,0,0,False,,fosA7
+590.14553,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 fosA7 sul1
+590.14565,Heidelberg,11,0,0,False,,aadA1 fosA7 sul1
+590.14710,Saintpaul,10,0,0,True,,khong
+590.14754,Montevideo,11,0,1,False,,aac(6')-Ib4 aadA1
+590.14765,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14784,Enteritidis,10,0,0,True,,khong
+590.14802,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14849,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14908,Enteritidis,10,0,0,True,,khong
+590.14987,Montevideo,10,0,0,False,,fosA7
+590.15026,Anatum,10,0,0,False,,tet(C)
+590.15037,Enteritidis,10,0,0,False,,blaTEM-1 tet(A)
+590.15076,Anatum,10,0,0,True,,khong
+590.15113,Anatum,10,0,0,False,,tet(C)
+590.15241,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15355,Enteritidis,10,0,0,False,,blaTEM-1 tet(A)
+590.15493,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15578,Saintpaul,10,0,0,True,,khong
+590.15681,Montevideo,10,0,0,False,,fosA7
+590.15756,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13098,Heidelberg,10,0,0,False,,fosA7
+590.16118,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.16152,Enteritidis,10,0,0,True,,khong
+590.16467,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.16609,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16708,Montevideo,10,0,0,False,,fosA7
+590.16732,Montevideo,11,0,1,False,,aac(6')-Ib4 aadA1 aph(3'')-Ib aph(6)-Id
+590.16770,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.16976,Anatum,10,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+590.17247,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.12640,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12960,Enteritidis,10,0,0,False,,blaTEM-1
+590.12995,Heidelberg,10,0,0,False,,fosA7
+590.12998,Montevideo,10,0,0,False,,fosA7
+590.13007,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13017,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13051,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13063,Enteritidis,10,0,0,True,,khong
+590.13071,Enteritidis,10,0,0,True,,khong
+590.13133,Heidelberg,10,0,0,False,,fosA7
+590.13164,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13200,Kentucky,10,0,0,True,,khong
+590.13227,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13236,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13248,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13279,Kentucky,10,0,0,True,,khong
+590.13406,Kentucky,10,0,0,True,,khong
+590.17882,Montevideo,10,0,0,False,,fosA7
+590.16098,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.16338,Anatum,10,0,0,True,,khong
+590.16440,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16452,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16507,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16526,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia aph(3')-Ia blaTEM-1 sul1
+590.16763,Montevideo,11,0,1,False,,aac(6')-Ib4 aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.16829,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.17140,Montevideo,11,0,1,False,,aac(6')-Ib4 aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.12641,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12642,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12961,Kentucky,10,0,0,True,,khong
+590.12975,Montevideo,10,0,0,False,,fosA7
+590.13082,Heidelberg,10,0,0,False,,fosA7
+590.13153,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13163,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13176,Heidelberg,10,0,0,False,,fosA7
+590.13196,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13208,Enteritidis,10,0,0,True,,khong
+590.13245,Kentucky,10,0,0,True,,khong
+590.13257,Montevideo,10,0,0,False,,fosA7
+590.13573,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.13584,Heidelberg,10,0,0,False,,aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13591,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.13600,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 ble fosA7 sul1 tet(B)
+590.13674,Kentucky,10,0,0,True,,khong
+590.13695,Montevideo,10,0,0,False,,fosA7
+590.14179,Enteritidis,10,0,0,True,,khong
+590.14193,Saintpaul,11,0,0,False,,aac(3)-IId aadA1 blaTEM-1 mcr-9.1 tet(A) tet(B)
+590.14333,Heidelberg,10,0,0,False,,fosA7
+590.14416,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(6)-Id fosA7
+590.14430,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 grdA mcr-9.1 sul1
+590.14468,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id fosA7 sul1
+590.14610,Enteritidis,10,0,0,True,,khong
+590.14629,Enteritidis,10,0,0,True,,khong
+590.14633,Saintpaul,10,0,0,False,,mcr-9.1
+590.13444,Montevideo,11,0,0,False,,aac(6')-Ib4 aadA1 grdA
+590.13467,Saintpaul,10,0,0,True,,khong
+590.13525,Heidelberg,10,0,0,False,,blaCMY blaCMY-2 fosA7
+590.13542,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13567,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13588,Enteritidis,10,0,0,True,,khong
+590.13612,Heidelberg,10,0,0,False,,aph(3')-Ia blaTEM-1 fosA7 tet(A)
+590.13643,Heidelberg,10,0,0,False,,aph(3')-Ia blaTEM-1 fosA7 tet(A)
+590.13704,Saintpaul,10,0,0,True,,khong
+590.13720,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.13752,Saintpaul,11,0,0,False,,aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.13770,Heidelberg,10,0,0,False,,aph(3')-Ia blaTEM-1 fosA7 tet(A)
+590.13623,Heidelberg,10,0,0,False,,aph(3')-Ia blaTEM-1 fosA7 tet(A)
+590.13746,Saintpaul,10,0,0,True,,khong
+590.13810,Montevideo,10,0,0,False,,fosA7
+590.13834,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13878,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13959,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.13985,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13992,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14010,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.14042,Heidelberg,10,0,0,False,,fosA7
+590.14113,Infantis,8,0,0,True,,khong
+590.17797,Infantis,8,0,0,True,,khong
+590.14203,Heidelberg,11,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14227,Heidelberg,10,0,0,False,,fosA7
+590.14311,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 ble fosA7 sul1 tet(B)
+590.14321,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14331,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 ble fosA7 sul1 tet(B)
+590.14353,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.14401,Heidelberg,10,0,0,False,,aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.14422,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-Ia blaTEM-1 fosA7
+590.14805,Saintpaul,9,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14916,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14948,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.14967,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14990,Montevideo,10,0,0,True,,khong
+590.15023,Anatum,10,0,0,True,,khong
+590.15066,Saintpaul,10,0,0,False,,aadA1 mcr-9.1 sul1 tet(B)
+590.15100,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+192955.61,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+192955.60,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+149539.341,Enteritidis,13,0,0,True,,khong
+192955.62,Kentucky,13,0,0,True,,khong
+611.17,Heidelberg,13,0,0,False,,fosA7
+192955.63,Kentucky,13,0,0,False,,blaCMY-2
+611.16,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM fosA7 tet(A)
+149539.342,Enteritidis,13,0,0,True,,khong
+149539.343,Enteritidis,13,0,0,True,,khong
+192955.64,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.65,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.66,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.18,Heidelberg,13,0,0,False,,fosA7
+611.19,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+611.20,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+192955.67,Kentucky,13,0,0,True,,khong
+611.21,Heidelberg,13,0,0,False,,fosA7
+192955.68,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12654,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.22,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13034,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+611.23,Heidelberg,13,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaTEM-1 cmlA5 floR fosA7 sul2 tet(A)
+590.13037,Heidelberg,13,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaTEM-1 cmlA5 floR fosA7 sul2 tet(A)
+58712.3,Anatum,13,0,0,False,,tet(B)
+590.13060,Anatum,12,0,0,False,,tet(B)
+611.24,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(A)
+590.13094,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(A)
+611.25,Heidelberg,13,0,0,False,,fosA7
+590.13136,Heidelberg,12,0,0,False,,fosA7
+58712.4,Anatum,13,0,0,False,,tet(B)
+590.13077,Anatum,12,0,0,False,,tet(B)
+590.13148,Infantis,12,0,0,True,,khong
+595.29,Infantis,13,0,0,True,,khong
+611.26,Heidelberg,13,0,0,False,,fosA7
+192955.69,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.13168,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+611.27,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+611.28,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble bleO fosA7 tet(B)
+590.13183,Heidelberg,12,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble bleO fosA7 tet(B)
+611.29,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13312,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13354,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+611.30,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.13394,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+611.31,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13462,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13474,Montevideo,12,0,0,False,,fosA7 tet(A)
+115981.15,Montevideo,13,0,0,False,,fosA7 tet(A)
+192955.70,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13566,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13607,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 mcr-9.1 tet(A) tet(B)
+595.30,Infantis,13,0,0,True,,khong
+590.13634,Infantis,12,0,0,True,,khong
+595.31,Infantis,13,0,0,True,,khong
+590.13655,Infantis,12,0,0,True,,khong
+611.32,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13666,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+192955.71,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13723,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+192955.72,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13757,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+192955.73,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13789,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+192955.74,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13854,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+595.32,Infantis,13,0,0,True,,khong
+590.13836,Infantis,12,0,0,True,,khong
+611.33,Heidelberg,13,0,1,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+590.13926,Heidelberg,11,0,0,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+590.13963,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+611.34,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13987,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+611.36,Heidelberg,13,0,1,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+590.14035,Heidelberg,11,0,0,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+611.35,Heidelberg,13,0,0,False,,fosA7
+611.37,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+611.38,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14098,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+595.33,Infantis,13,0,0,True,,khong
+590.17803,Infantis,12,0,0,True,,khong
+611.39,Heidelberg,13,0,0,False,,fosA7
+590.14178,Heidelberg,12,0,0,False,,fosA7
+595.34,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+590.14196,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+192955.75,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.40,Heidelberg,13,0,0,False,,fosA7
+590.14234,Heidelberg,12,0,0,False,,fosA7
+590.14256,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14381,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14350,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+149539.344,Enteritidis,13,0,0,True,,khong
+590.14466,Enteritidis,12,0,0,True,,khong
+590.14579,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+590.14589,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+192955.76,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.14619,Newport,12,0,0,True,,khong
+108619.17,Newport,13,0,0,True,,khong
+611.41,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+192955.77,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.14780,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 sul1
+595.35,Infantis,13,0,0,True,,khong
+590.14794,Infantis,12,0,0,True,,khong
+611.42,Heidelberg,13,0,0,False,,fosA7
+192955.78,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.14836,Saintpaul,11,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+192955.79,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.80,Kentucky,13,0,0,True,,khong
+192955.81,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.14882,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.14889,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+192955.82,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.83,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.43,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+595.36,Infantis,13,0,0,True,,khong
+590.14963,Infantis,12,0,0,True,,khong
+590.15008,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+192955.84,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+595.37,Infantis,13,0,0,True,,khong
+590.15198,Infantis,12,0,0,True,,khong
+595.38,Infantis,13,0,0,True,,khong
+590.15208,Infantis,12,0,0,True,,khong
+590.15244,Saintpaul,12,0,0,False,,tet(B)
+595.39,Infantis,13,0,0,False,,aac(3)-VIa aadA1 sul1 tet(A)
+590.15218,Infantis,13,0,0,False,,aac(3)-VIa aadA1 sul1 tet(A)
+590.15257,Saintpaul,12,0,0,False,,tet(B)
+611.44,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 sul1 tet(B)
+115981.16,Montevideo,13,0,0,False,,fosA7
+590.15288,Montevideo,12,0,0,False,,fosA7
+611.45,Heidelberg,13,0,0,False,,fosA7
+192955.86,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+192955.85,Kentucky,13,0,0,False,,blaCMY-2
+115981.17,Montevideo,13,0,0,False,,fosA7
+590.15385,Montevideo,12,1,0,False,TET,fosA7
+192955.87,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.88,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.89,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+149539.345,Enteritidis,13,0,0,True,,khong
+590.15582,Enteritidis,12,0,0,True,,khong
+590.15557,Saintpaul,12,0,0,True,,khong
+611.46,Heidelberg,13,0,0,False,,fosA7
+192955.90,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.91,Kentucky,13,0,0,True,,khong
+192955.92,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id ramR_L74RfsTer9 tet(B)
+611.47,Heidelberg,13,0,0,False,,fosA7
+611.48,Heidelberg,13,0,0,False,,fosA7
+149539.346,Enteritidis,13,0,0,True,,khong
+590.15973,Enteritidis,12,0,0,True,,khong
+611.49,Heidelberg,13,0,2,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+192955.93,Kentucky,13,0,1,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.50,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.16057,Saintpaul,12,0,0,True,,khong
+611.51,Heidelberg,13,0,0,False,,fosA7
+611.52,Heidelberg,13,0,0,False,,fosA7
+192955.94,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.95,Kentucky,13,0,0,True,,khong
+192955.96,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+595.40,Infantis,13,0,1,False,,aac(3)-VIa aadA1 sul1
+590.16292,Infantis,12,0,0,False,,aac(3)-VIa aadA1 sul1
+595.41,Infantis,13,0,0,True,,khong
+590.16437,Infantis,12,0,0,True,,khong
+192955.97,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+611.53,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 blaTEM-1 ble fosA7 sul1 tet(B)
+611.54,Heidelberg,13,0,0,False,,fosA7
+611.55,Heidelberg,13,0,0,False,,fosA7
+611.56,Heidelberg,13,0,0,False,,fosA7
+115981.18,Montevideo,13,0,0,False,,fosA7
+590.16792,Montevideo,12,0,0,False,,fosA7
+192955.98,Kentucky,13,0,0,True,,khong
+590.16825,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+192955.99,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.57,Heidelberg,13,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 grdA sul1
+611.58,Heidelberg,13,0,0,False,,fosA7
+58712.5,Anatum,13,0,0,True,,khong
+590.16990,Anatum,12,0,0,True,,khong
+192955.100,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.102,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.101,Kentucky,13,0,0,True,,khong
+611.59,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.15289,Saintpaul,10,0,0,False,,blaTEM-1 tet(B)
+149539.347,Enteritidis,13,0,0,True,,khong
+149539.348,Enteritidis,13,0,0,True,,khong
+149539.350,Enteritidis,13,0,0,True,,khong
+590.13143,Enteritidis,12,0,0,True,,khong
+149539.349,Enteritidis,13,0,0,True,,khong
+192955.103,Kentucky,13,0,1,False,,blaCMY
+590.13008,Kentucky,11,0,0,False,,blaCMY
+611.60,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13333,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+149539.351,Enteritidis,13,0,0,True,,khong
+590.13517,Enteritidis,12,0,0,True,,khong
+149539.352,Enteritidis,13,0,0,True,,khong
+590.13544,Enteritidis,12,0,0,True,,khong
+149539.353,Enteritidis,13,0,0,True,,khong
+590.14171,Enteritidis,12,0,0,True,,khong
+149539.354,Enteritidis,13,0,0,True,,khong
+590.14243,Enteritidis,12,0,0,True,,khong
+590.14360,Saintpaul,12,0,0,False,,blaTEM-1
+149539.355,Enteritidis,13,0,0,True,,khong
+590.14477,Enteritidis,12,0,0,True,,khong
+149539.356,Enteritidis,13,0,0,True,,khong
+192955.104,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+149539.357,Enteritidis,13,0,0,False,,blaTEM-1 tet(A)
+590.14911,Enteritidis,12,0,0,False,,blaTEM-1 tet(A)
+149539.358,Enteritidis,13,0,0,True,,khong
+149539.359,Enteritidis,13,0,0,True,,khong
+149539.360,Enteritidis,13,0,0,True,,khong
+611.61,Heidelberg,13,0,0,False,,fosA7
+590.13116,Heidelberg,12,0,0,False,,fosA7
+149539.361,Enteritidis,13,0,0,True,,khong
+590.15042,Enteritidis,12,0,0,True,,khong
+192955.105,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+149539.362,Enteritidis,13,0,0,True,,khong
+590.15322,Enteritidis,12,0,0,True,,khong
+149539.363,Enteritidis,13,0,0,True,,khong
+590.15610,Enteritidis,12,0,0,True,,khong
+192955.106,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+149539.364,Enteritidis,13,0,0,True,,khong
+590.15696,Enteritidis,12,0,0,True,,khong
+590.15825,Newport,12,0,0,True,,khong
+108619.18,Newport,13,0,0,True,,khong
+115981.19,Montevideo,13,0,1,False,,fosA7 sul2
+590.15704,Montevideo,12,0,1,False,,fosA7 sul2
+149539.365,Enteritidis,13,0,0,True,,khong
+590.15959,Enteritidis,12,0,0,True,,khong
+611.62,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+192955.107,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+611.63,Heidelberg,13,0,0,False,,aac(6')-Ib4 aadA1 blaCMY-2 fosA7 grdA mcr-9.1
+149539.366,Enteritidis,13,0,0,True,,khong
+149539.367,Enteritidis,13,0,0,True,,khong
+28901.8380,Infantis,12,0,1,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+590.13981,Saintpaul,10,0,0,True,,khong
+590.14137,Heidelberg,10,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(B)
+590.14151,Enteritidis,10,0,0,True,,khong
+590.14166,Enteritidis,10,0,0,True,,khong
+590.14181,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.14215,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14249,Enteritidis,10,0,0,True,,khong
+590.14258,Heidelberg,9,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14263,Heidelberg,10,0,0,False,,fosA7
+590.14308,Enteritidis,10,0,0,True,,khong
+590.14342,Heidelberg,10,0,0,False,,fosA7
+590.14365,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.14397,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.14409,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.14455,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14467,Heidelberg,9,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14478,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14488,Heidelberg,10,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14499,Heidelberg,9,0,0,False,,aac(3)-VIa aadA1 dfrA1 fosA7 sul1
+590.14511,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id fosA7 sul1
+590.14550,Montevideo,10,0,0,True,,khong
+590.14671,Newport,10,0,0,False,,aac(3)-VIa aadA1 sul1
+590.14732,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14813,Enteritidis,10,0,0,True,,khong
+590.14861,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14866,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.14872,Saintpaul,10,0,0,True,,khong
+590.14907,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 mcr-9.1 sul1 tet(B)
+590.14934,Montevideo,10,0,0,False,,fosA7
+590.14988,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.15022,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15064,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.15074,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15190,Enteritidis,10,0,0,True,,khong
+590.15269,Saintpaul,10,0,0,True,,khong
+590.15330,Saintpaul,10,0,0,False,,blaTEM-1 tet(B)
+590.15377,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15465,Infantis,8,0,0,True,,khong
+590.15656,Saintpaul,10,0,0,True,,khong
+590.15685,Saintpaul,10,0,0,True,,khong
+590.15803,Montevideo,10,0,0,False,,fosA7
+590.15957,Saintpaul,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 lnu(G) mcr-9.1 tet(B)
+590.15971,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 sul1 tet(B)
+590.16004,Montevideo,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.16060,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.16660,Anatum,10,0,0,True,,khong
+590.12214,Heidelberg,12,0,0,False,,fosA7
+590.12210,Infantis,12,0,0,True,,khong
+590.12213,Enteritidis,12,0,0,True,,khong
+590.12186,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12218,Infantis,12,0,0,True,,khong
+590.12256,Anatum,12,0,0,False,,tet(C)
+590.12253,Montevideo,12,0,0,False,,fosA7
+590.12249,Montevideo,12,0,0,False,,fosA7
+590.12250,Anatum,12,0,0,True,,khong
+590.12261,Anatum,12,0,0,False,,tet(C)
+590.12260,Montevideo,12,0,0,False,,fosA7
+590.12189,Anatum,12,0,0,False,,tet(C)
+590.12193,Anatum,12,0,1,False,,dfrA51
+590.12188,Anatum,12,0,0,True,,khong
+590.15353,Infantis,12,0,0,True,,khong
+28901.8968,Infantis,13,0,0,True,,khong
+590.15379,Enteritidis,12,0,0,True,,khong
+590.15387,Enteritidis,12,0,0,True,,khong
+590.15392,Enteritidis,12,0,0,True,,khong
+590.15415,Infantis,12,0,0,True,,khong
+28901.8974,Infantis,13,0,0,True,,khong
+590.15455,Infantis,11,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id tet(B)
+28901.8977,Infantis,12,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id tet(B)
+590.15469,Infantis,11,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id tet(B)
+28901.8978,Infantis,12,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id tet(B)
+590.15615,Anatum,12,0,0,True,,khong
+28901.8988,Anatum,13,0,0,True,,khong
+590.15635,Saintpaul,12,0,0,False,,mcr-9.1 tet(B)
+590.15732,Saintpaul,12,0,0,True,,khong
+590.15784,Enteritidis,12,0,0,True,,khong
+590.15830,Saintpaul,12,0,0,True,,khong
+590.15842,Saintpaul,12,0,0,True,,khong
+590.15876,Enteritidis,12,0,0,True,,khong
+590.15884,Enteritidis,12,0,0,True,,khong
+590.15938,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.15941,Saintpaul,12,0,0,True,,khong
+590.16005,Montevideo,12,0,0,False,,fosA7
+28901.9028,Montevideo,13,0,0,False,,fosA7
+590.16159,Saintpaul,12,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 mcr-9 mcr-9.1 sul1
+590.16256,Infantis,12,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+28901.9049,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+590.16699,Anatum,12,0,0,False,,tet(B)
+28901.9083,Anatum,13,0,0,False,,tet(B)
+590.16720,Saintpaul,12,0,0,True,,khong
+590.16750,Infantis,12,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+28901.9088,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+590.16940,Montevideo,12,0,1,False,,aac(6')-Ib4 aadA1 blaCMY-2
+28901.9101,Montevideo,13,0,2,False,,aac(6')-Ib4 aadA1 blaCMY-2
+590.16999,Infantis,12,0,0,True,,khong
+28901.9106,Infantis,13,0,0,True,,khong
+590.17040,Infantis,12,0,0,True,,khong
+28901.9110,Infantis,13,0,0,True,,khong
+590.12962,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12993,Enteritidis,12,0,0,True,,khong
+590.13003,Enteritidis,12,0,0,True,,khong
+590.13099,Saintpaul,12,0,0,True,,khong
+590.13139,Heidelberg,12,0,0,False,,fosA7
+590.13149,Heidelberg,12,0,0,False,,fosA7
+590.13166,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.13172,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.9149,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.13187,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.9150,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.13215,Heidelberg,11,0,0,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+590.13230,Enteritidis,12,0,0,True,,khong
+590.13292,Enteritidis,12,0,0,True,,khong
+590.13301,Enteritidis,12,0,0,True,,khong
+590.13316,Heidelberg,12,0,0,False,,fosA7
+590.13323,Enteritidis,12,0,0,True,,khong
+590.13339,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13342,Montevideo,12,0,0,False,,fosA7
+28901.9166,Montevideo,13,0,0,False,,fosA7
+590.13345,Infantis,12,0,0,True,,khong
+28901.9167,Infantis,13,0,0,True,,khong
+590.13369,Anatum,12,0,0,False,,tet(B)
+28901.9169,Anatum,13,0,0,False,,tet(B)
+590.13396,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13409,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13416,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13419,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13482,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13486,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13491,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13493,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13494,Kentucky,12,0,0,True,,khong
+590.13501,Enteritidis,12,0,0,True,,khong
+590.13514,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13557,Heidelberg,12,0,0,False,,fosA7
+590.13570,Kentucky,12,0,0,True,,khong
+590.13598,Enteritidis,12,0,0,True,,khong
+590.13613,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13626,Heidelberg,12,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 cmlA5 floR fosA7 sul2 tet(A)
+590.13629,Infantis,12,0,0,True,,khong
+28901.9195,Infantis,13,0,0,True,,khong
+590.13635,Infantis,12,0,0,True,,khong
+28901.9196,Infantis,13,0,0,True,,khong
+590.13641,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13654,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13701,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13761,Heidelberg,11,0,2,False,,aac(3)-VIa aadA1 dfrA1 fosA7
+590.13779,Heidelberg,12,0,0,False,,blaTEM-1 fosA7
+590.13800,Enteritidis,12,0,0,True,,khong
+590.13806,Heidelberg,12,0,0,False,,fosA7
+590.13875,Saintpaul,12,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(3')-Ia aph(4)-Ia aph(6)-Id blaCMY-2 blaTEM-1 tet(B)
+590.13934,Heidelberg,12,0,0,False,,fosA7
+590.13941,Enteritidis,12,0,0,True,,khong
+590.13948,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13968,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.13971,Anatum,12,0,0,True,,khong
+28901.9233,Anatum,13,0,0,True,,khong
+590.12384,Newport,12,0,0,False,,tet(A)
+590.12357,Newport,12,0,0,False,,tet(A)
+590.13058,Heidelberg,10,0,0,False,,fosA7
+590.13249,Enteritidis,10,0,0,True,,khong
+590.13273,Enteritidis,10,0,0,True,,khong
+590.13294,Kentucky,10,0,0,True,,khong
+590.13379,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13440,Heidelberg,10,0,0,False,,fosA7
+590.13464,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.13488,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(C)
+590.13510,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib blaTEM-1 fosA7 sul1
+590.13533,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13552,Enteritidis,10,0,0,True,,khong
+590.13577,Heidelberg,11,0,2,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.13611,Montevideo,10,0,0,True,,khong
+590.13931,Infantis,8,0,0,True,,khong
+590.13950,Infantis,8,0,0,True,,khong
+590.12388,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.14045,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.13961,Heidelberg,10,0,0,False,,fosA7
+590.13979,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 mcr-9.1 sul1 tet(B)
+590.14090,Saintpaul,10,0,0,True,,khong
+590.17799,Newport,10,0,0,False,,tet(B)
+590.12374,Kentucky,12,0,0,False,,blaCMY-2
+590.12375,Newport,12,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12382,Heidelberg,12,0,0,False,,fosA7
+590.12385,Newport,12,0,0,True,,khong
+590.14131,Heidelberg,9,0,0,False,,fosA7
+590.12379,Anatum,12,0,0,False,,tet(C)
+590.14195,Heidelberg,10,0,0,False,,aadA1 blaHER-3 fosA7 sul1 tet(A)
+590.14212,Enteritidis,10,0,0,True,,khong
+590.14235,Enteritidis,10,0,0,True,,khong
+590.14257,Saintpaul,10,0,0,False,,aadA1 blaHER-3 mcr-9.1 sul1 tet(B)
+590.14279,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14352,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 sul1 tet(B)
+590.14440,Enteritidis,10,0,0,True,,khong
+590.14537,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14669,Enteritidis,10,0,0,True,,khong
+590.14740,Enteritidis,10,0,0,True,,khong
+590.14792,Enteritidis,10,0,0,True,,khong
+590.14822,Saintpaul,10,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.14845,Saintpaul,9,1,0,False,AXO,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15085,Newport,10,0,0,True,,khong
+590.12493,Montevideo,12,0,0,False,,fosA7
+590.12496,Montevideo,12,0,0,False,,fosA7
+590.12502,Anatum,12,0,0,True,,khong
+590.12504,Montevideo,12,1,0,False,STR,fosA7
+590.12494,Heidelberg,12,0,0,False,,fosA7
+590.12506,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.15245,Saintpaul,10,0,0,True,,khong
+590.15277,Infantis,10,0,0,True,,khong
+590.15770,Montevideo,10,0,0,True,,khong
+590.15812,Saintpaul,9,1,0,False,AXO,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.15852,Enteritidis,10,0,0,True,,khong
+590.15983,Enteritidis,10,0,0,True,,khong
+590.16103,Saintpaul,10,0,0,True,,khong
+590.16281,Saintpaul,11,0,0,False,,aadA2 ant(2'')-Ia blaTEM-1 sul1
+590.16340,Anatum,10,0,0,True,,khong
+590.12529,Montevideo,12,0,0,False,,fosA7
+590.12530,Enteritidis,12,0,0,True,,khong
+590.12528,Montevideo,12,0,0,False,,fosA7
+590.12278,Infantis,11,4,1,False,AMP AXO TIO SXT,aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+590.16713,Anatum,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.12540,Anatum,12,1,0,True,STR,khong
+590.12545,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.12543,Anatum,12,0,0,False,,tet(C)
+590.12535,Anatum,12,0,0,False,,tet(C)
+590.12539,Montevideo,12,0,0,False,,fosA7
+590.12542,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12541,Kentucky,12,0,0,True,,khong
+590.12536,Kentucky,12,0,0,True,,khong
+590.12290,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(C)
+590.12301,Anatum,12,0,0,False,,tet(C)
+590.12299,Anatum,12,0,0,False,,tet(C)
+590.12303,Kentucky,12,0,1,False,,aph(3'')-Ib aph(6)-Id dfrA14 sul2
+590.12318,Anatum,12,0,0,False,,tet(C)
+590.12319,Anatum,12,0,0,False,,tet(C)
+590.12315,Anatum,12,1,0,False,STR,tet(C)
+590.12321,Anatum,12,0,0,False,,tet(C)
+590.12317,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12333,Montevideo,12,1,0,False,STR,fosA7
+590.12325,Anatum,12,0,0,False,,tet(C)
+590.12336,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12328,Anatum,12,0,0,False,,tet(C)
+590.12334,Anatum,12,0,0,False,,tet(C)
+590.17203,Newport,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.17265,Anatum,10,0,0,False,,blaCMY-2 tet(B)
+590.17320,Anatum,10,0,0,False,,blaCMY-2 tet(B)
+590.12463,Infantis,12,0,0,True,,khong
+590.12457,Montevideo,12,0,0,False,,fosA7
+590.12459,Anatum,12,1,1,False,STR,dfrA51
+590.12462,Anatum,12,0,0,True,,khong
+590.12464,Anatum,12,0,0,False,,tet(C)
+590.12460,Montevideo,12,0,0,False,,fosA7
+590.12390,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id dfrA14 sul2 tet(B)
+590.12404,Anatum,12,0,0,False,,tet(C)
+590.12399,Anatum,12,0,0,False,,tet(C)
+590.12405,Anatum,12,0,0,False,,tet(C)
+590.12407,Kentucky,12,0,0,False,,tet(C)
+590.12408,Anatum,11,0,1,False,,dfrA51 tet(C)
+590.12411,Anatum,12,0,0,False,,tet(C)
+590.12367,Anatum,12,0,0,False,,tet(C)
+590.12359,Kentucky,12,0,0,False,,blaCMY blaCMY-2
+590.12361,Kentucky,12,0,0,False,,blaCMY blaCMY-2
+590.17463,Anatum,10,0,0,True,,khong
+590.17477,Anatum,10,0,0,False,,blaCMY-2 tet(B)
+590.12236,Anatum,12,0,0,False,,tet(C)
+590.12419,Kentucky,12,0,0,False,,tet(C)
+590.12421,Heidelberg,12,0,0,False,,blaCMY-2 fosA7
+590.12240,Kentucky,12,0,0,False,,tet(C)
+590.12288,Montevideo,12,0,0,False,,aph(3'')-Ib aph(6)-Id fosA7 tet(A)
+590.12284,Montevideo,12,0,0,False,,aph(3'')-Ib aph(6)-Id fosA7 tet(A)
+590.12482,Anatum,12,0,0,False,,tet(C)
+590.12274,Infantis,12,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.12239,Anatum,12,1,0,True,STR,khong
+590.12238,Saintpaul,12,0,0,False,,tet(B)
+590.12276,Anatum,12,0,0,False,,tet(C)
+590.12272,Anatum,12,0,0,False,,tet(C)
+590.12581,Kentucky,12,1,0,True,STR,khong
+590.12585,Anatum,12,0,0,True,,khong
+590.12579,Anatum,12,2,1,False,TET STR,dfrA14
+590.12452,Anatum,12,0,0,False,,tet(C)
+590.12432,Anatum,12,0,0,False,,tet(C)
+590.12435,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12449,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12450,Montevideo,12,0,1,False,,aadA1 blaTEM-1 dfrA1 fosA7 sul1 tet(A)
+590.12588,Montevideo,12,0,0,False,,fosA7
+590.12589,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12596,Kentucky,12,0,0,True,,khong
+590.12597,Anatum,11,0,0,True,,khong
+590.12437,Anatum,12,1,0,True,STR,khong
+590.12439,Montevideo,12,0,0,False,,fosA7 tet(A)
+590.12444,Anatum,12,0,0,False,,tet(C)
+590.12470,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.17516,Infantis,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+28901.766,Infantis,13,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.769,Newport,13,0,0,False,,blaHER-3 tet(A)
+28901.814,Infantis,13,0,1,False,,aadA1 dfrA14 gyrA_D87Y ramR_T57HfsTer89 sul1 tet(A)
+28901.815,Infantis,13,0,0,True,,khong
+28901.823,Newport,13,0,1,False,,aph(3')-II blaFOX-5 ble mph(E) msr(E) sul1
+28901.825,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR qnrB19 sul2 tet(A)
+28901.826,Newport,13,0,0,True,,khong
+28901.834,Infantis,13,0,0,True,,khong
+28901.839,Newport,13,0,0,False,,aadA2 aph(3'')-Ib aph(6)-Id blaCMY-2 dfrA12 floR sul1 sul2 tet(A)
+611.69,Heidelberg,13,0,0,False,,fosA7
+590.16154,Saintpaul,12,0,0,False,,mcr-9.1 tet(B)
+590.16551,Saintpaul,12,0,0,False,,blaTEM-1
+192955.110,Kentucky,13,0,0,False,,blaCMY-2
+590.13395,Kentucky,12,0,0,False,,blaCMY-2
+149539.388,Enteritidis,13,0,0,True,,khong
+590.13568,Enteritidis,12,0,0,True,,khong
+590.13780,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaHER-3 blaTEM-1 mcr-9.1 sul1 tet(B)
+611.70,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.14173,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.14341,Saintpaul,13,0,0,False,,aadA1 mcr-9.1 tet(A) tet(B)
+590.14507,Saintpaul,12,0,0,False,,blaCMY-2 blaTEM-1 mcr-9.1 tet(B)
+58712.8,Anatum,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12823,Anatum,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+192955.111,Kentucky,13,0,1,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.13157,Kentucky,13,0,1,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+611.71,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13574,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+192955.112,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+595.44,Infantis,13,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul2 tet(A)
+590.14201,Infantis,13,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul2 tet(A)
+590.16116,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 sul1
+611.72,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+192955.113,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.16287,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16399,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 mcr-9.1 tet(A) tet(B)
+595.45,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul1 sul2 tet(A)
+192955.114,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+149539.389,Enteritidis,13,0,0,True,,khong
+115981.22,Montevideo,13,0,1,False,,aac(6')-Ib4 aadA1
+590.16884,Montevideo,13,1,1,False,KAN,aac(6')-Ib4 aadA1
+611.73,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY blaTEM-1 ble fosA7 tet(B)
+611.74,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 fosA7
+590.13018,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 fosA7
+611.75,Heidelberg,13,0,1,False,,aac(3)-IVa aac(3)-VIa aadA1 aadA2 aph(3'')-Ib aph(3')-Ia aph(4)-Ia aph(6)-Id blaCMY-2 blaTEM-1 cmlA1 dfrA15 estX-3 fosA7 sul3 tet(B)
+590.13103,Heidelberg,13,0,1,False,,aac(3)-IVa aac(3)-VIa aadA1 aadA2 aph(3'')-Ib aph(3')-Ia aph(4)-Ia aph(6)-Id blaCMY-2 blaTEM-1 cmlA1 dfrA15 estX-3 fosA7 sul3 tet(B)
+149539.390,Enteritidis,13,0,0,False,,blaTEM-1 tet(A)
+590.13373,Enteritidis,12,0,0,False,,blaTEM-1 tet(A)
+58712.9,Anatum,13,1,0,True,STR,khong
+590.13727,Anatum,13,1,0,True,STR,khong
+590.13763,Saintpaul,12,0,0,True,,khong
+590.13831,Saintpaul,12,0,0,True,,khong
+611.76,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 fosA7 grdA mcr-9.1
+590.14031,Heidelberg,12,0,0,False,,aac(3)-VIa aadA1 fosA7 grdA mcr-9.1
+590.14051,Saintpaul,12,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.14189,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+192955.115,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+611.77,Heidelberg,13,0,1,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.14418,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+611.78,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id fosA7 sul2 tet(A)
+611.79,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+192955.116,Kentucky,13,0,0,False,,aadA1 dfrA15 sul1 tet(B)
+611.80,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+192955.117,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.17557,Infantis,9,0,0,True,,khong
+590.12980,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.12994,Newport,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.13004,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13101,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+590.13141,Heidelberg,10,0,0,False,,fosA7
+590.13158,Montevideo,10,0,0,False,,fosA7
+590.13190,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+192955.118,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.120,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.119,Kentucky,13,0,1,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12796,Infantis,12,0,0,True,,khong
+595.46,Infantis,13,0,0,True,,khong
+149539.391,Enteritidis,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(A)
+192955.121,Kentucky,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12818,Anatum,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12840,Newport,13,0,0,False,,aac(3)-VIa aadA1 aph(3')-Ia blaCMY-2 sul1 tet(B) tet(C)
+108619.19,Newport,13,0,0,False,,aac(3)-VIa aadA1 aph(3')-Ia blaCMY-2 sul1 tet(B) tet(C)
+192955.122,Kentucky,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id sul1 tet(A) tet(B)
+590.12856,Kentucky,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id sul1 tet(A) tet(B)
+192955.123,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+611.81,Heidelberg,13,0,0,False,,fosA7
+590.14226,Heidelberg,12,0,0,False,,fosA7
+115981.23,Montevideo,13,0,0,False,,blaCMY-2
+590.14386,Montevideo,12,0,0,False,,blaCMY-2
+192955.124,Kentucky,13,0,0,True,,khong
+590.14775,Newport,12,0,0,True,,khong
+108619.20,Newport,13,0,0,True,,khong
+611.82,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(3')-Ia aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 sul1 sul2 tet(A) tet(B)
+192955.125,Kentucky,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id blaCMY-2 sul1 tet(B)
+192955.126,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+192955.127,Kentucky,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id blaTEM-1 sul1 tet(B)
+192955.128,Kentucky,13,0,0,True,,khong
+192955.129,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.12907,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+192955.130,Kentucky,13,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id blaCMY-2 tet(B)
+590.12941,Kentucky,13,0,0,False,,aac(3)-IVa aph(3'')-Ib aph(4)-Ia aph(6)-Id blaCMY-2 tet(B)
+192955.131,Kentucky,13,0,0,True,,khong
+590.13984,Kentucky,12,0,0,True,,khong
+590.14528,Saintpaul,12,0,0,False,,blaCMY-2 blaTEM-1
+611.83,Heidelberg,13,1,0,False,FIS,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+58712.10,Anatum,13,0,0,True,,khong
+590.14723,Anatum,12,0,0,True,,khong
+590.12484,Anatum,12,0,0,False,,tet(C)
+590.12487,Kentucky,12,0,1,False,,aph(3'')-Ib aph(6)-Id dfrA14 sul2
+590.12455,Anatum,12,0,0,False,,tet(C)
+590.12352,Anatum,12,0,0,False,,tet(C)
+590.12342,Anatum,12,0,0,False,,tet(B)
+590.12340,Anatum,12,1,0,True,STR,khong
+590.12341,Anatum,12,1,0,False,STR,tet(C)
+590.12355,Anatum,12,0,0,False,,blaCMY tet(C)
+590.12230,Newport,12,0,0,False,,tet(B)
+590.12235,Anatum,12,0,0,False,,tet(C)
+590.12345,Anatum,12,0,0,False,,tet(C)
+590.12346,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12350,Infantis,12,1,0,True,AMP,khong
+590.13276,Heidelberg,11,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13290,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13347,Enteritidis,10,0,0,True,,khong
+590.13383,Enteritidis,10,0,0,True,,khong
+590.12237,Saintpaul,12,0,0,False,,tet(B)
+590.12429,Kentucky,12,0,0,False,,aac(3)-VIa aadA1 sul1
+590.12426,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12232,Heidelberg,11,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(6)-Id blaCMY-2 cmlA5 fosA7 sul2 tet(A)
+590.12223,Anatum,12,0,0,False,,blaTEM-1 sul2 tet(B)
+590.12271,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12490,Anatum,12,0,0,False,,tet(C)
+590.12224,Saintpaul,12,0,0,False,,tet(B)
+590.12265,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(C)
+590.13446,Enteritidis,10,0,0,True,,khong
+590.13480,Heidelberg,10,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 grdA mcr-9.1 sul1
+590.13498,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13512,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12568,Anatum,12,0,0,False,,tet(C)
+590.12575,Anatum,12,0,0,False,,tet(C)
+590.12566,Saintpaul,12,0,0,False,,tet(B)
+590.12572,Montevideo,12,1,0,False,STR,fosA7
+590.12601,Infantis,11,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+590.12471,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12475,Anatum,12,0,0,False,,tet(C)
+590.12479,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12472,Infantis,11,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+590.13551,Kentucky,11,1,0,False,STR,blaCMY-2
+590.13556,Montevideo,10,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1 tet(A)
+590.13633,Saintpaul,10,0,0,True,,khong
+590.13651,Enteritidis,10,0,0,True,,khong
+590.13664,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13694,Enteritidis,10,0,0,False,,blaTEM-1
+590.13733,Saintpaul,10,0,0,False,,blaTEM-1
+590.13739,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13759,Saintpaul,10,0,0,False,,blaTEM-1 tet(B)
+590.13776,Enteritidis,10,0,0,True,,khong
+590.13781,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13794,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.13826,Heidelberg,10,0,0,False,,fosA7
+590.13833,Montevideo,10,0,0,False,,fosA7
+590.13842,Anatum,10,0,0,True,,khong
+590.13852,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13857,Heidelberg,11,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13892,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13900,Enteritidis,10,0,0,True,,khong
+590.13903,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.13911,Montevideo,10,0,0,False,,fosA7
+590.13923,Heidelberg,10,0,0,False,,fosA7
+590.13964,Heidelberg,10,0,0,False,,fosA7
+590.13972,Enteritidis,10,0,0,True,,khong
+590.13997,Heidelberg,10,0,0,False,,blaCMY-2 fosA7
+590.14021,Enteritidis,10,0,0,True,,khong
+590.14084,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14138,Montevideo,10,0,0,False,,aac(6')-Ib4 aadA1
+590.14172,Saintpaul,10,0,0,False,,blaTEM-1 tet(B)
+590.14188,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14262,Heidelberg,10,0,0,False,,fosA7
+590.14282,Heidelberg,10,0,0,False,,fosA7
+590.14288,Saintpaul,10,0,0,True,,khong
+590.14297,Heidelberg,10,0,0,False,,fosA7
+590.14326,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.14374,Infantis,10,0,0,True,,khong
+590.14403,Heidelberg,10,0,0,False,,fosA7
+590.14423,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY blaCMY-2 ble fosA7 tet(B)
+590.14448,Heidelberg,10,0,0,False,,fosA7
+590.14536,Enteritidis,10,0,0,True,,khong
+590.14764,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14777,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14788,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12550,Anatum,12,0,0,False,,qnrB19 tet(C)
+590.12548,Anatum,12,0,0,False,,tet(C)
+590.12556,Anatum,12,0,0,False,,tet(C)
+590.12553,Anatum,12,1,0,True,STR,khong
+590.12555,Anatum,12,0,0,False,,tet(C)
+590.12560,Anatum,12,0,0,False,,tet(C)
+590.12561,Anatum,12,0,0,False,,tet(C)
+590.12562,Anatum,12,0,0,False,,tet(C)
+590.12512,Anatum,12,0,0,False,,tet(C)
+590.12513,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12514,Anatum,12,0,0,False,,tet(C)
+590.14917,Enteritidis,10,0,0,True,,khong
+590.14970,Saintpaul,10,0,0,True,,khong
+590.14996,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15006,Saintpaul,10,0,0,True,,khong
+590.15081,Montevideo,10,0,0,False,,fosA7
+590.15102,Montevideo,10,0,0,False,,fosA7
+590.15434,Enteritidis,10,0,0,True,,khong
+590.15464,Saintpaul,10,0,0,True,,khong
+590.15490,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15677,Enteritidis,10,0,0,True,,khong
+590.15716,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15742,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15764,Saintpaul,10,0,0,True,,khong
+590.15782,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15817,Saintpaul,10,0,0,False,,aph(3')-Ia blaTEM-1 mcr-9.1 tet(B)
+590.13737,Infantis,10,0,0,True,,khong
+590.15912,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15934,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15950,Enteritidis,10,0,0,True,,khong
+590.15989,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16179,Saintpaul,10,0,0,True,,khong
+590.16208,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+590.16277,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16555,Saintpaul,10,0,0,False,,aph(3'')-Ib blaTEM-1 tet(B)
+590.16612,Newport,10,0,0,True,,khong
+590.16664,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12296,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12309,Anatum,12,0,0,False,,tet(C)
+590.12311,Anatum,12,0,0,False,,tet(C)
+590.12310,Anatum,12,0,0,False,,tet(C)
+590.12629,Infantis,12,0,0,True,,khong
+590.12628,Montevideo,12,0,0,False,,fosA7
+590.16816,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.16939,Infantis,10,0,0,True,,khong
+590.17053,Newport,10,0,0,True,,khong
+590.12516,Anatum,12,1,0,False,STR,tet(C)
+590.12643,Heidelberg,11,4,0,True,FIS TET GEN STR,khong
+590.12967,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13021,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.13049,Saintpaul,10,0,0,True,,khong
+590.13087,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13146,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13156,Enteritidis,10,0,0,True,,khong
+590.13167,Enteritidis,10,0,0,True,,khong
+590.13189,Enteritidis,10,0,0,True,,khong
+590.13207,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13233,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+590.13261,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13303,Enteritidis,10,0,0,True,,khong
+590.13311,Heidelberg,10,0,0,False,,fosA7
+590.13318,Saintpaul,10,1,0,False,AXO,blaTEM-1 mcr-9.1 tet(B)
+590.13334,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13397,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13413,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13435,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13439,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12279,Anatum,12,0,0,False,,tet(C)
+590.13572,Saintpaul,10,0,0,True,,khong
+590.13627,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13673,Saintpaul,10,0,0,True,,khong
+590.13707,Heidelberg,11,0,0,False,,aph(3'')-Ib blaTEM-1 fosA7
+590.13729,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12612,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12614,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12613,Saintpaul,12,0,0,False,,tet(B)
+590.12615,Anatum,12,0,0,False,,tet(C)
+590.12618,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 floR sul2 tet(A)
+590.12610,Anatum,12,0,0,False,,tet(C)
+590.13853,Montevideo,10,0,0,False,,aac(3)-VIa aadA1 sul1
+590.13897,Saintpaul,10,0,0,True,,khong
+590.13939,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13969,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14041,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14152,Heidelberg,10,0,0,False,,fosA7
+590.14200,Heidelberg,10,0,0,False,,fosA7
+590.14214,Saintpaul,10,0,0,False,,aph(3')-Ia tet(B)
+590.14395,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14434,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14446,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14471,Saintpaul,10,0,0,False,,blaTEM blaTEM-1 mcr-9 mcr-9.1 tet(B)
+590.14497,Saintpaul,10,0,0,False,,blaTEM blaTEM-1 mcr-9.1 tet(B)
+590.14526,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14559,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12619,Anatum,12,0,0,False,,tet(B) tet(C)
+590.12632,Infantis,12,0,1,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+590.12604,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12606,Anatum,12,0,0,False,,tet(B) tet(C)
+590.12599,Anatum,12,0,0,False,,tet(C)
+590.12600,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12598,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.14753,Enteritidis,10,0,0,True,,khong
+590.14838,Enteritidis,10,6,0,True,AMP AXO FIS FOX TET TIO,khong
+590.14873,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.12634,Anatum,12,0,0,False,,tet(C)
+590.12633,Infantis,12,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.14938,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14971,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15032,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.15060,Newport,10,0,0,True,,khong
+590.15094,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15133,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaHER-3 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.15254,Enteritidis,9,0,0,True,,khong
+590.15276,Enteritidis,10,1,0,True,AXO,khong
+590.15607,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15636,Saintpaul,10,0,0,False,,blaTEM-1
+590.15682,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15718,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15726,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15752,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15763,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15797,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15811,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15828,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15844,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15872,Anatum,10,0,0,True,,khong
+590.15888,Montevideo,10,0,0,False,,fosA7
+590.16068,Enteritidis,11,4,0,True,FIS TET GEN STR,khong
+590.16138,Enteritidis,10,2,0,True,FIS TET,khong
+590.16141,Enteritidis,10,0,0,True,,khong
+590.16195,Newport,10,0,0,True,,khong
+590.16286,Saintpaul,10,0,0,False,,blaTEM-1
+590.12624,Anatum,12,0,1,False,,qnrB19 tet(C)
+590.13056,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13065,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13075,Heidelberg,10,0,0,False,,fosA7
+590.12972,Kentucky,10,0,0,True,,khong
+590.13000,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13009,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(3')-Ia aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 sul2 tet(A) tet(B)
+590.13031,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13048,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13160,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.13185,Heidelberg,10,0,0,False,,fosA7
+590.13204,Infantis,9,0,0,True,,khong
+590.13225,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.13241,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1 tet(C)
+590.13254,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13399,Heidelberg,10,0,0,False,,fosA7
+590.13450,Heidelberg,11,0,0,False,,aadA1 blaHER-3 fosA7 sul1 tet(A)
+590.13463,Enteritidis,10,0,1,False,,tet(A)
+590.13469,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.13490,Heidelberg,10,0,0,False,,fosA7
+590.13506,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.13515,Heidelberg,10,0,0,False,,fosA7
+590.13529,Heidelberg,10,0,0,False,,fosA7
+590.13541,Montevideo,10,0,1,False,,dfrA51
+590.13785,Heidelberg,10,0,0,False,,fosA7
+590.13801,Kentucky,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id tet(B)
+590.13847,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaHER-3 blaTEM-1 sul1
+590.13546,Newport,11,0,0,False,,aac(3)-VIa aadA1 sul1
+590.13571,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13624,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13639,Montevideo,11,1,0,True,STR,khong
+590.13647,Montevideo,10,0,0,False,,aac(6')-Ib4 aadA1
+590.13676,Saintpaul,10,1,0,True,TET,khong
+590.13692,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.13901,Enteritidis,10,0,0,True,,khong
+590.13924,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 fosA7 sul1 tet(A)
+590.13945,Heidelberg,11,0,0,False,,aac(3)-IId aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(B)
+590.13989,Heidelberg,10,0,0,False,,fosA7 tet(B)
+590.14012,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14036,Heidelberg,11,0,0,False,,aph(3'')-Ib blaTEM-1 fosA7
+590.14054,Heidelberg,11,0,0,False,,aph(3'')-Ib fosA7
+590.14074,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 fosA7 sul1 tet(A)
+590.14129,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(B)
+590.14237,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14379,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14424,Infantis,10,0,0,True,,khong
+590.14464,Heidelberg,10,0,0,False,,aac(3)-IId aadA1 aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(A) tet(B)
+590.14556,Saintpaul,10,0,0,True,,khong
+590.14595,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14659,Enteritidis,10,0,6,False,,blaCMY-2 sul2 tet(A)
+590.14708,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.14810,Enteritidis,10,0,0,False,,blaTEM-1
+590.14876,Enteritidis,10,0,0,False,,blaTEM-1
+590.14909,Enteritidis,10,0,0,True,,khong
+590.15142,Saintpaul,11,0,0,False,,aadA2 blaCARB-2 mcr-9.1 sul1 tet(B)
+590.15156,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15167,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15217,Enteritidis,10,0,0,True,,khong
+590.15247,Enteritidis,10,0,0,True,,khong
+590.15329,Montevideo,11,0,1,False,,aac(6')-Ib4 aadA1
+590.15403,Enteritidis,10,0,0,True,,khong
+590.15420,Enteritidis,12,0,0,True,,khong
+590.15432,Enteritidis,12,0,0,True,,khong
+590.15447,Enteritidis,12,0,0,True,,khong
+590.15477,Enteritidis,12,0,0,True,,khong
+590.15504,Enteritidis,12,0,0,True,,khong
+590.15520,Enteritidis,12,0,0,True,,khong
+590.15546,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM blaTEM-1 tet(A)
+590.15722,Enteritidis,12,0,0,True,,khong
+590.15731,Newport,12,0,0,True,,khong
+590.15746,Newport,12,0,0,True,,khong
+590.15930,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.15956,Enteritidis,12,0,0,True,,khong
+590.15968,Infantis,12,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(6)-Id blaCMY-2 sul1 sul2 tet(A)
+590.16051,Enteritidis,12,0,0,True,,khong
+590.16066,Enteritidis,12,0,0,True,,khong
+590.16112,Enteritidis,12,0,0,True,,khong
+590.16174,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.16242,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 aph(3')-Ia blaTEM-1 tet(A)
+590.16455,Saintpaul,12,0,0,False,,aadA1 tet(A)
+590.16459,Saintpaul,12,0,0,False,,aadA1 tet(A)
+590.16471,Saintpaul,12,0,0,False,,aadA1 tet(A)
+590.16480,Saintpaul,12,0,0,False,,aadA1 tet(A)
+590.16525,Saintpaul,12,0,0,False,,aadA1 tet(A)
+590.16613,Infantis,12,0,0,True,,khong
+590.16639,Infantis,12,0,0,True,,khong
+590.16726,Anatum,12,1,0,False,STR,tet(C)
+590.16738,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.16767,Infantis,12,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.16837,Anatum,12,0,1,False,,qnrB19 tet(C)
+590.16924,Anatum,12,0,1,False,,qnrB19 tet(C)
+590.16956,Anatum,12,0,0,False,,tet(C)
+590.16969,Anatum,12,0,0,False,,tet(B)
+590.17022,Anatum,12,0,0,False,,tet(B)
+590.17038,Anatum,12,0,0,False,,tet(C)
+590.17045,Anatum,11,0,0,False,,qnrB19 tet(C)
+590.17058,Anatum,12,0,1,False,,qnrB19 tet(C)
+590.17074,Anatum,12,0,0,False,,tet(B) tet(C)
+590.17084,Anatum,12,0,0,False,,tet(C)
+590.17116,Anatum,12,0,0,False,,tet(C)
+590.11961,Anatum,12,0,0,False,,tet(C)
+590.11963,Anatum,12,0,0,False,,tet(C)
+590.12051,Montevideo,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12056,Anatum,12,0,0,False,,tet(C)
+590.12058,Anatum,12,0,0,False,,tet(C)
+590.12059,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.12062,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12066,Montevideo,12,0,0,False,,fosA7 tet(C)
+590.12067,Saintpaul,12,0,0,False,,tet(B)
+590.12078,Anatum,12,0,0,False,,tet(C)
+590.12079,Montevideo,12,0,0,False,,fosA7 tet(C)
+590.13649,Kentucky,12,0,1,False,,aph(3'')-Ib aph(6)-Id dfrA14 sul2
+590.13665,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13700,Anatum,12,0,0,False,,tet(C)
+590.13764,Anatum,12,0,0,False,,tet(C)
+590.13877,Anatum,12,0,0,False,,tet(C)
+590.13913,Saintpaul,12,0,0,False,,tet(B)
+590.13954,Anatum,12,0,0,False,,tet(C)
+590.13988,Kentucky,12,0,0,False,,tet(C)
+590.14001,Anatum,12,0,0,False,,tet(C)
+590.14013,Anatum,12,0,0,False,,tet(C)
+590.14044,Anatum,12,0,0,False,,tet(C)
+590.14177,Anatum,12,0,0,False,,tet(C)
+590.14194,Montevideo,12,0,0,False,,fosA7 tet(C)
+590.14206,Anatum,12,0,0,False,,tet(C)
+590.14252,Anatum,12,0,0,False,,tet(C)
+590.14270,Montevideo,12,0,0,False,,aph(3'')-Ib aph(6)-Id floR fosA7 sul2 tet(A)
+590.14280,Montevideo,12,0,0,False,,aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 dfrA12 floR fosA7 mph(A) sul1 sul2 tet(A)
+590.14316,Anatum,12,0,0,False,,tet(C)
+590.14339,Saintpaul,12,0,0,False,,tet(B)
+590.14373,Montevideo,12,0,0,False,,fosA7 tet(A)
+590.14431,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.14449,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.14465,Infantis,12,0,1,False,,dfrB3 sul1 tet(B)
+590.14480,Anatum,12,0,0,False,,tet(B) tet(C)
+590.14512,Anatum,12,0,0,False,,tet(C)
+590.14641,Anatum,12,0,0,False,,tet(C)
+590.14712,Anatum,12,0,0,False,,tet(C)
+590.14722,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.14795,Anatum,12,0,0,False,,tet(B)
+590.14835,Anatum,12,0,0,False,,tet(C)
+590.14877,Newport,12,0,0,False,,tet(A)
+590.14926,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 floR sul2 tet(A)
+590.15010,Anatum,12,0,0,False,,tet(C)
+590.15050,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.15068,Anatum,12,0,0,False,,tet(C)
+590.15223,Anatum,12,0,0,False,,tet(C)
+590.15231,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 floR sul2 tet(A)
+590.15312,Anatum,12,0,0,False,,tet(C)
+590.15554,Anatum,12,0,0,False,,tet(C)
+590.15672,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.15724,Anatum,12,0,0,False,,tet(C)
+590.15762,Anatum,12,0,0,False,,tet(C)
+590.15818,Anatum,12,1,0,True,TET,khong
+590.15929,Anatum,12,0,0,False,,tet(C)
+590.16073,Montevideo,12,0,0,False,,fosA7 tet(C)
+590.16225,Anatum,12,0,0,False,,tet(C)
+590.16259,Anatum,12,0,0,False,,tet(C)
+590.16268,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.16301,Anatum,12,0,0,False,,tet(B)
+590.16429,Anatum,12,0,0,False,,tet(C)
+590.16535,Anatum,12,0,0,False,,tet(C)
+590.16691,Anatum,11,0,0,False,,tet(C)
+590.16707,Infantis,12,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+590.16771,Anatum,12,0,0,False,,tet(C)
+590.16795,Anatum,12,0,1,False,,qnrB19 tet(C)
+590.16911,Newport,12,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+590.16951,Anatum,12,0,0,False,,tet(C)
+590.16995,Anatum,12,0,0,False,,tet(C)
+590.17003,Montevideo,12,0,0,False,,fosA7 tet(A)
+590.12644,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12645,Heidelberg,11,0,0,False,,aac(3)-IId aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(B)
+590.12657,Infantis,10,0,0,True,,khong
+590.12658,Heidelberg,10,0,0,False,,fosA7
+590.12670,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaTEM blaTEM-1 mcr-9.1 sul1 tet(A) tet(B)
+590.12659,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+590.12677,Newport,10,0,0,True,,khong
+590.12678,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12662,Anatum,10,0,0,True,,khong
+590.12664,Saintpaul,10,0,0,True,,khong
+590.12665,Enteritidis,10,0,0,True,,khong
+590.12691,Saintpaul,10,0,2,False,,sul2 tet(A)
+590.12694,Saintpaul,10,1,0,False,AMP,mcr-9.1 tet(B)
+590.12695,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12655,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.12661,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 tet(B)
+590.12663,Saintpaul,10,0,0,True,,khong
+590.12666,Enteritidis,10,0,0,True,,khong
+590.12673,Enteritidis,10,0,0,True,,khong
+590.12674,Enteritidis,10,0,0,True,,khong
+590.12675,Enteritidis,10,0,0,True,,khong
+590.12680,Heidelberg,10,0,0,False,,fosA7
+590.12683,Saintpaul,10,0,0,False,,blaCMY blaCMY-2 blaTEM-1
+590.12686,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12700,Saintpaul,10,0,0,True,,khong
+590.12703,Infantis,10,0,0,True,,khong
+590.12705,Kentucky,10,0,0,True,,khong
+590.12706,Kentucky,10,0,0,True,,khong
+590.12708,Montevideo,10,0,0,True,,khong
+590.12709,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+590.12710,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaTEM-1 ble fosA7 sul1 tet(B)
+590.12711,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 blaTEM-1 ble fosA7 sul1 tet(B)
+590.12721,Kentucky,10,0,0,True,,khong
+590.12722,Montevideo,10,0,0,False,,fosA7
+590.12723,Heidelberg,10,0,0,False,,fosA7
+590.12725,Heidelberg,10,0,0,False,,fosA7
+590.12726,Kentucky,10,0,0,True,,khong
+590.12734,Infantis,10,0,0,True,,khong
+590.12736,Heidelberg,11,0,0,False,,aac(3)-VIa aadA1 blaHER-3 fosA7 sul1 tet(A)
+590.12747,Heidelberg,11,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+590.12760,Enteritidis,10,0,0,True,,khong
+590.12762,Enteritidis,10,0,0,True,,khong
+590.12765,Infantis,10,0,0,True,,khong
+590.12766,Enteritidis,10,0,0,True,,khong
+590.12768,Heidelberg,10,0,0,False,,fosA7
+590.12770,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 blaTEM-1 ble fosA7 tet(B)
+590.12771,Heidelberg,11,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id ble fosA7 tet(B)
+590.12772,Kentucky,11,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12773,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12774,Enteritidis,10,0,0,True,,khong
+590.12776,Enteritidis,10,0,0,True,,khong
+590.12779,Enteritidis,10,0,0,True,,khong
+590.12780,Saintpaul,10,0,0,True,,khong
+590.12349,Anatum,12,0,0,False,,tet(C)
+590.12855,Enteritidis,12,0,0,True,,khong
+590.12863,Enteritidis,12,0,0,True,,khong
+590.12869,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.12870,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12871,Kentucky,12,0,0,True,,khong
+590.12873,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12875,Infantis,12,0,0,True,,khong
+28901.8754,Infantis,14,0,0,True,,khong
+590.12877,Saintpaul,12,0,0,True,,khong
+590.12883,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12884,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12886,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+28901.8768,Infantis,14,0,0,True,,khong
+590.12893,Heidelberg,12,0,6,False,,blaCMY-2 sul2 tet(A)
+590.12895,Enteritidis,12,0,0,False,,fosA7
+590.12896,Heidelberg,12,0,0,True,,khong
+590.12899,Enteritidis,12,0,3,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12900,Saintpaul,13,4,0,True,AMP TET GEN STR,khong
+590.12901,Enteritidis,12,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12902,Kentucky,13,1,0,False,STR,fosA7
+590.12903,Heidelberg,12,0,0,True,,khong
+590.12904,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12905,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.12795,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 sul1
+590.12798,Enteritidis,12,0,0,True,,khong
+590.12800,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12802,Enteritidis,12,0,0,True,,khong
+590.12805,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.12819,Enteritidis,12,0,0,True,,khong
+590.12822,Anatum,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+28901.8715,Anatum,14,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.12824,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12827,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2
+590.12830,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12831,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12835,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12836,Kentucky,12,0,0,False,,fosA7
+590.12837,Heidelberg,12,0,0,False,,fosA7
+590.12842,Enteritidis,12,0,0,True,,khong
+590.12843,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12846,Enteritidis,12,0,0,True,,khong
+590.12847,Kentucky,12,0,0,True,,khong
+590.12848,Enteritidis,12,0,0,True,,khong
+590.12849,Enteritidis,12,0,0,True,,khong
+590.13184,Enteritidis,12,0,0,True,,khong
+590.13193,Enteritidis,12,0,0,True,,khong
+590.13231,Enteritidis,12,0,0,True,,khong
+590.13252,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13268,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13280,Enteritidis,12,0,0,True,,khong
+590.13313,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13343,Heidelberg,12,0,0,False,,fosA7
+590.13389,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13398,Heidelberg,12,0,0,False,,fosA7
+590.13509,Enteritidis,12,0,0,True,,khong
+590.13523,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13540,Heidelberg,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 fosA7 tet(A)
+590.13659,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13669,Kentucky,12,0,0,False,,blaCMY-2
+590.13691,Heidelberg,12,0,0,False,,fosA7
+590.13740,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13838,Infantis,12,0,0,True,,khong
+28901.8874,Infantis,14,0,0,True,,khong
+590.13940,Montevideo,12,0,0,False,,fosA7
+28901.8877,Montevideo,14,0,0,False,,fosA7
+590.13952,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12912,Heidelberg,12,0,0,False,,fosA7
+590.12913,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12924,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12926,Newport,12,0,0,True,,khong
+28901.8795,Newport,14,0,0,True,,khong
+590.12927,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12931,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.12935,Enteritidis,12,0,0,True,,khong
+590.12936,Enteritidis,12,0,0,True,,khong
+590.12938,Heidelberg,12,0,0,False,,fosA7
+590.12939,Enteritidis,12,0,0,True,,khong
+590.12940,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12944,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12946,Enteritidis,12,0,0,True,,khong
+590.12948,Enteritidis,12,0,0,True,,khong
+590.12950,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12952,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.12953,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.13078,Heidelberg,12,0,0,False,,aph(3'')-Ib blaTEM-1 fosA7
+590.13108,Heidelberg,12,0,0,False,,fosA7
+590.14736,Infantis,12,0,0,True,,khong
+28901.8925,Infantis,14,0,0,True,,khong
+590.14741,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14814,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.14841,Montevideo,12,0,0,False,,fosA7
+28901.8930,Montevideo,14,0,0,False,,fosA7
+590.14860,Montevideo,12,0,0,False,,fosA7
+28901.8932,Montevideo,14,0,0,False,,fosA7
+590.15002,Enteritidis,12,0,0,True,,khong
+590.15111,Enteritidis,12,0,0,True,,khong
+590.15284,Enteritidis,12,0,0,True,,khong
+590.15296,Enteritidis,12,0,0,True,,khong
+590.15318,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13957,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 tet(B)
+590.13977,Enteritidis,12,0,0,True,,khong
+590.14009,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id
+590.14130,Heidelberg,12,0,0,False,,fosA7
+590.14165,Heidelberg,12,0,0,True,,khong
+590.14197,Infantis,13,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY blaTEM-1 floR sul2 tet(A)
+28901.8896,Infantis,14,0,0,False,,ant(2'')-Ia aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY blaTEM-1 floR sul2 tet(A)
+590.14216,Montevideo,12,0,2,False,,aac(3)-VIa aadA1 fosA7.2 sul1
+28901.8897,Montevideo,13,0,3,False,,aac(3)-VIa aadA1 fosA7.2 sul1
+590.14255,Heidelberg,12,0,0,False,,fosA7
+590.14274,Heidelberg,12,0,0,False,,fosA7
+590.14299,Enteritidis,12,0,0,True,,khong
+590.14458,Montevideo,12,0,0,False,,fosA7
+28901.8911,Montevideo,14,0,0,False,,fosA7
+590.14490,Newport,12,0,0,True,,khong
+28901.8913,Newport,14,0,0,True,,khong
+590.14541,Infantis,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+28901.8915,Infantis,14,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 blaTEM-1 floR sul1 sul2 tet(A)
+590.14568,Enteritidis,12,0,0,True,,khong
+28901.8440,Infantis,14,0,0,True,,khong
+590.15813,Enteritidis,12,0,0,True,,khong
+590.15945,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16086,Montevideo,12,0,0,False,,fosA7
+28901.8476,Montevideo,14,0,0,False,,fosA7
+590.16129,Enteritidis,12,0,0,True,,khong
+590.12969,Kentucky,13,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.12992,Enteritidis,12,0,0,True,,khong
+590.13026,Heidelberg,13,0,0,False,,aac(3)-VIa aadA1 aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaHER-3 blaTEM-1 ble fosA7 sul1 tet(B)
+590.13088,Heidelberg,13,0,1,False,,aac(3)-IVa aac(3)-VIa aadA1 aadA2 aph(3'')-Ib aph(3')-Ia aph(4)-Ia aph(6)-Id blaCMY-2 blaTEM-1 cmlA1 dfrA15 estX-3 fosA7 sul3 tet(B)
+590.13119,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM blaTEM-1 fosA7 tet(A)
+590.13188,Enteritidis,12,0,0,True,,khong
+590.13289,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13386,Kentucky,12,0,0,False,,blaCMY-2
+590.13412,Kentucky,12,0,0,False,,blaCMY-2
+590.13562,Enteritidis,12,0,0,True,,khong
+590.16175,Saintpaul,12,0,0,False,,mcr-9.1 tet(B)
+590.16385,Saintpaul,12,0,0,False,,mcr-9.1 tet(B)
+590.16495,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16614,Saintpaul,12,0,0,True,,khong
+590.16694,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16706,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.15046,Saintpaul,12,0,0,True,,khong
+28901.8660,Infantis,14,0,0,True,,khong
+590.15086,Infantis,12,0,0,True,,khong
+28901.8661,Infantis,14,0,0,True,,khong
+590.15129,Enteritidis,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+28901.8663,Infantis,14,0,0,True,,khong
+590.15189,Enteritidis,12,0,0,True,,khong
+590.15473,Enteritidis,12,0,0,True,,khong
+590.15525,Infantis,12,0,0,True,,khong
+28901.8690,Infantis,14,0,0,True,,khong
+590.15592,Enteritidis,12,0,0,True,,khong
+590.14384,Enteritidis,12,0,0,True,,khong
+590.14438,Heidelberg,13,0,0,False,,aph(3'')-Ib aph(3')-IIa aph(6)-Ic aph(6)-Id blaCMY-2 ble fosA7 tet(B)
+590.14486,Infantis,12,0,0,True,,khong
+28901.8616,Infantis,14,0,0,True,,khong
+590.14493,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+590.14503,Saintpaul,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.14783,Infantis,12,0,0,True,,khong
+28901.8640,Infantis,14,0,0,True,,khong
+590.14904,Enteritidis,12,0,0,True,,khong
+590.14923,Enteritidis,12,0,0,True,,khong
+590.14951,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+28901.8571,Infantis,14,0,0,False,,blaCMY-2
+590.13921,Heidelberg,12,0,0,False,,fosA7
+590.13936,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13943,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.13966,Heidelberg,13,0,0,False,,aac(3)-IId aadA1 aph(3'')-Ib blaTEM-1 fosA7 tet(A)
+590.13986,Saintpaul,12,1,0,False,AMP,mcr-9.1 tet(B)
+590.14000,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 mcr-9.1 tet(A) tet(B)
+590.14011,Saintpaul,12,1,0,False,STR,blaCMY-2
+590.14046,Saintpaul,13,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 mcr-9.1 sul1 tet(B)
+590.14082,Montevideo,12,0,0,False,,fosA7
+28901.8590,Montevideo,14,0,0,False,,fosA7
+590.14281,Enteritidis,12,0,0,True,,khong
+590.16424,Saintpaul,10,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+590.16529,Saintpaul,11,0,0,False,,aac(3)-VIa aadA1 blaCMY-2 mcr-9.1 sul1 tet(B)
+590.16671,Montevideo,10,0,1,False,,aac(3)-VIa aadA1 sul1
+590.12329,Anatum,12,0,0,True,,khong
+590.12970,Infantis,12,0,0,True,,khong
+590.12990,Enteritidis,12,0,0,True,,khong
+590.13002,Kentucky,10,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY
+590.13042,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13073,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13090,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13154,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13222,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13367,Heidelberg,12,0,0,False,,fosA7
+590.13381,Enteritidis,12,0,0,True,,khong
+590.13475,Enteritidis,12,0,0,True,,khong
+590.13478,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.13526,Heidelberg,12,0,0,False,,blaCMY-2 fosA7
+590.14317,Enteritidis,12,0,0,True,,khong
+590.14328,Heidelberg,12,0,0,False,,fosA7
+590.14340,Enteritidis,12,0,0,True,,khong
+590.14357,Heidelberg,12,0,0,False,,blaTEM-1 fosA7
+590.14382,Infantis,12,0,0,True,,khong
+590.14390,Enteritidis,12,0,0,True,,khong
+590.14400,Heidelberg,12,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14461,Enteritidis,12,0,0,True,,khong
+590.14469,Enteritidis,12,0,0,True,,khong
+590.14491,Heidelberg,12,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 grdA mcr-9.1 sul1
+590.14498,Enteritidis,12,0,0,True,,khong
+590.14549,Heidelberg,12,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 grdA mcr-9.1 sul1
+590.14747,Enteritidis,12,0,0,True,,khong
+590.14956,Enteritidis,12,0,0,True,,khong
+590.14982,Enteritidis,12,0,0,True,,khong
+590.15001,Saintpaul,12,0,0,False,,aac(3)-VIa aadA1 blaCMY blaCMY-2 sul1
+590.16835,Saintpaul,12,0,0,True,,khong
+590.13536,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.13561,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM-1 tet(A)
+590.13595,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13609,Enteritidis,12,0,0,True,,khong
+590.13621,Enteritidis,11,0,0,False,,blaTEM-1
+590.13631,Saintpaul,12,0,0,True,,khong
+590.13653,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13681,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13718,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13724,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13754,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13773,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13796,Heidelberg,11,0,0,False,,aadA2 ant(2'')-Ia fosA7 sul1 sul2 tet(A) tet(C)
+590.13815,Enteritidis,12,0,0,True,,khong
+590.13832,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13895,Heidelberg,12,0,0,False,,aac(6')-Ib4 aadA1 fosA7 grdA
+590.13955,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13973,Saintpaul,12,0,0,False,,tet(B)
+590.13991,Kentucky,12,0,0,False,,aph(3'')-Ib aph(6)-Id tet(B)
+590.13995,Kentucky,12,0,0,True,,khong
+590.14003,Heidelberg,12,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14016,Heidelberg,12,0,0,False,,aac(3)-VIa aadA1 fosA7 sul1
+590.14186,Heidelberg,12,0,0,False,,fosA7
+590.14211,Enteritidis,12,0,0,True,,khong
+590.14229,Enteritidis,12,0,0,True,,khong
+590.14238,Enteritidis,12,0,0,True,,khong
+590.15187,Enteritidis,12,0,0,True,,khong
+590.15313,Enteritidis,10,0,0,False,,blaTEM-1
+590.15362,Saintpaul,10,0,0,False,,aac(3)-VIa aadA1 blaTEM-1 mcr-9 mcr-9.1 sul1 tet(B)
+590.15418,Saintpaul,10,0,0,False,,mcr-9.1 tet(B)
+590.15431,Enteritidis,10,0,0,True,,khong
+590.15489,Montevideo,11,0,0,False,,aac(6')-Ib4 aadA1 grdA
+590.15686,Enteritidis,12,0,0,True,,khong
+590.15699,Infantis,12,0,0,True,,khong
+590.15898,Enteritidis,12,0,0,True,,khong
+590.15947,Enteritidis,12,0,0,True,,khong
+590.15999,Newport,12,0,0,False,,tet(A)
+590.16017,Infantis,12,0,0,True,,khong
+590.16043,Enteritidis,12,0,0,True,,khong
+590.16058,Enteritidis,12,0,0,True,,khong
+590.16336,Infantis,12,0,0,True,,khong
+590.16396,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+28901.8317,Newport,12,0,0,False,,blaTEM blaTEM-1
+28901.8418,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.8416,Montevideo,13,0,0,False,,fosA7 tet(A)
+28901.8256,Infantis,13,0,0,False,,tet(B)
+28901.8355,Infantis,12,0,0,False,,tet(B)
+28901.8245,Newport,13,0,0,False,,tet(B)
+28901.8295,Newport,13,0,1,False,,acrB_R717L aph(3'')-Ib aph(6)-Id floR sul2 tet(A)
+28901.8363,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.8326,Newport,13,1,0,True,NAL,khong
+28901.8249,Anatum,13,0,0,False,,gyrA_D87G
+590.12338,Infantis,12,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.68,Infantis,12,0,2,False,,aac(3)-IVa aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+595.133,Infantis,0,0,0,False,,aac(3)-IVa aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+611.131,Heidelberg,14,0,0,False,,fosA7
+590.13423,Heidelberg,12,0,0,False,,fosA7
+611.132,Heidelberg,14,0,0,False,,fosA7
+611.133,Heidelberg,14,0,0,False,,fosA7
+590.13632,Heidelberg,12,0,0,False,,fosA7
+611.134,Heidelberg,14,0,0,False,,fosA7
+590.14267,Heidelberg,12,0,0,False,,fosA7
+108619.39,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.38,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.40,Newport,11,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.41,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.42,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.43,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY floR sul2 tet(A)
+108619.44,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.45,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.46,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.47,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.48,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.49,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.50,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+108619.51,Newport,11,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaCMY-2 floR sul2 tet(A)
+595.96,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.97,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.98,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.99,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1
+595.100,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.101,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.102,Infantis,10,0,4,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.103,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.104,Infantis,10,0,4,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.105,Infantis,10,0,2,False,,aadA1 aph(3')-Ia dfrA14 gyrA_D87G sul1 tet(A)
+595.106,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.108,Infantis,10,0,0,True,,khong
+595.107,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.109,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.110,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.112,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.111,Infantis,10,0,4,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.113,Infantis,10,0,0,True,,khong
+595.114,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.115,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.116,Infantis,10,0,0,True,,khong
+595.117,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.118,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.119,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.120,Infantis,10,0,0,True,,khong
+595.121,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.122,Infantis,10,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.123,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.124,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+595.125,Infantis,10,0,0,True,,khong
+595.129,Infantis,10,0,0,False,,aadA1 gyrA_S83Y sul1 tet(A)
+28901.2717,Infantis,10,0,3,False,,aadA1 dfrA14 floR gyrA_D87Y sul1 tet(A)
+149539.3551,Enteritidis,9,0,0,True,,khong
+149539.3531,Enteritidis,9,0,0,False,,gyrB_S464F
+149539.3493,Enteritidis,9,0,0,False,,tet(A)
+149539.3495,Enteritidis,9,0,0,False,,tet(A)
+149539.3424,Enteritidis,9,0,0,False,,tet(A)
+149539.3528,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3503,Enteritidis,9,0,0,False,,gyrA_S83F
+149539.3511,Enteritidis,9,0,0,False,,tet(A)
+149539.3518,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 gyrA_D87Y sul2 tet(A)
+149539.3541,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3494,Enteritidis,9,0,0,False,,tet(A)
+149539.3516,Enteritidis,9,0,0,True,,khong
+149539.3555,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3538,Enteritidis,9,0,0,False,,gyrA_D87G
+149539.3539,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3522,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3545,Enteritidis,9,0,0,True,,khong
+149539.3562,Enteritidis,9,0,0,False,,aph(3'')-Ib aph(6)-Id dfrA14 qnrS1 sul2
+149539.3498,Enteritidis,9,0,0,False,,tet(A)
+149539.3533,Enteritidis,9,0,0,True,,khong
+149539.3513,Enteritidis,9,0,0,True,,khong
+149539.3563,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3530,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3535,Enteritidis,9,0,0,False,,tet(A)
+149539.3543,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3490,Enteritidis,9,0,0,True,,khong
+149539.3509,Enteritidis,9,0,0,True,,khong
+149539.3540,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3501,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3547,Enteritidis,9,0,0,True,,khong
+149539.3492,Enteritidis,9,0,0,False,,tet(A)
+149539.3521,Enteritidis,9,0,0,False,,blaTEM-135 gyrA_D87Y
+149539.3557,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3536,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3549,Enteritidis,9,0,0,False,,tet(A)
+149539.3559,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3504,Enteritidis,9,0,0,True,,khong
+149539.3520,Enteritidis,9,0,0,False,,blaTEM-135 gyrA_D87Y
+149539.3525,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM blaTEM-1 gyrA_D87Y sul2 tet(A)
+149539.3532,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3499,Enteritidis,9,0,0,False,,blaTEM-135 gyrA_D87Y
+149539.3517,Enteritidis,9,0,0,True,,khong
+149539.3505,Enteritidis,9,0,0,False,,gyrA_D87G
+149539.3537,Enteritidis,9,0,0,False,,tet(A)
+149539.3491,Enteritidis,9,0,0,False,,blaTEM-135 gyrA_D87Y
+149539.3524,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3558,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3508,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3556,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 gyrA_D87Y sul2
+149539.3553,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 gyrA_D87Y sul2 tet(A)
+149539.3542,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3534,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3529,Enteritidis,9,0,0,False,,blaCMY-2
+149539.3548,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM blaTEM-1 gyrA_D87Y sul2 tet(A)
+149539.3561,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3526,Enteritidis,9,0,0,False,,tet(A)
+149539.3510,Enteritidis,9,0,0,False,,tet(A)
+149539.3507,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3523,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3527,Enteritidis,9,0,0,False,,tet(A)
+149539.3550,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3496,Enteritidis,9,0,0,False,,gyrA_D87Y
+149539.3512,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3515,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3519,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3497,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3544,Enteritidis,9,0,0,True,,khong
+149539.3546,Enteritidis,9,0,0,False,,gyrA_D87G
+149539.3554,Enteritidis,9,0,0,False,,tet(A)
+149539.3552,Enteritidis,9,0,0,False,,gyrA_D87N
+149539.3500,Enteritidis,9,0,0,True,,khong
+149539.3506,Enteritidis,9,0,0,True,,khong
+149539.3514,Enteritidis,9,0,0,False,,gyrA_D87G tet(A)
+149539.3425,Enteritidis,9,0,0,False,,tet(A)
+149539.3502,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 gyrA_D87Y sul2 tet(A)
+149539.3560,Enteritidis,9,0,1,False,,aph(3'')-Ib aph(6)-Id blaTEM blaTEM-1 gyrA_D87Y sul2
+149539.883,Enteritidis,5,1,0,True,STR,khong
+149539.884,Enteritidis,5,1,0,True,STR,khong
+149539.885,Enteritidis,5,0,0,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 tet(A)
+149539.886,Enteritidis,5,3,0,True,AMP TET STR,khong
+149539.887,Enteritidis,5,0,0,False,,aph(3'')-Ib aph(6)-Id blaTEM-1
+149539.888,Enteritidis,5,0,0,True,,khong
+149539.889,Enteritidis,5,0,0,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 catA1 tet(B)
+149539.890,Enteritidis,5,0,1,False,,aadA2 blaCARB-2 floR sul1 tet(G)
+149539.891,Enteritidis,5,0,0,True,,khong
+149539.892,Enteritidis,5,0,0,False,,blaTEM-1 tet(A)
+149539.893,Enteritidis,5,0,0,True,,khong
+149539.894,Enteritidis,5,0,0,False,,blaOXA-2 sul1
+149539.895,Enteritidis,5,2,0,False,FIS TET,aph(3'')-Ib aph(6)-Id blaTEM-1
+149539.896,Enteritidis,5,0,0,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 catA1 sul2 tet(B)
+192955.369,Kentucky,11,3,0,False,AXO FOX KAN,aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+58712.61,Anatum,13,0,0,True,,khong
+58712.88,Anatum,13,0,0,True,,khong
+58712.87,Anatum,13,0,0,True,,khong
+108619.173,Newport,13,0,0,True,,khong
+58712.86,Anatum,13,0,0,True,,khong
+595.137,Infantis,13,0,0,True,,khong
+108619.140,Newport,13,0,0,True,,khong
+58712.85,Anatum,13,0,0,True,,khong
+108619.172,Newport,13,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+58712.84,Anatum,13,0,0,True,,khong
+108619.171,Newport,13,0,0,True,,khong
+58712.83,Anatum,13,0,1,False,,dfrA51
+595.154,Infantis,13,0,0,True,,khong
+108619.170,Newport,13,0,0,True,,khong
+58712.82,Anatum,13,8,0,False,AMP AXO CHL FIS TET NAL GEN STR,dfrA51
+595.138,Infantis,13,0,0,True,,khong
+108619.168,Newport,13,0,0,True,,khong
+108619.169,Newport,13,0,0,True,,khong
+108619.167,Newport,13,0,0,True,,khong
+108619.166,Newport,13,0,0,False,,vat
+108619.165,Newport,13,0,0,True,,khong
+108619.164,Newport,13,0,0,True,,khong
+595.153,Infantis,13,0,0,True,,khong
+108619.163,Newport,13,0,0,True,,khong
+108619.162,Newport,13,0,0,True,,khong
+58712.81,Anatum,13,0,0,True,,khong
+58712.80,Anatum,13,5,0,True,AMP CHL FIS TET GEN,khong
+595.152,Infantis,13,0,0,True,,khong
+58712.79,Anatum,13,0,0,True,,khong
+595.151,Infantis,13,0,0,True,,khong
+595.150,Infantis,13,1,1,False,TET,aph(3'')-Ib aph(6)-Id dfrA14 sul2
+108619.161,Newport,13,0,0,True,,khong
+58712.78,Anatum,13,0,6,False,,aac(3)-IIg aac(6')-IIc aph(3')-Ia arr blaTEM-1 ere(A) floR sul1 sul2 tet(D)
+108619.141,Newport,13,0,0,True,,khong
+108619.160,Newport,13,0,0,False,,aac(3)-IId aadA2 aph(3'')-Ib aph(6)-Id blaTEM-1 catA1 dfrA12 sul1 sul2 tet(B)
+115981.58,Montevideo,13,0,0,False,,tet(B)
+595.139,Infantis,13,0,0,True,,khong
+58712.77,Anatum,13,0,0,True,,khong
+108619.159,Newport,13,0,0,True,,khong
+595.149,Infantis,13,0,0,True,,khong
+58712.76,Anatum,13,0,0,True,,khong
+595.148,Infantis,13,0,0,True,,khong
+595.147,Infantis,13,0,0,True,,khong
+595.146,Infantis,13,0,0,True,,khong
+595.145,Infantis,13,0,0,True,,khong
+108619.158,Newport,13,0,0,True,,khong
+58712.74,Anatum,13,0,0,True,,khong
+58712.75,Anatum,13,0,0,True,,khong
+595.144,Infantis,13,0,0,True,,khong
+595.143,Infantis,13,0,0,True,,khong
+115981.55,Montevideo,13,0,0,False,,fosA7
+58712.73,Anatum,13,0,0,True,,khong
+108619.157,Newport,13,0,0,True,,khong
+58712.72,Anatum,13,0,0,True,,khong
+108619.156,Newport,13,0,0,True,,khong
+108619.155,Newport,13,0,0,True,,khong
+58712.71,Anatum,13,1,0,True,STR,khong
+58712.70,Anatum,13,0,0,True,,khong
+192955.203,Kentucky,13,1,0,True,STR,khong
+58712.69,Anatum,13,0,0,True,,khong
+108619.154,Newport,13,0,0,True,,khong
+108619.153,Newport,13,0,0,True,,khong
+595.142,Infantis,13,0,0,True,,khong
+108619.152,Newport,13,0,0,True,,khong
+58712.62,Anatum,13,0,0,True,,khong
+108619.151,Newport,13,0,0,True,,khong
+108619.150,Newport,13,0,0,True,,khong
+108619.149,Newport,13,0,0,True,,khong
+108619.148,Newport,13,0,0,True,,khong
+108619.147,Newport,13,0,0,True,,khong
+108619.146,Newport,13,0,0,True,,khong
+108619.145,Newport,13,0,0,True,,khong
+58712.68,Anatum,13,0,0,True,,khong
+595.141,Infantis,13,0,0,True,,khong
+58712.67,Anatum,13,0,0,True,,khong
+108619.142,Newport,13,0,0,True,,khong
+595.140,Infantis,13,0,0,True,,khong
+58712.65,Anatum,13,0,5,False,,aac(3)-IIg aac(6')-IIc aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id arr blaSHV-12 blaTEM-1 catA2 dfrA19 ere(A) gyrA_D87Y mcr-9.1 sul1 sul2 tet(D)
+58712.66,Anatum,13,0,0,True,,khong
+192955.202,Kentucky,13,0,0,False,,tet(C)
+58712.64,Anatum,13,1,0,False,NAL,aac(3)-IId aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 dfrA12 mph(A) mrx(A) sul1 sul2 tet(A) tet(B)
+115981.57,Montevideo,13,0,0,False,,fosA7
+108619.144,Newport,13,0,0,True,,khong
+108619.143,Newport,13,0,0,True,,khong
+58712.63,Anatum,13,0,0,True,,khong
+108619.185,Newport,13,0,0,True,,khong
+192955.204,Kentucky,13,0,0,True,,khong
+58712.97,Anatum,13,0,2,False,,aac(3)-IIg aac(6')-IIc aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id arr blaSHV-12 blaTEM-1 catA2 dfrA19 ere(A) qnrB2 sul1 sul2 tet(D)
+58712.96,Anatum,13,0,0,True,,khong
+58712.95,Anatum,13,0,0,False,,tet(B)
+58712.94,Anatum,13,0,0,True,,khong
+58712.59,Anatum,13,0,0,True,,khong
+115981.54,Montevideo,13,0,0,False,,fosA7
+58712.92,Anatum,13,0,0,True,,khong
+58712.60,Anatum,13,0,0,False,,tet(B)
+58712.93,Anatum,13,0,0,True,,khong
+58712.91,Anatum,13,0,0,True,,khong
+595.156,Infantis,13,0,0,True,,khong
+108619.184,Newport,13,0,0,True,,khong
+108619.183,Newport,13,0,0,True,,khong
+108619.182,Newport,13,1,0,True,FIS,khong
+108619.181,Newport,13,2,0,True,FIS STR,khong
+595.155,Infantis,13,0,0,True,,khong
+108619.180,Newport,13,0,0,True,,khong
+58712.90,Anatum,13,1,0,True,GEN,khong
+108619.186,Newport,13,0,0,True,,khong
+58712.89,Anatum,13,0,0,True,,khong
+108619.179,Newport,13,0,0,True,,khong
+108619.178,Newport,13,0,0,True,,khong
+115981.60,Montevideo,13,0,0,False,,fosA7
+108619.177,Newport,13,0,0,True,,khong
+115981.59,Montevideo,13,0,0,False,,fosA7
+108619.176,Newport,13,0,0,True,,khong
+108619.174,Newport,13,0,0,True,,khong
+108619.175,Newport,13,0,0,True,,khong
+28901.28505,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.28512,Infantis,0,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.28531,Infantis,0,0,0,True,,khong
+28901.28533,Infantis,0,0,0,True,,khong
+28901.28539,Newport,0,0,0,True,,khong
+28901.28543,Infantis,0,0,0,True,,khong
+28901.28545,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.28558,Montevideo,0,0,0,True,,khong
+28901.28570,Newport,0,0,0,True,,khong
+28901.28600,Newport,0,0,0,True,,khong
+28901.28595,Infantis,0,0,0,True,,khong
+28901.28601,Infantis,0,0,0,True,,khong
+28901.28642,Newport,0,0,0,True,,khong
+28901.28614,Montevideo,0,0,0,True,,khong
+28901.28608,Montevideo,0,0,0,False,,fosA7
+28901.28620,Newport,0,0,0,True,,khong
+28901.28612,Newport,0,0,0,True,,khong
+28901.28626,Newport,0,0,0,True,,khong
+28901.28629,Infantis,0,0,0,True,,khong
+28901.28617,Newport,0,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY blaCMY-2 floR sul2 tet(A)
+28901.29377,Infantis,0,0,0,True,,khong
+28901.29327,Newport,0,0,0,True,,khong
+28901.28650,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.28655,Infantis,0,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+28901.28668,Montevideo,0,0,0,False,,fosA7
+28901.28673,Infantis,0,0,0,True,,khong
+28901.28692,Montevideo,0,0,0,True,,khong
+28901.28669,Infantis,0,0,0,True,,khong
+28901.28735,Montevideo,0,0,0,False,,fosA7
+28901.28753,Montevideo,0,0,0,False,,fosA7
+28901.28785,Infantis,0,0,0,True,,khong
+28901.28766,Newport,0,0,0,True,,khong
+28901.28787,Newport,0,0,0,True,,khong
+28901.28760,Newport,0,0,0,True,,khong
+28901.28796,Newport,0,0,0,True,,khong
+28901.28813,Newport,0,0,0,True,,khong
+28901.28823,Newport,0,0,0,True,,khong
+28901.28821,Newport,0,0,0,True,,khong
+28901.28862,Infantis,0,0,0,True,,khong
+28901.28871,Montevideo,0,0,0,False,,fosA7
+28901.28863,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.28918,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.28919,Infantis,0,0,0,True,,khong
+28901.28916,Montevideo,0,0,0,False,,fosA7
+28901.28914,Infantis,0,0,0,True,,khong
+28901.28992,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.28998,Infantis,0,0,0,True,,khong
+28901.28999,Newport,0,0,0,False,,dfrA1 mph(A) sul1 tet(A)
+28901.29012,Newport,0,0,0,True,,khong
+28901.29009,Newport,0,0,0,True,,khong
+28901.29015,Infantis,0,0,0,True,,khong
+28901.29002,Montevideo,0,0,0,False,,fosA7
+28901.29033,Montevideo,0,0,0,False,,fosA7
+28901.29034,Montevideo,0,0,0,False,,aph(3'')-Ib aph(6)-Id floR fosA7 sul2 tet(A)
+611.422,Heidelberg,8,0,0,False,,blaCMY-2 fosA7
+28901.29047,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.29060,Infantis,0,0,0,True,,khong
+28901.29073,Montevideo,0,0,0,False,,fosA7
+28901.29088,Infantis,0,0,0,False,,blaCMY-2
+28901.29076,Newport,0,0,0,True,,khong
+28901.29318,Kentucky,0,0,0,False,,aac(3)-Id aadA7 aph(3'')-Ib aph(3')-Ia aph(6)-Id gyrA_D87G gyrA_S83F parC_S80I sul1 tet(A)
+28901.29093,Infantis,0,0,0,True,,khong
+28901.29069,Infantis,0,0,0,True,,khong
+28901.29102,Infantis,0,0,0,False,,aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1 tet(B)
+28901.29127,Newport,0,0,0,True,,khong
+595.383,Infantis,7,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.29138,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.29148,Newport,0,0,0,True,,khong
+28901.29151,Infantis,0,0,0,True,,khong
+28901.29166,Montevideo,0,0,0,False,,fosA7
+28901.29308,Montevideo,0,0,0,True,,khong
+149539.1592,Enteritidis,5,0,0,True,,khong
+149539.1593,Enteritidis,5,0,0,True,,khong
+28901.29305,Montevideo,0,0,0,False,,fosA7
+28901.29264,Montevideo,0,0,0,False,,fosA7
+28901.29280,Montevideo,0,0,0,False,,fosA7
+28901.29334,Montevideo,0,0,0,False,,fosA7
+28901.29392,Montevideo,0,0,0,True,,khong
+590.14684,Saintpaul,11,0,0,False,,aph(3'')-Ib blaTEM-1 mcr-9.1 tet(B)
+590.13202,Heidelberg,12,0,0,False,,aac(3)-VIa aac(6')-Ib4 aadA1 fosA7 grdA mcr-9.1 sul1
+590.12937,Saintpaul,13,0,0,False,,aac(3)-IId aadA1 blaTEM-1 mcr-9.1 tet(A) tet(B)
+590.15553,Saintpaul,12,0,0,False,,blaTEM-1 mcr-9.1 tet(B)
+28901.29519,Montevideo,0,0,0,False,,fosA7
+28901.29602,Montevideo,0,0,0,False,,fosA7
+28901.29590,Montevideo,0,0,0,True,,khong
+28901.29717,Montevideo,0,0,0,True,,khong
+28901.29741,Montevideo,0,0,0,False,,fosA7
+28901.30134,Montevideo,0,0,0,True,,khong
+28901.29865,Montevideo,0,0,0,False,,fosA7
+28901.29944,Montevideo,0,0,0,False,,fosA7
+28901.29991,Montevideo,0,0,0,False,,fosA7 tet(A)
+28901.30063,Montevideo,0,0,0,True,,khong
+28901.30183,Montevideo,0,0,0,False,,fosA7
+28901.22299,Anatum,9,0,0,True,,khong
+28901.22300,Anatum,9,0,0,True,,khong
+28901.21575,Anatum,9,0,0,True,,khong
+28901.22298,Anatum,9,0,0,True,,khong
+28901.22296,Anatum,9,0,0,True,,khong
+28901.21573,Anatum,9,0,0,True,,khong
+28901.22291,Anatum,9,0,0,True,,khong
+28901.22292,Anatum,9,0,0,True,,khong
+28901.22290,Anatum,9,0,0,True,,khong
+28901.22289,Anatum,9,0,0,True,,khong
+28901.22287,Anatum,9,0,0,True,,khong
+28901.22285,Anatum,9,0,0,True,,khong
+28901.22284,Anatum,9,0,0,True,,khong
+28901.22282,Anatum,9,0,0,True,,khong
+28901.21580,Anatum,9,0,0,True,,khong
+28901.22286,Anatum,9,0,0,True,,khong
+28901.22281,Anatum,9,0,0,True,,khong
+28901.22256,Anatum,9,0,0,True,,khong
+28901.22255,Anatum,9,0,0,True,,khong
+28901.22254,Anatum,9,0,0,True,,khong
+28901.22252,Anatum,9,0,0,True,,khong
+28901.22251,Anatum,9,0,0,True,,khong
+28901.22249,Anatum,9,0,0,True,,khong
+28901.22248,Anatum,9,0,0,True,,khong
+28901.22247,Anatum,9,0,0,True,,khong
+28901.22245,Anatum,9,0,0,True,,khong
+28901.22243,Anatum,9,0,0,True,,khong
+28901.22242,Anatum,9,0,0,True,,khong
+28901.22241,Anatum,9,0,0,True,,khong
+28901.22240,Anatum,9,0,0,True,,khong
+28901.22238,Anatum,9,0,0,True,,khong
+28901.22237,Anatum,9,0,0,True,,khong
+28901.22235,Anatum,9,0,0,True,,khong
+28901.22236,Anatum,9,0,0,True,,khong
+28901.22234,Anatum,9,0,0,True,,khong
+28901.23798,Anatum,9,0,0,True,,khong
+28901.22232,Anatum,9,0,0,True,,khong
+28901.22230,Anatum,9,0,0,True,,khong
+28901.22205,Anatum,9,0,0,True,,khong
+28901.22206,Anatum,9,0,0,True,,khong
+28901.22202,Anatum,9,0,0,True,,khong
+28901.22199,Anatum,9,0,0,True,,khong
+28901.22196,Anatum,9,0,0,True,,khong
+28901.22191,Anatum,9,0,0,True,,khong
+28901.22192,Anatum,9,0,0,True,,khong
+28901.22133,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.22127,Newport,9,0,0,False,,blaCMY-2
+28901.23730,Montevideo,9,0,0,False,,fosA7
+28901.21952,Infantis,9,0,1,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.23313,Infantis,9,0,1,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.23675,Anatum,9,0,0,True,,khong
+28901.23289,Anatum,9,0,0,True,,khong
+28901.23676,Infantis,9,0,1,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.24076,Newport,9,0,0,False,,blaTEM-1
+28901.21927,Infantis,9,0,0,True,,khong
+28901.21926,Anatum,9,0,0,True,,khong
+28901.23658,Newport,9,0,0,False,,gyrA_S83F
+28901.23657,Infantis,9,0,0,True,,khong
+28901.24064,Infantis,9,0,0,True,,khong
+28901.23254,Infantis,9,0,1,False,,aadA1 aph(3')-Ia dfrA14 gyrA_D87G sul1 tet(A)
+28901.23252,Newport,9,0,0,False,,gyrA_S83F
+28901.23662,Infantis,9,0,0,True,,khong
+28901.23610,Infantis,9,0,0,True,,khong
+28901.23601,Infantis,9,0,0,True,,khong
+28901.23246,Anatum,9,0,0,True,,khong
+28901.23237,Anatum,9,0,0,True,,khong
+28901.21838,Anatum,9,0,0,True,,khong
+28901.21813,Anatum,9,0,0,True,,khong
+28901.21808,Anatum,9,0,0,True,,khong
+28901.23211,Anatum,9,0,0,True,,khong
+28901.21806,Anatum,9,0,0,True,,khong
+28901.23210,Anatum,9,0,0,True,,khong
+28901.23212,Anatum,9,0,0,True,,khong
+28901.23209,Anatum,9,0,0,True,,khong
+28901.23208,Anatum,9,0,0,True,,khong
+28901.23207,Anatum,9,0,0,True,,khong
+28901.21805,Anatum,9,0,0,True,,khong
+28901.23206,Anatum,9,0,0,True,,khong
+28901.23205,Anatum,9,0,0,True,,khong
+28901.23203,Anatum,9,0,0,True,,khong
+28901.23202,Anatum,9,0,0,True,,khong
+28901.23200,Anatum,9,0,0,True,,khong
+28901.23199,Anatum,9,0,0,True,,khong
+28901.21807,Anatum,9,0,0,True,,khong
+28901.23198,Anatum,9,0,0,True,,khong
+28901.23197,Anatum,9,0,0,True,,khong
+28901.23196,Anatum,9,0,0,True,,khong
+28901.21804,Anatum,9,0,0,True,,khong
+28901.23195,Anatum,9,0,0,True,,khong
+28901.23194,Anatum,9,0,0,True,,khong
+28901.21803,Anatum,9,0,0,True,,khong
+28901.23193,Anatum,9,0,0,True,,khong
+28901.23192,Anatum,9,0,0,True,,khong
+28901.23191,Anatum,9,0,0,True,,khong
+28901.23190,Anatum,9,0,0,True,,khong
+28901.23189,Anatum,9,0,0,True,,khong
+28901.23187,Anatum,9,0,0,True,,khong
+28901.23183,Anatum,9,0,0,True,,khong
+28901.23178,Anatum,9,0,0,True,,khong
+28901.23166,Anatum,9,0,0,True,,khong
+28901.23154,Anatum,9,0,0,True,,khong
+28901.23150,Anatum,9,0,0,True,,khong
+28901.23151,Anatum,9,0,0,True,,khong
+28901.23149,Anatum,9,0,0,True,,khong
+28901.23147,Anatum,9,0,0,True,,khong
+28901.22915,Anatum,9,0,0,True,,khong
+28901.23141,Anatum,9,0,0,True,,khong
+28901.23140,Anatum,9,0,0,True,,khong
+28901.23139,Anatum,9,0,0,True,,khong
+28901.23137,Anatum,9,0,0,True,,khong
+28901.23138,Anatum,9,0,0,True,,khong
+28901.23135,Anatum,9,0,0,True,,khong
+28901.23136,Anatum,9,0,0,True,,khong
+28901.23134,Anatum,9,0,0,True,,khong
+28901.23133,Anatum,9,0,0,True,,khong
+28901.23131,Anatum,9,0,0,True,,khong
+28901.23130,Anatum,9,0,0,True,,khong
+28901.23129,Anatum,9,0,0,True,,khong
+28901.23128,Anatum,9,0,0,True,,khong
+28901.23127,Anatum,9,0,0,True,,khong
+28901.23125,Anatum,9,0,0,True,,khong
+28901.23126,Anatum,9,0,0,True,,khong
+28901.23124,Anatum,9,0,0,True,,khong
+28901.23123,Anatum,9,0,0,True,,khong
+28901.23119,Anatum,9,0,0,True,,khong
+28901.23121,Anatum,9,0,0,True,,khong
+28901.23122,Anatum,9,0,0,True,,khong
+28901.23120,Anatum,9,0,0,True,,khong
+28901.23117,Anatum,9,0,0,True,,khong
+28901.23118,Anatum,9,0,0,True,,khong
+28901.23115,Anatum,9,0,0,True,,khong
+28901.23116,Anatum,9,0,0,True,,khong
+28901.23114,Anatum,9,0,0,True,,khong
+28901.21726,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.21719,Infantis,9,0,0,True,,khong
+28901.21716,Infantis,9,0,0,True,,khong
+28901.21714,Newport,9,0,0,True,,khong
+28901.21709,Infantis,9,0,0,True,,khong
+28901.21703,Newport,9,0,0,True,,khong
+28901.23853,Newport,9,0,0,True,,khong
+28901.23438,Infantis,9,0,0,True,,khong
+28901.24033,Infantis,9,0,0,True,,khong
+28901.23424,Infantis,9,0,0,True,,khong
+28901.23069,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.23478,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.23704,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 gyrA_D87Y sul1 tet(A)
+28901.23640,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.22971,Anatum,9,0,0,False,,aac(3)-IId aph(3'')-Ib aph(6)-Id blaCTX-M-14 floR qnrS1 sul2 tet(A)
+28901.22449,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.22872,Infantis,9,0,0,False,,aac(3)-IId blaTEM-1
+28901.24282,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+28901.23692,Newport,9,0,0,True,,khong
+28901.23499,Newport,9,0,0,False,,tet(A)
+28901.23986,Newport,9,0,0,True,,khong
+28901.23780,Newport,9,0,0,True,,khong
+28901.23970,Newport,9,0,0,True,,khong
+28901.23971,Newport,9,0,0,True,,khong
+28901.22761,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.22471,Infantis,9,0,1,False,,aadA1 gyrA_S83Y sul1 tet(A)
+28901.23683,Infantis,9,0,0,True,,khong
+28901.22936,Newport,9,0,0,True,,khong
+28901.22665,Newport,9,0,0,True,,khong
+28901.22629,Infantis,9,0,0,True,,khong
+28901.22219,Newport,9,0,0,True,,khong
+28901.22588,Montevideo,9,0,0,False,,fosA7
+28901.22443,Infantis,9,0,0,True,,khong
+28901.23611,Infantis,9,0,0,True,,khong
+28901.22568,Newport,9,0,0,True,,khong
+28901.22873,Infantis,9,0,0,True,,khong
+28901.21583,Infantis,9,0,0,True,,khong
+28901.22686,Infantis,9,0,0,True,,khong
+28901.22204,Anatum,9,0,0,True,,khong
+28901.23894,Infantis,9,0,0,True,,khong
+28901.22512,Infantis,9,0,2,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.22509,Infantis,9,0,0,True,,khong
+28901.22510,Newport,9,0,0,True,,khong
+28901.22502,Anatum,9,0,0,True,,khong
+28901.22501,Anatum,9,0,0,True,,khong
+28901.22498,Anatum,9,0,0,True,,khong
+28901.22499,Anatum,9,0,0,True,,khong
+28901.22470,Anatum,9,0,0,True,,khong
+28901.22459,Anatum,9,0,0,True,,khong
+28901.22500,Anatum,9,0,0,True,,khong
+28901.22442,Anatum,9,0,0,True,,khong
+28901.22428,Anatum,9,0,0,True,,khong
+28901.22497,Anatum,9,0,0,True,,khong
+28901.22496,Anatum,9,0,0,True,,khong
+28901.10145,Newport,7,0,0,False,,aph(3'')-Ib aph(6)-Id blaTEM-1 dfrA14 mcr-1.1 sul2 tet(A)
+28901.30246,Montevideo,0,0,0,False,,fosA7
+28901.30278,Montevideo,0,0,0,False,,fosA7
+28901.30288,Montevideo,0,0,0,True,,khong
+28901.30403,Montevideo,0,0,0,False,,fosA7
+28901.30480,Montevideo,0,0,0,False,,fosA7
+28901.30484,Montevideo,0,0,0,False,,fosA7
+28901.30495,Montevideo,0,0,0,False,,fosA7
+28901.30536,Montevideo,0,0,0,True,,khong
+28901.30600,Montevideo,0,0,0,True,,khong
+28901.30603,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.30613,Montevideo,0,0,0,True,,khong
+28901.30609,Montevideo,0,0,0,True,,khong
+28901.30625,Infantis,0,0,0,False,,aadA1 aph(3')-Ia gyrA_D87Y sul1 tet(A)
+28901.30710,Montevideo,0,0,0,True,,khong
+28901.30792,Infantis,0,0,0,True,,khong
+28901.30846,Montevideo,0,0,0,False,,fosA7
+28901.31597,Newport,0,0,0,False,,qnrB19
+28901.30895,Newport,0,0,0,True,,khong
+28901.30875,Montevideo,0,0,0,True,,khong
+28901.30885,Montevideo,0,0,0,True,,khong
+28901.30910,Montevideo,0,0,0,False,,fosA7
+28901.30974,Newport,0,0,0,True,,khong
+28901.30970,Infantis,0,0,0,True,,khong
+28901.30980,Infantis,0,0,0,False,,acrB_R717Q
+28901.31059,Montevideo,0,0,0,False,,fosA7
+28901.31054,Montevideo,0,0,0,False,,fosA7
+28901.31040,Infantis,0,0,0,True,,khong
+28901.31021,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.31010,Infantis,0,0,0,True,,khong
+28901.31011,Montevideo,0,0,0,False,,fosA7
+28901.31007,Newport,0,0,0,True,,khong
+28901.31006,Infantis,0,0,0,True,,khong
+28901.31014,Montevideo,0,0,0,False,,fosA7
+28901.30990,Infantis,0,0,0,False,,aadA1 gyrA_D87Y sul1 tet(A)
+28901.31097,Montevideo,0,0,0,False,,fosA7
+28901.31138,Montevideo,0,0,0,False,,fosA7
+28901.31123,Infantis,0,0,0,True,,khong
+28901.31162,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31159,Infantis,0,0,0,True,,khong
+28901.31174,Infantis,0,0,0,True,,khong
+28901.31229,Montevideo,0,0,0,False,,fosA7
+28901.31258,Montevideo,0,0,0,False,,fosA7
+28901.31256,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31291,Montevideo,0,0,0,False,,fosA7
+28901.31299,Montevideo,0,0,0,False,,fosA7
+28901.31335,Infantis,0,0,0,True,,khong
+28901.31330,Infantis,0,0,0,True,,khong
+28901.31385,Newport,0,0,0,True,,khong
+28901.31407,Infantis,0,0,0,True,,khong
+28901.31413,Infantis,0,0,0,True,,khong
+28901.31419,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31442,Montevideo,0,0,0,False,,fosA7
+28901.31468,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia gyrA_D87Y sul1 tet(A)
+28901.31466,Newport,0,0,0,True,,khong
+28901.31490,Newport,0,0,0,False,,fosA7.5
+28901.31485,Infantis,0,0,0,True,,khong
+149539.2714,Enteritidis,3,0,0,False,,gyrA_D87N
+28901.31520,Newport,0,0,0,True,,khong
+28901.31519,Newport,0,0,0,False,,aadA2 blaCARB-2 blaPSE dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31577,Montevideo,0,0,0,False,,fosA7
+28901.31560,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 gyrA_D87Y sul1 tet(A)
+28901.31559,Infantis,0,0,0,True,,khong
+28901.31549,Montevideo,0,0,0,False,,fosA7
+28901.31546,Montevideo,0,0,0,False,,fosA7
+28901.31580,Newport,0,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+28901.31591,Newport,0,0,0,True,,khong
+28901.31650,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31649,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31645,Newport,0,0,0,True,,khong
+28901.31715,Anatum,0,0,0,True,,khong
+28901.24543,Infantis,9,1,1,False,NAL,aph(3'')-Ib aph(6)-Id blaCTX-M-55 blaTEM-1 sul2 tet(B)
+28901.31746,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 qnrB19 sul1 tet(A)
+28901.31733,Newport,0,0,0,True,,khong
+28901.31769,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31727,Newport,0,0,0,True,,khong
+28901.31765,Infantis,0,0,0,True,,khong
+28901.31736,Newport,0,0,0,True,,khong
+28901.32005,Montevideo,0,0,0,False,,fosA7
+28901.31848,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31876,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31871,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31942,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31933,Newport,0,0,0,True,,khong
+28901.31932,Infantis,0,0,0,True,,khong
+28901.31929,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.31943,Newport,0,0,0,True,,khong
+28901.31961,Newport,0,0,0,True,,khong
+28901.31960,Newport,0,0,0,True,,khong
+28901.31964,Montevideo,0,0,0,True,,khong
+28901.31953,Infantis,0,0,0,True,,khong
+28901.31985,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32146,Enteritidis,0,0,0,True,,khong
+28901.32148,Newport,0,0,0,True,,khong
+28901.32150,Newport,0,0,0,True,,khong
+28901.32141,Newport,0,0,0,True,,khong
+28901.32133,Newport,0,0,0,True,,khong
+28901.32137,Enteritidis,0,0,0,True,,khong
+28901.32122,Newport,0,0,0,True,,khong
+28901.32121,Newport,0,0,0,True,,khong
+28901.32119,Newport,0,0,0,True,,khong
+28901.32079,Newport,0,0,0,True,,khong
+28901.32074,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.32080,Infantis,0,0,0,True,,khong
+28901.32072,Montevideo,0,0,0,False,,fosA7
+28901.32066,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.32077,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.32057,Newport,0,0,0,True,,khong
+28901.32071,Montevideo,0,0,0,True,,khong
+28901.32161,Montevideo,0,0,0,False,,fosA7
+28901.32156,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.32158,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M blaCTX-M-65 dfrA14 gyrA_D87Y sul1 tet(A)
+28901.32199,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.32209,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 gyrA_D87Y sul1 tet(A)
+28901.32211,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 mph(A) qnrA1 sul1 tet(A)
+28901.32203,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32202,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 mph(A) qnrA1 sul1 tet(A)
+28901.32225,Infantis,0,0,0,True,,khong
+28901.32220,Newport,0,0,0,True,,khong
+28901.32255,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32254,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 mph(A) qnrA1 sul1 tet(A)
+28901.32276,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 gyrA_D87Y sul1 tet(A)
+28901.32268,Montevideo,0,0,0,False,,fosA7
+28901.32263,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32259,Newport,0,0,0,True,,khong
+28901.32331,Montevideo,0,0,0,False,,fosA7
+28901.32329,Newport,0,0,0,True,,khong
+28901.32337,Newport,0,0,0,True,,khong
+28901.32327,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.32340,Newport,0,0,0,False,,aadA2 blaCARB-2 blaPSE mph(A) qnrA1 sul1
+28901.32355,Newport,0,0,0,True,,khong
+28901.32351,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+28901.32362,Newport,0,0,0,True,,khong
+28901.32419,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 mph(A) qnrA1 sul1 tet(A)
+28901.32418,Newport,0,0,0,True,,khong
+28901.32459,Montevideo,0,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR fosA7 sul2 tet(A)
+28901.32476,Anatum,0,0,0,True,,khong
+28901.32477,Newport,0,0,0,True,,khong
+28901.32471,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32467,Newport,0,0,0,True,,khong
+28901.32464,Newport,0,0,0,True,,khong
+28901.32522,Montevideo,0,0,0,False,,fosA7
+28901.32519,Newport,0,0,0,False,,aadA2 blaCARB-2 blaPSE dfrA1 mph(A) qnrA1 sul1 tet(A)
+28901.32543,Newport,0,0,0,True,,khong
+28901.32551,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32586,Infantis,0,0,0,True,,khong
+28901.32584,Infantis,0,0,0,True,,khong
+28901.32592,Newport,0,0,0,True,,khong
+28901.32588,Infantis,0,0,0,True,,khong
+28901.32582,Infantis,0,0,0,True,,khong
+28901.32595,Newport,0,0,0,True,,khong
+28901.32575,Infantis,0,0,0,True,,khong
+28901.32657,Infantis,0,0,0,True,,khong
+28901.32655,Newport,0,0,0,True,,khong
+28901.32659,Infantis,0,0,0,True,,khong
+28901.32671,Newport,0,0,0,True,,khong
+28901.32713,Montevideo,0,0,0,True,,khong
+28901.32752,Newport,0,0,0,True,,khong
+28901.32810,Newport,0,0,0,True,,khong
+28901.32832,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32863,Infantis,0,0,0,False,,aadA1 blaCTX-M-65 gyrA_D87Y sul1 tet(A)
+28901.32858,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.32871,Montevideo,0,0,0,False,,fosA7
+28901.32907,Newport,0,0,0,True,,khong
+28901.32912,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.32955,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 gyrA_D87Y sul1 tet(A)
+28901.32998,Newport,0,0,0,True,,khong
+28901.32996,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.32999,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33011,Montevideo,0,0,0,False,,fosA7
+28901.33017,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33025,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33023,Newport,0,0,0,False,,aph(3'')-Ib aph(6)-Id blaCMY-2 floR qnrB19 sul2 tet(A)
+28901.33052,Newport,0,0,0,True,,khong
+28901.33050,Newport,0,0,0,False,,dfrA1 floR mph(A) qnrB19 sul1 tet(A)
+28901.33078,Infantis,0,0,0,True,,khong
+28901.33669,Newport,0,0,0,True,,khong
+28901.34326,Montevideo,0,0,0,False,,fosA7
+28901.34324,Montevideo,0,0,0,False,,fosA7
+28901.34060,Montevideo,0,0,0,False,,fosA7
+28901.34062,Montevideo,0,0,0,True,,khong
+28901.33199,Infantis,0,0,0,False,,aadA1 gyrA_D87Y sul1 tet(A)
+28901.33985,Montevideo,0,0,0,False,,fosA7
+28901.33885,Montevideo,0,0,0,False,,fosA7 tet(B)
+28901.33879,Newport,0,0,0,False,,aph(3')-Ia dfrA1 floR mph(A) sul1 tet(A)
+28901.33718,Montevideo,0,0,0,False,,fosA7
+28901.33695,Montevideo,0,0,0,True,,khong
+28901.33666,Newport,0,0,0,True,,khong
+28901.33663,Infantis,0,0,0,True,,khong
+28901.33657,Infantis,0,0,0,True,,khong
+28901.33529,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33509,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 gyrA_D87Y sul1 tet(A)
+28901.33502,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33409,Newport,0,0,0,False,,aph(3'')-Ib aph(6)-Id sul2 tet(A)
+28901.33397,Montevideo,0,0,0,False,,fosA7
+28901.33374,Newport,0,0,0,True,,khong
+28901.33380,Newport,0,0,0,True,,khong
+28901.33287,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33280,Infantis,0,0,0,True,,khong
+28901.33279,Newport,0,0,0,True,,khong
+28901.33251,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33122,Montevideo,0,0,0,False,,fosA7
+28901.33117,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33114,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 qnrB19 sul1 tet(A)
+28901.33105,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 dfrA51 floR mph(A) qnrA1 sul1 tet(A)
+149539.3095,Enteritidis,2,0,0,True,,khong
+28901.33162,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33303,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33308,Newport,0,0,0,True,,khong
+28901.33320,Newport,0,0,0,True,,khong
+28901.33309,Newport,0,0,0,True,,khong
+28901.33298,Montevideo,0,0,0,False,,fosA7
+28901.33299,Newport,0,0,0,True,,khong
+28901.33311,Newport,0,0,0,True,,khong
+28901.33305,Newport,0,0,0,True,,khong
+28901.33373,Montevideo,0,0,0,True,,khong
+28901.33372,Newport,0,0,0,True,,khong
+28901.33350,Infantis,0,0,0,True,,khong
+28901.33367,Newport,0,0,0,True,,khong
+28901.33356,Newport,0,0,0,True,,khong
+28901.33346,Newport,0,0,0,True,,khong
+28901.33363,Montevideo,0,0,0,False,,fosA7
+28901.33342,Newport,0,0,0,True,,khong
+28901.33347,Newport,0,0,0,True,,khong
+28901.33336,Newport,0,0,0,True,,khong
+28901.33345,Newport,0,0,0,True,,khong
+28901.33364,Newport,0,0,0,True,,khong
+28901.33368,Newport,0,0,0,True,,khong
+28901.33358,Newport,0,0,0,True,,khong
+28901.33335,Montevideo,0,0,0,False,,fosA7
+28901.33439,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.33436,Newport,0,0,0,True,,khong
+28901.33440,Newport,0,0,0,True,,khong
+28901.33434,Newport,0,0,0,True,,khong
+28901.33430,Newport,0,0,0,True,,khong
+28901.33463,Newport,0,0,0,True,,khong
+28901.33475,Newport,0,0,0,True,,khong
+28901.33477,Newport,0,0,0,True,,khong
+28901.33469,Newport,0,0,0,True,,khong
+28901.33470,Newport,0,0,0,True,,khong
+28901.33466,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33462,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.33461,Newport,0,0,0,True,,khong
+28901.33570,Newport,0,0,0,True,,khong
+28901.33568,Newport,0,0,0,True,,khong
+28901.33562,Newport,0,0,0,True,,khong
+28901.33561,Newport,0,0,0,True,,khong
+28901.33563,Newport,0,0,0,False,,aadA2 blaCARB-2 dfrA1 floR mph(A) qnrA1 sul1 tet(A)
+28901.33567,Newport,0,0,0,True,,khong
+28901.33555,Newport,0,0,0,True,,khong
+28901.33554,Newport,0,0,0,True,,khong
+28901.33544,Newport,0,0,0,True,,khong
+28901.33547,Newport,0,0,0,True,,khong
+28901.33546,Newport,0,0,0,True,,khong
+28901.33541,Newport,0,0,0,True,,khong
+28901.33629,Newport,0,0,0,True,,khong
+28901.33632,Newport,0,0,0,True,,khong
+28901.33621,Newport,0,0,0,True,,khong
+28901.33622,Newport,0,0,0,True,,khong
+28901.33627,Newport,0,0,0,True,,khong
+28901.33626,Newport,0,0,0,True,,khong
+28901.33623,Newport,0,0,0,True,,khong
+28901.33618,Newport,0,0,0,True,,khong
+28901.33810,Newport,0,0,0,True,,khong
+28901.33840,Infantis,0,0,0,False,,aadA1 aph(3')-Ia dfrA14 gyrA_D87Y sul1 tet(A)
+28901.33803,Newport,0,0,0,True,,khong
+28901.33806,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.33798,Infantis,0,0,0,True,,khong
+28901.33794,Newport,0,0,0,True,,khong
+28901.33832,Newport,0,0,0,True,,khong
+28901.33784,Newport,0,0,0,True,,khong
+28901.33921,Newport,0,0,0,True,,khong
+28901.33915,Newport,0,0,0,True,,khong
+28901.33916,Newport,0,0,0,True,,khong
+28901.33906,Newport,0,0,0,True,,khong
+28901.33908,Newport,0,0,0,True,,khong
+28901.33931,Infantis,0,0,0,True,,khong
+28901.33922,Newport,0,0,0,True,,khong
+28901.33919,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34040,Infantis,0,0,0,True,,khong
+28901.34039,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34038,Infantis,0,0,0,True,,khong
+28901.34115,Infantis,0,0,0,True,,khong
+28901.34102,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34206,Infantis,0,0,0,True,,khong
+28901.34351,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34334,Infantis,0,0,0,True,,khong
+28901.34337,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34339,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34355,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34354,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34460,Montevideo,0,0,0,True,,khong
+28901.34450,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia gyrA_D87Y sul1 tet(A)
+28901.34447,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia gyrA_D87Y sul1 tet(A)
+28901.34496,Infantis,0,0,0,True,,khong
+28901.34493,Newport,0,0,0,False,,dfrA1 floR mph(A) sul1 tet(A)
+28901.34487,Infantis,0,0,0,False,,aadA1 gyrA_D87Y sul1 tet(A)
+28901.34486,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34484,Infantis,0,0,0,False,,bla
+28901.34524,Montevideo,0,0,0,True,,khong
+28901.34541,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34533,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34624,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34621,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34683,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34685,Infantis,0,0,0,False,,dfrA14 gyrA_D87Y tet(A)
+28901.34663,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34718,Infantis,0,0,0,False,,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+28901.34845,Infantis,0,0,0,True,,khong
+28901.34771,Montevideo,0,0,0,True,,khong
+28901.34793,Infantis,0,0,0,True,,khong
+28901.34817,Infantis,0,0,0,True,,khong
+28901.34825,Infantis,0,0,0,True,,khong
+28901.34833,Infantis,0,0,0,True,,khong
+590.16371,Saintpaul,12,0,0,False,,aac(3)-IId aadA1 blaTEM blaTEM-1 tet(A)

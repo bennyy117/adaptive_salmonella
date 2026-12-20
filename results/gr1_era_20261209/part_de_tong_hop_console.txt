@@ -1,0 +1,49 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+bo gen tong hop: bat dau tu ho dung dau, them dan cac ho khac (xac suat theo so ho mang)
+thuoc     AMP     AUG     AXO     CHL     FOX
+so_ho                                        
+1      1.0000  1.0000  1.0000  1.0000  1.0000
+2      0.9981  0.9983  0.0000  0.9989  0.4574
+3      0.9441  0.9836  0.0000  0.9856  0.0000
+4      0.9956  0.9673  0.8690  0.9526  0.8971
+5      0.9964  0.9494  0.6573  0.9716  0.0137
+6      0.9994  0.9741  1.0000  0.9346  0.0280
+7      1.0000  0.9886  1.0000  0.9584  0.0179
+8      1.0000  0.9994  1.0000  0.8963  1.0000
+9      1.0000  0.9988  1.0000  0.7256  1.0000
+10     1.0000  0.9985  1.0000  0.8183  1.0000
+11     1.0000  0.9971  1.0000  0.8656  1.0000
+12     1.0000  0.9966  1.0000  0.8431  1.0000
+  AMP: 1 ho 1.0000 | 5 ho 0.9964 | 10 ho 1.0000 | 30 ho 0.9997 | giam don dieu: False
+  AUG: 1 ho 1.0000 | 5 ho 0.9494 | 10 ho 0.9985 | 30 ho 0.9505 | giam don dieu: False
+  AXO: 1 ho 1.0000 | 5 ho 0.6573 | 10 ho 1.0000 | 30 ho 1.0000 | giam don dieu: False
+  CHL: 1 ho 1.0000 | 5 ho 0.9716 | 10 ho 0.8183 | 30 ho 0.9945 | giam don dieu: False
+  FOX: 1 ho 1.0000 | 5 ho 0.0137 | 10 ho 1.0000 | 30 ho 0.9864 | giam don dieu: False
+
+Spearman so ho voi diem, chi bo gen khang, tinh rieng trong tung serovar (it nhat 15 bo gen khang):
+thuoc     serovar  n_khang  spearman
+  AMP      Anatum       18    -0.104
+  AMP Enteritidis       34    -0.579
+  AMP  Heidelberg      116    -0.553
+  AMP    Infantis       46    -0.583
+  AMP    Kentucky       43    -0.945
+  AMP     Newport       58    -0.793
+  AMP   Saintpaul      202    -0.784
+  AUG     Newport       23    -0.423
+  AXO  Heidelberg       36    -0.874
+  AXO    Infantis       23    -0.787
+  AXO    Kentucky       41    -0.392
+  AXO     Newport       52    -1.000
+  CHL    Infantis       33    -0.949
+  CHL     Newport       51    -1.000
+  FOX  Heidelberg       36    -0.741
+  FOX    Infantis       16    -0.960
+  FOX    Kentucky       36    -0.301
+  FOX     Newport       52    -0.836
+
+so o serovar co Spearman am: 18 tren 18; trung vi -0.7854
+
+=> pha loang do duoc ben trong mo hinh (bo gen tong hop) va van con khi tinh rieng trong tung serovar.

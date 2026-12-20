@@ -1,0 +1,37 @@
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L1 | hat 0..9
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 6s
+  AUG: kiem 414 | khang 27 | huan vuot 685 | co nhan 1099 | 13s
+  AXO: kiem 454 | khang 26 | huan vuot 713 | co nhan 1167 | 20s
+  CHL: kiem 450 | khang 49 | huan vuot 706 | co nhan 1156 | 31s
+  FIS: kiem 454 | khang 100 | huan vuot 713 | co nhan 1167 | 43s
+  FOX: kiem 449 | khang 21 | huan vuot 710 | co nhan 1159 | 54s
+  TET: kiem 451 | khang 93 | huan vuot 712 | co nhan 1163 | 66s
+ghi ac_ad_probs_L1_0_10.npz sau 66s
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L1 | hat 10..39
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 36s
+  AUG: kiem 414 | khang 27 | huan vuot 685 | co nhan 1099 | 74s
+  AXO: kiem 454 | khang 26 | huan vuot 713 | co nhan 1167 | 112s
+  CHL: kiem 450 | khang 49 | huan vuot 706 | co nhan 1156 | 152s
+  FIS: kiem 454 | khang 100 | huan vuot 713 | co nhan 1167 | 208s
+  FOX: kiem 449 | khang 21 | huan vuot 710 | co nhan 1159 | 283s
+  TET: kiem 451 | khang 93 | huan vuot 712 | co nhan 1163 | 350s
+ghi ac_ad_probs_L1_10_40.npz sau 350s
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L1 | hat 40..69
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 72s
+  AUG: kiem 414 | khang 27 | huan vuot 685 | co nhan 1099 | 140s
+  AXO: kiem 454 | khang 26 | huan vuot 713 | co nhan 1167 | 202s
+  CHL: kiem 450 | khang 49 | huan vuot 706 | co nhan 1156 | 267s
+  FIS: kiem 454 | khang 100 | huan vuot 713 | co nhan 1167 | 328s
+  FOX: kiem 449 | khang 21 | huan vuot 710 | co nhan 1159 | 385s
+  TET: kiem 451 | khang 93 | huan vuot 712 | co nhan 1163 | 449s
+ghi ac_ad_probs_L1_40_70.npz sau 449s
+1167 bo gen | 4073 cot | cu 454 | moi 713 | L1 | hat 70..99
+  AMP: kiem 454 | khang 97 | huan vuot 713 | co nhan 1167 | 66s
+  AUG: kiem 414 | khang 27 | huan vuot 685 | co nhan 1099 | 113s
+  AXO: kiem 454 | khang 26 | huan vuot 713 | co nhan 1167 | 143s
+  CHL: kiem 450 | khang 49 | huan vuot 706 | co nhan 1156 | 174s
+  FIS: kiem 454 | khang 100 | huan vuot 713 | co nhan 1167 | 208s
+  FOX: kiem 449 | khang 21 | huan vuot 710 | co nhan 1159 | 247s
+  TET: kiem 451 | khang 93 | huan vuot 712 | co nhan 1163 | 297s
+ghi ac_ad_probs_L1_70_100.npz sau 298s
+CHAIN_L1_DONE

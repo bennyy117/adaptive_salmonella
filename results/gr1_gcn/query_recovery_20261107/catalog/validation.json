@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "positive_control_passed": true,
+  "negative_control_specificity_warning": false,
+  "outputs_sha256": {
+    "summary.json": "a78e3980e1574f4e94f46fcbe86fd917f4b1efd1e9f4cf6cfb7bd9705e73932c",
+    "sequence_annotations.csv": "1bcd8edc60dd9c9c996297c4020e3864c55246f4f357a27d69fa9c5889a05bdd",
+    "config.json": "dd319594b470334b7c4440719280b1f75897dfb771f5ceac2edeb4a4f11a8c39",
+    "commands.json": "048e394f614dc46f24ab15bd1eafba6791ec16677139982b95b65358353f4954",
+    "diamond.log": "3a6d947b783793b8e4e74efa75d4e2184d80b3076453272dfd4d18cb43acb16a",
+    "reference_metadata.csv": "0298f0ae32e07865a5e5f0b4894ea603d5fe4f3d72dcebb6833ff6bf33d6e891",
+    "feature_annotations.csv": "68ca5e8453d8c9b8bd2fb7422ac918ea084a1b12135f6a3f2d8fd790c842fb49"
+  }
+}

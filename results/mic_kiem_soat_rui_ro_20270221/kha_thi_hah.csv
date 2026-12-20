@@ -1,0 +1,113 @@
+thuoc,nhan,cham,n_te,n_te_R,n_R_tong,o_hop_le,chia_hc,chia_hc_R,chia_hc_cx,gop_dong,gop_hc,gop_hc_R,gop_hc_cx
+amoxicillin/clavulanic acid,quy_uoc,Anatum,172,5,152,True,360.0,40.0,111.0,7.0,1443.0,147.0,403.0
+amoxicillin/clavulanic acid,quy_uoc,Enteritidis,245,4,152,True,342.0,34.0,88.0,7.0,1370.0,148.0,385.0
+amoxicillin/clavulanic acid,quy_uoc,Heidelberg,338,38,152,True,319.0,24.0,70.0,7.0,1277.0,114.0,320.0
+amoxicillin/clavulanic acid,quy_uoc,Infantis,98,11,152,True,379.0,39.0,90.0,7.0,1517.0,141.0,397.0
+amoxicillin/clavulanic acid,quy_uoc,Kentucky,245,40,152,True,342.0,33.0,102.0,7.0,1370.0,112.0,396.0
+amoxicillin/clavulanic acid,quy_uoc,Montevideo,110,4,152,True,376.0,36.0,108.0,7.0,1505.0,148.0,402.0
+amoxicillin/clavulanic acid,quy_uoc,Newport,69,33,152,True,386.0,40.0,98.0,7.0,1546.0,119.0,407.0
+amoxicillin/clavulanic acid,quy_uoc,Saintpaul,338,17,152,True,319.0,29.0,49.0,7.0,1277.0,135.0,209.0
+amoxicillin/clavulanic acid,kiem_duyet,Anatum,172,5,152,True,360.0,40.0,111.0,7.0,1443.0,147.0,403.0
+amoxicillin/clavulanic acid,kiem_duyet,Enteritidis,245,4,152,True,342.0,34.0,88.0,7.0,1370.0,148.0,385.0
+amoxicillin/clavulanic acid,kiem_duyet,Heidelberg,338,38,152,True,319.0,24.0,70.0,7.0,1277.0,114.0,320.0
+amoxicillin/clavulanic acid,kiem_duyet,Infantis,98,11,152,True,379.0,39.0,90.0,7.0,1517.0,141.0,397.0
+amoxicillin/clavulanic acid,kiem_duyet,Kentucky,245,40,152,True,342.0,33.0,102.0,7.0,1370.0,112.0,396.0
+amoxicillin/clavulanic acid,kiem_duyet,Montevideo,110,4,152,True,376.0,36.0,108.0,7.0,1505.0,148.0,402.0
+amoxicillin/clavulanic acid,kiem_duyet,Newport,69,33,152,True,386.0,40.0,98.0,7.0,1546.0,119.0,407.0
+amoxicillin/clavulanic acid,kiem_duyet,Saintpaul,338,17,152,True,319.0,29.0,49.0,7.0,1277.0,135.0,209.0
+chloramphenicol,quy_uoc,Anatum,178,0,66,True,374.0,15.0,358.0,7.0,1499.0,66.0,1421.0
+chloramphenicol,quy_uoc,Enteritidis,245,0,66,True,358.0,16.0,339.0,7.0,1432.0,66.0,1354.0
+chloramphenicol,quy_uoc,Heidelberg,342,7,66,True,333.0,16.0,314.0,7.0,1335.0,59.0,1262.0
+chloramphenicol,quy_uoc,Infantis,128,22,66,True,387.0,6.0,378.0,7.0,1549.0,44.0,1493.0
+chloramphenicol,quy_uoc,Kentucky,245,0,66,True,358.0,15.0,344.0,7.0,1432.0,66.0,1368.0
+chloramphenicol,quy_uoc,Montevideo,121,2,66,True,389.0,20.0,365.0,7.0,1556.0,64.0,1480.0
+chloramphenicol,quy_uoc,Newport,80,35,66,True,399.0,10.0,385.0,7.0,1597.0,31.0,1554.0
+chloramphenicol,quy_uoc,Saintpaul,338,0,66,True,334.0,15.0,316.0,7.0,1339.0,66.0,1261.0
+chloramphenicol,kiem_duyet,Anatum,178,0,66,True,374.0,15.0,358.0,7.0,1499.0,66.0,1421.0
+chloramphenicol,kiem_duyet,Enteritidis,245,0,66,True,358.0,16.0,339.0,7.0,1432.0,66.0,1354.0
+chloramphenicol,kiem_duyet,Heidelberg,342,7,66,True,333.0,16.0,314.0,7.0,1335.0,59.0,1262.0
+chloramphenicol,kiem_duyet,Infantis,128,22,66,True,387.0,6.0,378.0,7.0,1549.0,44.0,1493.0
+chloramphenicol,kiem_duyet,Kentucky,245,0,66,True,358.0,15.0,344.0,7.0,1432.0,66.0,1368.0
+chloramphenicol,kiem_duyet,Montevideo,121,2,66,True,389.0,20.0,365.0,7.0,1556.0,64.0,1480.0
+chloramphenicol,kiem_duyet,Newport,80,35,66,True,399.0,10.0,385.0,7.0,1597.0,31.0,1554.0
+chloramphenicol,kiem_duyet,Saintpaul,338,0,66,True,334.0,15.0,316.0,7.0,1339.0,66.0,1261.0
+sulfisoxazole,quy_uoc,Anatum,175,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Enteritidis,228,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Heidelberg,310,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Infantis,126,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Kentucky,238,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Montevideo,115,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Newport,68,0,0,False,,,,,,,
+sulfisoxazole,quy_uoc,Saintpaul,304,0,0,False,,,,,,,
+sulfisoxazole,kiem_duyet,Anatum,175,3,227,True,347.0,58.0,225.0,7.0,1389.0,224.0,935.0
+sulfisoxazole,kiem_duyet,Enteritidis,228,3,227,True,334.0,56.0,226.0,7.0,1336.0,224.0,905.0
+sulfisoxazole,kiem_duyet,Heidelberg,310,77,227,True,313.0,48.0,227.0,7.0,1254.0,150.0,932.0
+sulfisoxazole,kiem_duyet,Infantis,126,28,227,True,359.0,52.0,256.0,7.0,1438.0,199.0,1023.0
+sulfisoxazole,kiem_duyet,Kentucky,238,10,227,True,331.0,53.0,221.0,7.0,1326.0,217.0,905.0
+sulfisoxazole,kiem_duyet,Montevideo,115,12,227,True,362.0,67.0,242.0,7.0,1449.0,215.0,1017.0
+sulfisoxazole,kiem_duyet,Newport,68,33,227,True,374.0,47.0,266.0,7.0,1496.0,194.0,1058.0
+sulfisoxazole,kiem_duyet,Saintpaul,304,61,227,True,315.0,42.0,210.0,7.0,1260.0,166.0,848.0
+cefoxitin,quy_uoc,Anatum,178,5,132,True,374.0,20.0,359.0,7.0,1498.0,127.0,1409.0
+cefoxitin,quy_uoc,Enteritidis,245,1,132,True,357.0,28.0,335.0,7.0,1431.0,131.0,1338.0
+cefoxitin,quy_uoc,Heidelberg,342,33,132,True,333.0,16.0,324.0,7.0,1334.0,99.0,1261.0
+cefoxitin,quy_uoc,Infantis,128,16,132,True,387.0,29.0,369.0,7.0,1548.0,116.0,1471.0
+cefoxitin,quy_uoc,Kentucky,245,35,132,True,357.0,20.0,337.0,7.0,1431.0,97.0,1345.0
+cefoxitin,quy_uoc,Montevideo,121,5,132,True,388.0,29.0,368.0,7.0,1555.0,127.0,1466.0
+cefoxitin,quy_uoc,Newport,79,30,132,True,399.0,25.0,384.0,7.0,1597.0,102.0,1534.0
+cefoxitin,quy_uoc,Saintpaul,338,7,132,True,334.0,24.0,319.0,7.0,1338.0,125.0,1250.0
+cefoxitin,kiem_duyet,Anatum,178,5,142,True,374.0,21.0,359.0,7.0,1498.0,137.0,1409.0
+cefoxitin,kiem_duyet,Enteritidis,245,2,142,True,357.0,29.0,335.0,7.0,1431.0,140.0,1338.0
+cefoxitin,kiem_duyet,Heidelberg,342,35,142,True,333.0,18.0,324.0,7.0,1334.0,107.0,1261.0
+cefoxitin,kiem_duyet,Infantis,128,16,142,True,387.0,29.0,369.0,7.0,1548.0,126.0,1471.0
+cefoxitin,kiem_duyet,Kentucky,245,35,142,True,357.0,23.0,337.0,7.0,1431.0,107.0,1345.0
+cefoxitin,kiem_duyet,Montevideo,121,5,142,True,388.0,31.0,368.0,7.0,1555.0,137.0,1466.0
+cefoxitin,kiem_duyet,Newport,79,37,142,True,399.0,25.0,384.0,7.0,1597.0,105.0,1534.0
+cefoxitin,kiem_duyet,Saintpaul,338,7,142,True,334.0,25.0,319.0,7.0,1338.0,135.0,1250.0
+ciprofloxacin,quy_uoc,Anatum,178,1,2,True,374.0,0.0,79.0,7.0,1499.0,1.0,304.0
+ciprofloxacin,quy_uoc,Enteritidis,245,0,2,True,358.0,0.0,41.0,7.0,1432.0,2.0,180.0
+ciprofloxacin,quy_uoc,Heidelberg,342,0,2,True,333.0,0.0,76.0,7.0,1335.0,2.0,295.0
+ciprofloxacin,quy_uoc,Infantis,128,0,2,True,387.0,1.0,67.0,7.0,1549.0,2.0,282.0
+ciprofloxacin,quy_uoc,Kentucky,245,0,2,True,358.0,0.0,97.0,7.0,1432.0,2.0,317.0
+ciprofloxacin,quy_uoc,Montevideo,121,0,2,True,389.0,0.0,77.0,7.0,1556.0,2.0,307.0
+ciprofloxacin,quy_uoc,Newport,80,0,2,True,399.0,0.0,92.0,7.0,1597.0,2.0,327.0
+ciprofloxacin,quy_uoc,Saintpaul,338,1,2,True,334.0,0.0,62.0,7.0,1339.0,1.0,277.0
+ciprofloxacin,kiem_duyet,Anatum,178,1,2,True,374.0,0.0,79.0,7.0,1499.0,1.0,304.0
+ciprofloxacin,kiem_duyet,Enteritidis,245,0,2,True,358.0,0.0,41.0,7.0,1432.0,2.0,180.0
+ciprofloxacin,kiem_duyet,Heidelberg,342,0,2,True,333.0,0.0,76.0,7.0,1335.0,2.0,295.0
+ciprofloxacin,kiem_duyet,Infantis,128,0,2,True,387.0,1.0,67.0,7.0,1549.0,2.0,282.0
+ciprofloxacin,kiem_duyet,Kentucky,245,0,2,True,358.0,0.0,97.0,7.0,1432.0,2.0,317.0
+ciprofloxacin,kiem_duyet,Montevideo,121,0,2,True,389.0,0.0,77.0,7.0,1556.0,2.0,307.0
+ciprofloxacin,kiem_duyet,Newport,80,0,2,True,399.0,0.0,92.0,7.0,1597.0,2.0,327.0
+ciprofloxacin,kiem_duyet,Saintpaul,338,1,2,True,334.0,0.0,62.0,7.0,1339.0,1.0,277.0
+nalidixic acid,quy_uoc,Anatum,178,3,23,True,374.0,4.0,370.0,7.0,1499.0,20.0,1481.0
+nalidixic acid,quy_uoc,Enteritidis,245,0,23,True,358.0,11.0,349.0,7.0,1432.0,23.0,1413.0
+nalidixic acid,quy_uoc,Heidelberg,342,0,23,True,333.0,2.0,331.0,7.0,1335.0,23.0,1316.0
+nalidixic acid,quy_uoc,Infantis,128,10,23,True,387.0,4.0,384.0,7.0,1549.0,13.0,1540.0
+nalidixic acid,quy_uoc,Kentucky,245,0,23,True,358.0,6.0,352.0,7.0,1432.0,23.0,1413.0
+nalidixic acid,quy_uoc,Montevideo,121,0,23,True,389.0,5.0,384.0,7.0,1556.0,23.0,1537.0
+nalidixic acid,quy_uoc,Newport,80,2,23,True,399.0,5.0,395.0,7.0,1597.0,21.0,1578.0
+nalidixic acid,quy_uoc,Saintpaul,338,8,23,True,334.0,1.0,334.0,7.0,1339.0,15.0,1328.0
+nalidixic acid,kiem_duyet,Anatum,178,3,23,True,374.0,4.0,370.0,7.0,1499.0,20.0,1481.0
+nalidixic acid,kiem_duyet,Enteritidis,245,0,23,True,358.0,11.0,349.0,7.0,1432.0,23.0,1413.0
+nalidixic acid,kiem_duyet,Heidelberg,342,0,23,True,333.0,2.0,331.0,7.0,1335.0,23.0,1316.0
+nalidixic acid,kiem_duyet,Infantis,128,10,23,True,387.0,4.0,384.0,7.0,1549.0,13.0,1540.0
+nalidixic acid,kiem_duyet,Kentucky,245,0,23,True,358.0,6.0,352.0,7.0,1432.0,23.0,1413.0
+nalidixic acid,kiem_duyet,Montevideo,121,0,23,True,389.0,5.0,384.0,7.0,1556.0,23.0,1537.0
+nalidixic acid,kiem_duyet,Newport,80,2,23,True,399.0,5.0,395.0,7.0,1597.0,21.0,1578.0
+nalidixic acid,kiem_duyet,Saintpaul,338,8,23,True,334.0,1.0,334.0,7.0,1339.0,15.0,1328.0
+gentamicin,quy_uoc,Anatum,178,7,256,True,374.0,75.0,224.0,7.0,1499.0,249.0,956.0
+gentamicin,quy_uoc,Enteritidis,245,1,256,True,358.0,73.0,227.0,7.0,1432.0,255.0,924.0
+gentamicin,quy_uoc,Heidelberg,342,123,256,True,333.0,38.0,227.0,7.0,1335.0,133.0,862.0
+gentamicin,quy_uoc,Infantis,128,20,256,True,387.0,63.0,236.0,7.0,1549.0,236.0,966.0
+gentamicin,quy_uoc,Kentucky,245,9,256,True,358.0,52.0,230.0,7.0,1432.0,247.0,867.0
+gentamicin,quy_uoc,Montevideo,121,13,256,True,389.0,52.0,240.0,7.0,1556.0,243.0,946.0
+gentamicin,quy_uoc,Newport,80,5,256,True,399.0,58.0,241.0,7.0,1597.0,251.0,989.0
+gentamicin,quy_uoc,Saintpaul,338,78,256,True,334.0,45.0,206.0,7.0,1339.0,178.0,840.0
+gentamicin,kiem_duyet,Anatum,178,7,256,True,374.0,75.0,224.0,7.0,1499.0,249.0,956.0
+gentamicin,kiem_duyet,Enteritidis,245,1,256,True,358.0,73.0,227.0,7.0,1432.0,255.0,924.0
+gentamicin,kiem_duyet,Heidelberg,342,123,256,True,333.0,38.0,227.0,7.0,1335.0,133.0,862.0
+gentamicin,kiem_duyet,Infantis,128,20,256,True,387.0,63.0,236.0,7.0,1549.0,236.0,966.0
+gentamicin,kiem_duyet,Kentucky,245,9,256,True,358.0,52.0,230.0,7.0,1432.0,247.0,867.0
+gentamicin,kiem_duyet,Montevideo,121,13,256,True,389.0,52.0,240.0,7.0,1556.0,243.0,946.0
+gentamicin,kiem_duyet,Newport,80,5,256,True,399.0,58.0,241.0,7.0,1597.0,251.0,989.0
+gentamicin,kiem_duyet,Saintpaul,338,78,256,True,334.0,45.0,206.0,7.0,1339.0,178.0,840.0

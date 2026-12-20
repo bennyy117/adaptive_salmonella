@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.8832599118942731,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "auroc": 0.6352514939067426,
+  "tp": 0,
+  "fp": 0,
+  "fn": 53,
+  "tn": 401,
+  "threshold": 0.5,
+  "n": 454,
+  "n_R": 53,
+  "drug": "CHL",
+  "task": "classification",
+  "best_epoch": 184,
+  "best_val_loss": 0.37848631974676966,
+  "final_test_loss": 0.35565249543095473,
+  "epochs": 200,
+  "n_train": 642,
+  "n_val": 71,
+  "elapsed_seconds": 557.9230072498322,
+  "torch_version": "2.12.1+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "scaler": {
+    "mean": [
+      46.94102057970343,
+      326.50134669193795,
+      386.6236625510069
+    ],
+    "scale": [
+      28.86655440922589,
+      90.82333550495174,
+      238.72479787434995
+    ],
+    "n_train_nodes": 474691
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

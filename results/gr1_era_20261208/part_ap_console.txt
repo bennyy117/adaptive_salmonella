@@ -1,0 +1,340 @@
+1167 bo gen | 4073 cot accessory | cu (2015 toi 2016) 454 | moi (2017 toi 2022) 713
+S20 (nFN > 0 trong C.genome_table): 20 bo gen | cu 18 | moi 2
+danh muc dung o day la ban sua 08/12:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+
+cach doc da chon o nhung cho ban chot truoc khong noi ro (chon truoc khi tinh so nao):
+  1. V2 chi sua o cua cac bo gen S20 (cau "giu cac bo gen S20, nhung o nao nhan la khang ma luat
+     goi nhay thi doi thanh nhay" doc la o cua chinh cac bo gen ay). Cach doc rong hon (sua moi o
+     nhu the, ca o ngoai S20) nam o phan HAU NGHIEM.
+  2. "AP sach gop" = don moi o kiem sach cua bay thuoc va hai chieu vao mot danh sach roi tinh
+     MOT AP (gop = cong o). Cach doc con lai (trung binh 14 AP) nam o phan HAU NGHIEM.
+  3. AP3, "ti le bo sot sach" cua mot chieu = tong o bo sot sach chia tong o khang sach cua bay
+     thuoc. Cach doc con lai (trung binh bay ti le) nam o phan HAU NGHIEM.
+  4. AP2 khong nhac lai mo hinh: doc la L1 o ngan sach bang luat, noi tiep AP1 (49 la so cua L1).
+  5. Nguong 0,5: goi khang khi p >= 0,5, nhu cac dot truoc.
+  6. Nhanh ngau nhien: StratifiedKFold(5, shuffle=True, random_state=hat) tren nhan goc cua tung
+     thuoc, moi bo gen co nhan cua ca hai thoi ky; ba cach huan luyen va hai mo hinh dung chung
+     mot phep chia; moi phan la mot tap kiem voi ngan sach rieng cua no; cong o tren 5 phan va 7
+     thuoc roi lay trung binh 10 hat.
+  7. Ban chot truoc AP khong co muc "Phai bao du ket qua the nao". Script in moi dai luong co
+     trong muc dinh nghia, cho ca hai mo hinh, ba cach huan luyen, hai chieu va gop.
+  8. Luat doc ket qua thu hai ("tut tu 10 o tro len") khong noi V1 hay V2: script bao ca hai.
+
+============================== phep tai lap bat buoc: V0, L1, khac thoi ky phai ra dung 12, 49 va 61
+tung thuoc va thoi ky kiem (cung cot voi ah4_hau_qua.csv):
+thuoc thoi_ky   R  R_sach  luat_FN  luat_FN_kt  luat_FN_sach  mh_FN  mh_FN_kt  mh_FN_sach
+  AMP      cu  97      83       11          11             0     14        11           3
+  AMP     moi 102     101        1           1             0     14         1          13
+  AUG      cu  27      26        2           0             2      2         0           2
+  AUG     moi  44      43        3           1             2      5         1           4
+  AXO      cu  26      24        0           0             0      1         1           0
+  AXO     moi  45      44        1           1             0      5         1           4
+  CHL      cu  49      45        2           2             0      6         3           3
+  CHL     moi  66      65        1           1             0     12         1          11
+  FIS      cu 100      91        6           6             0      9         6           3
+  FIS     moi 107     105        1           1             0     11         1          10
+  FOX      cu  21      20        0           0             0      0         0           0
+  FOX     moi  42      41        1           1             0      2         1           1
+  TET      cu  93      82        8           8             0     10         9           1
+  TET     moi 102     100        1           1             0      8         2           6
+           R  R_sach  luat_FN  luat_FN_kt  luat_FN_sach  mh_FN  mh_FN_kt  mh_FN_sach
+thoi_ky                                                                             
+cu       413     371       29          27             2     42        30          12
+moi      508     499        9           7             2     57         8          49
+gop      921     870       38          34             4     99        38          61
+so voi ah4_hau_qua.csv: 14 dong ghep duoc, 0 o lech tren 112 o
+mo hinh L1, V0, o bo sot sach o ngan sach bang luat: kiem cu 12 | kiem moi 49 | gop 61
+luat tra gene, o bo sot sach: kiem cu 2 | kiem moi 2 | gop 4
+tai lap: ra dung 12, 49 va 61 -> di tiep
+
+============================== tap huan luyen cua ba cach
+           chieu thuoc  n_tr_V0  S20_trong_tr  n_tr_V1  R_tr_V0  R_tr_V1  R_tr_V2  o_sua_V2  o_khang_luat_goi_nhay_ngoai_S20
+huan moi kiem cu   AMP      713             2      711      102      101      101         1                                0
+huan moi kiem cu   AUG      685             2      683       44       43       43         1                                2
+huan moi kiem cu   AXO      713             2      711       45       44       44         1                                0
+huan moi kiem cu   CHL      706             2      704       66       65       65         1                                0
+huan moi kiem cu   FIS      713             2      711      107      105      106         1                                0
+huan moi kiem cu   FOX      710             2      708       42       41       41         1                                0
+huan moi kiem cu   TET      712             2      710      102      100      101         1                                0
+huan cu kiem moi   AMP      454            18      436       97       83       86        11                                0
+huan cu kiem moi   AUG      414            16      398       27       26       27         0                                2
+huan cu kiem moi   AXO      454            18      436       26       24       26         0                                0
+huan cu kiem moi   CHL      450            18      432       49       45       47         2                                0
+huan cu kiem moi   FIS      454            18      436      100       91       94         6                                0
+huan cu kiem moi   FOX      449            18      431       21       20       21         0                                0
+huan cu kiem moi   TET      451            17      434       93       82       85         8                                0
+huan moi kiem cu: 2 tren 713 bo gen huan luyen thuoc S20 | V2 sua 7 tren 508 o khang cua tap huan luyen = 0.0138 | V1 bo 9 o khang
+huan cu kiem moi: 18 tren 454 bo gen huan luyen thuoc S20 | V2 sua 27 tren 413 o khang cua tap huan luyen = 0.0654 | V1 bo 42 o khang
+
+============================== khac thoi ky: tung thuoc, tung chieu, ba cach huan luyen
+cot: ns = o bo sot sach o ngan sach bang luat | FN05, FP05 = o bo sot sach, o bao nham sach o nguong 0,5 | ap = AP sach
+-------------------- L1 | so he so khac khong, trung binh 14 mo hinh: {'V0': 55.4, 'V1': 47.9, 'V2': 46.4}
+           chieu thuoc  ngan_sach  R_sach  S_sach  ns_V0  ns_V1  ns_V2  FN05_V0  FN05_V1  FN05_V2  FP05_V0  FP05_V1  FP05_V2  ap_V0  ap_V1  ap_V2
+huan moi kiem cu   AMP         86      83     353      3      2      2        3        4        4        2        2        2 0.9816 0.9833 0.9834
+huan moi kiem cu   AUG         25      26     372      2      2      2        2        2        2        0        0        0 0.9534 0.9827 0.9817
+huan moi kiem cu   AXO         26      24     412      0      0      0        0        0        0        0        0        0 1.0000 1.0000 1.0000
+huan moi kiem cu   CHL         47      45     387      3      3      3        6        6        6        1        1        1 0.9443 0.9676 0.9678
+huan moi kiem cu   FIS         96      91     345      3      3      3        9        7        5        3        2        2 0.9857 0.9929 0.9917
+huan moi kiem cu   FOX         21      20     411      0      0      0        0        1        0        0        0        0 1.0000 1.0000 1.0000
+huan moi kiem cu   TET         87      82     352      1      1      1        1        1        1        2        1        1 0.9957 0.9963 0.9964
+huan cu kiem moi   AMP        103     101     610     13      8      8       17       13       13       10        5        5 0.9399 0.9541 0.9550
+huan cu kiem moi   AUG         41      43     640      4      5      4        7        9        7        0        0        0 0.9575 0.9553 0.9575
+huan cu kiem moi   AXO         44      44     667      4      3      4        9        5        9        0        0        0 0.9308 0.9701 0.9308
+huan cu kiem moi   CHL         65      65     639     11      7      8       15       10       15        4        1        1 0.9137 0.9589 0.9339
+huan cu kiem moi   FIS        109     105     606     10      9      9       16       16       16        8        5        5 0.9442 0.9546 0.9561
+huan cu kiem moi   FOX         41      41     667      1      1      1        3        2        3        0        0        0 0.9770 0.9770 0.9770
+huan cu kiem moi   TET        103     100     610      6      3      3        8        6        5        9        4        3 0.9806 0.9922 0.9928
+-------------------- L2 | so he so khac khong, trung binh 14 mo hinh: {'V0': 3985.7, 'V1': 3985.7, 'V2': 3985.7}
+           chieu thuoc  ngan_sach  R_sach  S_sach  ns_V0  ns_V1  ns_V2  FN05_V0  FN05_V1  FN05_V2  FP05_V0  FP05_V1  FP05_V2  ap_V0  ap_V1  ap_V2
+huan moi kiem cu   AMP         86      83     353      5      6      6       15       21       19        3        3        3 0.9626 0.9590 0.9593
+huan moi kiem cu   AUG         25      26     372      6      6      6       12       14       14        2        2        2 0.8777 0.8767 0.8728
+huan moi kiem cu   AXO         26      24     412      4      4      3       10       12       12        0        0        0 0.9123 0.9110 0.9131
+huan moi kiem cu   CHL         47      45     387      6      7      7        8        7        7        4        4        4 0.8764 0.8918 0.8909
+huan moi kiem cu   FIS         96      91     345      4      4      4        9       10       10        3        3        3 0.9522 0.9605 0.9628
+huan moi kiem cu   FOX         21      20     411      4      3      3        8        9        9        1        0        0 0.9164 0.9303 0.9303
+huan moi kiem cu   TET         87      82     352      6      7      6       12       12       12        6        6        6 0.9615 0.9625 0.9642
+huan cu kiem moi   AMP        103     101     610     16     14     14       19       15       15       13       12       13 0.9045 0.9316 0.9287
+huan cu kiem moi   AUG         41      43     640      6      5      6        6        5        6        4        3        4 0.9619 0.9630 0.9619
+huan cu kiem moi   AXO         44      44     667      8      8      8        8        8        8        7        4        7 0.9131 0.9152 0.9131
+huan cu kiem moi   CHL         65      65     639      8      8      8       10        7        8        6        8        8 0.9031 0.8908 0.9115
+huan cu kiem moi   FIS        109     105     606     11      7      8       11       13       12       16        7        8 0.9325 0.9525 0.9540
+huan cu kiem moi   FOX         41      41     667      6      6      6        6        6        6        4        5        4 0.9344 0.9359 0.9344
+huan cu kiem moi   TET        103     100     610     18     14     14       16       15       14       37       14       16 0.8952 0.9167 0.9246
+
+============================== khac thoi ky: gop bay thuoc (va gop hai chieu)
+FN_ns = o bo sot o ngan sach bang luat tinh ca o cua bo gen S20 (de doi voi 99 cua dot AH4) | ap_sach_gop = mot AP tren moi o kiem sach cua pham vi ay
+                               R_sach  S_sach  ngan_sach  FN_ns  FN_ns_sach  bo_sot_ns_sach  FN05_sach  bo_sot05_sach  FP05_sach  bao_nham05_sach  ap_sach_gop
+mo_hinh pham_vi          cach                                                                                                                                 
+L1      huan moi kiem cu V0       371    2632        388     42          12          0.0323         21         0.0566          8           0.0030       0.9831
+                         V1       371    2632        388     41          11          0.0296         21         0.0566          6           0.0023       0.9895
+                         V2       371    2632        388     41          11          0.0296         18         0.0485          6           0.0023       0.9893
+        huan cu kiem moi V0       499    4439        506     57          49          0.0982         75         0.1503         31           0.0070       0.9495
+                         V1       499    4439        506     44          36          0.0721         61         0.1222         15           0.0034       0.9665
+                         V2       499    4439        506     45          37          0.0741         68         0.1363         14           0.0032       0.9621
+        gop hai chieu    V0       870    7071        894     99          61          0.0701         96         0.1103         39           0.0055       0.9647
+                         V1       870    7071        894     85          47          0.0540         82         0.0943         21           0.0030       0.9770
+                         V2       870    7071        894     86          48          0.0552         86         0.0989         20           0.0028       0.9747
+L2      huan moi kiem cu V0       371    2632        388     67          35          0.0943         74         0.1995         19           0.0072       0.9428
+                         V1       371    2632        388     71          37          0.0997         85         0.2291         18           0.0068       0.9471
+                         V2       371    2632        388     70          35          0.0943         83         0.2237         18           0.0068       0.9476
+        huan cu kiem moi V0       499    4439        506     81          73          0.1463         76         0.1523         87           0.0196       0.9130
+                         V1       499    4439        506     70          62          0.1242         69         0.1383         53           0.0119       0.9316
+                         V2       499    4439        506     72          64          0.1283         69         0.1383         60           0.0135       0.9338
+        gop hai chieu    V0       870    7071        894    148         108          0.1241        150         0.1724        106           0.0150       0.9197
+                         V1       870    7071        894    141          99          0.1138        154         0.1770         71           0.0100       0.9298
+                         V2       870    7071        894    142          99          0.1138        152         0.1747         78           0.0110       0.9300
+
+============================== AP1 khac thoi ky, L1, ngan sach bang luat, gop hai chieu
+  huan moi kiem cu: V0 12 | V1 11 | V2 11 o bo sot sach tren 371 o khang sach (luat: 2)
+  huan cu kiem moi: V0 49 | V1 36 | V2 37 o bo sot sach tren 499 o khang sach (luat: 2)
+  gop hai chieu: V0 61 | V1 47 | V2 48 o bo sot sach tren 870 o khang sach (luat: 4)
+AP1 du doan: so o bo sot sach cua V1 va cua V2 deu nam trong khoang 58 toi 64 (lech khong qua 3 o so voi 61) -> V1 47 o, V2 48 o (V0 61) -> TRUOT
+
+============================== AP2 rieng chieu huan luyen tren 2015 va 2016 (kiem 2017 toi 2022), L1, ngan sach bang luat
+  tung thuoc (V0 | V1 | V2): AMP 13 | 8 | 8; AUG 4 | 5 | 4; AXO 4 | 3 | 4; CHL 11 | 7 | 8; FIS 10 | 9 | 9; FOX 1 | 1 | 1; TET 6 | 3 | 3
+  gop bay thuoc: V0 49 | V1 36 | V2 37 o bo sot sach
+AP2 du doan: so o bo sot sach cua V1 nam trong khoang 46 toi 52 -> V1 36 o (V0 49) -> TRUOT
+
+============================== AP3 cung chieu ay, L2, nguong 0,5: ti le bo sot sach
+  tung thuoc (V0 | V1 | V2): AMP 19 | 15 | 15; AUG 6 | 5 | 6; AXO 8 | 8 | 8; CHL 10 | 7 | 8; FIS 11 | 13 | 12; FOX 6 | 6 | 6; TET 16 | 15 | 14
+  gop bay thuoc, tren 499 o khang sach: V0 76 = 0.1523 | V1 69 = 0.1383 | V2 69 = 0.1383
+AP3 du doan: ti le bo sot sach cua V1 lech so voi V0 duoi 0,01 -> V0 0.1523, V1 0.1383, lech 0.01403 (7 o) -> TRUOT
+
+============================== AP4 cung chieu ay, L1, nguong 0,5: o bao nham sach
+  tung thuoc (V0 | V1 | V2): AMP 10 | 5 | 5; AUG 0 | 0 | 0; AXO 0 | 0 | 0; CHL 4 | 1 | 1; FIS 8 | 5 | 5; FOX 0 | 0 | 0; TET 9 | 4 | 3
+  gop bay thuoc, tren 4439 o nhay sach: V0 31 | V1 15 | V2 14 o bao nham sach
+AP4 du doan: so o bao nham sach cua V1 lech so voi V0 khong qua 2 o -> V0 31 o, V1 15 o, lech 16 o -> TRUOT
+
+============================== AP5 AP sach gop (mot AP tren moi o kiem sach cua bay thuoc va hai chieu)
+  L1: V0 0.96475 | V1 0.97700 | lech 0.01225 -> KHONG duoi 0,005
+  L1: V0 0.96475 | V2 0.97470 | lech 0.00996 -> KHONG duoi 0,005
+  L2: V0 0.91965 | V1 0.92976 | lech 0.01011 -> KHONG duoi 0,005
+  L2: V0 0.91965 | V2 0.92999 | lech 0.01034 -> KHONG duoi 0,005
+  (cach doc con lai cua 'gop', trung binh 14 AP, nam o phan HAU NGHIEM)
+AP5 du doan: AP sach gop lech duoi 0,005 giua V0 va moi cach lam sach, cho ca L1 lan L2 -> L1 V1 +0.01225; L1 V2 +0.00996; L2 V1 +0.01011; L2 V2 +0.01034 -> TRUOT
+
+============================== AP6 chieu cua thay doi: chieu huan luyen tren 2015 va 2016, L2, nguong 0,5
+  o bo sot sach: V0 76 | V1 69 | V2 69 (tren 499 o khang sach)
+AP6 du doan: lam sach giup (so o bo sot sach cua V1 khong lon hon cua V0) -> V1 69 o so voi V0 76 o (-7) -> dat
+
+============================== luat doc ket qua, chot truoc
+  dong 1 (AP1 va AP2 deu dat -> nhan nhieu o phia huan luyen KHONG phai ly do mo hinh thua): khong ap dung
+  dong 2 (o bo sot sach o chieu huan luyen cu tut tu 10 o tro len, 49 xuong 39 hoac thap hon): V1 36 (tut 13), V2 37 (tut 12) -> AP DUNG voi V1, V2
+  dong 3 (o giua: bao con so, khong doi ket luan): khong ap dung
+  con so so sanh, gop hai chieu, o bo sot sach: luat 4 | L1 o ngan sach bang luat V0 61, V1 47, V2 48
+
+============================== nhanh ngau nhien (phu): 5 phan phan tang theo nhan, 10 hat, cung ba cach, cung cach cham
+10 hat x 5 phan x 7 thuoc; moi hat: cong o tren 7 thuoc va 5 phan (moi phan co ngan sach rieng)
+trung binh tren hat (FN_ns_sach_cu, FN_ns_sach_moi = tach theo thoi ky cua bo gen kiem):
+              R_sach  S_sach  ngan_sach  FN_ns_sach  bo_sot_ns_sach  FN_ns_sach_cu  FN_ns_sach_moi  FN05_sach  bo_sot05_sach  FP05_sach  bao_nham05_sach  ap_sach_gop
+mo_hinh cach                                                                                                                                                         
+L1      V0     870.0  7071.0      894.0        38.7          0.0445           12.3            26.4       57.7         0.0663       28.1           0.0040       0.9791
+        V1     870.0  7071.0      894.0        31.9          0.0367           11.1            20.8       50.6         0.0582       21.2           0.0030       0.9828
+        V2     870.0  7071.0      894.0        30.8          0.0354           10.1            20.7       49.5         0.0569       21.7           0.0031       0.9838
+L2      V0     870.0  7071.0      894.0        82.6          0.0949           21.9            60.7      103.6         0.1191       66.5           0.0094       0.9539
+        V1     870.0  7071.0      894.0        73.7          0.0847           24.1            49.6      107.4         0.1234       57.7           0.0082       0.9623
+        V2     870.0  7071.0      894.0        72.7          0.0836           23.0            49.7      102.9         0.1183       58.3           0.0082       0.9641
+
+do lech chuan giua cac hat (ddof=1):
+              FN_ns_sach  FN05_sach  FP05_sach  ap_sach_gop
+mo_hinh cach                                               
+L1      V0        3.3350     3.2335     1.3703       0.0014
+        V1        2.9231     2.9889     1.2293       0.0016
+        V2        2.7406     3.9229     1.8886       0.0014
+L2      V0        4.2999     5.4610     7.9057       0.0031
+        V1        3.4976     3.9497     4.1379       0.0017
+        V2        3.8887     4.3063     4.1647       0.0017
+
+chenh tung hat so voi V0 (cung phep chia), trung binh [nho nhat; lon nhat] tren hat:
+  L1 V1 tru V0: o bo sot sach o ngan sach -6.8 [-9; -5], giam o 10 tren 10 hat | o bo sot sach o 0,5 -7.1 [-14; -1] | o bao nham sach o 0,5 -6.9 [-10; -4] | AP sach gop +0.00367 [+0.00266; +0.00502]
+  L1 V2 tru V0: o bo sot sach o ngan sach -7.9 [-11; -5], giam o 10 tren 10 hat | o bo sot sach o 0,5 -8.2 [-16; -2] | o bao nham sach o 0,5 -6.4 [-10; -4] | AP sach gop +0.00470 [+0.00301; +0.00593]
+  L2 V1 tru V0: o bo sot sach o ngan sach -8.9 [-12; -3], giam o 10 tren 10 hat | o bo sot sach o 0,5 +3.8 [-3; +9] | o bao nham sach o 0,5 -8.8 [-23; -1] | AP sach gop +0.00837 [+0.00580; +0.01186]
+  L2 V2 tru V0: o bo sot sach o ngan sach -9.9 [-14; -5], giam o 10 tren 10 hat | o bo sot sach o 0,5 -0.7 [-8; +3] | o bao nham sach o 0,5 -8.2 [-18; -1] | AP sach gop +0.01017 [+0.00759; +0.01333]
+
+theo thuoc, o bo sot sach o ngan sach bang luat, trung binh tren hat:
+mo_hinh   L1                                   L2                                 
+thuoc    AMP  AUG  AXO  CHL   FIS  FOX  TET   AMP   AUG  AXO  CHL   FIS  FOX   TET
+cach                                                                              
+V0       9.7  5.2  1.2  6.7  10.2  1.3  4.4  19.9  10.0  6.5  9.7  14.1  6.0  16.4
+V1       6.8  4.9  1.1  6.5   8.5  1.0  3.1  16.3  10.4  5.7  8.8  11.4  5.9  15.2
+V2       6.7  4.9  1.1  6.0   8.3  1.0  2.8  16.0  10.3  5.8  8.8  11.3  5.9  14.6
+
+############################## HAU NGHIEM: tu day tro xuong khong chot truoc, khong dung de cham du doan nao
+
+============================== HAU NGHIEM 1: cach doc rong cua V2 (sua MOI o khang ma luat goi nhay, ca ngoai S20)
+  huan moi kiem cu: sua them 2 o ngoai S20 {'AUG': 2}
+  huan cu kiem moi: sua them 2 o ngoai S20 {'AUG': 2}
+                               R_sach  S_sach  ngan_sach  FN_ns  FN_ns_sach  bo_sot_ns_sach  FN05_sach  bo_sot05_sach  FP05_sach  bao_nham05_sach  ap_sach_gop
+mo_hinh pham_vi          cach                                                                                                                                 
+L1      gop hai chieu    V0       870    7071        894     99          61          0.0701         96         0.1103         39           0.0055       0.9647
+                         V2       870    7071        894     86          48          0.0552         86         0.0989         20           0.0028       0.9747
+                         V2r      870    7071        894     84          46          0.0529         83         0.0954         20           0.0028       0.9737
+        huan cu kiem moi V0       499    4439        506     57          49          0.0982         75         0.1503         31           0.0070       0.9495
+                         V2       499    4439        506     45          37          0.0741         68         0.1363         14           0.0032       0.9621
+                         V2r      499    4439        506     43          35          0.0701         64         0.1283         14           0.0032       0.9624
+        huan moi kiem cu V0       371    2632        388     42          12          0.0323         21         0.0566          8           0.0030       0.9831
+                         V2       371    2632        388     41          11          0.0296         18         0.0485          6           0.0023       0.9893
+                         V2r      371    2632        388     41          11          0.0296         19         0.0512          6           0.0023       0.9860
+L2      gop hai chieu    V0       870    7071        894    148         108          0.1241        150         0.1724        106           0.0150       0.9197
+                         V2       870    7071        894    142          99          0.1138        152         0.1747         78           0.0110       0.9300
+                         V2r      870    7071        894    142          99          0.1138        153         0.1759         75           0.0106       0.9274
+        huan cu kiem moi V0       499    4439        506     81          73          0.1463         76         0.1523         87           0.0196       0.9130
+                         V2       499    4439        506     72          64          0.1283         69         0.1383         60           0.0135       0.9338
+                         V2r      499    4439        506     73          65          0.1303         70         0.1403         59           0.0133       0.9311
+        huan moi kiem cu V0       371    2632        388     67          35          0.0943         74         0.1995         19           0.0072       0.9428
+                         V2       371    2632        388     70          35          0.0943         83         0.2237         18           0.0068       0.9476
+                         V2r      371    2632        388     69          34          0.0916         83         0.2237         16           0.0061       0.9453
+  AP1 neu doc V2 theo cach rong: V1 47, V2 rong 46 -> TRUOT (cach cham chinh: TRUOT)
+  AP5 neu doc V2 theo cach rong: L1 V2 rong +0.00900; L2 V2 rong +0.00771 -> TRUOT (cach cham chinh: TRUOT)
+
+============================== HAU NGHIEM 2: AP5 neu 'gop' la trung binh 14 AP (bay thuoc x hai chieu)
+cach                           V0       V1       V2
+mo_hinh chieu                                      
+L1      huan cu kiem moi  0.94911  0.96602  0.95760
+        huan moi kiem cu  0.98011  0.98897  0.98871
+L2      huan cu kiem moi  0.92070  0.92938  0.93262
+        huan moi kiem cu  0.92271  0.92739  0.92765
+  L1: V0 0.96461 | V1 0.97749 | lech 0.01288
+  L1: V0 0.96461 | V2 0.97316 | lech 0.00854
+  L2: V0 0.92170 | V1 0.92839 | lech 0.00668
+  L2: V0 0.92170 | V2 0.93013 | lech 0.00843
+  AP5 theo cach doc nay -> TRUOT (cach cham chinh: TRUOT)
+
+============================== HAU NGHIEM 3: AP3 neu 'ti le bo sot sach' la trung binh bay ti le theo thuoc
+  V0 0.1535 | V1 0.1392 | V2 0.1419 | lech V1 so voi V0 0.01428 -> TRUOT (cach cham chinh: TRUOT)
+
+============================== HAU NGHIEM 4: diem hoa o bien ngan sach co doi so o bo sot sach khong
+neu nhieu o cung diem nam ngang bien ngan sach, top_k chon theo thu tu cua argsort; day la khoang it nhat va nhieu nhat co the:
+mo_hinh cach          pham_vi  FN_ns_sach  it_nhat  nhieu_nhat  o_hoa_bi_bien_cat
+     L1   V0 huan moi kiem cu          12       12          12                  0
+     L1   V0 huan cu kiem moi          49       49          49                  2
+     L1   V0    gop hai chieu          61       61          61                  2
+     L1   V1 huan moi kiem cu          11       11          11                  0
+     L1   V1 huan cu kiem moi          36       36          36                  7
+     L1   V1    gop hai chieu          47       47          47                  7
+     L1   V2 huan moi kiem cu          11       11          11                  0
+     L1   V2 huan cu kiem moi          37       37          37                  2
+     L1   V2    gop hai chieu          48       48          48                  2
+     L2   V0 huan moi kiem cu          35       35          35                  0
+     L2   V0 huan cu kiem moi          73       73          73                  0
+     L2   V0    gop hai chieu         108      108         108                  0
+     L2   V1 huan moi kiem cu          37       37          37                  0
+     L2   V1 huan cu kiem moi          62       62          62                  0
+     L2   V1    gop hai chieu          99       99          99                  0
+     L2   V2 huan moi kiem cu          35       35          35                  0
+     L2   V2 huan cu kiem moi          64       64          64                  0
+     L2   V2    gop hai chieu          99       99          99                  0
+
+============================== HAU NGHIEM 5: so gop dung yen co phai vi tung o dung yen khong (o ngan sach bang luat)
+o_nhay_sach_duoc_goi = o nhay sach nam trong ngan sach, tuc cho ma mot o khang le ra duoc goi:
+mo_hinh cach          pham_vi  V0_sot_ma_cach_nay_bat  so_bo_gen_cua_o_bat_them  o_bat_them_ma_luat_goi_khang  V0_bat_ma_cach_nay_sot  ca_hai_cung_sot  o_nhay_sach_duoc_goi_V0  o_nhay_sach_duoc_goi_cach_nay
+     L1   V1 huan moi kiem cu                       1                         1                             1                       0               11                       17                             16
+     L1   V1 huan cu kiem moi                      17                        17                            17                       4               32                       55                             42
+     L1   V1    gop hai chieu                      18                        18                            18                       4               43                       72                             58
+     L1   V2 huan moi kiem cu                       1                         1                             1                       0               11                       17                             16
+     L1   V2 huan cu kiem moi                      14                        14                            14                       2               35                       55                             43
+     L1   V2    gop hai chieu                      15                        15                            15                       2               46                       72                             59
+     L2   V1 huan moi kiem cu                       6                         4                             6                       8               29                       42                             46
+     L2   V1 huan cu kiem moi                      13                         9                            13                       2               60                       79                             68
+     L2   V1    gop hai chieu                      19                        13                            19                      10               89                      121                            114
+     L2   V2 huan moi kiem cu                       8                         5                             8                       8               27                       42                             45
+     L2   V2 huan cu kiem moi                      12                        10                            12                       3               61                       79                             70
+     L2   V2    gop hai chieu                      20                        15                            20                      11               88                      121                            115
+
+============================== HAU NGHIEM 6: ly do em viet trong AP1 (nhan nhieu day he so chan, it doi thu hang)
+he so chan cua 42 mo hinh L1: lon nhat ve tri tuyet doi 0.000000 (liblinear phat ca he so chan)
+spearman giua diem cua V0 va cua cach lam sach tren moi bo gen kiem (bay thuoc); so o trong ngan sach ma ca hai cung goi;
+he so chan trung binh bay thuoc; chenh so o goi khang o nguong 0,5 (cong bay thuoc, ca S20):
+mo_hinh            chieu cach  spearman_tb  spearman_min  ngan_sach  o_goi_chung_voi_V0  he_so_chan_V0_tb  he_so_chan_cach_tb  chenh_so_o_goi_khang_o_05
+     L1 huan moi kiem cu   V1       0.6866        0.3561        388                 382            0.0000              0.0000                         -1
+     L1 huan moi kiem cu   V2       0.7032        0.3612        388                 383            0.0000              0.0000                          2
+     L1 huan cu kiem moi   V1       0.7275        0.3833        506                 476            0.0000              0.0000                         -2
+     L1 huan cu kiem moi   V2       0.8306        0.5589        506                 481            0.0000              0.0000                        -10
+     L2 huan moi kiem cu   V1       0.8453        0.7879        388                 370           -0.0400             -0.0382                        -13
+     L2 huan moi kiem cu   V2       0.8458        0.7820        388                 368           -0.0400             -0.0383                        -11
+     L2 huan cu kiem moi   V1       0.8884        0.7102        506                 477           -0.0285             -0.0211                        -27
+     L2 huan cu kiem moi   V2       0.8988        0.7179        506                 479           -0.0285             -0.0210                        -20
+
+============================== HAU NGHIEM 7: nhanh ngau nhien cham theo cach cua dot AI (don diem ngoai phan, ngan sach theo thoi ky)
+cung tap kiem va cung ngan sach voi nhanh khac thoi ky, nen so duoc truc tiep; trung binh tren hat.
+(nhanh ngau nhien huan luyen tren bon phan nam cua ca 1.167 bo gen, nhanh khac thoi ky tren 454 hoac 713 bo gen, nen cot chenh gom ca phan do co tap huan luyen)
+                               R_sach  FN_ns_sach  FN05_sach  FP05_sach  khac_thoi_ky_FN_ns_sach  khac_thoi_ky_tru_ngau_nhien
+mo_hinh chieu_so_sanh    cach                                                                                                
+L1      huan cu kiem moi V0     499.0        24.7       41.1       17.2                       49                         24.3
+                         V1     499.0        21.7       34.0       13.9                       36                         14.3
+                         V2     499.0        20.7       32.6       13.7                       37                         16.3
+        huan moi kiem cu V0     371.0        12.8       16.6       10.9                       12                         -0.8
+                         V1     371.0        11.3       16.6        7.3                       11                         -0.3
+                         V2     371.0        11.4       16.9        8.0                       11                         -0.4
+L2      huan cu kiem moi V0     499.0        59.6       73.5       43.6                       73                         13.4
+                         V1     499.0        52.6       68.5       40.3                       62                          9.4
+                         V2     499.0        52.2       67.5       40.8                       64                         11.8
+        huan moi kiem cu V0     371.0        25.2       30.1       22.9                       35                          9.8
+                         V1     371.0        23.5       38.9       17.4                       37                         13.5
+                         V2     371.0        23.3       35.4       17.5                       35                         11.7
+
+============================== HAU NGHIEM 8: doi chung gia cho V1 o chieu huan luyen tren 2015 va 2016
+bo ngau nhien 18 bo gen KHONG thuoc S20 khoi tap huan luyen cu (S20 o lai, nhan giu nguyen), 40 lan moi kieu, roi cham nhu cu.
+nhom de rut: bat ky: 436 bo gen | co khang it nhat mot thuoc: 102 bo gen
+V1 that bo 42 o khang; so_lan_gia_toi_V1 = so lan doi chung gia ra so nho bang hoac nho hon V1:
+-------------------- o bo sot sach o ngan sach bang luat
+                      kieu mo_hinh  so_lan  o_khang_bi_bo_tb  FN_ns_sach_V0  FN_ns_sach_V1  FN_ns_sach_gia_tb  FN_ns_sach_gia_min  FN_ns_sach_gia_max  FN_ns_sach_so_lan_gia_toi_V1
+                    bat ky      L1      40              15.6             49             36               51.2                  46                  57                             0
+                    bat ky      L2      40              15.6             73             62               73.7                  71                  78                             0
+co khang it nhat mot thuoc      L1      40              65.7             49             36               51.6                  45                  59                             0
+co khang it nhat mot thuoc      L2      40              65.7             73             62               75.6                  69                  83                             0
+-------------------- o bo sot sach o nguong 0,5
+                      kieu mo_hinh  so_lan  o_khang_bi_bo_tb  FN05_sach_V0  FN05_sach_V1  FN05_sach_gia_tb  FN05_sach_gia_min  FN05_sach_gia_max  FN05_sach_so_lan_gia_toi_V1
+                    bat ky      L1      40              15.6            75            61              75.0                 62                 85                            0
+                    bat ky      L2      40              15.6            76            69              75.5                 69                 87                            1
+co khang it nhat mot thuoc      L1      40              65.7            75            61              79.9                 66                 96                            0
+co khang it nhat mot thuoc      L2      40              65.7            76            69              79.2                 69                 99                            2
+-------------------- o bao nham sach o nguong 0,5
+                      kieu mo_hinh  so_lan  o_khang_bi_bo_tb  FP05_sach_V0  FP05_sach_V1  FP05_sach_gia_tb  FP05_sach_gia_min  FP05_sach_gia_max  FP05_sach_so_lan_gia_toi_V1
+                    bat ky      L1      40              15.6            31            15              32.0                 26                 38                            0
+                    bat ky      L2      40              15.6            87            53              88.6                 74                 99                            0
+co khang it nhat mot thuoc      L1      40              65.7            31            15              29.9                 22                 36                            0
+co khang it nhat mot thuoc      L2      40              65.7            87            53              84.2                 71                 93                            0

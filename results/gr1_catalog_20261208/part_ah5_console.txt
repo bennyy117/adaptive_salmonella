@@ -1,0 +1,26 @@
+cot AUG cua danh muc sua: ['blaACC', 'blaCMY', 'blaDHA', 'blaKPC', 'blaNDM', 'blaVIM']
+blaCARB co trong cot AMP khong: True
+
+============================== noi bo (1.167 Typhimurium)
+  mang blaCARB: 73 bo gen
+  AMP: trong bo gen mang blaCARB 73/73 = 1.0000 [0.9500; 1.0000] khang; ngoai ra 126/1094 = 0.1152
+  AUG: trong bo gen mang blaCARB 4/9 = 0.4444 [0.1888; 0.7334] khang; ngoai ra 67/1090 = 0.0615
+  AXO: trong bo gen mang blaCARB 1/73 = 0.0137 [0.0024; 0.0736] khang; ngoai ra 70/1094 = 0.0640
+  FOX: trong bo gen mang blaCARB 1/72 = 0.0139 [0.0025; 0.0746] khang; ngoai ra 62/1087 = 0.0570
+
+============================== ngoai cohort (2.518)
+  mang blaCARB: 46 bo gen
+  AMP: trong bo gen mang blaCARB 2/3 = 0.6667 [0.2077; 0.9385] khang; ngoai ra 524/2118 = 0.2474
+  AUG: trong bo gen mang blaCARB 0/0 = 0.0000 [nan; nan] khang; ngoai ra 53/428 = 0.1238
+  AXO: trong bo gen mang blaCARB 0/2 = 0.0000 [0.0000; 0.6576] khang; ngoai ra 177/1805 = 0.0981
+  FOX: trong bo gen mang blaCARB 0/2 = 0.0000 [0.0000; 0.6576] khang; ngoai ra 159/1795 = 0.0886
+
+============================== them blaCARB vao cot AUG: duoc may o, mat may lan bao nham
+  noi bo: 1099 bo gen co nhan, 71 khang
+    truoc: bo sot 5, bao nham 0
+    sau:   bo sot 1, bao nham 5
+    9 bo gen doi tu nhay sang khang; trong so ay 4 dung, 5 sai
+  ngoai cohort: 428 bo gen co nhan, 53 khang
+    truoc: bo sot 1, bao nham 0
+    sau:   bo sot 1, bao nham 0
+    0 bo gen doi tu nhay sang khang; trong so ay 0 dung, 0 sai

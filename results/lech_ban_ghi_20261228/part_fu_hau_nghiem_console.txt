@@ -1,0 +1,32 @@
+
+== 590.14913 | ghi Saintpaul | 149590 k-mer | 10 gan nhat: {'Newport': 8, 'Enteritidis': 1, 'Heidelberg': 1} | gan nhat 149539.391 (Enteritidis, 315 k-mer khac)
+   allele: aph(3'')-Ib aph(6)-Id tet(A)
+   nhan bay thuoc: {'AMP': 1, 'AUG': None, 'AXO': 0, 'CHL': None, 'FIS': 1, 'FOX': 0, 'TET': 0}
+   o sai: [{'thuoc': 'AMP', 'chieu': 'bo sot', 'loai': 'bo sot, gene vang trong doc tho, bo gen co allele khac'}, {'thuoc': 'FIS', 'chieu': 'bo sot', 'loai': 'bo sot, gene vang trong doc tho, bo gen co allele khac'}, {'thuoc': 'TET', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}]
+
+== 590.12643 | ghi Heidelberg | 36586 k-mer | 10 gan nhat: {'Montevideo': 7, 'Infantis': 2, 'Heidelberg': 1} | gan nhat 590.12896 (Heidelberg, 38 k-mer khac)
+   allele: 
+   nhan bay thuoc: {'AMP': 0, 'AUG': None, 'AXO': 0, 'CHL': 0, 'FIS': 1, 'FOX': 0, 'TET': 1}
+   o sai: [{'thuoc': 'FIS', 'chieu': 'bo sot', 'loai': 'bo sot, chua soi doc tho (trong allele)'}, {'thuoc': 'TET', 'chieu': 'bo sot', 'loai': 'bo sot, chua soi doc tho (trong allele)'}]
+
+== 590.13676 | ghi Saintpaul | 125668 k-mer | 10 gan nhat: {'Montevideo': 10} | gan nhat 28901.28614 (Montevideo, 26377 k-mer khac)
+   allele: 
+   nhan bay thuoc: {'AMP': 0, 'AUG': None, 'AXO': 0, 'CHL': 0, 'FIS': 0, 'FOX': 0, 'TET': 1}
+   o sai: [{'thuoc': 'TET', 'chieu': 'bo sot', 'loai': 'bo sot, gene vang trong doc tho, bo gen trong allele'}]
+
+== 590.12893 | ghi Heidelberg | 193352 k-mer | 10 gan nhat: {'Saintpaul': 5, 'Enteritidis': 3, 'Kentucky': 1, 'Infantis': 1} | gan nhat 590.14940 (Saintpaul, 583 k-mer khac)
+   allele: blaCMY-2 sul2 tet(A)
+   nhan bay thuoc: {'AMP': 0, 'AUG': None, 'AXO': 0, 'CHL': 0, 'FIS': 0, 'FOX': 0, 'TET': 0}
+   o sai: [{'thuoc': 'AMP', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}, {'thuoc': 'AXO', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}, {'thuoc': 'FIS', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}, {'thuoc': 'FOX', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}, {'thuoc': 'TET', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}]
+
+== 590.12899 | ghi Enteritidis | 165818 k-mer | 10 gan nhat: {'Saintpaul': 10} | gan nhat 590.12937 (Saintpaul, 204 k-mer khac)
+   allele: aac(3)-IId aadA1 blaTEM-1 tet(A)
+   nhan bay thuoc: {'AMP': 0, 'AUG': None, 'AXO': 0, 'CHL': 0, 'FIS': 0, 'FOX': 0, 'TET': 0}
+   o sai: [{'thuoc': 'AMP', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}, {'thuoc': 'TET', 'chieu': 'bao nham', 'loai': 'bao nham, gene muc du'}]
+
+== 590.12900 | ghi Saintpaul | 145422 k-mer | 10 gan nhat: {'Enteritidis': 10} | gan nhat 590.14904 (Enteritidis, 68 k-mer khac)
+   allele: 
+   nhan bay thuoc: {'AMP': 1, 'AUG': None, 'AXO': 0, 'CHL': 0, 'FIS': 0, 'FOX': 0, 'TET': 1}
+   o sai: [{'thuoc': 'AMP', 'chieu': 'bo sot', 'loai': 'bo sot, gene vang trong doc tho, bo gen trong allele'}, {'thuoc': 'TET', 'chieu': 'bo sot', 'loai': 'bo sot, gene vang trong doc tho, bo gen trong allele'}]
+
+khoang cach 590.12899 va 590.12900: 42232 k-mer khac

@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "report_writer_sha256": "ef959c633056adc9b2326a7a5c419cc2cc041db50fb7b94bd2b46283370a8b27",
+  "output_sha256": {
+    "metrics.json": "56d44e44bc163186173655967ccec7a9e540abc6da5ac0c3f30893dd3bbb6be2",
+    "SUMMARY_VI.md": "11fc671877611cf4737d1d6077146996a8c1806563a649d766568475335b6463",
+    "last.pt": "756df3d467e7cf093e0a90af1d76867e19596ebd426c29a927c1e371d5648dab",
+    "loss_control.png": "5d8176e0b008f4b618077ff02df4050531acd27f0cd110ceb90fe533b9fcd01d",
+    "loss_control.pdf": "1ac2273e12f50fa157c5b9b68d8cd1d33fe3fc90aba391b7848d9fe6a86ea2ba",
+    "run.log": "894111e3120e441b326f4b5539677c67005a1d6c4b7e534dd181cae0e14e5d10",
+    "config.json": "a937cb1c2ddb1f79659de65447e0b25ce4ba89e3b5bfad792af35b7207d0aa7a",
+    "history.csv": "11c8bee633ce94ddbfac51a7e0c367940746990d36140dac6a326716789fa449",
+    "best.pt": "27ae7ace3ec2770cab9c6fd930453c83c23ea648a62435bfbcbd667afa956762",
+    "activation_trace.csv": "ec0add06d35a60888e67a03d810beef9910436b2fbe82d8832fa6d5214cf6745",
+    "validation.json": "9cff146bec99f4a60e78778127aa08f79b5cdd50ace4f2b869844fedf178939a",
+    "comparison.csv": "5a7323424c5d195f461a138fea0d7c4c34f5a29f46ffbfbfcc76b20f91f495d2",
+    "PLAN.md": "0141043e7913f68cd9ecfbc2d50c1f7bd5f4cfbcc3a902413166d3a3db8bd691",
+    "status.json": "9423c7616af51e3d0424b30920e2eb5b472ff5303bb2bfe17d4966af8bcca3a2",
+    "predictions_train_val.csv": "305ae13efc01a8f8bd4997bc8007c367ff509e8ff33306c2f635d4d4f97f4049",
+    "independent_verification.json": "c612f52611f33c00b65ff2254fdc6ff246b61d7209815edb2b830399a7d97c6a"
+  }
+}

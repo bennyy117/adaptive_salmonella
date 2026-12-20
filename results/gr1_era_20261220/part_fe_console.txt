@@ -1,0 +1,21 @@
+so bo gen moi serovar:
+Anatum         349
+Newport        347
+Heidelberg     343
+Enteritidis    341
+Saintpaul      338
+Infantis       331
+Kentucky       250
+Montevideo     219
+
+serovar co tu 800 bo gen tro len: khong serovar nao
+=> FE1 va FE3 khong co don vi de chay. Theo luat rong cua ban chot truoc, hai du doan ay duoc ghi la KHONG PHAI PHEP THU.
+
+o co mau 800, 50 lan boc:
+  mau ngau nhien    : thay 3/50 = 0.06
+  mau theo thoi gian: thay 50/50 = 1.00
+============================== cham du doan
+FE1 (tin 68): KHONG PHAI PHEP THU | khong serovar nao du 800 bo gen
+FE2 (tin 55): TRUOT | theo thoi gian 1.00 so voi ngau nhien 0.06
+FE3 (tin 60): KHONG PHAI PHEP THU | cung ly do FE1
+FE4 (tin 45): KHONG PHAI PHEP THU | cung ly do FE1, phan lam sau chay lai o co 200

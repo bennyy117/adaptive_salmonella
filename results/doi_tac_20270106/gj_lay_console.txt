@@ -1,0 +1,28 @@
+ban ghi lang gieng tim thay: 52; theo bo gen Z: {'590.12350': 5, '590.13676': 6, '590.14838': 9, '590.15276': 10, '590.15818': 10, '590.16068': 6, '590.16138': 6}
+dong khang sinh do cua lang gieng: 749
+gio bat dau lay du lieu: 20:05:37
+  xong 590.12344
+  xong 590.12345
+  xong 590.13702
+  xong 590.13709
+  xong 590.13730
+  xong 590.14738
+  xong 590.14753
+  xong 590.14771
+  xong 590.14873
+  xong 590.14888
+  xong 590.15201
+  xong 590.15219
+  xong 590.15246
+  xong 590.15350
+  xong 590.15380
+  xong 590.15399
+  xong 590.15748
+  xong 590.15762
+  xong 590.15781
+  xong 590.15857
+  xong 590.15877
+  xong 590.15894
+  xong 590.16097
+  xong 590.16104
+XONG

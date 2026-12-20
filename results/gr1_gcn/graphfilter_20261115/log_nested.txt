@@ -1,0 +1,21 @@
+edges kept per confidence threshold: {0: 19461, 400: 3853, 700: 1679, 900: 812}
+  stage2 AMP: first outer fold picked t0_u_k2_c
+  stage2 AMP done; most picked t0_u_k1_f
+  stage2 AUG: first outer fold picked t0_u_k2_f
+  stage2 AUG done; most picked t0_u_k2_f
+  stage2 AXO: first outer fold picked t0_u_k1_f
+  stage2 AXO done; most picked t0_u_k1_f
+  stage2 CHL: first outer fold picked t0_u_k2_f
+  stage2 CHL done; most picked t0_u_k2_f
+  stage2 FOX: first outer fold picked t0_s_k1_f
+  stage2 FOX done; most picked t0_u_k2_f
+
+drug  folds  mean_ap_k0  mean_ap_nested    d_ap    d_f1    t_p  wilcoxon_p modal_pick  modal_share  t_p_holm
+ AMP     25      0.7063          0.7139  0.0076 -0.0032 0.6262      0.9578  t0_u_k1_f         0.56    1.0000
+ AUG     25      0.8087          0.7884 -0.0203 -0.0226 0.1971      0.2200  t0_u_k2_f         0.40    0.9855
+ AXO     25      0.6706          0.6979  0.0273 -0.0236 0.3108      0.4578  t0_u_k1_f         0.56    1.0000
+ CHL     25      0.6395          0.6332 -0.0064  0.0051 0.7414      0.4261  t0_u_k2_f         0.52    1.0000
+ FOX     25      0.6315          0.6135 -0.0180 -0.0090 0.4535      0.4908  t0_u_k2_f         0.32    1.0000
+
+nested mean d_AP over drugs: -0.0020
+total 1649s

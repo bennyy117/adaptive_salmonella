@@ -1,0 +1,95 @@
+{
+  "config": "A2_M3_noedge",
+  "drug": "FOX",
+  "moments": [
+    "wmean",
+    "wstd",
+    "max"
+  ],
+  "normalize": true,
+  "weight_mode": "bernoulli",
+  "use_edges": false,
+  "best_epoch": 7,
+  "epochs": 200,
+  "seed": 42,
+  "tau_prior": 0.061274509876966476,
+  "parameters": 42497,
+  "elapsed_seconds": 826.7574551105499,
+  "validation": {
+    "bce": 0.13720478595067293,
+    "auroc": 0.8519480519480519,
+    "average_precision": 0.7419540229885058,
+    "n": 117,
+    "n_pos": 7,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 2,
+      "fp": 1,
+      "fn": 5,
+      "tn": 109,
+      "precision": 0.6666666666666666,
+      "recall": 0.2857142857142857,
+      "f1": 0.4,
+      "accuracy": 0.9487179487179487,
+      "vme": 0.7142857142857143,
+      "me": 0.00909090909090909
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 6,
+      "fp": 5,
+      "fn": 1,
+      "tn": 105,
+      "precision": 0.5454545454545454,
+      "recall": 0.8571428571428571,
+      "f1": 0.6666666666666666,
+      "accuracy": 0.9487179487179487,
+      "vme": 0.14285714285714285,
+      "me": 0.045454545454545456
+    },
+    "max_probability": 0.6599869132041931
+  },
+  "train": {
+    "bce": 0.11182097484375916,
+    "auroc": 0.9382637075718016,
+    "average_precision": 0.6987265438686666,
+    "n": 816,
+    "n_pos": 50,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 20,
+      "fp": 4,
+      "fn": 30,
+      "tn": 762,
+      "precision": 0.8333333333333334,
+      "recall": 0.4,
+      "f1": 0.5405405405405406,
+      "accuracy": 0.9583333333333334,
+      "vme": 0.6,
+      "me": 0.005221932114882507
+    },
+    "at_prior": {
+      "threshold": 0.061274509876966476,
+      "tp": 43,
+      "fp": 39,
+      "fn": 7,
+      "tn": 727,
+      "precision": 0.524390243902439,
+      "recall": 0.86,
+      "f1": 0.6515151515151515,
+      "accuracy": 0.9436274509803921,
+      "vme": 0.14,
+      "me": 0.050913838120104436
+    },
+    "max_probability": 0.7956753373146057
+  },
+  "diagnostics": {
+    "head_units": 64,
+    "units_dead_on_all_graphs": 0,
+    "active_units_with_positive_output_weight": 30,
+    "positive_weight_units_dead": 0,
+    "sigmoid_final_bias": 0.5103893243895299,
+    "max_probability_cohort": 0.7956753373146057
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

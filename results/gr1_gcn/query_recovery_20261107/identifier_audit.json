@@ -1,0 +1,54 @@
+{
+  "total_presence_profiles": 7017,
+  "n_genes_nonunique_presence_profile": 12585,
+  "n_noquery_nonunique_profile": 11152,
+  "n_noquery_in_six": 3441,
+  "n_noquery_in_six_nonunique_profile": 1414,
+  "identifier_status_counts": [
+    {
+      "identifier_kind": "locus_tag_like",
+      "status": "accepted",
+      "n_genes": 54
+    },
+    {
+      "identifier_kind": "locus_tag_like",
+      "status": "ambiguous_homology",
+      "n_genes": 1
+    },
+    {
+      "identifier_kind": "locus_tag_like",
+      "status": "no_confident_hit",
+      "n_genes": 1147
+    },
+    {
+      "identifier_kind": "locus_tag_like",
+      "status": "no_query_sequence",
+      "n_genes": 13850
+    },
+    {
+      "identifier_kind": "other_name",
+      "status": "accepted",
+      "n_genes": 758
+    },
+    {
+      "identifier_kind": "other_name",
+      "status": "ambiguous_homology",
+      "n_genes": 6
+    },
+    {
+      "identifier_kind": "other_name",
+      "status": "no_confident_hit",
+      "n_genes": 82
+    },
+    {
+      "identifier_kind": "other_name",
+      "status": "no_query_sequence",
+      "n_genes": 193
+    },
+    {
+      "identifier_kind": "roary_group",
+      "status": "no_query_sequence",
+      "n_genes": 2034
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+khong_gian,thuoc_do,tv_cu_toi_moi,tv_moi_toi_cu,ti_so,tv_cu_toi_moi_cat_co,ti_so_cat_co
+accessory 4.073 cot,jaccard,0.1125,0.1641,0.6852,0.1223,0.7448
+accessory 4.073 cot,cosine,0.0591,0.0893,0.6618,0.0647,0.7247
+ho gene 30 cot,jaccard,0.0,0.0,0.0,0.0,0.0
+ho gene 30 cot,cosine,1.0,1.0,1.0,1.0,1.0

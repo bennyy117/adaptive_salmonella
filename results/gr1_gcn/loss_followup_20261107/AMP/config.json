@@ -1,0 +1,21 @@
+{
+  "drug": "AMP",
+  "thresholds": {
+    "native_050": 0.5,
+    "native_train_prior": 0.17034313725490197,
+    "weighted_050": 0.5
+  },
+  "source_sha256": {
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/config.json": "a937cb1c2ddb1f79659de65447e0b25ce4ba89e3b5bfad792af35b7207d0aa7a",
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/metrics.json": "56d44e44bc163186173655967ccec7a9e540abc6da5ac0c3f30893dd3bbb6be2",
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/predictions_train_val.csv": "305ae13efc01a8f8bd4997bc8007c367ff509e8ff33306c2f635d4d4f97f4049",
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/independent_verification.json": "c612f52611f33c00b65ff2254fdc6ff246b61d7209815edb2b830399a7d97c6a",
+    "data/gr1_gcn/splits.json": "c8396ab607accb052d5dcbc2a090bef9fcb4065085c3eb8fa2575f8b55ef1412",
+    "data/gr1_gcn/AMP_label.csv": "0c20d2b6995ff5a92e99ceb53b3dda6ec9de201ef1ae1d2717643206f0052f55",
+    "results/gr1_gcn/loss_followup_20261107/PLAN.md": "4b8c1b418aa368664d1087abdb00d940396f4b38eb89e38b31abf89446920fed",
+    "code/gr1_loss_followup/audit_thresholds.py": "e1086d528dc23c6172f847ae35037ccd7c4604e3e17c997afe591f09c1d3162c"
+  },
+  "threshold_fit": "original train class prevalence only",
+  "validation_threshold_search": false,
+  "original_test_evaluation": false
+}

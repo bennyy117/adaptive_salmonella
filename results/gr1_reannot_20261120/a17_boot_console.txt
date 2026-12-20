@@ -1,0 +1,3 @@
+              quantity   mean      lo     hi
+  ap_luat_dem_minus_cm -0.002 -0.0070 0.0029
+ap_luat_dem_minus_rule  0.010  0.0025 0.0180

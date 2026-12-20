@@ -1,0 +1,4 @@
+noi: 213 bo gen co o goi khang dung chua soi | chon 40 bo gen, 151 o
+ngoai: 972 bo gen co o goi khang dung chua soi | chon 20 bo gen, 39 o
+serovar cua FQ ngoai: {'Saintpaul': 7, 'Heidelberg': 6, 'Anatum': 3, 'Kentucky': 2, 'Infantis': 1, 'Montevideo': 1}
+bo gen co luot doc Illumina: 64 tren 64 | thieu: []

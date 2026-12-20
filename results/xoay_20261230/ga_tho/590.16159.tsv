@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2407613	PRJNA292661	SAMN03988293	Senftenberg		CVM N53037	Salmonella enterica subsp. enterica serovar Senftenberg	CVM N53037	590.16159	lech	SRR2407610
+SRR2407602	PRJNA292661	SAMN03988282	Typhimurium var. 5-		CVM N53025	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53025	590.16159	lech	SRR2407610
+SRR2407604	PRJNA292661	SAMN03988284	Typhimurium var. 5-		CVM N53028	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53028	590.16159	lech	SRR2407610
+SRR2407615	PRJNA292661	SAMN03988295	Muenchen		CVM N53039	Salmonella enterica subsp. enterica serovar Muenchen	CVM N53039	590.16159	lech	SRR2407610
+SRR2407617	PRJNA292661	SAMN03988297	Enteritidis		CVM N53041	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N53041	590.16159	lech	SRR2407610
+SRR2407599	PRJNA292661	SAMN03988279	Schwarzengrund		CVM N53022	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N53022	590.16159	lech	SRR2407610
+SRR2407600	PRJNA292661	SAMN03988280	Heidelberg		CVM N53023	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N53023	590.16159	lech	SRR2407610
+SRR2407606	PRJNA292661	SAMN03988286	Berta		CVM N53030	Salmonella enterica subsp. enterica serovar Berta	CVM N53030	590.16159	lech	SRR2407610
+SRR2407598	PRJNA292661	SAMN03988278	Schwarzengrund		CVM N53021	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N53021	590.16159	lech	SRR2407610
+SRR2407601	PRJNA292661	SAMN03988281	Heidelberg		CVM N53024	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N53024	590.16159	lech	SRR2407610
+SRR2407603	PRJNA292661	SAMN03988283	Typhimurium var. 5-		CVM N53027	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53027	590.16159	lech	SRR2407610
+SRR2407609	PRJNA292661	SAMN03988289	Typhimurium var. 5-		CVM N53033	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53033	590.16159	lech	SRR2407610
+SRR2407616	PRJNA292661	SAMN03988296	Infantis		CVM N53040	Salmonella enterica subsp. enterica serovar Infantis	CVM N53040	590.16159	lech	SRR2407610
+SRR2407618	PRJNA292661	SAMN03988298	Braenderup		CVM N53042	Salmonella enterica subsp. enterica serovar Braenderup	CVM N53042	590.16159	lech	SRR2407610
+SRR2407605	PRJNA292661	SAMN03988285	Typhimurium var. 5-		CVM N53029	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53029	590.16159	lech	SRR2407610
+SRR2407608	PRJNA292661	SAMN03988288	Kentucky		CVM N53032	Salmonella enterica subsp. enterica serovar Kentucky	CVM N53032	590.16159	lech	SRR2407610
+SRR2407610	PRJNA292661	SAMN03988290	Heidelberg		CVM N53034	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N53034	590.16159	lech	SRR2407610
+SRR2407612	PRJNA292661	SAMN03988292	Typhimurium var. 5-		CVM N53036	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N53036	590.16159	lech	SRR2407610
+SRR2407619	PRJNA292661	SAMN03988299	Dublin		CVM N53043	Salmonella enterica subsp. enterica serovar Dublin	CVM N53043	590.16159	lech	SRR2407610
+SRR2407621	PRJNA292661	SAMN03988301	Albany		CVM N53045	Salmonella enterica subsp. enterica serovar Albany	CVM N53045	590.16159	lech	SRR2407610
+SRR2407607	PRJNA292661	SAMN03988287	Senftenberg		CVM N53031	Salmonella enterica subsp. enterica serovar Senftenberg	CVM N53031	590.16159	lech	SRR2407610
+SRR2407611	PRJNA292661	SAMN03988291	Hadar		CVM N53035	Salmonella enterica subsp. enterica serovar Hadar	CVM N53035	590.16159	lech	SRR2407610
+SRR2407614	PRJNA292661	SAMN03988294	Heidelberg		CVM N53038	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N53038	590.16159	lech	SRR2407610
+SRR2407620	PRJNA292661	SAMN03988300	Reading		CVM N53044	Salmonella enterica subsp. enterica serovar Reading	CVM N53044	590.16159	lech	SRR2407610
+SRR2407622	PRJNA292661	SAMN03988302	Reading		CVM N53046	Salmonella enterica subsp. enterica serovar Reading	CVM N53046	590.16159	lech	SRR2407610

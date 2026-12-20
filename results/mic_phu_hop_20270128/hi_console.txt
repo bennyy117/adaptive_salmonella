@@ -1,0 +1,12 @@
+  amoxicillin/clavulanic acid  (3s)
+  azithromycin                 (6s)
+  cefoxitin                    (7s)
+  ceftiofur                    (13s)
+  chloramphenicol              (9s)
+  ciprofloxacin                (4s)
+  gentamicin                   (7s)
+  nalidixic acid               (16s)
+  streptomycin                 (5s)
+  sulfisoxazole                (5s)
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_phu_hop_20270128\hi_theo_fold.csv  (154 o)

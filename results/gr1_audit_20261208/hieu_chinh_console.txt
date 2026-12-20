@@ -1,0 +1,22 @@
+so dong theo ket qua: {'dat': 503, 'truot': 229, 'khong_phai_phep_thu': 76} | tong 808
+dem 2 tro di: da cham 749, khong phai phep thu 75, phep thu that 674, truot 216
+dem 1: da cham 45, khong phai phep thu 1, phep thu that 44, truot 11
+truoc nhat ky (E toi H): da cham 14, khong phai phep thu 0, phep thu that 14, truot 2
+
+phep thu that co do tin bang so, theo dai:
+              n  dat  tin_tb  ti_le_dat
+dai                                    
+duoi 50      55   22  38.400      0.400
+50 toi 59   200  116  53.490      0.580
+60 toi 69   233  168  61.936      0.721
+70 toi 79   146  115  71.685      0.788
+80 toi 89    40   37  82.700      0.925
+90 tro len    0    0     NaN        NaN
+
+tong: 674 phep thu, tin trung binh 60.9, ti le dat 0.6795, truot ky vong 263.9, truot thuc 216, Brier 0.2066
+
+theo giai doan:
+                 n  tin_tb  ti_le_dat  truot_ky_vong  truot_thuc   brier
+giai_doan                                                               
+dem 17 tro di  439  0.6085     0.6743         171.85         143  0.2056
+dem 2 toi 16   235  0.6085     0.6894          92.00          73  0.2086

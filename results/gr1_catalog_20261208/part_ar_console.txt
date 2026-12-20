@@ -1,0 +1,116 @@
+cohort 1167 bo gen | khong mang ho nao 916 | Z16 16
+
+============================== bang 16 bo gen Z16 va mau dung canh trong vong 2 so
+        z16                           U    mau_canh  lech                   kieu_gene                   kieu_hinh  so_ho  cum_g  cum_j  khoang_cach  trung_dung  trung_phu  trung_dung_9
+2015AM-0169                     AMP TET 2015AM-0170     1                                                 AMP TET      0     90    105          440       False      False         False
+2015AM-0169                     AMP TET 2015AM-0168     1                         TET                         TET      2     90     90          543       False      False         False
+2015AM-0169                     AMP TET 2015AM-0171     2                                                 AMP TET      0     90     90          131       False      False         False
+2015AM-0170                     AMP TET 2015AM-0169     1                                                 AMP TET      0    105     90          440       False      False         False
+2015AM-0170                     AMP TET 2015AM-0168     2                         TET                         TET      2    105     90          881       False      False         False
+2015AM-0170                     AMP TET 2015AM-0171     1                                                 AMP TET      0    105     90          505       False      False         False
+2015AM-0171                     AMP TET 2015AM-0169     2                                                 AMP TET      0     90     90          131       False      False         False
+2015AM-0171                     AMP TET 2015AM-0170     1                                                 AMP TET      0     90    105          505       False      False         False
+2015AM-0361                         FIS 2015AM-0362     1                                                     TET      0     90     90          129       False      False         False
+2015AM-0362                         TET 2015AM-0361     1                                                     FIS      0     90     90          129       False      False         False
+2015AM-3587                     AMP FIS 2015AM-3588     1                                                              0     90     90          487       False      False         False
+2015AM-3587                     AMP FIS 2015AM-3585     2             AMP CHL FIS TET             AMP CHL FIS TET      5     90     75          818       False       True         False
+2015AM-3013             AMP CHL FIS TET 2015AM-3012     1             AMP CHL FIS TET             AMP CHL FIS TET      5     98     75          833        True       True          True
+2016AM-1392                         AMP 2016AM-1393     1                                                 FIS TET      0     90     90          218       False      False         False
+2016AM-1392                         AMP 2016AM-1391     1                                                              0     90     90          353       False      False         False
+2019AM-3554 AMP AUG AXO CHL FIS FOX TET 2019AM-3555     1 AMP AUG AXO CHL FIS FOX TET AMP AUG AXO CHL FIS FOX TET      5     90    105          729        True       True          True
+2016AM-2416                         AMP 2016AM-2415     1                         AMP                         AMP      1     90     90          316        True       True          True
+2016AM-2416                         AMP 2016AM-2418     2                                                              0     90     90          278       False      False         False
+2016AM-2416                         AMP 2016AM-2417     1                                                     AMP      0     90     90           82       False      False         False
+2016AM-1393                     FIS TET 2016AM-1392     1                                                     AMP      0     90     90          218       False      False         False
+2016AM-1393                     FIS TET 2016AM-1391     2                                                              0     90     90          269       False      False         False
+2016AM-2417                         AMP 2016AM-2415     2                         AMP                         AMP      1     90     90          328        True       True          True
+2016AM-2417                         AMP 2016AM-2419     2                                                              0     90     90          260       False      False         False
+2016AM-2417                         AMP 2016AM-2416     1                                                     AMP      0     90     90           82       False      False         False
+2016AM-2417                         AMP 2016AM-2418     1                                                              0     90     90          288       False      False         False
+
+============================== T quan sat va phan bo rong
+  bo_thuoc  cua_so kieu                 rong  T  tb_rong  p95_rong      p
+ bay thuoc       1 dung         cung tien to  3    0.186       1.0 0.0008
+ bay thuoc       1 dung cung tien to va vung  3    0.316       1.0 0.0024
+ bay thuoc       1  phu         cung tien to  3    1.599       4.0 0.2057
+ bay thuoc       1  phu cung tien to va vung  3    1.500       3.0 0.1756
+ bay thuoc       2 dung         cung tien to  4    0.260       1.0 0.0002
+ bay thuoc       2 dung cung tien to va vung  4    0.459       2.0 0.0004
+ bay thuoc       2  phu         cung tien to  5    2.180       5.0 0.0523
+ bay thuoc       2  phu cung tien to va vung  5    1.927       4.0 0.0229
+ bay thuoc       5 dung         cung tien to  5    0.410       2.0 0.0001
+ bay thuoc       5 dung cung tien to va vung  5    0.792       2.0 0.0005
+ bay thuoc       5  phu         cung tien to  5    2.770       5.0 0.1197
+ bay thuoc       5  phu cung tien to va vung  5    2.484       5.0 0.0660
+chin thuoc       1 dung         cung tien to  3    0.156       1.0 0.0006
+chin thuoc       1 dung cung tien to va vung  3    0.257       1.0 0.0014
+chin thuoc       2 dung         cung tien to  4    0.219       1.0 0.0002
+chin thuoc       2 dung cung tien to va vung  4    0.392       2.0 0.0002
+chin thuoc       5 dung         cung tien to  5    0.344       1.0 0.0001
+chin thuoc       5 dung cung tien to va vung  5    0.694       2.0 0.0003
+
+AR1 du doan: T vuot phan bo rong chinh, p duoi 0,05 -> T 4, trung binh rong 0.26, p 0.0002 -> dat
+AR2 du doan: tu mot nua bo gen Z16 co mau trung dung khac dong -> 2 tren 4 -> dat
+  cac cap trung dung:
+        z16                           U    mau_canh  lech                   kieu_gene                   kieu_hinh  cum_g  cum_j  khoang_cach
+2015AM-3013             AMP CHL FIS TET 2015AM-3012     1             AMP CHL FIS TET             AMP CHL FIS TET     98     75          833
+2019AM-3554 AMP AUG AXO CHL FIS FOX TET 2019AM-3555     1 AMP AUG AXO CHL FIS FOX TET AMP AUG AXO CHL FIS FOX TET     90    105          729
+2016AM-2416                         AMP 2016AM-2415     1                         AMP                         AMP     90     90          316
+2016AM-2417                         AMP 2016AM-2415     2                         AMP                         AMP     90     90          328
+AR3 du doan: it nhat mot bo gen Z16 trung MIC dung voi mau co gene dung canh -> 1 cap [('2015AM-3013', '2015AM-3012')] -> dat
+AR4 du doan: T chin thuoc vuot phan bo rong chinh, p duoi 0,05 -> T 4, trung binh 0.219, p 0.0002 -> dat
+AR5 du doan: mau co gene dung canh khong nhieu o bao nham hon phan con lai cua 2015 va 2016 -> 0 tren 5 so voi 2 tren 106, Fisher hai phia p 1 -> dat
+AR6 du doan: T vuot phan bo rong cung vung, p duoi 0,05 -> p 0.0004 -> dat
+
+============================== vector MIC cua bon chuoi
+--- C1
+  2015AM-0168 gen vung  6 cum  90 MIC 1 2 0.25 4 16 2 32 | kieu hinh TET | kieu gene TET
+  2015AM-0169 Z16 vung  6 cum  90 MIC 32 4 0.25 4 32 2 32 | kieu hinh AMP TET | kieu gene -
+  2015AM-0170 Z16 vung  6 cum 105 MIC 32 4 0.25 8 64 4 32 | kieu hinh AMP TET | kieu gene -
+  2015AM-0171 Z16 vung  6 cum  90 MIC 32 8 0.25 8 16 2 32 | kieu hinh AMP TET | kieu gene -
+--- C2
+  2015AM-0361 Z16 vung  2 cum  90 MIC 2 2 0.25 8 256 4 4 | kieu hinh FIS | kieu gene -
+  2015AM-0362 Z16 vung  2 cum  90 MIC 1 1 0.25 8 32 2 32 | kieu hinh TET | kieu gene -
+--- C3
+  2016AM-1391     vung  5 cum  90 MIC 4 8 0.25 4 16 4 4 | kieu hinh - | kieu gene -
+  2016AM-1392 Z16 vung  5 cum  90 MIC 32 8 0.25 4 16 2 4 | kieu hinh AMP | kieu gene -
+  2016AM-1393 Z16 vung  5 cum  90 MIC 1 1 0.25 8 256 4 32 | kieu hinh FIS TET | kieu gene -
+--- C4
+  2016AM-2415 gen vung  4 cum  90 MIC 32 8 0.25 4 16 2 4 | kieu hinh AMP | kieu gene AMP
+  2016AM-2416 Z16 vung  4 cum  90 MIC 32 4 0.25 4 16 2 4 | kieu hinh AMP | kieu gene -
+  2016AM-2417 Z16 vung  4 cum  90 MIC 32 2 0.25 8 16 2 4 | kieu hinh AMP | kieu gene -
+  2016AM-2418     vung  4 cum  90 MIC 1 2 0.25 4 32 2 4 | kieu hinh - | kieu gene -
+  2016AM-2419     vung  4 cum  90 MIC 1 1 0.25 4 32 2 4 | kieu hinh - | kieu gene -
+
+============================== mo ta, khong cham: luong giai trinh tu nam 2016
+  giai trinh tu ngay (WGS ID khac so mau): 37 bo gen, Z16 0
+  hoi cuu (WGS ID bang so mau): 200 bo gen, Z16 4
+
+============================== HAU NGHIEM, khong cham: chi tiet cac cap trung
+--- cua so 2: cac bo gen Z16 co mau dung canh trung dung tren bay thuoc
+  2015AM-3013 (cum 98, MIC 32 16 0.25 32 256 2 32) <- 2015AM-3012 (cum 75, 5 ho, MIC 32 16 0.25 32 256 2 32), lech 1 so, tong lech MIC 0 bac pha loang, khoang cach 833 gene
+  2019AM-3554 (cum 90, MIC 32 32 16 32 256 32 32) <- 2019AM-3555 (cum 105, 5 ho, MIC 32 32 32 32 256 32 32), lech 1 so, tong lech MIC 1 bac pha loang, khoang cach 729 gene
+  2016AM-2416 (cum 90, MIC 32 4 0.25 4 16 2 4) <- 2016AM-2415 (cum 90, 1 ho, MIC 32 8 0.25 4 16 2 4), lech 1 so, tong lech MIC 1 bac pha loang, khoang cach 316 gene
+  2016AM-2417 (cum 90, MIC 32 2 0.25 8 16 2 4) <- 2016AM-2415 (cum 90, 1 ho, MIC 32 8 0.25 4 16 2 4), lech 2 so, tong lech MIC 3 bac pha loang, khoang cach 328 gene
+--- cua so 5: cac bo gen Z16 co mau dung canh trung dung tren bay thuoc
+  2015AM-3587 (cum 90, MIC 32 8 0.25 8 256 2 4) <- 2015AM-3584 (cum 75, 2 ho, MIC 32 16 0.25 8 256 4 4), lech 3 so, tong lech MIC 2 bac pha loang, khoang cach 561 gene
+  2015AM-3587 (cum 90, MIC 32 8 0.25 8 256 2 4) <- 2015AM-3582 (cum 75, 2 ho, MIC 32 16 0.25 8 256 2 4), lech 5 so, tong lech MIC 1 bac pha loang, khoang cach 559 gene
+  2015AM-3587 (cum 90, MIC 32 8 0.25 8 256 2 4) <- 2015AM-3583 (cum 75, 2 ho, MIC 32 16 0.25 8 256 4 4), lech 4 so, tong lech MIC 2 bac pha loang, khoang cach 659 gene
+  2015AM-3013 (cum 98, MIC 32 16 0.25 32 256 2 32) <- 2015AM-3012 (cum 75, 5 ho, MIC 32 16 0.25 32 256 2 32), lech 1 so, tong lech MIC 0 bac pha loang, khoang cach 833 gene
+  2019AM-3554 (cum 90, MIC 32 32 16 32 256 32 32) <- 2019AM-3555 (cum 105, 5 ho, MIC 32 32 32 32 256 32 32), lech 1 so, tong lech MIC 1 bac pha loang, khoang cach 729 gene
+  2016AM-2416 (cum 90, MIC 32 4 0.25 4 16 2 4) <- 2016AM-2415 (cum 90, 1 ho, MIC 32 8 0.25 4 16 2 4), lech 1 so, tong lech MIC 1 bac pha loang, khoang cach 316 gene
+  2016AM-2417 (cum 90, MIC 32 2 0.25 8 16 2 4) <- 2016AM-2415 (cum 90, 1 ho, MIC 32 8 0.25 4 16 2 4), lech 2 so, tong lech MIC 3 bac pha loang, khoang cach 328 gene
+
+AR3 voi phan bo rong (hau nghiem): 1 bo gen, trung binh rong 0.074, p 0.0723
+trung kieu gene dung VA MIC trong vong mot bac moi thuoc: 3 bo gen, trung binh rong 0.193, p 0.0007
+
+--- bon bo gen chi khang NAL, trong ho gene, 2015 va 2016 (dot AN): mau dung canh trong vong 2 so
+  2015AM-0759 <- 2015AM-0760: kieu hinh SSuT | mang ho quinolone False | so ho 3
+  2015AM-0140 <- 2015AM-0139: kieu hinh - | mang ho quinolone False | so ho 0
+  2015AM-0140 <- 2015AM-0141: kieu hinh - | mang ho quinolone False | so ho 0
+  2016AM-0757 <- 2016AM-0755: kieu hinh - | mang ho quinolone False | so ho 0
+  2016AM-0757 <- 2016AM-0756: kieu hinh - | mang ho quinolone False | so ho 0
+
+============================== HAU NGHIEM, khong cham: chi phan thong tin MOI (bo hai bo gen da biet truoc)
+14 bo gen: T 2, trung binh rong 0.245, p 0.0213
+de so: neu chi biet hai giai thoai (T bang 2 tren 16), p da la 0.0251

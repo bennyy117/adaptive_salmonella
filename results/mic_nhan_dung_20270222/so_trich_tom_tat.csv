@@ -1,0 +1,134 @@
+mo_ta,nguon,khoa,gia_tri,chu_so,he_so
+bo sot theo thuoc cu,cu,HO.3 bo sot trung binh theo thuoc,0.323,3,1
+bo sot theo thuoc dung,moi,HO.3 bo sot trung binh theo thuoc,0.271,3,1
+HY bo sot 00 cu,cu,HY.2 bo sot 00,0.331,3,1
+HY bo sot 00 dung,moi,HY.2 bo sot 00,0.278,3,1
+HY bo sot 01 cu,cu,HY.2 bo sot 01,0.038,3,1
+HY bo sot 01 dung,moi,HY.2 bo sot 01,0.034,3,1
+HY bo sot 10 cu,cu,HY.2 bo sot 10,0.147,3,1
+HY bo sot 10 dung,moi,HY.2 bo sot 10,0.124,3,1
+HY bo sot 11 cu,cu,HY.2 bo sot 11,0.028,3,1
+HY bo sot 11 dung,moi,HY.2 bo sot 11,0.025,3,1
+gia 10 cu,cu,HY.7 gia 10,0.237,3,1
+gia 10 dung,moi,HY.7 gia 10,0.275,3,1
+ti so gia cu,cu,HY.7 ti so gia 10 / 01,8.7,1,1
+ti so gia dung,moi,HY.7 ti so gia 10 / 01,10.0,1,1
+sulfisoxazole ca khang dung,kha_thi,HO|sulfisoxazole|khang_moi,227,0,1
+sulfisoxazole pho bien dung,moi,HO.2 pho bien sulfisoxazole,0.1451,4,1
+cefoxitin ca khang cu,kha_thi,HO|cefoxitin|khang_cu,132,0,1
+cefoxitin ca khang dung,kha_thi,HO|cefoxitin|khang_moi,142,0,1
+ca khang tap o cu,cu,HO.3 ca khang tren tap o,631,0,1
+ca khang tap o dung,moi,HO.3 ca khang tren tap o,868,0,1
+so phep thu,cham,so_that,17,0,1
+HO o D1,tai_lap,HO|D1_so_o,64,0,1
+HO o D2,tai_lap,HO|D2_so_o,80,0,1
+HS o D1,tai_lap,HS|D1_so_o,64,0,1
+HS o D2,tai_lap,HS|D2_so_o,80,0,1
+HY o D1,tai_lap,HY|D1_so_o,35,0,1
+HY o D2,tai_lap,HY|D2_so_o,51,0,1
+HO sulfisoxazole bo sot,moi,HO.2 bo sot sulfisoxazole,0.0136,4,1
+HS sulfisoxazole bo sot A,thuoc,moi|HS|sulfisoxazole|bo_sot_A,0.0136,4,1
+HS sulfisoxazole bo sot B,thuoc,moi|HS|sulfisoxazole|bo_sot_B,0.0136,4,1
+HS sulfisoxazole bo sot C,thuoc,moi|HS|sulfisoxazole|bo_sot_C,0.0136,4,1
+HS sulfisoxazole bo sot D,thuoc,moi|HS|sulfisoxazole|bo_sot_D,0.0136,4,1
+HS sulfisoxazole bo sot E,thuoc,moi|HS|sulfisoxazole|bo_sot_E,0.0136,4,1
+HY sulfisoxazole bo sot 00,thuoc,moi|HY|sulfisoxazole|bo_sot_00,0.0136,4,1
+HY sulfisoxazole bo sot 01,thuoc,moi|HY|sulfisoxazole|bo_sot_01,0.0136,4,1
+HY sulfisoxazole bo sot 10,thuoc,moi|HY|sulfisoxazole|bo_sot_10,0.0090,4,1
+HY sulfisoxazole bo sot 11,thuoc,moi|HY|sulfisoxazole|bo_sot_11,0.0090,4,1
+HO cefoxitin bo sot cu,cu,HO.2 bo sot cefoxitin,0.0229,4,1
+HO cefoxitin bo sot dung,moi,HO.2 bo sot cefoxitin,0.0214,4,1
+HY sulfisoxazole do phu 11 cu,thuoc,cu|HY|sulfisoxazole|phu_11,0.9256,4,1
+HY sulfisoxazole do phu 11 dung,thuoc,moi|HY|sulfisoxazole|phu_11,0.9164,4,1
+HY do phu 11 cu,cu,HY.1 do phu 11,0.919,3,1
+HY do phu 11 dung,moi,HY.1 do phu 11,0.918,3,1
+HY sulfisoxazole chac 11 cu,thuoc,cu|HY|sulfisoxazole|chac_11,0.8165,4,1
+HY sulfisoxazole chac 11 dung,thuoc,moi|HY|sulfisoxazole|chac_11,0.7992,4,1
+HY sulfisoxazole chac 01 dung,thuoc,moi|HY|sulfisoxazole|chac_01,0.8523,4,1
+HS sulfisoxazole chac B dung,thuoc,moi|HS|sulfisoxazole|chac_B,0.8523,4,1
+HS sulfisoxazole chac A dung,thuoc,moi|HS|sulfisoxazole|chac_A,0.8523,4,1
+HS sulfisoxazole chac D dung,thuoc,moi|HS|sulfisoxazole|chac_D,0.7960,4,1
+HS cefoxitin chac D cu,thuoc,cu|HS|cefoxitin|chac_D,0.8872,4,1
+HS cefoxitin chac D dung,thuoc,moi|HS|cefoxitin|chac_D,0.8162,4,1
+gia loi goi chot chan cu,cu,HS.2 loi goi mat cua chot chan A - D,0.029,3,1
+gia loi goi chot chan dung,moi,HS.2 loi goi mat cua chot chan A - D,0.046,3,1
+khoang cach B - D cu,cu,HS.2 khoang cach chac B - D,0.0209,4,1
+khoang cach B - D dung,moi,HS.2 khoang cach chac B - D,0.0386,4,1
+sulfisoxazole mat loi goi khi gop cheo dong,hieu_thuoc,moi|HY|sulfisoxazole|chac_00|chac_10,0.0358,4,1
+sulfisoxazole bo sot tranh duoc khi gop cheo dong,hieu_thuoc,moi|HY|sulfisoxazole|bo_sot_00|bo_sot_10,0.0045,4,1
+gia 01 dung,moi,HY.7 gia 01,0.027,3,1
+gop theo bo gen dung,moi,HO.3 bo sot gop theo bo gen,0.078,3,1
+ti so theo thuoc / gop dung,moi,HO.3 ti so theo thuoc / gop,3.46,2,1
+ti so theo thuoc / gop cu,cu,HO.3 ti so theo thuoc / gop,3.14,2,1
+HS B bo sot dung,moi,HS.1 bo sot B,0.035,3,1
+HS D bo sot dung,moi,HS.1 bo sot D,0.073,3,1
+HS B chac dung,moi,HS.2 ti le chac B,0.874,3,1
+HS D chac dung,moi,HS.2 ti le chac D,0.836,3,1
+HS E bo sot dung,moi,HS.1 bo sot E,0.0269,4,1
+HY1 so thuoc,moi,HY.8 HY1 so thuoc DONG tang do phu,7,0,1
+LOP cheo len do phu dung,moi,HY.5 LOP cheo len do phu,-0.0001,4,1
+DONG len do phu dung,moi,HY.5 DONG len do phu,0.0749,4,1
+tuong tac dung,moi,HY.5 tuong tac len bo sot,0.1453,4,1
+HY do phu 10 dung,moi,HY.1 do phu 10,0.917,3,1
+ti so bo sot 00/11 dung,moi,HY.6 ti so bo sot 00 / 11,11.1,1,1
+loi goi mat 11 dung,moi,HY.3 loi goi mat 11,0.053,3,1
+duong thang tai 1 cu,cu,H5.1 Hinh 5A duong thang tai ti so 1 (tron nhan),0.027,3,1
+duong thang tai 1 dung,moi,H5.1 Hinh 5A duong thang tai ti so 1 (tron nhan),0.038,3,1
+do phu 11 giam,hieu,cu:HY.1 do phu 11|moi:HY.1 do phu 11,0.0011,4,1
+do phu 11 hon 10,hieu,moi:HY.1 do phu 11|moi:HY.1 do phu 10,0.0011,4,1
+DONG cheo len bo sot dung,moi,HY.5 DONG cheo len bo sot,-0.0812,4,1
+ti so be rong 01 dung,moi,HY.7 ti so be rong 01,1.066,3,1
+ti so be rong 10 dung,moi,HY.7 ti so be rong 10,1.247,3,1
+danh nghia 00,moi,HY.6 thuoc dat danh nghia 00,1,0,1
+danh nghia 11,moi,HY.6 thuoc dat danh nghia 11,6,0,1
+so truot,cham,so_truot,1,0,1
+du bao,cham,du_bao,4.35,2,1
+HS5 bien cu,hieu,cu:HS.1 bo sot D|cu:HS.1 bo sot E,0.0556,4,1
+HS5 bien dung,hieu,moi:HS.1 bo sot D|moi:HS.1 bo sot E,0.0463,4,1
+HY2 so thuoc dung,moi,HY.8 HY2 so thuoc LOP giam bo sot,4,0,1
+tap B dung,moi,HY.0 so thuoc tap B,6,0,1
+o loc suy bien dung,moi,HY.0 so o bi loc suy bien,6,0,1
+sulfisoxazole ca khang o duoc tinh,moi,HO.3 ca khang trong o co bo sot sulfisoxazole,221,0,1
+HY sulfisoxazole do phu 00,thuoc,moi|HY|sulfisoxazole|phu_00,0.9137,4,1
+HY sulfisoxazole do phu 01,thuoc,moi|HY|sulfisoxazole|phu_01,0.9045,4,1
+HY sulfisoxazole do phu 10,thuoc,moi|HY|sulfisoxazole|phu_10,0.9238,4,1
+HY sulfisoxazole chac 00,thuoc,moi|HY|sulfisoxazole|chac_00,0.8523,4,1
+HY sulfisoxazole chac 10,thuoc,moi|HY|sulfisoxazole|chac_10,0.8165,4,1
+HAH sulfisoxazole bo sot,hah,sulfisoxazole|khuyen_nghi|n_bo_sot,5,0,1
+HAH sulfisoxazole chac,hah,sulfisoxazole|khuyen_nghi|chac,0.8165,4,1
+cefoxitin pho bien phan tram,moi,HO.2 pho bien cefoxitin,8.5,1,100
+cefoxitin bo sot phan tram,moi,HO.2 bo sot cefoxitin,2.1,1,100
+sulfisoxazole pho bien phan tram,moi,HO.2 pho bien sulfisoxazole,14.5,1,100
+sulfisoxazole bo sot phan tram,moi,HO.2 bo sot sulfisoxazole,1.4,1,100
+theo thuoc phan tram,moi,HO.3 bo sot trung binh theo thuoc,27.1,1,100
+gop phan tram,moi,HO.3 bo sot gop theo bo gen,7.8,1,100
+ti so gop mot chu so,moi,HO.3 ti so theo thuoc / gop,3.5,1,1
+gentamicin ca khang o duoc tinh,moi,HO.3 ca khang trong o co bo sot gentamicin,255,0,1
+nalidixic ca khang o duoc tinh,moi,HO.3 ca khang trong o co bo sot nalidixic acid,18,0,1
+HS A bo sot dung,moi,HS.1 bo sot A,0.271,3,1
+chot chan gia phan tram,moi,HS.2 loi goi mat cua chot chan A - D,4.6,1,100
+loi goi mat 10 dung,moi,HY.3 loi goi mat 10,0.0424,4,1
+loi goi mat 01 dung,moi,HY.3 loi goi mat 01,0.0067,4,1
+loi goi mat 11 phan tram,moi,HY.3 loi goi mat 11,5.3,1,100
+so muc them,moi,HY.4 so muc them 11 - 00,0.78,2,1
+Pearson r dung,moi,H5.1 Hinh 5A Pearson r (tron nhan),0.986,3,1
+Pearson p dung,moi,H5.1 Hinh 5A Pearson p (tron nhan),0.014,3,1
+r bo mot nho nhat,moi,H5.1 Hinh 5A r bo mot diem nho nhat (tron nhan),0.950,3,1
+r bo mot lon nhat,moi,H5.1 Hinh 5A r bo mot diem lon nhat (tron nhan),0.996,3,1
+do doc,moi,H5.1 Hinh 5A do doc (tron nhan),0.707,3,1
+he so tu do (tri tuyet doi),moi,H5.1 Hinh 5A he so tu do (tron nhan),0.669,3,-1
+Spearman rho,moi,H5.1 Hinh 5A Spearman rho (tron nhan),0.800,3,1
+Spearman p,moi,H5.1 Hinh 5A Spearman p (tron nhan),0.200,3,1
+do phu HO,moi,HO.1 do phu trung binh,0.9029,4,1
+vo dung HO,moi,HO.1 vo dung trung binh,0.101,3,1
+chac nhay HO phan tram,moi,HO.1 ti le chac nhay trung binh,84.9,1,100
+bay thuoc ca khang dung,nhan_tho,khang_moi,868,0,1
+bay thuoc doc chinh xac,nhan_tho,chinh_xac_khang_moi,173,0,1
+ti le mat khi chi chinh xac phan tram,nhan_tho,ti_le_mat_khi_chi_chinh_xac_moi,80.1,1,100
+sulfisoxazole khang tho,nhan_tho,khang|sulfisoxazole|moi,227,0,1
+chloramphenicol chinh xac,nhan_tho,chinh_xac|chloramphenicol|moi,2,0,1
+chloramphenicol khang,nhan_tho,khang|chloramphenicol|moi,66,0,1
+nalidixic chinh xac,nhan_tho,chinh_xac|nalidixic acid|moi,4,0,1
+nalidixic khang,nhan_tho,khang|nalidixic acid|moi,23,0,1
+ciprofloxacin chinh xac,nhan_tho,chinh_xac|ciprofloxacin|moi,2,0,1
+sulfisoxazole chinh xac,nhan_tho,chinh_xac|sulfisoxazole|moi,0,0,1

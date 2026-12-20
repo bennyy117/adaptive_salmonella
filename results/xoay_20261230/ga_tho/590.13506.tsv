@@ -1,0 +1,25 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3223141	PRJNA218110	SAMN04544278	E. coli O111:	O111:H8	PNUSAE002465	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223165	PRJNA300270	SAMN04547092			MRSN7435	Acinetobacter baumannii	7435	590.13506	doi_chung	SRR3223153
+SRR3223142	PRJNA218110	SAMN04544279	E. coli O26	O26:H11	PNUSAE002466	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223147	PRJNA218110	SAMN04544284	Pending:Pending	O26:H11	PNUSAE002471	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223161	PRJNA300270	SAMN04547088			MRSN11778	Acinetobacter baumannii	11778	590.13506	doi_chung	SRR3223153
+SRR3223164	PRJNA300270	SAMN04547091			MRSN15087	Acinetobacter baumannii	15087	590.13506	doi_chung	SRR3223153
+SRR3223149	PRJNA183847	SAMN02894016	Enteritidis		AZ-TG74416	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica subsp. enterica serovar Enteritidis Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223150	PRJNA183847	SAMN02894026	Hadar		AZ-TG74388	Salmonella enterica subsp. enterica serovar Hadar	Salmonella enterica subsp. enterica serovar Hadar Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223151	PRJNA183847	SAMN02894041	Heidelberg		AZ-TG74352	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223152	PRJNA183847	SAMN02894042	Heidelberg		AZ-TG74372	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223154	PRJNA183847	SAMN02894045	Heidelberg		AZ-TG74396	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223143	PRJNA218110	SAMN04544280	E. coli O103:Pending	:H31	PNUSAE002467	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223158	PRJNA305756	SAMN04332019				Coffea arabica		590.13506	doi_chung	SRR3223153
+SRR3223148	PRJNA183847	SAMN02894012	Chester		AZ-TG74356	Salmonella enterica subsp. enterica	Salmonella enterica subsp. enterica serovar Chester Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223156	PRJNA183847	SAMN02894131	Montevideo		AZ-TG74420	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica subsp. enterica serovar Montevideo Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223144	PRJNA218110	SAMN04544281	Pending:Pending	O103:H2	PNUSAE002468	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223146	PRJNA218110	SAMN04544283	E. coli O121:Pending	O121:H19	PNUSAE002470	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223162	PRJNA300270	SAMN04547089			MRSN15037	Acinetobacter baumannii	15037	590.13506	doi_chung	SRR3223153
+SRR3223153	PRJNA183847	SAMN02894044	Heidelberg		AZ-TG74380	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223155	PRJNA183847	SAMN02894046	Heidelberg		AZ-TG74400	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13506	doi_chung	SRR3223153
+SRR3223145	PRJNA218110	SAMN04544282	E. coli O177:NM	O177:H25	PNUSAE002469	Escherichia coli	NexteraXT	590.13506	doi_chung	SRR3223153
+SRR3223157	PRJNA305756	SAMN04332024				Coffea arabica		590.13506	doi_chung	SRR3223153
+SRR3223160	PRJNA304612	SAMN04305282			PP9	Rummeliibacillus stabekisii	PP9_genome_WGS_20Kb	590.13506	doi_chung	SRR3223153
+SRR3223163	PRJNA300270	SAMN04547090			MRSN15072	Acinetobacter baumannii	15072	590.13506	doi_chung	SRR3223153

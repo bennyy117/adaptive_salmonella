@@ -1,0 +1,63 @@
+=== 51 o co nguong, 7 thuoc ===
+G1 HAB: lech lon nhat 0.0e+00, lech NaN 0, o co nguong goc 51 -> KHOP
+G1 HAA: lech lon nhat 0.0e+00, lech NaN 0, o co nguong goc 51 -> KHOP
+
+=== HAB va HAA: bo sot, dam quyet, gia moi don vi (ban khong loc, 51 o co nguong) ===
+   tang cuong (HAB): bo sot nen 0.1080 -> 0.0540 (quy uoc), 0.0808 -> 0.0684 (nhan dung); dam quyet 0.8577 -> 0.8549; gia 0.053 -> 0.229; ti so be rong 1.011
+   bo ti le odds (HAA): bo sot nen 0.1080 -> 0.0331 (quy uoc), 0.0808 -> 0.0274 (nhan dung); dam quyet 0.8577 -> 0.8070; gia 0.677 -> 0.948; ti so be rong 1.922
+   o co ti le bo sot: 23 (quy uoc), 29 (nhan dung)
+
+   theo thuoc, bo sot nhan dung (gop theo so ca khang dung):
+     amoxicillin/clavulanic acid  quy uoc lin 0.0094 tc 0.0094 npo 0.0094   nhan dung lin 0.0094 tc 0.0094 npo 0.0094
+     cefoxitin                    quy uoc lin 0.0229 tc 0.0229 npo 0.0076   nhan dung lin 0.0214 tc 0.0214 npo 0.0071
+     chloramphenicol              quy uoc lin 0.5625 tc 0.0469 npo 0.0469   nhan dung lin 0.5625 tc 0.0469 npo 0.0469
+     ciprofloxacin                quy uoc lin nan tc nan npo nan   nhan dung lin nan tc nan npo nan
+     gentamicin                   quy uoc lin 0.0157 tc 0.0235 npo 0.0157   nhan dung lin 0.0157 tc 0.0235 npo 0.0157
+     nalidixic acid               quy uoc lin 1.0000 tc 1.0000 npo 0.5556   nhan dung lin 1.0000 tc 1.0000 npo 0.5556
+     sulfisoxazole                quy uoc lin nan tc nan npo nan   nhan dung lin 0.0136 tc 0.1086 npo 0.0136
+
+G2 HY chay lai voi nhan cu: 51 o chung tren 51 o goc, lech lon nhat 0.0e+00, lech NaN 0 -> KHOP
+
+=== HY: hai nhan ===
+   quy uoc: bo 6 o, 7 thuoc du do phu, 5 thuoc du bo sot ['amoxicillin/clavulanic acid', 'cefoxitin', 'chloramphenicol', 'gentamicin', 'nalidixic acid']
+      00: phu 0.8433  bo sot 0.3308  so muc 2.1522  dam quyet 0.9279
+      01: phu 0.8421  bo sot 0.0377  so muc 2.2973  dam quyet 0.9199
+      10: phu 0.9170  bo sot 0.1469  so muc 2.6837  dam quyet 0.8842
+      11: phu 0.9192  bo sot 0.0283  so muc 2.9287  dam quyet 0.8744
+      gia: ham muc tieu 0.027 (ti so be rong 1.067), hieu chuan 0.237 (ti so be rong 1.247)
+   nhan dung: bo 6 o, 7 thuoc du do phu, 6 thuoc du bo sot ['amoxicillin/clavulanic acid', 'cefoxitin', 'chloramphenicol', 'gentamicin', 'nalidixic acid', 'sulfisoxazole']
+      00: phu 0.8433  bo sot 0.2777  so muc 2.1522  dam quyet 0.9153
+      01: phu 0.8421  bo sot 0.0336  so muc 2.2944  dam quyet 0.9086
+      10: phu 0.9170  bo sot 0.1238  so muc 2.6837  dam quyet 0.8730
+      11: phu 0.9181  bo sot 0.0250  so muc 2.9340  dam quyet 0.8619
+      gia: ham muc tieu 0.027 (ti so be rong 1.066), hieu chuan 0.275 (ti so be rong 1.247)
+
+=== Hinh 5A: cu (tinh lai) va nhan dung ===
+   tang cuong                     ti so be rong 1.011 -> 1.011   gia 0.053 -> 0.229   (ban thao 1.011, 0.053)
+   trong so can bang lop          ti so be rong 1.067 -> 1.066   gia 0.027 -> 0.027   (ban thao 1.067, 0.027)
+   gop cheo dong cong trong so    ti so be rong 1.247 -> 1.247   gia 0.237 -> 0.275   (ban thao 1.247, 0.237)
+   bo ti le odds                  ti so be rong 1.922 -> 1.922   gia 0.677 -> 0.948   (ban thao 1.922, 0.677)
+   Pearson r 0.965 (p 0.035), Spearman rho 0.800, duong gia = 0.920 x ti so -0.837
+   thu tu theo be rong: ['tang cuong', 'trong so can bang lop', 'gop cheo dong cong trong so', 'bo ti le odds']
+   thu tu theo gia:     ['trong so can bang lop', 'tang cuong', 'gop cheo dong cong trong so', 'bo ti le odds']
+
+=== HAI theo nhan dung (mo ta, da biet tu dot HAI): bo sot, dam quyet, gia so voi lin ===
+     bo_sot  bo_sot_dung    chac  bo_sotw  bo_sotw_dung   chacw     gia  gia_dung   giaw  giaw_dung
+lin  0.1080       0.0808  0.8577   0.0348        0.0274  0.7739     NaN       NaN    NaN        NaN
+mlp  0.0505       0.0398  0.8650   0.0279        0.0224  0.7846 -0.1262   -0.1768    NaN        NaN
+gcn  0.1341       0.1505  0.8713   0.0540        0.0684  0.7901     NaN       NaN    NaN        NaN
+xao  0.2247       0.1928  0.8936   0.1080        0.0933  0.7835     NaN       NaN    NaN        NaN
+don  0.0418       0.1007  0.8928   0.0209        0.0348  0.8120 -0.5300       NaN -2.735        NaN
+   loi bo sot cua mlp GIU duoi ca P1 lan P2 khi sua nhan
+
+=== CHAM DU DOAN ===
+HAN1 tang cuong giam bo sot theo nhan dung: 0.0684 so voi nen 0.0808 -> DAT
+HAN2 gia tang cuong tang len tren 0,053: 0.229 -> DAT
+HAN3 bo ti le odds giam bo sot theo nhan dung: 0.0274 so voi nen 0.0808 -> DAT
+HAN4 gia bo ti le odds tang len tren 0,677: 0.948 -> DAT
+HAN5 thu tu be rong giu nguyen: [1.011, 1.066, 1.247, 1.922] -> DAT
+HAN6 thu tu gia giu nguyen: ['trong so can bang lop', 'tang cuong', 'gop cheo dong cong trong so', 'bo ti le odds'] -> DAT
+HAN7 Pearson tu 0,90: 0.965 -> DAT
+HAN8 trong so can bang van re nhat: trong so can bang lop -> DAT
+HAN9 gia trong so can bang tang: 0.02738 -> 0.02740 (theo chu nguong 0,027: DAT; theo quy tac so lam tron: TRUOT) -> TRUOT
+HAN10 gia gop cheo dong trong 0,10 quanh 0,237: 0.275 -> DAT

@@ -1,0 +1,42 @@
+ nam  kho  so_cho_khac  bo_sot_co_dinh  bao_nham_co_dinh  bo_sot_cap_nhat  bao_nham_cap_nhat
+2017  454            4               1                 3                1                  3
+2018  572            4               1                 1                1                  1
+2019  737            4               7                 1                7                  1
+2020  872            4               0                 1                0                  2
+2021 1016            4               0                 0                0                  0
+2022 1118            4               0                 1                0                  1
+
+cac cho khac giua danh muc cap nhat va danh muc co dinh:
+ nam thuoc      ho  so_bo_gen_trong_kho_mang_ho
+2017   AXO blaHERA                            0
+2017   CIP    gyrA                            2
+2017   CIP     qnr                           14
+2017   GEN     ant                            0
+2018   AXO blaHERA                            0
+2018   CIP    gyrA                            3
+2018   CIP     qnr                           16
+2018   GEN     ant                            1
+2019   AXO blaHERA                            0
+2019   CIP    gyrA                            5
+2019   CIP     qnr                           23
+2019   GEN     ant                            3
+2020   AXO blaHERA                            0
+2020   CIP    gyrA                            8
+2020   CIP     qnr                           25
+2020   GEN     ant                            3
+2021   AXO blaHERA                            1
+2021   CIP    gyrA                            8
+2021   CIP     qnr                           26
+2021   GEN     ant                            3
+2022   AXO blaHERA                            1
+2022   CIP    gyrA                            8
+2022   CIP     qnr                           32
+2022   GEN     ant                            3
+
+gop sau nam: co dinh bo sot 9 bao nham 7; cap nhat bo sot 9 bao nham 8
+
+============================== cham du doan
+EH1 du doan: cap nhat khong it o sai hon co dinh -> 17 so 16 -> dat
+EH2 du doan: it nhat mot nam co danh muc khac -> 6 nam -> dat
+EH3 du doan: phan lon cho khac nam o cap hiem (duoi 20 bo gen trong kho) -> 20 tren 24 -> dat
+EH4 du doan: cap nhat gay nhieu bao nham hon -> 8 so 7 -> dat

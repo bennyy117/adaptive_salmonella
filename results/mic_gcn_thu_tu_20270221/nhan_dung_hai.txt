@@ -1,0 +1,14 @@
+51 o tren bay thuoc co nguong; so ca khang quy uoc cu 589, nhan dung 826
+                             n_khang_cu  n_khang_dung
+thuoc                                                
+amoxicillin/clavulanic acid         110           110
+cefoxitin                           132           142
+chloramphenicol                      66            66
+ciprofloxacin                         2             2
+gentamicin                          256           256
+nalidixic acid                       23            23
+sulfisoxazole                         0           227
+
+=== ti le bo sot gop, nhan dung, ban KHONG LOC (trong so so ca khang dung) ===
+   P1: lin 0.0808  mlp 0.0398  gcn 0.1505  xao 0.1928  don 0.1007   (so o xac dinh 29)
+   P2: lin 0.0274  mlp 0.0224  gcn 0.0684  xao 0.0933  don 0.0348   (so o xac dinh 29)

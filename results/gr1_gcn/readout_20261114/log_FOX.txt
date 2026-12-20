@@ -1,0 +1,101 @@
+/Users/nloan/Downloads/salmonella/code/gr1_readout/readout_model.py:103: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+M1_norm_FOX 1 train 0.45602 val bce 0.59462 val F1@.5 0.0 best 1 9s
+M1_norm_FOX 20 train 0.14737 val bce 0.15308 val F1@.5 0.0 best 20 163s
+M1_norm_FOX 40 train 0.11382 val bce 0.13332 val F1@.5 0.7143 best 27 338s
+M1_norm_FOX 60 train 0.1096 val bce 0.13096 val F1@.5 0.7143 best 46 502s
+M1_norm_FOX 80 train 0.10246 val bce 0.19078 val F1@.5 0.0 best 64 658s
+M1_norm_FOX 100 train 0.0924 val bce 0.16942 val F1@.5 0.25 best 64 814s
+M1_norm_FOX 120 train 0.08395 val bce 0.22187 val F1@.5 0.0 best 64 1008s
+M1_norm_FOX 140 train 0.08772 val bce 0.14102 val F1@.5 0.8 best 64 1201s
+M1_norm_FOX 160 train 0.09212 val bce 0.15705 val F1@.5 0.6667 best 64 1374s
+M1_norm_FOX 180 train 0.08799 val bce 0.24177 val F1@.5 0.0 best 64 1548s
+M1_norm_FOX 200 train 0.08131 val bce 0.33292 val F1@.5 0.5714 best 64 1725s
+DONE M1_norm_FOX {"val_bce": 0.11170959383504003, "val_f1": 0.8, "val_ap": 0.7101947200898708}
+M3_weighted_FOX 1 train 0.45823 val bce 0.55928 val F1@.5 0.0 best 1 10s
+M3_weighted_FOX 20 train 0.11518 val bce 0.12545 val F1@.5 0.6154 best 14 207s
+M3_weighted_FOX 40 train 0.09601 val bce 0.19373 val F1@.5 0.0 best 14 395s
+M3_weighted_FOX 60 train 0.09209 val bce 0.1761 val F1@.5 0.6 best 14 591s
+M3_weighted_FOX 80 train 0.08679 val bce 0.17705 val F1@.5 0.6667 best 14 795s
+M3_weighted_FOX 100 train 0.07018 val bce 0.25342 val F1@.5 0.3529 best 14 991s
+M3_weighted_FOX 120 train 0.06243 val bce 0.17962 val F1@.5 0.5 best 14 1161s
+M3_weighted_FOX 140 train 0.06658 val bce 0.22984 val F1@.5 0.8 best 14 1347s
+M3_weighted_FOX 160 train 0.06766 val bce 0.24758 val F1@.5 0.7059 best 14 1500s
+M3_weighted_FOX 180 train 0.04887 val bce 0.17974 val F1@.5 0.6154 best 14 1658s
+M3_weighted_FOX 200 train 0.05696 val bce 0.17616 val F1@.5 0.75 best 14 1819s
+DONE M3_weighted_FOX {"val_bce": 0.11112514392942445, "val_f1": 0.8, "val_ap": 0.7894618024200831}
+M2_moments_FOX 1 train 0.46077 val bce 0.56921 val F1@.5 0.0 best 1 9s
+M2_moments_FOX 20 train 0.11052 val bce 0.119 val F1@.5 0.2222 best 18 173s
+M2_moments_FOX 40 train 0.11642 val bce 0.13196 val F1@.5 0.6154 best 18 330s
+M2_moments_FOX 60 train 0.10234 val bce 0.12114 val F1@.5 0.75 best 18 495s
+M2_moments_FOX 80 train 0.09412 val bce 0.12526 val F1@.5 0.8 best 18 651s
+M2_moments_FOX 100 train 0.08218 val bce 0.20592 val F1@.5 0.6316 best 18 805s
+M2_moments_FOX 120 train 0.07498 val bce 0.14461 val F1@.5 0.6667 best 18 958s
+M2_moments_FOX 140 train 0.06841 val bce 0.29259 val F1@.5 0.6667 best 18 1114s
+M2_moments_FOX 160 train 0.07258 val bce 0.20099 val F1@.5 0.6667 best 18 1286s
+M2_moments_FOX 180 train 0.06263 val bce 0.18713 val F1@.5 0.8333 best 18 1452s
+M2_moments_FOX 200 train 0.05733 val bce 0.14913 val F1@.5 0.6667 best 18 1625s
+DONE M2_moments_FOX {"val_bce": 0.10603780305793142, "val_f1": 0.8, "val_ap": 0.7576484647913219}
+A2_M3_noedge_FOX 1 train 0.43381 val bce 0.50155 val F1@.5 0.0 best 1 5s
+A2_M3_noedge_FOX 20 train 0.09128 val bce 0.1709 val F1@.5 0.4444 best 7 73s
+A2_M3_noedge_FOX 40 train 0.08328 val bce 0.27385 val F1@.5 0.0 best 7 142s
+A2_M3_noedge_FOX 60 train 0.05348 val bce 0.51668 val F1@.5 0.0 best 7 211s
+A2_M3_noedge_FOX 80 train 0.0508 val bce 0.23688 val F1@.5 0.7143 best 7 299s
+A2_M3_noedge_FOX 100 train 0.04855 val bce 0.63186 val F1@.5 0.0 best 7 400s
+A2_M3_noedge_FOX 120 train 0.03151 val bce 0.31335 val F1@.5 0.7273 best 7 494s
+A2_M3_noedge_FOX 140 train 0.03287 val bce 0.31852 val F1@.5 0.7273 best 7 575s
+A2_M3_noedge_FOX 160 train 0.019 val bce 0.33322 val F1@.5 0.8 best 7 656s
+A2_M3_noedge_FOX 180 train 0.02384 val bce 0.43889 val F1@.5 0.6 best 7 736s
+/Users/nloan/Downloads/salmonella/code/gr1_readout/run_ladder.py:56: RuntimeWarning: overflow encountered in exp
+  prob = 1 / (1 + np.exp(-logits))
+A2_M3_noedge_FOX 200 train 0.02333 val bce 0.47365 val F1@.5 0.7273 best 7 825s
+DONE A2_M3_noedge_FOX {"val_bce": 0.13720478595067293, "val_f1": 0.4, "val_ap": 0.7419540229885058}
+A1_M2_noedge_FOX 1 train 0.45776 val bce 0.4579 val F1@.5 0.0 best 1 4s
+A1_M2_noedge_FOX 20 train 0.09603 val bce 0.10571 val F1@.5 0.8571 best 20 81s
+A1_M2_noedge_FOX 40 train 0.08145 val bce 0.29107 val F1@.5 0.6 best 20 162s
+A1_M2_noedge_FOX 60 train 0.06676 val bce 0.13645 val F1@.5 0.8571 best 20 243s
+A1_M2_noedge_FOX 80 train 0.058 val bce 0.20084 val F1@.5 0.25 best 20 328s
+A1_M2_noedge_FOX 100 train 0.05911 val bce 0.25702 val F1@.5 0.25 best 20 410s
+A1_M2_noedge_FOX 120 train 0.03994 val bce 0.18341 val F1@.5 0.8571 best 20 493s
+A1_M2_noedge_FOX 140 train 0.04771 val bce 0.34737 val F1@.5 0.0 best 20 575s
+A1_M2_noedge_FOX 160 train 0.03449 val bce 0.31359 val F1@.5 0.25 best 20 660s
+A1_M2_noedge_FOX 180 train 0.03176 val bce 0.13572 val F1@.5 0.7273 best 20 733s
+A1_M2_noedge_FOX 200 train 0.04104 val bce 0.428 val F1@.5 0.25 best 20 822s
+DONE A1_M2_noedge_FOX {"val_bce": 0.1057074095448877, "val_f1": 0.8571428571428571, "val_ap": 0.84574370288656}
+M0_native_FOX 1 train 0.59979 val bce 0.38556 val F1@.5 0.0 best 1 8s
+M0_native_FOX 20 train 0.23662 val bce 0.23008 val F1@.5 0.0 best 19 160s
+M0_native_FOX 40 train 0.22991 val bce 0.22602 val F1@.5 0.0 best 40 314s
+M0_native_FOX 60 train 0.23428 val bce 0.22554 val F1@.5 0.0 best 60 475s
+M0_native_FOX 80 train 0.22775 val bce 0.22534 val F1@.5 0.0 best 79 647s
+M0_native_FOX 100 train 0.22332 val bce 0.22769 val F1@.5 0.0 best 99 807s
+M0_native_FOX 120 train 0.22331 val bce 0.22429 val F1@.5 0.0 best 120 969s
+M0_native_FOX 140 train 0.22446 val bce 0.22359 val F1@.5 0.0 best 140 1125s
+M0_native_FOX 160 train 0.22765 val bce 0.22282 val F1@.5 0.0 best 159 1284s
+M0_native_FOX 180 train 0.22038 val bce 0.21932 val F1@.5 0.0 best 180 1434s
+M0_native_FOX 200 train 0.21502 val bce 0.21568 val F1@.5 0.0 best 199 1580s
+DONE M0_native_FOX {"val_bce": 0.21554604733092153, "val_f1": 0.0, "val_ap": 0.17668081187818027}
+      config drug  best_epoch  val_bce  val_auroc   val_ap  val_f1_050  val_recall_050  val_precision_050  val_f1_prior  val_recall_prior  val_vme_050  val_me_050  train_f1_050  dead_head_units  max_prob_cohort
+A1_M2_noedge  AMP          33 0.132495   0.968557 0.928913    0.894737        0.850000           0.944444      0.863636          0.950000     0.150000    0.010309      0.802768                0         0.999630
+A2_M3_noedge  AMP          22 0.158853   0.946392 0.874889    0.871795        0.850000           0.894737      0.857143          0.900000     0.150000    0.020619      0.850746                0         0.999878
+   M0_native  AMP         194 0.283404   0.906186 0.739176    0.551724        0.400000           0.888889      0.765957          0.900000     0.600000    0.010309      0.406091               41         0.523420
+     M1_norm  AMP         115 0.131108   0.948454 0.914252    0.923077        0.900000           0.947368      0.900000          0.900000     0.100000    0.010309      0.798535                0         0.999062
+  M2_moments  AMP          33 0.151394   0.945876 0.877526    0.894737        0.850000           0.944444      0.900000          0.900000     0.150000    0.010309      0.810409                0         0.990427
+ M3_weighted  AMP          11 0.151217   0.947938 0.912220    0.833333        0.750000           0.937500      0.837209          0.900000     0.250000    0.010309      0.813953                0         0.989397
+A1_M2_noedge  AUG           5 0.150293   0.946602 0.756284    0.800000        0.714286           0.909091      0.727273          0.857143     0.285714    0.009709      0.697674                0         0.946662
+A2_M3_noedge  AUG          17 0.169350   0.920943 0.755788    0.814815        0.785714           0.846154      0.774194          0.857143     0.214286    0.019417      0.851485                0         0.992049
+   M0_native  AUG         199 0.231362   0.911234 0.767890    0.133333        0.071429           1.000000      0.553191          0.928571     0.928571    0.000000      0.176991               36         0.501045
+     M1_norm  AUG          37 0.152709   0.970874 0.802368    0.720000        0.642857           0.818182      0.685714          0.857143     0.357143    0.019417      0.732558                0         0.978445
+  M2_moments  AUG           5 0.142650   0.973648 0.801567    0.814815        0.785714           0.846154      0.650000          0.928571     0.214286    0.019417      0.757009                0         0.978654
+ M3_weighted  AUG           8 0.166148   0.950069 0.737221    0.636364        0.500000           0.875000      0.727273          0.857143     0.500000    0.009709      0.705202                0         0.943561
+A1_M2_noedge  CHL          20 0.228708   0.904586 0.585854    0.545455        0.461538           0.666667      0.625000          0.769231     0.538462    0.028846      0.670886                1         0.985993
+A2_M3_noedge  CHL          78 0.230417   0.875740 0.650114    0.444444        0.307692           0.800000      0.473684          0.692308     0.692308    0.009615      0.794702                0         1.000000
+   M0_native  CHL         193 0.292256   0.832840 0.450409    0.000000        0.000000           0.000000      0.512821          0.769231     1.000000    0.000000      0.000000               38         0.434351
+     M1_norm  CHL         140 0.190407   0.911243 0.717817    0.720000        0.692308           0.750000      0.555556          0.769231     0.307692    0.028846      0.662791                0         0.999784
+  M2_moments  CHL          43 0.207169   0.880178 0.726192    0.636364        0.538462           0.777778      0.540541          0.769231     0.461538    0.019231      0.625850                0         0.955648
+ M3_weighted  CHL          45 0.207263   0.920858 0.637738    0.615385        0.615385           0.615385      0.555556          0.769231     0.384615    0.048077      0.770053                0         0.999883
+     M1_norm  FOX          64 0.111710   0.861039 0.710195    0.800000        0.857143           0.750000      0.600000          0.857143     0.142857    0.018182      0.722222                1         0.991968
+ M3_weighted  FOX          14 0.111125   0.857143 0.789462    0.800000        0.857143           0.750000      0.705882          0.857143     0.142857    0.018182      0.692308                0         0.991791
+  M2_moments  FOX          18 0.106038   0.859740 0.757648    0.800000        0.857143           0.750000      0.705882          0.857143     0.142857    0.018182      0.719298                0         0.982933
+A2_M3_noedge  FOX           7 0.137205   0.851948 0.741954    0.400000        0.285714           0.666667      0.666667          0.857143     0.714286    0.009091      0.540541                0         0.795675
+A1_M2_noedge  FOX          20 0.105707   0.863636 0.845744    0.857143        0.857143           0.857143      0.705882          0.857143     0.142857    0.009091      0.836735                0         0.975311
+   M0_native  FOX         199 0.215546   0.728571 0.176681    0.000000        0.000000           0.000000      0.190476          0.857143     1.000000    0.000000      0.000000               39         0.152195

@@ -1,0 +1,1067 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+E,E1,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:63,"gần như chắc trước khi chạy; đêm 07/12, ngoài nhật ký 20 đêm"
+E,E2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:64,"đêm 07/12, ngoài nhật ký 20 đêm"
+E,E3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:65,"đêm 07/12, ngoài nhật ký 20 đêm"
+E,E4,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:66,"đêm 07/12, ngoài nhật ký 20 đêm; độ tin chỉ ghi bằng chữ: thấp"
+E,E5,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:67,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F1,,,truot,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:68,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:69,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:70,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F4,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:71,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G1,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:72,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:73,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:74,"đêm 07/12, ngoài nhật ký 20 đêm"
+H,H1,,,truot,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:75,"sai chiều; đêm 07/12, ngoài nhật ký 20 đêm"
+H,H2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:76,"đêm 07/12, ngoài nhật ký 20 đêm"
+J,J1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:202,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
+J,J2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:203,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
+J,J3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:204,gần như chắc trước khi chạy (không khai là không phải phép thử)
+J,J4,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:205,
+K,K1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:206,
+K,K2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:207,
+K,K3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:208,
+L,L1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:209,
+L,L2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:210,
+M,M1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:211,
+M,M2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:212,
+N,N1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:213,
+P,P1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:214,độ tin chỉ ghi bằng chữ: cao
+P,P2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:215,độ tin chỉ ghi bằng chữ: vừa
+P,P3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:216,độ tin chỉ ghi bằng chữ: vừa
+P,P4,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:217,độ tin chỉ ghi bằng chữ: vừa
+P,P5,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:218,"sau thừa nhận chấm bằng thống kê sai (đếm thuốc), vẫn giữ trượt theo ngưỡng đã chốt; độ tin chỉ ghi bằng chữ: vừa"
+R,R1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:288,
+R,R2,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:289,
+R,R3,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:290,đạt ở K300 nhưng phép chốt là K150 nên trượt
+T,T1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:324,
+T,T2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:324,
+T,T3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:329,
+U,U1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:393,
+U,U2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:394,
+U,U3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:395,
+V,V1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_V.md,results/gr1_catalog_20261208/SUMMARY_VI.md:297,kiểm toán: 42 tới 64 phần trăm tùy quy ước phá hòa
+V,V2,1.0,,truot,results/gr1_catalog_20261208/PREREGISTRATION_V.md,results/gr1_catalog_20261208/SUMMARY_VI.md:301,
+W,W1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:458,độ tin chỉ ghi bằng chữ: vừa
+W,W2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
+W,W3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
+W,W4,1.0,,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:461,"suy biến (trung vị Jaccard bằng 0), không tính là đạt; độ tin chỉ ghi bằng chữ: vừa"
+X,X1,1.0,,truot,code/gr1_era/part_w4.py,results/gr1_era_20261208/SUMMARY_VI.md:470 ; results/gr1_era_20261208/part_w4_console.txt:22,"chốt trong code/gr1_era/part_w4.py, không có PREREGISTRATION_X.md"
+X,X2,1.0,,truot,code/gr1_era/part_w4.py,results/gr1_era_20261208/SUMMARY_VI.md:39 ; results/DEM_20261208_VI.md:41,chốt trong part_w4.py; ghi đạt rồi đêm 14 (đợt BQ) chấm lại là trượt vì lỗi mã
+Y,Y1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:511,
+Y,Y2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:513,
+Y,Y3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:515,
+Z,Z1,1.0,,dat,code/gr1_era/part_z.py,results/gr1_era_20261208/part_z_console.txt:8,chốt trong code/gr1_era/part_z.py; chỉ console ghi chấm
+Z,Z2,1.0,,truot,code/gr1_era/part_z.py,results/gr1_era_20261208/part_z_console.txt:10,chốt trong code/gr1_era/part_z.py; chỉ console ghi chấm
+AA,AA1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:556,
+AA,AA2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:569,
+AA,AA3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:572,
+AB,AB1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: thấp
+AB,AB2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: vừa
+AB,AB3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: cao
+AC,AC1,2.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:847,kiểm toán: sát ngưỡng khi dùng 100 hạt
+AC,AC2,2.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:849,kiểm toán: sát ngưỡng khi dùng 100 hạt
+AC,AC3,2.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:850,
+AC,AC4,2.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:851,
+AC,AC5,2.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:879,
+AC,AC6,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:874,
+AC,AC7,2.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:885,
+AD,AD1,2.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:690,kiểm toán: so hai thiết kế khác nhau; cùng thiết kế thì G3 mất ít nhất bằng; không chấm lại
+AD,AD2,2.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:703,
+AD,AD3,2.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:692,
+AD,AD4,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:695,
+AD,AD5,2.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:698,
+AE,AE1,2.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:359,
+AE,AE2,2.0,40.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:369,
+AE,AE3,2.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:381,
+AE,AE4,2.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:388,
+AE,AE5,2.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:385,
+AE,AE6,2.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:372,chấm lại là trượt ở đêm 20: bản kiểm toán đêm năm (KIEM_TOAN_VI.md:76) nói theo quy ước phá hòa của dự án thì trượt
+AF,AF1,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:795,
+AF,AF2,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:799,
+AF,AF3,2.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:813,
+AF,AF4,2.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:813,
+AF,AF5,2.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:817,kiểm toán: cả 19 ô là một ô LOSO (AMP Infantis); không chấm lại
+AG,AG1,2.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:762,
+AG,AG2,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:739,
+AG,AG3,2.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:736,
+AG,AG4,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:742,
+AG,AG5,2.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:743,
+AH,AH1,3.0,70.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH2,3.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH3,3.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH4,3.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH5,3.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AH,AH6,3.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AH,AH7,3.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH8,3.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH9,3.0,80.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH10,3.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AI,AI1,3.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:925,
+AI,AI2,3.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:933,kiểm toán: tỉ số AUC trên AP vô nghĩa ở thiết kế này; vẫn đếm trượt
+AI,AI3,3.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:919,
+AI,AI4,3.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:938,
+AI,AI5,3.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:895,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AJ,AJ1,3.0,70.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ2,3.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ3,3.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ4,3.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/gr1_era_20261208/SUMMARY_VI.md:1016,kiểm toán: trượt dựa trọn vào hai ô Anatum
+AJ,AJ5,3.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/gr1_era_20261208/SUMMARY_VI.md:1012,
+AJ,AJ6,3.0,60.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
+AK,AK1,4.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:540,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AK,AK2,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
+AK,AK3,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
+AK,AK4,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,"kiểm toán: bỏ Enteritidis thì p 0,81"
+AK,AK5,4.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:567,
+AK,AK6,4.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:540,
+AL,AL1,4.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL2,4.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL3,4.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:630,
+AL,AL4,4.0,50.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL5,4.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
+AM,AM1,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:694,
+AM,AM2,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM3,5.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM4,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM5,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:708,
+AM,AM6,5.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:704,
+AM,AM7,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:702,
+AN,AN1,5.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN2,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN3,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN4,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:747,
+AN,AN5,5.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN6,5.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN7,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN8,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN9,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN10,5.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:765,
+AO,AO1,5.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:787,
+AO,AO2,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:790,
+AO,AO3,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:791,
+AO,AO4,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:790,
+AO,AO5,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:793,
+AO,AO6,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:795,chỉ chấm nếu AO5 trượt; AO5 trượt nên được chấm
+AP,AP1,5.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
+AP,AP2,5.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
+AP,AP3,5.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
+AP,AP4,5.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
+AP,AP5,5.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
+AP,AP6,5.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/gr1_era_20261208/SUMMARY_VI.md:1060,
+AQ,AQ1,5.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1081,
+AQ,AQ2,5.0,45.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ3,5.0,40.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ4,5.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ5,5.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ6,5.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1085,đạt kiểu không gene không kháng: không có ô kháng để thử
+AQ,AQ7,5.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
+AR,AR1,6.0,45.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AR,AR2,6.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:846,
+AR,AR3,6.0,30.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:848,
+AR,AR4,6.0,35.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AR,AR5,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:851,
+AR,AR6,6.0,30.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AS,AS1,6.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:887 ; results/DEM_20261208_VI.md:381,
+AS,AS2,6.0,75.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/DEM_20261208_VI.md:381 ; results/gr1_catalog_20261208/SUMMARY_VI.md:907,chấm trượt nhưng không phải phép thử mới
+AS,AS3,6.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:913 ; results/DEM_20261208_VI.md:378,SUMMARY nói thực ra không chấm được (1 bộ gen kháng); nhật ký vẫn đếm là trượt thật
+AS,AS4,6.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
+AS,AS5,6.0,75.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
+AS,AS6,6.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:904,
+AT,AT1,6.0,45.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:946,
+AT,AT2,6.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:947,
+AT,AT3,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:951,
+AT,AT4,6.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:943 ; results/DEM_20261208_VI.md:382,
+AU,AU1,6.0,30.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AU.md,results/gr1_catalog_20261208/SUMMARY_VI.md:968,
+AU,AU2,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AU.md,results/gr1_catalog_20261208/SUMMARY_VI.md:970,
+AV,AV1,7.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1001 ; results/DEM_20261208_VI.md:419,
+AV,AV2,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:999,
+AV,AV3,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:999,
+AV,AV4,7.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1000,
+AW,AW1,7.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1070,"bỏ 131 bản trùng BioSample thì 0,0803, trượt sát; ghi đạt trên cohort như giao"
+AW,AW2,7.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1072,
+AW,AW3,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1072,
+AW,AW4,7.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1073,
+AW,AW5,7.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1074,vế độ nhạy không chấm vì chỉ 3 ô kháng (dưới cổng 10)
+AW,AW6,7.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1076 ; results/DEM_20261208_VI.md:419,
+AW,AW7,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1077,
+AX,AX1,7.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1160,
+AX,AX2,7.0,85.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1162,
+AX,AX3,7.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1132,
+AX,AX4,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1163,
+AY,AY1,8.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1121,
+AY,AY2,8.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1123,
+AY,AY3,8.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1125,
+AY,AY4,8.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
+AY,AY5,8.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1127,
+AY,AY6,8.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
+AY,AY7,8.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
+AZ,AZ1,8.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ2,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1206,
+AZ,AZ3,8.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ4,8.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ5,8.0,35.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1207,
+AZ,AZ6,8.0,50.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,SUMMARY ghi không chấm được; nhật ký xếp vào không phải phép thử
+BA,BA1,8.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,
+BA,BA2,8.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
+BA,BA3,8.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1255,
+BA,BA4,8.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1244,
+BA,BA5,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,
+BA,BA6,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1242,
+BB,BB1,9.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1211,
+BB,BB2,9.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1232,
+BB,BB3,9.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1237,
+BB,BB4,9.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/DEM_20261208_VI.md:500 ; results/gr1_era_20261208/SUMMARY_VI.md:1222,"chấm trượt nhưng là phép tái lập, không phải phép thử mới"
+BB,BB5,9.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1243,
+BB,BB6,9.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1245,
+BB,BB7,9.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1246,
+BC,BC1,9.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
+BC,BC2,9.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
+BC,BC3,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1312,
+BC,BC4,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1314,
+BC,BC5,9.0,95.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1317 ; results/DEM_20261208_VI.md:508,
+BC,BC6,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
+BD,BD1,9.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1354,
+BD,BD2,9.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1355,
+BD,BD3,9.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD4,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD5,9.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD6,9.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1359,
+BE,BE1,10.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE2,10.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE3,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1400 ; results/DEM_20261208_VI.md:537,"trượt sát (p 0,088); bảng gần suy biến"
+BE,BE4,10.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE5,10.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/DEM_20261208_VI.md:517 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1399,không chấm được (tỉ số chênh nan); nhật ký xếp vào không phải phép thử
+BE,BE6,10.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1402,
+BE,BE7,10.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1404,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
+BF,BF1,10.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1441,trượt; bản sửa hậu nghiệm thì đạt nhưng không tính
+BF,BF2,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1441,
+BF,BF3,10.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1431,
+BF,BF4,10.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1457,
+BF,BF5,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1458,"khai trước là được thông tin một phần (đợt AX), vẫn đếm là phép thử thật"
+BF,BF6,10.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1460,
+BG,BG1,10.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1274,
+BG,BG2,10.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1278,
+BG,BG3,10.0,95.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1289 ; results/DEM_20261208_VI.md:517,
+BG,BG4,10.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1284,
+BG,BG5,10.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1276,
+BG,BG6,10.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1277,
+BH,BH1,11.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1493,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
+BH,BH2,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1508,
+BH,BH3,11.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1508,
+BH,BH4,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1510,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
+BH,BH5,11.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
+BH,BH6,11.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
+BI,BI1,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI2,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI3,11.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI4,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1534,
+BI,BI5,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1535,
+BI,BI6,11.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1536,
+BJ,BJ1,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1564,
+BJ,BJ2,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1567,
+BJ,BJ3,11.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1567,
+BJ,BJ4,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1575,
+BJ,BJ5,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1583,
+BJ,BJ6,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1572,
+BK,BK1,12.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1326,
+BK,BK2,12.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1327,
+BK,BK3,12.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1327,
+BK,BK4,12.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1330,
+BK,BK5,12.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1328,
+BK,BK6,12.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1326,
+BL,BL1,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1612,
+BL,BL2,12.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1617,
+BL,BL3,12.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1620,
+BL,BL4,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1613,
+BL,BL5,12.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1621,
+BL,BL6,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1615,
+BM,BM1,12.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1378,"khai trước là được thông tin một phần (đợt AF), vẫn đếm là phép thử thật"
+BM,BM2,12.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1378,
+BM,BM3,12.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1379,
+BM,BM4,12.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1385,
+BM,BM5,12.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1380,
+BM,BM6,12.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1381,
+BN,BN1,13.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
+BN,BN2,13.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
+BN,BN3,13.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1419,
+BN,BN4,13.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1422,
+BN,BN5,13.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
+BN,BN6,13.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1422,
+BO,BO1,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1658,
+BO,BO2,13.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1661,
+BO,BO3,13.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1658,
+BO,BO4,13.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1665,
+BO,BO5,13.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1663,
+BO,BO6,13.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1667,
+BP,BP1,13.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1691,
+BP,BP2,13.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/DEM_20261208_VI.md:641 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1679,
+BP,BP3,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1694,
+BP,BP4,13.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1697,
+BP,BP5,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1695,
+BP,BP6,13.0,85.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1696,
+BQ,BQ1,14.0,75.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1491,
+BQ,BQ2,14.0,75.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1492,
+BQ,BQ3,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1493,
+BQ,BQ4,14.0,65.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1494,
+BQ,BQ5,14.0,80.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1495,
+BQ,BQ6,14.0,65.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1496,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
+BQ,BQ7,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1497,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
+BQ,BQ8,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1498,
+BQ,BQ9,14.0,80.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1499,
+BQ,BQ10,14.0,55.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1500,
+BR,BR1,14.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1527,
+BR,BR2,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1529,
+BR,BR3,14.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1530,
+BS,BS1,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1565,
+BS,BS2,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1566,
+BS,BS3,14.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1568,
+BS,BS4,14.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1569,
+BT,BT1,15.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1596,
+BT,BT2,15.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
+BT,BT3,15.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1600,
+BT,BT4,15.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1602,
+BT,BT5,15.0,70.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
+BU,BU1,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1635,
+BU,BU2,15.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1636,
+BU,BU3,15.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1637,
+BU,BU4,15.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1638,
+BV,BV1,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1660,
+BV,BV2,15.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1662,
+BV,BV3,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1663,
+BV,BV4,15.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1664,
+BW,BW1,16.0,50.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:1705,"đêm 20, sau phản biện: input_probe_20261107 đã có bảy con số tóm tắt đồ thị, diện tích ROC 0,822"
+BW,BW2,16.0,55.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BW,BW3,16.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BW,BW4,16.0,85.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BX,BX1,16.0,40.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1727,
+BX,BX2,16.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1728,
+BX,BX3,16.0,30.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1729,
+BX,BX4,16.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1731,
+BY,BY1,16.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1731,
+BY,BY2,16.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1732,
+BY,BY3,16.0,45.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1733,
+BY,BY4,16.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1734,
+BZ,BZ1,17.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1764,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ2,17.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ3,17.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ4,17.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CA,CA1,17.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1792,
+CA,CA2,17.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1793,
+CA,CA3,17.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1794,
+CA,CA4,17.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1795,
+CB,CB1,17.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1763,
+CB,CB2,17.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1764,
+CB,CB3,17.0,35.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1765,
+CC,CC1,18.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1784,
+CC,CC2,18.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1785,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
+CC,CC3,18.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1787,
+CC,CC4,18.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1788,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
+CD,CD1,18.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CD.md,results/gr1_era_20261208/SUMMARY_VI.md:1807,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CD,CD2,18.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_CD.md,results/gr1_era_20261208/SUMMARY_VI.md:1808,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CE,CE1,18.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1808,
+CE,CE2,18.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: đáp án đã có ở SUMMARY_20261129 và gr1_newgap_20261206 mục 2
+CE,CE3,18.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1810,
+CG,CG1,19.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1826,
+CG,CG2,19.0,45.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1827,
+CG,CG3,19.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1828,
+CH,CH1,19.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1824,
+CH,CH2,19.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1825,
+CH,CH3,19.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1826,
+CI,CI1,19.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837,
+CI,CI2,19.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
+CI,CI3,19.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
+CF,CF1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF2,20.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF3,20.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF4,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CJ,CJ1,20.0,70.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1856,
+CK,CK1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1844,
+CK,CK2,20.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1844,
+CK,CK3,20.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1845,
+CK,CK4,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1846,
+CL,CL1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CL,CL2,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CL,CL3,20.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CM,CM1,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM2,21.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM4,21.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM5,21.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CN,CN1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/SUMMARY_VI.md:1878 ; results/DEM_20261208_VI.md:851,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
+CN,CN2,20.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/SUMMARY_VI.md:1879 ; results/DEM_20261208_VI.md:852,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
+CN,CN3,20.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/part_cn_console.txt,chấm khi CL xong
+CO,CO1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/gr1_era_20261208/part_co_console.txt,đợt mới trong lúc trích; nhật ký: điền khi huấn luyện xong
+CO,CO2,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:854,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
+CO,CO3,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:855,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
+CP,CP1,21.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CP.md,results/gr1_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
+CP,CP2,21.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CP.md,results/gr1_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
+CQ,CQ1,20.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,"đêm 20, sau phản biện: dự đoán đã lưu ở 0,5 đã bỏ sót 36; bảng tháng 11 có cột VME"
+CQ,CQ2,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,
+CQ,CQ3,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,"chốt khi chỉ biết diện tích ROC AMP và AUG của CF; ngay sau khi chốt, hai thuốc ấy đã cho 19 ca bỏ sót"
+CR,CR1,20.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr1_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
+CR,CR2,20.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr1_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
+CR,CR3,20.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/part_cr_console.txt,
+CS,CS1,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CS.md,results/gr1_era_20261208/part_cs_console.txt,
+CU,CU1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CU.md,results/gr1_era_20261208/part_cu_console.txt,
+CU,CU2,20.0,95.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CU.md,results/gr1_era_20261208/part_cu_console.txt,"đêm 20, sau phản biện: đã định sẵn bởi tổng 94 so với 16 ô sai"
+CV,CV1,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
+CV,CV2,21.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
+CV,CV3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
+CV,CV4,21.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
+CV,CV5,21.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
+CT,CT1,21.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
+CT,CT2,21.0,45.0,truot,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
+CT,CT3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
+CW,CW1,20.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CW.md,results/gr1_era_20261208/part_cw_console.txt,
+CW,CW2,20.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CW.md,results/gr1_era_20261208/part_cw_console.txt,
+CX,CX1,22.0,75.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,da co thong tin: phep thu khoi ba epoch tren AMP
+CX,CX2,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
+CX,CX3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
+CX,CX4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
+CX,CX5,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
+CX,CX6,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
+CY,CY1,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
+CY,CY2,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,hai tap bo sot trung khit
+CY,CY3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
+CY,CY4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
+CY,CY5,22.0,75.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
+CZ,CZ1,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
+CZ,CZ2,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
+CZ,CZ3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
+CZ,CZ4,22.0,40.0,truot,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,duong cong khong don dieu
+CZ,CZ5,22.0,50.0,truot,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,co nho nhat la 400 chu khong phai 200
+DA,DA1,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
+DA,DA2,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,van dat voi danh muc ngoai mau (part_da2)
+DA,DA3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
+DA,DA4,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,"ngoai cohort cao hon noi bo, nguoc chieu em doan"
+DA,DA5,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
+DB,DB1,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,
+DB,DB2,22.0,50.0,khong_phai_phep_thu,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
+DB,DB3,22.0,45.0,khong_phai_phep_thu,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
+DB,DB4,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,
+DC,DC1,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
+DC,DC2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
+DC,DC3,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
+DC,DC4,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
+DD,DD1,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ba tren nam thuoc khong co cap nao
+DD,DD2,22.0,40.0,truot,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ca phep thu chay tren bon cap
+DD,DD3,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,
+DD,DD4,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,
+DE,DE1,22.0,65.0,truot,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,"trung vi bang 1,000, nguoc chieu em doan"
+DE,DE2,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,
+DE,DE3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,
+DE,DE4,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,"ho giai thich ca bo sot hay gap hon, khong hiem hon"
+DG,DG1,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,da co thong tin: co che pha loang da biet
+DG,DG2,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
+DG,DG3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
+DG,DG4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
+DG,DG5,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
+DH,DH1,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,
+DH,DH2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,
+DH,DH3,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,"gap 1,78 lan chu khong phai ba lan"
+DH,DH4,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,"56 toi 64 to hop, em doan duoi 60"
+DI,DI1,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
+DI,DI2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
+DI,DI3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
+DI,DI4,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,CHL o Infantis keo xuong
+DF,DF1,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
+DF,DF2,22.0,45.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
+DF,DF3,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
+DF,DF4,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,"chia 2026094 cho CX hon CL, nen cho hon cua nut protein khong dung duoc"
+DJ,DJ1,23.0,55.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,
+DJ,DJ2,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,"chi mot cap khac doi, NAL qnr"
+DJ,DJ3,23.0,65.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,bien do bang 0
+DJ,DJ4,23.0,55.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,bien do bang 0
+DK,DK1,23.0,50.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,"floR mot minh cho 1,0000"
+DK,DK2,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,
+DK,DK3,23.0,65.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,"chi 62,2 phan tram"
+DK,DK4,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,
+DL,DL1,23.0,65.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,
+DL,DL2,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,"0,579 len 0,973"
+DL,DL3,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,"AMP tu 12,0 len 19,0"
+DL,DL4,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,
+DM,DM1,23.0,60.0,dat,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,
+DM,DM2,23.0,45.0,truot,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,
+DM,DM3,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,bat duoc 0 tren 41
+DM,DM4,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,tet manh nhat o ca AMP lan FIS
+DN,DN1,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,"49,0 o co 500"
+DN,DN2,23.0,65.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,
+DN,DN3,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,"37,9 o co 100"
+DN,DN4,23.0,75.0,dat,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,
+DO,DO1,24.0,80.0,dat,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
+DO,DO2,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
+DO,DO3,24.0,60.0,truot,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,"bo nhom trong allele thi ti le GIAM, ve dung san AZ"
+DO,DO4,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
+DP,DP1,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,"gan tu dung o nhom trong allele; ban han che van cho 28,6"
+DP,DP2,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
+DP,DP3,24.0,55.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
+DP,DP4,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
+DQ,DQ1,24.0,75.0,dat,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,
+DQ,DQ2,24.0,60.0,truot,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,"0,455 thap hon 0,481 cua muc ho"
+DQ,DQ3,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,van bat duoc 0 tren 41
+DQ,DQ4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,
+DR,DR1,24.0,80.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,hat 42 sap o AXO
+DR,DR2,24.0,65.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,
+DR,DR3,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,
+DR,DR4,24.0,70.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,"bien do 0,0248"
+DS,DS1,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
+DS,DS2,24.0,75.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
+DS,DS3,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,"chi bat 16,7 phan tram ca bao nham"
+DS,DS4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
+DT,DT1,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,38 xuong 2
+DT,DT2,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,
+DT,DT3,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,ca hai ve 0
+DT,DT4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,
+DU,DU1,25.0,55.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,bien do bang 0
+DU,DU2,25.0,50.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,bien do bang 0
+DU,DU3,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,chi 2 danh muc
+DU,DU4,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,
+DV,DV1,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
+DV,DV2,25.0,55.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
+DV,DV3,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
+DV,DV4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
+DW,DW1,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
+DW,DW2,25.0,75.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
+DW,DW3,25.0,60.0,truot,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,xep hang theo ti le thieu so te hon ngau nhien
+DW,DW4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
+DX,DX1,25.0,85.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
+DX,DX2,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
+DX,DX3,25.0,45.0,truot,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,"noi bo AUG, ngoai cohort AXO"
+DX,DX4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
+EA,EA1,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
+EA,EA2,26.0,50.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
+EA,EA3,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
+EA,EA4,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
+EB,EB1,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
+EB,EB2,26.0,45.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
+EB,EB3,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
+EB,EB4,26.0,60.0,truot,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,"so contig dat 0,761"
+EC,EC1,26.0,70.0,truot,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,"0,7510, truot dung mot phan nghin"
+EC,EC2,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
+EC,EC3,26.0,60.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
+EC,EC4,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
+ED,ED1,26.0,75.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
+ED,ED2,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
+ED,ED3,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
+ED,ED4,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
+EE,EE1,27.0,85.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
+EE,EE2,27.0,55.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
+EE,EE3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,ba nam cuoi khong co ca duong nao
+EE,EE4,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
+EF,EF1,27.0,70.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,ba cach bat duoc dung cung so ca
+EF,EF2,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,
+EF,EF3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,chuyen tiep lai RE hon
+EF,EF4,27.0,55.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,
+EG,EG1,27.0,55.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,giam 40 phan tram
+EG,EG2,27.0,75.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,
+EG,EG3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,2017 chu khong phai 2016
+EG,EG4,27.0,50.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,
+EH,EH1,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
+EH,EH2,27.0,70.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
+EH,EH3,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
+EH,EH4,27.0,50.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
+EI,EI1,28.0,85.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
+EI,EI2,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
+EI,EI3,28.0,60.0,truot,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_luoi_day_console.txt,"CHL đi ngược trên lưới có nhãn; hiệu chỉnh cùng đêm cho thấy đó là vì dự án bỏ ô trung gian nên lưới mất bậc 16, trên lưới đầy thì CHL có trung vị 2 và không cặp nào kề nhau"
+EI,EI4,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
+EJ,EJ1,28.0,72.0,truot,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,mệnh đề nối hai điều kiện; cờ MIC bắt nhiều ô sai hơn nhưng ngân sách gấp bảy mươi lần
+EJ,EJ2,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,
+EJ,EJ3,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,
+EJ,EJ4,28.0,30.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,đạt dễ vì cờ MIC rộng quá
+EK,EK1,28.0,78.0,truot,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,"thang MIC bị ép, mọi thuốc có trung vị hạng bằng nhau"
+EK,EK2,28.0,62.0,khong_phai_phep_thu,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,"năm trên bảy thuốc chỉ có một giá trị MIC mang nhãn kháng; ở hai thuốc còn nghĩa thì 0 trên 10, tức sẽ trượt"
+EK,EK3,28.0,65.0,truot,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,0 trên 4 thuốc đủ ca
+EK,EK4,28.0,55.0,dat,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,
+EL,EL1,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,
+EL,EL2,28.0,55.0,truot,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,"cohort ngoài sạch hơn chín lần, không nhiễu hơn"
+EL,EL3,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,
+EL,EL4,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,đúng chiều nhưng chỉ tăng 14 phần trăm tương đối
+EM,EM1,29.0,72.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
+EM,EM2,29.0,78.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
+EM,EM3,29.0,60.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
+EM,EM4,29.0,55.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
+EN2,EN2.1,29.0,80.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
+EN2,EN2.2,29.0,70.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
+EN2,EN2.3,29.0,62.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
+EN2,EN2.4,29.0,55.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
+EO,EO1,29.0,75.0,khong_phai_phep_thu,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,cấu trúc ba lớp quy định sẵn: ô trung gian hiếm nên gần như mọi cặp có trung gian đều lệch
+EO,EO2,29.0,65.0,dat,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,
+EO,EO3,29.0,60.0,khong_phai_phep_thu,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,cùng lý do với EO1
+EO,EO4,29.0,50.0,truot,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,"bỏ ô trung gian làm tỉ lệ lệch giảm 50,5 phần trăm tương đối, không phải dưới 10"
+EP,EP1,29.0,70.0,dat,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,
+EP,EP2,29.0,60.0,truot,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,"giá giảm từ 3,8 xuống 1,8 chứ không tăng"
+EP,EP3,29.0,55.0,truot,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,"số ô đánh dấu tăng 135 phần trăm, không phải dưới 20"
+EP,EP4,29.0,50.0,dat,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,
+EQ,EQ1,30.0,70.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
+EQ,EQ2,30.0,65.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
+EQ,EQ3,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
+EQ,EQ4,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,"sát ngưỡng, 6 trên 8"
+ER,ER1,30.0,70.0,truot,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,"cắt 0,2100 chứ không phải từ 0,30; thành phần lỗi ngoài chủ yếu là báo nhầm"
+ER,ER2,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,
+ER,ER3,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,
+ER,ER4,30.0,50.0,truot,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,không serovar nào đủ ngưỡng kết thúc sạch
+ES,ES1,30.0,70.0,truot,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,"số ô đánh dấu chỉ tăng 31,3 phần trăm"
+ES,ES2,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,
+ES,ES3,30.0,62.0,dat,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,
+ES,ES4,30.0,55.0,truot,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,"83 ô, dưới ngưỡng 100"
+ET,ET1,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,đổi chiều so với đợt EH và đổi đúng
+ET,ET2,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,
+ET,ET3,30.0,60.0,khong_phai_phep_thu,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,luật rỗng đòi từ 5 cặp khác nhau; chỉ có 1 cặp
+ET,ET4,30.0,50.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,
+EU,EU1,31.0,70.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
+EU,EU2,31.0,62.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
+EU,EU3,31.0,58.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
+EU,EU4,31.0,55.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
+EV,EV1,31.0,75.0,dat,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"đạt nhưng vì lý do khác: nguyên nhân thật là nhóm rỗng, không phải nhóm nhất quán"
+EV,EV2,31.0,60.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"chỉ 9,86 phần trăm có nhóm nhất quán"
+EV,EV3,31.0,55.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"ngược hẳn: 0,8451 so với 0,4138"
+EV,EV4,31.0,50.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,một trên bảy ô
+EW,EW1,31.0,68.0,dat,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,"sít sao, giảm đúng 2 ô"
+EW,EW2,31.0,72.0,truot,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,"báo nhầm chỉ giảm 2,82 phần trăm"
+EW,EW3,31.0,60.0,truot,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,bỏ sót không đổi
+EW,EW4,31.0,52.0,dat,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_hau_kiem_console.txt,"0,2100 lên 0,2143"
+EX,EX1,31.0,65.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,"bắt 2 ô, không phải từ 20"
+EX,EX2,31.0,70.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,2 so với 4
+EX,EX3,31.0,55.0,khong_phai_phep_thu,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,giá tính trên 2 ô đánh dấu không phải một phép đo
+EX,EX4,31.0,50.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,"23 phần trăm, không phải từ 40"
+EY,EY1,32.0,72.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
+EY,EY2,32.0,65.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
+EY,EY3,32.0,60.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
+EY,EY4,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,"lãi ròng lớn nhất là 23, hơn mốc 20"
+EZ,EZ1,32.0,70.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
+EZ,EZ2,32.0,60.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
+EZ,EZ3,32.0,65.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
+EZ,EZ4,32.0,50.0,truot,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,"báo nhầm còn 48, không dưới một nửa của 71"
+FA,FA1,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,chuyển sang cohort ngoài thì lỗ 17 ô
+FA,FA2,32.0,45.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,"chuyển sang cohort nội bộ thì lãi 0, vì nền đã bỏ sẵn cặp ấy"
+FA,FA3,32.0,70.0,dat,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,
+FA,FA4,32.0,58.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,hai tập cặp bị bỏ không giao nhau
+FB,FB1,32.0,65.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"96 ô sai còn lại, không dưới 79"
+FB,FB2,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"tỉ lệ bắt giảm xuống 0,1795"
+FB,FB3,32.0,62.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"giá không hề đổi (265 chia 21 ở cả ba danh mục); mốc 12,6 là chính con số nền đã làm tròn nên phép thử bị hỏng, em chấm trượt"
+FB,FB4,32.0,50.0,dat,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,
+FC,FC1,33.0,70.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,
+FC,FC2,33.0,65.0,truot,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,"N90 bằng đúng 1.500, mốc là trên 1.500"
+FC,FC3,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,
+FC,FC4,33.0,55.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,"đường thật bám đường siêu bội trong vòng 0,072"
+FD,FD1,33.0,72.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
+FD,FD2,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
+FD,FD3,33.0,65.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,không có lần cải thiện nào nên tập cần kiểm là rỗng
+FD,FD4,33.0,50.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
+FE,FE1,33.0,68.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,"serovar lớn nhất chỉ có 349 bộ gen, không serovar nào đủ cỡ 800 mà bản chốt đặt"
+FE,FE2,33.0,55.0,truot,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,"mẫu theo thời gian thấy 1,00 so với 0,15 của mẫu ngẫu nhiên, ngược hẳn chiều em đoán"
+FE,FE3,33.0,60.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,cùng lý do FE1
+FE,FE4,33.0,45.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,cùng lý do FE1; phần làm sau ở cỡ 200 cho thấy Saintpaul sinh ra cặp mà mẫu ngẫu nhiên không
+FF,FF1,33.0,75.0,truot,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,"11 trên 20 cặp soát được, không phải dưới một nửa"
+FF,FF2,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
+FF,FF3,33.0,55.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
+FF,FF4,33.0,50.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
+FK,FK1,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"dat theo chu nhung hieu ung gan bang khong: trung vi am 350 bp, p 0,26"
+FK,FK2,34.0,50.0,truot,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"Wilcoxon mot phia p 0,2577"
+FK,FK3,34.0,55.0,truot,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"trung vi hieu so contig la duong 5,5"
+FK,FK4,34.0,45.0,truot,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"trung vi am 350 bp, xa moc am 5.115"
+FG,FG1,34.0,70.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"4 tren 38 o co gene trong doc tho, ca 4 la blaPSE (blaCARB-2) voi AUG"
+FG,FG2,34.0,65.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,0 tren 16 bo gen khong allele co gene bat ky trong doc tho
+FG,FG3,34.0,60.0,truot,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"ca 4 ho tim thay la blaPSE, khong nam trong danh muc AUG: day la lo hong danh muc, khong phai danh roi khi lap rap"
+FG,FG4,34.0,50.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"ti so do phu chuan 1,020"
+FH,FH1,34.0,88.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"10 tren 10, thap nhat 0,83"
+FH,FH2,34.0,80.0,truot,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"2 doi chung am la sinh doi cua hai o AUG, cung tap allele co blaCARB-2 nen tat nhien co gene; dinh nghia khong luong toi"
+FH,FH3,34.0,70.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,thap nhat 285 doc ung ho mds
+FH,FH4,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,
+FJ,FJ1,34.0,65.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"3 cap, ca 3 la floR2 o bo gen ma lap rap goi floR, tuc tach ho cua co so du lieu"
+FJ,FJ2,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,khong ho lap rap nao vang trong doc tho
+FJ,FJ3,34.0,55.0,truot,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,"mot cap floR2 co do phu 1,99"
+FJ,FJ4,34.0,40.0,truot,results/doc_tho_20261222/PREREGISTRATION_FG_FH_FJ.md,results/doc_tho_20261222/part_fg_fh_fj_console.txt,khong o bo sot nao mang vet
+FL,FL1,34.0,65.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,0 tren 21 o
+FL,FL2,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,0 tren 11 bo gen
+FL,FL3,34.0,80.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,9 tren 9
+FL,FL4,34.0,75.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,0 tren 13
+FM,FM1,35.0,35.0,khong_phai_phep_thu,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"chi 2 bo gen Z trong cac tang 2014 toi 2018, can tu 5"
+FM,FM2,35.0,70.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"sat nguong: 11 tren 1530 so voi 1 tren 782, OR 5,66, p 0,0499; bi thoi ky chi phoi, Z deu la chung cu"
+FM,FM3,35.0,60.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"trong tang OR 3,35, p 0,17; nhung tho thi bao nham con don manh hon (hau nghiem, OR 8,23)"
+FM,FM4,35.0,30.0,truot,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,T bang 0: khong hai bo gen Z nao lech so hieu BioSample khong qua 2
+FN,FN1,35.0,40.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"doi chung trong serovar: Q 1,00, P 0,00"
+FN,FN2,35.0,55.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"pi 0,00; hau nghiem: chi 3 tren 12 bo gen co dong MLST phan biet duoc, ca 3 giong chung nhay"
+FN,FN3,35.0,75.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"doi chung gop: Q 1,00, P 0,00"
+FN,FN4,35.0,70.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"pi 0,00; khong mu voi serovar"
+FO,FO1,36.0,75.0,truot,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"66 tren 77 o bao nham o muc du (0,857), can tu 0,90"
+FO,FO2,36.0,70.0,truot,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"5 o o muc vet; 6 o o muc mot phan; 7 trong 11 o duoi muc du la noi bo, o ba bo gen"
+FO,FO3,36.0,60.0,dat,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"trung vi 0,952 so voi 1,228, ti so 0,775"
+FO,FO4,36.0,80.0,dat,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"23 o AXO blaHERA, blaHER thap nhat 0,533"
+FO,FO5,36.0,55.0,truot,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,chi 4 tren 11 o noi bo o muc du
+FP,FP1,36.0,50.0,truot,results/doc_tho_20261224/PREREGISTRATION_FP.md,results/doc_tho_20261224/part_fp_console.txt,7 tren 27 o co mat; 19 o vang nhu o bo gen trong allele
+FP,FP2,36.0,65.0,truot,results/doc_tho_20261224/PREREGISTRATION_FP.md,results/doc_tho_20261224/part_fp_console.txt,"2 o danh roi, ca hai o mot bo gen Kentucky mang blaVIM do phu 7,0 ma ban lap rap khong goi"
+FP,FP3,36.0,60.0,truot,results/doc_tho_20261224/PREREGISTRATION_FP.md,results/doc_tho_20261224/part_fp_console.txt,"1 o chi co vet (tet(A) 0,10)"
+FQ,FQ1,37.0,75.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"10 tren 190 o goi dung duoi muc du (0,053)"
+FQ,FQ2,37.0,75.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"bao nham noi bo 7/11 so voi goi dung 9/151, p 6,0 x 10 mu tru 6"
+FQ,FQ3,37.0,65.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,0 o goi dung o muc vet hoac vang; muc vet chi co o bao nham
+FQ,FQ4,37.0,55.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"ngoai: bao nham 4/66 so voi goi dung 1/39, p 0,65"
+FR,FR1,37.0,60.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"ba dich 0,027, 0,024, 0,041; hai dich thap hon moi doi chung (hau nghiem)"
+FR,FR2,37.0,55.0,dat,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"Kentucky 0,150, trong khoang hai doi chung Kentucky; lon nhat doi chung ngoai 0,324"
+FR,FR3,37.0,80.0,truot,results/doc_tho_20261225/PREREGISTRATION_FQ_FR.md,results/doc_tho_20261225/part_fq_fr_console.txt,"trung vi doi chung noi bo 0,076, khong duoi 0,05; em uoc tu mot bo gen thu 0,018"
+FT,FT1,39.0,50.0,dat,results/dong_20261227/PREREGISTRATION_FT.md,results/dong_20261227/part_ft_console.txt,"4 tren 6 serovar phan biet duoc (Anatum, Enteritidis, Newport, Saintpaul)"
+FT,FT2,39.0,60.0,dat,results/dong_20261227/PREREGISTRATION_FT.md,results/dong_20261227/part_ft_console.txt,8 tren 11 bo gen Z giong chung nhay; ba ngoai le: Anatum 590.15818 va hai Saintpaul xa moi Saintpaul
+FT,FT3,39.0,45.0,dat,results/dong_20261227/PREREGISTRATION_FT.md,results/dong_20261227/part_ft_console.txt,"trung binh NNQ cua Z 4,08, thap hon nhom Q rut khop o 1000 tren 1000 lan"
+FS,FS1,38.0,30.0,truot,results/doc_tho_20261226/PREREGISTRATION_FS.md,results/doc_tho_20261226/part_fs_console.txt,"hoi cuu 0/59 bo gen co plasmid duoi muc mot ban sao, ngay 8/61; chieu nguoc lai"
+FS,FS2,38.0,35.0,truot,results/doc_tho_20261226/PREREGISTRATION_FS.md,results/doc_tho_20261226/part_fs_console.txt,"trung vi do phu hoi cuu 1,264 cao hon ngay 0,943"
+FS,FS3,38.0,70.0,dat,results/doc_tho_20261226/PREREGISTRATION_FS.md,results/doc_tho_20261226/part_fs_console.txt,0 o goi dung moi o muc vet hoac vang
+FS,FS4,38.0,60.0,dat,results/doc_tho_20261226/PREREGISTRATION_FS.md,results/doc_tho_20261226/part_fs_console.txt,"8 tren 120 bo gen (0,067)"
+FU,FU1,40.0,55.0,dat,results/lech_ban_ghi_20261228/PREREGISTRATION_FU_FV.md,results/lech_ban_ghi_20261228/part_fu_fv_console.txt,"lech serovar 5/83 bo gen co o sai so voi 21/2435, OR 7,37, p 0,0013 (khong mu mot phan)"
+FU,FU2,40.0,35.0,dat,results/lech_ban_ghi_20261228/PREREGISTRATION_FU_FV.md,results/lech_ban_ghi_20261228/part_fu_fv_console.txt,"bo Z: 3/70 so voi 21/2435, OR 5,15, p 0,028 (mu)"
+FU,FU3,40.0,65.0,dat,results/lech_ban_ghi_20261228/PREREGISTRATION_FU_FV.md,results/lech_ban_ghi_20261228/part_fu_fv_console.txt,"26 tren 2518 ban ghi lech (0,0103)"
+FV,FV1,40.0,75.0,truot,results/lech_ban_ghi_20261228/PREREGISTRATION_FU_FV.md,results/lech_ban_ghi_20261228/part_fu_fv_console.txt,8 tren 16 bo gen nhom A khop LT2 CAO hon moi doi chung; doi chung la bo gen khang mang plasmid nen chon sai; khong bo nao duoi khoang
+FV,FV2,40.0,85.0,dat,results/lech_ban_ghi_20261228/PREREGISTRATION_FU_FV.md,results/lech_ban_ghi_20261228/part_fu_fv_console.txt,"doc la lon nhat nhom A 0,075, doi chung 0,427"
+FW,FW1,41.0,50.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"bo gen 590.12894 (chua tung mo) da so Enteritidis, dung serovar ghi cua 590.12895; tan so Enteritidis trong cua so 0,051"
+FW,FW2,41.0,50.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"bo gen 590.12898 da so Enteritidis, dung serovar ghi cua 590.12899; tan so 0,051"
+FW,FW3,41.0,40.0,truot,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"590.12894 ghi Typhimurium var. 5-, khong phai Saintpaul; hau nghiem: bo gen 590.12893 la Typhimurium ST19 (193 nghin k-mer) nen mo hinh truot van dung, du doan sai vi quy tac da so chi co tam serovar bang"
+FW,FW4,41.0,45.0,khong_phai_phep_thu,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"bo gen 590.12897 duoi 100.000 k-mer (phan loai IIIa); 590.12898 ghi IIIa 18:z4,z23:-, ngoai bang"
+FW,FW5,41.0,70.0,khong_phai_phep_thu,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,0 ban ghi ngoai doan co serovar bang: moi ban ghi ngoai cohort trong cua so la serovar ngoai bang
+FX,FX1,41.0,65.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,10/10 ban ghi lech FU phan giai duoc la lech MLST
+FX,FX2,41.0,70.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"4/2377 = 0,002 ban ghi khong lech FU la lech MLST"
+FX,FX3,41.0,60.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,14/14 ban ghi lech theo quy tac da so phan giai duoc la lech MLST
+FX,FX4,41.0,55.0,truot,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"lech MLST 1/68 o bo gen co o sai so voi 13/2319, p 0,33; ban ghi lech o bo gen co o sai mang ST cua serovar ngoai bang (ST19, ST869) nen khong phan giai duoc"
+FY,FY1,41.0,70.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,8/8 luot chay thuoc dung BioSample cua ban ghi
+FY,FY2,41.0,75.0,dat,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,8/8 serovar BioSample trung serovar BV-BRC
+FY,FY3,41.0,30.0,truot,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"590.12643 va 590.12896 khac luot chay, khac BioSample (Jaccard k-mer 0,9977: cung mot dong IIIa)"
+FZ,FZ1,41.0,55.0,truot,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"chi chua 1,5 phan tram k-mer E. coli; hau nghiem: chua 80 phan tram k-mer arizonae RSK2980, tuc Salmonella phan loai IIIa"
+FZ,FZ2,41.0,25.0,truot,results/lech_mot_20261229/PREREGISTRATION_FW_FZ.md,results/lech_mot_20261229/part_fw_fz_console.txt,"chua 1,3 phan tram k-mer ATCC 25922; khong phai chung kiem chuan"
+GA,GA1,42.0,45.0,truot,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"6/22 = 0,273 ban ghi lech khop lang gieng lien ke (nguong 0,40)"
+GA,GA2,42.0,55.0,truot,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"khop 6 so voi ky vong 4,42, p mot phia 0,24"
+GA,GA3,42.0,35.0,truot,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"lang gieng truoc cua 590.12643 ghi 18:z4,z23:- (cong thuc IIIa) nhung quy tac chuan hoa da chot chi nhan chu IIIa hoac arizonae; da thay gia tri nay truoc khi cham (KHAI_BAO_TRUOC_CHAM.md)"
+GA,GA4,42.0,55.0,dat,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"doi chung 22/88 khop so voi ky vong 17,71, ti so 1,24 trong khoang 0,7 toi 1,3"
+GB,GB1,42.0,80.0,dat,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"doc cua SRR3664707 va SRR3664702 khop LT2 0,199 va 0,198"
+GB,GB2,42.0,75.0,dat,results/xoay_20261230/PREREGISTRATION_GA_GB.md,results/xoay_20261230/part_ga_gb_console.txt,"doc cua SRR3664706 va SRR3664703 khop LT2 0,744 va 0,743"
+GC,GC1,42.0,50.0,dat,results/xoay_20261230/PREREGISTRATION_GC.md,results/xoay_20261230/part_gc_console.txt,"590.12894 khang AMP AUG AXO FOX FIS TET theo MIC (truong kieu hinh BV-BRC trong; lan cham dau doc o trong thanh nhay, da sua loi ma, giu ban loi)"
+GC,GC2,42.0,75.0,dat,results/xoay_20261230/PREREGISTRATION_GC.md,results/xoay_20261230/part_gc_console.txt,"9/9 o khac nhau khop ban ghi k cong 1, 0 khop ban ghi k (khong mu hoan toan: 4 o da biet)"
+GD,GD1,43.0,55.0,khong_phai_phep_thu,results/quet_du_an_20261231/PREREGISTRATION_GD.md,results/quet_du_an_20261231/part_gd_console.txt,"1635 luot phan giai duoc, duoi nguong 2000; mo ta 43/1635 = 0,026"
+GD,GD2,43.0,45.0,khong_phai_phep_thu,results/quet_du_an_20261231/PREREGISTRATION_GD.md,results/quet_du_an_20261231/part_gd_console.txt,"duoi nguong 2000; mo ta 15/32 so voi hoan vi 2,33"
+GD,GD3,43.0,30.0,khong_phai_phep_thu,results/quet_du_an_20261231/PREREGISTRATION_GD.md,results/quet_du_an_20261231/part_gd_console.txt,"duoi nguong 2000; mo ta 13 so voi 6,27, ti so 2,07 so voi doi chung 1,46"
+GD,GD4,43.0,30.0,khong_phai_phep_thu,results/quet_du_an_20261231/PREREGISTRATION_GD.md,results/quet_du_an_20261231/part_gd_console.txt,"duoi nguong 2000; mo ta mot chuoi SRR3932945 toi 947, thuc ra la mot cap trao"
+GD,GD5,43.0,75.0,dat,results/quet_du_an_20261231/PREREGISTRATION_GD.md,results/quet_du_an_20261231/part_gd_console.txt,"11/12 cap lien nhau trong bo, chuoi chat dai nhat 7 luot (GD5 sua truoc khi mo du lieu)"
+GE,GE1,44.0,75.0,truot,results/trao_20270101/PREREGISTRATION_GE.md,results/trao_20270101/part_ge_console.txt,"o khac nhau: gene khop ban ghi kia 2, khop chinh no 10; sau cap la trao nhan serovar, khong trao bo gen"
+GE,GE2,44.0,55.0,truot,results/trao_20270101/PREREGISTRATION_GE.md,results/trao_20270101/part_ge_console.txt,"2/12 = 0,167 lan so khop ban ghi kia"
+GF,GF1,45.0,35.0,khong_phai_phep_thu,results/lang_gieng_kh_20270102/PREREGISTRATION_GF.md,results/lang_gieng_kh_20270102/part_gf_console.txt,"chi 7 bo gen co o sai ngoai bo xoay, duoi nguong 10; mo ta 1 khop so voi ky vong 0,97"
+GF,GF2,45.0,55.0,dat,results/lang_gieng_kh_20270102/PREREGISTRATION_GF.md,results/lang_gieng_kh_20270102/part_gf_console.txt,"doi chung 55/100 khop lang gieng so voi ky vong 43,45, ti so 1,27"
+GG,GG0,46.0,80.0,dat,results/quet_csdl_20270103/PREREGISTRATION_GG.md,results/quet_csdl_20270103/part_gg_console.txt,11/12 lien ket cua bo da biet (sau khi sua loi doc ST so tran; lan dau 10/12)
+GG,GG1,46.0,60.0,dat,results/quet_csdl_20270103/PREREGISTRATION_GG.md,results/quet_csdl_20270103/part_gg_console.txt,"426/14933 = 0,0285 (sau khi sua loi doc ST so tran; lan dau 262/9983)"
+GG,GG2,46.0,45.0,dat,results/quet_csdl_20270103/PREREGISTRATION_GG.md,results/quet_csdl_20270103/part_gg_console.txt,chuoi SRR3330386 toi 388 (ca hai lan cham)
+GG,GG3,46.0,65.0,dat,results/quet_csdl_20270103/PREREGISTRATION_GG.md,results/quet_csdl_20270103/part_gg_console.txt,"14 cap so voi 0,62 khi xao, p < 0,0005 (sau khi sua loi doc ST so tran; lan dau 33 so voi 1,46)"
+GH,GH1,47.0,45.0,dat,results/kiem_ung_vien_20270104/PREREGISTRATION_GH.md,results/kiem_ung_vien_20270104/part_gh_console.txt,"bo gen 590.17313 mang sul1 va tet(B); ban ghi 590.17313 nhay het; giai thich o bo sot FIS, TET cua 590.12643"
+GH,GH2,47.0,50.0,dat,results/kiem_ung_vien_20270104/PREREGISTRATION_GH.md,results/kiem_ung_vien_20270104/part_gh_console.txt,"ban ghi 590.12692 khang FIS va TET nhu sul2, tet(A) cua bo gen 590.12691 du bao"
+GH,GH3,47.0,50.0,truot,results/kiem_ung_vien_20270104/PREREGISTRATION_GH.md,results/kiem_ung_vien_20270104/part_gh_console.txt,"PRJNA817369: gene khop ban kia 19, khop chinh no 9; xao bo gen, khong phai xao nhan"
+GI,GI1,48.0,35.0,dat,results/z_lang_gieng_20270105/PREREGISTRATION_GI.md,results/z_lang_gieng_20270105/part_gi_console.txt,"7/7 bo gen Z co lang gieng mang gene phu hop; nhung lang gieng khang dung gene cua chinh no, va doi chung khang goi dung 18/26 cung vay (khong mang thong tin)"
+GI,GI2,48.0,30.0,dat,results/z_lang_gieng_20270105/PREREGISTRATION_GI.md,results/z_lang_gieng_20270105/part_gi_console.txt,"7 so voi ky vong 3,17, p 0,0008; mo hinh co hoi theo tan so ca du an bo qua don cum cuc bo"
+GJ,GJ1,49.0,35.0,dat,results/doi_tac_20270106/PREREGISTRATION_GJ.md,results/doi_tac_20270106/part_gj_console.txt,"1 bo gen Z co ben kia (590.15276 voi 590.15350, cach ba luot); ung vien yeu"
+GJ,GJ2,49.0,25.0,truot,results/doi_tac_20270106/PREREGISTRATION_GJ.md,results/doi_tac_20270106/part_gj_console.txt,"1 so voi ky vong 1,88, p 0,89"
+GK,GK1,50.0,15.0,truot,results/cap_noi_bo_20270107/PREREGISTRATION_GK.md,results/cap_noi_bo_20270107/part_gk_console.txt,0 cap bu giua 16 bo gen trong allele va 7 bo gen bao nham noi bo trong vong hai so mau
+GK,GK2,50.0,12.0,truot,results/cap_noi_bo_20270107/PREREGISTRATION_GK.md,results/cap_noi_bo_20270107/part_gk_console.txt,"0 so voi ky vong hoan vi 0,041"
+GM,GM1,52.0,45.0,truot,results/theo_nam_20270109/PREREGISTRATION_GM.md,results/theo_nam_20270109/part_gm_console.txt,"he so logistic theo nam -0,0129, p 0,43; khong co xu the theo nam thu"
+GM,GM2,52.0,70.0,dat,results/theo_nam_20270109/PREREGISTRATION_GM.md,results/theo_nam_20270109/part_gm_console.txt,"2021 va 2022: 68/2.184 = 3,11 phan tram, tren nguong 1 phan tram"
+GM,GM3,52.0,60.0,dat,results/theo_nam_20270109/PREREGISTRATION_GM.md,results/theo_nam_20270109/part_gm_console.txt,"nam du an nhieu nhat giu 252/294 ban ghi trai, hoan vi trung binh 211, p 0,00005"
+GM,GM4,52.0,55.0,truot,results/theo_nam_20270109/PREREGISTRATION_GM.md,results/theo_nam_20270109/part_gm_console.txt,"nguoc chieu: nguon trong 1,96 phan tram so voi co nguon 4,16 phan tram; hau nghiem cho thay nguon trong la bien cua du an"
+GL,GL1,51.0,55.0,truot,results/csdl_sai_goi_20270108/PREREGISTRATION_GL.md,results/csdl_sai_goi_20270108/part_gl_console.txt,"ti so chenh 1,92 duoi nguong 2 du p 0,0017; trai 40/180 so voi doi chung 98/756"
+GL,GL2,51.0,45.0,dat,results/csdl_sai_goi_20270108/PREREGISTRATION_GL.md,results/csdl_sai_goi_20270108/part_gl_console.txt,"bo ba du an co su co: ti so chenh 1,75, p 0,0124; trai 34/136 so voi 78/488"
+GL,GL3,51.0,45.0,dat,results/csdl_sai_goi_20270108/PREREGISTRATION_GL.md,results/csdl_sai_goi_20270108/part_gl_console.txt,"bao nham chiem 29,4 phan tram o sai cua nhom trai so voi 8,9 phan tram doi chung, ti so chenh 4,28, p 0,0001"
+GN,GN1,53.0,60.0,dat,results/doi_chieu_gene_20270110/PREREGISTRATION_GN.md,results/doi_chieu_gene_20270110/part_gn_console.txt,"khop 3.666/3.668 o lop (99,95 phan tram) tren 917 bo gen co chu giai BV-BRC"
+GN,GN2,53.0,65.0,khong_phai_phep_thu,results/doi_chieu_gene_20270110/PREREGISTRATION_GN.md,results/doi_chieu_gene_20270110/part_gn_console.txt,"chi 2 o lech, duoi nguong 30 cua quy tac rong"
+GN,GN3,53.0,50.0,truot,results/doi_chieu_gene_20270110/PREREGISTRATION_GN.md,results/doi_chieu_gene_20270110/part_gn_console.txt,"BETA-LACTAM khop tuyet doi nen hai lop kia khong the cao hon; chenh -0,0022"
+GO,GO1,54.0,55.0,truot,results/lang_gieng_csdl_20270111/PREREGISTRATION_GO.md,results/lang_gieng_csdl_20270111/part_go_console.txt,nguoc han: nhom trai hop chinh no 478 so voi hop lang gieng 97
+GO,GO2,54.0,60.0,dat,results/lang_gieng_csdl_20270111/PREREGISTRATION_GO.md,results/lang_gieng_csdl_20270111/part_go_console.txt,"doi chung hop chinh no 3.133 so voi hop lang gieng 142, khong co thien lech nen"
+GO,GO3,54.0,50.0,truot,results/lang_gieng_csdl_20270111/PREREGISTRATION_GO.md,results/lang_gieng_csdl_20270111/part_go_console.txt,"chenh 12,53 diem duoi nguong 15 du OR 4,48 va p duoi 0,00001"
+GP,GP1,55.0,60.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"chi 1 ung vien moi ngoai nam ban ghi da biet, p hoan vi 1,00"
+GP,GP2,55.0,40.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"sau ung vien co bon chieu lech khac nhau, khong chieu nao qua hai phan ba"
+GP,GP3,55.0,35.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"chuoi dai nhat la 2 ban ghi, duoi nguong 3"
+GP,GP4,55.0,55.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"ti le ban ghi co o sai 12,90 phan tram, gan bang 13,0 phan tram cua doi chung dem 51"
+GR,GR1,57.0,65.0,dat,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"PRJNA183847: trai co o sai 9/21 so voi khop 53/328; ti so ti le 2,65; p 0,0051; CHI MU MOT NUA: console dem 51 da in 7/18 ban ghi trai co o sai truoc khi viet tien dang ky"
+GR,GR2,57.0,55.0,truot,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"chi 2 tren 21 ban ghi trai hop mot ban ghi trong muoi vi tri, duoi nguong 15 phan tram"
+GR,GR3,57.0,70.0,dat,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"0 tren 100 ban ghi khop serovar hop mot ban ghi gan do, lap lai dung ket qua cua dem 55"
+GR,GR4,57.0,60.0,khong_phai_phep_thu,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"chi 2 ca hop, duoi nguong 5 cua quy tac rong"
+GQ,GQ1,56.0,70.0,dat,results/ung_vien_moi_20270113/PREREGISTRATION_GQ.md,results/ung_vien_moi_20270113/part_gq_console.txt,ca 9 BioSample deu doc duoc truong serovar
+GQ,GQ2,56.0,65.0,truot,results/ung_vien_moi_20270113/PREREGISTRATION_GQ.md,results/ung_vien_moi_20270113/part_gq_console.txt,7/9 duoi nguong 80 phan tram; hai ca lech chi la cong thuc khang nguyen co va khong co tien to i
+GQ,GQ3,56.0,30.0,truot,results/ung_vien_moi_20270113/PREREGISTRATION_GQ.md,results/ung_vien_moi_20270113/part_gq_console.txt,0 ca BioSample trung bo gen thay vi trung ban ghi: loi nam truoc ca hai co so du lieu
+GQ,GQ4,56.0,75.0,dat,results/ung_vien_moi_20270113/PREREGISTRATION_GQ.md,results/ung_vien_moi_20270113/part_gq_console.txt,dat theo chu nhung khong mang thong tin: ca hai ban lap rap khong goi ho gene nao; doc tho cung khong thay ho nao tu 15 doc tro len
+GS,GS1,58.0,85.0,dat,results/co_che_khac_20270115/PREREGISTRATION_GS.md,results/co_che_khac_20270115/part_gs_console.txt,2.518/2.518 bo gen co dong khang thuoc cua BV-BRC
+GS,GS2,58.0,60.0,dat,results/co_che_khac_20270115/PREREGISTRATION_GS.md,results/co_che_khac_20270115/part_gs_console.txt,"0 trong 289 cap (thuoc, yeu to CARD) vuot nguong Bonferroni 1,73 nhan muoi mu tru bon"
+GS,GS3,58.0,70.0,dat,results/co_che_khac_20270115/PREREGISTRATION_GS.md,results/co_che_khac_20270115/part_gs_console.txt,"0 cap vuot, duoi nguong hai"
+GS,GS4,58.0,65.0,dat,results/co_che_khac_20270115/PREREGISTRATION_GS.md,results/co_che_khac_20270115/part_gs_console.txt,"khong yeu to nao trong muoi chenh lon nhat la gene mac phai cua chinh lop thuoc ay; lan cham dau dung dau hieu khong theo lop va bao TRUOT, console sai giu lai"
+GT,GT1,59.0,55.0,dat,results/co_them_gi_20270116/PREREGISTRATION_GT.md,results/co_them_gi_20270116/part_gt_console.txt,"hieu chinh theo luong gene: ti so chenh cua co trai 2,17 (1,41 toi 3,34), p 0,0004"
+GT,GT2,59.0,45.0,dat,results/co_them_gi_20270116/PREREGISTRATION_GT.md,results/co_them_gi_20270116/part_gt_console.txt,"them luong khang: ti so chenh 1,78 (1,03 toi 3,07), p 0,039"
+GT,GT3,59.0,70.0,dat,results/co_them_gi_20270116/PREREGISTRATION_GT.md,results/co_them_gi_20270116/part_gt_console.txt,"chi binh phuong ti so hop ly: luong gene 38,72 so voi co trai 11,73"
+GT,GT4,59.0,50.0,dat,results/co_them_gi_20270116/PREREGISTRATION_GT.md,results/co_them_gi_20270116/part_gt_console.txt,"bo gen trong gene: trai co o bo sot 17/76 so voi doi chung 13/253, ti so chenh 5,32, p 3,0 nhan muoi mu tru nam"
+GV,GV1,61.0,55.0,dat,results/trong_du_an_20270118/PREREGISTRATION_GV.md,results/trong_du_an_20270118/part_gv_console.txt,"Mantel Haenszel 1,754 (1,120 toi 2,746), p mot phia 0,0088 tren 9 tang"
+GV,GV2,61.0,70.0,dat,results/trong_du_an_20270118/PREREGISTRATION_GV.md,results/trong_du_an_20270118/part_gv_console.txt,"1,754 nho hon ti so chenh tho 1,92"
+GV,GV3,61.0,60.0,truot,results/trong_du_an_20270118/PREREGISTRATION_GV.md,results/trong_du_an_20270118/part_gv_console.txt,"Breslow Day chi binh phuong 24,19 voi 8 bac tu do, p 0,0021: do lon khac nhau giua cac du an"
+GV,GV4,61.0,55.0,dat,results/trong_du_an_20270118/PREREGISTRATION_GV.md,results/trong_du_an_20270118/part_gv_console.txt,5 tang co ti so chenh tren 1 so voi 4 tang duoi 1
+GX,GX1,62.0,75.0,dat,results/theo_vung_20270120/PREREGISTRATION_GX.md,results/theo_vung_20270120/part_gx_console.txt,"Mantel Haenszel 3,408 (1,558 toi 7,457), z 3,035, p mot phia 0,0012 tren 7 vung: hieu ung thoi ky dung trong long tung vung"
+GX,GX2,62.0,55.0,dat,results/theo_vung_20270120/PREREGISTRATION_GX.md,results/theo_vung_20270120/part_gx_console.txt,"3,408 nho hon ti so chenh tho 4,187"
+GX,GX3,62.0,55.0,dat,results/theo_vung_20270120/PREREGISTRATION_GX.md,results/theo_vung_20270120/part_gx_console.txt,"Breslow Day chi binh phuong 11,377 voi 6 bac tu do, p 0,0774: khong bac dong nhat"
+GX,GX4,62.0,60.0,dat,results/theo_vung_20270120/PREREGISTRATION_GX.md,results/theo_vung_20270120/part_gx_console.txt,6 tren 7 vung co ti le o bo sot thoi ky som khong nho hon thoi ky muon
+GY,GY1,63.0,70.0,dat,results/khoang_tin_20270121/PREREGISTRATION_GY.md,results/khoang_tin_20270121/part_gy_console.txt,"ca ba khoang bootstrap theo ban ghi khong chua 0, thap nhat 0,0058"
+GY,GY2,63.0,65.0,dat,results/khoang_tin_20270121/PREREGISTRATION_GY.md,results/khoang_tin_20270121/part_gy_console.txt,"bien tren voi p 0,0285 la 0,0375, duoi nguong 0,06"
+GY,GY3,63.0,75.0,dat,results/khoang_tin_20270121/PREREGISTRATION_GY.md,results/khoang_tin_20270121/part_gy_console.txt,"khoang theo du an rong hon theo ban ghi o ca ba p (0,0552 so voi 0,0316 o p 0,0285)"
+GY,GY4,63.0,55.0,dat,results/khoang_tin_20270121/PREREGISTRATION_GY.md,results/khoang_tin_20270121/part_gy_console.txt,"khoang theo du an voi p 0,0285 la am 0,0018 toi 0,0535: chua 0, nen bai phai bao canh con so diem"
+GU,GU1,60.0,80.0,dat,results/protein_doc_tho_20270117/PREREGISTRATION_GU.md,results/protein_doc_tho_20270117/part_gu_console.txt,91 tren 92 luot chay dat neo mdsAB tu 50 doc
+GU,GU2,60.0,65.0,truot,results/protein_doc_tho_20270117/PREREGISTRATION_GU.md,results/protein_doc_tho_20270117/part_gu_console.txt,"chi 24 tren 73 o khong co tin hieu protein cua lop; nguyen nhan la bon ho nen (blaCSR, tetA, tmexD, floR) chay o ca doi chung am"
+GU,GU3,60.0,55.0,truot,results/protein_doc_tho_20270117/PREREGISTRATION_GU.md,results/protein_doc_tho_20270117/part_gu_console.txt,"49 o co tin hieu protein, nguong la 7; tat ca deu do bon ho nen, va 0 tren 32 doi chung am sach"
+GU,GU4,60.0,75.0,dat,results/protein_doc_tho_20270117/PREREGISTRATION_GU.md,results/protein_doc_tho_20270117/part_gu_console.txt,19 tren 19 bo gen dung_khang co tin hieu; hau nghiem: 18 tren 19 thay DU moi ho trong pham vi ma ban lap rap goi
+GW,GW1,65.0,75.0,dat,results/nhiem_sac_the_20270119/PREREGISTRATION_GW.md,results/nhiem_sac_the_20270119/part_gw_console.txt,46 tren 46 bo gen co du 7 tren 7 gene soi duoc
+GW,GW2,65.0,60.0,dat,results/nhiem_sac_the_20270119/PREREGISTRATION_GW.md,results/nhiem_sac_the_20270119/part_gw_console.txt,0 tren 17 bo gen bo sot mang mat chuc nang o bay gene
+GW,GW3,65.0,70.0,dat,results/nhiem_sac_the_20270119/PREREGISTRATION_GW.md,results/nhiem_sac_the_20270119/part_gw_console.txt,"bo sot 0/17 so voi sinh doi 0/19, Fisher mot phia p 1,0"
+GW,GW4,65.0,55.0,dat,results/nhiem_sac_the_20270119/PREREGISTRATION_GW.md,results/nhiem_sac_the_20270119/part_gw_console.txt,"2 tren 17 bo gen bo sot mang SNP marO 1597970 khong sinh doi nao mang; hau nghiem: hai sinh doi mang SNP cach 3 base, 2/17 so voi 2/19, p 0,65"
+GZ,GZ1,66.0,85.0,rut_dich_nhiem,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_long_nhau.csv,"ESM-2 V1_non hon B2 one-hot 0,905 bac log2 o phep bo mot serovar (2,525 so voi 3,430), vuot nguong 0,10; nhung phan hon truy ve da hinh theo dong (gyrA A873V o 231 bo Kentucky, cach tui thuoc 109 A) | RUT 14/12/2026 (dot HB): dich MIC tron du doan cua MIC XGBoost Model cua BV-BRC; voi MIC do that chi con 16 bo gen mang dot bien QRDR, duoi nguong rong 10 cua chinh tien dang ky, nen khong phai phep thu"
+GZ,GZ2,66.0,65.0,rut_dich_nhiem,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_long_nhau.csv,"CV long nhau: ESM-2 tot nhat 1,942 so voi B3 BLOSUM62 1,997, hon 0,055 bac, duoi nguong 0,25; moc tot nhat la B1 luat dem 1,856 nen ESM-2 thua 0,087 | RUT 14/12/2026 (dot HB): dich MIC tron du doan cua MIC XGBoost Model cua BV-BRC; voi MIC do that chi con 16 bo gen mang dot bien QRDR, duoi nguong rong 10 cua chinh tien dang ky, nen khong phai phep thu"
+GZ,GZ3,66.0,70.0,rut_dich_nhiem,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_ket_qua.csv,"do rong cua so N doi RMSE 0,496 bac giua N=4 va N=16, vuot nguong 0,15; moi cua so deu te hon moi moc re tien | RUT 14/12/2026 (dot HB): dich MIC tron du doan cua MIC XGBoost Model cua BV-BRC; voi MIC do that chi con 16 bo gen mang dot bien QRDR, duoi nguong rong 10 cua chinh tien dang ky, nen khong phai phep thu"
+GZ,GZ4,66.0,60.0,rut_dich_nhiem,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_ket_qua.csv,"V5 lan can 3D hon V4 lan can attention 0,173 bac (3,183 so voi 3,356), vuot nguong 0,10 va dung chieu thay du doan; ca hai deu te hon moi moc | RUT 14/12/2026 (dot HB): dich MIC tron du doan cua MIC XGBoost Model cua BV-BRC; voi MIC do that chi con 16 bo gen mang dot bien QRDR, duoi nguong rong 10 cua chinh tien dang ky, nen khong phai phep thu"
+GZ,GZ5,66.0,70.0,dat,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_khoang_cach_3d.csv,"99,9 phan tram trong 9.625 thay the ngoai QRDR cach tui gan thuoc tu 15 A, trung vi 59 A"
+GZ,GZ6,66.0,90.0,truot,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/SUMMARY_VI.md,"parC T57S, S395N, A469S deu gap dung 9 lan o bo gen nhay NAL, duoi nguong 10 da dang ky; T620A 10 lan, H747P 35, S255T 301. Khong doi nguong"
+GZ,GZ7,66.0,60.0,rut_dich_nhiem,results/esm_qrdr_20270123/PREREGISTRATION_GZ.md,results/esm_qrdr_20270123/gz_long_nhau.csv,"cach doc tot nhat la B1 luat dem 1,856 bac log2, khong cach nao duoi 1,0 | RUT 14/12/2026 (dot HB): dich MIC tron du doan cua MIC XGBoost Model cua BV-BRC; voi MIC do that chi con 16 bo gen mang dot bien QRDR, duoi nguong rong 10 cua chinh tien dang ky, nen khong phai phep thu"
+HC,HC1,67.0,85.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,M1 khop co kiem duyet hon B2 ngay tho tren log hop ly o 14 tren 14 thuoc; y van da co ket qua nay nen khong phai phat hien
+HC,HC2,67.0,70.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,"M1 tru B2 tren EA trung binh am 0,2769, duoi nguong 0,02; tuc khop dung ve xac suat ma thuoc do lam sang di nguoc"
+HC,HC3,67.0,75.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,"bang tra ho gene hon ca B2 lan M1 tren EA o 0 tren 14 thuoc, khac han le cua du an o bai toan phan loai khang hay nhay"
+HC,HC4,67.0,70.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,mo hinh XGBoost da trien khai cua BV BRC hon san hang so tren EA o 14 tren 14; nhung la con so TRONG MAU
+HC,HC5,67.0,40.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,o tetracycline va ampicillin deu co nhanh mo hinh hon bang tra tren EA
+HC,HC7,67.0,55.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_kiem_duyet_20270124/hc_tat_ca.csv,"HC7 phai cham la TRUOT: voi B0 dung dinh nghia tien dang ky (hang so khop bang hop ly co kiem duyet), B3 thang B0 o 14 tren 14 thuoc. No chi dat khi thay bang B0m, la nhanh HAU NGHIEM. Phep soat doc lap bat duoc, da kiem lai va dung"
+HD,HD1,67.0,70.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_swing.csv,"chi 1 tren 14 thuoc dao thu hang B2 voi M1 giua hai cach tinh EA (can 6); quy uoc doi DO LON toi 0,910 nhung khong doi THU HANG"
+HD,HD2,67.0,75.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_swing.csv,"tuong quan giua swing cua M1 va ty le kiem duyet r = 0,827; swing 0,910 o trimethoprim sulfa va dung 0,000 o bay thuoc kiem duyet duoi 0,374"
+HD,HD3,67.0,70.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_m2_rieng.csv,"M2 hon M1 tren thuoc do chung chi o 1 tren 14; nhung thuoc do ay sai cho M2 vi no vut mat phan bo roi rac va thuong sigma lon. Tinh bang hop ly RIENG cua M2 thi M2 hon o ceftriaxone (am 0,235 so voi am 0,322)"
+HD,HD4,67.0,65.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_ket_qua.csv,M2 thu tu hon M1 Gauss tren EA chat o 13 tren 14 thuoc; doi HO PHAN BO chu khong doi nguyen ly la phep chua chay duoc
+HD,HD5,67.0,50.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_ket_qua.csv,"tren EA khoan dung, bang tra B1 khong hon ca B2 lan M2 o thuoc nao (0 tren 14)"
+HD,HD6,67.0,80.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_ket_qua.csv,"B3 dung dau EA chat o 9 tren 14 thuoc, can 10; truot sat"
+HD,HD7,67.0,55.0,dat,results/mic_kiem_duyet_20270124/PREREGISTRATION_HD.md,results/mic_kiem_duyet_20270124/hd_ket_qua.csv,"B3 khong dung dau log hop ly o 12 tren 14; M1 dung dau o 10 thuoc, nhung bang cach mo ho (sigma 10,56 o ceftriaxone)"
+HC,HC6,67.0,65.0,truot,results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md,results/mic_tu_choi_20270125/hf_chia_console.txt,"Cham duoc o dot HF bang cach chay lai cac nhanh duoi mot phep chia NGAU NHIEN cung co. Dung o 8 tren 14 thuoc; tien dang ky viet 'moi nhanh' nen can 14 tren 14 -> TRUOT. Cho pha la M1, no toi hon khi bo serovar o ampicillin (am 0,100) va ciprofloxacin (am 0,072)"
+HF,HF1,68.0,75.0,truot,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"do tin cua mo hinh (xac suat lon nhat) hon tu choi ngau nhien chi o 4 tren 9 thuoc, can 7; va o 5 thuoc con lai no TE HON ngau nhien. Con so 4 tren 9 giu nguyen o moi muc do phu"
+HF,HF2,68.0,60.0,dat,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"ba cach doc do tin chenh nhau trung binh 0,0068 o do phu 0,8, duoi nguong 0,01; nhung o do phu 0,5 chung chenh nhau nhieu hon han, vi du streptomycin C1 0,2846 so voi C3 0,1006"
+HF,HF3,68.0,60.0,dat,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"moc N (ho so ho gene chua tung co trong tap huan luyen) hon ngau nhien o 7 tren 9 thuoc, tot hon chinh hau nghiem cua mo hinh"
+HF,HF4,68.0,55.0,truot,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"muc cat tuong doi cua C1 o do phu 0,8 trung binh 0,193, can 0,30"
+HF,HF5,68.0,65.0,truot,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"tuong quan giua ty le sai ban dau va muc cat la AM 0,530, tuc nguoc chieu du doan: do tin chi chi duoc loi o noi loi hiem"
+HF,HF6,68.0,65.0,dat,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"o bi tu choi giau ho so chua tung thay gap 2,46 lan, trung vi qua 9 thuoc"
+HF,HF7,68.0,50.0,dat,results/mic_tu_choi_20270125/PREREGISTRATION_HF.md,results/mic_tu_choi_20270125/hf_duong.csv,"khong thuoc nao dat ty le sai duoi 0,005 o do phu 50 phan tram"
+HG,HG1,69.0,60.0,truot,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"hoc chung bang he so hang thap hon khop rieng tren log hop ly chi o 2 tren 14 thuoc (azithromycin, nalidixic), can 8"
+HG,HG2,69.0,70.0,truot,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"NGUOC CHIEU: khoi beta lactam mat 0,205 con ngoai khoi chi mat 0,105, tuc hoc chung hai NANG NHAT dung o noi cac thuoc tuong quan chat nhat"
+HG,HG3,69.0,65.0,dat,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"B tru A tren EA chat trung binh am 0,087, duoi nguong 0,01 (B te hon nen du doan dat mot cach tam thuong)"
+HG,HG4,69.0,55.0,dat,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"hang d chon ben trong tap huan luyen la 1 toi 3 o ca tam fold, hay gap nhat la 3"
+HG,HG5,69.0,55.0,khong_phai_phep_thu,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"quy tac rong doi tu 20 bo gen mang ho hiem trong tap giu lai; fold nhieu nhat chi co 15, va 0 tren 112 fold dat. Mo ta hau nghiem: gop 447 bo gen mang ho hiem thi hoc chung VAN te hon 0,095, nhung do la mo ta chu khong phai phep thu"
+HG,HG6,69.0,60.0,dat,results/mic_da_thuoc_20270126/PREREGISTRATION_HG.md,results/mic_da_thuoc_20270126/hg_theo_thuoc.csv,"hieu EA nho hon bien do tam fold cua nhanh khop rieng o 11 tren 14 thuoc, nen khong duoc khang dinh theo tung thuoc"
+HI,HI1,70.0,80.0,dat,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,"chia ngau nhien, do phu thuc nam trong 0,03 quanh muc danh nghia 0,90 o 10 tren 10 thuoc; day la phep kiem cai dat va no qua"
+HI,HI2,70.0,65.0,truot,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,"chia theo dong chi lam do phu tut duoi 0,87 o 2 tren 10 thuoc (can 5): bao dam CONG chu khong gay, muc tut trung binh chi am 0,033"
+HI,HI3,70.0,75.0,dat,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,"do phu chia theo serovar thap hon chia ngau nhien o 9 tren 10 thuoc, tut sau nhat nalidixic acid am 0,139"
+HI,HI4,70.0,55.0,dat,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,"tap phu hop gon hon tap xac suat 0,90 cua chinh M2 o 8 tren 10 thuoc, vi du sulfisoxazole 1,95 so voi 3,10: hieu chuan tot hon ma khong phai danh doi be rong"
+HI,HI5,70.0,70.0,truot,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,be rong chi lon hon o ho so gene chua thay o 3 tren 10 thuoc (can 7): co che em chot truoc bi bac
+HI,HI6,70.0,50.0,truot,results/mic_phu_hop_20270128/PREREGISTRATION_HI.md,results/mic_phu_hop_20270128/hi_theo_thuoc.csv,"tuong quan ti le ho so chua thay voi muc hut do phu qua 74 o chi cong 0,019 (can tu am 0,4): luat ho so chua thay giai thich duoc chuyen TU CHOI TRA LOI o dot HF nhung khong giai thich duoc chuyen MAT DO PHU"
+HJ,HJ1,71.0,75.0,truot,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"hieu chuan tren MOT serovar giu lai chi nang do phu o 3 tren 10 thuoc (can 8), trung binh AM 0,022, tuc no lam TE di"
+HJ,HJ2,71.0,60.0,truot,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"nalidixic acid chi len 0,845, duoi nguong 0,87 (doi chung tron 0,827)"
+HJ,HJ3,71.0,55.0,truot,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"chi 4 tren 10 thuoc trong 0,03 quanh 0,90, trong khi doi chung TRON cung co duoc 8 tren 10"
+HJ,HJ4,71.0,80.0,truot,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"be rong tang o 7 tren 10 thuoc, can 8"
+HJ,HJ5,71.0,55.0,truot,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"tuong quan hang giua muc nang do phu va muc phinh be rong chi cong 0,115"
+HJ,HJ6,71.0,50.0,dat,results/mic_hieu_chuan_dong_20270129/PREREGISTRATION_HJ.md,results/mic_hieu_chuan_dong_20270129/hj_theo_thuoc.csv,"fold Kentucky cua nalidixic acid van 0,668, duoi 0,87: lech nen thi khong phep hieu chuan nao thay truoc duoc (dot HI: 0,465)"
+HK,HK1,72.0,70.0,dat,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"gop diem lech tu bay dong hon hieu chuan tren MOT dong o 9 tren 10 thuoc, trung binh cong 0,055"
+HK,HK2,72.0,60.0,dat,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"8 tren 10 thuoc nam trong 0,03 quanh 0,90, so voi 6 cua conformal chuan va 4 cua mot dong"
+HK,HK3,72.0,50.0,dat,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"CAU CHINH: cheo theo dong hon conformal CHUAN o 8 tren 10 thuoc, trung binh cong 0,035. Nalidixic acid tu 0,801 len 0,915"
+HK,HK4,72.0,70.0,dat,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"nguong cua nhanh cheo lon hon o 8 tren 10 thuoc, nhat quan voi viec do phu len"
+HK,HK5,72.0,70.0,dat,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"be rong lon hon o 8 tren 10 thuoc, trung binh cong 0,280 muc: day la cai gia phai tra, khong co bua trua mien phi"
+HK,HK6,72.0,65.0,truot,results/mic_cheo_dong_20270130/PREREGISTRATION_HK.md,results/mic_cheo_dong_20270130/hk_theo_thuoc.csv,"TRUOT THEO CHIEU TOT: fold Kentucky cua nalidixic acid len 0,918, tren nguong 0,87, tuc cho vo nang nhat dot HI tim ra DA DUOC CHUA (HI 0,465, HJ 0,668)"
+HL,HL1,73.0,65.0,truot,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"Mondrian theo muc du doan chi thu hep do tan o 2 tren 9 thuoc (can 7), trung binh con NOI RONG tu 0,086 len 0,094"
+HL,HL2,73.0,60.0,truot,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"nhom te nhat duoi Mondrian chi cao hon o 2 tren 9 thuoc, trung binh TUT tu 0,890 xuong 0,880"
+HL,HL3,73.0,55.0,truot,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"chuan hoa theo do kho lam tap RONG ra o 10 tren 10 thuoc: 2,79 len 4,94, ceftiofur 1,75 len 5,54"
+HL,HL4,73.0,55.0,dat,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"do phu CHUNG cua Mondrian van dung o 8 tren 10 thuoc, bang nhanh mot nguong"
+HL,HL5,73.0,70.0,dat,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"chuan hoa bam theo do kho hon o 8 tren 10 thuoc, tuong quan be rong voi do kho tu 0,425 len 0,759: co che chay DUNG nhu thiet ke"
+HL,HL6,73.0,65.0,dat,results/mic_thich_ung_20270131/PREREGISTRATION_HL.md,results/mic_thich_ung_20270131/hl_theo_thuoc.csv,"o Kentucky cua nalidixic acid duoi Mondrian van 0,918, khong thut lai so voi dot HK"
+HM,HM1,74.0,75.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HM,HM2,74.0,55.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HM,HM3,74.0,60.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HM,HM4,74.0,70.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HM,HM5,74.0,55.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HM,HM6,74.0,65.0,khong_phai_phep_thu,results/mic_quyet_dinh_20270201/PREREGISTRATION_HM.md,results/mic_quyet_dinh_20270201/hm_theo_thuoc.csv,"quy tac rong chot truoc doi tu 4 thuoc dat, chi co 3 dat. Ly do: bo gen KHANG thi MIC hay bi kiem duyet tren, ma ca vong cung chi cham tren quan sat do chinh xac, nen 79,5% ca khang (1610 tren 2026) bien mat khoi phep cham. Day la GIOI HAN cua ca vong cung HI toi HM, da ghi vao bon ban tom tat."
+HN,HN1,75.0,55.0,truot,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,"do phu theo khoang dung danh nghia chi o 6 tren 10 thuoc, can 7"
+HN,HN2,75.0,85.0,truot,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,"do phu theo khoang cao hon do phu chat chi o 5 tren 10 (can 8). Loi SUY LUAN cua toi: hai con so tinh tren HAI TAP khac nhau, khoang tinh tren MOI quan sat con chat chi tren quan sat do chinh xac"
+HN,HN3,75.0,70.0,truot,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,do phu ca khang thap hon ca nhay chi o 3 tren 5 thuoc; nhung con so ay vo nghia vi HN5 dat
+HN,HN4,75.0,60.0,dat,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,cheo theo dong VAN hon conformal chuan o 7 tren 10 thuoc duoi thuoc do moi: ket luan dot HK song sot
+HN,HN5,75.0,60.0,dat,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,"CAU THEN CHOT: o quan sat chan tren, tap thoa tieu chi mot cach TAM THUONG (chua muc cao nhat) o 7 tren 7 thuoc, trung binh 0,968. Thuoc do theo khoang gan nhu RONG, nen khong duoc dung lam bang chung cho ca khang"
+HN,HN6,75.0,65.0,truot,results/mic_kiem_duyet_lai_20270202/PREREGISTRATION_HN.md,results/mic_kiem_duyet_lai_20270202/hn_theo_thuoc.csv,"chi 1 tren 5 thuoc co do phu ca khang duoi 0,87; nhung do la vi thuoc do tam thuong. Ngoai le duy nhat la nalidixic acid: ti le tam thuong chi 0,278 va do phu tren 23 ca khang cung chi 0,278"
+HO,HO1,76.0,60.0,truot,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"do phu can tren dung danh nghia chi o 3 tren 10 thuoc (can 6), tuy TRUNG BINH dat dung 0,9029: bao dam dung tren toan cuc nhung tan theo tung thuoc"
+HO,HO2,76.0,55.0,dat,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"ti le VO DUNG (can tren bang muc cao nhat) duoi 0,30 o 9 tren 10 thuoc, trung binh 0,101. Doi hinh dang tap da chua duoc cho RONG cua dot HN"
+HO,HO3,76.0,50.0,truot,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"nalidixic acid, do phu tren ca khang bang DUNG 0,000, con te hon tap hai phia cua HN (0,278)"
+HO,HO4,76.0,65.0,dat,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"trong nhom chac nhay, ti le goi sai khong qua 0,05 o 7 tren 7 thuoc. NHUNG o nalidixic va chloramphenicol day la DAT RONG: xem HO5 va muc 5 cua tom tat"
+HO,HO5,76.0,60.0,dat,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"ti le duoc xep chac nhay tu 0,60 o 7 tren 7 thuoc, trung binh 0,849"
+HO,HO6,76.0,55.0,truot,results/mic_can_tren_20270203/PREREGISTRATION_HO.md,results/mic_can_tren_20270203/ho_theo_thuoc.csv,"cheo theo dong chi hon conformal chuan o 4 tren 10 thuoc voi can tren, trong khi voi tap hai phia la 8 tren 10 (HK) va 7 tren 10 (HN): loi the ay GAN VOI HINH DANG tap hai phia"
+HP,HP1,77.0,70.0,truot,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"bo phan loai nhi phan thang chi dat do nhay 0,80 o 1 tren 3 thuoc ma duong ong lam tot: gentamicin 0,750 so voi 0,984 cua duong ong. Hai cach BU NHAU chu khong cai nao troi han"
+HP,HP2,77.0,70.0,truot,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"nalidixic acid do nhay 0,652 chu khong duoi 0,30: dac trung CO tin hieu"
+HP,HP3,77.0,55.0,dat,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"CAU QUYET DINH: chloramphenicol do nhay 1,000 va AUC 1,000 o ca bon fold co ca khang, trong khi duong ong HO bo sot 56,3%. Loi la LOI PHUONG PHAP, khong phai loi dac trung"
+HP,HP4,77.0,65.0,truot,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"tuong quan hang giua do nhay cua bo phan loai va ti le bat duoc cua HO chi cong 0,300 tren 5 thuoc"
+HP,HP5,77.0,60.0,truot,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"gyrA CO trong ma tran dac trung voi tuong quan 0,858: gia dinh cua toi rang nalidixic hong vi thieu dac trung QRDR bi bac lan thu ba"
+HP,HP6,77.0,65.0,dat,results/mic_tach_loi_20270204/PREREGISTRATION_HP.md,results/mic_tach_loi_20270204/hp_theo_thuoc.csv,"floR tuong quan 0,968 voi nhan khang chloramphenicol"
+HQ,HQ1,78.0,65.0,dat,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,"chot chan o tang quyet dinh dua chloramphenicol tu bo sot 0,563 xuong DUNG 0,000"
+HQ,HQ2,78.0,60.0,truot,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,"C chi giam bo sot o 3 tren 5 thuoc (can 4), nhung hai thuoc con lai DUNG YEN dung tung chu so vi nen da duoi 2%. Muc giam trung binh 0,323 xuong 0,085, tuc gan bon lan"
+HQ,HQ3,78.0,55.0,dat,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,"CAU CANH CHUNG: ti le dam quyet cua C van tu 0,60 o 5 tren 5 thuoc; gia phai tra chi 2,9 diem phan tram (0,887 xuong 0,858)"
+HQ,HQ4,78.0,50.0,truot,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,them diem bo phan loai vao mo hinh thu tu nhu mot cot dac trung chi nang do phu ca khang o 2 tren 5 thuoc
+HQ,HQ5,78.0,55.0,dat,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,"nalidixic acid tu bo sot 1,000 xuong 0,389"
+HQ,HQ6,78.0,55.0,truot,results/mic_ghep_20270205/PREREGISTRATION_HQ.md,results/mic_ghep_20270205/hq_theo_thuoc.csv,"nhanh them dac trung con LAM HONG do phu chung, chi 2 tren 5 thuoc con dung danh nghia. Cung voi HQ4: van de o HAM MUC TIEU cua mo hinh thu tu, khong phai o dac trung dau vao"
+HR,HR1,79.0,55.0,truot,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"cai tot nhat trong nam dai luong chi dat |rho| 0,272 voi cho hut phu, duoi bar 0,30"
+HR,HR2,79.0,40.0,dat,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"nghi_ngo |0,272| manh hon auc_mien |0,099|, NHUNG DAT RONG: nghi_ngo tuong quan 0,594 voi do RONG tap nen dau am cua no la he qua may moc, khong phai phat hien dich chuyen"
+HR,HR3,79.0,45.0,dat,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"trung vi AUC phan biet mien vuot 0,80 o 10 tren 10 thuoc, chay tu 0,726 toi 0,996, tuc cac dong tach duoc rat ro chi voi 30 ho gene"
+HR,HR4,79.0,35.0,khong_phai_phep_thu,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"bo chon chi cho 4 tren 10 thuoc co ca o gan co lan khong, duoi muc 6 da chot truoc. Phuong sai nghi_ngo GIUA thuoc gap 2,24 lan TRONG thuoc nen nguong gop thanh bo chon thuoc. Mo ta neu cu tinh: 0,681 loi voi 0,730 gia, tuc truot ca hai ve"
+HR,HR5,79.0,50.0,khong_phai_phep_thu,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"cung quy tac rong voi HR4. Mo ta: loi 0,0244 so voi doi chung ngau nhien 0,0179, va 15,2% lan boc ngau nhien bang hoac hon"
+HR,HR6,79.0,45.0,truot,results/mic_bao_truoc_20270206/PREREGISTRATION_HR.md,results/mic_bao_truoc_20270206/cham_hr.txt,"gene_la dat |rho| 0,205, sat tren bar 0,20"
+HS,HS1,80.0,55.0,truot,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"B giam bo sot o 3 tren 5 thuoc (can 4). Hai thuoc khong cai thien la amox clav va gentamicin, ca hai DUNG YEN dung tung chu so vi nen da duoi 2%. Lan thu HAI mot nguong kieu dem no theo kieu nay"
+HS,HS2,80.0,60.0,truot,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"NGUOC HUONG TOT: trong so can bang (0,0390) HON HAN chot chan o tang quyet dinh (0,0852), tuc doi ham muc tieu tot hon va bo sot giam gan 10 lan so voi nen 0,3230"
+HS,HS3,80.0,50.0,truot,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"NGUOC HUONG TOT: B dam quyet 0,8784 CAO HON D 0,8576, tuc doi ham muc tieu con RE hon chot chan"
+HS,HS4,80.0,40.0,truot,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"phat lech cho ti le bo sot Y HET nen tren ca 25 o. No doi do phu o 13 tren 80 o va dam quyet o 9 o (co o toi 0,518) nhung khong cham ca khang nao: conformal nuot gon mot phep day deu"
+HS,HS5,80.0,45.0,dat,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"E (B cong chot chan) 0,0297 hon D 0,0852, hon 0,0556"
+HS,HS6,80.0,55.0,khong_phai_phep_thu,results/mic_doi_muc_tieu_20270207/PREREGISTRATION_HS.md,results/mic_doi_muc_tieu_20270207/cham_hs.txt,"chi 7 thuoc co ca A lan B (ba thuoc khong co nguong R cua CLSI nen khong dinh nghia duoc trong so lop), can 8. Mo ta: do phu cua B thap hon A o 3 va cao hon o 4, tuc doi ham muc tieu KHONG lam hong do phu"
+HU,HU1,81.0,55.0,truot,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,"Mondrian nhi phan theo nhan cho ti le bo sot Y HET nen tren ca 5 thuoc, khong sai mot chu so. Phep chua cua cong trinh gan nhat KHONG chuyen sang bai toan thu tu co kiem duyet"
+HU,HU2,81.0,65.0,dat,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,Mondrian theo tung muc co nhom suy bien o 9 tren 10 thuoc; ciprofloxacin co 5 nhom duoi 10 diem
+HU,HU3,81.0,45.0,dat,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,"do phu chung cua C lech 0,0022 so voi A, trong vong 0,03"
+HU,HU4,81.0,50.0,dat,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,"DAT RONG: C (0,4003) thua chot chan HQ (0,0852) chi vi C KHONG LAM GI voi ti le bo sot"
+HU,HU5,81.0,40.0,dat,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,"DAT RONG: C tut dam quyet 0,0167 it hon 0,0292 cua chot chan, cung vi C khong lam gi"
+HU,HU6,81.0,55.0,truot,results/mic_theo_nhan_20270208/PREREGISTRATION_HU.md,results/mic_theo_nhan_20270208/cham_hu.txt,"do phu MOT PHIA cua C duoi 0,90 o 3 tren 10 thuoc, can 5. Do phu mot phia von cao hon hai phia nen nguong em dat qua cao"
+HT,HT1,82.0,55.0,dat,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"conformal co trong so nang do phu o 9 tren 10 thuoc, trung binh 0,8644 len 0,9158, so thuoc dat danh nghia tu 0 len 8"
+HT,HT2,82.0,60.0,truot,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"NGUOC HUONG TOT: B (0,9158) HON gop cheo dong C (0,9014). Phep chua chuan cua nganh manh hon cach cua du an"
+HT,HT3,82.0,50.0,truot,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"B tra gia do rong +0,887 so voi +0,371 cua C, tuc dat gap hon hai lan"
+HT,HT4,82.0,65.0,dat,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"co mau hieu dung Kish duoi 50% o 10 tren 10 thuoc, trung vi 0,2115: tap hieu chuan 240 diem hoat dong nhu con 51 diem. Day la co che cua cai gia"
+HT,HT5,82.0,45.0,dat,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"D (gop cheo dong CONG trong so) 0,9220 hon C 0,9014, va dat 9 tren 10 thuoc voi gia chi +0,400. D TROI hon ca B lan C"
+HT,HT6,82.0,50.0,truot,results/mic_trong_so_20270209/PREREGISTRATION_HT.md,results/mic_trong_so_20270209/cham_ht.txt,"rho am 0,198 (p 0,120), nguoc dau va duoi bar 0,25: co mau hieu dung giai thich cai gia TRUNG BINH nhung khong xep hang duoc tung o"
+HV,HV1,83.0,70.0,truot,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,"do phu cua nhanh tot nhat KHONG tang theo so dong: 4 tren 9 thuoc, rho trung binh am 0,056. Em di tim xu huong o sai cho: bao dam conformal giu theo CAU TRUC o moi so dong"
+HV,HV2,83.0,60.0,truot,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,"o k=2 nhanh D dat 0,9581 (khong loc) tren 0 trên 9 thuoc duoi 0,90. Nhung do phu ay mua bang TU CHOI TRA LOI: 37,5% so tap phu tron luoi, so voi 7,3% o k=7"
+HV,HV3,83.0,55.0,truot,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,"khong co bao hoa vi khong co xu huong: ca hai muc tang deu am (am 0,0112 va am 0,0048)"
+HV,HV4,83.0,50.0,truot,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,"nhanh A TANG 0,0101 con nhanh D GIAM 0,0083 tu k=2 den k=7"
+HV,HV5,83.0,45.0,dat,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,"so muc cua D giam khi k tang o 6 tren 9 thuoc, 3,096 xuong 2,923. Khong loc chan nghiem thi ro hon: 4,135 xuong 2,679"
+HV,HV6,83.0,40.0,truot,results/mic_bao_nhieu_dong_20270210/PREREGISTRATION_HV.md,results/mic_bao_nhieu_dong_20270210/cham_hv.txt,khong co nguong: D hon A o 15 tren 18 cap k thap va 25 tren 27 cap k cao
+HY,HY1,84.0,70.0,dat,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"tac dong chinh cua yeu to DONG len do phu co that: 7 tren 7 thuoc, trung binh +0,0754"
+HY,HY2,84.0,65.0,dat,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"tac dong chinh cua yeu to LOP len bo sot co that: 4 tren 5 thuoc, trung binh am 0,2059"
+HY,HY3,84.0,55.0,truot,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"CO tac dong cheo tu DONG sang BO SOT: am 0,0967, tuc 47% tac dong chinh, khong duoi mot phan ba. Nhung hieu chuan mua bot bo sot bang DE DAT (dam quyet mat 0,0437) chu khong bang phan biet"
+HY,HY4,84.0,55.0,dat,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"KHONG co tac dong cheo tu LOP sang DO PHU: +0,0005 tren nen tac dong chinh +0,0754, tuc 0,7%. Sua ham muc tieu sach hoan toan ve phia do phu"
+HY,HY5,84.0,45.0,truot,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"tuong tac +0,1746, lon hon nua tac dong chinh cua lop (0,1029): hai phep chua DUOI CONG TINH vi chung chua mot phan trung nhau"
+HY,HY6,84.0,60.0,dat,results/mic_giai_thua_20270211/PREREGISTRATION_HY.md,results/mic_giai_thua_20270211/cham_hy.txt,"nhanh ca hai tot nhat o CA HAI ket cuc: do phu 0,9192 va bo sot 0,0283"
+HZ,HZ1,85.0,55.0,truot,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"anh xa dac trung giau hon KHONG manh hon: do dong thuan gop theo ca GIAM tu 0,9428 xuong 0,9261, chi 2 tren 10 thuoc kha len. Theo quy tac doc chot truoc, dot nay KHONG tra loi duoc cau hoi cua phan bien"
+HZ,HZ2,85.0,65.0,dat,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"bac thang theo do pho bien con nguyen: nalidixic 1,000 tru gentamicin 0,031 bang 0,969. Nhung la bang chung YEU vi nhanh so sanh khong manh hon"
+HZ,HZ3,85.0,60.0,dat,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"cho vo theo dong con nguyen: do phu hai phia cua nhanh giau duoi 0,90 o 8 tren 10 thuoc"
+HZ,HZ4,85.0,45.0,dat,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"lam giau dac trung khong giam bo sot: no con TANG tu 0,3225 len 0,3549"
+HZ,HZ5,85.0,40.0,dat,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"nhanh giau cho do phu tot hon o 7 tren 10 thuoc (0,8707 len 0,8855) MA du doan diem te di. No mua do phu bang DE DAT: tap noi tu 2,43 len 2,51 muc. Cung mau hinh voi dot HY"
+HZ,HZ6,85.0,50.0,dat,results/mic_dac_trung_giau_20270213/PREREGISTRATION_HZ.md,results/mic_dac_trung_giau_20270213/cham_hz.txt,"thuat toan chon tam ho gene HOAN TOAN trong tap huan luyen tung o van tim lai dung cac ho ma dot HP tim bang tuong quan toan cuc, o 5 tren 5 thuoc doi chieu duoc"
+HAA,HAA1,86.0,60.0,truot,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"bo gia dinh ti le odds KHONG cho mo hinh manh hon, no YEU hon: do dong thuan gop theo ca 0,9428 xuong 0,7935, chi 2 tren 10 thuoc kha len. Theo quy tac doc, sau HAI lan thu that bai, cau hoi cua phan bien phai de vao phan Gioi han"
+HAA,HAA2,86.0,55.0,dat,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"B ha bo sot 0,1499 xuong 0,0210 (ban da loc), tuc giam 0,1289"
+HAA,HAA3,86.0,70.0,truot,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"bac thang chi con chenh 0,1093 thay vi 0,20. Nhung day la tren tap o DA LOC noi nalidixic chi con 8 ca khang thay vi 23: bac thang bi cat duoi boi chinh phep loc, khong phai bi mat"
+HAA,HAA4,86.0,65.0,dat,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"cho vo theo dong con nguyen: do phu hai phia cua B duoi 0,90 o 8 tren 10 thuoc"
+HAA,HAA5,86.0,45.0,truot,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"B THANG trong so can bang cua HS ve bo sot (0,0210 so voi 0,0390). Nhung no thang bang cach noi tap gan gap doi, nen theo cot gia no van la phep chua DAT NHAT trong ba (0,677 so voi 0,027 va 0,237)"
+HAA,HAA6,86.0,50.0,dat,results/mic_bo_ti_le_odds_20270215/PREREGISTRATION_HAA.md,results/mic_bo_ti_le_odds_20270215/cham_haa.txt,"B lam tap rong ra o 10 tren 10 thuoc, 2,37 len 3,63 muc. Va 19 trong 21 o bi chan nghiem loai la vi tap hai phia cua B phu tron luoi tren hon nua so bo gen"
+HAB,HAB1,87.0,55.0,truot,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"tang cuong gradient tren ham hop ly co kiem duyet nang log hop ly giu lai chi o 4 tren 10 thuoc. Theo quy tac doc, BA huong doc lap da thu va deu that bai, nen gioi han nay la KET QUA chu khong con la viec chua lam"
+HAB,HAB2,87.0,40.0,truot,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"do dong thuan chi tot len o 2 tren 10 thuoc, dung nhu ly do em dat tin thap: luoi chi co 6 toi 8 muc nen dinh hiem khi nhay du hop ly cai thien"
+HAB,HAB3,87.0,65.0,dat,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"bac thang con nguyen va rat ro: nalidixic 1,0000 tru gentamicin 0,0235 bang 0,9765, tinh tren ban KHONG LOC"
+HAB,HAB4,87.0,65.0,dat,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"cho vo theo dong con: do phu hai phia duoi 0,90 o 6 tren 10 thuoc"
+HAB,HAB5,87.0,55.0,dat,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"ti le be rong chi 1,011, tuc tang cuong KHONG noi tap (dot HAA 1,92, dot HZ 1,03). Day la cho no khac han hai lan thu truoc, va no sua lai tieu chi cua ca vong cung: khong phai mo hinh so voi hieu chuan, ma la NOI TAP hay KHONG"
+HAB,HAB6,87.0,45.0,dat,results/mic_tang_cuong_20270216/PREREGISTRATION_HAB.md,results/mic_tang_cuong_20270216/cham_hab.txt,"trung binh 170,1 vong, 72 tren 74 o dung it nhat mot cay, nen khong phai truong hop khong lam gi nen khong hong"
+HAC,HAC1,88.0,60.0,dat,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"do tan MIC TRONG dong bam so muc, rho 0,588 tren 258 o fold moi (tri hau nghiem cu 0,770, nen lui ve trung binh dung nhu cho truoc du lieu)"
+HAC,HAC2,88.0,65.0,dat,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"TRONG manh hon GIUA: 0,588 so voi 0,577. DAT theo dung chu, nhung chenh 0,0107 va bootstrap 4000 lan cho khoang 95 phan tram [am 0,0792, +0,1039] trum so khong, chieu giu duoc 57,3 phan tram. Nen KHONG nang M15 len khang dinh"
+HAC,HAC3,88.0,50.0,dat,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"ti le muc hiem, dai luong CAN nhan, bam cho hut phu o rho 0,336 (tri hau nghiem cu 0,299)"
+HAC,HAC4,88.0,55.0,truot,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"du doan no VAN duoi 0,30 nhu nam dai luong chua nhan. Sai: 0,336. Day la ket qua dang gia nhat cua dot: cho vo doan truoc duoc tu du lieu DA gan nhan va khong doan truoc duoc tu du lieu CHUA gan nhan"
+HAC,HAC5,88.0,60.0,dat,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"LAP LAI ket qua am chinh tren fold moi: ca nam dai luong chua nhan duoi 0,30, manh nhat 0,282 va doi dau so voi dot HR. AUC mien, phep kiem chuan cua nganh, yeu nhat: am 0,024 p 0,70"
+HAC,HAC6,88.0,65.0,dat,results/mic_bo_hai_dong_20270217/PREREGISTRATION_HAC.md,results/mic_bo_hai_dong_20270217/cham_hac.txt,"tran nhieu 0,969 tren fold moi, cao hon 0,804 cua dot HR vi moi o co tap test lon hon. Nen cho trong giua 0,282 va tran khong phai do thieu du lieu"
+HAD,HAD1,89,55,truot,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"du doan nua trong so cho bo sot khong cao hon 0,01 so voi can bang day du. Sai: chenh +0,0116 (0,0401 so voi 0,0285). Phep quet mo ta 22 o da noi 'dung cung', va do la mot cuc tri tim sau khi nhin du lieu. Quy tac doc chot truoc da viet san phai doi chu the nao"
+HAD,HAD2,89,80,dat,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"ti so be rong o nua trong so 0,9993 so voi 1,0657 o can bang day du, tuc nua trong so gan nhu KHONG noi tap"
+HAD,HAD3,89,65,dat,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"gia moi don vi 0,128 so voi 0,159, nen khuyen nghi khong bi go khoi ban thao, chi phai doi chu"
+HAD,HAD4,89,55,dat,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"gia tang don dieu qua bon he so: 0,128; 0,159; 0,780; 2,067"
+HAD,HAD5,89,60,dat,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"tuong quan hang be rong voi gia TRONG mot phep chua van 1,000, tren 107 o thay vi 22. Nen M22 len chot truoc: quan he ay sach hon khi o trong mot phep chua (1,000) so voi giua bon phep chua (0,800)"
+HAD,HAD6,89,60,dat,results/mic_do_manh_trong_so_20270218/PREREGISTRATION_HAD.md,results/mic_do_manh_trong_so_20270218/cham_had.txt,"gia o he so 2,0 gap 16,1 lan gia o 0,5, tuc qua muc can bang thi gia no chu khong tang tu tu"
+HAF,HAF1,90,85,dat,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,"gop moi dong, nhom THIEU co che bi bo sot 0,2174 so voi 0,0141 o nhom MANG, tren 631 bo gene"
+HAF,HAF2,90,60,dat,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,"song TRONG Saintpaul: 0,0591 so voi 0,0105, ti so 5,66. Day la cai dot nay sinh ra de hoi, vi Saintpaul dong 29 tren 46 ca thieu co che"
+HAF,HAF3,90,80,dat,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,"song o bay dong kia gop lai: 0,4874 so voi 0,0147, ti so 33,11"
+HAF,HAF4,90,65,khong_phai_phep_thu,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,"Breslow Day: chi 2 dong (Heidelberg, Saintpaul) co tu 3 bo gene o CA HAI nhom, nguong doi 4 dong. Nhom thieu co che qua nho o hau het cac dong: Infantis 1, Montevideo 1, Newport 2, Anatum 0, Kentucky 0"
+HAF,HAF5,90,70,khong_phai_phep_thu,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,cung ly do voi HAF4
+HAF,HAF6,90,60,dat,results/mic_phan_tang_co_che_20270220/PREREGISTRATION_HAF.md,results/mic_phan_tang_co_che_20270220/cham_haf.txt,"ti so trong Saintpaul 5,66 NHO HON ti so bay dong kia 33,11, nen dong dong gop nhieu ca thieu co che nhat lai la dong co hieu ung yeu nhat; thien lech neu co thi theo huong lam hieu ung trong NHO di"
+HAJ,HAJ1,91,65,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"danh muc allele dung: nhom thieu co che 24 ca bi bo sot 0,3333 so voi 0,0099 o nhom mang, nhanh co trong so"
+HAJ,HAJ2,91,50,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"ti so nguy co 33,7, manh hon 22,9 cua ban do sai FAM_DRUG"
+HAJ,HAJ3,91,55,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"trong so lop cat 71 phan tram bo sot o nhom mang, 11 phan tram o nhom thieu"
+HAJ,HAJ4,91,85,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"doi chac cua duong ong so voi quy tac gene DUNG la 178 xet nghiem moi ca khang bat them (1.782 loi goi chac lay 10 ca), khong phai 48"
+HAJ,HAJ5,91,75,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"quy tac gene theo danh muc allele co loi goi chac 0,9286, cao hon 0,9035 cua ban do sai"
+HAJ,HAJ6,91,60,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAJ.md,results/mic_sua_danh_muc_20270221/cham_haj.txt,"bay dong ngoai Saintpaul: thieu co che 0,5714 so voi 0,0185, 11 bo gene thieu"
+HAK,HAK1,91,75,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAK.md,results/mic_sua_danh_muc_20270221/cham_hak.txt,"ghep quy tac gene voi duong ong: loi goi chac 0,7487, chi mat 17 tren 9.999 so voi duong ong mot minh"
+HAK,HAK2,91,60,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAK.md,results/mic_sua_danh_muc_20270221/cham_hak.txt,"phep ghep bat them 6 ca khang voi gia 3 xet nghiem moi ca, so voi 178 cua duong ong so voi quy tac"
+HAK,HAK3,91,55,dat,results/mic_sua_danh_muc_20270221/PREREGISTRATION_HAK.md,results/mic_sua_danh_muc_20270221/cham_hak.txt,phep ghep troi duong ong mot minh o ca 6 tren 6 thuoc
+HAG,HAG1,91,70,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R trung binh theo o 0,9264 tren 82 o, vach 0,88"
+HAG,HAG2,91,80,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R 0,9264 so voi S 0,8758"
+HAG,HAG3,91,60,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"hieu R tru S 0,0506, vach 0,03"
+HAG,HAG4,91,55,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"ti le o co do phu R tu 0,85: 0,8659 (71 tren 82), vach 0,80"
+HAG,HAG5,91,60,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R bo sot 49 tren 1065 = 0,0460, vach 0,05; DAT NHO Typhimurium: bo Typhimurium thi 34 tren 302 = 0,1126"
+HAG,HAG6,91,80,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R 0,0460 so voi S 0,0563 (60 ca); khoang cach nho hon han bo mot serovar trong cohort (HY gop 0,0122 so voi 0,1167)"
+HAG,HAG7,91,60,truot,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R gentamicin bo sot 23 tren 199 = 0,1156, vach 0,10; Senftenberg bo sot 15 tren 34, bo Senftenberg thi 8 tren 165 = 0,0485"
+HAG,HAG8,91,65,truot,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R dam quyet 10022 tren 14683 = 0,6826, vach 0,70; Typhimurium 0,5083, bo Typhimurium 0,8039; chan doan HAU NGHIEM (hag_chan_doan.txt): tat trong so ti so mat do thi dam quyet 0,7919, bo sot 50 ca; phan roi o Typhimurium nam o ciprofloxacin, amoxicillin clavulanic va chloramphenicol, KHONG o cefoxitin"
+HAG,HAG9,91,85,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"R 0,6826 so voi S 0,8307"
+HAG,HAG10,91,65,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"duoi min 0,0366 (3 o), vach 0,10"
+HAG,HAG11,91,55,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"trong [min, max] 0,8049, tren max 0,1585; ky vong hoan doi 0,7644; vach 0,70"
+HAG,HAG12,91,60,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"doi chung 0,9450 tren 25 o, moi 0,9264"
+HAG,HAG13,91,30,dat,results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md,results/mic_kiem_dinh_ngoai_20270221/cham_hag.txt,"thap nhat: IIIa 18:z4,z23:- 0,8563; IIIa 0,8563, hang 1 tren 10; cao nhat Muenchen 0,9762"
+HAH,HAH1,91,85,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"vme crc_bien_chia_10 0,7908, crc_bien_gop_10 0,8621; can ca hai > 0,30"
+HAH,HAH2,91,65,truot,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"vme 0,1558 (98 tren 629), 40 o, 5 thuoc; can <= 0,1; p nhi thuc 0,0000"
+HAH,HAH3,91,55,truot,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"vme 0,1178 (72 tren 611), 38 o, 5 thuoc; can <= 0,05; p nhi thuc 0,0000"
+HAH,HAH4,91,60,truot,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"O_ca_hai(0,1): 32 o, 584 ca khang; vme chia 0,1336 (78), gop 0,1644 (96); dam quyet chia 0,9170, gop 0,8818"
+HAH,HAH5,91,55,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"O_ca_hai(0,05): 24 o, 509 ca khang; vme chia 0,0806 (41), gop 0,0766 (39); dam quyet chia 0,5515, gop 0,8426"
+HAH,HAH6,91,70,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,khac o 3 tren 4 thuoc: amoxicillin/clavulanic acid: crc 5 / phu 3 tren 152; cefoxitin: crc 32 / phu 2 tren 132; chloramphenicol: crc 3 / phu 3 tren 66; gentamicin: crc 32 / phu 5 tren 256
+HAH,HAH7,91,60,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"Spearman 0,964 (p 0,0005) tren 7 nhanh: khuyen_nghi 1,262/1,191, phu_chia_10 1,038/0,202, phu_chia_05 1,214/0,933, phu_gop_10 1,031/0,159, phu_gop_05 1,230/1,099, crc_lop_chia_05 1,867/10,392, crc_lop_gop_05 1,330/28,461"
+HAH,HAH8,91,60,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"dam quyet crc_lop_gop_05 0,8500 so voi khuyen_nghi 0,7397 tren 24 o, 4968 bo gen; vme 0,1278 so voi 0,0167"
+HAH,HAH9,91,70,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"nalidixic: dam quyet crc_lop_gop_10 0,3655 so voi khuyen_nghi 0,9296 tren 8 o, 1677 bo gen; vme 0,0435 so voi 0,1739"
+HAH,HAH10,91,65,dat,results/mic_kiem_soat_rui_ro_20270221/PREREGISTRATION_HAH.md,results/mic_kiem_soat_rui_ro_20270221/cham_hah.txt,"1 tren 4 thuoc vuot 0,05: amoxicillin/clavulanic acid: rr 0,0272; cefoxitin: rr 0,0525; chloramphenicol: rr 0,0394; gentamicin: rr 0,0388"
+HAI,HAI1,91,90,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"gcn nang log hop ly giu lai tren 4 / 10 thuoc (can 6 de la manh hon); trung binh -1,0003 -> -1,0786"
+HAI,HAI2,91,75,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"mlp nang log hop ly giu lai tren 6 / 10 thuoc; trung binh -1,0003 -> -1,0040"
+HAI,HAI3,91,80,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"gcn hon do thi xao giu bac tren 5 / 10 thuoc, chenh trung binh -0,0258"
+HAI,HAI4,91,75,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do thi rong hon gcn tren 7 / 10 thuoc, chenh gcn tru don -0,0942"
+HAI,HAI5,91,60,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do dong thuan gop gcn 0,9359 so voi tuyen tinh 0,9428"
+HAI,HAI6,91,55,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"ti so be rong P1 cua gcn 0,948"
+HAI,HAI7,91,55,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do phu P2 cua gcn cach tuyen tinh khong qua 0,03 tren 8 / 10 thuoc"
+HAI,HAI8,91,45,khong_phai_phep_thu,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"bo sot gop P1 doi 0,0261; gia moi don vi khong xac dinh, duong Hinh 5 du bao -0,011"
+HAI,HAI9,91,35,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"bo sot gop P1 0,1080 -> 0,1341"
+HAI,HAI10,91,50,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"tuong quan hang loi theo o gcn voi tang cuong 0,161"
+HAO,HAO1,91,70,dat,results/mic_bay_thuoc_20270222/PREREGISTRATION_HAO.md,results/mic_bay_thuoc_20270222/cham_hao.txt,"bay thuoc, nhan dung: phep ghep bo sot 13 tren 868, tuc 0,0150, dung bang nguong 0,015"
+HAO,HAO2,91,70,dat,results/mic_bay_thuoc_20270222/PREREGISTRATION_HAO.md,results/mic_bay_thuoc_20270222/cham_hao.txt,"phep ghep mat 0,0015 ti le loi goi chac (17 tren 11.563) so voi duong ong mot minh"
+HAO,HAO3,91,65,dat,results/mic_bay_thuoc_20270222/PREREGISTRATION_HAO.md,results/mic_bay_thuoc_20270222/cham_hao.txt,"phep ghep troi duong ong mot minh o ca bay thuoc, ke ca sulfisoxazole noi ca hai cung bo sot 5"
+HAO,HAO4,91,60,dat,results/mic_bay_thuoc_20270222/PREREGISTRATION_HAO.md,results/mic_bay_thuoc_20270222/cham_hao.txt,"nhom thieu co che bi bo sot 0,4333 so voi 0,0072 o nhom mang, ti so 60,5"
+HAO,HAO5,91,70,dat,results/mic_bay_thuoc_20270222/PREREGISTRATION_HAO.md,results/mic_bay_thuoc_20270222/cham_hao.txt,"quy tac gene theo danh muc allele co loi goi chac 0,9183 tren bay thuoc"
+HAP,HAP1,91,55,dat,results/mic_mlp_xac_nhan_20270222/PREREGISTRATION_HAP.md,results/mic_mlp_xac_nhan_20270222/cham_hap.txt,"muoi serovar moi, nhan dung: mang mot lop an bo sot 69 tren 2.172, tuyen tinh 70; hon dung mot ca"
+HAP,HAP2,91,70,dat,results/mic_mlp_xac_nhan_20270222/PREREGISTRATION_HAP.md,results/mic_mlp_xac_nhan_20270222/cham_hap.txt,"dam quyet cua mang 0,7115 so voi 0,6826 cua tuyen tinh, cao hon 0,0289, khong thap hon"
+HAP,HAP3,91,75,dat,results/mic_mlp_xac_nhan_20270222/PREREGISTRATION_HAP.md,results/mic_mlp_xac_nhan_20270222/cham_hap.txt,"do phu theo o 0,9204 so voi 0,9275, cach 0,0071 tren 82 o"
+HAP,HAP4,91,50,dat,results/mic_mlp_xac_nhan_20270222/PREREGISTRATION_HAP.md,results/mic_mlp_xac_nhan_20270222/cham_hap.txt,ngoai Typhimurium bo sot 46 so voi 48 tren 664 ca khang
+HAP,HAP5,91,40,truot,results/mic_mlp_xac_nhan_20270222/PREREGISTRATION_HAP.md,results/mic_mlp_xac_nhan_20270222/cham_hap.txt,"giam tuong doi chi 1,4 phan tram (69 so voi 70), duoi vach 20; bo sulfisoxazole thi doi chieu, 51 so voi 49"
+HAQ,HAQ1,91,65,dat,results/mic_diem_van_hanh_20270222/PREREGISTRATION_HAQ.md,results/mic_diem_van_hanh_20270222/cham_haq.txt,"phep ghep mat nhieu nhat 0,0051 loi goi chac so voi duong ong cung alpha, o alpha 0,40"
+HAQ,HAQ2,91,55,dat,results/mic_diem_van_hanh_20270222/PREREGISTRATION_HAQ.md,results/mic_diem_van_hanh_20270222/cham_haq.txt,"o alpha 0,20, 0,30 va 0,40 phep ghep bo sot 16, 16, 17 (duoi 30 cua quy tac) va goi chac 0,8595, 0,8839, 0,8947"
+HAQ,HAQ3,91,50,truot,results/mic_diem_van_hanh_20270222/PREREGISTRATION_HAQ.md,results/mic_diem_van_hanh_20270222/cham_haq.txt,"phep ghep o alpha 0,05 bo sot 12, tren vach 10"
+HAQ,HAQ4,91,55,dat,results/mic_diem_van_hanh_20270222/PREREGISTRATION_HAQ.md,results/mic_diem_van_hanh_20270222/cham_haq.txt,"phep ghep o alpha 0,20 bo sot 16 va goi chac 0,8595, troi duong ong o alpha 0,10 (19 va 0,7593)"
+HAL,HAL1,91,80,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"R bo sot 70/2172 = 0,0322, vach 0,05"
+HAL,HAL2,91,75,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"R bo sot sulfisoxazole 21/1088 = 0,0193, vach 0,05"
+HAL,HAL3,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,R bo sot 70 ca so voi quy tac 49
+HAL,HAL4,91,65,truot,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"ghep bo sot 41/2172 = 0,0189, vach 0,0150"
+HAL,HAL5,91,80,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"mat chac 32/14683 = 0,0022, vach 0,02"
+HAL,HAL6,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"gia 32/29 = 1,10 loi goi moi ca, vach 10"
+HAL,HAL7,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"troi o 7 tren 7 thuoc; gia tren ca nhay lon nhat 0,0014"
+HAL,HAL8,91,65,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"troi o 10 tren 10 nhom; gia tren ca nhay lon nhat 0,0015 (Senftenberg)"
+HAL,HAL9,91,85,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,ghep 41 so voi S 81
+HAL,HAL10,91,60,truot,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"doi chung ghep bo sot 24/502 = 0,0478, vach 0,03"
+HAL,HAL11,91,70,dat,results/mic_ghep_ngoai_20270222/PREREGISTRATION_HAL.md,results/mic_ghep_ngoai_20270222/cham_hal.txt,"S bo sot 81/2172 = 0,0373, vach 0,05"
+HAN,HAN1,91,85,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"tang cuong, bo sot nhan dung 0,0684 so voi nen 0,0808"
+HAN,HAN2,91,70,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia tang cuong nhan dung 0,229 so voi 0,053"
+HAN,HAN3,91,90,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"bo ti le odds, bo sot nhan dung 0,0274 so voi nen 0,0808"
+HAN,HAN4,91,70,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia bo ti le odds nhan dung 0,948 so voi 0,677"
+HAN,HAN5,91,80,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"ti so be rong nhan dung 1,011 / 1,066 / 1,247 / 1,922"
+HAN,HAN6,91,45,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia nhan dung 0,229 / 0,027 / 0,275 / 0,948"
+HAN,HAN7,91,65,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"Pearson nhan dung 0,965 (cu 0,993)"
+HAN,HAN8,91,55,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia trong so can bang nhan dung 0,027, tang cuong 0,229"
+HAN,HAN9,91,60,truot,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia trong so can bang 0,02738 -> 0,02740; nguong 0,027 la so cu lam tron nen theo quy tac dem 32 cham truot (theo chu thi dat)"
+HAN,HAN10,91,50,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia gop cheo dong cong trong so nhan dung 0,275 so voi 0,237"
+HAR,HAR1,91,75,dat,results/mic_diem_van_hanh_ngoai_20270222/PREREGISTRATION_HAR.md,results/mic_diem_van_hanh_ngoai_20270222/cham_har.txt,"muoi serovar moi: phep ghep o alpha 0,20 goi chac 0,7584, tren 0,6826 cua duong ong o 0,10"
+HAR,HAR2,91,50,dat,results/mic_diem_van_hanh_ngoai_20270222/PREREGISTRATION_HAR.md,results/mic_diem_van_hanh_ngoai_20270222/cham_har.txt,"phep ghep o alpha 0,20 bo sot 42 tren 2.172, khong qua 45"
+HAR,HAR3,91,55,truot,results/mic_diem_van_hanh_ngoai_20270222/PREREGISTRATION_HAR.md,results/mic_diem_van_hanh_ngoai_20270222/cham_har.txt,"phep ghep o alpha 0,40 goi chac 0,7969, duoi vach 0,80"
+HAR,HAR4,91,60,dat,results/mic_diem_van_hanh_ngoai_20270222/PREREGISTRATION_HAR.md,results/mic_diem_van_hanh_ngoai_20270222/cham_har.txt,"phep ghep o alpha 0,40 bo sot 43, it hon 49 cua quy tac; duong ong mot minh o 0,40 bo sot 629"
+HAM,HAM1,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"sulfisoxazole bo sot 0,0136 (pho bien 0,1451); lon nhat o thuoc pho bien >= 0,05: 0,0214"
+HAM,HAM2,91,60,truot,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"cefoxitin bo sot 0,0229 -> 0,0214"
+HAM,HAM3,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"theo thuoc 0,2712, gop 0,0784, ti so 3,46"
+HAM,HAM4,91,95,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"bay so: 0,9029->0,9029; 0,1009->0,1009; 0,8493->0,8493; 1,0->1,0; 0,5625->0,5625; 0,0139->0,0139; 0,0157->0,0157"
+HAM,HAM5,91,75,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"A 0,3230->0,2712; B 0,0390->0,0347; D 0,0852->0,0732; E 0,0297->0,0269; 6 thuoc"
+HAM,HAM6,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"chac B 0,8741, D 0,8355; khoang cach 0,0209->0,0386"
+HAM,HAM7,91,75,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 0,8433->0,8433; 01 0,8421->0,8421; 10 0,9170->0,9170; 11 0,9192->0,9181"
+HAM,HAM8,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 0,3308->0,2777; 01 0,0377->0,0336; 10 0,1469->0,1238; 11 0,0283->0,0250; tap B 6 thuoc"
+HAM,HAM9,91,90,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"HY1 7/7; HY4 |-0,0001| vs 0,0250"
+HAM,HAM10,91,65,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"do phu 10 0,9170, 11 0,9181; bo sot 01 0,0336, 11 0,0250"
+HAM,HAM11,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"tuong tac +0,1453; DONG cheo -0,0812; HY3 TRUOT, HY5 TRUOT"
+HAM,HAM12,91,60,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"gia 01 0,0274->0,0274; ti so be rong 01 1,0674->1,0661"
+HAM,HAM13,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"gia 10 0,2374->0,2753; ti so be rong 10 1,2469->1,2469"
+HAM,HAM14,91,55,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"ti so gia 8,67->10,05"
+HAM,HAM14b,91,90,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"ti so gia 10,05; can >= 5"
+HAM,HAM15,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 1/7, 11 6/7"
+HAM,HAM16,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,lat: khong

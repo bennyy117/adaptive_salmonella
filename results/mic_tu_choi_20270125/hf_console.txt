@@ -1,0 +1,30 @@
+
+=== amoxicillin/clavulanic acid: 1615 bo gen, 7 bac luoi
+
+=== ampicillin: 1677 bo gen, 7 bac luoi
+
+=== azithromycin: 963 bo gen, 6 bac luoi
+
+=== cefoxitin: 1676 bo gen, 7 bac luoi
+
+=== ceftiofur: 1675 bo gen, 7 bac luoi
+
+=== ceftriaxone: 1675 bo gen, 10 bac luoi
+
+=== chloramphenicol: 1677 bo gen, 6 bac luoi
+
+=== ciprofloxacin: 1677 bo gen, 8 bac luoi
+
+=== gentamicin: 1677 bo gen, 8 bac luoi
+
+=== nalidixic acid: 1677 bo gen, 8 bac luoi
+
+=== streptomycin: 998 bo gen, 7 bac luoi
+
+=== sulfisoxazole: 1564 bo gen, 6 bac luoi
+
+=== tetracycline: 1677 bo gen, 5 bac luoi
+
+=== trimethoprim/sulfamethoxazole: 1615 bo gen, 6 bac luoi
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_tu_choi_20270125\hf_do_tin.csv va C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_tu_choi_20270125\hf_theo_fold.csv

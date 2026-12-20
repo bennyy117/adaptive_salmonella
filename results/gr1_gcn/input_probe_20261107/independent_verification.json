@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "metric_cases_recomputed": 55,
+  "oof_prediction_instances": 44880,
+  "observed_drug_train_samples": 816,
+  "group_overlap_across_folds": 0,
+  "original_holdout_evaluations": 0,
+  "protected_source_files_unchanged": true,
+  "verifier_sha256": "6f78692436654fa83e1c7d251ee4a427b06856aba5e02c552029cf127f77291a"
+}

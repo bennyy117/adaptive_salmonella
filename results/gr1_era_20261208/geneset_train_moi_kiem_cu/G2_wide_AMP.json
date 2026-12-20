@@ -1,0 +1,90 @@
+{
+  "rung": "G2_wide",
+  "drug": "AMP",
+  "seed": 42,
+  "epochs": 200,
+  "best_epoch": 46,
+  "tau_prior": 0.14018692076206207,
+  "parameters": 4064,
+  "elapsed_seconds": 6.238685369491577,
+  "torch_version": "2.12.1+cpu",
+  "n_vocabulary": 4063,
+  "embedding_dim": 64,
+  "set_size_median": 927.0,
+  "set_size_max": 1347,
+  "accessory_sha256": "795435f0208aca44057c20d1aac3760c3045f0963f820bc020c1148da8fc2165",
+  "use_set": false,
+  "attention": {
+    "attention": false
+  },
+  "wide": true,
+  "shuffle": false,
+  "train": {
+    "bce": 0.01111160158368286,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "n": 642,
+    "n_pos": 90,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 90,
+      "fp": 0,
+      "fn": 0,
+      "tn": 552,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "vme": 0.0,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.14018692076206207,
+      "tp": 90,
+      "fp": 5,
+      "fn": 0,
+      "tn": 547,
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1": 0.972972972972973,
+      "accuracy": 0.9922118380062306,
+      "vme": 0.0,
+      "me": 0.009057971014492754
+    },
+    "max_probability": 0.9999220371246338
+  },
+  "validation": {
+    "bce": 0.09363104465981605,
+    "auroc": 0.9971751412429378,
+    "average_precision": 0.9880952380952381,
+    "n": 71,
+    "n_pos": 12,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 9,
+      "fp": 0,
+      "fn": 3,
+      "tn": 59,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "accuracy": 0.9577464788732394,
+      "vme": 0.25,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.14018692076206207,
+      "tp": 11,
+      "fp": 1,
+      "fn": 1,
+      "tn": 58,
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1": 0.9166666666666666,
+      "accuracy": 0.971830985915493,
+      "vme": 0.08333333333333333,
+      "me": 0.01694915254237288
+    },
+    "max_probability": 0.999643087387085
+  }
+}

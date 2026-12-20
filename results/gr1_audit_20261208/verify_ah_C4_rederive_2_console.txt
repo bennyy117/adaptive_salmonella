@@ -1,0 +1,51 @@
+====================================================================================================
+PHAN 6. p chinh xac muc bo gen (don vi = khoi bo gen x nhom, 14 so voi 125)
+====================================================================================================
+so khoi: 139 | khong gene 14 | co gene 125
+  tom tat = trung vi cac o cua bo gen: p hoan vi CHINH XAC cua tong hang = 230389945778 / 5858652555217490976 = 3.93e-08 | tiem can = 6.37e-07
+  tom tat = trung binh cac o cua bo gen: p hoan vi CHINH XAC cua tong hang = 193556284989 / 5858652555217490976 = 3.3e-08 | tiem can = 5.81e-07
+  tom tat = o cao nhat cua bo gen: p hoan vi CHINH XAC cua tong hang = 40246387630 / 5858652555217490976 = 6.87e-09 | tiem can = 1.31e-07
+  bo bo gen co mat o ca hai nhom (13 so voi 124), tom tat = tv: p chinh xac = 2.29e-07
+  bo gen khong gene va su kien (so hieu mau lien nhau gop lai):
+       spec  cum  n_o       tv  su_kien
+2015AM-0169  167    2 0.000000        0
+2015AM-0171  174    2 0.029023        0
+2015AM-0361  174    1 0.014493        1
+2015AM-0362  174    1 0.026163        1
+2015AM-2808  219    2 0.031963        2
+2015AM-3013  219    4 0.025198        3
+2015AM-3278  219    3 0.031963        4
+2015AM-3339  174    1 0.031884        5
+2015AM-3587  174    2 0.023188        6
+2016AM-1392  174    1 0.031884        7
+2016AM-2416  174    1 0.031884        8
+2016AM-2417  174    1 0.031884        8
+2016AM-3908  251    1 0.000000        9
+2019AM-3554  174    7 0.008696       10
+  gop thanh 11 su kien so voi 125 bo gen co gene: p chinh xac = 1.59e-06
+
+====================================================================================================
+PHAN 7. Thong ke muc o (tong hang cua 29 so voi 491 o), nhung hoan vi nhan theo khoi bo gen: 40 trieu lan
+====================================================================================================
+z quan sat = -7.976; z nho nhat gap trong 40,000,000 lan hoan vi = -9.465
+so lan z <= quan sat: 7 -> p = 2e-07 (can tren 95% neu 0 lan trung: 7.5e-08)
+
+====================================================================================================
+PHAN 8. Vi sao phep hoan vi cua kiem toan vien ra 2e-4 toi 4e-4: thong ke la TRUNG VI GOP cua nhom
+====================================================================================================
+trung vi gop cua 29 o khong gene (dung nhom): 0.0262 | neu gop ca 6 o co gene cua 2016AM-3908 vao: 0.0319 (34 o)
+hoan vi 200,000 lan, thong ke = trung vi gop:
+  theo khoi (139 khoi, quan sat 0.0262): 2 lan -> p = 1.5e-05
+  theo bo gen nhu kiem toan vien (138 bo gen, quan sat 0.0319): 31 lan -> p = 0.00016
+  trung vi gop chi doi hoi mot nua so o cua nhom nam o dong nhay, nen no yeu hon tong hang; ca hai deu hop le.
+
+====================================================================================================
+PHAN 9. Trong cung mot cum: hai loai o co khac nhau khong
+====================================================================================================
+  cum 167: khong gene 2 o tv 0.0000 | khong co o co gene
+  cum 174: khong gene 17 o (9 bo gen) tv 0.0262 | co gene 25 o (13 bo gen) tv 0.0145 | thuoc chung ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET']: ti le bang nhau tung thuoc = True
+  cum 219: khong gene 9 o (3 bo gen) tv 0.0320 | co gene 23 o (7 bo gen) tv 0.0184 | thuoc chung ['AMP', 'CHL', 'FIS', 'TET']: ti le bang nhau tung thuoc = True
+  cum 251: khong gene 1 o (1 bo gen) tv 0.0000 | co gene 32 o (7 bo gen) tv 0.8333 | thuoc chung []: ti le bang nhau tung thuoc = True
+  chi hai cum lon 174 va 219: khong gene n=26 tv=0.0290 | co gene n=48 tv=0.0184 | Mann Whitney mot phia (khong gene thap hon) p = 0.906
+
+xong, 147 giay

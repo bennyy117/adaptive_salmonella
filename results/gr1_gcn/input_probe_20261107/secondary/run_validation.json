@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "n_predictions": 16320,
+  "n_model_evaluations": 60,
+  "elapsed_seconds": 6.558997869491577,
+  "warnings": 0,
+  "original_validation_used": false,
+  "original_test_used": false,
+  "output_sha256": {
+    "warnings.csv": "f49ee9ad51275f82470598e9090a5d358cbf614d1693ec75f2ca51968596b8c5",
+    "oof_predictions.csv.gz": "ec2afb5e47b2d15bc50b9c1d2d5204973f8562396fb96151b253608d5b272255",
+    "config.json": "f4eede94947f2aae3bc00fa19c8a9361ada7396ce005029edf8e99d546421a31",
+    "metrics.csv": "3022f220de545304a6634581ffdfa9c60ae90228f2bef0ff397dac02bfddffad",
+    "representative_audit.json": "71044e728da21f8fbfe297f41c6c61e5a634d872ac1ac965feb2cbd9e0f01a61",
+    "fold_metrics.csv": "43637163b63bc7de13a1b3ecf40d34223b0f6aa98055917eea9ad6c56e1127a4"
+  }
+}

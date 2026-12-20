@@ -1,0 +1,34 @@
+                         FN_mo                     auc           
+ban               DI, khong bo DL, bo 0,3 DI, khong bo DL, bo 0,3
+thuoc serovar                                                    
+AMP   Anatum               2.0        2.0        0.906      0.906
+      Enteritidis          3.0        3.0        0.943      0.968
+      Heidelberg           0.0        7.0        0.996      0.994
+      Infantis             2.0        2.0        0.975      0.986
+      Kentucky             0.0        0.0        1.000      1.000
+      Montevideo           0.0        0.0        1.000      1.000
+      Newport              1.0        1.0        1.000      1.000
+      Saintpaul            4.0        4.0        0.988      0.988
+CHL   Anatum               2.0        2.0        0.773      0.577
+      Enteritidis          0.0        2.0        1.000      0.987
+      Heidelberg           3.0        3.0        0.947      0.996
+      Infantis            19.0        4.0        0.579      0.973
+      Kentucky             0.0        0.0          NaN        NaN
+      Montevideo           1.0        1.0        0.996      0.992
+      Newport              1.0        0.0        1.000      1.000
+      Saintpaul            0.0        0.0          NaN        NaN
+
+bo sot ky vong gop theo thuoc:
+ban    DI, khong bo  DL, bo 0,3
+thuoc                          
+AMP            12.0        19.0
+CHL            26.0        12.0
+
+luat bo sot gop hai thuoc: 13
+CHL o Infantis, dien tich ROC: DI 0,5787 -> DL 0.9726
+
+============================== cham du doan
+DL1 du doan: CHL duoi 26,0 -> 12.00 -> dat
+DL2 du doan: CHL o Infantis cao hon 0,5787 -> 0.9726 -> dat
+DL3 du doan: AMP trong vong 5 o cua 12,0 -> 19.00 -> TRUOT
+DL4 du doan: van bo sot nhieu hon 13 cua luat -> 31.00 -> dat

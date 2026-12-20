@@ -1,0 +1,211 @@
+thuoc,nhom,bien_the,n,n_khang,so_chac,bo_sot_so,dinh_luoi
+nalidixic acid,Agona,R_day_du,109,1,106,0,3
+nalidixic acid,Derby,R_day_du,137,2,130,0,3
+nalidixic acid,Hadar,R_day_du,319,2,317,0,2
+nalidixic acid,"I 4,[5],12:i:-",R_day_du,119,1,114,0,0
+nalidixic acid,"IIIa 18:z4,z23:-",R_day_du,92,0,92,0,0
+nalidixic acid,Muenchen,R_day_du,83,2,82,1,0
+nalidixic acid,Reading,R_day_du,152,0,152,0,0
+nalidixic acid,Schwarzengrund,R_day_du,142,0,142,0,0
+nalidixic acid,Senftenberg,R_day_du,96,0,93,0,0
+nalidixic acid,Typhimurium,R_day_du,867,2,856,0,6
+nalidixic acid,Agona,R_tat_trong_so,109,1,106,0,2
+nalidixic acid,Derby,R_tat_trong_so,137,2,130,0,2
+nalidixic acid,Hadar,R_tat_trong_so,319,2,316,0,2
+nalidixic acid,"I 4,[5],12:i:-",R_tat_trong_so,119,1,113,0,0
+nalidixic acid,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0,92,0,0
+nalidixic acid,Muenchen,R_tat_trong_so,83,2,81,0,0
+nalidixic acid,Reading,R_tat_trong_so,152,0,152,0,0
+nalidixic acid,Schwarzengrund,R_tat_trong_so,142,0,142,0,0
+nalidixic acid,Senftenberg,R_tat_trong_so,96,0,87,0,0
+nalidixic acid,Typhimurium,R_tat_trong_so,867,2,858,0,5
+nalidixic acid,Agona,R_tat_can_bang,109,1,108,0,1
+nalidixic acid,Derby,R_tat_can_bang,137,2,135,1,2
+nalidixic acid,Hadar,R_tat_can_bang,319,2,319,2,0
+nalidixic acid,"I 4,[5],12:i:-",R_tat_can_bang,119,1,119,1,0
+nalidixic acid,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0,92,0,0
+nalidixic acid,Muenchen,R_tat_can_bang,83,2,83,2,0
+nalidixic acid,Reading,R_tat_can_bang,152,0,152,0,0
+nalidixic acid,Schwarzengrund,R_tat_can_bang,142,0,142,0,0
+nalidixic acid,Senftenberg,R_tat_can_bang,96,0,96,0,0
+nalidixic acid,Typhimurium,R_tat_can_bang,867,2,864,2,3
+amoxicillin/clavulanic acid,Agona,R_day_du,109,15,53,1,44
+amoxicillin/clavulanic acid,Derby,R_day_du,137,12,27,0,66
+amoxicillin/clavulanic acid,Hadar,R_day_du,319,4,201,1,4
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_day_du,119,5,67,0,5
+amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",R_day_du,92,0,91,0,1
+amoxicillin/clavulanic acid,Muenchen,R_day_du,83,0,83,0,0
+amoxicillin/clavulanic acid,Reading,R_day_du,151,6,132,0,6
+amoxicillin/clavulanic acid,Schwarzengrund,R_day_du,142,4,128,1,3
+amoxicillin/clavulanic acid,Senftenberg,R_day_du,96,11,54,0,18
+amoxicillin/clavulanic acid,Typhimurium,R_day_du,868,378,161,4,411
+amoxicillin/clavulanic acid,Agona,R_tat_trong_so,109,15,85,1,13
+amoxicillin/clavulanic acid,Derby,R_tat_trong_so,137,12,121,0,12
+amoxicillin/clavulanic acid,Hadar,R_tat_trong_so,319,4,203,1,3
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_tat_trong_so,119,5,67,0,5
+amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0,91,0,1
+amoxicillin/clavulanic acid,Muenchen,R_tat_trong_so,83,0,83,0,0
+amoxicillin/clavulanic acid,Reading,R_tat_trong_so,151,6,132,0,6
+amoxicillin/clavulanic acid,Schwarzengrund,R_tat_trong_so,142,4,128,1,3
+amoxicillin/clavulanic acid,Senftenberg,R_tat_trong_so,96,11,54,0,14
+amoxicillin/clavulanic acid,Typhimurium,R_tat_trong_so,868,378,434,5,374
+amoxicillin/clavulanic acid,Agona,R_tat_can_bang,109,15,54,1,44
+amoxicillin/clavulanic acid,Derby,R_tat_can_bang,137,12,34,0,66
+amoxicillin/clavulanic acid,Hadar,R_tat_can_bang,319,4,184,1,4
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_tat_can_bang,119,5,67,0,7
+amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0,91,0,1
+amoxicillin/clavulanic acid,Muenchen,R_tat_can_bang,83,0,83,0,0
+amoxicillin/clavulanic acid,Reading,R_tat_can_bang,151,6,128,0,6
+amoxicillin/clavulanic acid,Schwarzengrund,R_tat_can_bang,142,4,128,1,3
+amoxicillin/clavulanic acid,Senftenberg,R_tat_can_bang,96,11,54,0,19
+amoxicillin/clavulanic acid,Typhimurium,R_tat_can_bang,868,378,2,1,442
+chloramphenicol,Agona,R_day_du,109,5,104,0,5
+chloramphenicol,Derby,R_day_du,137,2,135,1,2
+chloramphenicol,Hadar,R_day_du,319,0,319,0,0
+chloramphenicol,"I 4,[5],12:i:-",R_day_du,119,1,119,1,0
+chloramphenicol,"IIIa 18:z4,z23:-",R_day_du,92,0,92,0,0
+chloramphenicol,Muenchen,R_day_du,84,0,84,0,0
+chloramphenicol,Reading,R_day_du,152,3,149,0,3
+chloramphenicol,Schwarzengrund,R_day_du,142,0,142,0,0
+chloramphenicol,Senftenberg,R_day_du,96,8,91,3,5
+chloramphenicol,Typhimurium,R_day_du,867,50,616,3,126
+chloramphenicol,Agona,R_tat_trong_so,109,5,103,0,5
+chloramphenicol,Derby,R_tat_trong_so,137,2,136,1,1
+chloramphenicol,Hadar,R_tat_trong_so,319,0,319,0,0
+chloramphenicol,"I 4,[5],12:i:-",R_tat_trong_so,119,1,119,1,0
+chloramphenicol,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0,92,0,0
+chloramphenicol,Muenchen,R_tat_trong_so,84,0,84,0,0
+chloramphenicol,Reading,R_tat_trong_so,152,3,149,0,3
+chloramphenicol,Schwarzengrund,R_tat_trong_so,142,0,142,0,0
+chloramphenicol,Senftenberg,R_tat_trong_so,96,8,91,3,5
+chloramphenicol,Typhimurium,R_tat_trong_so,867,50,819,3,48
+chloramphenicol,Agona,R_tat_can_bang,109,5,104,0,5
+chloramphenicol,Derby,R_tat_can_bang,137,2,135,1,2
+chloramphenicol,Hadar,R_tat_can_bang,319,0,319,0,0
+chloramphenicol,"I 4,[5],12:i:-",R_tat_can_bang,119,1,119,1,0
+chloramphenicol,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0,92,0,0
+chloramphenicol,Muenchen,R_tat_can_bang,84,0,84,0,0
+chloramphenicol,Reading,R_tat_can_bang,152,3,149,0,3
+chloramphenicol,Schwarzengrund,R_tat_can_bang,142,0,142,0,0
+chloramphenicol,Senftenberg,R_tat_can_bang,96,8,91,3,5
+chloramphenicol,Typhimurium,R_tat_can_bang,867,50,738,3,126
+ciprofloxacin,Agona,R_day_du,109,0,13,0,49
+ciprofloxacin,Derby,R_day_du,136,1,8,0,110
+ciprofloxacin,Hadar,R_day_du,317,0,155,0,153
+ciprofloxacin,"I 4,[5],12:i:-",R_day_du,119,0,11,0,53
+ciprofloxacin,"IIIa 18:z4,z23:-",R_day_du,91,0,70,0,14
+ciprofloxacin,Muenchen,R_day_du,83,0,48,0,35
+ciprofloxacin,Reading,R_day_du,151,0,150,0,1
+ciprofloxacin,Schwarzengrund,R_day_du,133,0,132,0,0
+ciprofloxacin,Senftenberg,R_day_du,95,0,47,0,7
+ciprofloxacin,Typhimurium,R_day_du,864,0,14,0,848
+ciprofloxacin,Agona,R_tat_trong_so,109,0,106,0,3
+ciprofloxacin,Derby,R_tat_trong_so,136,1,129,0,7
+ciprofloxacin,Hadar,R_tat_trong_so,317,0,313,0,4
+ciprofloxacin,"I 4,[5],12:i:-",R_tat_trong_so,119,0,113,0,6
+ciprofloxacin,"IIIa 18:z4,z23:-",R_tat_trong_so,91,0,90,0,0
+ciprofloxacin,Muenchen,R_tat_trong_so,83,0,81,0,2
+ciprofloxacin,Reading,R_tat_trong_so,151,0,150,0,1
+ciprofloxacin,Schwarzengrund,R_tat_trong_so,133,0,133,0,0
+ciprofloxacin,Senftenberg,R_tat_trong_so,95,0,91,0,4
+ciprofloxacin,Typhimurium,R_tat_trong_so,864,0,352,0,246
+ciprofloxacin,Agona,R_tat_can_bang,109,0,35,0,36
+ciprofloxacin,Derby,R_tat_can_bang,136,1,11,0,58
+ciprofloxacin,Hadar,R_tat_can_bang,317,0,208,0,26
+ciprofloxacin,"I 4,[5],12:i:-",R_tat_can_bang,119,0,44,0,0
+ciprofloxacin,"IIIa 18:z4,z23:-",R_tat_can_bang,91,0,9,0,0
+ciprofloxacin,Muenchen,R_tat_can_bang,83,0,74,0,0
+ciprofloxacin,Reading,R_tat_can_bang,151,0,151,0,0
+ciprofloxacin,Schwarzengrund,R_tat_can_bang,133,0,133,0,0
+ciprofloxacin,Senftenberg,R_tat_can_bang,95,0,37,0,0
+ciprofloxacin,Typhimurium,R_tat_can_bang,864,0,77,0,588
+gentamicin,Agona,R_day_du,109,17,88,1,16
+gentamicin,Derby,R_day_du,137,14,115,0,18
+gentamicin,Hadar,R_day_du,319,39,199,2,36
+gentamicin,"I 4,[5],12:i:-",R_day_du,119,12,107,0,12
+gentamicin,"IIIa 18:z4,z23:-",R_day_du,92,19,71,0,21
+gentamicin,Muenchen,R_day_du,83,4,81,2,2
+gentamicin,Reading,R_day_du,152,15,137,1,15
+gentamicin,Schwarzengrund,R_day_du,142,9,132,1,7
+gentamicin,Senftenberg,R_day_du,96,34,77,15,11
+gentamicin,Typhimurium,R_day_du,866,36,821,1,37
+gentamicin,Agona,R_tat_trong_so,109,17,93,1,15
+gentamicin,Derby,R_tat_trong_so,137,14,120,0,17
+gentamicin,Hadar,R_tat_trong_so,319,39,283,3,36
+gentamicin,"I 4,[5],12:i:-",R_tat_trong_so,119,12,107,0,12
+gentamicin,"IIIa 18:z4,z23:-",R_tat_trong_so,92,19,71,0,21
+gentamicin,Muenchen,R_tat_trong_so,83,4,81,2,2
+gentamicin,Reading,R_tat_trong_so,152,15,137,1,15
+gentamicin,Schwarzengrund,R_tat_trong_so,142,9,132,1,9
+gentamicin,Senftenberg,R_tat_trong_so,96,34,77,15,12
+gentamicin,Typhimurium,R_tat_trong_so,866,36,824,1,35
+gentamicin,Agona,R_tat_can_bang,109,17,93,1,15
+gentamicin,Derby,R_tat_can_bang,137,14,119,0,18
+gentamicin,Hadar,R_tat_can_bang,319,39,274,3,36
+gentamicin,"I 4,[5],12:i:-",R_tat_can_bang,119,12,107,0,12
+gentamicin,"IIIa 18:z4,z23:-",R_tat_can_bang,92,19,71,0,21
+gentamicin,Muenchen,R_tat_can_bang,83,4,81,2,2
+gentamicin,Reading,R_tat_can_bang,152,15,137,1,14
+gentamicin,Schwarzengrund,R_tat_can_bang,142,9,132,1,7
+gentamicin,Senftenberg,R_tat_can_bang,96,34,77,15,11
+gentamicin,Typhimurium,R_tat_can_bang,866,36,821,1,34
+cefoxitin,Agona,R_day_du,109,13,96,1,9
+cefoxitin,Derby,R_day_du,137,12,125,0,12
+cefoxitin,Hadar,R_day_du,319,3,316,1,3
+cefoxitin,"I 4,[5],12:i:-",R_day_du,119,5,114,0,5
+cefoxitin,"IIIa 18:z4,z23:-",R_day_du,92,0,91,0,1
+cefoxitin,Muenchen,R_day_du,83,0,83,0,0
+cefoxitin,Reading,R_day_du,151,6,145,0,6
+cefoxitin,Schwarzengrund,R_day_du,142,4,139,1,3
+cefoxitin,Senftenberg,R_day_du,96,11,85,0,11
+cefoxitin,Typhimurium,R_day_du,866,297,490,7,371
+cefoxitin,Agona,R_tat_trong_so,109,13,96,1,13
+cefoxitin,Derby,R_tat_trong_so,137,12,125,0,12
+cefoxitin,Hadar,R_tat_trong_so,319,3,316,1,3
+cefoxitin,"I 4,[5],12:i:-",R_tat_trong_so,119,5,114,0,5
+cefoxitin,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0,91,0,1
+cefoxitin,Muenchen,R_tat_trong_so,83,0,83,0,0
+cefoxitin,Reading,R_tat_trong_so,151,6,145,0,6
+cefoxitin,Schwarzengrund,R_tat_trong_so,142,4,139,1,3
+cefoxitin,Senftenberg,R_tat_trong_so,96,11,85,0,11
+cefoxitin,Typhimurium,R_tat_trong_so,866,297,491,7,371
+cefoxitin,Agona,R_tat_can_bang,109,13,96,1,9
+cefoxitin,Derby,R_tat_can_bang,137,12,125,0,8
+cefoxitin,Hadar,R_tat_can_bang,319,3,316,1,2
+cefoxitin,"I 4,[5],12:i:-",R_tat_can_bang,119,5,114,0,5
+cefoxitin,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0,91,0,1
+cefoxitin,Muenchen,R_tat_can_bang,83,0,83,0,0
+cefoxitin,Reading,R_tat_can_bang,151,6,145,0,6
+cefoxitin,Schwarzengrund,R_tat_can_bang,142,4,139,1,3
+cefoxitin,Senftenberg,R_tat_can_bang,96,11,85,0,11
+cefoxitin,Typhimurium,R_tat_can_bang,866,297,495,7,371
+sulfisoxazole,Agona,R_day_du,102,0,46,0,56
+sulfisoxazole,Derby,R_day_du,137,0,75,0,62
+sulfisoxazole,Hadar,R_day_du,295,0,246,0,49
+sulfisoxazole,"I 4,[5],12:i:-",R_day_du,110,0,51,0,59
+sulfisoxazole,"IIIa 18:z4,z23:-",R_day_du,91,0,69,0,22
+sulfisoxazole,Muenchen,R_day_du,81,0,45,0,36
+sulfisoxazole,Reading,R_day_du,133,0,101,0,32
+sulfisoxazole,Schwarzengrund,R_day_du,138,0,127,0,11
+sulfisoxazole,Senftenberg,R_day_du,90,0,64,0,26
+sulfisoxazole,Typhimurium,R_day_du,830,0,106,0,724
+sulfisoxazole,Agona,R_tat_trong_so,102,0,46,0,56
+sulfisoxazole,Derby,R_tat_trong_so,137,0,75,0,62
+sulfisoxazole,Hadar,R_tat_trong_so,295,0,246,0,49
+sulfisoxazole,"I 4,[5],12:i:-",R_tat_trong_so,110,0,51,0,59
+sulfisoxazole,"IIIa 18:z4,z23:-",R_tat_trong_so,91,0,69,0,22
+sulfisoxazole,Muenchen,R_tat_trong_so,81,0,45,0,36
+sulfisoxazole,Reading,R_tat_trong_so,133,0,101,0,32
+sulfisoxazole,Schwarzengrund,R_tat_trong_so,138,0,127,0,11
+sulfisoxazole,Senftenberg,R_tat_trong_so,90,0,64,0,26
+sulfisoxazole,Typhimurium,R_tat_trong_so,830,0,106,0,724
+sulfisoxazole,Agona,R_tat_can_bang,102,0,46,0,56
+sulfisoxazole,Derby,R_tat_can_bang,137,0,75,0,62
+sulfisoxazole,Hadar,R_tat_can_bang,295,0,246,0,49
+sulfisoxazole,"I 4,[5],12:i:-",R_tat_can_bang,110,0,51,0,59
+sulfisoxazole,"IIIa 18:z4,z23:-",R_tat_can_bang,91,0,69,0,22
+sulfisoxazole,Muenchen,R_tat_can_bang,81,0,45,0,36
+sulfisoxazole,Reading,R_tat_can_bang,133,0,101,0,32
+sulfisoxazole,Schwarzengrund,R_tat_can_bang,138,0,127,0,11
+sulfisoxazole,Senftenberg,R_tat_can_bang,90,0,64,0,26
+sulfisoxazole,Typhimurium,R_tat_can_bang,830,0,106,0,724

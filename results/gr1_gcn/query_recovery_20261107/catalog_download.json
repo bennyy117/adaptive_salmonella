@@ -1,0 +1,93 @@
+{
+  "version": "2026-10-29.1",
+  "base_url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/",
+  "plan_sha256": "b0aaadbce749d8e33a3b31cec32c62a487a46c7cf9819f75f504154727d29900",
+  "files": {
+    "version.txt": {
+      "bytes": 13,
+      "sha256": "c1a62817c6022142cdeb7c2e746759059f24538795e29609af3e718ec02de8f0"
+    },
+    "database_format_version.txt": {
+      "bytes": 6,
+      "sha256": "8fb33dadbe981cf5847df269c10c2a3fe107f2b269d5ccb6db37d1f61ffc3bba"
+    },
+    "AMRProt.fa": {
+      "bytes": 4732322,
+      "sha256": "c60040cddf242e012601cc50beb295bcb4e721d290b8d9fe9e1992034902319f"
+    },
+    "ReferenceGeneCatalog.txt": {
+      "bytes": 2350805,
+      "sha256": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+    },
+    "AMRProt-mutation.tsv": {
+      "bytes": 207256,
+      "sha256": "d883ca3d9189200ddab5f7e8831ddc075c41bd0e735bdc4c446a80caf1f12a50"
+    },
+    "AMRProt-susceptible.tsv": {
+      "bytes": 8080,
+      "sha256": "5e98b47833a4770e2262a91ef23474c40b53b8acd0aea196f26f287a98978bb0"
+    },
+    "AMRProt-suppress.tsv": {
+      "bytes": 494,
+      "sha256": "2b713905b359b464260526bde24ab53218a1f7c59f1c020d49fc3338d7293697"
+    }
+  },
+  "http_provenance": [
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/version.txt",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/version.txt",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:14.187633+00:00",
+      "bytes": 13,
+      "sha256": "c1a62817c6022142cdeb7c2e746759059f24538795e29609af3e718ec02de8f0"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/database_format_version.txt",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/database_format_version.txt",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:15.364968+00:00",
+      "bytes": 6,
+      "sha256": "8fb33dadbe981cf5847df269c10c2a3fe107f2b269d5ccb6db37d1f61ffc3bba"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/AMRProt.fa",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/AMRProt.fa",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:25.384973+00:00",
+      "bytes": 4732322,
+      "sha256": "c60040cddf242e012601cc50beb295bcb4e721d290b8d9fe9e1992034902319f"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/ReferenceGeneCatalog.txt",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/ReferenceGeneCatalog.txt",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:32.259366+00:00",
+      "bytes": 2350805,
+      "sha256": "396ccc7b02ad9e56219abed6da513648b5f08259878ab3f8fdc3a6558ad55592"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/AMRProt-mutation.tsv",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/AMRProt-mutation.tsv",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:35.037975+00:00",
+      "bytes": 207256,
+      "sha256": "d883ca3d9189200ddab5f7e8831ddc075c41bd0e735bdc4c446a80caf1f12a50"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/AMRProt-susceptible.tsv",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/AMRProt-susceptible.tsv",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:35.798883+00:00",
+      "bytes": 8080,
+      "sha256": "5e98b47833a4770e2262a91ef23474c40b53b8acd0aea196f26f287a98978bb0"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-10-29.1/AMRProt-suppress.tsv",
+      "path": "data/gr1_gcn/query_recovery_20261107/catalog/2026-10-29.1/AMRProt-suppress.tsv",
+      "cached": false,
+      "retrieved_utc": "2026-11-07T07:00:36.563222+00:00",
+      "bytes": 494,
+      "sha256": "2b713905b359b464260526bde24ab53218a1f7c59f1c020d49fc3338d7293697"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+============================== N them dung mot ho, chon tren bay serovar, do tren serovar giu lai
+64 o (thuoc, serovar giu lai)
+       o  f1_sua  f1_them  loi ho_hay_chon
+thuoc                                     
+AMP    8  0.9710   0.9710  0.0      blaFOX
+AUG    5  0.9956   0.9956  0.0      blaFOX
+AXO    8  0.8733   0.8733  0.0        parC
+CHL    6  0.8516   0.8516  0.0       khong
+FIS    8  0.8741   0.8741  0.0       khong
+FOX    8  0.9207   0.9207  0.0        parC
+GEN    8  0.7655   0.7655  0.0       khong
+NAL    5  0.8173   0.8173  0.0    blaCTX-M
+TET    8  0.9751   0.9751  0.0       khong
+N1 du doan: nhieu nhat 1 trong 10 thuoc loi tu 0,02 -> [] (0 thuoc) -> dat
+ho duoc chon o moi thuoc:
+  AMP: {'blaFOX': 7, 'khong': 1}
+  AUG: {'blaFOX': 4, 'khong': 1}
+  AXO: {'parC': 7, 'khong': 1}
+  CHL: {'khong': 6}
+  FIS: {'khong': 8}
+  FOX: {'parC': 7, 'khong': 1}
+  GEN: {'khong': 8}
+  NAL: {'blaCTX-M': 4, 'khong': 1}
+  TET: {'khong': 8}
+============================== doi chieu: cung phep quet nhung bat dau tu danh muc GOC
+       f1_goc  f1_them     loi
+thuoc                         
+AMP    0.9710   0.9710  0.0000
+AUG    0.9956   0.9956  0.0000
+AXO    0.8184   0.8184  0.0000
+CHL    0.8516   0.8516  0.0000
+FIS    0.8741   0.8741  0.0000
+FOX    0.9207   0.9207  0.0000
+GEN    0.4894   0.5049  0.0156
+NAL    0.8173   0.8173  0.0000
+TET    0.9751   0.9751  0.0000
+tong F1 trung binh ngoai mau: danh muc goc 0.857 | goc cong mot ho 0.8587 | danh muc sua 0.8938 | sua cong mot ho 0.8938

@@ -1,0 +1,31 @@
+      cohort  bo_nhom_trong thuoc  n_nhom  so_cap  cap_lech   ti_le
+      noi bo          False   AMP      83  420117     10836 0.02579
+      noi bo          False   AUG      73  417975       923 0.00221
+      noi bo          False   AXO      83  420117       914 0.00218
+      noi bo          False   CHL      81  413732      1820 0.00440
+      noi bo          False   FIS      83  420117      6369 0.01516
+      noi bo          False   FOX      83  419146       913 0.00218
+      noi bo          False   TET      83  416467      8131 0.01952
+ngoai cohort          False   AMP     280   91164       979 0.01074
+ngoai cohort          False   AUG      91    5217         0 0.00000
+ngoai cohort          False   AXO     246   64640       572 0.00885
+ngoai cohort          False   CHL     276   89741       213 0.00237
+ngoai cohort          False   FIS     238   59152       853 0.01442
+ngoai cohort          False   FOX     245   63961       234 0.00366
+ngoai cohort          False   TET     280   90101      1729 0.01919
+
+gop bay thuoc chinh:
+                             so_cap  cap_lech     ti_le
+cohort       bo_nhom_trong                             
+ngoai cohort False           463976      4580  0.009871
+             True            165139       589  0.003567
+noi bo       False          2927671     29906  0.010215
+             True             12441        44  0.003537
+
+san cua dot AZ (131 cap BioSample cung asm_acc): 0,0033
+
+============================== cham du doan
+DO1 du doan: ngoai cohort cao hon 0,0033 -> 0.00987 -> dat
+DO2 du doan: duoi 0,10 -> 0.00987 -> dat
+DO3 du doan: bo nhom trong allele thi ti le cao hon -> 0.00357 so 0.00987 -> TRUOT
+DO4 du doan: noi bo thap hon ngoai cohort -> 0.01021 so 0.00987 -> TRUOT

@@ -1,0 +1,10 @@
+drug,serovar,genome,genes,set_mg_L,set_levels,upper_bound_mg_L,confident_susceptible,measured,truly_resistant,outcome
+chloramphenicol,Newport,590.12677,none,4 to 8,2,8,True,4,False,"confident, correct"
+chloramphenicol,Newport,590.13443,none,4 to 8,2,8,True,8,False,"confident, correct"
+chloramphenicol,Newport,590.12479,"aph, blaCMY, floR, sul, tet",2 to 64,6,64,False,>32,True,"flagged, correct"
+chloramphenicol,Newport,590.12186,"aph, blaCMY, floR, sul, tet",2 to 64,6,64,False,>32,True,"flagged, correct"
+nalidixic acid,Infantis,28901.24543,"aph, blaCTX-M, blaTEM, sul, tet",2 to 4,2,4,True,>64,True,MISSED
+nalidixic acid,Infantis,595.39,"aac, aadA, sul, tet",2 to 32,3,4,True,2,False,"confident, correct"
+nalidixic acid,Infantis,595.36,none,2 to 32,3,4,True,4,False,"confident, correct"
+nalidixic acid,Infantis,595.68,"aac, aph, blaCTX-M, dfrA, floR, gyrA, sul, tet",1 to 64,7,64,False,>32,True,"flagged, correct"
+nalidixic acid,Infantis,590.12601,"aac, aadA, aph, blaCTX-M, dfrA, floR, fosA, gyrA, sul, tet",32 to 64,2,64,False,>32,True,"flagged, correct"

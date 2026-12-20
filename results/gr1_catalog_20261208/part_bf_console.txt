@@ -1,0 +1,79 @@
+o nguon MIC xet duoc: 11092 | bo vi nhieu gia tri MIC: 0 | thuoc: 8
+o khang 1733 | o nhay 9359 | bo sot 38 | bao nham 51
+
+============================== o KHANG theo khoang cach toi nguong khang (d = log2 MIC tru log2 nguong)
+     o  bo_sot  ti_le_bo_sot
+d                           
+0  313      11        0.0351
+1  735      11        0.0150
+2  639      14        0.0219
+3   33       0        0.0000
+4   13       2        0.1538
+
+============================== o NHAY theo khoang cach toi nguong khang
+       o  bao_nham  ti_le_bao_nham
+d                                 
+-6   400         1          0.0025
+-5  1737        10          0.0058
+-4  3086         9          0.0029
+-3  2291         9          0.0039
+-2  1834        17          0.0093
+-1    11         5          0.4545
+
+============================== o khang va bo sot theo thuoc va theo d
+      size                   sum             
+d        0    1    2   3   4   0  1   2  3  4
+thuoc                                        
+AMP      1  393    0   0   0   1  6   0  0  0
+AXO      5    5   61  33  13   1  0   3  0  2
+CHL      1   46    0   0   0   0  0   0  0  0
+FIS    187    0    0   0   0   5  0   0  0  0
+FOX     48   58    0   0   0   1  0   0  0  0
+GEN     65  143    0   0   0   2  2   0  0  0
+NAL      2   13    0   0   0   0  1   0  0  0
+TET      4   77  578   0   0   1  2  11  0  0
+
+============================== cham du doan
+BF1 du doan: ti le bo sot o d bang 0 lon it nhat gap doi o d tu 1 -> 0.0351 (11/313) so voi 0.0190 (27/1420) -> TRUOT
+BF2 du doan: tu mot nua o bo sot nam o d bang 0 -> 0.2895 (11/38) -> TRUOT
+BF3 du doan: ti le bao nham o d bang tru 1 lon it nhat gap doi o d tu tru 2 tro xuong -> 0.4545 (5/11) so voi 0.0049 (46/9348) -> dat
+BF4 du doan: hinh ay dung o it nhat 4 trong 7 thuoc -> 5 tren 7 thuoc do duoc (AMP 1.000 so voi 0.015, AXO 0.200 so voi 0.045, CHL 0.000 so voi 0.000, FOX 0.021 so voi 0.000, TET 0.250 so voi 0.020, NAL 0.000 so voi 0.077, GEN 0.031 so voi 0.014) -> dat
+BF5 du doan (duoc thong tin tu dot AX): gentamicin co nhieu o khang o d bang 0 nhat -> FIS 187 (gentamicin 65) -> TRUOT
+BF6 du doan: o bo sot o bo gen trong allele co d trung vi lon hon o bo gen mang allele -> 1.0 (20 o) so voi 1.5 (18 o) -> TRUOT
+
+============================== HAU NGHIEM, khong cham
+(a) phan bo d cua o bo sot, tach theo trong allele:
+d      0  1  2  4
+trong            
+False  4  5  7  2
+True   7  6  7  0
+
+(b) phan bo d cua o bao nham, tach theo trong allele:
+d      -6  -5  -4  -3  -2  -1
+trong                        
+False   1  10   9   9  17   5
+
+(c) o khang nguon MIC nam dung o nguong (d bang 0): 313 tren 1733 = 0.1806; o nhay nam mot bac duoi nguong: 11 tren 9359 = 0.0012
+(d) neu bo het o co d bang 0 ra khoi phep cham, ti le bo sot con lai cua luat tren o nguon MIC: 27/1420 = 0.0190, so voi 38/1733 = 0.0219 khi giu lai
+(e) o bo sot co dau lon hon (nen d da cong 1): 25
+
+============================== LOI THIET KE CUA CHINH EM, va ban sua (hau nghiem, khong cham)
+Bang theo thuoc o tren cho thay `d` khong so sanh duoc giua cac thuoc: dai pha loang cua moi thuoc
+dung o mot cho khac nhau so voi nguong. Sulfisoxazole co 187 tren 187 o khang nam dung o d bang 0
+(dai dung o 512, bang dung nguong), con ampicillin co 393 tren 394 o khang nam o d bang 1 (dai dung
+o 64, mot bac tren nguong). Nen 'd bang 0' khong co nghia la 'sat nguong' ma la 'dai do dung o day'.
+Ban sua: voi moi thuoc, so o o BAC KHANG THAP NHAT quan sat duoc cua chinh thuoc ay voi cac bac cao hon.
+thuoc  bac_thap_nhat  o_bac_thap  bo_sot_bac_thap  ti_le_bac_thap  o_bac_cao  bo_sot_bac_cao  ti_le_bac_cao
+  AMP              0           1                1          1.0000        393               6         0.0153
+  AXO              0           5                1          0.2000        112               5         0.0446
+  CHL              0           1                0          0.0000         46               0         0.0000
+  FIS              0         187                5          0.0267          0               0            NaN
+  FOX              0          48                1          0.0208         58               0         0.0000
+  GEN              0          65                2          0.0308        143               2         0.0140
+  NAL              0           2                0          0.0000         13               1         0.0769
+  TET              0           4                1          0.2500        655              13         0.0198
+gop cac thuoc do duoc ca hai ben: bac thap nhat 6/126 = 0.0476 | bac cao hon 27/1420 = 0.0190 | ti so 2.50
+so thuoc co ti le bac thap nhat cao hon: 5 tren 7
+
+Mot han che nua: 25 trong 38 o bo sot co dau lon hon, tuc MIC that chi biet la 'tu bac sau tro len'.
+Voi nhung o ay `d` la chan duoi, nen moi con so o tren deu la chan duoi cua khoang cach that.

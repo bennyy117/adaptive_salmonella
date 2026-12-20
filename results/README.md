@@ -11,6 +11,16 @@ Các file:
 - `next_steps.csv`: thứ tự việc nên làm tiếp.
 - `notebook_inventory.csv`: inventory notebook tạo từ `scripts/build_project_inventory.py`.
 
+### Hai đợt ngày 08/12/2026
+
+- `gr1_catalog_20261208/`: soát toàn bộ danh mục (họ gene tới thuốc) trên nhãn đo của cohort ngoài.
+  Ba cặp liệt sai (`blaHERA` cho AXO, `gyrA` cho CIP, `aph` cho GEN) và một cặp thiếu (`ant` cho
+  GEN). Sửa bốn chỗ đó thì báo nhầm gộp ngoài mẫu tụt từ 0,0360 xuống 0,0067, và 84 phần trăm phần
+  hơn của mô hình học so với luật tra gene biến mất. Slide 57.
+- `gr1_era_20261208/`: chia theo thời kỳ thay vì chia ngẫu nhiên trên cohort nội bộ. Mức phạt tỉ lệ
+  với số chiều (+0,115 bỏ sót với 4.073 cột accessory, +0,014 với 30 cột họ gene), chỉ chạy một
+  chiều, và không đụng tới luật tra gene. Slide 58.
+
 ### Kết quả robustness/thống kê mới (từ notebook Y và Y2)
 
 - `ROBUSTNESS_SUMMARY.md`: bản tổng hợp để viết chương Results/Robustness. Kết luận chính: adaptive feature fusion **ngang bằng** paper-ready 50 về mặt thống kê (0/5 thuốc có ý nghĩa sau Holm), cả với module đơn giản (Y) lẫn module nâng cao của Direction O (Y2).

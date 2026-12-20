@@ -1,0 +1,126 @@
+ban ghi NDARO 39397, bo gen da hoi 6385, bo gen co ban ghi 6379
+
+nguon ky hieu (ban ghi): {np.str_('truong gene'): 909, np.str_('ma tham chieu'): 30617, np.str_('khong co'): 7871}
+
+bien the A: KHONG GAN DUOC 7952 ban ghi; trong do 3 ky hieu khac nhau (81 ban ghi) va 7871 ban ghi khong co ky hieu (34 menh de san pham)
+                                                                                                                                                             nhan        cach_A  ban_ghi  bo_gen
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family) @ Aminoglycoside 9-nucleotidyltransferase (EC 2.7.7.-) => ANT(9)-I khong ky hieu     5522    5521
+                                                                                                                    [san pham] Fosfomycin resistance protein FosA khong ky hieu     1209    1047
+                                                                  [san pham] Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X khong ky hieu      439     439
+                                                                   [san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family) khong ky hieu      201     122
+                                                                                                                                                             gyrA     khong gan       79      78
+                                                                                                                    [san pham] DNA gyrase subunit A (EC 5.99.1.3) khong ky hieu       66      65
+                                                                                                                  [san pham] Dihydrofolate reductase (EC 1.5.1.3) khong ky hieu       64      61
+[san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => APH(3'')-Ia (AadA family) @ Aminoglycoside 9-nucleotidyltransferase (EC 2.7.7.-) => ANT(9)-I khong ky hieu       55      55
+                                                                                                    [san pham] Tetracycline resistance, MFS efflux pump => Tet(A) khong ky hieu       44      22
+                                                                                                       [san pham] small multidrug resistance family (SMR) protein khong ky hieu       39      39
+                                                                                       [san pham] Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I khong ky hieu       36      34
+                                                                                [san pham] Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family khong ky hieu       32      32
+                                                                         [san pham] Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II khong ky hieu       29      29
+                                                                                       [san pham] Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family khong ky hieu       29      26
+                                                                                                                                  [san pham] hypothetical protein khong ky hieu       19      10
+                                                                                                        [san pham] Sensor protein BasS/PmrB (activates BasR/PmrA) khong ky hieu       18      18
+                                                                                          [san pham] Tetracycline resistance, ribosomal protection type => Tet(M) khong ky hieu       14       7
+                                                                                                       [san pham] Macrolide resistance, MFS efflux pump => Mef(B) khong ky hieu       12      11
+                                                                                                                [san pham] Transcriptional regulator, AcrR family khong ky hieu        6       6
+                                                                   [san pham] Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => APH(3'')-Ia (AadA family) khong ky hieu        5       3
+                                                             [san pham] Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type) khong ky hieu        4       4
+                                                                        [san pham] Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10 khong ky hieu        4       3
+                                                                        [san pham] Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein khong ky hieu        3       3
+                                                                                            [san pham] Chloramphenicol resistance, MFS efflux pump => CmlA family khong ky hieu        3       2
+                                                                                                               [san pham] Subclass B3 beta-lactamase (EC 3.5.2.6) khong ky hieu        3       3
+                                                                                   [san pham] Tetracycline resistance, tetracycline-inactivating enzyme => Tet(X) khong ky hieu        2       1
+                                                                           [san pham] 23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(42) khong ky hieu        2       1
+                                                                                                          [san pham] Lincosamide nucleotidyltransferase => Lnu(A) khong ky hieu        2       1
+                                                                                                     [san pham] Class A beta-lactamase (EC 3.5.2.6) => TEM family khong ky hieu        2       1
+                                                                                                               [san pham] Pentapeptide repeat protein QnrB family khong ky hieu        2       1
+                                                                              [san pham] Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id khong ky hieu        1       1
+                                                                                                                    [san pham] DNA gyrase subunit B (EC 5.99.1.3) khong ky hieu        1       1
+                                                                                                          [san pham] DNA topoisomerase IV subunit A (EC 5.99.1.3) khong ky hieu        1       1
+                                                                            [san pham] Vancomycin (or other glycopeptides) response regulator VanR => VanF/M-type khong ky hieu        1       1
+                                                                                                   [san pham] Class C beta-lactamase (EC 3.5.2.6) => BlaEC family khong ky hieu        1       1
+                                                                                                                                                             parC     khong gan        1       1
+                                                                                                                                                             gyrB     khong gan        1       1
+
+bien the B: KHONG GAN DUOC 123 ban ghi; trong do 0 ky hieu khac nhau (0 ban ghi) va 123 ban ghi khong co ky hieu (13 menh de san pham)
+                                                                                                nhan                                       cach_B  ban_ghi  bo_gen
+                                          [san pham] small multidrug resistance family (SMR) protein                                khong ky hieu       39      39
+                                                                     [san pham] hypothetical protein                                khong ky hieu       19      10
+                                           [san pham] Sensor protein BasS/PmrB (activates BasR/PmrA)                                khong ky hieu       18      18
+                             [san pham] Tetracycline resistance, ribosomal protection type => Tet(M)       B: san pham 'Tet(M)' khong co ung vien       14       7
+                                          [san pham] Macrolide resistance, MFS efflux pump => Mef(B)       B: san pham 'Mef(B)' khong co ung vien       12      11
+                                                   [san pham] Transcriptional regulator, AcrR family                                khong ky hieu        6       6
+[san pham] Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)                                khong ky hieu        4       4
+                                                  [san pham] Subclass B3 beta-lactamase (EC 3.5.2.6)                                khong ky hieu        3       3
+                      [san pham] Tetracycline resistance, tetracycline-inactivating enzyme => Tet(X)       B: san pham 'Tet(X)' khong co ung vien        2       1
+              [san pham] 23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(42)      B: san pham 'Erm(42)' khong co ung vien        2       1
+                                             [san pham] Lincosamide nucleotidyltransferase => Lnu(A)       B: san pham 'Lnu(A)' khong co ung vien        2       1
+               [san pham] Vancomycin (or other glycopeptides) response regulator VanR => VanF/M-type                                khong ky hieu        1       1
+                                      [san pham] Class C beta-lactamase (EC 3.5.2.6) => BlaEC family B: san pham 'BlaEC family' khong co ung vien        1       1
+
+ky hieu/menh de cham bay thuoc theo B (ban ghi >= 1):
+                                                                                           nhan           cach_A                     thuoc_A                                       cach_B                     thuoc_B  ban_ghi  bo_gen
+                                                                                           sul2      bang allele                         FIS                                  bang allele                         FIS     2162    1079
+                                                                                           sul1      bang allele                         FIS                                  bang allele                         FIS     1884     877
+                                                                                         blaCMY      bang allele     AMP AUG AXO CTX FOX TIO                                  bang allele     AMP AUG AXO CTX FOX TIO     1595     804
+                                                                                           floR      bang allele                         CHL                                  bang allele                         CHL      603     264
+[san pham] Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X    khong ky hieu                   KHONG GAN  B: san pham 'AAC(3)-II,III,IV,VI,VIII,IX,X'                         GEN      439     439
+                                                                                     aac(3)-VIa      bang allele                         GEN                                  bang allele                         GEN      439     439
+                                                                                     aac(3)-IId      bang allele                         GEN                                  bang allele                         GEN      264     129
+                                                                                     aac(3)-IVa      bang allele                         GEN                                  bang allele                         GEN      215      82
+                                                                                    ant(2'')-Ia      bang allele                     GEN KAN                                  bang allele                     GEN KAN      212     106
+                                                                                           qnrA bang NCBI cuc bo                     CIP NAL                             bang NCBI cuc bo                     CIP NAL      152      43
+                                                                                           qnrB bang NCBI cuc bo                     CIP NAL                             bang NCBI cuc bo                     CIP NAL       92      42
+                                                                                           gyrA        khong gan                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL       79      78
+                                                  [san pham] DNA gyrase subunit A (EC 5.99.1.3)    khong ky hieu                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL       66      65
+                                                                                           grdA      bang allele                         GEN                                  bang allele                         GEN       55      55
+                                                                                           sul3      bang allele                         FIS                                  bang allele                         FIS       36      18
+                                                                                          cmlA5      bang allele                         CHL                                  bang allele                         CHL       33      17
+              [san pham] Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family    khong ky hieu                   KHONG GAN                    B: san pham 'FloR family'                         CHL       32      32
+                                                                                     aac(6')-Ib bang NCBI cuc bo                         GEN                             bang NCBI cuc bo                         GEN       31      30
+       [san pham] Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II    khong ky hieu                   KHONG GAN          B: san pham 'AAC(6')-Ib/AAC(6')-II'                     GEN KAN       29      29
+                     [san pham] Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family    khong ky hieu                   KHONG GAN       B: san pham 'CMY/CMY-2/CFE/LAT family'     AMP AUG AXO CTX FOX TIO       29      26
+                                                                                          cmlA1      bang allele                         CHL                                  bang allele                         CHL       23      12
+                                                                                          catA1      bang allele                         CHL                                  bang allele                         CHL       11       7
+                                                                                     aac(3)-IIg      bang allele                         GEN                                  bang allele                         GEN        7       5
+                                                                                    aac(6')-IIc      bang allele                     GEN KAN                                  bang allele                     GEN KAN        7       5
+                                                                                          catA2      bang allele                         CHL                                  bang allele                         CHL        6       4
+                                                                                      aac(3)-Id      bang allele                         GEN                                  bang allele                         GEN        6       2
+                                                                                          qnrS1      bang allele                     CIP NAL                                  bang allele                     CIP NAL        6       2
+                                                                                          qnrB2      bang allele                     CIP NAL                                  bang allele                     CIP NAL        5       3
+      [san pham] Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10    khong ky hieu                   KHONG GAN                           B: san pham 'QnrB'                     CIP NAL        4       3
+      [san pham] Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein    khong ky hieu                   KHONG GAN B: san pham 'Sulfonamide resistance protein'                         FIS        3       3
+                          [san pham] Chloramphenicol resistance, MFS efflux pump => CmlA family    khong ky hieu                   KHONG GAN                    B: san pham 'CmlA family'                         CHL        3       2
+                                                                                           armA bang NCBI cuc bo                         GEN                             bang NCBI cuc bo                         GEN        2       1
+                                                                                       blaVIM-2 bang NCBI cuc bo AMP AUG AXO CTX FOX MEM TIO                             bang NCBI cuc bo AMP AUG AXO CTX FOX MEM TIO        2       1
+                                                                                      aac(3)-Ia bang NCBI cuc bo                         GEN                             bang NCBI cuc bo                         GEN        2       1
+                                             [san pham] Pentapeptide repeat protein QnrB family    khong ky hieu                   KHONG GAN                           B: san pham 'QnrB'                     CIP NAL        2       1
+                                                                                         blaFOX bang NCBI cuc bo     AMP AUG AXO CTX FOX TIO                             bang NCBI cuc bo     AMP AUG AXO CTX FOX TIO        2       1
+                                                  [san pham] DNA gyrase subunit B (EC 5.99.1.3)    khong ky hieu                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL        1       1
+                                        [san pham] DNA topoisomerase IV subunit A (EC 5.99.1.3)    khong ky hieu                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL        1       1
+                                                                                           parC        khong gan                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL        1       1
+                                                                                           gyrB        khong gan                   KHONG GAN              B: gene QRDR khong ghi dot bien                     CIP NAL        1       1
+
+bo gen huan luyen cohort co sp_gene va AMRFinderPlus: 1677
+bien_the  ma                       thuoc    n  mang_bvbrc  mang_amrfinder  ca_hai  chi_bvbrc  chi_amrfinder    kappa
+       A AUG amoxicillin/clavulanic acid 1677         149             149     149          0              0 1.000000
+       A FOX                   cefoxitin 1677         149             149     149          0              0 1.000000
+       A CHL             chloramphenicol 1677          67              68      67          0              1 0.992282
+       A CIP               ciprofloxacin 1677          13              25       8          5             17 0.415087
+       A NAL              nalidixic acid 1677          13              25       8          5             17 0.415087
+       A GEN                  gentamicin 1677         308             308     308          0              0 1.000000
+       A FIS               sulfisoxazole 1677         271             268     268          3              0 0.993368
+       B AUG amoxicillin/clavulanic acid 1677         149             149     149          0              0 1.000000
+       B FOX                   cefoxitin 1677         149             149     149          0              0 1.000000
+       B CHL             chloramphenicol 1677          68              68      68          0              0 1.000000
+       B CIP               ciprofloxacin 1677          29              25      24          5              1 0.887081
+       B NAL              nalidixic acid 1677          29              25      24          5              1 0.887081
+       B GEN                  gentamicin 1677         308             308     308          0              0 1.000000
+       B FIS               sulfisoxazole 1677         272             268     268          4              0 0.991171
+
+           so_dat  kappa_tb
+bien_the                  
+A              5  0.830832
+B              7  0.966476
+
+CHON bien the B; thuoc giu (kappa >= 0,80): ['amoxicillin/clavulanic acid', 'cefoxitin', 'chloramphenicol', 'ciprofloxacin', 'nalidixic acid', 'gentamicin', 'sulfisoxazole']; loai: []

@@ -1,0 +1,12 @@
+  nalidixic acid               (157s)
+  azithromycin                 (32s)
+  streptomycin                 (31s)
+  amoxicillin/clavulanic acid  (40s)
+  chloramphenicol              (101s)
+  ciprofloxacin                (17s)
+  gentamicin                   (63s)
+  ceftiofur                    (57s)
+  cefoxitin                    (61s)
+  sulfisoxazole                (20s)
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_ghep_20270205\hq_theo_o.csv  (80 o)

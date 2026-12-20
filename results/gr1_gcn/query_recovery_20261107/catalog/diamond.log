@@ -1,0 +1,174 @@
+diamond v2.2.8.188 (C) Max Planck Society for the Advancement of Science, Benjamin J. Buchfink, University of Tuebingen
+Documentation, support and updates available at http://www.diamondsearch.org
+Please cite: http://dx.doi.org/10.1038/s41592-021-01101-x Nature Methods (2021)
+
+#CPU threads: 2
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Database input file: /Users/nloan/Downloads/salmonella/data/gr1_gcn/query_recovery_20261107/catalog_search/references.faa
+Opening the database file...  [0.001s]
+Loading sequences...  [0.008s]
+Masking sequences...  [0.066s]
+Writing sequences...  [0.001s]
+Hashing sequences...  [0s]
+Loading sequences...  [0s]
+Writing trailer...  [0s]
+Closing the input file...  [0s]
+Closing the database file...  [0.009s]
+
+Database sequences  10160
+  Database letters  3455272
+     Database hash  8fa879d98daea71a899ac133dc5549ae
+        Total time  0.089000s
+diamond v2.2.8.188 (C) Max Planck Society for the Advancement of Science, Benjamin J. Buchfink, University of Tuebingen
+Documentation, support and updates available at http://www.diamondsearch.org
+Please cite: http://dx.doi.org/10.1038/s41592-021-01101-x Nature Methods (2021)
+
+#CPU threads: 2
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Temporary directory: /Users/nloan/Downloads/salmonella/data/gr1_gcn/query_recovery_20261107/catalog_search/
+#Target sequences to report alignments for: 25
+Opening the database...  [0.001s]
+Database: /Users/nloan/Downloads/salmonella/data/gr1_gcn/query_recovery_20261107/catalog_search/reference (type: Diamond database, sequences: 10'160, letters: 3'455'272, build version: 188)
+Block size = 400'000'000
+Opening the input file...  [0s]
+Opening the output file...  [0s]
+Loading query sequences...  [0s]
+Loaded 171'452 bytes from disk at 273.885 MB/s
+Masking queries...  [0.003s]
+Masked letters:   tantan: 758  seg: 0  motif: 0
+Algorithm: Double-indexed
+Building query histograms...  [0.004s]
+Seeking in database...  [0s]
+Loading reference sequences...  [0.003s]
+Masking reference...  [0.065s]
+Masked letters:   tantan: 32'702  seg: 0  motif: 0
+Initializing temporary storage...  [0.001s]
+Building reference histograms...  [0.088s]
+Allocating buffers...  [0s]
+Processing query block 1, reference block 1/1, shape 1/16.
+Building reference seed array...  [0.01s]
+Building query seed array...  [0s]
+Computing hash join...  [0.017s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 2/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.017s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.01s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 3/16.
+Building reference seed array...  [0.011s]
+Building query seed array...  [0s]
+Computing hash join...  [0.017s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 4/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 5/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 6/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 7/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 8/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 9/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 10/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 11/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 12/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.008s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 13/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 14/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 15/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Processing query block 1, reference block 1/1, shape 16/16.
+Building reference seed array...  [0.009s]
+Building query seed array...  [0s]
+Computing hash join...  [0.016s]
+Masking low complexity seeds...  [0s]
+Searching alignments...  [0.009s]
+Deallocating memory...  [0s]
+Deallocating buffers...  [0s]
+Clearing query masking...  [0s]
+Computing alignments...  [0.074s]
+Deallocating reference...  [0s]
+Loading reference sequences...  [0s]
+Deallocating buffers...  [0s]
+Deallocating queries...  [0s]
+Loading query sequences...  [0s]
+Closing the input file...  [0s]
+Closing the output file...  [0s]
+Closing the database...  [0s]
+Cleaning up...  [0s]
+Total time = 0.876s
+Reported 249 pairwise alignments, 249 HSPs.
+29 queries aligned.

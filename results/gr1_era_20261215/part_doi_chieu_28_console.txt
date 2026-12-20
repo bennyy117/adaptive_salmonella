@@ -1,0 +1,6 @@
+dem 28: 16 du doan, 15 phep thu that, 5 truot, 1 khong phai phep thu
+  do tin trung binh 63.3, ti le dat 0.6667, truot ky vong 5.5, Brier 0.2558
+dem 2 toi 28: 460 phep thu that, 142 truot, do tin trung binh 61.7, ti le dat 0.6913
+
+hieu chinh noi bo: 29906 cap, ti le ke nhau luoi co nhan 0.0362, luoi day 0.0014, so thuoc trung vi duoi 2: 1 va 0
+hieu chinh ngoai : 2970 cap, ti le ke nhau luoi co nhan 0.0040, luoi day 0.0040

@@ -1,0 +1,17 @@
+nut protein 810, ho gene 30, trung binh ho moi bo gen 0.86
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_identity_amr.py:60: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_identity_amr.py:60: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+AUG 1 val 0.43875 best 1 10s
+AUG 20 val 0.08559 best 20 193s
+AUG 40 val 0.07869 best 39 392s
+AUG 60 val 0.03726 best 59 590s
+AUG 80 val 0.03397 best 74 816s
+AUG 100 val 0.03246 best 100 1019s
+AUG 120 val 0.03109 best 120 1249s
+AUG 140 val 0.03309 best 136 1447s
+AUG 160 val 0.03599 best 154 1641s
+AUG 180 val 0.02861 best 169 1834s
+AUG 200 val 0.03274 best 189 2029s
+XONG AUG {"auroc": 0.9979195561719834, "f1": 0.9473684210526315, "best_epoch": 189}

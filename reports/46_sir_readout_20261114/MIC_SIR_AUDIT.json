@@ -1,0 +1,303 @@
+{
+  "criteria": {
+    "AMP": [
+      8,
+      32
+    ],
+    "AUG": [
+      8,
+      32
+    ],
+    "AXO": [
+      1,
+      4
+    ],
+    "CHL": [
+      8,
+      32
+    ],
+    "FOX": [
+      8,
+      32
+    ]
+  },
+  "rule_verification": [
+    {
+      "drug": "AMP",
+      "n": 1167,
+      "criteria": [
+        8,
+        32
+      ],
+      "mismatches_vs_source_conclusion": 0
+    },
+    {
+      "drug": "AUG",
+      "n": 1167,
+      "criteria": [
+        8,
+        32
+      ],
+      "mismatches_vs_source_conclusion": 0
+    },
+    {
+      "drug": "AXO",
+      "n": 1167,
+      "criteria": [
+        1,
+        4
+      ],
+      "mismatches_vs_source_conclusion": 0
+    },
+    {
+      "drug": "CHL",
+      "n": 1167,
+      "criteria": [
+        8,
+        32
+      ],
+      "mismatches_vs_source_conclusion": 0
+    },
+    {
+      "drug": "FOX",
+      "n": 1167,
+      "criteria": [
+        8,
+        32
+      ],
+      "mismatches_vs_source_conclusion": 0
+    }
+  ],
+  "conventions": [
+    "continuous model output compared directly with the criteria",
+    "model output first rounded to the nearest doubling dilution"
+  ],
+  "out_of_domain_rule": "a prediction that is not finite and positive stays in its own category and is never read as susceptible",
+  "rows": [
+    {
+      "drug": "AMP",
+      "convention": "continuous",
+      "n": 234,
+      "n_S": 194,
+      "n_I": 0,
+      "n_R": 40,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 26,
+      "R_to_S": 14,
+      "S_to_R": 2,
+      "S_to_I": 9,
+      "S_to_S": 183,
+      "vme_RS": 0.35,
+      "me_SR": 0.010309278350515464,
+      "exact_agreement": 0.782051282051282,
+      "classifier_vme_RS": 0.775,
+      "classifier_R_detected": 9,
+      "mic_R_detected": 0,
+      "min_prediction": 0.08590412
+    },
+    {
+      "drug": "AMP",
+      "convention": "dilution_rounded",
+      "n": 234,
+      "n_S": 194,
+      "n_I": 0,
+      "n_R": 40,
+      "out_of_domain": 0,
+      "R_to_R": 11,
+      "R_to_I": 14,
+      "R_to_S": 15,
+      "S_to_R": 3,
+      "S_to_I": 5,
+      "S_to_S": 186,
+      "vme_RS": 0.375,
+      "me_SR": 0.015463917525773196,
+      "exact_agreement": 0.8418803418803419,
+      "classifier_vme_RS": 0.775,
+      "classifier_R_detected": 9,
+      "mic_R_detected": 11,
+      "min_prediction": 0.0625
+    },
+    {
+      "drug": "AUG",
+      "convention": "continuous",
+      "n": 234,
+      "n_S": 206,
+      "n_I": 13,
+      "n_R": 15,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 11,
+      "R_to_S": 4,
+      "S_to_R": 0,
+      "S_to_I": 13,
+      "S_to_S": 193,
+      "vme_RS": 0.26666666666666666,
+      "me_SR": 0.0,
+      "exact_agreement": 0.8717948717948718,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 0,
+      "min_prediction": 0.12929153
+    },
+    {
+      "drug": "AUG",
+      "convention": "dilution_rounded",
+      "n": 234,
+      "n_S": 206,
+      "n_I": 13,
+      "n_R": 15,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 10,
+      "R_to_S": 5,
+      "S_to_R": 0,
+      "S_to_I": 12,
+      "S_to_S": 194,
+      "vme_RS": 0.3333333333333333,
+      "me_SR": 0.0,
+      "exact_agreement": 0.8760683760683761,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 0,
+      "min_prediction": 0.125
+    },
+    {
+      "drug": "AXO",
+      "convention": "continuous",
+      "n": 234,
+      "n_S": 220,
+      "n_I": 0,
+      "n_R": 14,
+      "out_of_domain": 28,
+      "R_to_R": 12,
+      "R_to_I": 1,
+      "R_to_S": 1,
+      "S_to_R": 11,
+      "S_to_I": 4,
+      "S_to_S": 177,
+      "vme_RS": 0.07142857142857142,
+      "me_SR": 0.05,
+      "exact_agreement": 0.8076923076923077,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 12,
+      "min_prediction": -1.1711572
+    },
+    {
+      "drug": "AXO",
+      "convention": "dilution_rounded",
+      "n": 234,
+      "n_S": 220,
+      "n_I": 0,
+      "n_R": 14,
+      "out_of_domain": 28,
+      "R_to_R": 12,
+      "R_to_I": 0,
+      "R_to_S": 2,
+      "S_to_R": 12,
+      "S_to_I": 2,
+      "S_to_S": 178,
+      "vme_RS": 0.14285714285714285,
+      "me_SR": 0.05454545454545454,
+      "exact_agreement": 0.811965811965812,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 12,
+      "min_prediction": -1.1711572
+    },
+    {
+      "drug": "CHL",
+      "convention": "continuous",
+      "n": 234,
+      "n_S": 209,
+      "n_I": 3,
+      "n_R": 22,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 21,
+      "R_to_S": 1,
+      "S_to_R": 0,
+      "S_to_I": 89,
+      "S_to_S": 120,
+      "vme_RS": 0.045454545454545456,
+      "me_SR": 0.0,
+      "exact_agreement": 0.5213675213675214,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 0,
+      "min_prediction": 4.1880383
+    },
+    {
+      "drug": "CHL",
+      "convention": "dilution_rounded",
+      "n": 234,
+      "n_S": 209,
+      "n_I": 3,
+      "n_R": 22,
+      "out_of_domain": 0,
+      "R_to_R": 1,
+      "R_to_I": 17,
+      "R_to_S": 4,
+      "S_to_R": 1,
+      "S_to_I": 15,
+      "S_to_S": 193,
+      "vme_RS": 0.18181818181818182,
+      "me_SR": 0.004784688995215311,
+      "exact_agreement": 0.8290598290598291,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 1,
+      "min_prediction": 4.0
+    },
+    {
+      "drug": "FOX",
+      "convention": "continuous",
+      "n": 234,
+      "n_S": 220,
+      "n_I": 2,
+      "n_R": 12,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 9,
+      "R_to_S": 3,
+      "S_to_R": 0,
+      "S_to_I": 14,
+      "S_to_S": 206,
+      "vme_RS": 0.25,
+      "me_SR": 0.0,
+      "exact_agreement": 0.8803418803418803,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 0,
+      "min_prediction": 2.3078997
+    },
+    {
+      "drug": "FOX",
+      "convention": "dilution_rounded",
+      "n": 234,
+      "n_S": 220,
+      "n_I": 2,
+      "n_R": 12,
+      "out_of_domain": 0,
+      "R_to_R": 0,
+      "R_to_I": 9,
+      "R_to_S": 3,
+      "S_to_R": 0,
+      "S_to_I": 8,
+      "S_to_S": 212,
+      "vme_RS": 0.25,
+      "me_SR": 0.0,
+      "exact_agreement": 0.905982905982906,
+      "classifier_vme_RS": 1.0,
+      "classifier_R_detected": 0,
+      "mic_R_detected": 0,
+      "min_prediction": 2.0
+    }
+  ],
+  "source_sha256": {
+    "source_samples.csv": "46c84778d4bf5d6e6c24de7efb99139d59929556f84ef00d61661b3e39077759",
+    "mic.csv": "f2710b8fb8addaf799340d5c47ad283feca8ce02e3057afecde9a7c86662c50e",
+    "graphs.npz": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+  }
+}

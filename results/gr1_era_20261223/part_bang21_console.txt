@@ -1,0 +1,27 @@
+bo gen trong bang lab: 21 | co ket qua doc tho: 21
+nhom_ngan specimen_id  nam do_tre           chuoi                thuoc_bo_sot       kieu_hinh so_ho mau_cho_trong_2_so  o_doc_tho  o_co_gene ho_doc_tho
+        A 2015AM-0169 2015      2              C1                     AMP TET             AST     0                             2          0           
+        A 2015AM-0170 2015      2              C1                     AMP TET              AT     0                             2          0           
+        A 2015AM-0171 2015      2              C1                     AMP TET             AST     0                             2          0           
+        A 2015AM-0361 2015      2              C2                         FIS             SSu     0                             1          0           
+        A 2015AM-0362 2015      2              C2                         TET               T     0                             1          0           
+        A 2015AM-1935 2015      2               -                         AMP           ASGen     0                             1          0           
+        A 2015AM-2808 2015      2               -                     FIS TET            SSuT     0                             2          0           
+        A 2015AM-3013 2015      2               -             AMP CHL FIS TET          ACSSuT     0        2015AM-3012          4          0           
+        A 2015AM-3278 2015      2               -                 AMP FIS TET           ASSuT     0                             3          0           
+        A 2015AM-3339 2015      2               -                         AMP               A     0                             1          0           
+        A 2015AM-3587 2015      2               -                     AMP FIS             ASu     0                             2          0           
+        A 2016AM-1392 2016      3              C3                         AMP              AS     0                             1          0           
+        A 2016AM-1393 2016      3              C3                     FIS TET            SSuT     0                             2          0           
+        A 2016AM-2416 2016      3              C4                         AMP               A     0        2016AM-2415          1          0           
+        A 2016AM-2417 2016      3              C4                         AMP               A     0        2016AM-2415          1          0           
+        A 2019AM-3554 2019      0               - AMP AUG AXO CHL FIS FOX TET   ACSSuTAuCxFox     0        2019AM-3555          7          0           
+        B 2015AM-0658 2015      2 khong thuoc S20                         AUG        ACSSuTAu     5                             1          1     blaPSE
+        B 2016AM-2553 2016      0 khong thuoc S20                         AUG           ASuAu     2                             1          1     blaPSE
+        B 2016AM-3908 2016      3               -                         CHL   ACSSuTAuCxFox     3                             1          0           
+        B 2017AM-2318 2017      0 khong thuoc S20                         AUG ACSSuAuCxFoxCot    11                             1          1     blaPSE
+        B 2018AM-2717 2018      0 khong thuoc S20                         AUG        ACSSuTAu     5                             1          1     blaPSE
+
+nhom A: 16 bo gen | nam 2015 hoac 2016: 15 | hoi cuu (do tre tu 2): 15 | trong chuoi so mau: 9 | co mau dung canh trung kieu gene trong 2 so: 4 | o co gene trong doc tho: 0 tren 33
+
+nhom B: 5 bo gen | nam 2015 hoac 2016: 3 | hoi cuu (do tre tu 2): 2 | trong chuoi so mau: 0 | co mau dung canh trung kieu gene trong 2 so: 0 | o co gene trong doc tho: 4 tren 5

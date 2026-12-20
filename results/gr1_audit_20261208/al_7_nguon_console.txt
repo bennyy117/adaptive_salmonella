@@ -1,0 +1,21 @@
+
+====================================================================================================
+O 'kieu_hinh' CUA BANG NHAN SO VOI NHAN DUNG LAI TU BAN GHI LAB VA TU BAN GHI MAY
+====================================================================================================
+  AMP:  712 o kieu_hinh | co ban ghi lab  712, trung  712 | co ban ghi may  701, trung  665 (0.949)
+  AUG:  428 o kieu_hinh | co ban ghi lab  428, trung  428 | co ban ghi may  417, trung  417 (1.000)
+  AXO:  399 o kieu_hinh | co ban ghi lab  399, trung  399 | co ban ghi may  388, trung  385 (0.992)
+  CHL:  709 o kieu_hinh | co ban ghi lab  709, trung  709 | co ban ghi may  698, trung  436 (0.625)
+  FIS:  411 o kieu_hinh | co ban ghi lab  411, trung  411 | co ban ghi may  400, trung  391 (0.978)
+  FOX:  399 o kieu_hinh | co ban ghi lab  399, trung  399 | co ban ghi may  388, trung  386 (0.995)
+  TET:  709 o kieu_hinh | co ban ghi lab  709, trung  709 | co ban ghi may  698, trung  652 (0.934)
+  CIP:  694 o kieu_hinh | co ban ghi lab  694, trung  694 | co ban ghi may  683, trung  683 (1.000)
+  NAL:  430 o kieu_hinh | co ban ghi lab  430, trung  430 | co ban ghi may  419, trung  417 (0.995)
+  GEN:  677 o kieu_hinh | co ban ghi lab  677, trung  677 | co ban ghi may  666, trung  398 (0.598)
+  gop: 5568 o kieu_hinh | co ban ghi lab 5568, trung 5568 | co ban ghi may 5458, trung 4830 (0.8849)
+  -> moi o 'kieu_hinh' deu dung lai duoc tu ban ghi KHONG phai 'Computational Method' va trung 100 phan tram;
+     nhom nay la kieu hinh do phong thi nghiem ghi, khong phai du doan cua mo hinh. Con so 75,9 phan tram la
+     ti le o chi co nhan may cua bang nhan CU (seqgraph_data/external_labels.csv), khong phai cua nhom nay.
+  bang nhan dang dung: 5568 o kieu_hinh + 11092 o MIC = 16660 o
+
+XONG PHAN 7

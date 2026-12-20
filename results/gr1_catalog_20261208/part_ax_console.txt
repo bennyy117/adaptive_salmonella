@@ -1,0 +1,83 @@
+gentamicin: 1677 bo gen co MIC mg/L | o co the doi (nguon khong phai chu lab ghi, co MIC): 1413 | trong so ay co chu lab ghi: 4
+nhieu ban ghi MIC mot bo gen: 484 | hoa (cu/moi): 0/0
+
+kiem tai lap: nhan hien co so voi xep lai bang nguong cu (S den 4, I 8, R tu 16)
+xep lai voi nguong cu   I    R     S
+nhan hien co                        
+R                       0  208     0
+S                       0    0  1171
+bo                     34    0     0
+
+============================== o doi lop giua hai nguong (chi o nguon MIC)
+nguong moi    R     S  bo
+nguong cu                
+R           208     0   0
+S             0  1165   6
+bo           34     0   0
+ca cohort, GEN co nhan: cu 2056 o (266 khang) | moi 2084 o (300 khang)
+
+============================== phan bo MIC gentamicin (bo gen nguon MIC) theo ho mang
+col_0                  <=0.25  0.5   1  2  4   8  16  >16
+row_0                                                    
+aac (khong ant)             0    4   0  5  6  16  36  136
+ant                         1    0   0  1  0  18  27    4
+chi aph                    64  136  19  1  0   0   1    0
+khong ho nao trong ba     335  538  57  4  0   0   1    3
+
+============================== nguong cu (R tu 16)
+do mot luot (dot J), dong GEN:
+ ho  trong_danh_muc  n_don  R_don  p_don  p_nen  liet_sai  thieu
+aac            True    155    142  0.916  0.019     False  False
+ant           False     24     21  0.875  0.019     False   True
+aph            True    317     16  0.050  0.019      True  False
+dong de nghi, mot luot:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+do hai luot (dot AT), luot hai, dong GEN:
+ ho  trong_danh_muc  n_don  R_don  p_don  p_nen  liet_sai  thieu
+aac            True    258    222  0.860  0.005     False  False
+ant            True     39     36  0.923  0.005     False  False
+aph           False    302      1  0.003  0.005     False  False
+dong de nghi, hai luot:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+
+============================== nguong moi (R tu 8)
+do mot luot (dot J), dong GEN:
+ ho  trong_danh_muc  n_don  R_don  p_don  p_nen  liet_sai  thieu
+aac            True    159    149  0.937  0.027     False  False
+ant           False     37     34  0.919  0.027     False   True
+aph            True    322     21  0.065  0.027      True  False
+dong de nghi, mot luot:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+do hai luot (dot AT), luot hai, dong GEN:
+ ho  trong_danh_muc  n_don  R_don  p_don  p_nen  liet_sai  thieu
+aac            True    268    238  0.888  0.005     False  False
+ant            True     57     54  0.947  0.005     False  False
+aph           False    302      1  0.003  0.005     False  False
+dong de nghi, hai luot:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+
+============================== danh muc sua cong blaFOX, cot GEN
+nguong cu: 2056 o, 266 khang, bo sot 8, bao nham 39 | nguong moi: 2084 o, 300 khang, bo sot 8, bao nham 33
+
+============================== cham du doan
+AX1 du doan: nguong moi, ant vao GEN van duoc de nghi (ca mot luot lan hai luot) -> True -> dat
+AX2 du doan: nguong moi, bo aph khoi GEN van duoc de nghi (ca mot luot lan hai luot) -> True -> dat
+AX3 du doan: so o MIC doi tu nhay hoac bo sang khang khong qua 30 -> 34 -> TRUOT
+AX4 du doan: bo sot GEN cua danh muc sua cong blaFOX doi khong qua 5 o -> 8 -> 8 (+0) -> dat
+
+============================== HAU NGHIEM, khong cham
+cac o sang khang, theo nhom ho mang va serovar:
+serovar          Heidelberg  Infantis  Montevideo  Saintpaul
+row_0                                                       
+aac (khong ant)           4         9           3          0
+ant                       2         0           0         16
+danh muc may (dot AV), GEN, nguong cu: bo sot 7, bao nham 39
+danh muc may (dot AV), GEN, nguong moi: bo sot 7, bao nham 33

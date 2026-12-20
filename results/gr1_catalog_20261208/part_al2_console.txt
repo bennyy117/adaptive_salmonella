@@ -1,0 +1,23 @@
+============================== 1. dong nao dua tren mot serovar
+  bo Saintpaul: khac danh muc trong mau o [('GEN', 'ant')]
+
+  bo gen mang mot minh `ant` va co nhan GEN: 24, trong so ay khang 21
+             n  khang
+serovar              
+Heidelberg   5      4
+Saintpaul   19     17
+
+============================== 2. co nen bo `qnr` khoi `CIP` khong
+  cohort ngoai: n_don 4, R_don 0, p_don 0.0000, khoang [0.0000; 0.4899], p_nen 0.0000, liet_sai False
+  cohort noi bo: n_don 29, R_don 1, p_don 0.0345, khoang [0.0061; 0.1718], p_nen 0.0000, liet_sai True
+  cohort ngoai: 694 o co nhan, 1 khang
+    giu qnr: bo sot 0, bao nham 4
+    bo qnr:  bo sot 0, bao nham 0
+  cohort noi bo: 1167 o co nhan, 6 khang
+    giu qnr: bo sot 0, bao nham 29
+    bo qnr:  bo sot 2, bao nham 1
+
+============================== 3. CIP la thuoc dac biet: khang do dot bien, khong do gene thu nhan
+  cohort ngoai: luat bo sot 0 tren 1 o khang = 0.0000, bao nham 4
+  cohort noi bo: luat bo sot 0 tren 6 o khang = 0.0000, bao nham 29
+  (de so, bay thuoc chinh deu la thuoc gene thu nhan; CIP va NAL thi khong)

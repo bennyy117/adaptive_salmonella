@@ -1,0 +1,16 @@
+drug,split,n_samples,n_unique_signatures,n_conflicting_signatures,n_samples_in_conflicting_signatures,identical_graph_min_errors
+AMP,train,816,744,4,16,4
+AMP,val,117,113,0,0,0
+AMP,test,234,230,0,0,0
+AUG,train,816,742,2,7,2
+AUG,val,117,117,0,0,0
+AUG,test,234,230,0,0,0
+AXO,train,816,758,1,4,1
+AXO,val,117,116,0,0,0
+AXO,test,234,222,0,0,0
+CHL,train,816,752,4,9,4
+CHL,val,117,113,0,0,0
+CHL,test,234,228,1,2,1
+FOX,train,816,753,1,4,1
+FOX,val,117,116,0,0,0
+FOX,test,234,225,0,0,0

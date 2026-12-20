@@ -1,0 +1,7 @@
+so o bo sot: em 38 | tac gia (loai khac co_gene) 38 | nguoi kiem toan 38
+tac gia, dem theo loai: {'co_gene': 883, 'khong_gene': 34, 'khac': 4}
+tap khoa giong nhau: em = tac gia: True | em = nguoi kiem toan: True
+so o lech (MIC hoac nhan 'khong gene'): 0
+em: o khong gene = 34 tren 17 bo gen | o tran = 33/34
+tac gia: o khong gene = 34 tren 17 bo gen | o tran = 33/34
+nguoi kiem toan: o khong gene = 34 tren 17 bo gen | o tran = 33/34

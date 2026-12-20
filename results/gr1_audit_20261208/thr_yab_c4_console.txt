@@ -1,0 +1,71 @@
+[nap] dong source_samples: 1167 | khoa npz: 1167 | khong khop: 0 | bo gen duoc gan 1 lan: 1167 | gan >1 lan: 0 | khong duoc gan: 0
+[nap] SAMN trung voi GCA khac nhau: 0 | nam co dau *: 430
+[nap] X shape (1167, 18125) dtype uint8 | gia tri khac 0/1: 0
+[nap] cot trong dai 1..99 phan tram: 4073
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {np.int64(2015): np.int64(217), np.int64(2016): np.int64(237), np.int64(2017): np.int64(118), np.int64(2018): np.int64(165), np.int64(2019): np.int64(135), np.int64(2020): np.int64(144), np.int64(2021): np.int64(102), np.int64(2022): np.int64(49)}
+[nap] gia tri Concl: {'I': np.int64(91), 'R': np.int64(921), 'S': np.int64(7157)}
+
+==================== 1. bang theo thuoc (nhanh khac thoi ky)
+--- kiem tren cu
+thuoc  R | L2: FN05 FP05 FNthan FPthan thr    AP     AUC   so_diem_khac | L1: FN05 FP05 FNthan FPthan thr    AP     AUC   so_diem_khac | AP L1-L2  AUC L1-L2
+AMP   97 |   27    3    15     8  0.100 0.8897 0.9258   454       |   14    2    13     3  0.265 0.9197 0.9477   355       | +0.0300  +0.0219
+AUG   27 |   13    2     5     4  0.209 0.8808 0.9811   414       |    2    0     2     0  0.621 0.9558 0.9920   270       | +0.0750  +0.0109
+AXO   26 |   12    0     5     5  0.134 0.8822 0.9782   454       |    1    0     1     0  0.656 0.9973 0.9998   307       | +0.1150  +0.0217
+CHL   49 |   11    4    11     2  0.796 0.8460 0.9328   450       |    9    1     6     2  0.311 0.9166 0.9699   370       | +0.0705  +0.0371
+FIS  100 |   16    3    11     4  0.124 0.9123 0.9505   454       |   16    3    10     3  0.394 0.9490 0.9635   355       | +0.0367  +0.0130
+FOX   21 |    9    1     2     5  0.076 0.9175 0.9954   449       |    0    0     0     0  0.643 1.0000 1.0000   224       | +0.0825  +0.0046
+TET   93 |   21    6    15     8  0.180 0.9082 0.9326   451       |   10    2    10     2  0.517 0.9373 0.9466   393       | +0.0291  +0.0140
+gop L2: bo sot 0,5 109/413 = 0.2639 (FP 19) | nguong than FN 64 = 0.1550 (FP 36) | ban goc khong gop hoa FN 64 FP 36 | AP 0.8910 AUC 0.9566
+gop L1: bo sot 0,5 52/413 = 0.1259 (FP 8) | nguong than FN 42 = 0.1017 (FP 10) | ban goc khong gop hoa FN 42 FP 10 | AP 0.9537 AUC 0.9742
+  C4: L1 o 0,5 = 0.1259 (FN 52, FP 8, F1 0.9233) so voi L2 o nguong than = 0.1550 (FN 64, FP 36, F1 0.8747)
+  C4: AP L1 tru L2 (tb theo thuoc) +0.0627 | trong so theo o khang +0.0472 | AUC L1 tru L2 +0.0176 | so thuoc AP L1 > L2: 7/7 | so thuoc AUC L1 > L2: 7/7
+  L2 cat o DUNG ngan sach goi khang cua L1 (theo thuoc): FN 77 = 0.1864, FP 33 (diem hoa bi tach 0) so voi L1 FN 52 FP 8
+  L2 cat sao cho so bao nham khop L1: FN 118..118 (FP 8..8)
+--- kiem tren moi
+thuoc  R | L2: FN05 FP05 FNthan FPthan thr    AP     AUC   so_diem_khac | L1: FN05 FP05 FNthan FPthan thr    AP     AUC   so_diem_khac | AP L1-L2  AUC L1-L2
+AMP  102 |   20   13    20    13  0.570 0.9003 0.9701   713       |   18   10    14    12  0.428 0.9346 0.9780   707       | +0.0343  +0.0079
+AUG   44 |    7    4     7     0  0.850 0.9512 0.9949   685       |    8    0     4     2  0.372 0.9380 0.9663   166       | -0.0132  -0.0286
+AXO   45 |    9    7    10     4  0.792 0.9036 0.9803   713       |   10    0     5     0  0.381 0.9115 0.9529   141       | +0.0080  -0.0275
+CHL   66 |   11    6     8     8  0.322 0.8913 0.9568   706       |   16    4    16     2  0.606 0.9014 0.9574   495       | +0.0100  +0.0006
+FIS  107 |   13   16    13     9  0.637 0.9237 0.9546   713       |   17    8    11    10  0.282 0.9371 0.9757   701       | +0.0133  +0.0211
+FOX   42 |    7    4     8     1  0.727 0.9211 0.9888   710       |    4    0     2     0  0.061 0.9579 0.9718   185       | +0.0369  -0.0170
+TET  102 |   17   37    24     9  0.919 0.8880 0.9529   712       |   10    9     6     9  0.418 0.9698 0.9859   692       | +0.0818  +0.0330
+gop L2: bo sot 0,5 84/508 = 0.1654 (FP 87) | nguong than FN 90 = 0.1772 (FP 44) | ban goc khong gop hoa FN 90 FP 44 | AP 0.9113 AUC 0.9712
+gop L1: bo sot 0,5 83/508 = 0.1634 (FP 31) | nguong than FN 58 = 0.1142 (FP 35) | ban goc khong gop hoa FN 58 FP 35 | AP 0.9358 AUC 0.9697
+  C4: L1 o 0,5 = 0.1634 (FN 83, FP 31, F1 0.8817) so voi L2 o nguong than = 0.1772 (FN 90, FP 44, F1 0.8619)
+  C4: AP L1 tru L2 (tb theo thuoc) +0.0244 | trong so theo o khang +0.0300 | AUC L1 tru L2 -0.0015 | so thuoc AP L1 > L2: 6/7 | so thuoc AUC L1 > L2: 4/7
+  L2 cat o DUNG ngan sach goi khang cua L1 (theo thuoc): FN 103 = 0.2028, FP 51 (diem hoa bi tach 0) so voi L1 FN 83 FP 31
+  L2 cat sao cho so bao nham khop L1: FN 124..124 (FP 31..31)
+
+==================== 2. so cot khac 0 cua L1 va so diem phan biet
+  kiem tren cu: cot khac 0 theo thuoc [77, 47, 43, 60, 85, 54, 51] | tb 59.6
+  kiem tren moi: cot khac 0 theo thuoc [76, 35, 16, 43, 77, 37, 75] | tb 51.3
+
+==================== 3. 10 hat cua liblinear (random_state) va dung sai chat hon
+  random_state 0: cu: FN05 52 FP05 8 AP 0.9537 | moi: FN05 83 FP05 31 AP 0.9358
+  random_state 1: cu: FN05 55 FP05 7 AP 0.9534 | moi: FN05 85 FP05 32 AP 0.9361
+  random_state 2: cu: FN05 52 FP05 8 AP 0.9540 | moi: FN05 80 FP05 32 AP 0.9354
+  random_state 3: cu: FN05 53 FP05 7 AP 0.9550 | moi: FN05 86 FP05 32 AP 0.9345
+  random_state 4: cu: FN05 54 FP05 7 AP 0.9539 | moi: FN05 82 FP05 32 AP 0.9357
+  random_state 5: cu: FN05 55 FP05 7 AP 0.9546 | moi: FN05 80 FP05 32 AP 0.9351
+  random_state 6: cu: FN05 55 FP05 7 AP 0.9540 | moi: FN05 78 FP05 30 AP 0.9355
+  random_state 7: cu: FN05 56 FP05 7 AP 0.9539 | moi: FN05 83 FP05 32 AP 0.9357
+  random_state 8: cu: FN05 53 FP05 8 AP 0.9542 | moi: FN05 83 FP05 32 AP 0.9369
+  random_state 9: cu: FN05 57 FP05 8 AP 0.9545 | moi: FN05 82 FP05 29 AP 0.9346
+  L1 tol 1e-6              : cu: FN05 50 FP05 8 FNthan 43 AP 0.9535 | moi: FN05 84 FP05 32 FNthan 63 AP 0.9330
+  L1 intercept_scaling 10  : cu: FN05 50 FP05 8 FNthan 42 AP 0.9574 | moi: FN05 88 FP05 28 FNthan 50 AP 0.9367
+  L1 intercept_scaling 100 : cu: FN05 49 FP05 8 FNthan 42 AP 0.9586 | moi: FN05 86 FP05 28 FNthan 48 AP 0.9437
+
+==================== 4. bootstrap theo BO GEN (2.000 lan, mo hinh co dinh)
+--- kiem tren cu
+  bo sot L1@0,5 tru L2@nguong than        : trung vi -0.0183 | 2,5%..97,5% -0.0546..+0.0138 | ti le lan > 0: 0.124
+  AP L1 tru L2 (tb thuoc)                 : trung vi +0.0594 | 2,5%..97,5% +0.0291..+0.1077 | ti le lan > 0: 1.000
+  AUC L1 tru L2 (tb thuoc)                : trung vi +0.0173 | 2,5%..97,5% +0.0076..+0.0301 | ti le lan > 0: 1.000
+  bao nham L1@0,5 tru L2@nguong than (o)  : trung vi -26.0000 | 2,5%..97,5% -51.0000..-10.0000 | ti le lan > 0: 0.000
+--- kiem tren moi
+  bo sot L1@0,5 tru L2@nguong than        : trung vi -0.0038 | 2,5%..97,5% -0.0517..+0.0454 | ti le lan > 0: 0.418
+  AP L1 tru L2 (tb thuoc)                 : trung vi +0.0244 | 2,5%..97,5% -0.0008..+0.0534 | ti le lan > 0: 0.970
+  AUC L1 tru L2 (tb thuoc)                : trung vi -0.0006 | 2,5%..97,5% -0.0240..+0.0165 | ti le lan > 0: 0.473
+  bao nham L1@0,5 tru L2@nguong than (o)  : trung vi -12.0000 | 2,5%..97,5% -40.0000..+5.0000 | ti le lan > 0: 0.081
+
+xong, 44s

@@ -1,0 +1,112 @@
+[L150 fold 0] held 411 inner_train 643 inner_val 113 vocab 3950
+  L150_f0_AMP_G3_wide_attn               best_ep   5 inner_val_bce 0.2768 14s
+  L150_f0_AMP_G2_wide                    best_ep   5 inner_val_bce 0.2861 2s
+  L150_f0_AUG_G3_wide_attn               best_ep   5 inner_val_bce 0.1306 16s
+  L150_f0_AUG_G2_wide                    best_ep   5 inner_val_bce 0.1366 3s
+  L150_f0_AXO_G3_wide_attn               best_ep 177 inner_val_bce 0.0252 14s
+  L150_f0_AXO_G2_wide                    best_ep 123 inner_val_bce 0.0418 2s
+  L150_f0_CHL_G3_wide_attn               best_ep  80 inner_val_bce 0.1465 14s
+  L150_f0_CHL_G2_wide                    best_ep  41 inner_val_bce 0.1510 2s
+  L150_f0_FOX_G3_wide_attn               best_ep  32 inner_val_bce 0.0362 14s
+  L150_f0_FOX_G2_wide                    best_ep  54 inner_val_bce 0.0403 3s
+[L150 fold 1] held 272 inner_train 761 inner_val 134 vocab 3840
+  L150_f1_AMP_G3_wide_attn               best_ep  12 inner_val_bce 0.2729 20s
+  L150_f1_AMP_G2_wide                    best_ep  13 inner_val_bce 0.2801 4s
+  L150_f1_AUG_G3_wide_attn               best_ep  12 inner_val_bce 0.1486 24s
+  L150_f1_AUG_G2_wide                    best_ep  15 inner_val_bce 0.1486 4s
+  L150_f1_AXO_G3_wide_attn               best_ep 200 inner_val_bce 0.0007 23s
+  L150_f1_AXO_G2_wide                    best_ep 193 inner_val_bce 0.0090 4s
+  L150_f1_CHL_G3_wide_attn               best_ep   5 inner_val_bce 0.2032 17s
+  L150_f1_CHL_G2_wide                    best_ep   5 inner_val_bce 0.2114 3s
+  L150_f1_FOX_G3_wide_attn               best_ep 147 inner_val_bce 0.0042 16s
+  L150_f1_FOX_G2_wide                    best_ep 193 inner_val_bce 0.0243 3s
+[L150 fold 2] held 162 inner_train 855 inner_val 150 vocab 3074
+  L150_f2_AMP_G3_wide_attn               best_ep  12 inner_val_bce 0.4549 17s
+  L150_f2_AMP_G2_wide                    best_ep  27 inner_val_bce 0.4306 2s
+  L150_f2_AUG_G3_wide_attn               best_ep  11 inner_val_bce 0.4093 17s
+  L150_f2_AUG_G2_wide                    best_ep 199 inner_val_bce 0.3514 2s
+  L150_f2_AXO_G3_wide_attn               best_ep 174 inner_val_bce 0.0762 17s
+  L150_f2_AXO_G2_wide                    best_ep 167 inner_val_bce 0.1073 2s
+  L150_f2_CHL_G3_wide_attn               best_ep  11 inner_val_bce 0.4579 17s
+  L150_f2_CHL_G2_wide                    best_ep  16 inner_val_bce 0.4319 2s
+  L150_f2_FOX_G3_wide_attn               best_ep 157 inner_val_bce 0.1726 17s
+  L150_f2_FOX_G2_wide                    best_ep 188 inner_val_bce 0.1726 3s
+[L150 fold 3] held 161 inner_train 856 inner_val 150 vocab 3511
+  L150_f3_AMP_G3_wide_attn               best_ep  10 inner_val_bce 0.3816 17s
+  L150_f3_AMP_G2_wide                    best_ep  10 inner_val_bce 0.3636 4s
+  L150_f3_AUG_G3_wide_attn               best_ep   1 inner_val_bce 0.3705 20s
+  L150_f3_AUG_G2_wide                    best_ep   1 inner_val_bce 0.3677 3s
+  L150_f3_AXO_G3_wide_attn               best_ep 192 inner_val_bce 0.0110 17s
+  L150_f3_AXO_G2_wide                    best_ep 182 inner_val_bce 0.0600 3s
+  L150_f3_CHL_G3_wide_attn               best_ep  18 inner_val_bce 0.2897 17s
+  L150_f3_CHL_G2_wide                    best_ep  37 inner_val_bce 0.2878 3s
+  L150_f3_FOX_G3_wide_attn               best_ep 150 inner_val_bce 0.0643 21s
+  L150_f3_FOX_G2_wide                    best_ep 182 inner_val_bce 0.0709 3s
+[L150 fold 4] held 161 inner_train 856 inner_val 150 vocab 3638
+  L150_f4_AMP_G3_wide_attn               best_ep   5 inner_val_bce 0.3321 17s
+  L150_f4_AMP_G2_wide                    best_ep   5 inner_val_bce 0.3355 3s
+  L150_f4_AUG_G3_wide_attn               best_ep   5 inner_val_bce 0.3256 18s
+  L150_f4_AUG_G2_wide                    best_ep   5 inner_val_bce 0.3215 4s
+  L150_f4_AXO_G3_wide_attn               best_ep 200 inner_val_bce 0.0230 20s
+  L150_f4_AXO_G2_wide                    best_ep 183 inner_val_bce 0.0343 3s
+  L150_f4_CHL_G3_wide_attn               best_ep   4 inner_val_bce 0.3687 17s
+  L150_f4_CHL_G2_wide                    best_ep   4 inner_val_bce 0.3747 3s
+  L150_f4_FOX_G3_wide_attn               best_ep   4 inner_val_bce 0.1043 17s
+  L150_f4_FOX_G2_wide                    best_ep   4 inner_val_bce 0.1098 3s
+[R150 fold 0] held 411 inner_train 643 inner_val 113 vocab 3994
+  R150_f0_AMP_G3_wide_attn               best_ep  17 inner_val_bce 0.0941 14s
+  R150_f0_AMP_G2_wide                    best_ep  17 inner_val_bce 0.0981 2s
+  R150_f0_AUG_G3_wide_attn               best_ep 163 inner_val_bce 0.0538 14s
+  R150_f0_AUG_G2_wide                    best_ep  41 inner_val_bce 0.0548 3s
+  R150_f0_AXO_G3_wide_attn               best_ep 194 inner_val_bce 0.0001 14s
+  R150_f0_AXO_G2_wide                    best_ep 191 inner_val_bce 0.0027 2s
+  R150_f0_CHL_G3_wide_attn               best_ep   4 inner_val_bce 0.1788 15s
+  R150_f0_CHL_G2_wide                    best_ep   9 inner_val_bce 0.1825 2s
+  R150_f0_FOX_G3_wide_attn               best_ep 191 inner_val_bce 0.0018 14s
+  R150_f0_FOX_G2_wide                    best_ep 191 inner_val_bce 0.0039 3s
+[R150 fold 1] held 272 inner_train 761 inner_val 134 vocab 4013
+  R150_f1_AMP_G3_wide_attn               best_ep 187 inner_val_bce 0.0966 17s
+  R150_f1_AMP_G2_wide                    best_ep 199 inner_val_bce 0.0994 4s
+  R150_f1_AUG_G3_wide_attn               best_ep  29 inner_val_bce 0.0734 17s
+  R150_f1_AUG_G2_wide                    best_ep  38 inner_val_bce 0.0717 3s
+  R150_f1_AXO_G3_wide_attn               best_ep  29 inner_val_bce 0.0375 17s
+  R150_f1_AXO_G2_wide                    best_ep 172 inner_val_bce 0.0359 3s
+  R150_f1_CHL_G3_wide_attn               best_ep  41 inner_val_bce 0.1079 17s
+  R150_f1_CHL_G2_wide                    best_ep  41 inner_val_bce 0.1067 3s
+  R150_f1_FOX_G3_wide_attn               best_ep  29 inner_val_bce 0.0357 17s
+  R150_f1_FOX_G2_wide                    best_ep  29 inner_val_bce 0.0377 3s
+[R150 fold 2] held 162 inner_train 854 inner_val 151 vocab 4067
+  R150_f2_AMP_G3_wide_attn               best_ep 180 inner_val_bce 0.1547 19s
+  R150_f2_AMP_G2_wide                    best_ep  13 inner_val_bce 0.1693 3s
+  R150_f2_AUG_G3_wide_attn               best_ep 142 inner_val_bce 0.0360 19s
+  R150_f2_AUG_G2_wide                    best_ep 182 inner_val_bce 0.0274 3s
+  R150_f2_AXO_G3_wide_attn               best_ep 151 inner_val_bce 0.0012 19s
+  R150_f2_AXO_G2_wide                    best_ep 184 inner_val_bce 0.0138 3s
+  R150_f2_CHL_G3_wide_attn               best_ep  12 inner_val_bce 0.1303 19s
+  R150_f2_CHL_G2_wide                    best_ep  12 inner_val_bce 0.1265 3s
+  R150_f2_FOX_G3_wide_attn               best_ep 191 inner_val_bce 0.0006 19s
+  R150_f2_FOX_G2_wide                    best_ep 171 inner_val_bce 0.0077 4s
+[R150 fold 3] held 161 inner_train 855 inner_val 151 vocab 4085
+  R150_f3_AMP_G3_wide_attn               best_ep  11 inner_val_bce 0.1321 19s
+  R150_f3_AMP_G2_wide                    best_ep  19 inner_val_bce 0.1334 3s
+  R150_f3_AUG_G3_wide_attn               best_ep  10 inner_val_bce 0.1254 20s
+  R150_f3_AUG_G2_wide                    best_ep   8 inner_val_bce 0.1292 3s
+  R150_f3_AXO_G3_wide_attn               best_ep 119 inner_val_bce 0.0136 19s
+  R150_f3_AXO_G2_wide                    best_ep 174 inner_val_bce 0.0209 3s
+  R150_f3_CHL_G3_wide_attn               best_ep  27 inner_val_bce 0.1267 19s
+  R150_f3_CHL_G2_wide                    best_ep  24 inner_val_bce 0.1213 4s
+  R150_f3_FOX_G3_wide_attn               best_ep 150 inner_val_bce 0.0069 19s
+  R150_f3_FOX_G2_wide                    best_ep 162 inner_val_bce 0.0202 4s
+[R150 fold 4] held 161 inner_train 855 inner_val 151 vocab 4076
+  R150_f4_AMP_G3_wide_attn               best_ep  11 inner_val_bce 0.1026 19s
+  R150_f4_AMP_G2_wide                    best_ep  27 inner_val_bce 0.1020 3s
+  R150_f4_AUG_G3_wide_attn               best_ep   6 inner_val_bce 0.0613 19s
+  R150_f4_AUG_G2_wide                    best_ep   6 inner_val_bce 0.0653 4s
+  R150_f4_AXO_G3_wide_attn               best_ep 110 inner_val_bce 0.0130 20s
+  R150_f4_AXO_G2_wide                    best_ep 196 inner_val_bce 0.0172 4s
+  R150_f4_CHL_G3_wide_attn               best_ep   6 inner_val_bce 0.1209 20s
+  R150_f4_CHL_G2_wide                    best_ep   6 inner_val_bce 0.1283 3s
+  R150_f4_FOX_G3_wide_attn               best_ep   5 inner_val_bce 0.0520 20s
+  R150_f4_FOX_G2_wide                    best_ep   7 inner_val_bce 0.0511 3s
+
+wrote predictions_L150_R150.csv and runs_L150_R150.csv in 1103s

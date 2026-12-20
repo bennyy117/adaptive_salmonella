@@ -1,0 +1,12 @@
+o bao nham: noi bo 11 o tren 7 bo gen | ngoai 71 o tren 51 bo gen
+cohort  thuoc
+ngoai   AMP       8
+        AXO      27
+        CHL       8
+        FIS      12
+        FOX       6
+        TET      10
+noi     AMP       2
+        FIS       5
+        TET       4
+bo gen co luot doc Illumina: 53 tren 58 | thieu: ['595.102', '595.104', '595.111', '28901.2717', '149539.890']

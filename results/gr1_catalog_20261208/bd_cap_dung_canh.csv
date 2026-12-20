@@ -1,0 +1,4 @@
+bat_thuong,serovar_bt,mlst_bt,samn_bt,kieu_hinh,dung_canh,serovar_dc,mlst_dc,samn_dc,kieu_gene_dc,allele_dc,khac_serovar,khac_mlst
+590.13676,Saintpaul,MLST.senterica_achtman_2.65,2894147.0,TET,590.13692,Saintpaul,MLST.senterica_achtman_2.27,2894148.0,TET,mcr-9.1 tet(B),False,True
+590.12900,Saintpaul,MLST.senterica_achtman_2.1973,5201830.0,AMP GEN STR TET,590.12899,Enteritidis,MLST.senterica_achtman_2.27,5201829.0,AMP GEN STR TET,aac(3)-IId aadA1 blaTEM-1 tet(A),True,True
+149539.886,Enteritidis,MLST.senterica_achtman_2.11,6050730.0,AMP STR TET,149539.885,Enteritidis,MLST.senterica_achtman_2.11,6050729.0,AMP STR TET,aph(3'')-Ib aph(6)-Id blaTEM-1 tet(A),False,False

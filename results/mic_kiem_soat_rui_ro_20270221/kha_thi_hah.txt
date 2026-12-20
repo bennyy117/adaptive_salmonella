@@ -1,0 +1,94 @@
+bay thuoc cua bai co diem gay CLSI: ['amoxicillin/clavulanic acid', 'chloramphenicol', 'sulfisoxazole', 'cefoxitin', 'ciprofloxacin', 'nalidixic acid', 'gentamicin']
+
+=== nhan quy_uoc: so ca khang tong theo thuoc ===
+thuoc
+amoxicillin/clavulanic acid    152
+cefoxitin                      132
+chloramphenicol                 66
+ciprofloxacin                    2
+gentamicin                     256
+nalidixic acid                  23
+sulfisoxazole                    0
+
+--- nhan quy_uoc: ca khang trong tap hieu chuan, CHIA DOI (hang thuoc, cot serovar) ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid    40.0         34.0        24.0      39.0      33.0        36.0     40.0       29.0
+cefoxitin                      20.0         28.0        16.0      29.0      20.0        29.0     25.0       24.0
+chloramphenicol                15.0         16.0        16.0       6.0      15.0        20.0     10.0       15.0
+ciprofloxacin                   0.0          0.0         0.0       1.0       0.0         0.0      0.0        0.0
+gentamicin                     75.0         73.0        38.0      63.0      52.0        52.0     58.0       45.0
+nalidixic acid                  4.0         11.0         2.0       4.0       6.0         5.0      5.0        1.0
+
+--- nhan quy_uoc: ca khang trong tap hieu chuan, GOP CHEO DONG ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid   147.0        148.0       114.0     141.0     112.0       148.0    119.0      135.0
+cefoxitin                     127.0        131.0        99.0     116.0      97.0       127.0    102.0      125.0
+chloramphenicol                66.0         66.0        59.0      44.0      66.0        64.0     31.0       66.0
+ciprofloxacin                   1.0          2.0         2.0       2.0       2.0         2.0      2.0        1.0
+gentamicin                    249.0        255.0       133.0     236.0     247.0       243.0    251.0      178.0
+nalidixic acid                 20.0         23.0        23.0      13.0      23.0        23.0     21.0       15.0
+
+--- nhan quy_uoc: ca khang trong serovar GIU LAI (tap thu) ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid       5            4          38        11        40           4       33         17
+cefoxitin                         5            1          33        16        35           5       30          7
+chloramphenicol                   0            0           7        22         0           2       35          0
+ciprofloxacin                     1            0           0         0         0           0        0          1
+gentamicin                        7            1         123        20         9          13        5         78
+nalidixic acid                    3            0           0        10         0           0        2          8
+   alpha 0.05: o kha thi theo lop (chia_hc_R >= 19): 24 tren 48 o hop le; ca khang thu trong o kha thi: 509
+   alpha 0.05: o kha thi theo lop (gop_hc_R >= 19): 38 tren 48 o hop le; ca khang thu trong o kha thi: 611
+   alpha 0.1: o kha thi theo lop (chia_hc_R >= 9): 32 tren 48 o hop le; ca khang thu trong o kha thi: 584
+   alpha 0.1: o kha thi theo lop (gop_hc_R >= 9): 40 tren 48 o hop le; ca khang thu trong o kha thi: 629
+
+=== nhan kiem_duyet: so ca khang tong theo thuoc ===
+thuoc
+amoxicillin/clavulanic acid    152
+cefoxitin                      142
+chloramphenicol                 66
+ciprofloxacin                    2
+gentamicin                     256
+nalidixic acid                  23
+sulfisoxazole                  227
+
+--- nhan kiem_duyet: ca khang trong tap hieu chuan, CHIA DOI (hang thuoc, cot serovar) ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid    40.0         34.0        24.0      39.0      33.0        36.0     40.0       29.0
+cefoxitin                      21.0         29.0        18.0      29.0      23.0        31.0     25.0       25.0
+chloramphenicol                15.0         16.0        16.0       6.0      15.0        20.0     10.0       15.0
+ciprofloxacin                   0.0          0.0         0.0       1.0       0.0         0.0      0.0        0.0
+gentamicin                     75.0         73.0        38.0      63.0      52.0        52.0     58.0       45.0
+nalidixic acid                  4.0         11.0         2.0       4.0       6.0         5.0      5.0        1.0
+sulfisoxazole                  58.0         56.0        48.0      52.0      53.0        67.0     47.0       42.0
+
+--- nhan kiem_duyet: ca khang trong tap hieu chuan, GOP CHEO DONG ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid   147.0        148.0       114.0     141.0     112.0       148.0    119.0      135.0
+cefoxitin                     137.0        140.0       107.0     126.0     107.0       137.0    105.0      135.0
+chloramphenicol                66.0         66.0        59.0      44.0      66.0        64.0     31.0       66.0
+ciprofloxacin                   1.0          2.0         2.0       2.0       2.0         2.0      2.0        1.0
+gentamicin                    249.0        255.0       133.0     236.0     247.0       243.0    251.0      178.0
+nalidixic acid                 20.0         23.0        23.0      13.0      23.0        23.0     21.0       15.0
+sulfisoxazole                 224.0        224.0       150.0     199.0     217.0       215.0    194.0      166.0
+
+--- nhan kiem_duyet: ca khang trong serovar GIU LAI (tap thu) ---
+cham                         Anatum  Enteritidis  Heidelberg  Infantis  Kentucky  Montevideo  Newport  Saintpaul
+thuoc                                                                                                           
+amoxicillin/clavulanic acid       5            4          38        11        40           4       33         17
+cefoxitin                         5            2          35        16        35           5       37          7
+chloramphenicol                   0            0           7        22         0           2       35          0
+ciprofloxacin                     1            0           0         0         0           0        0          1
+gentamicin                        7            1         123        20         9          13        5         78
+nalidixic acid                    3            0           0        10         0           0        2          8
+sulfisoxazole                     3            3          77        28        10          12       33         61
+   alpha 0.05: o kha thi theo lop (chia_hc_R >= 19): 32 tren 56 o hop le; ca khang thu trong o kha thi: 744
+   alpha 0.05: o kha thi theo lop (gop_hc_R >= 19): 46 tren 56 o hop le; ca khang thu trong o kha thi: 848
+   alpha 0.1: o kha thi theo lop (chia_hc_R >= 9): 40 tren 56 o hop le; ca khang thu trong o kha thi: 821
+   alpha 0.1: o kha thi theo lop (gop_hc_R >= 9): 48 tren 56 o hop le; ca khang thu trong o kha thi: 866
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_kiem_soat_rui_ro_20270221\kha_thi_hah.csv

@@ -1,0 +1,34 @@
+ban ghi MIC lab dung duoc: 21823 | bo gen: 1718 | thuoc: 10
+so cap (bo gen, thuoc) co MIC: 16997
+
+============================== cung serovar
+thuoc  co_serovar  bo_gen_co_mic  so_luoi  cap_tong  cap_lech  ti_le_lech
+  AMP        True           1677        6     58568       475     0.00811
+  AUG        True            206        6      1306         0     0.00000
+  AXO        True           1674        8     58565       569     0.00972
+  CHL        True           1657        5     57900         0     0.00000
+  FIS        True           1564        5     51998       633     0.01217
+  FOX        True           1665        6     58012       234     0.00403
+  TET        True           1669        4     58121      1059     0.01822
+  gop: 344470 cap, 2970 cap lech nhan (0.00862), trung vi bac luoi 3.0, ti le ke nhau 0.0040
+  phan bo khoang cach: 1:12 2:1302 3:708 4:599 5:326 7:23
+
+============================== bo dieu kien serovar
+thuoc  co_serovar  bo_gen_co_mic  so_luoi  cap_tong  cap_lech  ti_le_lech
+  AMP       False           1677        6    151191      1569     0.01038
+  AUG       False            206        6      2519         0     0.00000
+  AXO       False           1674        8    151188      1081     0.00715
+  CHL       False           1657        5    148125         0     0.00000
+  FIS       False           1564        5    132577      1792     0.01352
+  FOX       False           1665        6    148231       484     0.00327
+  TET       False           1669        4    149266      3753     0.02514
+  gop: 883097 cap, 8679 cap lech nhan (0.00983), trung vi bac luoi 2.0, ti le ke nhau 0.0051
+  phan bo khoang cach: 0:4 1:44 2:4475 3:1775 4:1772 5:586 7:23
+
+noi bo (dot EI): ti le cap ke nhau 0.0362 | ngoai: 0.0040
+ti le cap lech nhan: cung serovar 0.00862 | bo serovar 0.00983 | so cap them khi bo serovar: 538627
+============================== cham du doan
+EL1 (tin 70): DAT | trung vi bac luoi ngoai 3.0, can tu 2
+EL2 (tin 55): TRUOT | ti le ke nhau ngoai 0.0040 so voi noi bo 0.0362
+EL3 (tin 60): DAT | 2970 cap lech nhan co MIC hai ben, can tu 500
+EL4 (tin 60): DAT | bo serovar 0.00983 so voi cung serovar 0.00862

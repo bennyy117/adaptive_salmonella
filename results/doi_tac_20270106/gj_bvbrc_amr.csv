@@ -1,0 +1,750 @@
+antibiotic,measurement_value,genome_id,measurement_sign
+ceftiofur,8,590.15290,
+gentamicin,0.25,590.14771,<=
+chloramphenicol,8,590.15254,
+amoxicillin/clavulanic acid,1,590.15246,<=
+chloramphenicol,4,590.16120,
+tetracycline,32,590.15201,>
+ceftriaxone,16,590.14855,
+ciprofloxacin,0.01,590.14771,<=
+chloramphenicol,4,590.15399,
+nalidixic acid,4,590.15326,
+ampicillin,1,590.15201,<=
+trimethoprim/sulfamethoxazole,0.12,590.14738,<=
+amoxicillin/clavulanic acid,1,590.14816,<=
+sulfisoxazole,64,590.13709,
+cefoxitin,16,590.15380,
+ciprofloxacin,0.01,590.15290,<=
+ceftiofur,1,590.14753,
+cefoxitin,2,590.14738,
+ceftriaxone,0.25,590.13709,<=
+tetracycline,32,590.15399,>
+nalidixic acid,4,590.14855,
+amoxicillin/clavulanic acid,32,590.15290,>
+amoxicillin/clavulanic acid,1,590.16090,<=
+ampicillin,1,590.16104,<=
+chloramphenicol,4,590.14738,
+sulfisoxazole,256,590.14855,>
+ampicillin,1,590.13702,<=
+ceftiofur,8,590.15380,
+gentamicin,0.25,590.15270,<=
+trimethoprim/sulfamethoxazole,0.12,590.13709,<=
+ceftiofur,2,590.16090,
+chloramphenicol,8,590.15326,
+ampicillin,1,590.14873,<=
+ceftriaxone,0.25,590.16141,<=
+sulfisoxazole,32,590.15326,
+ciprofloxacin,0.03,590.16090,
+tetracycline,4,590.16120,<=
+gentamicin,0.25,590.15326,<=
+cefoxitin,8,590.14873,
+gentamicin,0.25,590.16141,<=
+chloramphenicol,8,590.16097,
+cefoxitin,2,590.15270,
+ciprofloxacin,0.01,590.13709,<=
+nalidixic acid,4,590.15270,
+trimethoprim/sulfamethoxazole,0.12,590.15399,<=
+nalidixic acid,2,590.15201,
+trimethoprim/sulfamethoxazole,0.12,590.14855,<=
+cefoxitin,8,590.15246,
+sulfisoxazole,256,590.15201,>
+ciprofloxacin,0.01,590.15246,<=
+sulfisoxazole,64,590.14816,
+ceftriaxone,0.25,590.16120,<=
+sulfisoxazole,64,590.15270,
+chloramphenicol,8,590.14753,
+ciprofloxacin,0.01,590.16097,<=
+nalidixic acid,4,590.16120,
+tetracycline,32,590.14771,>
+ceftiofur,1,590.15254,
+amoxicillin/clavulanic acid,1,590.15201,<=
+ceftriaxone,0.25,590.16097,<=
+nalidixic acid,2,590.14873,
+tetracycline,32,590.14873,>
+amoxicillin/clavulanic acid,32,590.15326,>
+ciprofloxacin,0.01,590.14738,<=
+ciprofloxacin,0.03,590.16141,
+cefoxitin,2,590.16104,
+ampicillin,1,590.15254,<=
+trimethoprim/sulfamethoxazole,0.12,590.13702,<=
+cefoxitin,2,590.14753,
+chloramphenicol,8,590.16090,
+amoxicillin/clavulanic acid,32,590.15399,>
+sulfisoxazole,64,590.16090,
+ciprofloxacin,0.01,590.16104,<=
+nalidixic acid,4,590.14738,
+ampicillin,1,590.14816,<=
+cefoxitin,16,590.15399,
+sulfisoxazole,64,590.13702,
+ampicillin,1,590.16120,<=
+ceftiofur,0.5,590.15201,
+ampicillin,32,590.15399,>
+gentamicin,0.5,590.13702,
+sulfisoxazole,256,590.16097,>
+ciprofloxacin,0.01,590.15326,<=
+ampicillin,32,590.15380,>
+tetracycline,4,590.16090,<=
+gentamicin,0.5,590.16104,
+ceftiofur,8,590.15326,>
+trimethoprim/sulfamethoxazole,0.12,590.15270,<=
+trimethoprim/sulfamethoxazole,0.25,590.15290,
+ampicillin,1,590.15246,<=
+trimethoprim/sulfamethoxazole,0.12,590.16104,<=
+amoxicillin/clavulanic acid,1,590.15254,<=
+nalidixic acid,4,590.14816,
+sulfisoxazole,64,590.14873,
+nalidixic acid,4,590.16104,
+amoxicillin/clavulanic acid,2,590.16097,
+cefoxitin,4,590.15201,
+ceftiofur,0.5,590.15270,
+chloramphenicol,4,590.15246,
+ceftiofur,1,590.14873,
+trimethoprim/sulfamethoxazole,0.12,590.14753,<=
+tetracycline,4,590.15326,<=
+tetracycline,4,590.13702,<=
+ceftriaxone,0.25,590.14771,<=
+cefoxitin,32,590.15326,
+ceftiofur,0.5,590.16104,
+trimethoprim/sulfamethoxazole,0.12,590.14771,<=
+ciprofloxacin,0.01,590.13702,<=
+chloramphenicol,8,590.14873,
+gentamicin,0.25,590.15290,<=
+gentamicin,0.25,590.15201,<=
+ciprofloxacin,0.01,590.15201,<=
+trimethoprim/sulfamethoxazole,0.12,590.15201,<=
+ciprofloxacin,0.01,590.14873,<=
+ceftriaxone,0.25,590.14816,<=
+cefoxitin,2,590.16120,
+ciprofloxacin,0.03,590.14753,
+amoxicillin/clavulanic acid,32,590.14855,>
+chloramphenicol,8,590.16104,
+nalidixic acid,4,590.16090,
+amoxicillin/clavulanic acid,32,590.15380,>
+cefoxitin,2,590.15254,
+sulfisoxazole,32,590.15254,
+ceftiofur,8,590.14855,>
+ampicillin,2,590.16090,
+tetracycline,4,590.15246,<=
+nalidixic acid,4,590.14771,
+ceftiofur,1,590.14816,
+tetracycline,8,590.15270,
+nalidixic acid,2,590.15380,
+ceftriaxone,0.25,590.15246,<=
+ampicillin,1,590.13709,<=
+cefoxitin,4,590.16097,
+cefoxitin,4,590.16141,
+ceftriaxone,8,590.15290,
+ciprofloxacin,0.01,590.16120,<=
+sulfisoxazole,256,590.15290,>
+ampicillin,1,590.14753,<=
+chloramphenicol,4,590.15380,
+ceftriaxone,16,590.15326,
+sulfisoxazole,256,590.14738,>
+cefoxitin,32,590.14855,>
+gentamicin,0.25,590.14816,<=
+ampicillin,32,590.15290,>
+ceftiofur,1,590.16097,
+gentamicin,0.25,590.14855,<=
+ampicillin,32,590.14855,>
+sulfisoxazole,16,590.15246,<=
+amoxicillin/clavulanic acid,8,590.14771,
+nalidixic acid,4,590.14753,
+amoxicillin/clavulanic acid,1,590.14753,<=
+sulfisoxazole,128,590.16120,
+amoxicillin/clavulanic acid,16,590.14738,
+trimethoprim/sulfamethoxazole,0.25,590.16120,
+ceftriaxone,4,590.15399,
+ceftiofur,1,590.14738,
+nalidixic acid,4,590.15254,
+nalidixic acid,4,590.16141,
+trimethoprim/sulfamethoxazole,0.12,590.15380,<=
+ceftiofur,8,590.15399,
+tetracycline,4,590.13709,<=
+amoxicillin/clavulanic acid,1,590.16104,<=
+chloramphenicol,8,590.14816,
+sulfisoxazole,256,590.15399,>
+ciprofloxacin,0.01,590.15399,<=
+ampicillin,32,590.14771,>
+chloramphenicol,4,590.13702,
+trimethoprim/sulfamethoxazole,0.12,590.15246,<=
+ampicillin,32,590.15326,>
+cefoxitin,2,590.14771,
+tetracycline,4,590.14816,<=
+ciprofloxacin,0.03,590.14816,
+chloramphenicol,8,590.15290,
+ceftiofur,0.5,590.13709,
+gentamicin,0.25,590.13709,<=
+nalidixic acid,2,590.15399,
+ciprofloxacin,0.01,590.15270,<=
+chloramphenicol,4,590.15270,
+amoxicillin/clavulanic acid,1,590.16141,<=
+cefoxitin,32,590.15290,
+ceftriaxone,0.25,590.15270,<=
+chloramphenicol,4,590.13709,
+gentamicin,0.25,590.15399,<=
+trimethoprim/sulfamethoxazole,0.25,590.14873,
+sulfisoxazole,64,590.16141,
+ceftiofur,0.5,590.13702,
+ciprofloxacin,0.01,590.15380,<=
+ceftriaxone,0.25,590.16104,<=
+gentamicin,0.25,590.14738,<=
+gentamicin,0.5,590.16090,
+gentamicin,0.25,590.15380,<=
+trimethoprim/sulfamethoxazole,0.12,590.16097,<=
+ceftriaxone,0.25,590.13702,<=
+sulfisoxazole,256,590.15380,>
+amoxicillin/clavulanic acid,1,590.13709,<=
+ceftriaxone,0.25,590.14738,<=
+cefoxitin,2,590.16090,
+ceftiofur,1,590.14771,
+chloramphenicol,8,590.16141,
+amoxicillin/clavulanic acid,1,590.14873,<=
+amoxicillin/clavulanic acid,1,590.16120,<=
+ceftiofur,1,590.16120,
+chloramphenicol,8,590.14855,
+gentamicin,0.25,590.16097,<=
+nalidixic acid,4,590.16097,
+amoxicillin/clavulanic acid,1,590.13702,<=
+tetracycline,4,590.16141,<=
+tetracycline,32,590.15380,>
+cefoxitin,2,590.13709,
+ceftriaxone,0.25,590.14873,<=
+nalidixic acid,2,590.13702,
+tetracycline,8,590.15254,
+trimethoprim/sulfamethoxazole,0.12,590.16090,<=
+tetracycline,32,590.16104,>
+sulfisoxazole,256,590.16104,>
+ampicillin,32,590.14738,>
+chloramphenicol,8,590.14771,
+nalidixic acid,4,590.15246,
+tetracycline,32,590.15290,>
+gentamicin,0.25,590.15246,<=
+amoxicillin/clavulanic acid,1,590.15270,<=
+tetracycline,32,590.14855,>
+gentamicin,0.5,590.16120,
+ceftriaxone,0.25,590.16090,<=
+ciprofloxacin,0.01,590.15254,<=
+sulfisoxazole,32,590.14753,
+ceftiofur,1,590.16141,
+gentamicin,1,590.14873,
+trimethoprim/sulfamethoxazole,0.12,590.15254,<=
+nalidixic acid,2,590.13709,
+gentamicin,0.5,590.14753,
+ceftriaxone,4,590.15380,
+ceftriaxone,0.25,590.15201,<=
+ampicillin,1,590.15270,<=
+nalidixic acid,4,590.15290,
+cefoxitin,8,590.14816,
+ceftiofur,1,590.15246,
+tetracycline,32,590.16097,>
+chloramphenicol,4,590.15201,
+trimethoprim/sulfamethoxazole,0.12,590.15326,<=
+ceftriaxone,0.25,590.15254,<=
+sulfisoxazole,256,590.14771,>
+ampicillin,2,590.16141,
+ceftriaxone,0.25,590.14753,<=
+ciprofloxacin,0.01,590.14855,<=
+gentamicin,0.25,590.15254,<=
+tetracycline,4,590.14753,<=
+trimethoprim/sulfamethoxazole,0.12,590.14816,<=
+ampicillin,1,590.16097,<=
+cefoxitin,2,590.13702,
+tetracycline,32,590.14738,>
+trimethoprim/sulfamethoxazole,0.12,590.16141,<=
+gentamicin,0.25,590.14791,<=
+ceftiofur,1,590.13730,
+nalidixic acid,4,590.16085,
+ampicillin,1,590.17787,<=
+sulfisoxazole,256,590.13730,>
+chloramphenicol,8,590.13667,
+gentamicin,0.5,590.15219,
+gentamicin,16,590.16085,>
+tetracycline,4,590.16054,<=
+trimethoprim/sulfamethoxazole,4,590.13730,>
+tetracycline,32,590.17787,>
+gentamicin,0.5,590.13667,
+ciprofloxacin,0.01,590.14791,<=
+tetracycline,32,590.15350,>
+ceftiofur,8,590.14791,>
+trimethoprim/sulfamethoxazole,0.12,590.16054,<=
+gentamicin,0.25,590.16133,<=
+ampicillin,32,590.14791,>
+ceftriaxone,0.25,590.14888,<=
+sulfisoxazole,256,590.16133,>
+nalidixic acid,4,590.14867,
+trimethoprim/sulfamethoxazole,0.12,590.13667,<=
+streptomycin,64,590.15219,
+amoxicillin/clavulanic acid,1,590.16085,<=
+cefoxitin,4,590.16085,
+nalidixic acid,4,590.16054,
+cefoxitin,32,590.14791,>
+sulfisoxazole,256,590.14867,>
+chloramphenicol,32,590.13730,>
+ampicillin,32,590.14867,>
+ampicillin,2,590.16054,
+gentamicin,0.25,590.13730,<=
+ciprofloxacin,0.03,590.16054,
+tetracycline,32,590.16085,>
+tetracycline,32,590.16133,>
+cefoxitin,2,590.13667,
+ceftiofur,4,590.14867,
+ceftiofur,1,590.15219,
+nalidixic acid,4,590.13667,
+ciprofloxacin,0.01,590.15350,<=
+ciprofloxacin,0.01,590.14867,<=
+ciprofloxacin,0.01,590.14888,<=
+amoxicillin/clavulanic acid,1,590.16133,<=
+streptomycin,64,590.13667,
+ceftiofur,1,590.16085,
+ampicillin,32,590.13730,>
+nalidixic acid,4,590.15350,
+streptomycin,64,590.14867,
+ampicillin,1,590.16133,<=
+chloramphenicol,8,590.14867,
+trimethoprim/sulfamethoxazole,0.12,590.14791,<=
+sulfisoxazole,256,590.14791,>
+ceftriaxone,0.25,590.16054,<=
+streptomycin,64,590.17787,>
+trimethoprim/sulfamethoxazole,0.12,590.16133,<=
+ceftiofur,1,590.14888,
+cefoxitin,4,590.16133,
+ciprofloxacin,0.01,590.15219,<=
+trimethoprim/sulfamethoxazole,0.12,590.16085,<=
+gentamicin,16,590.16054,>
+ceftriaxone,16,590.14867,
+amoxicillin/clavulanic acid,1,590.15219,<=
+ciprofloxacin,0.01,590.13730,<=
+ceftiofur,1,590.16133,
+ceftriaxone,0.25,590.16085,<=
+sulfisoxazole,256,590.16085,>
+sulfisoxazole,256,590.14888,>
+tetracycline,32,590.14888,>
+nalidixic acid,4,590.16133,
+chloramphenicol,8,590.16054,
+chloramphenicol,8,590.16133,
+tetracycline,4,590.13667,<=
+ampicillin,32,590.14888,>
+ciprofloxacin,0.01,590.17787,<=
+ampicillin,1,590.16085,<=
+ceftiofur,1,590.15350,
+tetracycline,32,590.15219,>
+streptomycin,64,590.13730,
+streptomycin,64,590.16133,>
+streptomycin,64,590.14791,
+gentamicin,16,590.14888,
+streptomycin,64,590.16085,
+streptomycin,64,590.14888,
+sulfisoxazole,64,590.15350,
+ceftriaxone,0.25,590.15350,<=
+ceftriaxone,0.25,590.16133,<=
+chloramphenicol,8,590.17787,
+nalidixic acid,4,590.17787,
+amoxicillin/clavulanic acid,1,590.15350,<=
+ampicillin,1,590.15219,<=
+ceftriaxone,16,590.14791,
+amoxicillin/clavulanic acid,16,590.13730,
+ceftiofur,0.5,590.13667,
+gentamicin,1,590.17787,
+sulfisoxazole,64,590.17787,
+trimethoprim/sulfamethoxazole,0.12,590.14867,<=
+sulfisoxazole,64,590.15219,
+ciprofloxacin,0.03,590.13667,
+amoxicillin/clavulanic acid,8,590.14888,
+cefoxitin,2,590.14888,
+amoxicillin/clavulanic acid,32,590.14867,
+ceftiofur,1,590.17787,
+sulfisoxazole,64,590.13667,
+ciprofloxacin,0.01,590.16133,<=
+tetracycline,32,590.14867,>
+ciprofloxacin,0.01,590.16085,<=
+nalidixic acid,4,590.14888,
+trimethoprim/sulfamethoxazole,0.12,590.15350,<=
+tetracycline,32,590.13730,
+chloramphenicol,8,590.16085,
+gentamicin,0.25,590.14867,<=
+cefoxitin,2,590.16054,
+sulfisoxazole,256,590.16054,>
+nalidixic acid,4,590.14791,
+nalidixic acid,4,590.13730,
+ceftriaxone,0.25,590.13730,<=
+cefoxitin,32,590.14867,
+ceftriaxone,0.25,590.17787,<=
+amoxicillin/clavulanic acid,8,590.13667,
+cefoxitin,2,590.15350,
+ceftriaxone,0.25,590.15219,<=
+cefoxitin,2,590.17787,
+ampicillin,32,590.13667,>
+ceftiofur,1,590.16054,
+amoxicillin/clavulanic acid,1,590.17787,<=
+chloramphenicol,4,590.15350,
+cefoxitin,2,590.15219,
+chloramphenicol,4,590.15219,
+ceftriaxone,0.25,590.13667,<=
+chloramphenicol,4,590.14791,
+ampicillin,1,590.15350,<=
+cefoxitin,2,590.13730,
+gentamicin,0.25,590.15350,<=
+amoxicillin/clavulanic acid,2,590.16054,
+trimethoprim/sulfamethoxazole,0.12,590.14888,<=
+amoxicillin/clavulanic acid,32,590.14791,>
+streptomycin,64,590.16054,>
+trimethoprim/sulfamethoxazole,0.12,590.17787,<=
+streptomycin,64,590.15350,
+tetracycline,32,590.14791,>
+chloramphenicol,8,590.14888,
+nalidixic acid,4,590.15219,
+trimethoprim/sulfamethoxazole,0.12,590.15219,<=
+ciprofloxacin,0.015,590.12346,<=
+azithromycin,2,590.12348,
+azithromycin,4,590.12345,
+amoxicillin/clavulanic acid,1,590.12351,<=
+sulfisoxazole,32,590.12344,
+gentamicin,0.5,590.12345,
+chloramphenicol,4,590.12348,
+chloramphenicol,4,590.12344,
+cefoxitin,2,590.12348,
+gentamicin,0.25,590.12344,<=
+sulfisoxazole,64,590.13692,
+tetracycline,32,590.13692,>
+amoxicillin/clavulanic acid,1,590.12345,<=
+cefoxitin,4,590.12345,
+ceftriaxone,0.25,590.12348,<=
+streptomycin,4,590.12344,
+azithromycin,4,590.12346,
+amoxicillin/clavulanic acid,1,590.12348,<=
+ampicillin,1,590.12348,<=
+amoxicillin/clavulanic acid,2,590.13692,
+nalidixic acid,2,590.12346,
+cefoxitin,2,590.13692,
+streptomycin,64,590.12346,>
+ampicillin,1,590.12351,<=
+streptomycin,16,590.12345,
+cefoxitin,4,590.12351,
+sulfisoxazole,32,590.12351,
+trimethoprim/sulfamethoxazole,0.125,590.12348,<=
+sulfisoxazole,256,590.12348,>
+nalidixic acid,4,590.12345,
+tetracycline,32,590.12351,>
+ceftiofur,1,590.12351,
+ceftiofur,1,590.13692,
+ampicillin,1,590.12344,<=
+ceftiofur,0.5,590.12344,
+azithromycin,8,590.12351,
+gentamicin,0.5,590.12348,
+amoxicillin/clavulanic acid,1,590.12344,<=
+trimethoprim/sulfamethoxazole,0.125,590.12344,<=
+ceftriaxone,0.25,590.12344,<=
+ciprofloxacin,0.015,590.12348,<=
+ceftiofur,0.5,590.12345,
+cefoxitin,32,590.12346,>
+ciprofloxacin,0.015,590.12345,<=
+colistin,0.25,590.13692,<=
+tetracycline,16,590.12344,
+nalidixic acid,4,590.12348,
+streptomycin,16,590.12351,
+ceftriaxone,0.25,590.13692,<=
+ampicillin,32,590.12346,>
+ceftriaxone,0.25,590.12351,<=
+gentamicin,0.5,590.12351,
+ceftriaxone,32,590.12346,
+chloramphenicol,16,590.12351,
+chloramphenicol,8,590.12345,
+trimethoprim/sulfamethoxazole,0.125,590.12346,<=
+chloramphenicol,32,590.12346,>
+trimethoprim/sulfamethoxazole,0.125,590.12351,<=
+streptomycin,8,590.12348,
+polymyxin B,0.5,590.13692,
+amoxicillin/clavulanic acid,32,590.12346,>
+trimethoprim/sulfamethoxazole,0.12,590.13692,<=
+ceftriaxone,0.25,590.12345,<=
+gentamicin,0.25,590.13692,<=
+ciprofloxacin,0.01,590.13692,<=
+nalidixic acid,2,590.13692,
+chloramphenicol,4,590.13692,
+ciprofloxacin,0.015,590.12344,<=
+ceftiofur,1,590.12348,
+sulfisoxazole,32,590.12345,
+tetracycline,32,590.12348,>
+nalidixic acid,2,590.12344,
+ampicillin,1,590.12345,<=
+ampicillin,1,590.13692,<=
+tetracycline,32,590.12346,>
+sulfisoxazole,256,590.12346,>
+trimethoprim/sulfamethoxazole,0.125,590.12345,<=
+ciprofloxacin,0.015,590.12351,<=
+azithromycin,2,590.12344,
+tetracycline,32,590.12345,>
+cefoxitin,8,590.12344,
+ceftiofur,8,590.12346,>
+nalidixic acid,2,590.12351,
+gentamicin,0.5,590.12346,
+amoxicillin/clavulanic acid,1,590.15857,<=
+ceftiofur,1,590.15795,=
+amoxicillin/clavulanic acid,32,590.15805,>
+sulfisoxazole,256,590.15846,>
+nalidixic acid,4,590.15857,=
+ampicillin,1,590.15894,<=
+cefoxitin,2,590.15857,=
+ciprofloxacin,0.015,590.15833,<=
+streptomycin,64,590.15805,>
+chloramphenicol,8,590.15805,=
+tetracycline,32,590.15857,>
+amoxicillin/clavulanic acid,1,590.15857,<=
+ciprofloxacin,0.015,590.15805,<=
+nalidixic acid,4,590.15748,
+nalidixic acid,4,590.15805,=
+tetracycline,32,590.15846,>
+chloramphenicol,8,590.15833,
+ceftriaxone,0.25,590.15795,<=
+amoxicillin/clavulanic acid,8,590.15748,=
+cefoxitin,4,590.15846,
+ampicillin,1,590.15833,<=
+chloramphenicol,4,590.15795,=
+ceftiofur,1,590.15762,
+ceftiofur,1,590.15748,=
+tetracycline,32,590.15894,>
+ciprofloxacin,0.015,590.15894,<=
+streptomycin,64,590.15846,>
+cefoxitin,2,590.15857,
+trimethoprim/sulfamethoxazole,0.125,590.15877,<=
+gentamicin,0.25,590.15833,<=
+ampicillin,1,590.15795,<=
+ampicillin,1,590.15857,<=
+gentamicin,0.5,590.15857,=
+ceftiofur,1,590.15748,
+ceftriaxone,0.25,590.15846,<=
+cefoxitin,4,590.15762,=
+sulfisoxazole,64,590.15748,
+chloramphenicol,8,590.15805,
+nalidixic acid,4,590.15833,=
+chloramphenicol,8,590.15833,=
+trimethoprim/sulfamethoxazole,0.125,590.15762,<=
+nalidixic acid,4,590.15762,
+streptomycin,16,590.15894,
+chloramphenicol,8,590.15762,=
+ampicillin,32,590.15748,>
+amoxicillin/clavulanic acid,1,590.15877,<=
+ceftriaxone,0.25,590.15894,<=
+ceftriaxone,0.25,590.15857,<=
+azithromycin,2,590.15805,=
+streptomycin,64,590.15781,>
+sulfisoxazole,256,590.15805,>
+amoxicillin/clavulanic acid,1,590.15894,<=
+chloramphenicol,8,590.15894,
+ciprofloxacin,0.015,590.15781,<=
+trimethoprim/sulfamethoxazole,0.125,590.15894,<=
+gentamicin,1,590.15781,=
+ceftiofur,0.5,590.15877,=
+amoxicillin/clavulanic acid,1,590.15833,<=
+ceftriaxone,0.25,590.15762,<=
+chloramphenicol,8,590.15846,
+ciprofloxacin,0.015,590.15857,<=
+trimethoprim/sulfamethoxazole,4,590.15805,>
+gentamicin,0.25,590.15795,<=
+ciprofloxacin,0.015,590.15748,<=
+sulfisoxazole,64,590.15894,
+azithromycin,2,590.15833,
+amoxicillin/clavulanic acid,1,590.15795,<=
+ampicillin,2,590.15781,=
+gentamicin,0.25,590.15833,<=
+trimethoprim/sulfamethoxazole,0.125,590.15781,<=
+sulfisoxazole,256,590.15805,>
+sulfisoxazole,256,590.15877,>
+ceftiofur,0.5,590.15877,
+cefoxitin,4,590.15894,
+ampicillin,32,590.15805,>
+nalidixic acid,4,590.15894,=
+amoxicillin/clavulanic acid,1,590.15795,<=
+nalidixic acid,2,590.15795,
+ciprofloxacin,0.03,590.15762,
+trimethoprim/sulfamethoxazole,0.125,590.15857,<=
+sulfisoxazole,256,590.15795,>
+chloramphenicol,8,590.15781,
+ceftriaxone,0.25,590.15762,<=
+ceftriaxone,0.25,590.15748,<=
+sulfisoxazole,256,590.15795,>
+ceftiofur,8,590.15805,>
+gentamicin,1,590.15894,=
+amoxicillin/clavulanic acid,8,590.15748,
+amoxicillin/clavulanic acid,2,590.15781,=
+ciprofloxacin,0.03,590.15762,=
+chloramphenicol,8,590.15877,
+cefoxitin,4,590.15894,=
+nalidixic acid,2,590.15795,=
+gentamicin,1,590.15781,
+tetracycline,4,590.15781,<=
+ceftiofur,1,590.15857,=
+tetracycline,4,590.15781,<=
+amoxicillin/clavulanic acid,32,590.15805,>
+cefoxitin,4,590.15762,
+nalidixic acid,4,590.15781,
+streptomycin,8,590.15762,
+ampicillin,2,590.15781,
+tetracycline,32,590.15877,>
+ampicillin,1,590.15762,<=
+ciprofloxacin,0.015,590.15846,<=
+ceftiofur,0.5,590.15833,
+trimethoprim/sulfamethoxazole,0.25,590.15846,=
+nalidixic acid,4,590.15833,
+ampicillin,1,590.15877,<=
+ampicillin,1,590.15795,<=
+nalidixic acid,4,590.15748,=
+tetracycline,32,590.15762,>
+ampicillin,1,590.15877,<=
+chloramphenicol,4,590.15795,
+chloramphenicol,8,590.15877,=
+gentamicin,16,590.15748,>
+gentamicin,0.5,590.15877,=
+trimethoprim/sulfamethoxazole,0.125,590.15781,<=
+trimethoprim/sulfamethoxazole,0.125,590.15833,<=
+gentamicin,0.5,590.15857,
+gentamicin,0.5,590.15762,
+trimethoprim/sulfamethoxazole,0.125,590.15833,<=
+azithromycin,4,590.15762,
+ceftriaxone,32,590.15805,
+amoxicillin/clavulanic acid,1,590.15877,<=
+tetracycline,32,590.15877,>
+chloramphenicol,8,590.15748,
+cefoxitin,2,590.15877,=
+tetracycline,32,590.15833,>
+chloramphenicol,8,590.15748,=
+gentamicin,1,590.15894,
+cefoxitin,8,590.15781,
+ceftriaxone,0.25,590.15748,<=
+azithromycin,4,590.15846,=
+ceftiofur,1,590.15894,
+ceftiofur,2,590.15781,=
+ceftriaxone,0.25,590.15781,<=
+ampicillin,1,590.15857,<=
+chloramphenicol,8,590.15857,
+nalidixic acid,4,590.15877,=
+tetracycline,32,590.15857,>
+streptomycin,64,590.15748,
+ampicillin,1,590.15846,<=
+trimethoprim/sulfamethoxazole,0.125,590.15762,<=
+ceftiofur,2,590.15781,
+amoxicillin/clavulanic acid,2,590.15781,
+sulfisoxazole,16,590.15857,<=
+ceftriaxone,0.25,590.15877,<=
+cefoxitin,8,590.15748,=
+sulfisoxazole,16,590.15781,<=
+cefoxitin,2,590.15877,
+cefoxitin,32,590.15805,>
+gentamicin,16,590.15748,>
+trimethoprim/sulfamethoxazole,0.125,590.15894,<=
+ciprofloxacin,0.015,590.15846,<=
+sulfisoxazole,256,590.15833,>
+sulfisoxazole,64,590.15762,
+cefoxitin,4,590.15795,
+azithromycin,4,590.15781,
+azithromycin,4,590.15894,
+chloramphenicol,8,590.15894,=
+azithromycin,4,590.15762,=
+amoxicillin/clavulanic acid,1,590.15762,<=
+tetracycline,32,590.15805,>
+tetracycline,32,590.15846,>
+trimethoprim/sulfamethoxazole,0.125,590.15877,<=
+ciprofloxacin,0.015,590.15795,<=
+azithromycin,4,590.15748,=
+azithromycin,4,590.15846,
+tetracycline,32,590.15748,>
+sulfisoxazole,256,590.15877,>
+ceftriaxone,0.25,590.15833,<=
+gentamicin,0.5,590.15877,
+ciprofloxacin,0.015,590.15857,<=
+nalidixic acid,4,590.15762,=
+trimethoprim/sulfamethoxazole,0.125,590.15748,<=
+sulfisoxazole,64,590.15748,=
+streptomycin,4,590.15877,
+ceftriaxone,0.25,590.15894,<=
+amoxicillin/clavulanic acid,1,590.15846,<=
+azithromycin,4,590.15857,=
+cefoxitin,8,590.15748,
+amoxicillin/clavulanic acid,1,590.15894,<=
+azithromycin,2,590.15795,=
+nalidixic acid,4,590.15846,
+tetracycline,32,590.15795,>
+trimethoprim/sulfamethoxazole,0.125,590.15748,<=
+streptomycin,4,590.15795,
+ceftriaxone,0.25,590.15877,<=
+ceftiofur,1,590.15795,
+ceftiofur,1,590.15762,=
+azithromycin,2,590.15833,=
+ceftriaxone,0.25,590.15846,<=
+ceftiofur,1,590.15857,
+ciprofloxacin,0.015,590.15805,<=
+nalidixic acid,4,590.15894,
+ampicillin,32,590.15805,>
+chloramphenicol,8,590.15781,=
+tetracycline,32,590.15762,>
+gentamicin,0.5,590.15762,=
+ciprofloxacin,0.015,590.15877,<=
+azithromycin,4,590.15877,=
+tetracycline,32,590.15795,>
+cefoxitin,32,590.15805,>
+sulfisoxazole,64,590.15762,=
+ampicillin,32,590.15748,>
+ceftriaxone,0.25,590.15795,<=
+sulfisoxazole,64,590.15894,=
+nalidixic acid,4,590.15877,
+azithromycin,4,590.15894,=
+nalidixic acid,4,590.15781,=
+ceftriaxone,32,590.15805,=
+ciprofloxacin,0.015,590.15781,<=
+cefoxitin,2,590.15833,=
+nalidixic acid,4,590.15805,
+ciprofloxacin,0.015,590.15748,<=
+cefoxitin,4,590.15846,=
+ciprofloxacin,0.015,590.15877,<=
+ceftiofur,1,590.15894,=
+chloramphenicol,8,590.15857,=
+amoxicillin/clavulanic acid,1,590.15762,<=
+ampicillin,1,590.15894,<=
+ampicillin,1,590.15762,<=
+ampicillin,1,590.15846,<=
+ciprofloxacin,0.015,590.15833,<=
+azithromycin,2,590.15805,
+ceftiofur,0.5,590.15833,=
+tetracycline,32,590.15833,>
+gentamicin,16,590.15805,>
+sulfisoxazole,256,590.15833,>
+streptomycin,64,590.15857,>
+nalidixic acid,4,590.15857,
+trimethoprim/sulfamethoxazole,0.125,590.15795,<=
+amoxicillin/clavulanic acid,1,590.15833,<=
+ceftriaxone,0.25,590.15857,<=
+chloramphenicol,8,590.15762,
+chloramphenicol,8,590.15846,=
+sulfisoxazole,256,590.15846,>
+azithromycin,4,590.15857,
+trimethoprim/sulfamethoxazole,0.125,590.15795,<=
+sulfisoxazole,16,590.15857,<=
+tetracycline,32,590.15894,>
+ceftriaxone,0.25,590.15833,<=
+sulfisoxazole,16,590.15781,<=
+azithromycin,4,590.15781,=
+ceftiofur,1,590.15846,
+tetracycline,32,590.15748,>
+gentamicin,16,590.15805,>
+streptomycin,4,590.15833,
+ciprofloxacin,0.015,590.15894,<=
+amoxicillin/clavulanic acid,1,590.15846,<=
+cefoxitin,8,590.15781,=
+ciprofloxacin,0.015,590.15795,<=
+gentamicin,0.25,590.15795,<=
+tetracycline,32,590.15805,>
+ceftriaxone,0.25,590.15781,<=
+azithromycin,4,590.15877,
+nalidixic acid,4,590.15846,=
+trimethoprim/sulfamethoxazole,0.125,590.15857,<=
+trimethoprim/sulfamethoxazole,0.25,590.15846,
+ceftiofur,1,590.15846,=
+gentamicin,0.5,590.15846,=
+ampicillin,1,590.15833,<=
+ceftiofur,8,590.15805,>
+cefoxitin,2,590.15833,
+trimethoprim/sulfamethoxazole,4,590.15805,>
+azithromycin,2,590.15795,
+gentamicin,0.5,590.15846,
+azithromycin,4,590.15748,
+cefoxitin,4,590.15795,=

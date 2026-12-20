@@ -1,0 +1,31 @@
+cach,thuoc,n,mang_X,mang_sp,kappa,qua
+P0,nalidixic acid,1677,0.0149,0.0078,0.4151,False
+P0,azithromycin,963,0.0021,0.0021,1.0,True
+P0,streptomycin,998,0.5551,1.0,0.0,False
+P0,amoxicillin/clavulanic acid,1615,0.0854,0.0861,0.9961,True
+P0,chloramphenicol,1677,0.0405,0.0405,1.0,True
+P0,ciprofloxacin,1677,0.0149,0.0078,0.4151,False
+P0,gentamicin,1677,0.3339,0.3441,0.9774,True
+P0,ceftiofur,1675,0.1057,0.1063,0.9968,True
+P0,cefoxitin,1676,0.0889,0.0889,1.0,True
+P0,sulfisoxazole,1564,0.1477,0.0,0.0,False
+P1a,nalidixic acid,1677,0.0149,0.0173,0.8871,True
+P1a,azithromycin,963,0.0021,0.0021,1.0,True
+P1a,streptomycin,998,0.5551,1.0,0.0,False
+P1a,amoxicillin/clavulanic acid,1615,0.0854,0.0861,0.9961,True
+P1a,chloramphenicol,1677,0.0405,0.0405,1.0,True
+P1a,ciprofloxacin,1677,0.0149,0.0173,0.8871,True
+P1a,gentamicin,1677,0.3339,0.3381,0.9906,True
+P1a,ceftiofur,1675,0.1057,0.1063,0.9968,True
+P1a,cefoxitin,1676,0.0889,0.0889,1.0,True
+P1a,sulfisoxazole,1564,0.1477,0.1483,0.9823,True
+P1,nalidixic acid,1677,0.0149,0.0101,0.759,False
+P1,azithromycin,963,0.0021,0.0021,1.0,True
+P1,streptomycin,998,0.5551,0.4359,0.749,False
+P1,amoxicillin/clavulanic acid,1615,0.0854,0.0854,1.0,True
+P1,chloramphenicol,1677,0.0405,0.0405,1.0,True
+P1,ciprofloxacin,1677,0.0149,0.0101,0.759,False
+P1,gentamicin,1677,0.3339,0.3357,0.9933,True
+P1,ceftiofur,1675,0.1057,0.1033,0.9809,True
+P1,cefoxitin,1676,0.0889,0.0883,0.9963,True
+P1,sulfisoxazole,1564,0.1477,0.1451,0.9847,True

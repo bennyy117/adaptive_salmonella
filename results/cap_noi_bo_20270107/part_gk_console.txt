@@ -1,0 +1,5 @@
+M (trong allele, bo sot): 16 | F (co o bao nham): 7 | o bao nham: 11
+F: [('2018AM-3960', ['TET']), ('2017AM-0246', ['AMP', 'FIS', 'TET']), ('2019AM-3235', ['FIS']), ('2016AM-3206', ['FIS', 'TET']), ('2016AM-3081', ['FIS', 'TET']), ('2020AM-0666', ['AMP']), ('2022AM-1107', ['FIS'])]
+M co cap bu (quan sat): 0 -> []
+hoan vi: trung binh 0.041, ti le lan dat tu 0: 1.0000
+TONG KET: {'GK1': 'TRUOT', 'GK2': 'TRUOT'}

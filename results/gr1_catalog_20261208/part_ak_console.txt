@@ -1,0 +1,53 @@
+2518 bo gen ngoai | 30 cot ho gene | 989 bo gen mang 0 ho (39.3% ca cohort)
+
+theo thuoc, chi o co nhan MIC do that:
+thuoc    o   R  R_trong  FN  FN_trong  FP
+  AMP 1409 394        3   7         3   5
+  AXO 1408 117        2   6         2   3
+  CHL 1390  47        0   0         0   1
+  FIS 1298 187        4   5         4   7
+  FOX 1398 106        1   1         1   4
+  TET 1401 659        7  14         7   9
+
+============================== AK1 AK6 bao nhieu bo gen co khang ma trong ho gene
+bo gen co nhan MIC: 1409; trong so ay co khang it nhat mot thuoc: 805
+trong 805 bo gen co khang, mang 0 ho gene: 9 (1.1%)
+trong 604 bo gen khong khang gi, mang 0 ho gene: 391 (64.7%)
+Fisher mot phia (khang it trong hon khong khang): p = 8.5e-175
+AK1 du doan: duoi 15 phan tram -> 1.1% -> dat
+AK6 du doan: cao hon muc noi bo 6,5 phan tram -> 1.1% -> TRUOT
+
+============================== AK2 AK3 o ma luat bo sot thuoc ve dau
+luat bo sot 33 tren 1510 o kháng = 0.0219 [0.0156; 0.0305]
+trong so ay 17 o (51.5%) thuoc bo gen trong ho gene
+dat sang mot ben: 16 tren 1493 o = 0.0107 [0.0066; 0.0173]
+AK2 du doan: tu mot nua so o bo sot thuoc bo gen trong ho gene -> 51.5% -> dat
+AK3 du doan: ti le bo sot giam it nhat mot nua -> giam 51.0% -> dat
+
+============================== AK4 serovar cua cac o ay khang nhieu hay it
+               n  trung_vi     q25     q75
+loai                                      
+co_gene     1477    0.4746  0.2521  0.6102
+khac          16    0.4502  0.1607  0.5964
+khong_gene    17    0.0332  0.0102  0.4502
+
+Mann Whitney mot phia: p = 0.00027 (n 17 so voi 1477)
+AK4 du doan: p duoi 0,01 -> 0.00027 -> dat
+
+theo thuoc, trung vi ti le khang cua serovar:
+loai   co_gene    khac  khong_gene
+thuoc                             
+AMP     0.5964  0.5964      0.2078
+AXO     0.1494  0.0268      0.0094
+CHL     0.4576     NaN         NaN
+FIS     0.1980  0.1980      0.0102
+FOX     0.1337     NaN      0.0047
+TET     0.6706  0.4502      0.4502
+
+============================== AK5 nam thu mau cua cac bo gen ay
+9 bo gen co o khong gene; 9 bo gen co nam
+phan bo nam: {2005: 1, 2008: 2, 2009: 1, 2010: 2, 2012: 1, 2014: 1, 2015: 1}
+nam dong nhat chiem 22.2%
+AK5 du doan: khong nam nao qua mot nua -> 22.2% -> dat
+
+serovar cua cac bo gen ay: {'Enteritidis': 4, 'Saintpaul': 2, 'Infantis': 1, 'Heidelberg': 1, 'Anatum': 1}

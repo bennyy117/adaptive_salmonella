@@ -1,0 +1,30 @@
+=== 278 o, 10 thuoc, 28 cap serovar ===
+
+CHAN NGHIEM SUY BIEN: bo 20 / 278 o, con 258
+
+NHAT QUAN: do phu nhanh chia doi chuan tren fold moi 0.8581, dot HR 0.8579  (ca hai: trung binh KHONG trong so tren TAT CA o)  -> CAO HON, PHAI TRA LOI O BAN TOM TAT
+  kiem them, cung CO trong so tren tat ca o: HAC 0.8629, HR 0.8686  -> HAC thap hon, dung huong
+  --- tu day tro xuong: sau chan nghiem, CO trong so theo co tap test, nhat quan ---
+  do phu cac nhanh: A 0.8619  C 0.9066  D 0.9211
+  so muc: A 1.980  D 2.443
+
+=== Tuong quan hang, in HET tam dai luong ===
+  tan_trong  voi SO MUC cua cach tot nhat: rho +0.588  p 0.00000
+  tan_giua   voi SO MUC cua cach tot nhat: rho +0.577  p 0.00000
+  hiem_nhan  (CAN nhan ) voi CHO HUT PHU: rho +0.336  p 0.00000
+  auc_mien   (chua nhan) voi CHO HUT PHU: rho -0.024  p 0.70471
+  nghi_ngo   (chua nhan) voi CHO HUT PHU: rho -0.282  p 0.00000
+  kc_gene    (chua nhan) voi CHO HUT PHU: rho +0.239  p 0.00011
+  gene_la    (chua nhan) voi CHO HUT PHU: rho +0.069  p 0.27295
+  lech_tam   (chua nhan) voi CHO HUT PHU: rho -0.143  p 0.02177
+
+=== TRAN NHIEU ===
+  phuong sai quan sat 0.01327, phan lay mau 0.00081, do tin cay 0.939, tran |rho| 0.969
+
+=== CHAM DU DOAN (258 o sau chan nghiem) ===
+HAC1 tan TRONG dong voi so muc, |rho| tu 0,40: 0.588 -> DAT  (tri hau nghiem cu 0,770)
+HAC2 tan TRONG manh hon tan GIUA: |+0.588| vs |+0.577| -> DAT
+HAC3 hiem_nhan voi cho hut phu, rho tu 0,20: +0.336 -> DAT  (tri hau nghiem cu 0,299)
+HAC4 hiem_nhan VAN duoi 0,30: +0.336 -> TRUOT
+HAC5 ca nam dai luong chua nhan duoi 0,30: manh nhat nghi_ngo 0.282 -> DAT
+HAC6 tran nhieu tren 0,90: 0.969 -> DAT

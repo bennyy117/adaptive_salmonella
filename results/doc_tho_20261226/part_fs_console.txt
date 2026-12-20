@@ -1,0 +1,63 @@
+bo gen moi co ket qua: 80 tren 80 | bi loai vi duoi 50 doc mds: khong
+o gop: 444 (moi 293, FQ 151) | bo gen: 120
+
+theo muc va nhom:
+muc       du  mot phan
+hoi_cuu               
+False    200        34
+True     210         0
+
+bo gen co plasmid duoi muc mot ban sao, theo nhom:
+duoi     False  True 
+hoi_cuu              
+False       53      8
+True        59      0
+
+cac o duoi muc du:
+                        bo_gen nguon thuoc ho_trong_luat ho_ncbi  do_phu  doc      muc  hoi_cuu
+GCA_005482435.1_PDT000447591.1    fq   TET           tet  tet(A)  0.4395   70 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   AMP        blaCMY  blaCMY  0.2041   27 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   AUG        blaCMY  blaCMY  0.2041   27 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   AXO        blaCMY  blaCMY  0.2041   27 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   CHL          floR    floR  0.2710   38 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   FIS           sul    sul2  0.2230   21 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   FOX        blaCMY  blaCMY  0.2041   27 mot phan    False
+GCA_006121215.1_PDT000225083.2    fs   TET           tet  tet(A)  0.2310   32 mot phan    False
+GCA_006595665.1_PDT000341670.1    fs   AMP        blaTEM  blaTEM  0.4518   64 mot phan    False
+GCA_008485865.1_PDT000210808.2    fq   FIS           sul    sul2  0.4832   45 mot phan    False
+GCA_008485865.1_PDT000210808.2    fq   TET           tet  tet(A)  0.4747   65 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   AMP        blaCMY  blaCMY  0.3905   55 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   AUG        blaCMY  blaCMY  0.3905   55 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   AXO        blaCMY  blaCMY  0.3905   55 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   CHL          floR    floR  0.3683   55 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   FOX        blaCMY  blaCMY  0.3905   55 mot phan    False
+GCA_011623685.1_PDT000624713.1    fq   TET           tet  tet(A)  0.4475   66 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   AMP        blaCMY  blaCMY  0.3647   49 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   AUG        blaCMY  blaCMY  0.3647   49 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   AXO        blaCMY  blaCMY  0.3647   49 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   CHL          floR    floR  0.4563   65 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   FIS           sul    sul2  0.3972   38 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   FOX        blaCMY  blaCMY  0.3647   49 mot phan    False
+GCA_013664755.1_PDT000770784.1    fs   TET           tet  tet(A)  0.4265   60 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   AMP        blaCMY  blaCMY  0.3195   60 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   AUG        blaCMY  blaCMY  0.3195   60 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   AXO        blaCMY  blaCMY  0.3195   60 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   FIS           sul    sul2  0.4337   58 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   FOX        blaCMY  blaCMY  0.3195   60 mot phan    False
+GCA_015696425.1_PDT000899698.1    fs   TET           tet  tet(A)  0.4627   91 mot phan    False
+GCA_020673725.1_PDT001163932.1    fs   AMP        blaCMY  blaCMY  0.3534   59 mot phan    False
+GCA_020673725.1_PDT001163932.1    fs   AUG        blaCMY  blaCMY  0.3534   59 mot phan    False
+GCA_020673725.1_PDT001163932.1    fs   AXO        blaCMY  blaCMY  0.3534   59 mot phan    False
+GCA_020673725.1_PDT001163932.1    fs   FOX        blaCMY  blaCMY  0.3534   59 mot phan    False
+
+hoi cuu: 0 tren 59 bo gen | ngay: 8 tren 61 | Fisher mot phia p 1.0000
+do phu o: trung vi hoi cuu 1.264, ngay 0.943 | Mann Whitney mot phia p 1.0000
+
+============================== cham du doan
+FS1 (tin 30): TRUOT | hoi cuu 0/59, ngay 8/61, p 1.0000
+FS2 (tin 35): TRUOT | p 1.0000
+FS4 (tin 60): DAT | 8 tren 120 bo gen, 0.0667
+FS3 (tin 70): DAT | 0 o goi dung moi o muc vet hoac vang
+
+hau nghiem: Fisher hai phia cho chieu nguoc lai p 0.0061
+bo gen ngay co plasmid duoi muc mot ban sao, theo nam: [2017, 2017, 2018, 2018, 2019, 2020, 2020, 2021]

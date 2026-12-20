@@ -1,0 +1,78 @@
+2518 bo gen, 8 serovar: ['Anatum', 'Enteritidis', 'Heidelberg', 'Infantis', 'Kentucky', 'Montevideo', 'Newport', 'Saintpaul']
+so bo gen moi serovar: {'Anatum': 349, 'Newport': 347, 'Heidelberg': 343, 'Enteritidis': 341, 'Saintpaul': 338, 'Infantis': 331, 'Kentucky': 250, 'Montevideo': 219}
+============================== K1 giu lai mot serovar de suy danh muc
+thay doi danh muc o moi lan giu lai:
+  giu lai Anatum:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Enteritidis:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Heidelberg:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Infantis:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Kentucky:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Montevideo:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Newport:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  giu lai Saintpaul:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them khong
+gop ngoai mau, danh muc goc: {'R': 2464, 'S': 14196, 'FN': 87, 'FP': 511, 'bo_sot': np.float64(0.0353), 'bao_nham': np.float64(0.036), 'f1': np.float64(0.8883)}
+gop ngoai mau, danh muc sua: {'R': 2464, 'S': 14196, 'FN': 89, 'FP': 95, 'bo_sot': np.float64(0.0361), 'bao_nham': np.float64(0.0067), 'f1': np.float64(0.9627)}
+K1 bao nham ha +0.0293 (can tu 0,02) | bo sot tang +0.0008 (can duoi 0,02) -> dat
+          FN       FP    
+danh_muc goc sua  goc sua
+thuoc                    
+AMP       11  11    8   8
+AUG        1   1    0   0
+AXO        8   8   27   4
+CHL        2   2    8   8
+CIP        0   0   97   4
+FIS       11  11   12  12
+FOX        2   2    6   6
+GEN       28  30  337  37
+NAL        5   5    6   6
+TET       19  19   10  10
+-------------------- K2 on dinh
+  (blaHERA, AXO) liet_sai: bi gan co o 8 tren 8 lan giu lai
+  (gyrA, CIP) liet_sai: bi gan co o 8 tren 8 lan giu lai
+  (ant, GEN) thieu: bi gan co o 7 tren 8 lan giu lai
+  (aph, GEN) liet_sai: bi gan co o 8 tren 8 lan giu lai
+cap chi xuat hien o mot so lan giu lai, khong co tren toan bo du lieu: khong
+K2 du doan tu 80% cap on dinh -> 4/4 -> dat
+============================== K3 mo hinh hoc so voi luat SUA, giao thuc cua dot E
+41 o du luc | theo thuoc: {'AMP': 7, 'AUG': 2, 'AXO': 5, 'CHL': 2, 'FIS': 6, 'FOX': 4, 'GEN': 6, 'NAL': 1, 'TET': 8}
+theo serovar: {'Anatum': 3, 'Enteritidis': 2, 'Heidelberg': 6, 'Infantis': 8, 'Kentucky': 7, 'Montevideo': 3, 'Newport': 7, 'Saintpaul': 5}
+LR tru luat goc: +0.0597 [+0.0169; +0.1197] | chua 0: False
+LR tru luat sua: +0.0097 [-0.0038; +0.0256] | chua 0: True
+luat sua tru luat goc: +0.0500 [+0.0120; +0.1016] | chua 0: False
+theo thuoc, AP cua LR tru AP cua luat sua:
+  AMP: o 7 | -0.0202 [-0.0481; -0.0000]
+  AUG: o 2 | +0.0095 [+0.0000; +0.0191]
+  AXO: o 5 | -0.0063 [-0.0311; +0.0124]
+  CHL: o 2 | +0.0274 [-0.0000; +0.0548]
+  FIS: o 6 | +0.0365 [+0.0039; +0.0875]
+  FOX: o 4 | -0.0175 [-0.0393; -0.0030]
+  GEN: o 6 | +0.0645 [+0.0140; +0.1181]
+  NAL: o 1 | +0.0065 [+0.0065; +0.0065]
+  TET: o 8 | -0.0058 [-0.0147; +0.0014]
+K3 du doan: khoang chua 0 hoac nghieng ve luat -> dat
+gop o du luc: bo sot LR 0.0536 | luat goc 0.0298 | luat sua 0.0306
+            bao nham LR 70 | luat goc 344 | luat sua 71 tren 7387 ca nhay

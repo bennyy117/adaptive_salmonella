@@ -1,0 +1,61 @@
+group,specimen,biosample,year,pattern,determinants,run,instrument,read_count,n_runs,fastq1
+case,2015AM-0140,SAMN07268414,2015,Nal,No determinants detected,SRR5740059,Illumina MiSeq,1305454,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR574/009/SRR5740059/SRR5740059_1.fastq.gz
+case,2015AM-0170,SAMN07498742,2015,AT,No determinants detected,SRR5927419,Illumina MiSeq,1317089,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR592/009/SRR5927419/SRR5927419_1.fastq.gz
+case,2015AM-0169,SAMN07489281,2015,AST,No determinants detected,SRR5924436,Illumina MiSeq,1683121,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR592/006/SRR5924436/SRR5924436_1.fastq.gz
+case,2015AM-0171,SAMN07489300,2015,AST,No determinants detected,SRR5924447,Illumina MiSeq,1651241,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR592/007/SRR5924447/SRR5924447_1.fastq.gz
+case,2015AM-0362,SAMN07518796,2015,T,No determinants detected,,,0,0,
+case,2015AM-0361,SAMN07518813,2015,SSu,No determinants detected,SRR5944120,Illumina MiSeq,1510648,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR594/000/SRR5944120/SRR5944120_1.fastq.gz
+case,2015AM-0759,SAMN07518829,2015,Nal,No determinants detected,SRR5944131,Illumina MiSeq,1537087,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR594/001/SRR5944131/SRR5944131_1.fastq.gz
+case,2015AM-1342,SAMN07281075,2015,S,No determinants detected,SRR5760369,Illumina MiSeq,1610999,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR576/009/SRR5760369/SRR5760369_1.fastq.gz
+case,2015AM-1935,SAMN08289249,2015,ASGen,No determinants detected,SRR6437640,Illumina MiSeq,1443852,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR643/000/SRR6437640/SRR6437640_1.fastq.gz
+case,2015AM-2461,SAMN08379518,2015,S,No determinants detected,SRR6484675,Illumina MiSeq,1275547,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/005/SRR6484675/SRR6484675_1.fastq.gz
+case,2015AM-2741,SAMN08383651,2015,Nal,No determinants detected,SRR6489804,Illumina MiSeq,2569063,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/004/SRR6489804/SRR6489804_1.fastq.gz
+case,2015AM-2581,SAMN08379423,2015,S,No determinants detected,SRR6484641,Illumina MiSeq,1351180,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/001/SRR6484641/SRR6484641_1.fastq.gz
+case,2015AM-2808,SAMN08383643,2015,SSuT,No determinants detected,SRR6489791,Illumina MiSeq,1295081,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/001/SRR6489791/SRR6489791_1.fastq.gz
+case,2015AM-3013,SAMN08385871,2015,ACSSuT,No determinants detected,SRR6491367,Illumina MiSeq,891285,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR649/007/SRR6491367/SRR6491367_1.fastq.gz
+case,2015AM-3125,SAMN08389569,2015,S,No determinants detected,SRR6505968,Illumina MiSeq,1493917,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR650/008/SRR6505968/SRR6505968_1.fastq.gz
+case,2015AM-3339,SAMN08289209,2015,A,No determinants detected,SRR6437616,Illumina MiSeq,1330780,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR643/006/SRR6437616/SRR6437616_1.fastq.gz
+case,2015AM-3278,SAMN08389641,2015,ASSuT,No determinants detected,SRR6505989,Illumina MiSeq,1019278,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR650/009/SRR6505989/SRR6505989_1.fastq.gz
+case,2015AM-3587,SAMN08446003,2015,ASu,No determinants detected,SRR6656942,Illumina MiSeq,1317076,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR665/002/SRR6656942/SRR6656942_1.fastq.gz
+case,2016AM-0757,SAMN13693796,2016,Nal,No determinants detected,SRR10798762,Illumina MiSeq,1459695,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/062/SRR10798762/SRR10798762_1.fastq.gz
+case,2016AM-1644,SAMN13920855,2016,S,No determinants detected,SRR10963651,Illumina MiSeq,1402710,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/051/SRR10963651/SRR10963651_1.fastq.gz
+case,2016AM-1393,SAMN13866457,2016,SSuT,No determinants detected,SRR10897343,Illumina MiSeq,1284979,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR108/043/SRR10897343/SRR10897343_1.fastq.gz
+case,2016AM-1392,SAMN13691121,2016,AS,No determinants detected,SRR10776715,Illumina MiSeq,1542102,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/015/SRR10776715/SRR10776715_1.fastq.gz
+case,2016AM-1391,SAMN13920777,2016,S,No determinants detected,SRR10963572,Illumina MiSeq,1706945,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/072/SRR10963572/SRR10963572_1.fastq.gz
+case,2016AM-2066,SAMN13956076,2016,S,No determinants detected,SRR10995387,Illumina MiSeq,1482055,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/087/SRR10995387/SRR10995387_1.fastq.gz
+case,2016AM-2416,SAMN13810680,2016,A,No determinants detected,SRR10859375,Illumina MiSeq,1422535,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR108/075/SRR10859375/SRR10859375_1.fastq.gz
+case,2016AM-2417,SAMN13927198,2016,A,No determinants detected,SRR10969175,Illumina MiSeq,950663,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/075/SRR10969175/SRR10969175_1.fastq.gz
+case,2016AM-3778,SAMN13955905,2016,S,No determinants detected,SRR10995489,Illumina MiSeq,2039505,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/089/SRR10995489/SRR10995489_1.fastq.gz
+case,2017AM-0548,SAMN07173333,2017,S,No determinants detected,SRR5645414,Illumina MiSeq,759522,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR564/004/SRR5645414/SRR5645414_1.fastq.gz
+case,2018AM-0082,SAMN08524558,2018,S,No determinants detected,SRR6715681,Illumina MiSeq,411514,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR671/001/SRR6715681/SRR6715681_1.fastq.gz
+case,2018AM-2791,SAMN10584920,2018,S,No determinants detected,SRR8303304,Illumina MiSeq,1817387,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR830/004/SRR8303304/SRR8303304_1.fastq.gz
+case,2018AM-3496,SAMN10460910,2018,S,No determinants detected,SRR8235551,Illumina MiSeq,1365468,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR823/001/SRR8235551/SRR8235551_1.fastq.gz
+case,2019AM-1167,SAMN12036078,2019,SSuTGen,No determinants detected,SRR9282952,Illumina MiSeq,927726,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR928/002/SRR9282952/SRR9282952_1.fastq.gz
+case,2019AM-1676,SAMN12374512,2019,S,No determinants detected,SRR9845598,Illumina MiSeq,1132640,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR984/008/SRR9845598/SRR9845598_1.fastq.gz
+case,2019AM-2969,SAMN13207261,2019,S,No determinants detected,SRR10396465,Illumina MiSeq,768740,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR103/065/SRR10396465/SRR10396465_1.fastq.gz
+case,2019AM-3554,SAMN13795875,2019,ACSSuTAuCxFox,No determinants detected,SRR10857075,Illumina MiSeq,1018327,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR108/075/SRR10857075/SRR10857075_1.fastq.gz
+case,2022AM-0191,SAMN26149861,2022,Col,No determinants detected,SRR18095697,Illumina MiSeq,559766,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR180/097/SRR18095697/SRR18095697_1.fastq.gz
+pos,2016AM-3268,SAMN13927194,2016,ASuTAuCxFox,blaCMY-2 blaTEM-1B sul2 tet(A),SRR10969176,Illumina MiSeq,1069645,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/076/SRR10969176/SRR10969176_1.fastq.gz
+pos,2015AM-0760,SAMN07518807,2015,SSuT,aph(3'')-Ib aph(6)-Id sul2 tet(A),SRR5944118,Illumina MiSeq,1599171,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR594/008/SRR5944118/SRR5944118_1.fastq.gz
+pos,2015AM-1984,SAMN08376991,2015,ASSuT,aadA12 aph(3')-Ia blaTEM-1B sul1 tet(A),SRR6481054,Illumina MiSeq,1456291,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR648/004/SRR6481054/SRR6481054_1.fastq.gz
+pos,2015AM-2386,SAMN08289198,2015,ACSSuTAuCxTioFoxNal,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A),SRR6437604,Illumina MiSeq,1426141,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR643/004/SRR6437604/SRR6437604_1.fastq.gz
+pos,2016AM-2527,SAMN13955906,2016,ASSuTAuCxFoxNal,aph(3'')-Ib aph(6)-Id blaCMY-2 qnrB19 sul2 tet(A),SRR10994319,Illumina MiSeq,1525739,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR109/019/SRR10994319/SRR10994319_1.fastq.gz
+pos,2016AM-3210,SAMN06236536,2016,ACSSuT,aadA2 blaCARB-2 floR sul1 tet(G),SRR5189015,Illumina MiSeq,504653,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR518/005/SRR5189015/SRR5189015_1.fastq.gz
+pos,2015AM-3584,SAMN08446012,2015,ASu,blaCARB-2 sul1,SRR6656944,Illumina MiSeq,1449183,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR665/004/SRR6656944/SRR6656944_1.fastq.gz
+pos,2016AM-0333,SAMN13477345,2016,ASu,blaCARB-2 sul1,SRR10584125,Illumina MiSeq,1477648,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR105/025/SRR10584125/SRR10584125_1.fastq.gz
+pos,2015AM-2140,SAMN07508295,2015,ACSSuTAuCxTioFox,aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A),SRR5934062,Illumina MiSeq,1395593,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR593/002/SRR5934062/SRR5934062_1.fastq.gz
+pos,2020AM-1548,SAMN15969347,2020,A,blaTEM-1B,SRR12574465,Illumina MiSeq,479277,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/065/SRR12574465/SRR12574465_1.fastq.gz
+pos,2018AM-0713,SAMN09213390,2018,ACSSuT,aadA2 blaCARB-2 floR sul1 tet(G),SRR7170586,Illumina MiSeq,381507,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR717/006/SRR7170586/SRR7170586_1.fastq.gz
+pos,2017AM-1110,SAMN06883753,2017,SuTCipNalCot,aac(6')-Ib-cr aadA16 ARR-3 dfrA27 qnrB6 qnrS1 sul1 tet(A),SRR5576528,Illumina MiSeq,831621,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR557/008/SRR5576528/SRR5576528_1.fastq.gz
+neg,2016AM-3507,SAMN13691016,2016,No resistance detected,No determinants detected,SRR10776643,Illumina MiSeq,1407851,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR107/043/SRR10776643/SRR10776643_1.fastq.gz
+neg,2015AM-0787,SAMN07280788,2015,No resistance detected,No determinants detected,SRR5759648,Illumina MiSeq,1146834,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR575/008/SRR5759648/SRR5759648_1.fastq.gz
+neg,2015AM-0384,SAMN07260986,2015,No resistance detected,No determinants detected,SRR5725218,Illumina MiSeq,1247309,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR572/008/SRR5725218/SRR5725218_1.fastq.gz
+neg,2015AM-3717,SAMN08445983,2015,No resistance detected,No determinants detected,SRR6656919,Illumina MiSeq,1542223,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR665/009/SRR6656919/SRR6656919_1.fastq.gz
+neg,2016AM-1786,SAMN13831949,2016,No resistance detected,No determinants detected,SRR10875501,Illumina MiSeq,1677827,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR108/001/SRR10875501/SRR10875501_1.fastq.gz
+neg,2015AM-0476,SAMN07508315,2015,No resistance detected,No determinants detected,SRR5934096,Illumina MiSeq,1545175,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR593/006/SRR5934096/SRR5934096_1.fastq.gz
+neg,2015AM-1489,SAMN07449835,2015,No resistance detected,No determinants detected,SRR5896188,Illumina MiSeq,901459,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR589/008/SRR5896188/SRR5896188_1.fastq.gz
+neg,2015AM-1391,SAMN07735244,2015,No resistance detected,No determinants detected,SRR6128838,Illumina MiSeq,1317061,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR612/008/SRR6128838/SRR6128838_1.fastq.gz
+neg,2016AM-0935,SAMN13510399,2016,No resistance detected,No determinants detected,SRR10607430,Illumina MiSeq,1385111,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR106/030/SRR10607430/SRR10607430_1.fastq.gz
+neg,2020AM-2100,SAMN16416225,2020,No resistance detected,No determinants detected,SRR12807916,Illumina MiSeq,1413587,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR128/016/SRR12807916/SRR12807916_1.fastq.gz
+neg,2019AM-1580,SAMN11871282,2019,No resistance detected,No determinants detected,SRR9131769,NextSeq 500,1087881,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR913/009/SRR9131769/SRR9131769_1.fastq.gz
+neg,2019AM-2024,SAMN12423351,2019,No resistance detected,No determinants detected,SRR9886627,Illumina MiSeq,972705,1,ftp.sra.ebi.ac.uk/vol1/fastq/SRR988/007/SRR9886627/SRR9886627_1.fastq.gz

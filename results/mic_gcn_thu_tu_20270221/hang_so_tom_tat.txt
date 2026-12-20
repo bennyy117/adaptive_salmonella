@@ -1,0 +1,14 @@
+Hang so duoc phep xuat hien trong SUMMARY_VI.md ma KHONG phai ket qua tinh cua dot HAI.
+verify_hai.py chi doc cac chuoi so co dau phay; chu thich ben canh chi de nguoi doc.
+
+Nguong va tham so chot truoc (PREREGISTRATION_HAI.md):
+0,30 nguong NPMI cua do thi
+0,10 alpha cua conformal
+0,50 nguong tap vo dung cua bo loc o suy bien
+0,01 0,03 0,15 0,20 0,95 1,10 nguong cua cac du doan
+0,01 0,03 0,1 0,3 luoi lam
+
+So cua ban thao va cac dot truoc, trich nguyen (khong tinh lai o day):
+0,519 0,724 F1 GraphSAGE va ma tran 30 ho, results/transfer_bipartite_gnn.csv qua BAN_LUAN_EN.md
+0,9428 0,9261 0,7935 do dong thuan gop o HZ va HAA, KET_QUA_GON_EN.md
+1,067 0,027 1,247 0,237 1,922 0,677 ba diem con lai cua Hinh 5A, hinh_5_data.csv

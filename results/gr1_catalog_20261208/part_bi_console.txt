@@ -1,0 +1,113 @@
+o bo sot o bo gen mang allele: 52 (dot BA bao 52)
+
+============================== theo nhom
+nhom
+3 khong allele lien quan    44
+1 lo danh muc                8
+
+============================== theo thuoc
+thuoc
+STR    15
+TET    10
+AXO     6
+AMP     5
+FIS     4
+NAL     4
+GEN     2
+KAN     2
+TIO     1
+SXT     1
+FOX     1
+CHL     1
+
+============================== bang day du
+        key thuoc                     nhom     serovar nguon   mic o_bac_thap  trong_danh_sach_nghi   allele_cung_lop
+  590.14228   STR 3 khong allele lien quan  Heidelberg   MIC   NaN       None                 False                  
+  590.14538   TET 3 khong allele lien quan  Heidelberg    cu  32.0      False                 False                  
+  590.12649   TET 3 khong allele lien quan  Heidelberg    cu  32.0      False                 False                  
+  590.13337   TET 3 khong allele lien quan   Saintpaul    cu  32.0      False                 False                  
+  590.14592   TET 3 khong allele lien quan   Saintpaul    cu  32.0      False                 False                  
+  590.14913   AMP 3 khong allele lien quan   Saintpaul    cu  32.0       True                 False                  
+  590.14913   FIS 3 khong allele lien quan   Saintpaul    cu 256.0       True                 False                  
+  590.12650   STR 3 khong allele lien quan    Kentucky   MIC   NaN       None                 False                  
+  590.13721   TET 3 khong allele lien quan  Heidelberg    cu  32.0      False                 False                  
+  590.14817   NAL 3 khong allele lien quan   Saintpaul    cu  32.0       True                 False                  
+  590.14940   GEN            1 lo danh muc   Saintpaul    cu  16.0       True                  True        aph(3')-Ia
+  590.15385   TET 3 khong allele lien quan  Montevideo    cu  32.0      False                 False                  
+  590.14845   AXO            1 lo danh muc   Saintpaul    cu  64.0      False                 False          blaTEM-1
+  590.12504   STR 3 khong allele lien quan  Montevideo   MIC   NaN       None                 False                  
+  590.15812   AXO            1 lo danh muc   Saintpaul    cu  16.0      False                 False          blaTEM-1
+  590.12278   AMP 3 khong allele lien quan    Infantis    cu  32.0       True                  True                  
+  590.12278   AXO 3 khong allele lien quan    Infantis    cu  64.0      False                  True                  
+  590.12278   TIO 3 khong allele lien quan    Infantis   MIC   NaN       None                  True                  
+  590.12278   SXT 3 khong allele lien quan    Infantis   MIC   NaN       None                  True                  
+  590.12315   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.12333   STR 3 khong allele lien quan  Montevideo   MIC   NaN       None                 False                  
+  590.12459   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.12579   TET 3 khong allele lien quan      Anatum    cu  16.0       True                 False                  
+  590.12579   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.16884   KAN            1 lo danh muc  Montevideo   MIC   NaN       None                 False aac(6')-Ib4 aadA1
+     611.83   FIS 3 khong allele lien quan  Heidelberg    cu   NaN       None                 False                  
+  590.12341   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.12572   STR 3 khong allele lien quan  Montevideo   MIC   NaN       None                 False                  
+  590.13551   STR 3 khong allele lien quan    Kentucky   MIC   NaN       None                 False                  
+  590.12516   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.13318   AXO            1 lo danh muc   Saintpaul    cu  16.0      False                 False          blaTEM-1
+  590.16726   STR 3 khong allele lien quan      Anatum   MIC   NaN       None                 False                  
+  590.12694   AMP 3 khong allele lien quan   Saintpaul    cu  32.0       True                 False                  
+  590.12902   STR 3 khong allele lien quan    Kentucky   MIC   NaN       None                 False                  
+  590.13986   AMP 3 khong allele lien quan   Saintpaul    cu  32.0       True                 False                  
+  590.14011   STR 3 khong allele lien quan   Saintpaul   MIC   NaN       None                 False                  
+ 149539.895   FIS 3 khong allele lien quan Enteritidis    cu   NaN       None                 False                  
+ 149539.895   TET 3 khong allele lien quan Enteritidis    cu   NaN       None                 False                  
+ 192955.369   AXO            1 lo danh muc    Kentucky    cu   NaN       None                  True          blaTEM-1
+ 192955.369   FOX            1 lo danh muc    Kentucky    cu   NaN       None                  True          blaTEM-1
+ 192955.369   KAN            1 lo danh muc    Kentucky   chu   NaN       None                  True   aac(3)-Id aadA7
+   58712.82   AMP 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   AXO 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   CHL 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   FIS 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   TET 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   NAL 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   GEN 3 khong allele lien quan      Anatum    cu   NaN       None                  True                  
+   58712.82   STR 3 khong allele lien quan      Anatum   chu   NaN       None                  True                  
+    595.150   TET 3 khong allele lien quan    Infantis    cu   NaN       None                 False                  
+   58712.64   NAL 3 khong allele lien quan      Anatum    cu   NaN       None                 False                  
+28901.24543   NAL 3 khong allele lien quan    Infantis    cu   NaN       None                 False                  
+
+============================== nhom 1, theo allele cung lop
+blaTEM-1       5
+aph(3')-Ia     1
+aac(6')-Ib4    1
+aadA1          1
+aac(3)-Id      1
+aadA7          1
+
+chi tiet nhom 1:
+       key thuoc    serovar   allele_cung_lop                                                             allele
+ 590.14940   GEN  Saintpaul        aph(3')-Ia                                    aph(3')-Ia blaCMY-2 sul2 tet(A)
+ 590.14845   AXO  Saintpaul          blaTEM-1                                    aadA2 ant(2'')-Ia blaTEM-1 sul1
+ 590.15812   AXO  Saintpaul          blaTEM-1                                    aadA2 ant(2'')-Ia blaTEM-1 sul1
+ 590.16884   KAN Montevideo aac(6')-Ib4 aadA1                                                  aac(6')-Ib4 aadA1
+ 590.13318   AXO  Saintpaul          blaTEM-1                                            blaTEM-1 mcr-9.1 tet(B)
+192955.369   AXO   Kentucky          blaTEM-1 aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+192955.369   FOX   Kentucky          blaTEM-1 aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+192955.369   KAN   Kentucky   aac(3)-Id aadA7 aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+
+============================== cham du doan
+BI1 du doan: duoi 10 trong 52 o thuoc nhom lo danh muc -> 8 -> dat
+BI2 du doan: nhom 3 (khong allele lien quan) dong nhat -> 3 khong allele lien quan voi 44 o -> dat
+BI3 du doan: it nhat 20 o nam o bac khang thap nhat hoac khong co nguon MIC -> 42 -> dat
+BI4 du doan: rai tren it nhat 5 thuoc va khong thuoc nao qua 40 phan tram -> 12 thuoc, dong nhat STR 0.2885 -> dat
+BI5 du doan: it nhat 10 o o bo gen da co trong hoi_lab_ngoai_cohort.csv -> 16 -> dat
+BI6 du doan: nhom 1 khong tap trung vao mot allele chiem qua nua -> blaTEM-1 5/8 = 0.6250 -> TRUOT
+
+============================== HAU NGHIEM, khong cham
+(a) theo serovar:
+   Anatum 16, Saintpaul 12, Kentucky 6, Infantis 6, Heidelberg 5, Montevideo 5, Enteritidis 2
+(b) theo nguon nhan:
+   cu 33, MIC 17, chu 2
+(c) so bo gen khac nhau giu 52 o: 37; bo gen nhieu o nhat: 58712.82 8 o, 590.12278 4 o, 192955.369 3 o, 590.14913 2 o, 590.12579 2 o
+(d) allele hay gap nhat trong cac bo gen ay: sul1 14, blaTEM-1 14, tet(A) 12, fosA7 10, dfrA51 9, aph(3'')-Ib 8, aadA1 7, aph(6)-Id 7, aadA2 6, tet(B) 6
+(e) nhom 2 (allele khong gan duoc) chi tiet:
+   khong o nao

@@ -1,0 +1,16 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+AXO 1 train 0.59984 val 0.38622 best 1 6s
+AXO 20 train 0.23668 val 0.23159 best 14 119s
+AXO 40 train 0.2302 val 0.22818 best 23 245s
+AXO 60 train 0.23461 val 0.2285 best 23 365s
+AXO 80 train 0.22818 val 0.22917 best 23 482s
+AXO 100 train 0.22396 val 0.23261 best 23 594s
+AXO 120 train 0.2239 val 0.23029 best 23 706s
+AXO 140 train 0.22484 val 0.2308 best 23 819s
+AXO 160 train 0.22779 val 0.23174 best 23 930s
+AXO 180 train 0.22021 val 0.23112 best 23 1041s
+AXO 200 train 0.21572 val 0.23091 best 23 1152s
+XONG AXO {"200": {"auroc": 0.6691558441558442, "f1": 0.0, "best_epoch": 23}, "dai": {"auroc": 0.6691558441558442, "f1": 0.0, "best_epoch": 23}} epochs 200

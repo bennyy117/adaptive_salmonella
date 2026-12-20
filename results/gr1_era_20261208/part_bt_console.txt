@@ -1,0 +1,78 @@
+1167 bo gen | (a) 4073 cot | (e) 4103 cot | (b) 30 cot | thuoc ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET']
+   ... (a) accessory | AMP xong, 4s
+   ... (a) accessory | AUG xong, 6s
+   ... (a) accessory | AXO xong, 10s
+   (a) chieu xuoi CHL, C 3.0: cot khac 0 70 | he so lon nhat: CE329_21105 4.75, group_1740 2.75, GR980_004837 2.39, L4W31_004113 1.66, CPJ81_19645 1.50, B7S82_03785 0.94
+   ... (a) accessory | CHL xong, 13s
+   (a) chieu xuoi FIS, C 10.0: cot khac 0 148 | he so lon nhat: GR980_004996 4.39, CFE76_24815 2.81, tet(A) 2.76, group_3343 2.72, CIH76_24510 2.47, L4W31_004113 2.46
+   ... (a) accessory | FIS xong, 16s
+   ... (a) accessory | FOX xong, 19s
+   (a) chieu xuoi TET, C 10.0: cot khac 0 143 | he so lon nhat: L4W31_004113 4.79, tet(B) 3.85, GR980_004837 3.60, tetR(A) 3.43, CJF97_03195 3.02, tet(A) 2.87
+   ... (a) accessory | TET xong, 22s
+   ... (e) accessory cong 30 ho | AMP xong, 27s
+   ... (e) accessory cong 30 ho | AUG xong, 31s
+   ... (e) accessory cong 30 ho | AXO xong, 35s
+   ... (e) accessory cong 30 ho | CHL xong, 40s
+   ... (e) accessory cong 30 ho | FIS xong, 44s
+   ... (e) accessory cong 30 ho | FOX xong, 49s
+   ... (e) accessory cong 30 ho | TET xong, 53s
+   ... (b) 30 ho | AMP xong, 53s
+   ... (b) 30 ho | AUG xong, 53s
+   ... (b) 30 ho | AXO xong, 53s
+   ... (b) 30 ho | CHL xong, 53s
+   ... (b) 30 ho | FIS xong, 53s
+   ... (b) 30 ho | FOX xong, 54s
+   ... (b) 30 ho | TET xong, 54s
+
+============================== kiem nhat quan: khong gian (a) so voi dot BR
+  so o lech: 0 tren 14
+
+============================== muc phat gop, ba khong gian (q = cho cat bang nhau)
+  (a) accessory              CHL FIS TET      cu : q +0.0041 (23.0 so voi 22.0 tren 242) | 0,5 +0.0207 (33 so voi 28)
+  (a) accessory              CHL FIS TET      moi: q +0.0800 (40.0 so voi 18.0 tren 275) | 0,5 +0.0291 (36 so voi 28)
+  (a) accessory              AMP AUG AXO FOX  cu : q -0.0058 (15.0 so voi 16.0 tren 171) | 0,5 +0.0058 (18 so voi 17)
+  (a) accessory              AMP AUG AXO FOX  moi: q +0.0472 (25.0 so voi 14.0 tren 233) | 0,5 +0.0687 (37 so voi 21)
+  (a) accessory              bay thuoc        cu : q +0.0000 (38.0 so voi 38.0 tren 413) | 0,5 +0.0145 (51 so voi 45)
+  (a) accessory              bay thuoc        moi: q +0.0650 (65.0 so voi 32.0 tren 508) | 0,5 +0.0472 (73 so voi 49)
+  (e) accessory cong 30 ho   CHL FIS TET      cu : q +0.0000 (17.0 so voi 17.0 tren 242) | 0,5 +0.0000 (18 so voi 18)
+  (e) accessory cong 30 ho   CHL FIS TET      moi: q -0.0005 (7.9 so voi 8.0 tren 275) | 0,5 +0.0000 (6 so voi 6)
+  (e) accessory cong 30 ho   AMP AUG AXO FOX  cu : q -0.0058 (14.0 so voi 15.0 tren 171) | 0,5 +0.0000 (16 so voi 16)
+  (e) accessory cong 30 ho   AMP AUG AXO FOX  moi: q +0.0215 (15.0 so voi 10.0 tren 233) | 0,5 +0.0043 (16 so voi 15)
+  (e) accessory cong 30 ho   bay thuoc        cu : q -0.0024 (31.0 so voi 32.0 tren 413) | 0,5 +0.0000 (34 so voi 34)
+  (e) accessory cong 30 ho   bay thuoc        moi: q +0.0096 (22.9 so voi 18.0 tren 508) | 0,5 +0.0020 (22 so voi 21)
+  (b) 30 ho                  CHL FIS TET      cu : q -0.0013 (16.7 so voi 17.0 tren 242) | 0,5 +0.0000 (17 so voi 17)
+  (b) 30 ho                  CHL FIS TET      moi: q -0.0021 (8.4 so voi 9.0 tren 275) | 0,5 +0.0000 (6 so voi 6)
+  (b) 30 ho                  AMP AUG AXO FOX  cu : q -0.0001 (14.0 so voi 14.0 tren 171) | 0,5 +0.0000 (15 so voi 15)
+  (b) 30 ho                  AMP AUG AXO FOX  moi: q -0.0007 (10.8 so voi 11.0 tren 233) | 0,5 +0.0000 (11 so voi 11)
+  (b) 30 ho                  bay thuoc        cu : q -0.0008 (30.7 so voi 31.0 tren 413) | 0,5 +0.0000 (32 so voi 32)
+  (b) 30 ho                  bay thuoc        moi: q -0.0014 (19.3 so voi 20.0 tren 508) | 0,5 +0.0000 (17 so voi 17)
+
+============================== muc phat o cho cat bang nhau theo thuoc, chieu xuoi
+khong_gian  (a) accessory  (b) 30 ho  (e) accessory cong 30 ho
+thuoc                                                         
+AMP                0.0784     0.0000                    0.0098
+AUG                0.0000    -0.0030                    0.0227
+AXO                0.0667    -0.0005                    0.0667
+CHL                0.1212    -0.0076                    0.0000
+FIS                0.0654    -0.0005                    0.0000
+FOX                0.0000    -0.0001                    0.0000
+TET                0.0686    -0.0002                   -0.0014
+
+============================== he so cua ho gene cua chinh thuoc, khong gian (e), hoc tren thoi ky cu
+thuoc                                         ho_cua_thuoc                                                                                       he_so_ho  co_ho_duong  so_cot_accessory_khac_0
+  AMP blaTEM blaCARB blaOXA blaSHV blaCMY blaCTX-M blaHERA blaTEM:4.741 blaCARB:2.723 blaOXA:0.000 blaSHV:0.000 blaCMY:1.684 blaCTX-M:0.000 blaHERA:0.000            1                       52
+  AUG                                               blaCMY                                                                                   blaCMY:2.338            1                       30
+  AXO                        blaCTX-M blaSHV blaCMY blaFOX                                          blaCTX-M:0.000 blaSHV:0.000 blaCMY:1.148 blaFOX:0.000            1                       21
+  CHL                                        floR cat cmlA                                                                floR:3.472 cat:0.000 cmlA:0.000            1                       31
+  FIS                                                  sul                                                                                      sul:5.148            1                       19
+  FOX                                        blaCMY blaFOX                                                                      blaCMY:2.803 blaFOX:0.000            1                       98
+  TET                                                  tet                                                                                      tet:3.487            1                        7
+
+============================== cham du doan
+BT1 du doan: CHL FIS TET, chieu xuoi, them 30 ho cat muc phat it nhat mot nua -> +0.0800 sang -0.0005 -> dat
+BT2 du doan (da duoc thong tin): AMP AUG AXO FOX -> +0.0472 sang +0.0215 -> dat
+BT3 du doan: ti phan o luat bat duoc trong o bo sot, vuot thoi ky cao hon chia ngau nhien -> 0.8615 (56.0 tren 65.0) so voi 0.7188 (23.0 tren 32.0) -> dat
+BT4 du doan: ho cua chinh thuoc co he so duong o it nhat 5 tren 7 -> 7 tren 7 -> dat
+BT5 du doan (da duoc thong tin): khong gian (b), chieu xuoi, duoi 0,02 -> -0.0014 -> dat
+
+xong, 54s

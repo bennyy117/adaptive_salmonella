@@ -1,0 +1,90 @@
+{
+  "geometry": {
+    "n_proteins": 810,
+    "n_genomes": 1167,
+    "nodes_min": 663,
+    "nodes_median": 744.0,
+    "nodes_max": 757,
+    "proteins_in_all_genomes": 0,
+    "proteins_ge_95pct": 660,
+    "proteins_variable_5_95pct": 100,
+    "proteins_rare_le_5pct": 50,
+    "symmetric_difference_mean": 27.869035087719297,
+    "symmetric_difference_median": 26.0,
+    "symmetric_difference_p95": 53.0,
+    "rho_uniform_pooling": 0.03761142301346926,
+    "rho_weighted_pooling": 0.29146835740169896,
+    "predicted_amplification": 7.7494637014217576,
+    "weight_share_variable": 0.7377661025207205,
+    "weight_share_near_core": 0.2519026093083335,
+    "weight_zero_nodes": 92,
+    "pairs_sampled": 400
+  },
+  "checkpoints": [
+    {
+      "drug": "AMP",
+      "pooled_norm_mu": 3.724172592163086,
+      "eps_over_mu_mean": 0.027217354625463486,
+      "eps_over_mu_p95": 0.06926950067281723,
+      "variance_explained_by_graph_size": 0.16845490103815564,
+      "head_units": 64,
+      "units_dead_on_all_graphs": 41,
+      "active_units_with_positive_output_weight": 0,
+      "positive_weight_units_dead": 22,
+      "sigmoid_final_bias": 0.5234195664831757,
+      "max_probability_cohort": 0.5234195590019226
+    },
+    {
+      "drug": "AUG",
+      "pooled_norm_mu": 3.2806406021118164,
+      "eps_over_mu_mean": 0.02717019058763981,
+      "eps_over_mu_p95": 0.07641667872667313,
+      "variance_explained_by_graph_size": 0.10305030738528786,
+      "head_units": 64,
+      "units_dead_on_all_graphs": 36,
+      "active_units_with_positive_output_weight": 0,
+      "positive_weight_units_dead": 22,
+      "sigmoid_final_bias": 0.5010445711605709,
+      "max_probability_cohort": 0.5010445713996887
+    },
+    {
+      "drug": "AXO",
+      "pooled_norm_mu": 2.533231019973755,
+      "eps_over_mu_mean": 0.01621665060520172,
+      "eps_over_mu_p95": 0.032042667269706726,
+      "variance_explained_by_graph_size": 0.3626161673103989,
+      "head_units": 64,
+      "units_dead_on_all_graphs": 39,
+      "active_units_with_positive_output_weight": 0,
+      "positive_weight_units_dead": 22,
+      "sigmoid_final_bias": 0.5005264209268132,
+      "max_probability_cohort": 0.07318156957626343
+    },
+    {
+      "drug": "CHL",
+      "pooled_norm_mu": 2.7010786533355713,
+      "eps_over_mu_mean": 0.031121548265218735,
+      "eps_over_mu_p95": 0.08259695023298264,
+      "variance_explained_by_graph_size": 0.12952583506279491,
+      "head_units": 64,
+      "units_dead_on_all_graphs": 38,
+      "active_units_with_positive_output_weight": 0,
+      "positive_weight_units_dead": 22,
+      "sigmoid_final_bias": 0.46606965336106243,
+      "max_probability_cohort": 0.4343513250350952
+    },
+    {
+      "drug": "FOX",
+      "pooled_norm_mu": 0.6788324117660522,
+      "eps_over_mu_mean": 0.11603993922472,
+      "eps_over_mu_p95": 0.2901090085506439,
+      "variance_explained_by_graph_size": 0.20278473126677155,
+      "head_units": 64,
+      "units_dead_on_all_graphs": 39,
+      "active_units_with_positive_output_weight": 0,
+      "positive_weight_units_dead": 23,
+      "sigmoid_final_bias": 0.4615900704326635,
+      "max_probability_cohort": 0.15219548344612122
+    }
+  ]
+}

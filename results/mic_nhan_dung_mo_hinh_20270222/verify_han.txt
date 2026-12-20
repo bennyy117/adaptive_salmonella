@@ -1,0 +1,9 @@
+phan 1: 51 o x 3 nhanh tinh lai tu ma tran xac suat va diem lech da luu
+phan HY quy_uoc: 51 o x 4 nhanh tinh lai tu mang da luu
+phan HY kiem_duyet: 51 o x 4 nhanh tinh lai tu mang da luu
+phan 6: so 206 con so bao cao voi ban tinh lai
+phan 8: 138 con so thap phan trong SUMMARY_VI.md, 0 khong tim thay
+phan 8b: 60 dong bang va cau dung lai tu so tinh lai, 0 khong khop
+
+1400 phep kiem, 0 loi
+TAT CA KHOP

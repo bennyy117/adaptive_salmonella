@@ -1,0 +1,60 @@
+o luat goi khang co nhan: 3446 | theo cohort: {'ngoai': 2492, 'noi bo': 954}
+loai o: {'tron': 3410, 'chi PARTIAL_END_OF_CONTIG': 32, 'chi PARTIAL': 4}
+                                     o  bao_nham   ti_le
+cohort loai                                             
+ngoai  chi PARTIAL                   4         3  0.7500
+       chi PARTIAL_END_OF_CONTIG    24         2  0.0833
+       tron                       2464        88  0.0357
+noi bo chi PARTIAL_END_OF_CONTIG     8         0  0.0000
+       tron                        946        37  0.0391
+
+gop hai cohort, chi mot phan (True) so voi tron (False):
+             o  bao_nham   ti_le
+mot_phan                        
+False     3410       125  0.0367
+True        36         5  0.1389
+ti so chenh 4.239, p Fisher 0.0104 (mo ta, khong phai du doan)
+
+cac o chi mot phan:
+cohort                           khoa thuoc  nhan                      loai                       allele
+ ngoai                      115981.19   FIS     0               chi PARTIAL                 sul2=PARTIAL
+ ngoai                      590.15704   FIS     0               chi PARTIAL                 sul2=PARTIAL
+ ngoai                     192955.103   FOX     0 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.14349   TET     0               chi PARTIAL               tet(B)=PARTIAL
+ ngoai                      590.13463   TET     0 chi PARTIAL_END_OF_CONTIG tet(A)=PARTIAL_END_OF_CONTIG
+ ngoai                         611.16   AMP     1 chi PARTIAL_END_OF_CONTIG blaTEM=PARTIAL_END_OF_CONTIG
+ ngoai                     192955.103   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.13008   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.12355   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.13002   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      108619.43   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                     192955.103   AUG     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                     28901.8896   AUG     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      108619.43   AUG     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                     192955.103   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.13008   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.12355   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.14197   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                     28901.8896   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.13002   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      108619.43   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      108619.43   CHL     1 chi PARTIAL_END_OF_CONTIG   floR=PARTIAL_END_OF_CONTIG
+ ngoai                      590.12632   FIS     1 chi PARTIAL_END_OF_CONTIG   sul1=PARTIAL_END_OF_CONTIG
+ ngoai                      590.12355   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.14197   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                     28901.8896   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      108619.43   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+ ngoai                      590.13957   TET     1               chi PARTIAL               tet(B)=PARTIAL
+noi bo GCA_006121215.1_PDT000225083.2   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006640745.1_PDT000318383.1   AMP     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006121215.1_PDT000225083.2   AUG     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006640745.1_PDT000318383.1   AUG     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006121215.1_PDT000225083.2   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006640745.1_PDT000318383.1   AXO     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006121215.1_PDT000225083.2   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+noi bo GCA_006640745.1_PDT000318383.1   FOX     1 chi PARTIAL_END_OF_CONTIG blaCMY=PARTIAL_END_OF_CONTIG
+
+gene cua cac o chi mot phan: [('blaCMY', 28), ('tet(B)', 2), ('sul2', 2), ('blaTEM', 1), ('sul1', 1), ('tet(A)', 1), ('floR', 1)]
+
+============================== cham du doan
+CJ1 du doan: trong 36 o chi mot phan, bao nham nhieu nhat 3 -> 5 -> TRUOT

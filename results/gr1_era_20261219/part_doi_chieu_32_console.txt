@@ -1,0 +1,16 @@
+dem 32: 16 du doan, 16 phep thu that, 8 truot
+  do tin trung binh 59.8, ti le dat 0.5000, truot ky vong 6.4, Brier 0.2235
+dem 2 toi 32: 520 phep thu that, 165 truot, do tin trung binh 61.6, ti le dat 0.6827
+
+FB, ba danh muc tren cung tap o ngoai:
+                      danh_muc    o  o_sai_truoc  bo_sot  bao_nham  do_lai  o_sai_bat  o_sai_con  ti_le_bat    gia
+                  danh muc nen 7742          100      29        71     265         21         79     0.2100 12.619
+hep hoc o noi bo (chuyen sang) 7742          117      46        71     265         21         96     0.1795 12.619
+   hep hoc o ngoai (trong mau) 7742           77      29        48     265         21         56     0.2727 12.619
+
+muc tot hon neu duoc soat tren chinh quan the se ap dung: 0.2911 (56 so voi 79 o sai con lai)
+
+dieu treo so 37 cua results/DEM_20261208_VI.md la cau hoi cua dem nay:
+  "Thu hep danh muc de bo (AXO, blaHERA) co dang khong"
+  tra loi: dang o cohort ngoai (23 o, khong ton o bo sot nao), nhung KHONG chuyen duoc,
+  nen khong vao duoc ban giao. Dieu treo 37 dong voi cau tra loi khong.

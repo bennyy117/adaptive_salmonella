@@ -1,0 +1,32 @@
+==================== 1. nhanh khac thoi ky: mac dinh (tol 1e-4) so voi hoi tu (tol 1e-8)
+  L2 mac dinh kiem cu: FN05 109 (0.2639) FP05 19 | than FN 64 (0.1550) FP 36 | AP 0.8910 AUC 0.9566 | goi 0.1024 that 0.1312 | EM FN 108 FP 17 | ti le that FN 102 FP 22 | phan vi FN 60 FP 60
+  L2 mac dinh kiem moi: FN05 84 (0.1654) FP05 87 | than FN 90 (0.1772) FP 44 | AP 0.9113 AUC 0.9712 | goi 0.1029 that 0.1023 | EM FN 87 FP 80 | ti le that FN 87 FP 76 | phan vi FN 79 FP 79
+  L2 hoi tu   kiem cu: FN05 112 (0.2712) FP05 17 | than FN 65 (0.1574) FP 34 | AP 0.8942 AUC 0.9570 | goi 0.1009 that 0.1312 | EM FN 110 FP 17 | ti le that FN 106 FP 19 | phan vi FN 60 FP 60
+  L2 hoi tu   kiem moi: FN05 85 (0.1673) FP05 80 | than FN 86 (0.1693) FP 46 | AP 0.9162 AUC 0.9723 | goi 0.1013 that 0.1023 | EM FN 90 FP 71 | ti le that FN 90 FP 66 | phan vi FN 81 FP 81
+  lech diem lon nhat giua hai nghiem: 0.423
+
+==================== 2. L1 liblinear: mac dinh (tol 1e-4) so voi tol 1e-6
+  L1 mac dinh kiem cu: FN05 52 (0.1259) FP05 8 | than FN 42 FP 10 | AP 0.9537 AUC 0.9742
+  L1 mac dinh kiem moi: FN05 83 (0.1634) FP05 31 | than FN 58 FP 35 | AP 0.9358 AUC 0.9697
+  L1 tol 1e-6 kiem cu: FN05 50 (0.1211) FP05 8 | than FN 43 FP 9 | AP 0.9535 AUC 0.9740
+  L1 tol 1e-6 kiem moi: FN05 84 (0.1654) FP05 32 | than FN 63 FP 31 | AP 0.9330 AUC 0.9701
+
+==================== 3. nhanh ngau nhien khop HOI TU, 6 hat; khoang cach va phan cua cho cat (thoi ky cu va moi)
+  hat 20261208: [cu] nn FN05 60 FP05 24 than FN 50 FP 25 | kc05 +0.1259 kc_than +0.0363 phan cho cat 71.2% | AP tut 0.0408 AUC tut 0.0175 | kc cung ngan sach +0.0291 | kc phan vi 2 ve +0.0339 (nn FNq 46) [moi] nn FN05 83 FP05 46 than FN 72 FP 45 | kc05 +0.0039 kc_than +0.0276 phan cho cat -600.0% | AP tut 0.0221 AUC tut 0.0109 | kc cung ngan sach +0.0138 | kc phan vi 2 ve +0.0236 (nn FNq 69)
+  hat        0: [cu] nn FN05 60 FP05 24 than FN 50 FP 21 | kc05 +0.1259 kc_than +0.0363 phan cho cat 71.2% | AP tut 0.0439 AUC tut 0.0187 | kc cung ngan sach +0.0291 | kc phan vi 2 ve +0.0363 (nn FNq 45) [moi] nn FN05 82 FP05 44 than FN 68 FP 39 | kc05 +0.0059 kc_than +0.0354 phan cho cat -500.0% | AP tut 0.0216 AUC tut 0.0103 | kc cung ngan sach +0.0197 | kc phan vi 2 ve +0.0256 (nn FNq 68)
+  hat        1: [cu] nn FN05 65 FP05 24 than FN 47 FP 31 | kc05 +0.1138 kc_than +0.0436 phan cho cat 61.7% | AP tut 0.0368 AUC tut 0.0196 | kc cung ngan sach +0.0218 | kc phan vi 2 ve +0.0315 (nn FNq 47) [moi] nn FN05 81 FP05 45 than FN 61 FP 56 | kc05 +0.0079 kc_than +0.0492 phan cho cat -525.0% | AP tut 0.0254 AUC tut 0.0122 | kc cung ngan sach +0.0197 | kc phan vi 2 ve +0.0315 (nn FNq 65)
+  hat        2: [cu] nn FN05 62 FP05 27 than FN 54 FP 24 | kc05 +0.1211 kc_than +0.0266 phan cho cat 78.0% | AP tut 0.0356 AUC tut 0.0183 | kc cung ngan sach +0.0242 | kc phan vi 2 ve +0.0339 (nn FNq 46) [moi] nn FN05 78 FP05 37 than FN 64 FP 44 | kc05 +0.0138 kc_than +0.0433 phan cho cat -214.3% | AP tut 0.0254 AUC tut 0.0091 | kc cung ngan sach +0.0276 | kc phan vi 2 ve +0.0374 (nn FNq 62)
+  hat        3: [cu] nn FN05 67 FP05 23 than FN 58 FP 19 | kc05 +0.1090 kc_than +0.0169 phan cho cat 84.4% | AP tut 0.0364 AUC tut 0.0146 | kc cung ngan sach +0.0218 | kc phan vi 2 ve +0.0194 (nn FNq 52) [moi] nn FN05 79 FP05 43 than FN 64 FP 48 | kc05 +0.0118 kc_than +0.0433 phan cho cat -266.7% | AP tut 0.0255 AUC tut 0.0107 | kc cung ngan sach +0.0236 | kc phan vi 2 ve +0.0315 (nn FNq 65)
+  hat        4: [cu] nn FN05 62 FP05 23 than FN 48 FP 25 | kc05 +0.1211 kc_than +0.0412 phan cho cat 66.0% | AP tut 0.0423 AUC tut 0.0181 | kc cung ngan sach +0.0291 | kc phan vi 2 ve +0.0315 (nn FNq 47) [moi] nn FN05 83 FP05 47 than FN 73 FP 43 | kc05 +0.0039 kc_than +0.0256 phan cho cat -550.0% | AP tut 0.0196 AUC tut 0.0080 | kc cung ngan sach +0.0098 | kc phan vi 2 ve +0.0276 (nn FNq 67)
+  tb 6 hat, kiem cu: nn FN05 62.7 FP05 24.2 than FN 51.2 | kc05 +0.1195 | kc_than +0.0335 | phan cho cat tb 72.1% | AP tut 0.0393 | AUC tut 0.0178 | kc ngan sach +0.0258 | kc phan vi 2 ve +0.0311
+  tb 6 hat, kiem moi: nn FN05 81.0 FP05 43.7 than FN 67.0 | kc05 +0.0079 | kc_than +0.0374 | phan cho cat tb -442.7% | AP tut 0.0233 | AUC tut 0.0102 | kc ngan sach +0.0190 | kc phan vi 2 ve +0.0295
+
+==================== 4. C5: ti le lay tu GIAM SAT co sai so lay mau (mo hinh mac dinh, thoi ky cu)
+   Moi thuoc: ti le dua vao = Binomial(m, ti le that)/m, m la co mau giam sat doc lap; goi khang round(n * ti le) diem cao nhat. 2.000 lan.
+  m =   100: FN tb 76.5 (0.1853), 5%..95% 54..108 | FP tb 78.2, 5%..95% 38..126 | ti le lan bo sot > 0,1477 (moc ngau nhien): 0.83
+  m =   200: FN tb 69.8 (0.1690), 5%..95% 55..89 | FP tb 69.0, 5%..95% 40..104 | ti le lan bo sot > 0,1477 (moc ngau nhien): 0.78
+  m =   454: FN tb 64.6 (0.1563), 5%..95% 56..76 | FP tb 65.0, 5%..95% 44..87 | ti le lan bo sot > 0,1477 (moc ngau nhien): 0.65
+  m =  1000: FN tb 62.6 (0.1515), 5%..95% 57..70 | FP tb 62.2, 5%..95% 48..78 | ti le lan bo sot > 0,1477 (moc ngau nhien): 0.57
+  m =  5000: FN tb 60.7 (0.1471), 5%..95% 58..64 | FP tb 60.9, 5%..95% 54..68 | ti le lan bo sot > 0,1477 (moc ngau nhien): 0.34
+
+xong, 222s

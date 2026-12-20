@@ -1,0 +1,42 @@
+1167 bo gen noi bo | nhan theo thuoc: {AMP: 1167, AUG: 1099, AXO: 1167, CHL: 1156, FIS: 1167, FOX: 1159, TET: 1163, CIP: 1167, NAL: 1167, GEN: 1167}
+ca khang noi bo: {'AMP': 199, 'AUG': 71, 'AXO': 71, 'CHL': 115, 'FIS': 207, 'FOX': 63, 'TET': 195, 'CIP': 6, 'NAL': 28, 'GEN': 13}
+CHU Y: AUG, CHL, FOX, TET co muc I (68, 11, 8, 4 bo gen) da bo, nhu cach lam o cohort ngoai.
+CHU Y: GEN, NAL, CIP lay tu cot Resistance Pattern, khong co muc I rieng.
+danh muc sua (suy tu 8 serovar ngoai):
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+============================== L1 danh muc goc so voi danh muc sua tren 1.167 bo gen noi bo
+thuoc    n   R  FN_goc  FN_sua  FP_goc  FP_sua  bo_sot_goc  bo_sot_sua  bao_nham_goc  bao_nham_sua  f1_goc  f1_sua
+  AMP 1167 199      12      12       2       2      0.0603      0.0603        0.0021        0.0021  0.9639  0.9639
+  AUG 1099  71       5       5       0       0      0.0704      0.0704        0.0000        0.0000  0.9635  0.9635
+  AXO 1167  71       1       1       1       0      0.0141      0.0141        0.0009        0.0000  0.9859  0.9929
+  CHL 1156 115       3       3       0       0      0.0261      0.0261        0.0000        0.0000  0.9868  0.9868
+  FIS 1167 207       7       7       5       5      0.0338      0.0338        0.0052        0.0052  0.9709  0.9709
+  FOX 1159  63       1       1       0       0      0.0159      0.0159        0.0000        0.0000  0.9920  0.9920
+  TET 1163 195       9       9       4       4      0.0462      0.0462        0.0041        0.0041  0.9662  0.9662
+  CIP 1167   6       0       0      35      29      0.0000      0.0000        0.0301        0.0250  0.2553  0.2927
+  NAL 1167  28       7       7      20      20      0.2500      0.2500        0.0176        0.0176  0.6087  0.6087
+  GEN 1167  13       1       1      95       6      0.0769      0.0769        0.0823        0.0052  0.2000  0.7742
+gop danh muc goc: {'R': 968, 'S': 10611, 'FN': 46, 'FP': 162, 'bo_sot': np.float64(0.0475), 'bao_nham': np.float64(0.0153), 'f1': np.float64(0.8986)}
+gop danh muc sua: {'R': 968, 'S': 10611, 'FN': 46, 'FP': 66, 'bo_sot': np.float64(0.0475), 'bao_nham': np.float64(0.0062), 'f1': np.float64(0.9427)}
+L1 bao nham ha 59.3% (can tu 20%) | o bo sot tang +0 (can khong qua 5) -> dat
+-------------------- L1b doi chieu: luat allele cua chinh bang NARMS (khong qua ma tran ho)
+thuoc    n   R  FN  FP
+  AMP 1167 199  12   1
+  AXO 1167  71   1   0
+  CHL 1156 115   3   0
+  FIS 1167 207   8   3
+  TET 1163 195  10   1
+  GEN 1167  13   3   6
+(luat allele cua dinh nghia noi bo da khong he liet aph vao GEN, nen loi nay la loi cua rieng
+ tang ho gene thong nhat, dung cho moi phep so cohort ngoai tu 20/11 tro di.)
+============================== L2 20 bo gen 'khang ma trong gene' cua 06/12
+20 bo gen co it nhat mot o khang ma trong gene
+trong so do, so bo gen khong co MOT determinant nao: 17
+L2 du doan cuu 0 o -> cuu duoc 0 o -> dat
+============================== L3 (them, khong chot truoc) danh muc sua lam gi o 7 thuoc chinh noi bo
+khong doi o 7 thuoc chinh tru AXO; chi GEN, CIP, AXO co thay doi. So o doi:
+  AXO: 1 o doi | tot len 1 | xau di 0
+  CIP: 6 o doi | tot len 6 | xau di 0
+  GEN: 95 o doi | tot len 92 | xau di 3

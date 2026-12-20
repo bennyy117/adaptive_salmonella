@@ -1,0 +1,50 @@
+huan luyen lai xong sau 381 giay
+
+uoc luong diem (tap kiem that, trung binh 10 hat), de doi chieu voi buoc 2:
+  [L2] AP du co 0.9330 cat co 0.9149 vuot 0.8910 | AUC 0.9750 0.9698 0.9566 | FN o ngan sach luat 56.8 63.2 67.0
+  [L1] AP du co 0.9640 cat co 0.9563 vuot 0.9537 | AUC 0.9790 0.9744 0.9742 | FN o ngan sach luat 42.1 43.5 42.0
+
+bootstrap tren bo gen: 2000/2000 lan dung duoc | 587 giay
+
+====================================================================================================
+[L2] bootstrap tren 454 bo gen thoi ky cu, 2000 lan, khoang phan vi 95%
+   khoang cach AP  (cat co tru vuot): diem +0.0239 [+0.0042; +0.0497] | khoang 80% [+0.0100; +0.0389] | P(<=0) = 0.009
+   khoang cach AUC (cat co tru vuot): diem +0.0132 [+0.0043; +0.0230] | P(<=0) = 0.001
+   ti so AUC/AP: diem 0.550 | 95% [0.224; 1.739] | P(ti so < 0,5) = 0.380
+   phan khoang cach AP o recall (0.00; 0.50]: diem -0.00062 [-0.0034; +0.0085]
+   phan khoang cach AP o recall (0.50; 0.70]: diem +0.00433 [-0.0026; +0.0141]
+   phan khoang cach AP o recall (0.70; 0.80]: diem +0.00336 [-0.0011; +0.0108]
+   phan khoang cach AP o recall (0.80; 0.90]: diem +0.00796 [-0.0005; +0.0159]
+   phan khoang cach AP o recall (0.90; 1.00]: diem +0.00891 [+0.0025; +0.0154]
+   phan nam TREN recall 0,9: diem 37.2% | 95% [12.9%; 105.5%] | P(phan tren 0,9 >= 90%) = 0.045
+   phan nam TU 0,9 TRO XUONG (tuyet doi): diem +0.01503 [-0.0010; +0.0395] | P(<=0) = 0.041
+   khoang cach precision tai recall 0.50: diem +0.0004 [-0.0165; +0.0578] | P(<=0) = 0.523
+   khoang cach precision tai recall 0.70: diem +0.0262 [-0.0128; +0.0956] | P(<=0) = 0.126
+   khoang cach precision tai recall 0.80: diem +0.0417 [-0.0167; +0.1320] | P(<=0) = 0.082
+   khoang cach precision tai recall 0.90: diem +0.1025 [-0.0191; +0.2261] | P(<=0) = 0.052
+   khoang cach precision tai recall 0.95: diem +0.0753 [+0.0107; +0.1938] | P(<=0) = 0.016
+   khoang cach precision tai recall 0.99: diem +0.0381 [-0.0008; +0.0922] | P(<=0) = 0.027
+   FN o ngan sach bang luat, vuot tru cat co: diem +3.80 o | 95% [-3.50; +15.10] | 80% [-0.71; +11.20] | P(vuot bo sot IT hon, <0) = 0.134 | P(>=0) = 0.867
+   FN o ngan sach bang luat, vuot tru du co: diem +10.20 o | 95% [+2.10; +23.50]
+
+====================================================================================================
+[L1] bootstrap tren 454 bo gen thoi ky cu, 2000 lan, khoang phan vi 95%
+   khoang cach AP  (cat co tru vuot): diem +0.0026 [-0.0039; +0.0098] | khoang 80% [-0.0017; +0.0071] | P(<=0) = 0.218
+   khoang cach AUC (cat co tru vuot): diem +0.0001 [-0.0059; +0.0053] | P(<=0) = 0.463
+   phan khoang cach AP o recall (0.00; 0.50]: diem -0.00011 [-0.0020; +0.0028]
+   phan khoang cach AP o recall (0.50; 0.70]: diem +0.00057 [-0.0004; +0.0016]
+   phan khoang cach AP o recall (0.70; 0.80]: diem -0.00003 [-0.0004; +0.0007]
+   phan khoang cach AP o recall (0.80; 0.90]: diem +0.00065 [-0.0011; +0.0041]
+   phan khoang cach AP o recall (0.90; 1.00]: diem +0.00152 [-0.0038; +0.0062]
+   phan nam TREN recall 0,9: diem 58.6% | 95% [-330.9%; 430.9%] | P(phan tren 0,9 >= 90%) = 0.290
+   phan nam TU 0,9 TRO XUONG (tuyet doi): diem +0.00108 [-0.0022; +0.0064] | P(<=0) = 0.250
+   khoang cach precision tai recall 0.50: diem +0.0006 [-0.0046; +0.0069] | P(<=0) = 0.395
+   khoang cach precision tai recall 0.70: diem +0.0010 [-0.0026; +0.0051] | P(<=0) = 0.345
+   khoang cach precision tai recall 0.80: diem -0.0006 [-0.0085; +0.0273] | P(<=0) = 0.578
+   khoang cach precision tai recall 0.90: diem +0.0404 [-0.0442; +0.0855] | P(<=0) = 0.255
+   khoang cach precision tai recall 0.95: diem +0.0199 [-0.0715; +0.0920] | P(<=0) = 0.332
+   khoang cach precision tai recall 0.99: diem -0.0183 [-0.0584; +0.0539] | P(<=0) = 0.570
+   FN o ngan sach bang luat, vuot tru cat co: diem -1.50 o | 95% [-4.30; +0.90] | 80% [-3.50; -0.10] | P(vuot bo sot IT hon, <0) = 0.910 | P(>=0) = 0.089
+   FN o ngan sach bang luat, vuot tru du co: diem -0.10 o | 95% [-2.70; +3.10]
+
+tong thoi gian 587 giay

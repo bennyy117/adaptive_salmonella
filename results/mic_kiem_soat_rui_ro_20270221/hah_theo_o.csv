@@ -1,0 +1,769 @@
+thuoc,cham,nhanh,alpha,n_te,n_te_R,co,kha_thi,lam,n_hc,n_hc_R,c,n_goi,n_bo_sot,tong_rong,lech_U,vi_pham_hc
+amoxicillin/clavulanic acid,Anatum,nen,0.1,172,5,True,True,0.8925139552944018,111.0,,,161,0,385,0,0
+amoxicillin/clavulanic acid,Anatum,khuyen_nghi,0.1,172,5,True,True,,,,,161,0,622,0,0
+amoxicillin/clavulanic acid,Anatum,phu_chia_10,0.1,172,5,True,True,0.8509180850729189,111.0,,,161,0,641,0,0
+amoxicillin/clavulanic acid,Anatum,phu_chia_05,0.05,172,5,True,True,0.8589950818030943,111.0,,,161,0,641,0,0
+amoxicillin/clavulanic acid,Anatum,phu_gop_10,0.1,172,5,True,True,0.8715498185642908,403.0,,,161,0,620,0,0
+amoxicillin/clavulanic acid,Anatum,phu_gop_05,0.05,172,5,True,True,0.9086686860565338,403.0,,,161,0,632,0,0
+amoxicillin/clavulanic acid,Anatum,crc_bien_chia_10,0.1,172,5,True,True,0.001390254734733712,360.0,40.0,35.0,171,4,176,0,0
+amoxicillin/clavulanic acid,Anatum,crc_bien_chia_05,0.05,172,5,True,True,0.021409637283694966,360.0,40.0,17.0,167,0,193,0,0
+amoxicillin/clavulanic acid,Anatum,crc_bien_gop_10,0.1,172,5,True,True,0.00027421553222150484,1443.0,147.0,143.0,172,5,175,0,0
+amoxicillin/clavulanic acid,Anatum,crc_bien_gop_05,0.05,172,5,True,True,0.018221614404591434,1443.0,147.0,71.0,167,0,198,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_chia_10,0.1,172,5,True,True,0.3093380421714249,40.0,40.0,3.0,167,0,218,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_chia_05,0.05,172,5,True,True,0.6097378633040825,40.0,40.0,1.0,162,0,225,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_gop_10,0.1,172,5,True,True,0.6516385190016742,147.0,147.0,13.0,162,0,225,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_gop_05,0.05,172,5,True,True,0.663060608142657,147.0,147.0,6.0,162,0,225,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_chia_015,0.015,172,5,True,False,1.0,40.0,40.0,-1.0,0,0,1204,0,0
+amoxicillin/clavulanic acid,Anatum,crc_lop_gop_015,0.015,172,5,True,True,0.9844021974529118,147.0,147.0,1.0,7,0,992,0,0
+amoxicillin/clavulanic acid,Enteritidis,nen,0.1,245,4,True,True,0.8956341550434112,88.0,,,228,1,545,0,0
+amoxicillin/clavulanic acid,Enteritidis,khuyen_nghi,0.1,245,4,True,True,,,,,228,1,1014,0,0
+amoxicillin/clavulanic acid,Enteritidis,phu_chia_10,0.1,245,4,True,True,0.8668424867572126,88.0,,,228,1,546,0,0
+amoxicillin/clavulanic acid,Enteritidis,phu_chia_05,0.05,245,4,True,True,0.9219951945147244,88.0,,,228,1,1014,0,0
+amoxicillin/clavulanic acid,Enteritidis,phu_gop_10,0.1,245,4,True,True,0.8876016102029933,385.0,,,228,1,553,0,0
+amoxicillin/clavulanic acid,Enteritidis,phu_gop_05,0.05,245,4,True,True,0.9188909405788088,385.0,,,228,1,568,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_bien_chia_10,0.1,245,4,True,True,0.0007038577985355023,342.0,34.0,33.0,245,4,246,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_bien_chia_05,0.05,245,4,True,True,0.008261401099764058,342.0,34.0,16.0,244,4,252,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_bien_gop_10,0.1,245,4,True,True,0.0004836159907923051,1370.0,148.0,136.0,245,4,246,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_bien_gop_05,0.05,245,4,True,True,0.011406913348999142,1370.0,148.0,67.0,243,3,254,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_chia_10,0.1,245,4,True,True,0.2090517277713418,34.0,34.0,2.0,243,3,259,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_chia_05,0.05,245,4,True,True,0.9780836159648011,34.0,34.0,0.0,224,1,1020,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_gop_10,0.1,245,4,True,True,0.2384992313579212,148.0,148.0,13.0,243,3,266,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_gop_05,0.05,245,4,True,True,0.7918276276977867,148.0,148.0,6.0,235,1,311,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_chia_015,0.015,245,4,True,False,1.0,34.0,34.0,-1.0,0,0,1715,0,0
+amoxicillin/clavulanic acid,Enteritidis,crc_lop_gop_015,0.015,245,4,True,True,0.9771534048315969,148.0,148.0,1.0,227,1,1018,0,0
+amoxicillin/clavulanic acid,Heidelberg,nen,0.1,338,38,True,True,0.8920449564101732,70.0,,,231,1,947,0,0
+amoxicillin/clavulanic acid,Heidelberg,khuyen_nghi,0.1,338,38,True,True,,,,,60,0,2043,0,0
+amoxicillin/clavulanic acid,Heidelberg,phu_chia_10,0.1,338,38,True,True,0.8335645541689201,70.0,,,281,1,914,0,0
+amoxicillin/clavulanic acid,Heidelberg,phu_chia_05,0.05,338,38,True,True,0.9105999699057806,70.0,,,221,1,1260,0,0
+amoxicillin/clavulanic acid,Heidelberg,phu_gop_10,0.1,338,38,True,True,0.8639673692640688,320.0,,,243,1,982,0,0
+amoxicillin/clavulanic acid,Heidelberg,phu_gop_05,0.05,338,38,True,True,0.8736733050389975,320.0,,,240,1,992,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_bien_chia_10,0.1,338,38,True,True,0.0,319.0,24.0,31.0,338,38,338,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_bien_chia_05,0.05,338,38,True,True,0.010569201752240796,319.0,24.0,15.0,329,30,417,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_bien_gop_10,0.1,338,38,True,True,0.0,1277.0,114.0,126.0,338,38,338,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_bien_gop_05,0.05,338,38,True,True,0.052366356682578816,1277.0,114.0,62.0,302,3,501,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_chia_10,0.1,338,38,True,True,0.21080471740129642,24.0,24.0,1.0,302,3,537,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_chia_05,0.05,338,38,True,True,0.6593226234434039,24.0,24.0,0.0,289,2,759,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_gop_10,0.1,338,38,True,True,0.6770639105859475,114.0,114.0,10.0,296,2,795,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_gop_05,0.05,338,38,True,True,0.7066473409952491,114.0,114.0,4.0,287,2,821,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_chia_015,0.015,338,38,True,False,1.0,24.0,24.0,-1.0,0,0,2366,0,0
+amoxicillin/clavulanic acid,Heidelberg,crc_lop_gop_015,0.015,338,38,True,True,0.9790751263651842,114.0,114.0,0.0,149,1,1711,0,0
+amoxicillin/clavulanic acid,Infantis,nen,0.1,98,11,True,True,0.8941336044642239,90.0,,,83,0,278,0,0
+amoxicillin/clavulanic acid,Infantis,khuyen_nghi,0.1,98,11,True,True,,,,,79,0,300,0,0
+amoxicillin/clavulanic acid,Infantis,phu_chia_10,0.1,98,11,True,True,0.8660653012939054,90.0,,,83,0,289,0,0
+amoxicillin/clavulanic acid,Infantis,phu_chia_05,0.05,98,11,True,True,0.8718029345982771,90.0,,,83,0,289,0,0
+amoxicillin/clavulanic acid,Infantis,phu_gop_10,0.1,98,11,True,True,0.887629533636562,397.0,,,83,0,289,0,0
+amoxicillin/clavulanic acid,Infantis,phu_gop_05,0.05,98,11,True,True,0.916621156121864,397.0,,,82,0,290,0,0
+amoxicillin/clavulanic acid,Infantis,crc_bien_chia_10,0.1,98,11,True,True,0.0005355143976616399,379.0,39.0,37.0,89,2,137,0,0
+amoxicillin/clavulanic acid,Infantis,crc_bien_chia_05,0.05,98,11,True,True,0.024785372760744172,379.0,39.0,18.0,87,0,161,0,0
+amoxicillin/clavulanic acid,Infantis,crc_bien_gop_10,0.1,98,11,True,True,0.0,1517.0,141.0,150.0,98,11,98,0,0
+amoxicillin/clavulanic acid,Infantis,crc_bien_gop_05,0.05,98,11,True,True,0.016948518741116653,1517.0,141.0,74.0,87,0,161,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_chia_10,0.1,98,11,True,True,0.2621309855053304,39.0,39.0,3.0,87,0,168,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_chia_05,0.05,98,11,True,True,0.2621309855053304,39.0,39.0,1.0,87,0,168,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_gop_10,0.1,98,11,True,True,0.6190889040577885,141.0,141.0,13.0,87,0,177,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_gop_05,0.05,98,11,True,True,0.6708265469758274,141.0,141.0,6.0,87,0,181,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_chia_015,0.015,98,11,True,False,1.0,39.0,39.0,-1.0,0,0,686,0,0
+amoxicillin/clavulanic acid,Infantis,crc_lop_gop_015,0.015,98,11,True,True,0.9864279442495503,141.0,141.0,1.0,2,0,528,0,0
+amoxicillin/clavulanic acid,Kentucky,nen,0.1,245,40,True,True,0.8836441193188878,102.0,,,203,0,707,0,0
+amoxicillin/clavulanic acid,Kentucky,khuyen_nghi,0.1,245,40,True,True,,,,,161,0,1229,0,0
+amoxicillin/clavulanic acid,Kentucky,phu_chia_10,0.1,245,40,True,True,0.8265502511800084,102.0,,,203,0,812,0,0
+amoxicillin/clavulanic acid,Kentucky,phu_chia_05,0.05,245,40,True,True,0.8300651004618944,102.0,,,203,0,814,0,0
+amoxicillin/clavulanic acid,Kentucky,phu_gop_10,0.1,245,40,True,True,0.8589511542964178,396.0,,,202,0,711,0,0
+amoxicillin/clavulanic acid,Kentucky,phu_gop_05,0.05,245,40,True,True,0.9091911105871852,396.0,,,202,0,1105,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_bien_chia_10,0.1,245,40,True,True,0.0,342.0,33.0,33.0,245,40,245,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_bien_chia_05,0.05,245,40,True,True,0.013114435183441506,342.0,33.0,16.0,207,2,404,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_bien_gop_10,0.1,245,40,True,True,0.0,1370.0,112.0,136.0,245,40,245,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_bien_gop_05,0.05,245,40,True,True,0.045021392457697235,1370.0,112.0,67.0,207,2,441,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_chia_10,0.1,245,40,True,True,0.2541388111790108,33.0,33.0,2.0,205,0,489,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_chia_05,0.05,245,40,True,True,0.9690951158467176,33.0,33.0,0.0,1,0,1315,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_gop_10,0.1,245,40,True,True,0.5725089271217965,112.0,112.0,10.0,205,0,492,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_gop_05,0.05,245,40,True,True,0.7612063341004811,112.0,112.0,4.0,203,0,498,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_chia_015,0.015,245,40,True,False,1.0,33.0,33.0,-1.0,0,0,1715,0,0
+amoxicillin/clavulanic acid,Kentucky,crc_lop_gop_015,0.015,245,40,True,True,0.9816952675683646,112.0,112.0,0.0,0,0,1317,0,0
+amoxicillin/clavulanic acid,Montevideo,nen,0.1,110,4,True,True,0.8995383467443899,108.0,,,102,0,201,0,0
+amoxicillin/clavulanic acid,Montevideo,khuyen_nghi,0.1,110,4,True,True,,,,,102,0,358,0,0
+amoxicillin/clavulanic acid,Montevideo,phu_chia_10,0.1,110,4,True,True,0.8770901206449563,108.0,,,102,0,286,0,0
+amoxicillin/clavulanic acid,Montevideo,phu_chia_05,0.05,110,4,True,True,0.8770901206449563,108.0,,,102,0,286,0,0
+amoxicillin/clavulanic acid,Montevideo,phu_gop_10,0.1,110,4,True,True,0.8811604247105231,402.0,,,102,0,272,0,0
+amoxicillin/clavulanic acid,Montevideo,phu_gop_05,0.05,110,4,True,True,0.8820510911178653,402.0,,,102,0,272,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_bien_chia_10,0.1,110,4,True,True,0.0,376.0,36.0,36.0,110,4,110,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_bien_chia_05,0.05,110,4,True,True,0.016388050331721526,376.0,36.0,17.0,109,3,124,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_bien_gop_10,0.1,110,4,True,True,0.0,1505.0,148.0,149.0,110,4,110,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_bien_gop_05,0.05,110,4,True,True,0.021815354125607853,1505.0,148.0,74.0,106,0,128,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_chia_10,0.1,110,4,True,True,0.2806144210950146,36.0,36.0,2.0,106,0,139,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_chia_05,0.05,110,4,True,True,0.9717921061220672,36.0,36.0,0.0,77,0,489,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_gop_10,0.1,110,4,True,True,0.5322700286123099,148.0,148.0,13.0,104,0,149,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_gop_05,0.05,110,4,True,True,0.7162181618526037,148.0,148.0,6.0,104,0,150,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_chia_015,0.015,110,4,True,False,1.0,36.0,36.0,-1.0,0,0,770,0,0
+amoxicillin/clavulanic acid,Montevideo,crc_lop_gop_015,0.015,110,4,True,True,0.9789082619617193,148.0,148.0,1.0,22,0,552,0,0
+amoxicillin/clavulanic acid,Newport,nen,0.1,69,33,True,True,0.9082033952366048,98.0,,,36,1,301,0,0
+amoxicillin/clavulanic acid,Newport,khuyen_nghi,0.1,69,33,True,True,,,,,36,1,315,0,0
+amoxicillin/clavulanic acid,Newport,phu_chia_10,0.1,69,33,True,True,0.8493625071955476,98.0,,,36,1,300,0,0
+amoxicillin/clavulanic acid,Newport,phu_chia_05,0.05,69,33,True,True,0.8885620170938666,98.0,,,36,1,312,0,0
+amoxicillin/clavulanic acid,Newport,phu_gop_10,0.1,69,33,True,True,0.8815586629613683,407.0,,,36,1,313,0,0
+amoxicillin/clavulanic acid,Newport,phu_gop_05,0.05,69,33,True,True,0.8924193807735725,407.0,,,36,1,314,0,0
+amoxicillin/clavulanic acid,Newport,crc_bien_chia_10,0.1,69,33,True,True,0.0012565289738667878,386.0,40.0,37.0,68,32,73,0,0
+amoxicillin/clavulanic acid,Newport,crc_bien_chia_05,0.05,69,33,True,True,0.015041715380521153,386.0,40.0,18.0,62,26,173,0,0
+amoxicillin/clavulanic acid,Newport,crc_bien_gop_10,0.1,69,33,True,True,0.0,1546.0,119.0,153.0,69,33,69,0,0
+amoxicillin/clavulanic acid,Newport,crc_bien_gop_05,0.05,69,33,True,True,0.020297113403761658,1546.0,119.0,76.0,62,26,173,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_chia_10,0.1,69,33,True,True,0.6940201250746235,40.0,40.0,3.0,37,1,264,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_chia_05,0.05,69,33,True,True,0.7788028959372362,40.0,40.0,1.0,37,1,264,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_gop_10,0.1,69,33,True,True,0.6976946587173622,119.0,119.0,11.0,37,1,264,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_gop_05,0.05,69,33,True,True,0.7115956207961716,119.0,119.0,5.0,37,1,264,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_chia_015,0.015,69,33,True,False,1.0,40.0,40.0,-1.0,0,0,483,0,0
+amoxicillin/clavulanic acid,Newport,crc_lop_gop_015,0.015,69,33,True,True,0.9841874651518907,119.0,119.0,0.0,0,0,416,0,0
+amoxicillin/clavulanic acid,Saintpaul,nen,0.1,338,17,True,True,0.9107356987684324,49.0,,,140,0,1391,0,0
+amoxicillin/clavulanic acid,Saintpaul,khuyen_nghi,0.1,338,17,True,True,,,,,140,0,1658,0,0
+amoxicillin/clavulanic acid,Saintpaul,phu_chia_10,0.1,338,17,True,True,0.889242247861092,49.0,,,140,0,1637,0,0
+amoxicillin/clavulanic acid,Saintpaul,phu_chia_05,0.05,338,17,True,True,0.9791653963646272,49.0,,,0,0,2226,0,0
+amoxicillin/clavulanic acid,Saintpaul,phu_gop_10,0.1,338,17,True,True,0.9197256690430918,209.0,,,140,0,1644,0,0
+amoxicillin/clavulanic acid,Saintpaul,phu_gop_05,0.05,338,17,True,True,0.92907572795091,209.0,,,140,0,1651,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_bien_chia_10,0.1,338,17,True,True,0.0,319.0,29.0,31.0,338,17,338,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_bien_chia_05,0.05,338,17,True,True,0.03593094263508174,319.0,29.0,15.0,333,12,372,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_bien_gop_10,0.1,338,17,True,True,0.0009154596548395526,1277.0,135.0,126.0,338,17,341,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_bien_gop_05,0.05,338,17,True,True,0.05770742794472833,1277.0,135.0,62.0,330,10,381,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_chia_10,0.1,338,17,True,True,0.07181965592415217,29.0,29.0,2.0,330,10,379,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_chia_05,0.05,338,17,True,True,0.9731387639127229,29.0,29.0,0.0,0,0,2157,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_gop_10,0.1,338,17,True,True,0.12248602625164608,135.0,135.0,12.0,330,10,385,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_gop_05,0.05,338,17,True,True,0.7442230136225758,135.0,135.0,5.0,168,1,1185,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_chia_015,0.015,338,17,True,False,1.0,29.0,29.0,-1.0,0,0,2366,0,0
+amoxicillin/clavulanic acid,Saintpaul,crc_lop_gop_015,0.015,338,17,True,True,0.9786467734439023,135.0,135.0,1.0,0,0,2162,0,0
+cefoxitin,Anatum,nen,0.1,178,5,True,True,0.7232507263007867,359.0,,,173,0,553,0,0
+cefoxitin,Anatum,khuyen_nghi,0.1,178,5,True,True,,,,,173,0,554,0,0
+cefoxitin,Anatum,phu_chia_10,0.1,178,5,True,True,0.6979074145326359,359.0,,,173,0,429,0,0
+cefoxitin,Anatum,phu_chia_05,0.05,178,5,True,True,0.8275122659471572,359.0,,,173,0,556,0,0
+cefoxitin,Anatum,phu_gop_10,0.1,178,5,True,True,0.7677293123390052,1409.0,,,173,0,554,0,0
+cefoxitin,Anatum,phu_gop_05,0.05,178,5,True,True,0.8096226093847764,1409.0,,,173,0,555,0,0
+cefoxitin,Anatum,crc_bien_chia_10,0.1,178,5,True,True,0.0,374.0,20.0,36.0,178,5,178,0,0
+cefoxitin,Anatum,crc_bien_chia_05,0.05,178,5,True,True,0.007399783789535352,374.0,20.0,17.0,178,5,188,0,0
+cefoxitin,Anatum,crc_bien_gop_10,0.1,178,5,True,True,0.0,1498.0,127.0,148.0,178,5,178,0,0
+cefoxitin,Anatum,crc_bien_gop_05,0.05,178,5,True,True,0.011076546253998475,1498.0,127.0,73.0,178,5,188,0,0
+cefoxitin,Anatum,crc_lop_chia_10,0.1,178,5,True,True,0.09963397900070411,20.0,20.0,1.0,173,0,376,0,0
+cefoxitin,Anatum,crc_lop_chia_05,0.05,178,5,True,True,0.09963397900070411,20.0,20.0,0.0,173,0,376,0,0
+cefoxitin,Anatum,crc_lop_gop_10,0.1,178,5,True,True,0.18664980827713581,127.0,127.0,11.0,173,0,376,0,0
+cefoxitin,Anatum,crc_lop_gop_05,0.05,178,5,True,True,0.18664980827713581,127.0,127.0,5.0,173,0,376,0,0
+cefoxitin,Anatum,crc_lop_chia_015,0.015,178,5,True,False,1.0,20.0,20.0,-1.0,0,0,1246,0,0
+cefoxitin,Anatum,crc_lop_gop_015,0.015,178,5,True,True,0.9632765439295983,127.0,127.0,0.0,118,0,802,0,0
+cefoxitin,Enteritidis,nen,0.1,245,1,True,True,0.56769888659647,335.0,,,243,1,732,0,0
+cefoxitin,Enteritidis,khuyen_nghi,0.1,245,1,True,True,,,,,243,1,740,0,0
+cefoxitin,Enteritidis,phu_chia_10,0.1,245,1,True,True,0.5861243500011071,335.0,,,243,1,740,0,0
+cefoxitin,Enteritidis,phu_chia_05,0.05,245,1,True,True,0.8593354426590978,335.0,,,242,1,747,0,0
+cefoxitin,Enteritidis,phu_gop_10,0.1,245,1,True,True,0.6871003011592243,1338.0,,,243,1,740,0,0
+cefoxitin,Enteritidis,phu_gop_05,0.05,245,1,True,True,0.8387828196234715,1338.0,,,242,1,747,0,0
+cefoxitin,Enteritidis,crc_bien_chia_10,0.1,245,1,True,True,0.0,357.0,28.0,34.0,245,1,245,0,0
+cefoxitin,Enteritidis,crc_bien_chia_05,0.05,245,1,True,True,0.011894797404987643,357.0,28.0,16.0,244,1,253,0,0
+cefoxitin,Enteritidis,crc_bien_gop_10,0.1,245,1,True,True,0.0,1431.0,131.0,142.0,245,1,245,0,0
+cefoxitin,Enteritidis,crc_bien_gop_05,0.05,245,1,True,True,0.009415720999910738,1431.0,131.0,70.0,244,1,254,0,0
+cefoxitin,Enteritidis,crc_lop_chia_10,0.1,245,1,True,True,0.049056557525527504,28.0,28.0,1.0,243,1,494,0,0
+cefoxitin,Enteritidis,crc_lop_chia_05,0.05,245,1,True,True,0.08101731206651565,28.0,28.0,0.0,243,1,496,0,0
+cefoxitin,Enteritidis,crc_lop_gop_10,0.1,245,1,True,True,0.2238809039868317,131.0,131.0,12.0,243,1,500,0,0
+cefoxitin,Enteritidis,crc_lop_gop_05,0.05,245,1,True,True,0.2238809039868317,131.0,131.0,5.0,243,1,500,0,0
+cefoxitin,Enteritidis,crc_lop_chia_015,0.015,245,1,True,False,1.0,28.0,28.0,-1.0,0,0,1715,0,0
+cefoxitin,Enteritidis,crc_lop_gop_015,0.015,245,1,True,True,0.9509285482757437,131.0,131.0,0.0,234,1,993,0,0
+cefoxitin,Heidelberg,nen,0.1,342,33,True,True,0.5503530719511327,324.0,,,308,2,830,0,0
+cefoxitin,Heidelberg,khuyen_nghi,0.1,342,33,True,True,,,,,282,0,1026,0,0
+cefoxitin,Heidelberg,phu_chia_10,0.1,342,33,True,True,0.5487311918162053,324.0,,,306,0,872,0,0
+cefoxitin,Heidelberg,phu_chia_05,0.05,342,33,True,True,0.8175974731125873,324.0,,,306,0,1090,0,0
+cefoxitin,Heidelberg,phu_gop_10,0.1,342,33,True,True,0.6436321276373645,1261.0,,,306,0,899,0,0
+cefoxitin,Heidelberg,phu_gop_05,0.05,342,33,True,True,0.8206527849827651,1261.0,,,306,0,961,0,0
+cefoxitin,Heidelberg,crc_bien_chia_10,0.1,342,33,True,True,0.0,333.0,16.0,32.0,342,33,342,0,0
+cefoxitin,Heidelberg,crc_bien_chia_05,0.05,342,33,True,True,0.00303287811509531,333.0,16.0,15.0,342,33,382,0,0
+cefoxitin,Heidelberg,crc_bien_gop_10,0.1,342,33,True,True,0.0,1334.0,99.0,132.0,342,33,342,0,0
+cefoxitin,Heidelberg,crc_bien_gop_05,0.05,342,33,True,True,0.009644836585173426,1334.0,99.0,65.0,342,33,403,0,0
+cefoxitin,Heidelberg,crc_lop_chia_10,0.1,342,33,True,True,0.10016972391475609,16.0,16.0,0.0,320,13,727,0,0
+cefoxitin,Heidelberg,crc_lop_chia_05,0.05,342,33,True,False,1.0,16.0,16.0,-1.0,0,0,2394,0,0
+cefoxitin,Heidelberg,crc_lop_gop_10,0.1,342,33,True,True,0.03593852388886173,99.0,99.0,9.0,338,30,506,0,0
+cefoxitin,Heidelberg,crc_lop_gop_05,0.05,342,33,True,True,0.040200335036714836,99.0,99.0,4.0,338,30,536,0,0
+cefoxitin,Heidelberg,crc_lop_chia_015,0.015,342,33,True,False,1.0,16.0,16.0,-1.0,0,0,2394,0,0
+cefoxitin,Heidelberg,crc_lop_gop_015,0.015,342,33,True,True,0.9607863087480056,99.0,99.0,0.0,287,0,1274,0,0
+cefoxitin,Infantis,nen,0.1,128,16,True,True,0.7039431104421224,369.0,,,112,0,443,0,0
+cefoxitin,Infantis,khuyen_nghi,0.1,128,16,True,True,,,,,109,0,451,0,0
+cefoxitin,Infantis,phu_chia_10,0.1,128,16,True,True,0.6859121907506242,369.0,,,111,0,444,0,0
+cefoxitin,Infantis,phu_chia_05,0.05,128,16,True,True,0.8780949717547731,369.0,,,107,0,474,0,0
+cefoxitin,Infantis,phu_gop_10,0.1,128,16,True,True,0.7443299319341645,1471.0,,,111,0,444,0,0
+cefoxitin,Infantis,phu_gop_05,0.05,128,16,True,True,0.818262372050255,1471.0,,,110,0,452,0,0
+cefoxitin,Infantis,crc_bien_chia_10,0.1,128,16,True,True,0.0,387.0,29.0,37.0,128,16,128,0,0
+cefoxitin,Infantis,crc_bien_chia_05,0.05,128,16,True,True,0.019480133319869752,387.0,29.0,18.0,116,4,210,0,0
+cefoxitin,Infantis,crc_bien_gop_10,0.1,128,16,True,True,0.0,1548.0,116.0,153.0,128,16,128,0,0
+cefoxitin,Infantis,crc_bien_gop_05,0.05,128,16,True,True,0.016107820548545256,1548.0,116.0,76.0,117,5,202,0,0
+cefoxitin,Infantis,crc_lop_chia_10,0.1,128,16,True,True,0.06350056534419543,29.0,29.0,2.0,112,0,312,0,0
+cefoxitin,Infantis,crc_lop_chia_05,0.05,128,16,True,True,0.07222903867343503,29.0,29.0,0.0,112,0,312,0,0
+cefoxitin,Infantis,crc_lop_gop_10,0.1,128,16,True,True,0.14950689454644997,116.0,116.0,10.0,112,0,321,0,0
+cefoxitin,Infantis,crc_lop_gop_05,0.05,128,16,True,True,0.14950689454644997,116.0,116.0,4.0,112,0,321,0,0
+cefoxitin,Infantis,crc_lop_chia_015,0.015,128,16,True,False,1.0,29.0,29.0,-1.0,0,0,896,0,0
+cefoxitin,Infantis,crc_lop_gop_015,0.015,128,16,True,True,0.9729179367553416,116.0,116.0,0.0,8,0,678,0,0
+cefoxitin,Kentucky,nen,0.1,245,35,True,True,0.5903964455778454,337.0,,,205,0,892,0,0
+cefoxitin,Kentucky,khuyen_nghi,0.1,245,35,True,True,,,,,205,0,894,0,0
+cefoxitin,Kentucky,phu_chia_10,0.1,245,35,True,True,0.5488535798810477,337.0,,,205,0,749,0,0
+cefoxitin,Kentucky,phu_chia_05,0.05,245,35,True,True,0.8481102309928478,337.0,,,204,0,901,0,0
+cefoxitin,Kentucky,phu_gop_10,0.1,245,35,True,True,0.7254750608015808,1345.0,,,205,0,894,0,0
+cefoxitin,Kentucky,phu_gop_05,0.05,245,35,True,True,0.8400208571712369,1345.0,,,204,0,898,0,0
+cefoxitin,Kentucky,crc_bien_chia_10,0.1,245,35,True,True,0.0,357.0,20.0,34.0,245,35,245,0,0
+cefoxitin,Kentucky,crc_bien_chia_05,0.05,245,35,True,True,0.011080613342778763,357.0,20.0,16.0,244,34,368,0,0
+cefoxitin,Kentucky,crc_bien_gop_10,0.1,245,35,True,True,0.0,1431.0,97.0,142.0,245,35,245,0,0
+cefoxitin,Kentucky,crc_bien_gop_05,0.05,245,35,True,True,0.0021574420323973095,1431.0,97.0,70.0,245,35,325,0,0
+cefoxitin,Kentucky,crc_lop_chia_10,0.1,245,35,True,True,0.07010077069208415,20.0,20.0,1.0,205,0,648,0,0
+cefoxitin,Kentucky,crc_lop_chia_05,0.05,245,35,True,True,0.07010077069208415,20.0,20.0,0.0,205,0,648,0,0
+cefoxitin,Kentucky,crc_lop_gop_10,0.1,245,35,True,True,0.11421441743259238,97.0,97.0,8.0,205,0,649,0,0
+cefoxitin,Kentucky,crc_lop_gop_05,0.05,245,35,True,True,0.20277310720320357,97.0,97.0,3.0,205,0,691,0,0
+cefoxitin,Kentucky,crc_lop_chia_015,0.015,245,35,True,False,1.0,20.0,20.0,-1.0,0,0,1715,0,0
+cefoxitin,Kentucky,crc_lop_gop_015,0.015,245,35,True,True,0.9442286663644646,97.0,97.0,0.0,189,0,1124,0,0
+cefoxitin,Montevideo,nen,0.1,121,5,True,True,0.6753294130081728,368.0,,,116,0,300,0,0
+cefoxitin,Montevideo,khuyen_nghi,0.1,121,5,True,True,,,,,116,0,301,0,0
+cefoxitin,Montevideo,phu_chia_10,0.1,121,5,True,True,0.7370360673000087,368.0,,,116,0,317,0,0
+cefoxitin,Montevideo,phu_chia_05,0.05,121,5,True,True,0.8497717725231185,368.0,,,116,0,383,0,0
+cefoxitin,Montevideo,phu_gop_10,0.1,121,5,True,True,0.7036463034943087,1466.0,,,116,0,317,0,0
+cefoxitin,Montevideo,phu_gop_05,0.05,121,5,True,True,0.7037443028333283,1466.0,,,116,0,317,0,0
+cefoxitin,Montevideo,crc_bien_chia_10,0.1,121,5,True,True,0.0,388.0,29.0,37.0,121,5,121,0,0
+cefoxitin,Montevideo,crc_bien_chia_05,0.05,121,5,True,True,0.016387569822939412,388.0,29.0,18.0,120,4,140,0,0
+cefoxitin,Montevideo,crc_bien_gop_10,0.1,121,5,True,True,0.0,1555.0,127.0,154.0,121,5,121,0,0
+cefoxitin,Montevideo,crc_bien_gop_05,0.05,121,5,True,True,0.010494833483889394,1555.0,127.0,76.0,120,4,140,0,0
+cefoxitin,Montevideo,crc_lop_chia_10,0.1,121,5,True,True,0.07304184841053811,29.0,29.0,2.0,116,0,260,0,0
+cefoxitin,Montevideo,crc_lop_chia_05,0.05,121,5,True,True,0.07986952900213887,29.0,29.0,0.0,116,0,260,0,0
+cefoxitin,Montevideo,crc_lop_gop_10,0.1,121,5,True,True,0.07321081937767639,127.0,127.0,11.0,116,0,198,0,0
+cefoxitin,Montevideo,crc_lop_gop_05,0.05,121,5,True,True,0.07321081937767639,127.0,127.0,5.0,116,0,198,0,0
+cefoxitin,Montevideo,crc_lop_chia_015,0.015,121,5,True,False,1.0,29.0,29.0,-1.0,0,0,847,0,0
+cefoxitin,Montevideo,crc_lop_gop_015,0.015,121,5,True,True,0.9679009407798153,127.0,127.0,0.0,82,0,481,0,0
+cefoxitin,Newport,nen,0.1,79,30,True,True,0.5652333255800852,384.0,,,43,1,377,0,0
+cefoxitin,Newport,khuyen_nghi,0.1,79,30,True,True,,,,,43,1,379,0,0
+cefoxitin,Newport,phu_chia_10,0.1,79,30,True,True,0.6041035996481283,384.0,,,43,1,378,0,0
+cefoxitin,Newport,phu_chia_05,0.05,79,30,True,True,0.8758853647537365,384.0,,,43,1,392,0,0
+cefoxitin,Newport,phu_gop_10,0.1,79,30,True,True,0.691506794306121,1534.0,,,43,1,379,0,0
+cefoxitin,Newport,phu_gop_05,0.05,79,30,True,True,0.821026781033756,1534.0,,,43,1,382,0,0
+cefoxitin,Newport,crc_bien_chia_10,0.1,79,30,True,True,0.0,399.0,25.0,39.0,79,30,79,0,0
+cefoxitin,Newport,crc_bien_chia_05,0.05,79,30,True,True,0.009686572928545904,399.0,25.0,19.0,45,3,255,0,0
+cefoxitin,Newport,crc_bien_gop_10,0.1,79,30,True,True,0.0,1597.0,102.0,158.0,79,30,79,0,0
+cefoxitin,Newport,crc_bien_gop_05,0.05,79,30,True,True,0.005995260022776453,1597.0,102.0,78.0,45,3,255,0,0
+cefoxitin,Newport,crc_lop_chia_10,0.1,79,30,True,True,0.07221391276157296,25.0,25.0,1.0,43,1,305,0,0
+cefoxitin,Newport,crc_lop_chia_05,0.05,79,30,True,True,0.07221391276157296,25.0,25.0,0.0,43,1,305,0,0
+cefoxitin,Newport,crc_lop_gop_10,0.1,79,30,True,True,0.1351195182798883,102.0,102.0,9.0,43,1,336,0,0
+cefoxitin,Newport,crc_lop_gop_05,0.05,79,30,True,True,0.1351195182798883,102.0,102.0,4.0,43,1,336,0,0
+cefoxitin,Newport,crc_lop_chia_015,0.015,79,30,True,False,1.0,25.0,25.0,-1.0,0,0,553,0,0
+cefoxitin,Newport,crc_lop_gop_015,0.015,79,30,True,True,0.9712281473053627,102.0,102.0,0.0,3,0,477,0,0
+cefoxitin,Saintpaul,nen,0.1,338,7,True,True,0.6335718732168271,319.0,,,330,0,1026,0,0
+cefoxitin,Saintpaul,khuyen_nghi,0.1,338,7,True,True,,,,,291,0,1292,0,0
+cefoxitin,Saintpaul,phu_chia_10,0.1,338,7,True,True,0.6326445103787669,319.0,,,330,0,1050,0,0
+cefoxitin,Saintpaul,phu_chia_05,0.05,338,7,True,True,0.853169412859237,319.0,,,268,0,1365,0,0
+cefoxitin,Saintpaul,phu_gop_10,0.1,338,7,True,True,0.6634045273686798,1250.0,,,330,0,1072,0,0
+cefoxitin,Saintpaul,phu_gop_05,0.05,338,7,True,True,0.8353016006018381,1250.0,,,208,0,1376,0,0
+cefoxitin,Saintpaul,crc_bien_chia_10,0.1,338,7,True,True,0.0,334.0,24.0,32.0,338,7,338,0,0
+cefoxitin,Saintpaul,crc_bien_chia_05,0.05,338,7,True,True,0.015531917130198738,334.0,24.0,15.0,335,4,611,0,0
+cefoxitin,Saintpaul,crc_bien_gop_10,0.1,338,7,True,True,0.0,1338.0,125.0,132.0,338,7,338,0,0
+cefoxitin,Saintpaul,crc_bien_gop_05,0.05,338,7,True,True,0.009382282222439167,1338.0,125.0,65.0,333,2,528,0,0
+cefoxitin,Saintpaul,crc_lop_chia_10,0.1,338,7,True,True,0.11058277352701329,24.0,24.0,1.0,330,0,711,0,0
+cefoxitin,Saintpaul,crc_lop_chia_05,0.05,338,7,True,True,0.9631349346705762,24.0,24.0,0.0,14,0,1943,0,0
+cefoxitin,Saintpaul,crc_lop_gop_10,0.1,338,7,True,True,0.2318831893025514,125.0,125.0,11.0,330,0,840,0,0
+cefoxitin,Saintpaul,crc_lop_gop_05,0.05,338,7,True,True,0.2318831893025514,125.0,125.0,5.0,330,0,840,0,0
+cefoxitin,Saintpaul,crc_lop_chia_015,0.015,338,7,True,False,1.0,24.0,24.0,-1.0,0,0,2366,0,0
+cefoxitin,Saintpaul,crc_lop_gop_015,0.015,338,7,True,True,0.9611542634168233,125.0,125.0,0.0,68,0,1889,0,0
+chloramphenicol,Anatum,nen,0.1,178,0,True,True,0.4217107750427616,358.0,,,178,0,534,0,0
+chloramphenicol,Anatum,khuyen_nghi,0.1,178,0,True,True,,,,,178,0,534,0,0
+chloramphenicol,Anatum,phu_chia_10,0.1,178,0,True,True,0.4362498189119548,358.0,,,178,0,534,0,0
+chloramphenicol,Anatum,phu_chia_05,0.05,178,0,True,True,0.5681697194858688,358.0,,,178,0,534,0,0
+chloramphenicol,Anatum,phu_gop_10,0.1,178,0,True,True,0.4570086160135347,1421.0,,,178,0,534,0,0
+chloramphenicol,Anatum,phu_gop_05,0.05,178,0,True,True,0.4796674103168836,1421.0,,,178,0,534,0,0
+chloramphenicol,Anatum,crc_bien_chia_10,0.1,178,0,True,True,0.0,374.0,15.0,36.0,178,0,178,0,0
+chloramphenicol,Anatum,crc_bien_chia_05,0.05,178,0,True,True,0.0,374.0,15.0,17.0,178,0,178,0,0
+chloramphenicol,Anatum,crc_bien_gop_10,0.1,178,0,True,True,0.0,1499.0,66.0,149.0,178,0,178,0,0
+chloramphenicol,Anatum,crc_bien_gop_05,0.05,178,0,True,True,0.0,1499.0,66.0,74.0,178,0,178,0,0
+chloramphenicol,Anatum,crc_lop_chia_10,0.1,178,0,True,True,0.007929789015751688,15.0,15.0,0.0,178,0,196,0,0
+chloramphenicol,Anatum,crc_lop_chia_05,0.05,178,0,True,False,1.0,15.0,15.0,-1.0,0,0,1068,0,0
+chloramphenicol,Anatum,crc_lop_gop_10,0.1,178,0,True,True,0.012067257440306327,66.0,66.0,5.0,178,0,356,0,0
+chloramphenicol,Anatum,crc_lop_gop_05,0.05,178,0,True,True,0.8341805092372432,66.0,66.0,2.0,177,0,535,0,0
+chloramphenicol,Anatum,crc_lop_chia_015,0.015,178,0,True,False,1.0,15.0,15.0,-1.0,0,0,1068,0,0
+chloramphenicol,Anatum,crc_lop_gop_015,0.015,178,0,True,True,0.8341805092372432,66.0,66.0,0.0,177,0,535,0,0
+chloramphenicol,Enteritidis,nen,0.1,245,0,True,True,0.3724170684627485,339.0,,,244,0,735,0,0
+chloramphenicol,Enteritidis,khuyen_nghi,0.1,245,0,True,True,,,,,244,0,735,0,0
+chloramphenicol,Enteritidis,phu_chia_10,0.1,245,0,True,True,0.3972395157611278,339.0,,,244,0,735,0,0
+chloramphenicol,Enteritidis,phu_chia_05,0.05,245,0,True,True,0.3972395157611278,339.0,,,244,0,735,0,0
+chloramphenicol,Enteritidis,phu_gop_10,0.1,245,0,True,True,0.4710771050502998,1354.0,,,244,0,735,0,0
+chloramphenicol,Enteritidis,phu_gop_05,0.05,245,0,True,True,0.476053615398974,1354.0,,,244,0,735,0,0
+chloramphenicol,Enteritidis,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,16.0,34.0,245,0,245,0,0
+chloramphenicol,Enteritidis,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,16.0,16.0,245,0,245,0,0
+chloramphenicol,Enteritidis,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,66.0,142.0,245,0,245,0,0
+chloramphenicol,Enteritidis,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,66.0,70.0,245,0,245,0,0
+chloramphenicol,Enteritidis,crc_lop_chia_10,0.1,245,0,True,True,0.3024815342350177,16.0,16.0,0.0,244,0,512,0,0
+chloramphenicol,Enteritidis,crc_lop_chia_05,0.05,245,0,True,False,1.0,16.0,16.0,-1.0,0,0,1470,0,0
+chloramphenicol,Enteritidis,crc_lop_gop_10,0.1,245,0,True,True,0.01267910878521674,66.0,66.0,5.0,244,0,491,0,0
+chloramphenicol,Enteritidis,crc_lop_gop_05,0.05,245,0,True,True,0.8755807244582974,66.0,66.0,2.0,243,0,740,0,0
+chloramphenicol,Enteritidis,crc_lop_chia_015,0.015,245,0,True,False,1.0,16.0,16.0,-1.0,0,0,1470,0,0
+chloramphenicol,Enteritidis,crc_lop_gop_015,0.015,245,0,True,True,0.8755807244582974,66.0,66.0,0.0,243,0,740,0,0
+chloramphenicol,Heidelberg,nen,0.1,342,7,True,True,0.380914703391332,314.0,,,338,3,982,0,0
+chloramphenicol,Heidelberg,khuyen_nghi,0.1,342,7,True,True,,,,,300,0,1125,0,0
+chloramphenicol,Heidelberg,phu_chia_10,0.1,342,7,True,True,0.3984377443323883,314.0,,,338,3,994,0,0
+chloramphenicol,Heidelberg,phu_chia_05,0.05,342,7,True,True,0.491993690075601,314.0,,,338,3,1029,0,0
+chloramphenicol,Heidelberg,phu_gop_10,0.1,342,7,True,True,0.4296164315289491,1262.0,,,338,3,994,0,0
+chloramphenicol,Heidelberg,phu_gop_05,0.05,342,7,True,True,0.4296164315289491,1262.0,,,338,3,994,0,0
+chloramphenicol,Heidelberg,crc_bien_chia_10,0.1,342,7,True,True,0.0,333.0,16.0,32.0,342,7,342,0,0
+chloramphenicol,Heidelberg,crc_bien_chia_05,0.05,342,7,True,True,0.005936676905708828,333.0,16.0,15.0,341,6,627,0,0
+chloramphenicol,Heidelberg,crc_bien_gop_10,0.1,342,7,True,True,0.0,1335.0,59.0,132.0,342,7,342,0,0
+chloramphenicol,Heidelberg,crc_bien_gop_05,0.05,342,7,True,True,0.0,1335.0,59.0,65.0,342,7,342,0,0
+chloramphenicol,Heidelberg,crc_lop_chia_10,0.1,342,7,True,True,0.021412484972010877,16.0,16.0,0.0,338,3,698,0,0
+chloramphenicol,Heidelberg,crc_lop_chia_05,0.05,342,7,True,False,1.0,16.0,16.0,-1.0,0,0,2052,0,0
+chloramphenicol,Heidelberg,crc_lop_gop_10,0.1,342,7,True,True,0.03978246070112683,59.0,59.0,5.0,338,3,714,0,0
+chloramphenicol,Heidelberg,crc_lop_gop_05,0.05,342,7,True,True,0.03978246070112683,59.0,59.0,2.0,338,3,714,0,0
+chloramphenicol,Heidelberg,crc_lop_chia_015,0.015,342,7,True,False,1.0,16.0,16.0,-1.0,0,0,2052,0,0
+chloramphenicol,Heidelberg,crc_lop_gop_015,0.015,342,7,True,False,1.0,59.0,59.0,-1.0,0,0,2052,0,0
+chloramphenicol,Infantis,nen,0.1,128,22,True,True,0.4486975986311742,378.0,,,106,0,429,0,0
+chloramphenicol,Infantis,khuyen_nghi,0.1,128,22,True,True,,,,,106,0,446,0,0
+chloramphenicol,Infantis,phu_chia_10,0.1,128,22,True,True,0.4650356999145358,378.0,,,106,0,446,0,0
+chloramphenicol,Infantis,phu_chia_05,0.05,128,22,True,True,0.5791304134879232,378.0,,,106,0,446,0,0
+chloramphenicol,Infantis,phu_gop_10,0.1,128,22,True,True,0.4738311675473188,1493.0,,,106,0,446,0,0
+chloramphenicol,Infantis,phu_gop_05,0.05,128,22,True,True,0.4928701012801304,1493.0,,,106,0,446,0,0
+chloramphenicol,Infantis,crc_bien_chia_10,0.1,128,22,True,True,0.0,387.0,6.0,37.0,128,22,128,0,0
+chloramphenicol,Infantis,crc_bien_chia_05,0.05,128,22,True,True,0.0,387.0,6.0,18.0,128,22,128,0,0
+chloramphenicol,Infantis,crc_bien_gop_10,0.1,128,22,True,True,0.0,1549.0,44.0,154.0,128,22,128,0,0
+chloramphenicol,Infantis,crc_bien_gop_05,0.05,128,22,True,True,0.0,1549.0,44.0,76.0,128,22,128,0,0
+chloramphenicol,Infantis,crc_lop_chia_10,0.1,128,22,True,False,1.0,6.0,6.0,-1.0,0,0,768,0,0
+chloramphenicol,Infantis,crc_lop_chia_05,0.05,128,22,True,False,1.0,6.0,6.0,-1.0,0,0,768,0,0
+chloramphenicol,Infantis,crc_lop_gop_10,0.1,128,22,True,True,0.017603919491815504,44.0,44.0,3.0,107,1,327,0,0
+chloramphenicol,Infantis,crc_lop_gop_05,0.05,128,22,True,True,0.8638500486172865,44.0,44.0,1.0,104,0,454,0,0
+chloramphenicol,Infantis,crc_lop_chia_015,0.015,128,22,True,False,1.0,6.0,6.0,-1.0,0,0,768,0,0
+chloramphenicol,Infantis,crc_lop_gop_015,0.015,128,22,True,False,1.0,44.0,44.0,-1.0,0,0,768,0,0
+chloramphenicol,Kentucky,nen,0.1,245,0,True,True,0.2707031791164595,344.0,,,245,0,694,0,0
+chloramphenicol,Kentucky,khuyen_nghi,0.1,245,0,True,True,,,,,223,0,799,0,0
+chloramphenicol,Kentucky,phu_chia_10,0.1,245,0,True,True,0.2735073048704904,344.0,,,245,0,735,0,0
+chloramphenicol,Kentucky,phu_chia_05,0.05,245,0,True,True,0.2735073048704904,344.0,,,245,0,735,0,0
+chloramphenicol,Kentucky,phu_gop_10,0.1,245,0,True,True,0.2997563204868757,1368.0,,,245,0,735,0,0
+chloramphenicol,Kentucky,phu_gop_05,0.05,245,0,True,True,0.3199898417683334,1368.0,,,245,0,735,0,0
+chloramphenicol,Kentucky,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,15.0,34.0,245,0,245,0,0
+chloramphenicol,Kentucky,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,15.0,16.0,245,0,245,0,0
+chloramphenicol,Kentucky,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,66.0,142.0,245,0,245,0,0
+chloramphenicol,Kentucky,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,66.0,70.0,245,0,245,0,0
+chloramphenicol,Kentucky,crc_lop_chia_10,0.1,245,0,True,True,0.19675228024895375,15.0,15.0,0.0,245,0,648,0,0
+chloramphenicol,Kentucky,crc_lop_chia_05,0.05,245,0,True,False,1.0,15.0,15.0,-1.0,0,0,1470,0,0
+chloramphenicol,Kentucky,crc_lop_gop_10,0.1,245,0,True,True,0.01984261941646898,66.0,66.0,5.0,245,0,492,0,0
+chloramphenicol,Kentucky,crc_lop_gop_05,0.05,245,0,True,True,0.3991983612587408,66.0,66.0,2.0,245,0,735,0,0
+chloramphenicol,Kentucky,crc_lop_chia_015,0.015,245,0,True,False,1.0,15.0,15.0,-1.0,0,0,1470,0,0
+chloramphenicol,Kentucky,crc_lop_gop_015,0.015,245,0,True,True,0.3991983612587408,66.0,66.0,0.0,245,0,735,0,0
+chloramphenicol,Montevideo,nen,0.1,121,2,True,True,0.3924319987018384,365.0,,,119,0,351,0,0
+chloramphenicol,Montevideo,khuyen_nghi,0.1,121,2,True,True,,,,,118,0,355,0,0
+chloramphenicol,Montevideo,phu_chia_10,0.1,121,2,True,True,0.4105864613384649,365.0,,,118,0,354,0,0
+chloramphenicol,Montevideo,phu_chia_05,0.05,121,2,True,True,0.4105864613384649,365.0,,,118,0,354,0,0
+chloramphenicol,Montevideo,phu_gop_10,0.1,121,2,True,True,0.4850968155587548,1480.0,,,118,0,355,0,0
+chloramphenicol,Montevideo,phu_gop_05,0.05,121,2,True,True,0.5411347747025052,1480.0,,,118,0,355,0,0
+chloramphenicol,Montevideo,crc_bien_chia_10,0.1,121,2,True,True,0.0,389.0,20.0,38.0,121,2,121,0,0
+chloramphenicol,Montevideo,crc_bien_chia_05,0.05,121,2,True,True,0.0017118348242790053,389.0,20.0,18.0,120,1,132,0,0
+chloramphenicol,Montevideo,crc_bien_gop_10,0.1,121,2,True,True,0.0,1556.0,64.0,154.0,121,2,121,0,0
+chloramphenicol,Montevideo,crc_bien_gop_05,0.05,121,2,True,True,0.0,1556.0,64.0,76.0,121,2,121,0,0
+chloramphenicol,Montevideo,crc_lop_chia_10,0.1,121,2,True,True,0.0052768192762390545,20.0,20.0,1.0,119,0,218,0,0
+chloramphenicol,Montevideo,crc_lop_chia_05,0.05,121,2,True,True,0.2842285141542778,20.0,20.0,0.0,119,0,340,0,0
+chloramphenicol,Montevideo,crc_lop_gop_10,0.1,121,2,True,True,0.014867604798755917,64.0,64.0,5.0,119,0,234,0,0
+chloramphenicol,Montevideo,crc_lop_gop_05,0.05,121,2,True,True,0.9071224537336355,64.0,64.0,2.0,115,0,378,0,0
+chloramphenicol,Montevideo,crc_lop_chia_015,0.015,121,2,True,False,1.0,20.0,20.0,-1.0,0,0,726,0,0
+chloramphenicol,Montevideo,crc_lop_gop_015,0.015,121,2,True,False,1.0,64.0,64.0,-1.0,0,0,726,0,0
+chloramphenicol,Newport,nen,0.1,80,35,True,True,0.3665178614888516,385.0,,,80,35,236,0,0
+chloramphenicol,Newport,khuyen_nghi,0.1,80,35,True,True,,,,,45,0,343,0,0
+chloramphenicol,Newport,phu_chia_10,0.1,80,35,True,True,0.398784647181426,385.0,,,45,0,343,0,0
+chloramphenicol,Newport,phu_chia_05,0.05,80,35,True,True,0.398784647181426,385.0,,,45,0,343,0,0
+chloramphenicol,Newport,phu_gop_10,0.1,80,35,True,True,0.4217951007038148,1554.0,,,45,0,343,0,0
+chloramphenicol,Newport,phu_gop_05,0.05,80,35,True,True,0.4738311675473188,1554.0,,,45,0,343,0,0
+chloramphenicol,Newport,crc_bien_chia_10,0.1,80,35,True,True,0.0,399.0,10.0,39.0,80,35,80,0,0
+chloramphenicol,Newport,crc_bien_chia_05,0.05,80,35,True,True,0.0,399.0,10.0,19.0,80,35,80,0,0
+chloramphenicol,Newport,crc_bien_gop_10,0.1,80,35,True,True,0.0,1597.0,31.0,158.0,80,35,80,0,0
+chloramphenicol,Newport,crc_bien_gop_05,0.05,80,35,True,True,0.0,1597.0,31.0,78.0,80,35,80,0,0
+chloramphenicol,Newport,crc_lop_chia_10,0.1,80,35,True,True,0.010295483213772804,10.0,10.0,0.0,46,1,206,0,0
+chloramphenicol,Newport,crc_lop_chia_05,0.05,80,35,True,False,1.0,10.0,10.0,-1.0,0,0,480,0,0
+chloramphenicol,Newport,crc_lop_gop_10,0.1,80,35,True,True,0.801541646868255,31.0,31.0,2.0,45,0,345,0,0
+chloramphenicol,Newport,crc_lop_gop_05,0.05,80,35,True,True,0.801541646868255,31.0,31.0,0.0,45,0,345,0,0
+chloramphenicol,Newport,crc_lop_chia_015,0.015,80,35,True,False,1.0,10.0,10.0,-1.0,0,0,480,0,0
+chloramphenicol,Newport,crc_lop_gop_015,0.015,80,35,True,False,1.0,31.0,31.0,-1.0,0,0,480,0,0
+chloramphenicol,Saintpaul,nen,0.1,338,0,True,True,0.4097236227898983,316.0,,,338,0,991,0,0
+chloramphenicol,Saintpaul,khuyen_nghi,0.1,338,0,True,True,,,,,330,0,964,0,0
+chloramphenicol,Saintpaul,phu_chia_10,0.1,338,0,True,True,0.4205905424179429,316.0,,,338,0,1000,0,0
+chloramphenicol,Saintpaul,phu_chia_05,0.05,338,0,True,True,0.4205905424179429,316.0,,,338,0,1000,0,0
+chloramphenicol,Saintpaul,phu_gop_10,0.1,338,0,True,True,0.4928701012801304,1261.0,,,338,0,1009,0,0
+chloramphenicol,Saintpaul,phu_gop_05,0.05,338,0,True,True,0.51557178160419,1261.0,,,338,0,1009,0,0
+chloramphenicol,Saintpaul,crc_bien_chia_10,0.1,338,0,True,True,0.0,334.0,15.0,32.0,338,0,338,0,0
+chloramphenicol,Saintpaul,crc_bien_chia_05,0.05,338,0,True,True,0.0,334.0,15.0,15.0,338,0,338,0,0
+chloramphenicol,Saintpaul,crc_bien_gop_10,0.1,338,0,True,True,0.0,1339.0,66.0,133.0,338,0,338,0,0
+chloramphenicol,Saintpaul,crc_bien_gop_05,0.05,338,0,True,True,0.0,1339.0,66.0,66.0,338,0,338,0,0
+chloramphenicol,Saintpaul,crc_lop_chia_10,0.1,338,0,True,True,0.008639589366309585,15.0,15.0,0.0,338,0,593,0,0
+chloramphenicol,Saintpaul,crc_lop_chia_05,0.05,338,0,True,False,1.0,15.0,15.0,-1.0,0,0,2028,0,0
+chloramphenicol,Saintpaul,crc_lop_gop_10,0.1,338,0,True,True,0.014375298357293538,66.0,66.0,5.0,338,0,671,0,0
+chloramphenicol,Saintpaul,crc_lop_gop_05,0.05,338,0,True,True,0.7839678235786814,66.0,66.0,2.0,335,0,1017,0,0
+chloramphenicol,Saintpaul,crc_lop_chia_015,0.015,338,0,True,False,1.0,15.0,15.0,-1.0,0,0,2028,0,0
+chloramphenicol,Saintpaul,crc_lop_gop_015,0.015,338,0,True,True,0.7839678235786814,66.0,66.0,0.0,335,0,1017,0,0
+ciprofloxacin,Anatum,nen,0.1,178,1,True,True,0.9755885492854582,79.0,,,138,1,581,0,0
+ciprofloxacin,Anatum,khuyen_nghi,0.1,178,1,True,True,,,,,177,1,532,0,0
+ciprofloxacin,Anatum,phu_chia_10,0.1,178,1,True,True,0.9538095037371804,79.0,,,139,1,577,0,0
+ciprofloxacin,Anatum,phu_chia_05,0.05,178,1,True,True,0.987262835115968,79.0,,,1,0,1138,0,0
+ciprofloxacin,Anatum,phu_gop_10,0.1,178,1,True,True,0.8545217668709486,304.0,,,177,1,537,0,0
+ciprofloxacin,Anatum,phu_gop_05,0.05,178,1,True,True,0.9776768917996536,304.0,,,9,0,923,0,0
+ciprofloxacin,Anatum,crc_bien_chia_10,0.1,178,1,True,True,0.0,374.0,0.0,36.0,178,1,178,0,0
+ciprofloxacin,Anatum,crc_bien_chia_05,0.05,178,1,True,True,0.0,374.0,0.0,17.0,178,1,178,0,0
+ciprofloxacin,Anatum,crc_bien_gop_10,0.1,178,1,True,True,0.0,1499.0,1.0,149.0,178,1,178,0,0
+ciprofloxacin,Anatum,crc_bien_gop_05,0.05,178,1,True,True,0.0,1499.0,1.0,74.0,178,1,178,0,0
+ciprofloxacin,Anatum,crc_lop_chia_10,0.1,178,1,True,False,1.0,0.0,0.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Anatum,crc_lop_chia_05,0.05,178,1,True,False,1.0,0.0,0.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Anatum,crc_lop_gop_10,0.1,178,1,True,False,1.0,1.0,1.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Anatum,crc_lop_gop_05,0.05,178,1,True,False,1.0,1.0,1.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Anatum,crc_lop_chia_015,0.015,178,1,True,False,1.0,0.0,0.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Anatum,crc_lop_gop_015,0.015,178,1,True,False,1.0,1.0,1.0,-1.0,0,0,1424,0,0
+ciprofloxacin,Enteritidis,nen,0.1,245,0,True,True,0.9874702113081004,41.0,,,3,0,1435,0,0
+ciprofloxacin,Enteritidis,khuyen_nghi,0.1,245,0,True,True,,,,,15,0,1189,0,0
+ciprofloxacin,Enteritidis,phu_chia_10,0.1,245,0,True,True,0.9592494546294444,41.0,,,5,0,1228,0,0
+ciprofloxacin,Enteritidis,phu_chia_05,0.05,245,0,True,True,0.9893139397537948,41.0,,,0,0,1957,0,0
+ciprofloxacin,Enteritidis,phu_gop_10,0.1,245,0,True,True,0.9660476905979895,180.0,,,5,0,1233,0,0
+ciprofloxacin,Enteritidis,phu_gop_05,0.05,245,0,True,True,0.9758519118254702,180.0,,,3,0,1707,0,0
+ciprofloxacin,Enteritidis,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,0.0,34.0,245,0,245,0,0
+ciprofloxacin,Enteritidis,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,0.0,16.0,245,0,245,0,0
+ciprofloxacin,Enteritidis,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,2.0,142.0,245,0,245,0,0
+ciprofloxacin,Enteritidis,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,2.0,70.0,245,0,245,0,0
+ciprofloxacin,Enteritidis,crc_lop_chia_10,0.1,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Enteritidis,crc_lop_chia_05,0.05,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Enteritidis,crc_lop_gop_10,0.1,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Enteritidis,crc_lop_gop_05,0.05,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Enteritidis,crc_lop_chia_015,0.015,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Enteritidis,crc_lop_gop_015,0.015,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Heidelberg,nen,0.1,342,0,True,True,0.901564985248118,76.0,,,342,0,738,0,0
+ciprofloxacin,Heidelberg,khuyen_nghi,0.1,342,0,True,True,,,,,155,0,1951,0,0
+ciprofloxacin,Heidelberg,phu_chia_10,0.1,342,0,True,True,0.9180698309998117,76.0,,,335,0,853,0,0
+ciprofloxacin,Heidelberg,phu_chia_05,0.05,342,0,True,True,0.9385782885271307,76.0,,,331,0,857,0,0
+ciprofloxacin,Heidelberg,phu_gop_10,0.1,342,0,True,True,0.8772531057294868,295.0,,,335,0,706,0,0
+ciprofloxacin,Heidelberg,phu_gop_05,0.05,342,0,True,True,0.9436404616871404,295.0,,,331,0,857,0,0
+ciprofloxacin,Heidelberg,crc_bien_chia_10,0.1,342,0,True,True,0.0,333.0,0.0,32.0,342,0,342,0,0
+ciprofloxacin,Heidelberg,crc_bien_chia_05,0.05,342,0,True,True,0.0,333.0,0.0,15.0,342,0,342,0,0
+ciprofloxacin,Heidelberg,crc_bien_gop_10,0.1,342,0,True,True,0.0,1335.0,2.0,132.0,342,0,342,0,0
+ciprofloxacin,Heidelberg,crc_bien_gop_05,0.05,342,0,True,True,0.0,1335.0,2.0,65.0,342,0,342,0,0
+ciprofloxacin,Heidelberg,crc_lop_chia_10,0.1,342,0,True,False,1.0,0.0,0.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Heidelberg,crc_lop_chia_05,0.05,342,0,True,False,1.0,0.0,0.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Heidelberg,crc_lop_gop_10,0.1,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Heidelberg,crc_lop_gop_05,0.05,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Heidelberg,crc_lop_chia_015,0.015,342,0,True,False,1.0,0.0,0.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Heidelberg,crc_lop_gop_015,0.015,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+ciprofloxacin,Infantis,nen,0.1,128,0,True,True,0.9838736119133796,67.0,,,39,0,561,0,0
+ciprofloxacin,Infantis,khuyen_nghi,0.1,128,0,True,True,,,,,118,0,404,0,0
+ciprofloxacin,Infantis,phu_chia_10,0.1,128,0,True,True,0.9758770176461666,67.0,,,37,0,810,0,0
+ciprofloxacin,Infantis,phu_chia_05,0.05,128,0,True,True,0.9917401237853436,67.0,,,32,0,864,0,0
+ciprofloxacin,Infantis,phu_gop_10,0.1,128,0,True,True,0.9286881520082588,282.0,,,119,0,389,0,0
+ciprofloxacin,Infantis,phu_gop_05,0.05,128,0,True,True,0.972079738571748,282.0,,,26,0,866,0,0
+ciprofloxacin,Infantis,crc_bien_chia_10,0.1,128,0,True,True,0.0,387.0,1.0,37.0,128,0,128,0,0
+ciprofloxacin,Infantis,crc_bien_chia_05,0.05,128,0,True,True,0.0,387.0,1.0,18.0,128,0,128,0,0
+ciprofloxacin,Infantis,crc_bien_gop_10,0.1,128,0,True,True,0.0,1549.0,2.0,154.0,128,0,128,0,0
+ciprofloxacin,Infantis,crc_bien_gop_05,0.05,128,0,True,True,0.0,1549.0,2.0,76.0,128,0,128,0,0
+ciprofloxacin,Infantis,crc_lop_chia_10,0.1,128,0,True,False,1.0,1.0,1.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Infantis,crc_lop_chia_05,0.05,128,0,True,False,1.0,1.0,1.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Infantis,crc_lop_gop_10,0.1,128,0,True,False,1.0,2.0,2.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Infantis,crc_lop_gop_05,0.05,128,0,True,False,1.0,2.0,2.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Infantis,crc_lop_chia_015,0.015,128,0,True,False,1.0,1.0,1.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Infantis,crc_lop_gop_015,0.015,128,0,True,False,1.0,2.0,2.0,-1.0,0,0,1024,0,0
+ciprofloxacin,Kentucky,nen,0.1,245,0,True,True,0.9386720900577956,97.0,,,245,0,729,0,0
+ciprofloxacin,Kentucky,khuyen_nghi,0.1,245,0,True,True,,,,,59,0,1607,0,0
+ciprofloxacin,Kentucky,phu_chia_10,0.1,245,0,True,True,0.8514400615586574,97.0,,,245,0,721,0,0
+ciprofloxacin,Kentucky,phu_chia_05,0.05,245,0,True,True,0.9300257340868376,97.0,,,188,0,800,0,0
+ciprofloxacin,Kentucky,phu_gop_10,0.1,245,0,True,True,0.8525498732345796,317.0,,,245,0,713,0,0
+ciprofloxacin,Kentucky,phu_gop_05,0.05,245,0,True,True,0.9726517596650394,317.0,,,118,0,1113,0,0
+ciprofloxacin,Kentucky,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,0.0,34.0,245,0,245,0,0
+ciprofloxacin,Kentucky,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,0.0,16.0,245,0,245,0,0
+ciprofloxacin,Kentucky,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,2.0,142.0,245,0,245,0,0
+ciprofloxacin,Kentucky,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,2.0,70.0,245,0,245,0,0
+ciprofloxacin,Kentucky,crc_lop_chia_10,0.1,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Kentucky,crc_lop_chia_05,0.05,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Kentucky,crc_lop_gop_10,0.1,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Kentucky,crc_lop_gop_05,0.05,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Kentucky,crc_lop_chia_015,0.015,245,0,True,False,1.0,0.0,0.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Kentucky,crc_lop_gop_015,0.015,245,0,True,False,1.0,2.0,2.0,-1.0,0,0,1960,0,0
+ciprofloxacin,Montevideo,nen,0.1,121,0,True,True,0.9510242465022728,77.0,,,120,0,356,0,0
+ciprofloxacin,Montevideo,khuyen_nghi,0.1,121,0,True,True,,,,,116,0,371,0,0
+ciprofloxacin,Montevideo,phu_chia_10,0.1,121,0,True,True,0.898190793448232,77.0,,,121,0,343,0,0
+ciprofloxacin,Montevideo,phu_chia_05,0.05,121,0,True,True,0.9442936485922332,77.0,,,111,0,368,0,0
+ciprofloxacin,Montevideo,phu_gop_10,0.1,121,0,True,True,0.881654880804259,307.0,,,121,0,343,0,0
+ciprofloxacin,Montevideo,phu_gop_05,0.05,121,0,True,True,0.9607237455609102,307.0,,,109,0,386,0,0
+ciprofloxacin,Montevideo,crc_bien_chia_10,0.1,121,0,True,True,0.0,389.0,0.0,38.0,121,0,121,0,0
+ciprofloxacin,Montevideo,crc_bien_chia_05,0.05,121,0,True,True,0.0,389.0,0.0,18.0,121,0,121,0,0
+ciprofloxacin,Montevideo,crc_bien_gop_10,0.1,121,0,True,True,0.0,1556.0,2.0,154.0,121,0,121,0,0
+ciprofloxacin,Montevideo,crc_bien_gop_05,0.05,121,0,True,True,0.0,1556.0,2.0,76.0,121,0,121,0,0
+ciprofloxacin,Montevideo,crc_lop_chia_10,0.1,121,0,True,False,1.0,0.0,0.0,-1.0,0,0,968,0,0
+ciprofloxacin,Montevideo,crc_lop_chia_05,0.05,121,0,True,False,1.0,0.0,0.0,-1.0,0,0,968,0,0
+ciprofloxacin,Montevideo,crc_lop_gop_10,0.1,121,0,True,False,1.0,2.0,2.0,-1.0,0,0,968,0,0
+ciprofloxacin,Montevideo,crc_lop_gop_05,0.05,121,0,True,False,1.0,2.0,2.0,-1.0,0,0,968,0,0
+ciprofloxacin,Montevideo,crc_lop_chia_015,0.015,121,0,True,False,1.0,0.0,0.0,-1.0,0,0,968,0,0
+ciprofloxacin,Montevideo,crc_lop_gop_015,0.015,121,0,True,False,1.0,2.0,2.0,-1.0,0,0,968,0,0
+ciprofloxacin,Newport,nen,0.1,80,0,True,True,0.9396330416737204,92.0,,,79,0,236,0,0
+ciprofloxacin,Newport,khuyen_nghi,0.1,80,0,True,True,,,,,46,0,398,0,0
+ciprofloxacin,Newport,phu_chia_10,0.1,80,0,True,True,0.9201472954188908,92.0,,,79,0,181,0,0
+ciprofloxacin,Newport,phu_chia_05,0.05,80,0,True,True,0.9387186552129172,92.0,,,52,0,266,0,0
+ciprofloxacin,Newport,phu_gop_10,0.1,80,0,True,True,0.8834615499424491,327.0,,,79,0,167,0,0
+ciprofloxacin,Newport,phu_gop_05,0.05,80,0,True,True,0.9722708007345272,327.0,,,42,0,418,0,0
+ciprofloxacin,Newport,crc_bien_chia_10,0.1,80,0,True,True,0.0,399.0,0.0,39.0,80,0,80,0,0
+ciprofloxacin,Newport,crc_bien_chia_05,0.05,80,0,True,True,0.0,399.0,0.0,19.0,80,0,80,0,0
+ciprofloxacin,Newport,crc_bien_gop_10,0.1,80,0,True,True,0.0,1597.0,2.0,158.0,80,0,80,0,0
+ciprofloxacin,Newport,crc_bien_gop_05,0.05,80,0,True,True,0.0,1597.0,2.0,78.0,80,0,80,0,0
+ciprofloxacin,Newport,crc_lop_chia_10,0.1,80,0,True,False,1.0,0.0,0.0,-1.0,0,0,640,0,0
+ciprofloxacin,Newport,crc_lop_chia_05,0.05,80,0,True,False,1.0,0.0,0.0,-1.0,0,0,640,0,0
+ciprofloxacin,Newport,crc_lop_gop_10,0.1,80,0,True,False,1.0,2.0,2.0,-1.0,0,0,640,0,0
+ciprofloxacin,Newport,crc_lop_gop_05,0.05,80,0,True,False,1.0,2.0,2.0,-1.0,0,0,640,0,0
+ciprofloxacin,Newport,crc_lop_chia_015,0.015,80,0,True,False,1.0,0.0,0.0,-1.0,0,0,640,0,0
+ciprofloxacin,Newport,crc_lop_gop_015,0.015,80,0,True,False,1.0,2.0,2.0,-1.0,0,0,640,0,0
+ciprofloxacin,Saintpaul,nen,0.1,338,1,True,True,0.9297782250217554,62.0,,,331,0,1022,0,0
+ciprofloxacin,Saintpaul,khuyen_nghi,0.1,338,1,True,True,,,,,39,0,2152,0,0
+ciprofloxacin,Saintpaul,phu_chia_10,0.1,338,1,True,True,0.9333509212498032,62.0,,,182,0,1203,0,0
+ciprofloxacin,Saintpaul,phu_chia_05,0.05,338,1,True,True,0.9483455819075028,62.0,,,115,0,1512,0,0
+ciprofloxacin,Saintpaul,phu_gop_10,0.1,338,1,True,True,0.9455924986605716,277.0,,,157,0,1228,0,0
+ciprofloxacin,Saintpaul,phu_gop_05,0.05,338,1,True,True,0.9991047050694633,277.0,,,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_bien_chia_10,0.1,338,1,True,True,0.0,334.0,0.0,32.0,338,1,338,0,0
+ciprofloxacin,Saintpaul,crc_bien_chia_05,0.05,338,1,True,True,0.0,334.0,0.0,15.0,338,1,338,0,0
+ciprofloxacin,Saintpaul,crc_bien_gop_10,0.1,338,1,True,True,0.0,1339.0,1.0,133.0,338,1,338,0,0
+ciprofloxacin,Saintpaul,crc_bien_gop_05,0.05,338,1,True,True,0.0,1339.0,1.0,66.0,338,1,338,0,0
+ciprofloxacin,Saintpaul,crc_lop_chia_10,0.1,338,1,True,False,1.0,0.0,0.0,-1.0,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_lop_chia_05,0.05,338,1,True,False,1.0,0.0,0.0,-1.0,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_lop_gop_10,0.1,338,1,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_lop_gop_05,0.05,338,1,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_lop_chia_015,0.015,338,1,True,False,1.0,0.0,0.0,-1.0,0,0,2704,0,0
+ciprofloxacin,Saintpaul,crc_lop_gop_015,0.015,338,1,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+gentamicin,Anatum,nen,0.1,178,7,True,True,0.8852386405218613,224.0,,,171,0,400,0,0
+gentamicin,Anatum,khuyen_nghi,0.1,178,7,True,True,,,,,170,0,532,0,0
+gentamicin,Anatum,phu_chia_10,0.1,178,7,True,True,0.8714328747403237,224.0,,,171,0,401,0,0
+gentamicin,Anatum,phu_chia_05,0.05,178,7,True,True,0.922237035147637,224.0,,,170,0,407,0,0
+gentamicin,Anatum,phu_gop_10,0.1,178,7,True,True,0.7202514035046766,956.0,,,171,0,396,0,0
+gentamicin,Anatum,phu_gop_05,0.05,178,7,True,True,0.9134123963269976,956.0,,,170,0,408,0,0
+gentamicin,Anatum,crc_bien_chia_10,0.1,178,7,True,True,0.017029946588838857,374.0,75.0,36.0,172,1,215,0,0
+gentamicin,Anatum,crc_bien_chia_05,0.05,178,7,True,True,0.0791385649305319,374.0,75.0,17.0,171,0,220,0,0
+gentamicin,Anatum,crc_bien_gop_10,0.1,178,7,True,True,0.008373604071994029,1499.0,249.0,149.0,178,7,197,0,0
+gentamicin,Anatum,crc_bien_gop_05,0.05,178,7,True,True,0.02651964034883097,1499.0,249.0,74.0,172,1,217,0,0
+gentamicin,Anatum,crc_lop_chia_10,0.1,178,7,True,True,0.2063102301299811,75.0,75.0,6.0,171,0,228,0,0
+gentamicin,Anatum,crc_lop_chia_05,0.05,178,7,True,True,0.9821979461606624,75.0,75.0,2.0,5,0,1065,0,0
+gentamicin,Anatum,crc_lop_gop_10,0.1,178,7,True,True,0.17352109805714883,249.0,249.0,24.0,171,0,228,0,0
+gentamicin,Anatum,crc_lop_gop_05,0.05,178,7,True,True,0.3105786886306634,249.0,249.0,11.0,171,0,232,0,0
+gentamicin,Anatum,crc_lop_chia_015,0.015,178,7,True,True,0.9821979461606624,75.0,75.0,0.0,5,0,1065,0,0
+gentamicin,Anatum,crc_lop_gop_015,0.015,178,7,True,True,0.9741667816981305,249.0,249.0,2.0,165,0,874,0,0
+gentamicin,Enteritidis,nen,0.1,245,1,True,True,0.874085388317218,227.0,,,243,1,511,0,0
+gentamicin,Enteritidis,khuyen_nghi,0.1,245,1,True,True,,,,,243,1,509,0,0
+gentamicin,Enteritidis,phu_chia_10,0.1,245,1,True,True,0.8214397619465725,227.0,,,243,1,515,0,0
+gentamicin,Enteritidis,phu_chia_05,0.05,245,1,True,True,0.9094376510956836,227.0,,,243,1,521,0,0
+gentamicin,Enteritidis,phu_gop_10,0.1,245,1,True,True,0.7662477642841748,924.0,,,243,1,502,0,0
+gentamicin,Enteritidis,phu_gop_05,0.05,245,1,True,True,0.9062907659837932,924.0,,,243,1,519,0,0
+gentamicin,Enteritidis,crc_bien_chia_10,0.1,245,1,True,True,0.014551377878546719,358.0,73.0,34.0,243,1,255,0,0
+gentamicin,Enteritidis,crc_bien_chia_05,0.05,245,1,True,True,0.027496300918963216,358.0,73.0,16.0,243,1,257,0,0
+gentamicin,Enteritidis,crc_bien_gop_10,0.1,245,1,True,True,0.00966022077296339,1432.0,255.0,142.0,244,1,253,0,0
+gentamicin,Enteritidis,crc_bien_gop_05,0.05,245,1,True,True,0.029703692104360118,1432.0,255.0,70.0,243,1,257,0,0
+gentamicin,Enteritidis,crc_lop_chia_10,0.1,245,1,True,True,0.16022168595510392,73.0,73.0,6.0,243,1,258,0,0
+gentamicin,Enteritidis,crc_lop_chia_05,0.05,245,1,True,True,0.16022168595510392,73.0,73.0,2.0,243,1,258,0,0
+gentamicin,Enteritidis,crc_lop_gop_10,0.1,245,1,True,True,0.14827542093666626,255.0,255.0,24.0,243,1,264,0,0
+gentamicin,Enteritidis,crc_lop_gop_05,0.05,245,1,True,True,0.3172063780058539,255.0,255.0,11.0,243,1,276,0,0
+gentamicin,Enteritidis,crc_lop_chia_015,0.015,245,1,True,True,0.36920326825694616,73.0,73.0,0.0,243,1,502,0,0
+gentamicin,Enteritidis,crc_lop_gop_015,0.015,245,1,True,True,0.9754038048814496,255.0,255.0,2.0,226,1,1035,0,0
+gentamicin,Heidelberg,nen,0.1,342,123,True,True,0.6352919431968859,227.0,,,212,1,1502,0,0
+gentamicin,Heidelberg,khuyen_nghi,0.1,342,123,True,True,,,,,142,1,2229,0,0
+gentamicin,Heidelberg,phu_chia_10,0.1,342,123,True,True,0.6524517243477527,227.0,,,205,1,1547,0,0
+gentamicin,Heidelberg,phu_chia_05,0.05,342,123,True,True,0.8977597117445305,227.0,,,142,1,2066,0,0
+gentamicin,Heidelberg,phu_gop_10,0.1,342,123,True,True,0.7773141104377034,862.0,,,181,1,1663,0,0
+gentamicin,Heidelberg,phu_gop_05,0.05,342,123,True,True,0.911847982296134,862.0,,,142,1,2229,0,0
+gentamicin,Heidelberg,crc_bien_chia_10,0.1,342,123,True,True,0.009888690680308896,333.0,38.0,32.0,238,20,976,0,0
+gentamicin,Heidelberg,crc_bien_chia_05,0.05,342,123,True,True,0.033697871086352554,333.0,38.0,15.0,231,13,1057,0,0
+gentamicin,Heidelberg,crc_bien_gop_10,0.1,342,123,True,True,0.005452165623925302,1335.0,133.0,132.0,263,45,858,0,0
+gentamicin,Heidelberg,crc_bien_gop_05,0.05,342,123,True,True,0.05818038719764377,1335.0,133.0,65.0,225,10,1115,0,0
+gentamicin,Heidelberg,crc_lop_chia_10,0.1,342,123,True,True,0.20506377713385546,38.0,38.0,2.0,214,3,1432,0,0
+gentamicin,Heidelberg,crc_lop_chia_05,0.05,342,123,True,True,0.979342842487069,38.0,38.0,0.0,0,0,2527,0,0
+gentamicin,Heidelberg,crc_lop_gop_10,0.1,342,123,True,True,0.12495682405854125,133.0,133.0,12.0,216,5,1251,0,0
+gentamicin,Heidelberg,crc_lop_gop_05,0.05,342,123,True,True,0.7733266661191521,133.0,133.0,5.0,181,1,1662,0,0
+gentamicin,Heidelberg,crc_lop_chia_015,0.015,342,123,True,False,1.0,38.0,38.0,-1.0,0,0,2736,0,0
+gentamicin,Heidelberg,crc_lop_gop_015,0.015,342,123,True,True,0.9733072015864369,133.0,133.0,1.0,4,1,2523,0,0
+gentamicin,Infantis,nen,0.1,128,20,True,True,0.5193721525430055,236.0,,,102,4,401,0,0
+gentamicin,Infantis,khuyen_nghi,0.1,128,20,True,True,,,,,97,0,427,0,0
+gentamicin,Infantis,phu_chia_10,0.1,128,20,True,True,0.4073111569054301,236.0,,,101,4,417,0,0
+gentamicin,Infantis,phu_chia_05,0.05,128,20,True,True,0.906352810401022,236.0,,,97,0,445,0,0
+gentamicin,Infantis,phu_gop_10,0.1,128,20,True,True,0.701265043016905,966.0,,,97,0,432,0,0
+gentamicin,Infantis,phu_gop_05,0.05,128,20,True,True,0.9052535197052716,966.0,,,97,0,450,0,0
+gentamicin,Infantis,crc_bien_chia_10,0.1,128,20,True,True,0.013460311320653895,387.0,63.0,37.0,118,10,220,0,0
+gentamicin,Infantis,crc_bien_chia_05,0.05,128,20,True,True,0.029198898486809004,387.0,63.0,18.0,114,7,244,0,0
+gentamicin,Infantis,crc_bien_gop_10,0.1,128,20,True,True,0.00540706617624947,1549.0,236.0,154.0,119,11,192,0,0
+gentamicin,Infantis,crc_bien_gop_05,0.05,128,20,True,True,0.045288372687356894,1549.0,236.0,76.0,112,5,250,0,0
+gentamicin,Infantis,crc_lop_chia_10,0.1,128,20,True,True,0.19449484687877353,63.0,63.0,5.0,106,4,301,0,0
+gentamicin,Infantis,crc_lop_chia_05,0.05,128,20,True,True,0.9803949821040157,63.0,63.0,2.0,4,0,827,0,0
+gentamicin,Infantis,crc_lop_gop_10,0.1,128,20,True,True,0.3425289763900634,236.0,236.0,22.0,102,4,317,0,0
+gentamicin,Infantis,crc_lop_gop_05,0.05,128,20,True,True,0.3425289763900634,236.0,236.0,10.0,102,4,317,0,0
+gentamicin,Infantis,crc_lop_chia_015,0.015,128,20,True,False,1.0,63.0,63.0,-1.0,0,0,1024,0,0
+gentamicin,Infantis,crc_lop_gop_015,0.015,128,20,True,True,0.9733943861216661,236.0,236.0,2.0,90,0,651,0,0
+gentamicin,Kentucky,nen,0.1,245,9,True,True,0.4324594520676424,230.0,,,236,0,491,0,0
+gentamicin,Kentucky,khuyen_nghi,0.1,245,9,True,True,,,,,217,0,787,0,0
+gentamicin,Kentucky,phu_chia_10,0.1,245,9,True,True,0.4279880671101697,230.0,,,236,0,538,0,0
+gentamicin,Kentucky,phu_chia_05,0.05,245,9,True,True,0.8628992585077432,230.0,,,236,0,570,0,0
+gentamicin,Kentucky,phu_gop_10,0.1,245,9,True,True,0.51084989135779,867.0,,,236,0,538,0,0
+gentamicin,Kentucky,phu_gop_05,0.05,245,9,True,True,0.902675567355086,867.0,,,236,0,583,0,0
+gentamicin,Kentucky,crc_bien_chia_10,0.1,245,9,True,True,0.006615553443230841,358.0,52.0,34.0,245,9,257,0,0
+gentamicin,Kentucky,crc_bien_chia_05,0.05,245,9,True,True,0.03871676976547316,358.0,52.0,16.0,238,2,287,0,0
+gentamicin,Kentucky,crc_bien_gop_10,0.1,245,9,True,True,0.008726207436182703,1432.0,247.0,142.0,245,9,257,0,0
+gentamicin,Kentucky,crc_bien_gop_05,0.05,245,9,True,True,0.04015415437009541,1432.0,247.0,70.0,239,3,283,0,0
+gentamicin,Kentucky,crc_lop_chia_10,0.1,245,9,True,True,0.20401025360543865,52.0,52.0,4.0,236,0,301,0,0
+gentamicin,Kentucky,crc_lop_chia_05,0.05,245,9,True,True,0.9777768015796476,52.0,52.0,1.0,4,0,1511,0,0
+gentamicin,Kentucky,crc_lop_gop_10,0.1,245,9,True,True,0.22880878854566714,247.0,247.0,23.0,236,0,301,0,0
+gentamicin,Kentucky,crc_lop_gop_05,0.05,245,9,True,True,0.3623070948451971,247.0,247.0,11.0,236,0,342,0,0
+gentamicin,Kentucky,crc_lop_chia_015,0.015,245,9,True,False,1.0,52.0,52.0,-1.0,0,0,1960,0,0
+gentamicin,Kentucky,crc_lop_gop_015,0.015,245,9,True,True,0.9742269515023069,247.0,247.0,2.0,196,0,1127,0,0
+gentamicin,Montevideo,nen,0.1,121,13,True,True,0.7797671720983455,240.0,,,92,1,418,0,0
+gentamicin,Montevideo,khuyen_nghi,0.1,121,13,True,True,,,,,92,1,415,0,0
+gentamicin,Montevideo,phu_chia_10,0.1,121,13,True,True,0.4175706184839184,240.0,,,92,1,415,0,0
+gentamicin,Montevideo,phu_chia_05,0.05,121,13,True,True,0.9204126503325548,240.0,,,90,1,506,0,0
+gentamicin,Montevideo,phu_gop_10,0.1,121,13,True,True,0.4861706271376636,946.0,,,92,1,415,0,0
+gentamicin,Montevideo,phu_gop_05,0.05,121,13,True,True,0.9104679077907648,946.0,,,90,1,505,0,0
+gentamicin,Montevideo,crc_bien_chia_10,0.1,121,13,True,True,0.005818506350629812,389.0,52.0,38.0,121,13,153,0,0
+gentamicin,Montevideo,crc_bien_chia_05,0.05,121,13,True,True,0.01805810597580232,389.0,52.0,18.0,114,13,204,0,0
+gentamicin,Montevideo,crc_bien_gop_10,0.1,121,13,True,True,0.0063921444484643965,1556.0,243.0,154.0,119,13,165,0,0
+gentamicin,Montevideo,crc_bien_gop_05,0.05,121,13,True,True,0.020150790757362043,1556.0,243.0,76.0,104,5,249,0,0
+gentamicin,Montevideo,crc_lop_chia_10,0.1,121,13,True,True,0.23159575146495823,52.0,52.0,4.0,92,1,301,0,0
+gentamicin,Montevideo,crc_lop_chia_05,0.05,121,13,True,True,0.3171890976806379,52.0,52.0,1.0,92,1,383,0,0
+gentamicin,Montevideo,crc_lop_gop_10,0.1,121,13,True,True,0.16769695198609724,243.0,243.0,23.0,92,1,299,0,0
+gentamicin,Montevideo,crc_lop_gop_05,0.05,121,13,True,True,0.3513005668378114,243.0,243.0,11.0,92,1,385,0,0
+gentamicin,Montevideo,crc_lop_chia_015,0.015,121,13,True,False,1.0,52.0,52.0,-1.0,0,0,968,0,0
+gentamicin,Montevideo,crc_lop_gop_015,0.015,121,13,True,True,0.9733072015864369,243.0,243.0,2.0,10,1,760,0,0
+gentamicin,Newport,nen,0.1,80,5,True,True,0.5823647319722132,241.0,,,75,0,195,0,0
+gentamicin,Newport,khuyen_nghi,0.1,80,5,True,True,,,,,41,0,362,0,0
+gentamicin,Newport,phu_chia_10,0.1,80,5,True,True,0.6489343685443983,241.0,,,74,0,227,0,0
+gentamicin,Newport,phu_chia_05,0.05,80,5,True,True,0.8657115318742177,241.0,,,41,0,333,0,0
+gentamicin,Newport,phu_gop_10,0.1,80,5,True,True,0.6716455580020083,989.0,,,74,0,198,0,0
+gentamicin,Newport,phu_gop_05,0.05,80,5,True,True,0.9039604974581624,989.0,,,41,0,333,0,0
+gentamicin,Newport,crc_bien_chia_10,0.1,80,5,True,True,0.01225134366118785,399.0,58.0,39.0,78,3,96,0,0
+gentamicin,Newport,crc_bien_chia_05,0.05,80,5,True,True,0.022744436670283724,399.0,58.0,19.0,78,3,98,0,0
+gentamicin,Newport,crc_bien_gop_10,0.1,80,5,True,True,0.007531589998804351,1597.0,251.0,158.0,80,5,87,0,0
+gentamicin,Newport,crc_bien_gop_05,0.05,80,5,True,True,0.03826794086969593,1597.0,251.0,78.0,75,0,108,0,0
+gentamicin,Newport,crc_lop_chia_10,0.1,80,5,True,True,0.18869522056347193,58.0,58.0,4.0,75,0,147,0,0
+gentamicin,Newport,crc_lop_chia_05,0.05,80,5,True,True,0.23167917124372253,58.0,58.0,1.0,75,0,148,0,0
+gentamicin,Newport,crc_lop_gop_10,0.1,80,5,True,True,0.24651789036705718,251.0,251.0,24.0,75,0,148,0,0
+gentamicin,Newport,crc_lop_gop_05,0.05,80,5,True,True,0.29945690831098754,251.0,251.0,11.0,75,0,149,0,0
+gentamicin,Newport,crc_lop_chia_015,0.015,80,5,True,False,1.0,58.0,58.0,-1.0,0,0,640,0,0
+gentamicin,Newport,crc_lop_gop_015,0.015,80,5,True,True,0.9761862882511114,251.0,251.0,2.0,36,0,455,0,0
+gentamicin,Saintpaul,nen,0.1,338,78,True,True,0.8738699737920451,206.0,,,244,2,1258,0,0
+gentamicin,Saintpaul,khuyen_nghi,0.1,338,78,True,True,,,,,244,2,1148,0,0
+gentamicin,Saintpaul,phu_chia_10,0.1,338,78,True,True,0.8202446911718471,206.0,,,244,2,1256,0,0
+gentamicin,Saintpaul,phu_chia_05,0.05,338,78,True,True,0.8966354403847018,206.0,,,244,2,1375,0,0
+gentamicin,Saintpaul,phu_gop_10,0.1,338,78,True,True,0.7145157336254266,840.0,,,244,2,1203,0,0
+gentamicin,Saintpaul,phu_gop_05,0.05,338,78,True,True,0.898510418256036,840.0,,,244,2,1352,0,0
+gentamicin,Saintpaul,crc_bien_chia_10,0.1,338,78,True,True,0.017087524842648298,334.0,45.0,32.0,338,78,470,0,0
+gentamicin,Saintpaul,crc_bien_chia_05,0.05,338,78,True,True,0.05377285680005282,334.0,45.0,15.0,300,40,620,0,0
+gentamicin,Saintpaul,crc_bien_gop_10,0.1,338,78,True,True,0.012484473193179899,1339.0,178.0,133.0,338,78,468,0,0
+gentamicin,Saintpaul,crc_bien_gop_05,0.05,338,78,True,True,0.0430011839755021,1339.0,178.0,66.0,300,40,621,0,0
+gentamicin,Saintpaul,crc_lop_chia_10,0.1,338,78,True,True,0.09543617732220819,45.0,45.0,3.0,293,33,702,0,0
+gentamicin,Saintpaul,crc_lop_chia_05,0.05,338,78,True,True,0.10378579301437477,45.0,45.0,1.0,293,33,710,0,0
+gentamicin,Saintpaul,crc_lop_gop_10,0.1,338,78,True,True,0.08284683454288164,178.0,178.0,16.0,294,34,690,0,0
+gentamicin,Saintpaul,crc_lop_gop_05,0.05,338,78,True,True,0.21037276686476078,178.0,178.0,7.0,280,25,832,0,0
+gentamicin,Saintpaul,crc_lop_chia_015,0.015,338,78,True,False,1.0,45.0,45.0,-1.0,0,0,2704,0,0
+gentamicin,Saintpaul,crc_lop_gop_015,0.015,338,78,True,True,0.9783929385054388,178.0,178.0,1.0,125,1,2066,0,0
+nalidixic acid,Anatum,nen,0.1,178,3,True,True,0.3926058183970571,370.0,,,178,3,530,0,0
+nalidixic acid,Anatum,khuyen_nghi,0.1,178,3,True,True,,,,,177,2,416,0,0
+nalidixic acid,Anatum,phu_chia_10,0.1,178,3,True,True,0.4309690646998373,370.0,,,177,2,534,0,0
+nalidixic acid,Anatum,phu_chia_05,0.05,178,3,True,True,0.5142694118449248,370.0,,,177,2,542,0,0
+nalidixic acid,Anatum,phu_gop_10,0.1,178,3,True,True,0.5896432656632715,1481.0,,,170,0,560,0,0
+nalidixic acid,Anatum,phu_gop_05,0.05,178,3,True,True,0.7584318591170298,1481.0,,,169,0,564,0,0
+nalidixic acid,Anatum,crc_bien_chia_10,0.1,178,3,True,True,0.0,374.0,4.0,36.0,178,3,178,0,0
+nalidixic acid,Anatum,crc_bien_chia_05,0.05,178,3,True,True,0.0,374.0,4.0,17.0,178,3,178,0,0
+nalidixic acid,Anatum,crc_bien_gop_10,0.1,178,3,True,True,0.0,1499.0,20.0,149.0,178,3,178,0,0
+nalidixic acid,Anatum,crc_bien_gop_05,0.05,178,3,True,True,0.0,1499.0,20.0,74.0,178,3,178,0,0
+nalidixic acid,Anatum,crc_lop_chia_10,0.1,178,3,True,False,1.0,4.0,4.0,-1.0,0,0,1424,0,0
+nalidixic acid,Anatum,crc_lop_chia_05,0.05,178,3,True,False,1.0,4.0,4.0,-1.0,0,0,1424,0,0
+nalidixic acid,Anatum,crc_lop_gop_10,0.1,178,3,True,True,0.9588553103721866,20.0,20.0,1.0,123,0,963,0,0
+nalidixic acid,Anatum,crc_lop_gop_05,0.05,178,3,True,True,0.9681854388097538,20.0,20.0,0.0,5,0,1152,0,0
+nalidixic acid,Anatum,crc_lop_chia_015,0.015,178,3,True,False,1.0,4.0,4.0,-1.0,0,0,1424,0,0
+nalidixic acid,Anatum,crc_lop_gop_015,0.015,178,3,True,False,1.0,20.0,20.0,-1.0,0,0,1424,0,0
+nalidixic acid,Enteritidis,nen,0.1,245,0,True,True,0.4625356504135269,349.0,,,245,0,733,0,0
+nalidixic acid,Enteritidis,khuyen_nghi,0.1,245,0,True,True,,,,,245,0,728,0,0
+nalidixic acid,Enteritidis,phu_chia_10,0.1,245,0,True,True,0.4462221902110621,349.0,,,245,0,733,0,0
+nalidixic acid,Enteritidis,phu_chia_05,0.05,245,0,True,True,0.5018949902676034,349.0,,,244,0,738,0,0
+nalidixic acid,Enteritidis,phu_gop_10,0.1,245,0,True,True,0.5319923351332648,1413.0,,,245,0,735,0,0
+nalidixic acid,Enteritidis,phu_gop_05,0.05,245,0,True,True,0.7185357661206266,1413.0,,,245,0,736,0,0
+nalidixic acid,Enteritidis,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,11.0,34.0,245,0,245,0,0
+nalidixic acid,Enteritidis,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,11.0,16.0,245,0,245,0,0
+nalidixic acid,Enteritidis,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,23.0,142.0,245,0,245,0,0
+nalidixic acid,Enteritidis,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,23.0,70.0,245,0,245,0,0
+nalidixic acid,Enteritidis,crc_lop_chia_10,0.1,245,0,True,True,0.5894520716911626,11.0,11.0,0.0,244,0,738,0,0
+nalidixic acid,Enteritidis,crc_lop_chia_05,0.05,245,0,True,False,1.0,11.0,11.0,-1.0,0,0,1960,0,0
+nalidixic acid,Enteritidis,crc_lop_gop_10,0.1,245,0,True,True,0.9399661784786938,23.0,23.0,1.0,3,0,1463,0,0
+nalidixic acid,Enteritidis,crc_lop_gop_05,0.05,245,0,True,True,0.9463690964827834,23.0,23.0,0.0,2,0,1464,0,0
+nalidixic acid,Enteritidis,crc_lop_chia_015,0.015,245,0,True,False,1.0,11.0,11.0,-1.0,0,0,1960,0,0
+nalidixic acid,Enteritidis,crc_lop_gop_015,0.015,245,0,True,False,1.0,23.0,23.0,-1.0,0,0,1960,0,0
+nalidixic acid,Heidelberg,nen,0.1,342,0,True,True,0.5204532948128093,331.0,,,342,0,921,0,0
+nalidixic acid,Heidelberg,khuyen_nghi,0.1,342,0,True,True,,,,,308,0,932,0,0
+nalidixic acid,Heidelberg,phu_chia_10,0.1,342,0,True,True,0.3710995670461981,331.0,,,342,0,866,0,0
+nalidixic acid,Heidelberg,phu_chia_05,0.05,342,0,True,True,0.6521648447367364,331.0,,,333,0,990,0,0
+nalidixic acid,Heidelberg,phu_gop_10,0.1,342,0,True,True,0.4152766785668424,1316.0,,,342,0,867,0,0
+nalidixic acid,Heidelberg,phu_gop_05,0.05,342,0,True,True,0.551067164339865,1316.0,,,342,0,933,0,0
+nalidixic acid,Heidelberg,crc_bien_chia_10,0.1,342,0,True,True,0.0,333.0,2.0,32.0,342,0,342,0,0
+nalidixic acid,Heidelberg,crc_bien_chia_05,0.05,342,0,True,True,0.0,333.0,2.0,15.0,342,0,342,0,0
+nalidixic acid,Heidelberg,crc_bien_gop_10,0.1,342,0,True,True,0.0,1335.0,23.0,132.0,342,0,342,0,0
+nalidixic acid,Heidelberg,crc_bien_gop_05,0.05,342,0,True,True,0.0,1335.0,23.0,65.0,342,0,342,0,0
+nalidixic acid,Heidelberg,crc_lop_chia_10,0.1,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+nalidixic acid,Heidelberg,crc_lop_chia_05,0.05,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+nalidixic acid,Heidelberg,crc_lop_gop_10,0.1,342,0,True,True,0.9269809289572577,23.0,23.0,1.0,295,0,1317,0,0
+nalidixic acid,Heidelberg,crc_lop_gop_05,0.05,342,0,True,True,0.9725455003455118,23.0,23.0,0.0,126,0,1763,0,0
+nalidixic acid,Heidelberg,crc_lop_chia_015,0.015,342,0,True,False,1.0,2.0,2.0,-1.0,0,0,2736,0,0
+nalidixic acid,Heidelberg,crc_lop_gop_015,0.015,342,0,True,False,1.0,23.0,23.0,-1.0,0,0,2736,0,0
+nalidixic acid,Infantis,nen,0.1,128,10,True,True,0.3706698109754235,384.0,,,128,10,360,0,0
+nalidixic acid,Infantis,khuyen_nghi,0.1,128,10,True,True,,,,,119,1,413,0,0
+nalidixic acid,Infantis,phu_chia_10,0.1,128,10,True,True,0.4541359721848397,384.0,,,115,1,435,0,0
+nalidixic acid,Infantis,phu_chia_05,0.05,128,10,True,True,0.5990793103117962,384.0,,,115,1,435,0,0
+nalidixic acid,Infantis,phu_gop_10,0.1,128,10,True,True,0.7228197633944413,1540.0,,,115,1,443,0,0
+nalidixic acid,Infantis,phu_gop_05,0.05,128,10,True,True,0.8837811162870473,1540.0,,,26,1,710,0,0
+nalidixic acid,Infantis,crc_bien_chia_10,0.1,128,10,True,True,0.0,387.0,4.0,37.0,128,10,128,0,0
+nalidixic acid,Infantis,crc_bien_chia_05,0.05,128,10,True,True,0.0,387.0,4.0,18.0,128,10,128,0,0
+nalidixic acid,Infantis,crc_bien_gop_10,0.1,128,10,True,True,0.0,1549.0,13.0,154.0,128,10,128,0,0
+nalidixic acid,Infantis,crc_bien_gop_05,0.05,128,10,True,True,0.0,1549.0,13.0,76.0,128,10,128,0,0
+nalidixic acid,Infantis,crc_lop_chia_10,0.1,128,10,True,False,1.0,4.0,4.0,-1.0,0,0,1024,0,0
+nalidixic acid,Infantis,crc_lop_chia_05,0.05,128,10,True,False,1.0,4.0,4.0,-1.0,0,0,1024,0,0
+nalidixic acid,Infantis,crc_lop_gop_10,0.1,128,10,True,True,0.9328479198624816,13.0,13.0,0.0,23,1,738,0,0
+nalidixic acid,Infantis,crc_lop_gop_05,0.05,128,10,True,False,1.0,13.0,13.0,-1.0,0,0,1024,0,0
+nalidixic acid,Infantis,crc_lop_chia_015,0.015,128,10,True,False,1.0,4.0,4.0,-1.0,0,0,1024,0,0
+nalidixic acid,Infantis,crc_lop_gop_015,0.015,128,10,True,False,1.0,13.0,13.0,-1.0,0,0,1024,0,0
+nalidixic acid,Kentucky,nen,0.1,245,0,True,True,0.2783914227148233,352.0,,,245,0,720,0,0
+nalidixic acid,Kentucky,khuyen_nghi,0.1,245,0,True,True,,,,,191,0,912,0,0
+nalidixic acid,Kentucky,phu_chia_10,0.1,245,0,True,True,0.3127579753793998,352.0,,,245,0,736,0,0
+nalidixic acid,Kentucky,phu_chia_05,0.05,245,0,True,True,0.4425870021369662,352.0,,,242,0,743,0,0
+nalidixic acid,Kentucky,phu_gop_10,0.1,245,0,True,True,0.4532452438278527,1413.0,,,245,0,736,0,0
+nalidixic acid,Kentucky,phu_gop_05,0.05,245,0,True,True,0.6575572059118858,1413.0,,,242,0,746,0,0
+nalidixic acid,Kentucky,crc_bien_chia_10,0.1,245,0,True,True,0.0,358.0,6.0,34.0,245,0,245,0,0
+nalidixic acid,Kentucky,crc_bien_chia_05,0.05,245,0,True,True,0.0,358.0,6.0,16.0,245,0,245,0,0
+nalidixic acid,Kentucky,crc_bien_gop_10,0.1,245,0,True,True,0.0,1432.0,23.0,142.0,245,0,245,0,0
+nalidixic acid,Kentucky,crc_bien_gop_05,0.05,245,0,True,True,0.0,1432.0,23.0,70.0,245,0,245,0,0
+nalidixic acid,Kentucky,crc_lop_chia_10,0.1,245,0,True,False,1.0,6.0,6.0,-1.0,0,0,1960,0,0
+nalidixic acid,Kentucky,crc_lop_chia_05,0.05,245,0,True,False,1.0,6.0,6.0,-1.0,0,0,1960,0,0
+nalidixic acid,Kentucky,crc_lop_gop_10,0.1,245,0,True,True,0.8873273917786452,23.0,23.0,1.0,152,0,1237,0,0
+nalidixic acid,Kentucky,crc_lop_gop_05,0.05,245,0,True,True,0.9345472039431373,23.0,23.0,0.0,37,0,1372,0,0
+nalidixic acid,Kentucky,crc_lop_chia_015,0.015,245,0,True,False,1.0,6.0,6.0,-1.0,0,0,1960,0,0
+nalidixic acid,Kentucky,crc_lop_gop_015,0.015,245,0,True,False,1.0,23.0,23.0,-1.0,0,0,1960,0,0
+nalidixic acid,Montevideo,nen,0.1,121,0,True,True,0.410915959688413,384.0,,,121,0,359,0,0
+nalidixic acid,Montevideo,khuyen_nghi,0.1,121,0,True,True,,,,,121,0,355,0,0
+nalidixic acid,Montevideo,phu_chia_10,0.1,121,0,True,True,0.3155306765090267,384.0,,,121,0,343,0,0
+nalidixic acid,Montevideo,phu_chia_05,0.05,121,0,True,True,0.5316973450285063,384.0,,,121,0,361,0,0
+nalidixic acid,Montevideo,phu_gop_10,0.1,121,0,True,True,0.386299049633209,1537.0,,,121,0,357,0,0
+nalidixic acid,Montevideo,phu_gop_05,0.05,121,0,True,True,0.589191811275836,1537.0,,,120,0,366,0,0
+nalidixic acid,Montevideo,crc_bien_chia_10,0.1,121,0,True,True,0.0,389.0,5.0,38.0,121,0,121,0,0
+nalidixic acid,Montevideo,crc_bien_chia_05,0.05,121,0,True,True,0.0,389.0,5.0,18.0,121,0,121,0,0
+nalidixic acid,Montevideo,crc_bien_gop_10,0.1,121,0,True,True,0.0,1556.0,23.0,154.0,121,0,121,0,0
+nalidixic acid,Montevideo,crc_bien_gop_05,0.05,121,0,True,True,0.0,1556.0,23.0,76.0,121,0,121,0,0
+nalidixic acid,Montevideo,crc_lop_chia_10,0.1,121,0,True,False,1.0,5.0,5.0,-1.0,0,0,968,0,0
+nalidixic acid,Montevideo,crc_lop_chia_05,0.05,121,0,True,False,1.0,5.0,5.0,-1.0,0,0,968,0,0
+nalidixic acid,Montevideo,crc_lop_gop_10,0.1,121,0,True,True,0.9449287414690445,23.0,23.0,1.0,10,0,704,0,0
+nalidixic acid,Montevideo,crc_lop_gop_05,0.05,121,0,True,True,0.958103912703143,23.0,23.0,0.0,8,0,713,0,0
+nalidixic acid,Montevideo,crc_lop_chia_015,0.015,121,0,True,False,1.0,5.0,5.0,-1.0,0,0,968,0,0
+nalidixic acid,Montevideo,crc_lop_gop_015,0.015,121,0,True,False,1.0,23.0,23.0,-1.0,0,0,968,0,0
+nalidixic acid,Newport,nen,0.1,80,2,True,True,0.3795594625457872,395.0,,,80,2,235,0,0
+nalidixic acid,Newport,khuyen_nghi,0.1,80,2,True,True,,,,,79,1,245,0,0
+nalidixic acid,Newport,phu_chia_10,0.1,80,2,True,True,0.4369319352930022,395.0,,,80,2,238,0,0
+nalidixic acid,Newport,phu_chia_05,0.05,80,2,True,True,0.6079956276114965,395.0,,,79,1,243,0,0
+nalidixic acid,Newport,phu_gop_10,0.1,80,2,True,True,0.537986549697536,1578.0,,,79,1,243,0,0
+nalidixic acid,Newport,phu_gop_05,0.05,80,2,True,True,0.7835966409208432,1578.0,,,79,1,246,0,0
+nalidixic acid,Newport,crc_bien_chia_10,0.1,80,2,True,True,0.0,399.0,5.0,39.0,80,2,80,0,0
+nalidixic acid,Newport,crc_bien_chia_05,0.05,80,2,True,True,0.0,399.0,5.0,19.0,80,2,80,0,0
+nalidixic acid,Newport,crc_bien_gop_10,0.1,80,2,True,True,0.0,1597.0,21.0,158.0,80,2,80,0,0
+nalidixic acid,Newport,crc_bien_gop_05,0.05,80,2,True,True,0.0,1597.0,21.0,78.0,80,2,80,0,0
+nalidixic acid,Newport,crc_lop_chia_10,0.1,80,2,True,False,1.0,5.0,5.0,-1.0,0,0,640,0,0
+nalidixic acid,Newport,crc_lop_chia_05,0.05,80,2,True,False,1.0,5.0,5.0,-1.0,0,0,640,0,0
+nalidixic acid,Newport,crc_lop_gop_10,0.1,80,2,True,True,0.9835005246596945,21.0,21.0,1.0,2,0,504,0,0
+nalidixic acid,Newport,crc_lop_gop_05,0.05,80,2,True,True,0.9835005246596945,21.0,21.0,0.0,2,0,504,0,0
+nalidixic acid,Newport,crc_lop_chia_015,0.015,80,2,True,False,1.0,5.0,5.0,-1.0,0,0,640,0,0
+nalidixic acid,Newport,crc_lop_gop_015,0.015,80,2,True,False,1.0,21.0,21.0,-1.0,0,0,640,0,0
+nalidixic acid,Saintpaul,nen,0.1,338,8,True,True,0.3500880838965608,334.0,,,338,8,1007,0,0
+nalidixic acid,Saintpaul,khuyen_nghi,0.1,338,8,True,True,,,,,319,0,1079,0,0
+nalidixic acid,Saintpaul,phu_chia_10,0.1,338,8,True,True,0.2819134887158701,334.0,,,331,1,1044,0,0
+nalidixic acid,Saintpaul,phu_chia_05,0.05,338,8,True,True,0.5974644959951404,334.0,,,315,1,1122,0,0
+nalidixic acid,Saintpaul,phu_gop_10,0.1,338,8,True,True,0.4563160467487282,1328.0,,,330,1,1058,0,0
+nalidixic acid,Saintpaul,phu_gop_05,0.05,338,8,True,True,0.7380185600131608,1328.0,,,285,0,1278,0,0
+nalidixic acid,Saintpaul,crc_bien_chia_10,0.1,338,8,True,True,0.0,334.0,1.0,32.0,338,8,361,0,0
+nalidixic acid,Saintpaul,crc_bien_chia_05,0.05,338,8,True,True,0.0,334.0,1.0,15.0,338,8,361,0,0
+nalidixic acid,Saintpaul,crc_bien_gop_10,0.1,338,8,True,True,0.0,1339.0,15.0,133.0,338,8,338,0,0
+nalidixic acid,Saintpaul,crc_bien_gop_05,0.05,338,8,True,True,0.0,1339.0,15.0,66.0,338,8,338,0,0
+nalidixic acid,Saintpaul,crc_lop_chia_10,0.1,338,8,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+nalidixic acid,Saintpaul,crc_lop_chia_05,0.05,338,8,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+nalidixic acid,Saintpaul,crc_lop_gop_10,0.1,338,8,True,True,0.9521638853251039,15.0,15.0,0.0,5,0,2029,0,0
+nalidixic acid,Saintpaul,crc_lop_gop_05,0.05,338,8,True,False,1.0,15.0,15.0,-1.0,0,0,2704,0,0
+nalidixic acid,Saintpaul,crc_lop_chia_015,0.015,338,8,True,False,1.0,1.0,1.0,-1.0,0,0,2704,0,0
+nalidixic acid,Saintpaul,crc_lop_gop_015,0.015,338,8,True,False,1.0,15.0,15.0,-1.0,0,0,2704,0,0

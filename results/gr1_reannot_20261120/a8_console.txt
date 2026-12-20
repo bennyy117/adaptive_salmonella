@@ -1,0 +1,42 @@
+du 30 ho: {'ra': 0.0834, 'vao': 0.0645}
+
+===== A8.1 =====
+     vme_vao          vme_ra          me_vao           me_ra        
+         min     max     min     max     min     max     min     max
+p                                                                   
+0.25  0.0509  0.0551  0.0562  0.0703  0.0022  0.0024  0.0052  0.0052
+0.50  0.0408  0.0509  0.0356  0.0520  0.0020  0.0028  0.0052  0.0052
+0.75  0.0368  0.0401  0.0272  0.0272  0.0022  0.0026  0.0052  0.0052
+
+===== A8.2 =====
+ copies  vme_vao  vme_ra
+      5   0.0600  0.0478
+     20   0.0522  0.0356
+     50   0.0408  0.0320
+
+===== A8.3 khong gian ky hieu gene, 46 cot =====
+                     vme      me      ap
+kind   direction                        
+full   ra         0.1066  0.0053  0.9336
+       vao        0.1213  0.0068  0.9598
+masked ra         0.0704  0.0098  0.9261
+       vao        0.0515  0.0053  0.9614
+drug                 AMP     AUG     AXO     CHL     FIS     FOX     TET
+kind   direction                                                        
+full   ra         0.1429  0.1176  0.1795  0.0323  0.1628  0.0909  0.0205
+       vao        0.1658  0.0704  0.0704  0.0435  0.1594  0.0317  0.3077
+masked ra         0.1319  0.0588  0.1026  0.0323  0.0930  0.0606  0.0137
+       vao        0.0754  0.0423  0.0563  0.0261  0.0725  0.0317  0.0564
+
+===== A8.4 AXO: w blaCTX-M du ho 0.928 (mot minh -4.310), che cot 5.622 (mot minh -0.803)
+
+===== phan xu A8 =====
+                   code   value  passed                    rule
+    A8.1_p>=0.5_vao_max  0.0509    True                 <= 0.08
+     A8.1_p>=0.5_ra_max  0.0520    True                 <= 0.06
+A8.1_du_doan_p0.25_gion  0.0703    True co cau hinh vuot nguong
+                   A8.2  0.0192    True                 <= 0.02
+               A8.3_vao  0.0698    True                 >= 0.03
+                A8.3_ra  0.0362    True                 >= 0.03
+             A8.4_ti_le  6.0594    True                 >= 1.5x
+             A8.4_logit -0.8026   False                     > 0

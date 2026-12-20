@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3664599	PRJNA324468	SAMN05230053				pollen metagenome	RHCE10	590.12796	doi_chung	SRR3664606
+SRR3664600	PRJNA324468	SAMN05230054				pollen metagenome	RHCE11	590.12796	doi_chung	SRR3664606
+SRR3664616	PRJNA292661	SAMN02699282	Typhimurium var. 5-		CVM N38858	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N38858	590.12796	doi_chung	SRR3664606
+SRR3664617	PRJNA292661	SAMN05201762	18:z4,z23:-		CVM N38859	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N38859	590.12796	doi_chung	SRR3664606
+SRR3664606	PRJNA292661	SAMN02699279	Infantis		CVM N38848	Salmonella enterica subsp. enterica serovar Infantis	CVM N38848	590.12796	doi_chung	SRR3664606
+SRR3664614	PRJNA292661	SAMN05201760	Thompson		CVM N38856	Salmonella enterica subsp. enterica serovar Thompson	CVM N38856	590.12796	doi_chung	SRR3664606
+SRR3664596	PRJNA324468	SAMN05230050				pollen metagenome	LLCL8	590.12796	doi_chung	SRR3664606
+SRR3664597	PRJNA324468	SAMN05230051				pollen metagenome	LLCL9	590.12796	doi_chung	SRR3664606
+SRR3664612	PRJNA292661	SAMN05201759	Enteritidis		CVM N38854	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N38854	590.12796	doi_chung	SRR3664606
+SRR3664595	PRJNA324468	SAMN05230049				pollen metagenome	LLCL7	590.12796	doi_chung	SRR3664606
+SRR3664603	PRJNA324468	SAMN05230057				pollen metagenome	RHCE14	590.12796	doi_chung	SRR3664606
+SRR3664604	PRJNA292661	SAMN05201753	Typhimurium var. 5-		CVM N38846	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N38846	590.12796	doi_chung	SRR3664606
+SRR3664607	PRJNA292661	SAMN05201755	Thompson		CVM N38849	Salmonella enterica subsp. enterica serovar Thompson	CVM N38849	590.12796	doi_chung	SRR3664606
+SRR3664609	PRJNA292661	SAMN02699280	Schwarzengrund		CVM N38851	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N38851	590.12796	doi_chung	SRR3664606
+SRR3664611	PRJNA292661	SAMN05201758	18:z4,z23:-		CVM N38853	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N38853	590.12796	doi_chung	SRR3664606
+SRR3664613	PRJNA292661	SAMN02699281	4,[5],12:i:-		CVM N38855	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	CVM N38855	590.12796	doi_chung	SRR3664606
+SRR3664618	PRJNA292661	SAMN02699283	Albany		CVM N38860	Salmonella enterica subsp. enterica serovar Albany	CVM N38860	590.12796	doi_chung	SRR3664606
+SRR3664594	PRJNA324468	SAMN05230048				pollen metagenome	LLCL6	590.12796	doi_chung	SRR3664606
+SRR3664598	PRJNA324468	SAMN05230052				pollen metagenome	RHCE1	590.12796	doi_chung	SRR3664606
+SRR3664601	PRJNA324468	SAMN05230055				pollen metagenome	RHCE12	590.12796	doi_chung	SRR3664606
+SRR3664602	PRJNA324468	SAMN05230056				pollen metagenome	RHCE13	590.12796	doi_chung	SRR3664606
+SRR3664608	PRJNA292661	SAMN05201756	Enteritidis		CVM N38850	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N38850	590.12796	doi_chung	SRR3664606
+SRR3664610	PRJNA292661	SAMN05201757	Kentucky		CVM N38852	Salmonella enterica subsp. enterica serovar Kentucky	CVM N38852	590.12796	doi_chung	SRR3664606
+SRR3664615	PRJNA292661	SAMN05201761	Kentucky		CVM N38857	Salmonella enterica subsp. enterica serovar Kentucky	CVM N38857	590.12796	doi_chung	SRR3664606
+SRR3664605	PRJNA292661	SAMN05201754	Saintpaul		CVM N38847	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N38847	590.12796	doi_chung	SRR3664606

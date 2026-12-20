@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "pid": 73086,
+  "epochs": 200,
+  "threads": 2,
+  "started_or_resumed_utc": "2026-11-07T07:26:52.427115+00:00",
+  "epoch": 200,
+  "best_epoch": 171,
+  "best_val_loss": 0.26607998645203745,
+  "elapsed_seconds": 830.6390438329836,
+  "completed_utc": "2026-11-07T07:40:45.768074+00:00"
+}

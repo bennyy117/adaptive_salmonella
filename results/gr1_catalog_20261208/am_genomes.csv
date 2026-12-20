@@ -1,0 +1,14 @@
+nua,genome,serovar,year,n_ho,thuoc_khang_trong_nua,co_o_o_nua_kia,AUG_khang
+kieu_hinh,149539.886,Enteritidis,1977.0,0,AMP TET,False,False
+kieu_hinh,58712.80,Anatum,2012.0,0,AMP CHL FIS TET,False,False
+kieu_hinh,108619.182,Newport,2014.0,0,FIS,False,False
+kieu_hinh,108619.181,Newport,2013.0,0,FIS,False,False
+MIC,590.12350,Infantis,2015.0,0,AMP,False,False
+MIC,590.12643,Heidelberg,2010.0,0,FIS TET,False,False
+MIC,590.14838,Enteritidis,2009.0,0,AMP AXO FIS FOX TET,False,False
+MIC,590.15276,Enteritidis,2010.0,0,AXO,False,False
+MIC,590.16068,Enteritidis,2008.0,0,FIS TET,False,False
+MIC,590.16138,Enteritidis,2008.0,0,FIS TET,False,False
+MIC,590.13676,Saintpaul,2005.0,0,TET,False,False
+MIC,590.15818,Anatum,2014.0,0,TET,False,False
+MIC,590.12900,Saintpaul,2012.0,0,AMP TET,False,False

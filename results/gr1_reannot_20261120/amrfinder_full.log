@@ -1,0 +1,51 @@
+Running: amrfinder -p cache_full/unique.faa -o amrfinder_full_calls.tsv --threads 8 --plus --database /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1
+Software directory: /opt/anaconda3/envs/amr/bin/
+Software version: 4.2.7
+Database directory: /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1
+Database version: 2026-08-07.1
+AMRFinder protein-only search
+  - include -n NUC_FASTA, --nucleotide NUC_FASTA and -g GFF_FILE, --gff GFF_FILE options to add translated searches
+  - include -O ORGANISM, --organism ORGANISM option to add mutation searches and suppress common proteins
+WARNING: Removing sequences with >= 20 Xs from the protein file 'cache_full/unique.faa'
+Running blastp
+Running hmmsearch
+Making report
+*** ERROR ***
+'/opt/anaconda3/envs/amr/bin/amr_report'  -fam '/opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/fam.tsv'  -blastp /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/blastp  -hmmsearch /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/hmmsearch  -hmmdom /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/dom    -organism ""  -mutation '/opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-mutation.tsv'  -susceptible '/opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-susceptible.tsv'    -coverage_min 0.5 -name ''  -log /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/log > /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/amr
+status = 256
+2026-11-20 19:50:28
+$ /opt/anaconda3/envs/amr/bin/fasta_check cache_full/unique.faa -aa -stop_codon -ambig_max 20 -out /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/prot -log /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/log
+Skipping 9c777236e50139bcc7f5afaf10d71313
+Skipping f6baa671256d4f28d47ae37669e2b6af
+Skipping 795968627a9ef83c12692370e97a7ca3
+Skipping 2e97abe5bc09f8b75fd7efea6ecb714f
+Skipping 361f6c4499586a1854fda1c355e6a180
+Skipping 41a998d1d66f0385eb8b306af8ae58e7
+Skipping 8e0ae121df04c4c62fe6d3dfa426916a
+Skipping 63ef86e1e10de3b7d3857ea5fd1a8b76
+Skipping 84ee9ce66434f9a5c66ab33cdbcf4dff
+Skipping 4c13ae77a8cd4e4cf8c65cef3b5b33a9
+
+2026-11-20 19:53:00
+$ /opt/anaconda3/envs/amr/bin/fasta2parts /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/prot 8 /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/hmm_chunk -log /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/log
+
+2026-11-20 20:11:44
+$ /opt/anaconda3/envs/amr/bin/amr_report -fam /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/fam.tsv -blastp /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/blastp -hmmsearch /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/hmmsearch -hmmdom /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/dom -organism '' -mutation /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-mutation.tsv -susceptible /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-susceptible.tsv -coverage_min 0.5 -name '' -log /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/log
+
+[1;31m*** ERROR ***[0m
+"amr_report.cpp", line 2246, in (anonymous namespace)::HmmAlignment::Domain::Domain(const string &, Batch &):
+hmmStart
+Stack:
+1   amr_report                          0x0000000104537784 _ZN12_GLOBAL__N_112HmmAlignment6DomainC2ERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS_5BatchE + 1736
+2   amr_report                          0x0000000104510a90 _ZNK12_GLOBAL__N_115ThisApplication4bodyEv + 4828
+3   amr_report                          0x00000001045809f8 _ZN9Common_sp11Application3runEiPPKc + 6080
+4   amr_report                          0x000000010450e888 main + 4476
+5   dyld                                0x0000000181d62b4c start + 6000
+Use: addr2line -f -C -e /opt/anaconda3/envs/amr/bin/amr_report  -a <address>
+
+HOSTNAME: ?
+SHELL: /bin/zsh
+PWD: /Users/nloan/Downloads/salmonella/results/gr1_reannot_20261120
+PATH: /opt/anaconda3/envs/amr/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.antigravity/antigravity/bin:/Users/nloan/.nvm/versions/node/v20.19.0/bin:/usr/local/bin:/opt/homebrew/bin:/opt/homebrew/bin:/opt/anaconda3/bin:/opt/anaconda3/condabin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Applications/Wireshark.app/Contents/MacOS:/Users/nloan/.zsh/misc:/Users/nloan/.docker/bin:/Users/nloan/Downloads/SPAdes-4.0.0-Darwin/bin:/Users/nloan/development/flutter/bin
+Progam name:  amr_report
+Command line: /opt/anaconda3/envs/amr/bin/amr_report -fam /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/fam.tsv -blastp /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/blastp -hmmsearch /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/hmmsearch -hmmdom /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/dom -organism '' -mutation /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-mutation.tsv -susceptible /opt/anaconda3/share/amrfinderplus/data/2026-08-07.1/AMRProt-susceptible.tsv -coverage_min 0.5 -name '' -log /var/folders/vl/g0bqb06j6ss6r6s0zkc35gzr0000gn/T//amrfinder.KufMub/log

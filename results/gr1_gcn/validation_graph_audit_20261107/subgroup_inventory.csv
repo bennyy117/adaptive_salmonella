@@ -1,0 +1,7 @@
+drug,model_seed,subgroup,n,n_positive,n_unique_memberships
+AMP,42,not_seen_in_train,100,19,99
+AMP,42,seen_in_train,17,1,14
+AMP,7,not_seen_in_train,100,19,99
+AMP,7,seen_in_train,17,1,14
+AUG,42,not_seen_in_train,100,12,100
+AUG,42,seen_in_train,17,2,17

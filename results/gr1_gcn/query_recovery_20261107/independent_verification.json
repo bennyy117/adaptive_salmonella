@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "exact_source_owners_verified": 13,
+  "new_feature_sequence_pairs_verified": 314,
+  "exact_catalog_features_checked": 4,
+  "readout_metric_cases_recomputed": 20,
+  "original_holdout_predictions": 0,
+  "original_sources_and_results_unchanged": true,
+  "immutable_output_checks_passed": true,
+  "mutable_stdout_snapshot_files": [
+    "recovery.log"
+  ],
+  "snapshot_note": "recovery.log had a progress snapshot before its final stdout print; scientific files were checked against final hashes",
+  "verifier_sha256": "4dea68b8b0d344c0cf612ed76838bfe381ce62a7aabfb831d7ef511c65ec11bc"
+}

@@ -1,0 +1,336 @@
+====================================================================================================
+PHAN 0. Nap du lieu tho va kiem tra hinh dang
+====================================================================================================
+danh muc chep tay khop FAM_DRUG trong canon.py: True
+cohort ngoai: 2518 bo gen x 30 ho | khoa trung: 0
+serovar: {'Anatum': 349, 'Newport': 347, 'Heidelberg': 343, 'Enteritidis': 341, 'Saintpaul': 338, 'Infantis': 331, 'Kentucky': 250, 'Montevideo': 219}
+nhan FIS: co nhan 1709 | khang 255 | nhay 1454
+nguon nhan FIS (chi cac bo gen trong ma tran): {'MIC': 1298, nan: 809, 'kieu_hinh': 411}
+
+khong co dong AMRFinder: 0 bo gen
+ky hieu sul ngoai sul1/2/3: [] | sul bi bo vi hau to: [] | folP: []
+mang sul theo ma tran ho: 444 | theo dem allele cua toi: 444 | hai cach khop tung bo gen: True
+so allele sul rieng biet: {0: 2074, 1: 412, 2: 32} | so BAN GHI sul (ke ca lap): {0: 2074, 1: 403, 2: 35, 3: 6}
+to hop allele: {'': 2074, 'sul1': 319, 'sul2': 90, 'sul1,sul2': 32, 'sul3': 3}
+
+====================================================================================================
+PHAN 1 (C2a). Co hieu ung lieu sul khong: ti le khang FIS theo so allele sul rieng biet
+====================================================================================================
+          n    R       p      lo      hi
+n_sul                                   
+0      1453   11  0.0076  0.0042  0.0135
+1       228  218  0.9561  0.9212  0.9760
+2        28   26  0.9286  0.7735  0.9802
+BAN GOC: 0 -> 1453/11/0.0076 ; 1 -> 228/218/0.9561 [0.9212;0.9760] ; 2 -> 28/26/0.9286 [0.7735;0.9802]
+hai allele tru mot allele: -0.0276 | khoang Newcombe 95% [-0.1839; +0.0348] | Fisher hai phia p = 0.627
+tran: mot allele da 0.9561, nen muc tang lon nhat co the la +0.0439 (< 0,05 chot truoc)
+
+theo so BAN GHI sul (ke ca cung allele lap lai), phep thu them cua kiem toan:
+        n    R       p
+cop                   
+0    1453   11  0.0076
+1     220  212  0.9636
+2      30   26  0.8667
+3       6    6  1.0000
+
+theo nguon nhan (MIC do that so voi kieu hinh co so du lieu cap):
+                    n    R       p
+src       n_sul                   
+MIC       0      1109    5  0.0045
+          1       176  169  0.9602
+          2        13   13  1.0000
+kieu_hinh 0       344    6  0.0174
+          1        52   49  0.9423
+          2        15   13  0.8667
+
+theo serovar (kiem nghich ly Simpson):
+                    n   R       p
+ser         n_sul                
+Anatum      1       3   3  1.0000
+            2       4   2  0.5000
+Enteritidis 1       5   3  0.6000
+Heidelberg  1      68  66  0.9706
+            2       9   9  1.0000
+Infantis    1      20  19  0.9500
+            2      11  11  1.0000
+Kentucky    1      10  10  1.0000
+Montevideo  1      15  11  0.7333
+            2       1   1  1.0000
+Newport     1      46  46  1.0000
+            2       3   3  1.0000
+Saintpaul   1      61  60  0.9836
+
+====================================================================================================
+PHAN 2 (C1). Sau o giu lai mot serovar o FIS: mo hinh L2 tren 30 ho, luat, nam thang
+====================================================================================================
+so o FIS: 6 | khang 241 tren 1253 nhan (ban goc: 6 o, 241 tren 1253)
+so ho suy lai tu chuoi tho khop tong hang cua ma tran ho: True
+kiem cong thuc ky vong pha hoa (Montevideo, luat): chinh xac 0.7897 | mo phong 20.000 lan 0.7902 | MC 200 lan hat ban goc 0.8002 (ban goc in 0.8002)
+
+AP tung o. _g = hoa gop mot nguong (quy uoc sklearn); _e = ky vong chinh xac khi pha hoa ngau nhien; luat_mc = thu tuc cua ban goc
+              n   R  n_sul  R_sul  so_muc_diem_LR    LR_g    LR_e  luat_g  luat_e  luat_mc
+serovar                                                                                   
+Heidelberg  311  77     77     75              43  0.9846  0.9863  0.9552  0.9618   0.9618
+Infantis    147  30     31     30              19  0.9955  0.9955  0.9677  0.9710   0.9718
+Kentucky    241  10     10     10              18  1.0000  1.0000  1.0000  1.0000   1.0000
+Montevideo  121  12     16     12              19  0.9614  0.9614  0.7500  0.7897   0.8002
+Newport     129  51     49     49              13  0.9772  0.9849  0.9763  0.9846   0.9845
+Saintpaul   304  61     61     60              31  0.9930  0.9930  0.9708  0.9751   0.9744
+            dem_ho_khac_g  dem_sul_g  dem_tat_ca_g  sul_roi_khac_g  dem_allele_g
+serovar                                                                         
+Heidelberg         0.9734     0.9582        0.9734          0.9763        0.9665
+Infantis           0.9622     0.9796        0.9622          0.9832        0.9799
+Kentucky           1.0000     1.0000        1.0000          1.0000        1.0000
+Montevideo         0.9048     0.7708        0.9048          0.9048        0.9048
+Newport            0.9763     0.9763        0.9763          0.9763        0.9763
+Saintpaul          0.9887     0.9708        0.9887          0.9887        0.9934
+            dem_ho_khac_e  dem_sul_e  dem_tat_ca_e  sul_roi_khac_e  dem_allele_e
+serovar                                                                         
+Heidelberg         0.9747     0.9681        0.9747          0.9780        0.9686
+Infantis           0.9681     0.9868        0.9681          0.9831        0.9838
+Kentucky           1.0000     1.0000        1.0000          1.0000        1.0000
+Montevideo         0.8664     0.8212        0.8664          0.8664        0.8664
+Newport            0.9829     0.9846        0.9829          0.9829        0.9829
+Saintpaul          0.9907     0.9751        0.9907          0.9907        0.9942
+
+--- QUY UOC BAN GOC: LR va thang = hoa gop, luat = MC pha hoa (hon hop)
+mo hinh tru luat nhi phan: +0.0365 [+0.0037; +0.0875] | tung o: Heidelberg:+0.0228, Infantis:+0.0237, Kentucky:+0.0000, Montevideo:+0.1611, Newport:-0.0074, Saintpaul:+0.0186
+       thang  LR_tru_thang     lo     hi  dong_duoc  duong  Montevideo  phan_Montevideo
+sul_roi_khac        0.0137 0.0024 0.0311     0.6234      5      0.0566           0.6871
+  dem_allele        0.0151 0.0026 0.0315     0.5852      4      0.0566           0.6237
+  dem_tat_ca        0.0177 0.0029 0.0347     0.5142      5      0.0566           0.5326
+ dem_ho_khac        0.0177 0.0029 0.0347     0.5142      5      0.0566           0.5326
+     dem_sul        0.0427 0.0066 0.1025    -0.1699      5      0.1906           0.7444
+BAN GOC: +0.0365 [+0.0037;+0.0875] | sul_roi_khac 0.0137 (62.3%) | dem_allele 0.0151 (58.5%) | dem_tat_ca = dem_ho_khac 0.0177 (51.4%) | dem_sul 0.0427 (-17.0%)
+
+--- HON HOP nhung luat dung ky vong CHINH XAC thay cho 200 lan MC
+mo hinh tru luat nhi phan: +0.0383 [+0.0035; +0.0926] | tung o: Heidelberg:+0.0228, Infantis:+0.0245, Kentucky:+0.0000, Montevideo:+0.1717, Newport:-0.0074, Saintpaul:+0.0179
+       thang  LR_tru_thang     lo     hi  dong_duoc  duong  Montevideo  phan_Montevideo
+sul_roi_khac        0.0137 0.0024 0.0311     0.6409      5      0.0566           0.6871
+  dem_allele        0.0151 0.0026 0.0315     0.6045      4      0.0566           0.6237
+  dem_tat_ca        0.0177 0.0029 0.0347     0.5369      5      0.0566           0.5326
+ dem_ho_khac        0.0177 0.0029 0.0347     0.5369      5      0.0566           0.5326
+     dem_sul        0.0427 0.0066 0.1025    -0.1153      5      0.1906           0.7444
+
+--- NHAT QUAN A: ca ba deu hoa gop (sklearn)
+mo hinh tru luat nhi phan: +0.0486 [+0.0086; +0.1149] | tung o: Heidelberg:+0.0295, Infantis:+0.0278, Kentucky:+0.0000, Montevideo:+0.2114, Newport:+0.0009, Saintpaul:+0.0222
+       thang  LR_tru_thang     lo     hi  dong_duoc  duong  Montevideo  phan_Montevideo
+sul_roi_khac        0.0137 0.0024 0.0311     0.7175      5      0.0566           0.6871
+  dem_allele        0.0151 0.0026 0.0315     0.6888      4      0.0566           0.6237
+  dem_tat_ca        0.0177 0.0029 0.0347     0.6355      5      0.0566           0.5326
+ dem_ho_khac        0.0177 0.0029 0.0347     0.6355      5      0.0566           0.5326
+     dem_sul        0.0427 0.0066 0.1025     0.1224      5      0.1906           0.7444
+
+--- NHAT QUAN B: ca ba deu ky vong pha hoa ngau nhien
+mo hinh tru luat nhi phan: +0.0398 [+0.0071; +0.0940] | tung o: Heidelberg:+0.0245, Infantis:+0.0245, Kentucky:+0.0000, Montevideo:+0.1717, Newport:+0.0004, Saintpaul:+0.0180
+       thang  LR_tru_thang     lo     hi  dong_duoc  duong  Montevideo  phan_Montevideo
+sul_roi_khac        0.0200 0.0022 0.0502     0.4984      5      0.0950           0.7923
+  dem_allele        0.0209 0.0019 0.0508     0.4763      4      0.0950           0.7588
+  dem_tat_ca        0.0231 0.0027 0.0527     0.4212      5      0.0950           0.6865
+ dem_ho_khac        0.0231 0.0027 0.0527     0.4212      5      0.0950           0.6865
+     dem_sul        0.0309 0.0045 0.0746     0.2246      5      0.1402           0.7562
+
+--- X2: thang dem_sul so voi luat nhi phan, tung o (duong = thang TOT hon luat)
+            hon hop ban goc (thang hoa gop - luat MC)  nhat quan A (hoa gop ca hai)  nhat quan B (pha hoa ca hai)
+serovar                                                                                                          
+Heidelberg                                    -0.0036                        0.0030                        0.0063
+Infantis                                       0.0077                        0.0118                        0.0158
+Kentucky                                       0.0000                        0.0000                        0.0000
+Montevideo                                    -0.0294                        0.0208                        0.0316
+Newport                                       -0.0083                        0.0000                        0.0000
+Saintpaul                                     -0.0036                        0.0000                        0.0000
+trung binh: hon hop -0.0062 | A +0.0059 | B +0.0089  (ban goc ket luan: dem sul lam luat te di, cho hon tang +0,0365 -> +0,0427)
+nhieu MC cua ap_tiebreak o Montevideo: do lech chuan mot lan 0.0853 -> sai so chuan cua 200 lan 0.0060
+
+--- do bat dinh cua con so 62 phan tram (quy uoc ban goc)
+bootstrap ti so tren 6 o (20.000 lan, bo 107 lan mau so <= 0): trung vi 0.623, khoang 95% [0.293; 0.676]
+  bo o Heidelberg : dong duoc 0.622 (mo hinh tru luat +0.0392, tru thang +0.0148)
+  bo o Infantis   : dong duoc 0.641 (mo hinh tru luat +0.0390, tru thang +0.0140)
+  bo o Kentucky   : dong duoc 0.623 (mo hinh tru luat +0.0438, tru thang +0.0165)
+  bo o Montevideo : dong duoc 0.553 (mo hinh tru luat +0.0115, tru thang +0.0052)
+  bo o Newport    : dong duoc 0.640 (mo hinh tru luat +0.0452, tru thang +0.0163)
+  bo o Saintpaul  : dong duoc 0.610 (mo hinh tru luat +0.0401, tru thang +0.0156)
+  chi rieng Montevideo: dong duoc 0.649
+chon thang long nhau (chon tren 5 o, do tren o con lai): [('Heidelberg', 'dem_allele', 0.0182), ('Infantis', 'sul_roi_khac', 0.0123), ('Kentucky', 'sul_roi_khac', 0.0), ('Montevideo', 'sul_roi_khac', 0.0566), ('Newport', 'sul_roi_khac', 0.0009), ('Saintpaul', 'sul_roi_khac', 0.0042)]
+  mo hinh tru thang (long nhau) +0.0154 -> dong duoc 0.579 (chon tren ca 6 o: 0.623)
+cho hon +0,0365 tren 6 o: khoang t 95% [-0.0290; +0.1020], t-test p = 0.212, Wilcoxon (bo o bang 0) p = 0.125
+Montevideo chiem 73.6% tong cho hon (ban goc viet 73 phan tram)
+
+====================================================================================================
+PHAN 3 (C1). 'Phan con lai la bon bo gen o Montevideo': mo o Montevideo va thu bo bon bo gen
+====================================================================================================
+Montevideo: n=121 | khang 12 | mang sul 16 | mang sul ma nhay 4 | khang ma khong sul 0
+            y  sul    diem  ho_khac  n_sul   thang      nguon                                      ho
+genome_id                                                                                            
+115981.19   0    1  0.7760        1      1  1.1222  kieu_hinh                                    fosA
+590.15704   0    1  0.7760        1      1  1.1222        MIC                                    fosA
+590.14216   0    1  0.9563        3      1  1.1667        MIC                           aac,aadA,fosA
+28901.8897  0    1  0.9563        3      1  1.1667  kieu_hinh                           aac,aadA,fosA
+590.13556   1    1  0.8971        4      1  1.1889        MIC                     aac,aadA,blaTEM,tet
+590.14270   1    1  0.9003        4      1  1.1889        MIC                       aph,floR,fosA,tet
+590.12450   1    1  0.9508        5      1  1.2111        MIC               aadA,blaTEM,dfrA,fosA,tet
+590.17453   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.16467   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.17247   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.14430   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.14988   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.16004   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.13853   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.16671   1    1  0.9619        2      1  1.1444        MIC                                aac,aadA
+590.14280   1    1  0.9962        8      2  1.3778        MIC  aadA,aph,blaCMY,dfrA,floR,fosA,mph,tet
+diem bon bo gen nhay mang sul: [0.776, 0.776, 0.956, 0.956] | ban goc: 0.776, 0.776, 0.956, 0.956
+diem 12 bo gen khang: tu 0.897 toi 0.996 (ban goc: 0.897 toi 0.996)
+so ho khac: nhay [1, 1, 3, 3] | khang [2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 5, 8] (ban goc: nhay 2,2,4,4; khang 3,3,3,3,3,3,3,5,5,6,9 = chi 11 so)
+moi bo gen nhay: (so bo gen khang diem CAO hon, so bang diem) tren 12: [(12, 0), (12, 0), (9, 0), (9, 0)]
+nguon nhan cua bon bo gen: ['kieu_hinh', 'MIC', 'MIC', 'kieu_hinh'] | nam: ['2013', '2013', '2012', '2012'] | mlst: ['MLST.senterica_achtman_2.138', 'MLST.senterica_achtman_2.138', 'MLST.senterica_achtman_2.13', 'MLST.senterica_achtman_2.13']
+nguon nhan FIS toan o Montevideo: {'MIC': 97, 'kieu_hinh': 24}
+tuong quan hang (Spearman) giua diem mo hinh va so ho khac, trong 16 bo gen mang sul: 0.072
+
+--- bo bon bo gen ay ra khoi tap kiem cua Montevideo (huan luyen giu nguyen)
+mo hinh tru luat, tung o: {'Heidelberg': 0.0228, 'Infantis': 0.0237, 'Kentucky': 0.0, 'Montevideo': 0.0, 'Newport': -0.0074, 'Saintpaul': 0.0186}
+mo hinh tru thang sul_roi_khac, tung o: {'Heidelberg': 0.0084, 'Infantis': 0.0123, 'Kentucky': 0.0, 'Montevideo': 0.0, 'Newport': 0.0009, 'Saintpaul': 0.0042}
+mo hinh tru luat: +0.0096 [+0.0000; +0.0187] = 26.4% cua +0,0365 | mo hinh tru thang: +0.0043 [+0.0007; +0.0082] = 11.8% cua +0,0365
+
+--- bo bon bo gen ay khoi CA huan luyen lan kiem (chay lai sau o)
+mo hinh tru luat: {'Heidelberg': 0.0199, 'Infantis': 0.0237, 'Kentucky': 0.0, 'Montevideo': 0.0, 'Newport': -0.0072, 'Saintpaul': 0.016} trung binh +0.0087
+mo hinh tru thang: {'Heidelberg': 0.0055, 'Infantis': 0.0123, 'Kentucky': 0.0, 'Montevideo': 0.0, 'Newport': 0.001, 'Saintpaul': 0.0017} trung binh +0.0034
+
+--- phan ra cho hon +0,0365 (tong tren 6 o, quy uoc ban goc)
+tong cho hon 0.2188 = thang dong 0.1364 (62.3%) + con lai o Montevideo 0.0566 (25.9%) + con lai o nam o khac 0.0258 (11.8%)
+trong phan thang dong 0.1364, rieng o Montevideo la 0.1045 (76.6%); tuc 'thang do' va 'bon bo gen Montevideo' la hai phan CHONG LEN NHAU chu khong tach roi
+bo han o Montevideo: mo hinh tru luat +0.0115 [+0.0001; +0.0221] (ban goc +0.0115 [+0.0001;+0.0223]) | mo hinh tru thang +0.0052 [+0.0012; +0.0091]
+
+====================================================================================================
+PHAN 4 (C2b). AUC cua mo hinh trong nhom KHONG mang sul
+====================================================================================================
+gop 6 o, khong mang sul: n=1009 R=5 AUC=0.5572 (ban goc 1009, 5, 0.5572)
+gop 6 o, mang sul:       n=244 R=236 AUC=0.6221 (ban goc 244, 236, 0.6221)
+
+tung o, nhom khong mang sul:
+  Heidelberg  n= 234 R=2 AUC=0.9310 | muc diem khac nhau 19 | diem trung vi nhom nhay 0.0029, cao nhat 0.0340
+  Infantis    n= 116 R=0 AUC=nan | muc diem khac nhau 6 | diem trung vi nhom nhay 0.0108, cao nhat 0.0261
+  Kentucky    n= 231 R=0 AUC=nan | muc diem khac nhau 11 | diem trung vi nhom nhay 0.0306, cao nhat 0.1521
+  Montevideo  n= 105 R=0 AUC=nan | muc diem khac nhau 12 | diem trung vi nhom nhay 0.0104, cao nhat 0.1585
+  Newport     n=  80 R=2 AUC=0.5321 | muc diem khac nhau 4 | diem trung vi nhom nhay 0.0081, cao nhat 0.0116
+  Saintpaul   n= 243 R=1 AUC=0.8182 | muc diem khac nhau 13 | diem trung vi nhom nhay 0.0066, cao nhat 0.0705
+AUC PHAN TANG theo o (chi so cap khang-nhay CUNG o, 862 cap): 0.8271 | trung binh khong trong so cua 3 o co ca khang: 0.7604
+AUC gop dung 5020 cap, trong do 4158 cap la KHAC o (diem tu hai mo hinh khac nhau)
+
+nam ca khang khong mang sul trong sau o:
+  611.83         Heidelberg  diem 0.0199 | cao hon 93.5% va bang 5.6% nhom nhay CUNG o | cao hon 76.8% nhom nhay GOP | ho: aac,aadA,aph,blaTEM,fosA,tet | nguon kieu_hinh | chuoi tho: "aac(3)-IId,aadA1,aph(3'')-Ib,blaTEM-1,fosA7,mdsA,mdsB,tet(A)"
+  590.12643      Heidelberg  diem 0.0104 | cao hon 89.2% va bang 1.3% nhom nhay CUNG o | cao hon 51.2% nhom nhay GOP | ho: (khong ho nao) | nguon MIC | chuoi tho: nan
+  108619.182     Newport     diem 0.0081 | cao hon 9.0% va bang 88.5% nhom nhay CUNG o | cao hon 35.0% nhom nhay GOP | ho: (khong ho nao) | nguon kieu_hinh | chuoi tho: "mdsA,mdsB"
+  108619.181     Newport     diem 0.0081 | cao hon 9.0% va bang 88.5% nhom nhay CUNG o | cao hon 35.0% nhom nhay GOP | ho: (khong ho nao) | nguon kieu_hinh | chuoi tho: "mdsA,mdsB"
+  590.14913      Saintpaul   diem 0.0143 | cao hon 81.4% va bang 0.8% nhom nhay CUNG o | cao hon 72.9% nhom nhay GOP | ho: aph,tet | nguon MIC | chuoi tho: "aph(3'')-Ib,aph(6)-Id,mdsA,mdsB,tet(A)"
+
+AUC gop 0.557 voi 5 ca khang: bootstrap 95% [0.411; 0.706] | ti le lan bootstrap >= 0,70: 0.030
+sai so chuan Hanley-McNeil 0.133 -> khoang 95% [0.296; 0.818]
+AUC phan tang 0.8271: hoan vi nhan trong tung o, p mot phia = 0.0052
+
+--- mo rong: giu lai tung serovar cho CA tam serovar (khong doi 10 khang/10 nhay), nhom khong mang sul
+gop 8 serovar, khong mang sul: n=1453 R=11 AUC=0.6157
+  Anatum      n= 207 R=2 AUC=0.8780
+  Enteritidis n= 237 R=4 AUC=0.6384
+  Heidelberg  n= 234 R=2 AUC=0.9310
+  Infantis    n= 116 R=0 AUC=nan
+  Kentucky    n= 231 R=0 AUC=nan
+  Montevideo  n= 105 R=0 AUC=nan
+  Newport     n=  80 R=2 AUC=0.5321
+  Saintpaul   n= 243 R=1 AUC=0.8182
+AUC phan tang theo serovar, 8 serovar: 0.7568 (2204 cap cung serovar)
+11 ca khang khong mang sul cua ca cohort: co ky hieu sul bi bo vi hau to khong: ['', '', '', '', '', '', '', '', '', '', ''] | folP: ['', '', '', '', '', '', '', '', '', '', '']
+nguon nhan cua 11 ca do: {'kieu_hinh': 6, 'MIC': 5}
+so ho gene ho mang: [1, 0, 0, 0, 0, 2, 6, 0, 0, 0, 2]
+
+--- kiem hoi tu L2: lbfgs so voi newton-cg, chenh diem lon nhat tren tap kiem
+  Heidelberg  max|dp| = 2.43e-03 | AP lbfgs 0.9846 newton-cg 0.9846
+  Infantis    max|dp| = 6.12e-03 | AP lbfgs 0.9955 newton-cg 0.9955
+  Kentucky    max|dp| = 3.71e-03 | AP lbfgs 1.0000 newton-cg 1.0000
+  Montevideo  max|dp| = 2.33e-03 | AP lbfgs 0.9614 newton-cg 0.9614
+  Newport     max|dp| = 1.45e-02 | AP lbfgs 0.9772 newton-cg 0.9772
+  Saintpaul   max|dp| = 7.93e-03 | AP lbfgs 0.9930 newton-cg 0.9938
+
+====================================================================================================
+PHAN 5. He so cua mo hinh khi giu lai Montevideo: mo hinh co 'dem so ho di kem' khong
+====================================================================================================
+he so (giu lai Montevideo), am nhat va duong nhat:
+gyrA       -0.994
+arr        -0.939
+ere        -0.939
+tet        -0.905
+blaCARB    -0.696
+blaCTX-M   -0.568
+blaCMY      0.424
+dfrA        0.707
+blaHERA     0.808
+ant         0.852
+aph         0.904
+floR        0.960
+aadA        2.076
+sul         5.802
+he so fosA = -0.143 | he so sul = +5.802 | chan = -4.417
+hai bo gen nhay diem 0.956 mang aac,aadA,fosA (3 ho khac) xep DUOI tam bo gen khang mang aac,aadA (2 ho khac): thu tu nay NGUOC voi thang dem. Hai nhom chi khac nhau o fosA, he so am; va ba bo gen khang mang NHIEU ho nhat ngoai bo gen 8 ho (4, 4, 5 ho khac) lai co diem THAP hon (0.897, 0.900, 0.951) vi he so tet am.
+thang dem xep hai bo gen nhay (3 ho khac) TREN bao nhieu bo gen khang: 8 tren 12 | mo hinh xep chung TREN: 3 tren 12
+
+====================================================================================================
+PHAN 6. Bo gen TRUNG trong cohort ngoai (cung BioSample, cung ban lap rap, hai genome_id)
+====================================================================================================
+2518 dong | 2387 BioSample khac nhau | kich thuoc nhom {1: 2256, 2: 131}
+so cap trung: 131 | cung asm_acc: 131 | ma tran ho giong het: 131 | cung serovar: 130
+cap KHAC serovar: [('192955.121', 'Kentucky', '590.12818', 'Anatum')]
+cap trung theo serovar: {'Infantis': 36, 'Heidelberg': 27, 'Montevideo': 17, 'Enteritidis': 17, 'Kentucky': 15, 'Anatum': 11, 'Newport': 8}
+FIS: cap ca hai dong co nhan 130 | nhan khop 130 | nguon: {('MIC', 'kieu_hinh'): 130}
+FIS: 1709 dong co nhan = 1579 BioSample
+
+bon 'bo gen' Montevideo mang sul ma nhay:
+           biosample_acc          asm_acc      target_acc                              AMR_genotypes
+genome_id                                                                                           
+115981.19   SAMN03894312  GCA_001272295.1  PDT000081942.1     "fosA7=PARTIAL,mdsA,mdsB,sul2=PARTIAL"
+590.15704   SAMN03894312  GCA_001272295.1  PDT000081942.1     "fosA7=PARTIAL,mdsA,mdsB,sul2=PARTIAL"
+590.14216   SAMN05201950  GCA_008423745.1  PDT000135038.2  "aac(3)-VIa,aadA1,fosA7.2,mdsA,mdsB,sul1"
+28901.8897  SAMN05201950  GCA_008423745.1  PDT000135038.2  "aac(3)-VIa,aadA1,fosA7.2,mdsA,mdsB,sul1"
+-> so BioSample khac nhau trong bon dong: 2
+sul chi la ban PARTIAL (khong phai END_OF_CONTIG) o cohort ngoai:
+  115981.19    Montevideo  BioSample SAMN03894312 | FIS 0.0 (kieu_hinh) | sul nguyen ven khac: khong | "fosA7=PARTIAL,mdsA,mdsB,sul2=PARTIAL"
+  590.15704    Montevideo  BioSample SAMN03894312 | FIS 0.0 (MIC) | sul nguyen ven khac: khong | "fosA7=PARTIAL,mdsA,mdsB,sul2=PARTIAL"
+  590.15133    Saintpaul   BioSample SAMN04255410 | FIS 1.0 (MIC) | sul nguyen ven khac: ['sul1'] | "aac(3)-VIa,aadA1,blaHER-3,blaTEM-1,mcr-9.1,mdsA=MISTRANSLATION,mdsB,sul1,sul1=PARTIAL,sul1=PARTIAL_END_OF_CONTIG,tet(B)"
+  149539.890   Enteritidis BioSample SAMN06050736 | FIS 1.0 (kieu_hinh) | sul nguyen ven khac: ['sul1'] | "aadA2,blaCARB-2,floR,mdsA,mdsB,sul1,sul1=PARTIAL,tet(G)"
+
+khu trung: giu 2387 dong, bo 131 dong
+ti le khang FIS theo so allele sul, SAU khu trung:
+          n    R       p      lo      hi
+n_sul                                   
+0      1343   11  0.0082  0.0046  0.0146
+1       214  206  0.9626  0.9280  0.9809
+2        22   20  0.9091  0.7219  0.9747
+
+--- SAU khu trung, loc o >= 10 khang va >= 10 nhay nhu ban goc: 5 o
+              n   R  n_sul  R_sul    LR_g    LR_e  luat_g  luat_e  thang_g  thang_e     V_g     V_e
+serovar                                                                                            
+Heidelberg  284  71     71     69  0.9820  0.9840  0.9515  0.9588   0.9733   0.9754  0.9707  0.9724
+Infantis    112  22     23     22  0.9938  0.9938  0.9565  0.9619   0.9788   0.9796  0.9552  0.9625
+Montevideo  104  12     14     12  0.9791  0.9791  0.8571  0.8819   0.9487   0.9253  0.9487  0.9253
+Newport     121  48     46     46  0.9759  0.9841  0.9749  0.9836   0.9749   0.9818  0.9749  0.9818
+Saintpaul   304  61     61     60  0.9930  0.9930  0.9708  0.9751   0.9887   0.9907  0.9887  0.9907
+  hon hop nhu ban goc (luat ky vong chinh xac): mo hinh tru luat +0.0325 [+0.0064; +0.0676] | tru thang sul_roi_khac +0.0119 [+0.0041; +0.0217] | dong duoc 0.635 | Montevideo chiem 59.9%
+  nhat quan A (hoa gop): mo hinh tru luat +0.0426 [+0.0142; +0.0850] | tru thang sul_roi_khac +0.0119 [+0.0041; +0.0217] | dong duoc 0.722 | Montevideo chiem 57.3%
+  nhat quan B (pha hoa ngau nhien): mo hinh tru luat +0.0345 [+0.0117; +0.0683] | tru thang sul_roi_khac +0.0162 [+0.0035; +0.0356] | dong duoc 0.530 | Montevideo chiem 56.3%
+  Montevideo sau khu trung: n=104 khang 12 mang sul 14 mang sul ma nhay 2
+  AUC nhom khong mang sul: gop n=710 R=5 AUC=0.6780 | phan tang theo o 0.7951
+
+--- SAU khu trung, ep giu du tam serovar roi lay sau o cu: 6 o
+              n   R  n_sul  R_sul    LR_g    LR_e  luat_g  luat_e  thang_g  thang_e     V_g     V_e
+serovar                                                                                            
+Heidelberg  284  71     71     69  0.9820  0.9840  0.9515  0.9588   0.9733   0.9754  0.9707  0.9724
+Infantis    112  22     23     22  0.9938  0.9938  0.9565  0.9619   0.9788   0.9796  0.9552  0.9625
+Kentucky    226   9      9      9  1.0000  1.0000  1.0000  1.0000   1.0000   1.0000  1.0000  1.0000
+Montevideo  104  12     14     12  0.9791  0.9791  0.8571  0.8819   0.9487   0.9253  0.9487  0.9253
+Newport     121  48     46     46  0.9759  0.9841  0.9749  0.9836   0.9749   0.9818  0.9749  0.9818
+Saintpaul   304  61     61     60  0.9930  0.9930  0.9708  0.9751   0.9887   0.9907  0.9887  0.9907
+  hon hop nhu ban goc (luat ky vong chinh xac): mo hinh tru luat +0.0271 [+0.0043; +0.0565] | tru thang sul_roi_khac +0.0099 [+0.0025; +0.0185] | dong duoc 0.635 | Montevideo chiem 59.9%
+  nhat quan A (hoa gop): mo hinh tru luat +0.0355 [+0.0091; +0.0711] | tru thang sul_roi_khac +0.0099 [+0.0025; +0.0185] | dong duoc 0.722 | Montevideo chiem 57.3%
+  nhat quan B (pha hoa ngau nhien): mo hinh tru luat +0.0288 [+0.0073; +0.0570] | tru thang sul_roi_khac +0.0135 [+0.0023; +0.0300] | dong duoc 0.530 | Montevideo chiem 56.3%
+  Montevideo sau khu trung: n=104 khang 12 mang sul 14 mang sul ma nhay 2
+  AUC nhom khong mang sul: gop n=927 R=5 AUC=0.5597 | phan tang theo o 0.7951
+
+da ghi ae_af_1_ae_cells.csv, ae_af_1_ae_montevideo.csv

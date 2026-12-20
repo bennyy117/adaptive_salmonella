@@ -1,0 +1,274 @@
+== A. du lieu tai ve ==
+== B. lam sach ==
+== C. kha thi ==
+== D. dac trung va dong thuan ==
+== E. ket qua tung o, tinh lai tu tep tung bo gen ==
+== F. cham va so cai ==
+== G. quy tac doc ==
+== G2. chan doan hau nghiem ==
+
+== H. doi chieu voi so bao cao ==
+  khop  ban_ghi_amr: bao cao 83.241, tinh lai 83241
+  khop  id_duy_nhat: bao cao 83.241, tinh lai 83241
+  khop  tat_ca_lab: bao cao True, tinh lai True
+  khop  tat_ca_mgL: bao cao True, tinh lai True
+  khop  bo_gen_pool: bao cao 5.276, tinh lai 5276
+  khop  bo_gen_meta: bao cao 5.276, tinh lai 5276
+  khop  bo_gen_thieu_meta: bao cao 0, tinh lai 0
+  khop  cap_mau_thuan: bao cao 91, tinh lai 91
+  khop  ban_ghi_bo_mau_thuan: bao cao 182, tinh lai 182
+  khop  cap_giu: bao cao 46.970, tinh lai 46970
+  khop  cap_giu_tep: bao cao 46.970, tinh lai 46970
+  khop  t_khop_tep: bao cao True, tinh lai True
+  khop  bo_gen_trong_cohort_raw: bao cao 1.450, tinh lai 1450
+  khop  bo_gen_serovar_tam: bao cao 2.413, tinh lai 2413
+  khop  bo_gen_trung_biosample: bao cao 169, tinh lai 169
+  khop  so_thuoc_giu: bao cao 9, tinh lai 9
+  khop  streptomycin_bi_loai: bao cao True, tinh lai True
+  khop  moi_o_du_dk: bao cao 82, tinh lai 82
+  khop  moi_quan_sat_chinh_xac_o_du_dk: bao cao 11.764, tinh lai 11764
+  khop  moi_quan_sat_clsi: bao cao 14.683, tinh lai 14683
+  khop  moi_ca_khang: bao cao 1.065, tinh lai 1065
+  khop  moi_ca_khang_amoxicillin/clavulanic acid: bao cao 435, tinh lai 435
+  khop  moi_ca_khang_cefoxitin: bao cao 351, tinh lai 351
+  khop  moi_ca_khang_gentamicin: bao cao 199, tinh lai 199
+  khop  moi_ca_khang_chloramphenicol: bao cao 69, tinh lai 69
+  khop  moi_ca_khang_nalidixic acid: bao cao 10, tinh lai 10
+  khop  moi_ca_khang_ciprofloxacin: bao cao 1, tinh lai 1
+  khop  moi_ca_khang_sulfisoxazole: bao cao 0, tinh lai 0
+  khop  moi_ca_khang_typhimurium: bao cao 763, tinh lai 763
+  khop  moi_so_nhom_khang_gentamicin: bao cao 10, tinh lai 10
+  khop  dc_o_du_dk: bao cao 25, tinh lai 25
+  khop  dc_ca_khang: bao cao 384, tinh lai 384
+  khop  mbandaka_bo_gen: bao cao 56, tinh lai 56
+  khop  sp_gene_ban_ghi: bao cao 39.397, tinh lai 39397
+  khop  sp_gene_bo_gen_hoi: bao cao 6.385, tinh lai 6385
+  khop  sp_gene_bo_gen_co_ban_ghi: bao cao 6.379, tinh lai 6379
+  khop  bo_gen_huan_luyen: bao cao 1.677, tinh lai 1677
+  khop  mang_sul_P0: bao cao 0,0006, tinh lai 0.0006
+  khop  mang_sul_P1a: bao cao 0,1604, tinh lai 0.1604
+  khop  mang_sul_X: bao cao 0,1598, tinh lai 0.1598
+  khop  kappa_sul_P1a: bao cao 0,9845, tinh lai 0.9845
+  khop  sul_tep_cu: bao cao 0,0475, tinh lai 0.0475
+  khop  mang_sul_X_toan_bo: bao cao 0,1763, tinh lai 0.1763
+  khop  so_bo_gen_X: bao cao 2.518, tinh lai 2518
+  khop  ant3_so_bo_gen_pool: bao cao 6.296, tinh lai 6296
+  khop  mang_aadA_P1a: bao cao 1,000, tinh lai 1.0
+  khop  mang_aadA_X: bao cao 0,1849, tinh lai 0.1849
+  khop  kappa_aadA_P1a: bao cao 0, tinh lai 0.0
+  khop  kappa_thuoc_P1a_streptomycin: bao cao 0,0, tinh lai 0.0
+  khop  so_thuoc_qua_P1a: bao cao 9, tinh lai 9
+  khop  so_thuoc_qua_P1: bao cao 7, tinh lai 7
+  khop  so_thuoc_qua_P0: bao cao 6, tinh lai 6
+  khop  kappa_thuoc_P1a_nalidixic acid: bao cao 0,8871, tinh lai 0.8871
+  khop  kappa_thuoc_P1a_ciprofloxacin: bao cao 0,8871, tinh lai 0.8871
+  khop  typh_mang_blaCMY: bao cao 0,431, tinh lai 0.431
+  khop  typh_mang_sul: bao cao 0,847, tinh lai 0.8471
+  khop  typh_mang_tet: bao cao 0,839, tinh lai 0.8391
+  khop  o_tinh_lai_khop_tep_o: bao cao True, tinh lai True
+  khop  so_dong_hag_theo_o: bao cao 234, tinh lai 234
+  khop  o_moi_du_dk: bao cao 82, tinh lai 82
+  khop  ngoai_luoi_o_moi: bao cao 1, tinh lai 1
+  khop  HAG1: bao cao 0,9264, tinh lai 0.9264
+  khop  S_phu_theo_o: bao cao 0,8758, tinh lai 0.8758
+  khop  HAG3: bao cao 0,0506, tinh lai 0.0506
+  khop  HAG4: bao cao 0,8659, tinh lai 0.8659
+  khop  HAG4_so_o: bao cao 71, tinh lai 71
+  khop  HAG5_sot: bao cao 49, tinh lai 49
+  khop  HAG5_khang: bao cao 1.065, tinh lai 1065
+  khop  HAG5: bao cao 0,0460, tinh lai 0.046
+  khop  S_sot: bao cao 60, tinh lai 60
+  khop  S_bo_sot: bao cao 0,0563, tinh lai 0.0563
+  khop  HAG7_sot: bao cao 23, tinh lai 23
+  khop  HAG7: bao cao 0,1156, tinh lai 0.1156
+  khop  HAG8: bao cao 0,6826, tinh lai 0.6826
+  khop  S_dam_quyet: bao cao 0,8307, tinh lai 0.8307
+  khop  HAG10: bao cao 0,0366, tinh lai 0.0366
+  khop  HAG10_so_o: bao cao 3, tinh lai 3
+  khop  HAG11: bao cao 0,8049, tinh lai 0.8049
+  khop  HAG12: bao cao 0,9450, tinh lai 0.945
+  khop  HAG13_thap_nhat: bao cao IIIa 18:z4,z23:-, tinh lai IIIa 18:z4,z23:-
+  khop  HAG13: bao cao 0,8563, tinh lai 0.8563
+  khop  phu_gop_R: bao cao 0,9328, tinh lai 0.9328
+  khop  phu_gop_S: bao cao 0,8639, tinh lai 0.8639
+  khop  rong_R: bao cao 2,6991, tinh lai 2.6991
+  khop  rong_S: bao cao 2,1889, tinh lai 2.1889
+  khop  bo_typh_phu_R: bao cao 0,9254, tinh lai 0.9254
+  khop  bo_typh_phu_S: bao cao 0,8858, tinh lai 0.8858
+  khop  bo_typh_sot_R: bao cao 34, tinh lai 34
+  khop  bo_typh_khang: bao cao 302, tinh lai 302
+  khop  bo_typh_bo_sot_R: bao cao 0,1126, tinh lai 0.1126
+  khop  bo_typh_bo_sot_S: bao cao 0,1391, tinh lai 0.1391
+  khop  bo_typh_dam_R: bao cao 0,8039, tinh lai 0.8039
+  khop  bo_typh_dam_S: bao cao 0,9003, tinh lai 0.9003
+  khop  typh_dam_R: bao cao 0,5083, tinh lai 0.5083
+  khop  typh_dam_S: bao cao 0,7308, tinh lai 0.7308
+  khop  typh_phu_R: bao cao 0,9344, tinh lai 0.9344
+  khop  typh_phu_S: bao cao 0,7947, tinh lai 0.7947
+  khop  typh_cefoxitin_tron_luoi: bao cao 0,7172, tinh lai 0.7172
+  khop  typh_tron_luoi: bao cao 0,1946, tinh lai 0.1946
+  khop  senft_gen_sot: bao cao 15, tinh lai 15
+  khop  senft_gen_khang: bao cao 34, tinh lai 34
+  khop  gen_bo_senft: bao cao 0,0485, tinh lai 0.0485
+  khop  gen_bo_senft_sot: bao cao 8, tinh lai 8
+  khop  gen_bo_senft_khang: bao cao 165, tinh lai 165
+  khop  gen_khang_typh: bao cao 36, tinh lai 36
+  khop  dc_sot_R: bao cao 15, tinh lai 15
+  khop  dc_sot_S: bao cao 19, tinh lai 19
+  khop  dc_khang: bao cao 384, tinh lai 384
+  khop  dc_dam_R: bao cao 0,8275, tinh lai 0.8275
+  khop  dc_phu_S: bao cao 0,9318, tinh lai 0.9318
+  khop  IIIa_azi: bao cao 0,6429, tinh lai 0.6429
+  khop  IIIa_chl: bao cao 0,7416, tinh lai 0.7416
+  khop  reading_cefoxitin: bao cao 0,8000, tinh lai 0.8
+  khop  tron_luoi_R: bao cao 0,0799, tinh lai 0.0799
+  khop  tron_luoi_S: bao cao 0, tinh lai 0.0
+  khop  phu_R_khong_tron: bao cao 0,9270, tinh lai 0.927
+  khop  phu_S_cung_qs: bao cao 0,8691, tinh lai 0.8691
+  khop  khang_mang0: bao cao 45, tinh lai 45
+  khop  sot_R_mang0: bao cao 35, tinh lai 35
+  khop  sot_S_mang0: bao cao 36, tinh lai 36
+  khop  khang_mang1: bao cao 1.020, tinh lai 1020
+  khop  sot_R_mang1: bao cao 14, tinh lai 14
+  khop  sot_S_mang1: bao cao 24, tinh lai 24
+  khop  R_hon_S_ca_10_nhom: bao cao True, tinh lai True
+  khop  cham_khop_tep: bao cao True, tinh lai True
+  khop  so_cai_khop: bao cao True, tinh lai True
+  khop  so_dat: bao cao 11, tinh lai 11
+  khop  so_truot: bao cao 2, tinh lai 2
+  khop  du_kien_sai: bao cao 4,75, tinh lai 4.75
+  khop  tin_trung_binh: bao cao 63,5, tinh lai 63.5
+  khop  ti_le_dat: bao cao 0,8462, tinh lai 0.8462
+  khop  kiem_x_o_chung_hy: bao cao 51, tinh lai 51
+  khop  kiem_x_lech_tb: bao cao 0,0057, tinh lai 0.0057
+  khop  kiem_x_lech_max: bao cao 0,0939, tinh lai 0.0939
+  khop  loso_o_chung: bao cao 67, tinh lai 67
+  khop  loso_phu_sp: bao cao 0,9325, tinh lai 0.9325
+  khop  loso_phu_x: bao cao 0,9304, tinh lai 0.9304
+  khop  loso_hieu: bao cao 0,0022, tinh lai 0.0022
+  khop  khop_sp_duoi_min: bao cao 0,1220, tinh lai 0.122
+  khop  khop_sp_trong: bao cao 0,8171, tinh lai 0.8171
+  khop  loso_sp_sot: bao cao 14, tinh lai 14
+  khop  loso_sp_khang: bao cao 589, tinh lai 589
+  khop  loso_sp_dam: bao cao 0,7920, tinh lai 0.792
+  khop  loso_sp_bo_sot: bao cao 0,0238, tinh lai 0.0238
+  khop  kiem_x_sot: bao cao 13, tinh lai 13
+  khop  kiem_x_khang: bao cao 589, tinh lai 589
+  khop  kiem_x_dam: bao cao 0,7697, tinh lai 0.7697
+  khop  kiem_x_phu: bao cao 0,9304, tinh lai 0.9304
+  khop  hy_phu_11: bao cao 0,926, tinh lai 0.9261
+  khop  hy_bo_sot_11: bao cao 0,0122, tinh lai 0.0122
+  khop  hy_bo_sot_00: bao cao 0,1167, tinh lai 0.1167
+  khop  nhom_Muenchen_o: bao cao 7, tinh lai 7
+  khop  nhom_Muenchen_phu_R: bao cao 0,9762, tinh lai 0.9762
+  khop  nhom_Muenchen_phu_S: bao cao 0,9417, tinh lai 0.9417
+  khop  nhom_Muenchen_dam_R: bao cao 0,8724, tinh lai 0.8724
+  khop  nhom_Muenchen_dam_S: bao cao 0,9328, tinh lai 0.9328
+  khop  nhom_Muenchen_sot_R: bao cao 3, tinh lai 3
+  khop  nhom_Muenchen_khang: bao cao 6, tinh lai 6
+  khop  nhom_Hadar_o: bao cao 9, tinh lai 9
+  khop  nhom_Hadar_phu_R: bao cao 0,9706, tinh lai 0.9706
+  khop  nhom_Hadar_phu_S: bao cao 0,9427, tinh lai 0.9427
+  khop  nhom_Hadar_dam_R: bao cao 0,7943, tinh lai 0.7943
+  khop  nhom_Hadar_dam_S: bao cao 0,9067, tinh lai 0.9067
+  khop  nhom_Hadar_sot_R: bao cao 4, tinh lai 4
+  khop  nhom_Hadar_khang: bao cao 48, tinh lai 48
+  khop  nhom_I 4,[5],12:i:-_o: bao cao 9, tinh lai 9
+  khop  nhom_I 4,[5],12:i:-_phu_R: bao cao 0,9582, tinh lai 0.9582
+  khop  nhom_I 4,[5],12:i:-_phu_S: bao cao 0,8679, tinh lai 0.8679
+  khop  nhom_I 4,[5],12:i:-_dam_R: bao cao 0,7075, tinh lai 0.7075
+  khop  nhom_I 4,[5],12:i:-_dam_S: bao cao 0,8447, tinh lai 0.8447
+  khop  nhom_I 4,[5],12:i:-_sot_R: bao cao 1, tinh lai 1
+  khop  nhom_I 4,[5],12:i:-_khang: bao cao 24, tinh lai 24
+  khop  nhom_Typhimurium_o: bao cao 9, tinh lai 9
+  khop  nhom_Typhimurium_phu_R: bao cao 0,9344, tinh lai 0.9344
+  khop  nhom_Typhimurium_phu_S: bao cao 0,7947, tinh lai 0.7947
+  khop  nhom_Typhimurium_dam_R: bao cao 0,5083, tinh lai 0.5083
+  khop  nhom_Typhimurium_dam_S: bao cao 0,7308, tinh lai 0.7308
+  khop  nhom_Typhimurium_sot_R: bao cao 15, tinh lai 15
+  khop  nhom_Typhimurium_khang: bao cao 763, tinh lai 763
+  khop  nhom_Schwarzengrund_o: bao cao 8, tinh lai 8
+  khop  nhom_Schwarzengrund_phu_R: bao cao 0,9289, tinh lai 0.9289
+  khop  nhom_Schwarzengrund_phu_S: bao cao 0,8910, tinh lai 0.891
+  khop  nhom_Schwarzengrund_dam_R: bao cao 0,9602, tinh lai 0.9602
+  khop  nhom_Schwarzengrund_dam_S: bao cao 0,9613, tinh lai 0.9613
+  khop  nhom_Schwarzengrund_sot_R: bao cao 3, tinh lai 3
+  khop  nhom_Schwarzengrund_khang: bao cao 17, tinh lai 17
+  khop  nhom_Senftenberg_o: bao cao 9, tinh lai 9
+  khop  nhom_Senftenberg_phu_R: bao cao 0,9288, tinh lai 0.9288
+  khop  nhom_Senftenberg_phu_S: bao cao 0,9017, tinh lai 0.9017
+  khop  nhom_Senftenberg_dam_R: bao cao 0,7684, tinh lai 0.7684
+  khop  nhom_Senftenberg_dam_S: bao cao 0,8451, tinh lai 0.8451
+  khop  nhom_Senftenberg_sot_R: bao cao 18, tinh lai 18
+  khop  nhom_Senftenberg_khang: bao cao 64, tinh lai 64
+  khop  nhom_Agona_o: bao cao 8, tinh lai 8
+  khop  nhom_Agona_phu_R: bao cao 0,9254, tinh lai 0.9254
+  khop  nhom_Agona_phu_S: bao cao 0,8730, tinh lai 0.873
+  khop  nhom_Agona_dam_R: bao cao 0,6693, tinh lai 0.6693
+  khop  nhom_Agona_dam_S: bao cao 0,8479, tinh lai 0.8479
+  khop  nhom_Agona_sot_R: bao cao 3, tinh lai 3
+  khop  nhom_Agona_khang: bao cao 51, tinh lai 51
+  khop  nhom_Derby_o: bao cao 7, tinh lai 7
+  khop  nhom_Derby_phu_R: bao cao 0,9040, tinh lai 0.904
+  khop  nhom_Derby_phu_S: bao cao 0,8672, tinh lai 0.8672
+  khop  nhom_Derby_dam_R: bao cao 0,6420, tinh lai 0.642
+  khop  nhom_Derby_dam_S: bao cao 0,8852, tinh lai 0.8852
+  khop  nhom_Derby_sot_R: bao cao 1, tinh lai 1
+  khop  nhom_Derby_khang: bao cao 43, tinh lai 43
+  khop  nhom_Reading_o: bao cao 9, tinh lai 9
+  khop  nhom_Reading_phu_R: bao cao 0,8718, tinh lai 0.8718
+  khop  nhom_Reading_phu_S: bao cao 0,8541, tinh lai 0.8541
+  khop  nhom_Reading_dam_R: bao cao 0,9271, tinh lai 0.9271
+  khop  nhom_Reading_dam_S: bao cao 0,9242, tinh lai 0.9242
+  khop  nhom_Reading_sot_R: bao cao 1, tinh lai 1
+  khop  nhom_Reading_khang: bao cao 30, tinh lai 30
+  khop  nhom_IIIa 18:z4,z23:-_o: bao cao 7, tinh lai 7
+  khop  nhom_IIIa 18:z4,z23:-_phu_R: bao cao 0,8563, tinh lai 0.8563
+  khop  nhom_IIIa 18:z4,z23:-_phu_S: bao cao 0,8273, tinh lai 0.8273
+  khop  nhom_IIIa 18:z4,z23:-_dam_R: bao cao 0,8972, tinh lai 0.8972
+  khop  nhom_IIIa 18:z4,z23:-_dam_S: bao cao 0,9299, tinh lai 0.9299
+  khop  nhom_IIIa 18:z4,z23:-_sot_R: bao cao 0, tinh lai 0
+  khop  nhom_IIIa 18:z4,z23:-_khang: bao cao 19, tinh lai 19
+  khop  cd_dam_day_du: bao cao 0,6826, tinh lai 0.6826
+  khop  cd_sot_day_du: bao cao 49, tinh lai 49
+  khop  cd_phu_day_du: bao cao 0,9264, tinh lai 0.9264
+  khop  cd_rong_day_du: bao cao 2,6991, tinh lai 2.6991
+  khop  cd_o_day_du: bao cao 82, tinh lai 82
+  khop  cd_dam_tat_cb: bao cao 0,6959, tinh lai 0.6959
+  khop  cd_sot_tat_cb: bao cao 54, tinh lai 54
+  khop  cd_phu_tat_cb: bao cao 0,9230, tinh lai 0.923
+  khop  cd_rong_tat_cb: bao cao 2,5511, tinh lai 2.5511
+  khop  cd_dam_tat_ts: bao cao 0,7919, tinh lai 0.7919
+  khop  cd_sot_tat_ts: bao cao 50, tinh lai 50
+  khop  cd_phu_tat_ts: bao cao 0,9078, tinh lai 0.9078
+  khop  cd_rong_tat_ts: bao cao 2,2883, tinh lai 2.2883
+  khop  cd_typh_phu_tat_ts: bao cao 0,8534, tinh lai 0.8534
+  khop  cd_mua_phu_ts: bao cao 0,0186, tinh lai 0.0186
+  khop  cd_tra_dam_ts: bao cao 0,1093, tinh lai 0.1093
+  khop  cd_tra_dam_cb: bao cao 0,0133, tinh lai 0.0133
+  khop  cd_mua_sot_cb: bao cao 5, tinh lai 5
+  khop  cd_khop_chinh_o: bao cao 82, tinh lai 82
+  khop  cd_khop_chinh_lech: bao cao 0, tinh lai 0.0
+  khop  typh_chac_R_fox: bao cao 490, tinh lai 490
+  khop  typh_chac_S_fox: bao cao 495, tinh lai 495
+  khop  typh_n_fox: bao cao 866, tinh lai 866
+  khop  typh_chac_R_cip: bao cao 14, tinh lai 14
+  khop  typh_chac_S_cip: bao cao 860, tinh lai 860
+  khop  typh_n_cip: bao cao 864, tinh lai 864
+  khop  typh_chac_R_amc: bao cao 161, tinh lai 161
+  khop  typh_chac_S_amc: bao cao 434, tinh lai 434
+  khop  typh_chac_R_chl: bao cao 616, tinh lai 616
+  khop  typh_chac_S_chl: bao cao 819, tinh lai 819
+  khop  gen_khang_khong_aac_ant: bao cao 24, tinh lai 24
+  khop  gen_sot_khong_aac_ant: bao cao 23, tinh lai 23
+  khop  gen_khang_co_aac_ant: bao cao 175, tinh lai 175
+  khop  gen_sot_co_aac_ant: bao cao 0, tinh lai 0
+  khop  senft_sot_khong_ho: bao cao 13, tinh lai 13
+  khop  senft_sot_chi_aph: bao cao 2, tinh lai 2
+  khop  dc_bo_sot_R: bao cao 0,0391, tinh lai 0.0391
+
+== I. quet moi con so trong SUMMARY_VI.md ==
+  353 con so trong tep, 0 khong truy duoc: []
+
+258 con so bao cao, tinh lai doc lap tu CSV.
+TAT CA KHOP

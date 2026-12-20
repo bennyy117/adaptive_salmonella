@@ -1,0 +1,23 @@
+=== 1. ham hop ly torch so voi mo_hinh_thu_tu.loglik ===
+   20 bo tham so ngau nhien (K 3 toi 9, ca ba kieu kiem duyet): lech lon nhat 8.88e-16
+   ampicillin: numpy -0.4285119368  torch -0.4285119368  lech 0.00e+00
+   ampicillin: muc tieu phat scipy 808.170146  torch L-BFGS 808.170143  (lech -2.91e-06; |beta lech| lon nhat 8.87e-04; 73 buoc)
+   tetracycline: numpy -0.2499689284  torch -0.2499689284  lech 0.00e+00
+   tetracycline: muc tieu phat scipy 467.435849  torch L-BFGS 467.435847  (lech -1.66e-06; |beta lech| lon nhat 5.89e-04; 45 buoc)
+   KET LUAN: lech lon nhat 8.88e-16 -> KHOP (< 1e-6)
+
+=== 3. do thi dong xuat hien tren 1.677 bo gen co MIC (khong dung nhan) ===
+   nguong NPMI 0.2: 45 canh, 15 dinh co canh, bac trung binh tren dinh co canh 6.00
+   nguong NPMI 0.3: 30 canh, 14 dinh co canh, bac trung binh tren dinh co canh 4.29
+   nguong NPMI 0.4: 18 canh, 12 dinh co canh, bac trung binh tren dinh co canh 3.00
+   nguong NPMI 0.5: 10 canh, 9 dinh co canh, bac trung binh tren dinh co canh 2.22
+   nguong chon 0.3: cac canh [('aac', 'aadA'), ('aac', 'blaHERA'), ('aac', 'blaTEM'), ('aac', 'sul'), ('aadA', 'ant'), ('aadA', 'blaHERA'), ('aadA', 'blaTEM'), ('aadA', 'dfrA'), ('aadA', 'sul'), ('ant', 'blaTEM'), ('ant', 'gyrA'), ('ant', 'sul'), ('aph', 'blaCMY'), ('aph', 'floR'), ('aph', 'tet'), ('blaCMY', 'cmlA'), ('blaCMY', 'floR'), ('blaCMY', 'sul'), ('blaCTX-M', 'dfrA'), ('blaCTX-M', 'floR'), ('blaCTX-M', 'gyrA'), ('blaCTX-M', 'sul'), ('blaHERA', 'sul'), ('cmlA', 'sul'), ('dfrA', 'floR'), ('dfrA', 'gyrA'), ('dfrA', 'sul'), ('floR', 'gyrA'), ('floR', 'sul'), ('gyrA', 'sul')]
+   xao giu bac: 600 lan doi, bac giu nguyen True, so canh trung voi goc 16 / 30
+
+=== 4. thoi gian mot lan khop, chloramphenicol, giu Kentucky (chi do gio, khong ghi du doan) ===
+   lin_scipy lam   1.0:   2.15 s, -1 buoc, grad lon nhat nan
+   lin_scipy lam  10.0:   1.00 s, -1 buoc, grad lon nhat nan
+   mlp       lam   1.0:   0.90 s, 600 buoc, grad lon nhat 3.9e-01
+   mlp       lam  10.0:   0.91 s, 600 buoc, grad lon nhat 1.1e-01
+   gcn       lam   1.0:   1.00 s, 600 buoc, grad lon nhat 7.8e+00
+   gcn       lam  10.0:   0.98 s, 600 buoc, grad lon nhat 3.3e-01

@@ -1,0 +1,21 @@
+cac cap bi gan liet sai: [('blaHERA', 'AXO'), ('gyrA', 'CIP'), ('aph', 'GEN')]
+21823 ban ghi MIC | bo gen co MIC theo thuoc: {'AMP': 1677, 'AUG': 1615, 'AXO': 1675, 'CHL': 1677, 'FIS': 1564, 'FOX': 1676, 'TET': 1677, 'CIP': 1677, 'NAL': 1677, 'GEN': 1677}
+============================== M phan phoi MIC cua tap don so voi nen
+-- blaHERA mot minh, AXO: n 23 | phan phoi MIC {0.125: 22, 0.5: 1}
+   nen AXO: n 1498 | trung vi 0.125 | nguong R cua CLSI 4
+-- gyrA mot minh, CIP: n 17 | phan phoi MIC {0.06: 1, 0.12: 4, 0.125: 4, 0.25: 4, 0.5: 3, 1.0: 1}
+   nen CIP: n 1652 | trung vi 0.0075 | nguong R cua CLSI 1
+-- aph mot minh, GEN: n 310 | phan phoi MIC {0.125: 81, 0.5: 184, 1.0: 23, 2.0: 1, 8.0: 5, 16.0: 12, 32.0: 4}
+   nen GEN: n 1117 | trung vi 0.5 | nguong R cua CLSI 16
+     ho thuoc  n_don  n_nen  trung_vi_don  trung_vi_nen  q75_don  max_don  nguong_R        p   p_holm
+blaHERA   AXO     23   1498         0.125        0.1250    0.125      0.5         4 0.053704 0.053704
+   gyrA   CIP     17   1652         0.125        0.0075    0.250      1.0         1 0.000000 0.000000
+    aph   GEN    310   1117         0.500        0.5000    0.500     32.0        16 0.005609 0.011219
+M1 du doan: it nhat mot cap van day MIC len co y nghia -> 1 cap: [('gyrA', 'CIP')] -> dat
+   trong so do co (blaHERA, AXO): khong
+M2 du doan: khong cap nao co trung vi tap don tu nguong R -> 0 cap -> dat
+============================== doi chieu: ba cap duoc giu lai, cung phep do
+    ho thuoc  n_don  trung_vi_don  trung_vi_nen  nguong_R   p
+blaTEM   AMP    281          64.0         0.500        32 0.0
+blaCMY   AXO    148          16.0         0.125         4 0.0
+   aac   GEN    160          32.0         0.500        16 0.0

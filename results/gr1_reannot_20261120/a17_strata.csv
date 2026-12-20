@@ -1,0 +1,15 @@
+drug,stratum,n,n_R,auc
+AMP,luat_am,1467,14,0.450766886245207
+AMP,luat_duong,280,276,
+AUG,luat_am,1244,6,0.8893376413570275
+AUG,luat_duong,97,97,
+AXO,luat_am,1305,1,
+AXO,luat_duong,107,105,
+CHL,luat_am,1443,4,
+CHL,luat_duong,142,140,
+FIS,luat_am,1188,10,0.4879032258064516
+FIS,luat_duong,245,237,0.622626582278481
+FOX,luat_am,1310,1,
+FOX,luat_duong,95,93,
+TET,luat_am,1404,10,0.348493543758967
+TET,luat_duong,336,331,0.6042296072507553

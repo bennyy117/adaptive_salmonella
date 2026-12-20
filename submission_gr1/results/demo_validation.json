@@ -1,0 +1,9 @@
+{
+  "n_samples": 12,
+  "original_test_prediction_max_absolute_error": 4.423828137145591e-09,
+  "matches_original_evaluation": true,
+  "checkpoint_epoch": 194,
+  "parameters": 25345,
+  "device": "cpu",
+  "threads": 2
+}

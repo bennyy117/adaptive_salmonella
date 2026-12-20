@@ -1,0 +1,8 @@
+code,value,passed,rule
+A12.1_vme,0.035707703999008314,True,<= 0.040
+A12.1_ap,0.9677916724384523,True,>= 0.9661
+A12.2,0.0034117176424563202,True,<= 0.10 (sau o con ho khac)
+A12.2_doc_quyen,0.9029639863682417,True,">= 0.9 (du doan, khong phai tieu chi)"
+A12.3,0.15818868401403188,False,<= 0.050
+A12.4_sach,0.0,True,<= 3/36
+A12.4_cm,1.0,True,<= 3/36

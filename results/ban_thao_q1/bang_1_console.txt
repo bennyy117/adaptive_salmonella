@@ -1,0 +1,13 @@
+                                    0                                                                                                                    1
+cohort                       Internal                                                                                                             External
+genomes                          1167                                                                                                                 2518
+serovars             Typhimurium 1167  Anatum 349; Newport 347; Heidelberg 343; Enteritidis 341; Saintpaul 338; Infantis 331; Kentucky 250; Montevideo 219
+collection_years         2015 to 2022                                                                                                         1949 to 2024
+drugs                               7                                                                                                                    7
+labelled_cells                   8078                                                                                                                12071
+resistant_cells                   921                                                                                                                 2143
+allele_free_genomes               915                                                                                                                  984
+missed_cells                       38                                                                                                                   54
+false_alarm_cells                  11                                                                                                                   71
+wrong_cells                        49                                                                                                                  125
+error_rate                     0.0061                                                                                                               0.0104

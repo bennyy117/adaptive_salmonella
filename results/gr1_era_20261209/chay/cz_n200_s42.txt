@@ -1,0 +1,35 @@
+nut protein bo het (810 ho co the), ho gene 30, trung binh moi bo gen 0.86, bo gen khong ho nao 916
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:65: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:65: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+AMP 1 val 0.67163 best 1 0s
+AMP 50 val 0.0757 best 50 1s
+AMP 100 val 0.05325 best 82 2s
+AMP 150 val 0.05694 best 111 3s
+AMP 200 val 0.05398 best 111 4s
+XONG AMP {"auroc": 0.9759020618556701, "f1": 0.9620253164556962, "best_epoch": 111}
+AUG 1 val 0.68587 best 1 0s
+AUG 50 val 0.06147 best 49 1s
+AUG 100 val 0.04981 best 63 2s
+AUG 150 val 0.05547 best 129 3s
+AUG 200 val 0.06158 best 129 4s
+XONG AUG {"auroc": 0.9802357836338419, "f1": 0.9285714285714286, "best_epoch": 129}
+AXO 1 val 0.68434 best 1 0s
+AXO 50 val 0.04919 best 50 1s
+AXO 100 val 0.01126 best 100 2s
+AXO 150 val 0.00636 best 150 3s
+AXO 200 val 0.00515 best 200 4s
+XONG AXO {"auroc": 0.8788961038961038, "f1": 0.9230769230769231, "best_epoch": 200}
+CHL 1 val 0.6956 best 1 0s
+CHL 50 val 0.27219 best 42 1s
+CHL 100 val 0.30609 best 53 2s
+CHL 150 val 0.32626 best 53 3s
+CHL 200 val 0.34957 best 53 4s
+XONG CHL {"auroc": 0.8886124401913875, "f1": 0.851063829787234, "best_epoch": 53}
+FOX 1 val 0.6828 best 1 0s
+FOX 50 val 0.05233 best 50 1s
+FOX 100 val 0.01021 best 100 2s
+FOX 150 val 0.00357 best 148 3s
+FOX 200 val 0.00154 best 200 4s
+XONG FOX {"auroc": 0.9694805194805195, "f1": 0.9285714285714286, "best_epoch": 200}

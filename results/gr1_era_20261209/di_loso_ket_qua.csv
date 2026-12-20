@@ -1,0 +1,17 @@
+thuoc,serovar,n,R,auc,ngan_sach,FN_luat,FN_mo
+AMP,Anatum,347,18,0.9065,17,2,2.0
+AMP,Enteritidis,338,34,0.943,37,2,3.0
+AMP,Heidelberg,343,116,0.9961,117,0,0.0
+AMP,Infantis,218,46,0.9746,44,2,2.0
+AMP,Kentucky,249,43,1.0,43,0,0.0
+AMP,Montevideo,129,9,1.0,9,0,0.0
+AMP,Newport,159,58,1.0,57,1,1.0
+AMP,Saintpaul,338,202,0.9878,199,4,4.0
+CHL,Anatum,344,4,0.7728,4,2,2.0
+CHL,Enteritidis,336,2,1.0,4,0,0.0
+CHL,Heidelberg,338,7,0.9469,7,0,3.0
+CHL,Infantis,211,33,0.5787,37,0,19.0
+CHL,Kentucky,249,0,,0,0,0.0
+CHL,Montevideo,129,2,0.9961,2,0,1.0
+CHL,Newport,159,51,0.9998,51,0,1.0
+CHL,Saintpaul,333,0,,0,0,0.0

@@ -1,0 +1,17 @@
+{
+  "n_nodes": 810,
+  "n_edges": 19461,
+  "operator": "D^-1/2 (A+I) D^-1/2 over the fixed 810 protein graph",
+  "protocol": {
+    "repeats": 5,
+    "folds": 5,
+    "seed": 42,
+    "C": 1.0,
+    "selection": "repeated CV inside train only"
+  },
+  "source_sha256": {
+    "string_edges.csv": "26eb192b0d7e953af7470294d3100745b6969dad4f7edcce2a5ea84d3c8caa16",
+    "gene_protein_mapping.csv": "02ebdccdcab625838e795f54a8dd158112a56b4ccde70c8d13aece4f483b10c6",
+    "splits.json": "c8396ab607accb052d5dcbc2a090bef9fcb4065085c3eb8fa2575f8b55ef1412"
+  }
+}

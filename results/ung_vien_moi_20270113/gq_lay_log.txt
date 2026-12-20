@@ -1,0 +1,17 @@
+00:26:47 ung vien: 9
+00:26:48 biosample SAMN04014667: 3030 ky tu
+00:26:50 biosample SAMN04255261: 8824 ky tu
+00:26:51 biosample SAMN04256006: 2856 ky tu
+00:26:52 biosample SAMN04255355: 3003 ky tu
+00:26:54 biosample SAMN03269371: 8440 ky tu
+00:26:55 biosample SAMN04255354: 2971 ky tu
+00:26:56 biosample SAMN02766962: 2604 ky tu
+00:26:58 biosample SAMN04224385: 8676 ky tu
+00:26:59 biosample SAMN04255121: 8842 ky tu
+00:27:00 xong BioSample
+00:27:00 hai ung vien manh nhat: ['590.15405', '590.16351'] (so o phan biet {'590.15405': 17, '590.16351': 13})
+00:27:10 doc tho 590.15405 luot SRR4019217: bat dau
+00:29:47 loi doc tho 590.15405 urllib.error.URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+00:29:49 doc tho 590.16351 luot SRR1299356: bat dau
+00:33:52 doc tho 590.16351: xong, 659082 doc dung, chuan mdsAB 0.0775
+00:33:52 XONG

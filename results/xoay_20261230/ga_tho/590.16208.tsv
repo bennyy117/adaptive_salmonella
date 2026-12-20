@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3111277	PRJNA295247	SAMN04415632				Homo sapiens	Lib119821	590.16208	doi_chung	SRR3111268
+SRR3111264	PRJNA183850	SAMN04224329	18:z4,z23:-		NY-N20003	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111276	PRJNA183850	SAMN04224342	Kentucky		NY-N20015	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica subsp. enterica serovar Kentucky Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111278	PRJNA295247	SAMN04416875				Homo sapiens	Lib119860	590.16208	doi_chung	SRR3111268
+SRR3111279	PRJNA295247	SAMN04415774				Homo sapiens	Lib120303	590.16208	doi_chung	SRR3111268
+SRR3111261	PRJNA183850	SAMN04224326	Kentucky		NY-N19999	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica subsp. enterica serovar Kentucky Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111269	PRJNA183850	SAMN04224334	Kentucky		NY-N20008	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica subsp. enterica serovar Kentucky Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111271	PRJNA183850	SAMN04224336	4,[5],12:i:-		NY-N20010	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	Salmonella enterica subsp. enterica serovar I 4,5,12:i:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111272	PRJNA183850	SAMN04224337	Heidelberg		NY-N20011	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111273	PRJNA183850	SAMN04224339	Heidelberg		NY-N20012	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111258	PRJNA295247	SAMN04416475				Homo sapiens	Lib119894	590.16208	doi_chung	SRR3111268
+SRR3111280	PRJNA295247	SAMN04416814				Homo sapiens	Lib119740	590.16208	doi_chung	SRR3111268
+SRR3111263	PRJNA183850	SAMN04224328	4,12:i:-		NY-N20001	Salmonella enterica subsp. enterica serovar 4,12:i:-	Salmonella enterica subsp. enterica serovar I 4,12:i:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111266	PRJNA183850	SAMN04224331	Braenderup		NY-N20005	Salmonella enterica subsp. enterica serovar Braenderup	Salmonella enterica subsp. enterica serovar Braenderup Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111268	PRJNA183850	SAMN04224333	Saintpaul		NY-N20007	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111259	PRJNA295247	SAMN04416796				Homo sapiens	Lib119685	590.16208	doi_chung	SRR3111268
+SRR3111260	PRJNA295247	SAMN04416398				Homo sapiens	Lib119747	590.16208	doi_chung	SRR3111268
+SRR3111265	PRJNA183850	SAMN04224330	Saintpaul		NY-N20004	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111267	PRJNA183850	SAMN04224332	18:z4,z23:-		NY-N20006	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111274	PRJNA183850	SAMN04224340	Saintpaul		NY-N20013	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111275	PRJNA183850	SAMN04224341	18:z4,z23:-		NY-N20014	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111256	PRJNA176848	SAMN02597364			RNS 08.23.3.1.A	Dickeya solani RNS 08.23.3.1.A		590.16208	doi_chung	SRR3111268
+SRR3111257	PRJNA295247	SAMN04415836				Homo sapiens	Lib119851	590.16208	doi_chung	SRR3111268
+SRR3111262	PRJNA183850	SAMN04224327	Heidelberg		NY-N20000	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.16208	doi_chung	SRR3111268
+SRR3111270	PRJNA183850	SAMN04224335	18:z4,z23:-		NY-N20009	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.16208	doi_chung	SRR3111268

@@ -1,0 +1,21 @@
+mo_hinh,thuoc,n,R,ngan_sach,FN_luat,FN_ns
+da cong bo,AMP,234,40,38,2,15.0
+da cong bo,AUG,221,15,14,1,12.0
+da cong bo,AXO,234,14,14,0,13.0
+da cong bo,CHL,231,22,20,2,9.0
+da cong bo,FOX,232,12,12,0,10.0
+chuan hoa readout,AMP,234,40,38,2,13.0
+chuan hoa readout,AUG,221,15,14,1,9.0
+chuan hoa readout,AXO,234,14,14,0,3.0
+chuan hoa readout,CHL,231,22,20,2,5.0
+chuan hoa readout,FOX,232,12,12,0,6.0
+CF,AMP,234,40,38,2,13.0
+CF,AUG,221,15,14,1,6.0
+CF,AXO,234,14,14,0,7.0
+CF,CHL,231,22,20,2,5.0
+CF,FOX,232,12,12,0,5.0
+CL,AMP,234,40,38,2,2.0
+CL,AUG,221,15,14,1,1.0
+CL,AXO,234,14,14,0,0.0
+CL,CHL,231,22,20,2,2.0
+CL,FOX,232,12,12,0,0.0

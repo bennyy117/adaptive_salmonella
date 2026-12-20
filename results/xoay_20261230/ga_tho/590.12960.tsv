@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2047283	PRJNA212117	SAMN03755226	1/2a		PNUSAL001429	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047284	PRJNA285379	SAMN03743705				human gut metagenome	The V3->V1 region of 16S ribosomal subunit gene	590.12960	doi_chung	SRR2047291
+SRR2047286	PRJNA212117	SAMN03755228			2015L-6260	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047297	PRJNA186035	SAMN03573240			CFSAN032538	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02824 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047298	PRJNA186035	SAMN03573239			CFSAN032537	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02823 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047299	PRJNA186035	SAMN03573241			CFSAN032539	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02825 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047303	PRJNA186035	SAMN03573246			CFSAN032544	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02830 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047280	PRJNA212117	SAMN03755223			2015L-6232	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047287	PRJNA212117	SAMN03755229			2015L-6211	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047288	PRJNA212117	SAMN03755230	1/2a		PNUSAL001446	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047293	PRJNA186035	SAMN03487673			CFSAN032347	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02774 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047294	PRJNA186035	SAMN03487675			CFSAN032349	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02776 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047296	PRJNA186035	SAMN03573238			CFSAN032536	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02822 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047302	PRJNA186035	SAMN03573243			CFSAN032541	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02827 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047289	PRJNA183851	SAMN03291607	Kentucky		WAPHL_SAL-A00778	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. WAPHL_SAL-A00778 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047291	PRJNA183851	SAMN03291609	Enteritidis		WAPHL_SAL-A00780	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. WAPHL_SAL-A00780 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047279	PRJNA212117	SAMN03755222	4b		PNUSAL001438	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047282	PRJNA212117	SAMN03755225			USA:SC	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047292	PRJNA186035	SAMN03487674			CFSAN032348	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02775 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047290	PRJNA183851	SAMN03291608	Kentucky		WAPHL_SAL-A00779	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. WAPHL_SAL-A00779 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047285	PRJNA212117	SAMN03755227	4b		PNUSAL001444	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047300	PRJNA186035	SAMN03573242			CFSAN032540	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02826 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047281	PRJNA212117	SAMN03755224	not typed		2015L-6259	Listeria monocytogenes	NexteraXT	590.12960	doi_chung	SRR2047291
+SRR2047295	PRJNA186035	SAMN03487676			CFSAN032350	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02777 shotgun	590.12960	doi_chung	SRR2047291
+SRR2047301	PRJNA186035	SAMN03573244			CFSAN032542	Salmonella enterica	Salmonella enterica str. IEH-NGS-SAL-02828 shotgun	590.12960	doi_chung	SRR2047291

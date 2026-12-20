@@ -1,0 +1,27 @@
+AI4. hai thuoc nang nhat ganh bao nhieu khoang cach AP cua L2 (ban goc: AXO va FOX, 42,3%)
+  [L2] lech lon nhat so voi ai_by_drug.csv: kc 0.00000 | AP 0.00000
+  [L2] ['AXO', 'FOX'] ganh 0.0709 tren 0.1676 = 42.3%
+  theo thuoc: AMP +0.0088 | AUG +0.0149 | AXO +0.0372 | CHL +0.0316 | FIS +0.0153 | FOX +0.0337 | TET +0.0260
+  [L1] lech lon nhat so voi ai_by_drug.csv: kc 0.00000 | AP 0.00000
+
+AI5. L1 o ngan sach bang luat: vuot tru cat co khong qua 3 o
+  -1.5 o -> dat
+
+AJ4. hoi quy ti le bo sot (L2) theo n_duong va phan_nam_lon da chuan hoa (ban goc: +0,1807 [+0,0426; +0,2471])
+  he so: hang so +0.2698 | n_duong -0.1408 | phan_nam_lon +0.1807
+  bootstrap nhu ban goc: phan_nam_lon [+0.0426; +0.2471] | n_duong [-0.2382; -0.0832]
+  KHONG co hai o Anatum (22 o, chuan hoa lai): phan_nam_lon +0.0768 [-0.0232; +0.1686] | n_duong -0.1332
+  bootstrap theo 8 cum (serovar, chieu): phan_nam_lon [+0.0063; +0.2408]
+  phan_nam_lon cua hai o Anatum: [0.9846, 0.9846] ; lon nhat trong 22 o con lai: 0.6000
+
+C5 phu. Spearman tinh thang tu aj_dau_hieu.csv CUA BAN GOC (khong qua ban tinh lai cua toi):
+  [L2] viet tay -0.7645 | scipy -0.7645 (p = 1.4e-05)
+  [L1] viet tay -0.1436 | scipy -0.1436 (p = 0.5)
+
+C2 phu. Phan khoang cach AP cua L2 nam TREN tung moc recall (10 hat chot truoc):
+  tren 0,5: 102.6% | tren 0,7: 84.5% | tren 0,8: 70.5% | tren 0,9: 37.2%
+
+Ghi chu ve chot truoc. 70 gia tri AP cua L1 ma AI1 dung da nam san trong ac_branches.csv (dot AC, truoc ban chot truoc AI):
+  70 dong ghep | lech lon nhat ap_cat_co 0.0000 | ap_vuot 0.0000 | tb khoang cach tu ac_branches.csv +0.0026
+  (tac gia van doan sai AI1 va AI4, nen khong co dau hieu la da xem truoc; ghi chu nay chi noi rang cac du doan
+   ay, cung nhu AJ1, AJ2, AJ3, AJ6 dung lai duoc tu ag_external_era.csv, khong phai phep kiem tren du lieu moi.)

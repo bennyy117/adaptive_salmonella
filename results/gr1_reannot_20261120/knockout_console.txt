@@ -1,0 +1,96 @@
+===== A3.1 / A3.3 ben trong cohort ngoai, 39 o =====
+                        ap      f1     vme
+arm      condition                        
+a_full   clean      0.9537  0.8787  0.1189
+         knockout3  0.9530  0.7738  0.2607
+c_causal clean      0.8991  0.8867  0.1183
+         knockout3  0.8991  0.8867  0.1183
+d_masked clean      0.9572  0.8661  0.1282
+         knockout3  0.9537  0.8689  0.1308
+condition   clean  knockout3
+drug                        
+AMP        0.0526     0.1800
+AUG        0.0288     0.0288
+AXO        0.2300     0.2300
+CHL        0.5494     0.4557
+FIS        0.0224     0.7616
+FOX        0.0053     0.0053
+TET        0.0348     0.1026
+AP a_full - d_masked = -0.0035, dao dau p 0.6081
+AP d_masked - c_causal = +0.0581, dao dau p 0.0013
+
+===== A3.2 ban do do gion, du 31 ho: ba ho lam VME tang nhieu nhat =====
+AMP floR +0.1078; qac +0.0972; tet +0.0852
+AUG aac +0.0000; aadA +0.0000; tet +0.0000
+AXO floR +0.0000; aadA +0.0000; tet +0.0000
+CHL sul +0.0618; aadA +0.0185; blaCMY +0.0044
+FIS qac +0.2483; ant +0.0217; blaCMY +0.0098
+FOX aac +0.0000; aadA +0.0000; tet +0.0000
+TET qac +0.0236; aph +0.0088; floR +0.0048
+che cot, cung ban do, gia tri lon nhat moi thuoc:
+drug
+AMP    0.0453
+AUG    0.0000
+AXO    0.0098
+CHL    0.0182
+FIS    0.0742
+FOX    0.0000
+TET    0.0077
+
+===== A3.3c chuyen vao Typhimurium =====
+arm   a_full  c_causal  d_masked
+drug                            
+AMP   0.4573    0.0704    0.0704
+AUG   0.0704    0.0704    0.0704
+AXO   0.0563    0.0423    0.0423
+CHL   0.0261    0.0261    0.0261
+FIS   0.6280    0.0386    0.0676
+FOX   0.0317    0.0317    0.0317
+TET   0.0513    0.0513    0.0513
+arm   a_full  c_causal  d_masked
+drug                            
+AMP   0.9471    0.9500    0.9501
+AUG   0.9717    0.9341    0.9706
+AXO   0.9715    0.9735    0.9731
+CHL   0.9818    0.9765    0.9767
+FIS   0.9582    0.9539    0.9537
+FOX   0.9737    0.9700    0.9700
+TET   0.9538    0.9522    0.9515
+              ap      f1     vme
+arm                             
+a_full    0.9654  0.8701  0.1887
+c_causal  0.9586  0.9743  0.0473
+d_masked  0.9637  0.9685  0.0514
+
+===== A3.4 duong cong nhanh B, sul va =====
+vme
+budget       175     350     700    1400     all
+arm                                             
+a_full    0.2978  0.1897  0.1421  0.1308  0.1189
+c_causal  0.1950  0.1334  0.1325  0.1311  0.1183
+d_masked  0.1336  0.1322  0.1370  0.1265  0.1282
+ap
+budget       175     350     700    1400     all
+arm                                             
+a_full    0.9289  0.9411  0.9460  0.9515  0.9537
+c_causal  0.8743  0.8741  0.8822  0.8941  0.8991
+d_masked  0.9419  0.9456  0.9477  0.9514  0.9572
+f1
+budget       175     350     700    1400     all
+arm                                             
+a_full    0.7462  0.8356  0.8670  0.8701  0.8787
+c_causal  0.8140  0.8750  0.8754  0.8764  0.8867
+d_masked  0.8671  0.8635  0.8622  0.8649  0.8661
+muc giam VME 175 -> tat ca: du 31 ho 0.1790, chi nhan qua 0.0767
+
+===== phan xu A3 =====
+       code   value  passed                       rule
+   A3.1_vme  0.2607    True                    >= 0.25
+    A3.1_ap  0.0007    True                     < 0.03
+      A3.3a -0.0035    True                    < 0.015
+      A3.3b  0.1308    True                    <= 0.16
+      A3.3d  0.0581    True                    >= 0.03
+       A3.2  0.0000   False >= 4 thuoc co ant dung dau
+      A3.3c  0.0514    True                    <= 0.08
+A3.4_vme175  0.1950    True                    <= 0.20
+  A3.4_giam  0.0767   False                    <= 0.06

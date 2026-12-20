@@ -1,0 +1,63 @@
+ngoai: 2518 bo gen | mang sul 444 | so allele sul {1.0: 412, 2.0: 32}
+============================== AE1 ti le khang theo so allele sul mang theo
+          n    R       p      lo      hi
+n_sul                                   
+0.0    1453   11  0.0076  0.0042  0.0135
+1.0     228  218  0.9561  0.9212  0.9760
+2.0      28   26  0.9286  0.7735  0.9802
+AE1 du doan: hai allele kháng nhieu hon mot allele tu 5 diem -> -0.0275 -> TRUOT
+============================== AE2 va AE6 nam thang khong dung nhan, tren 6 o cua FIS
+FIS: 6 o, 241 ca khang tren 1253 nhan
+  mo hinh tru luat nhi phan: +0.0365 [+0.0037; +0.0875]
+       thang  LR_tru_thang     lo     hi  dong_duoc  duong
+sul_roi_khac        0.0137 0.0024 0.0318      0.623      5
+  dem_allele        0.0151 0.0026 0.0339      0.585      4
+  dem_tat_ca        0.0177 0.0030 0.0357      0.514      5
+ dem_ho_khac        0.0177 0.0030 0.0357      0.514      5
+     dem_sul        0.0427 0.0071 0.1041     -0.170      5
+AE2 du doan: dem_sul dong tu mot nua phan du +0,0177, tuc LR tru thang khong qua +0,009 -> +0.0427 -> TRUOT
+AE6 du doan: thang tot nhat dong tu 60 phan tram cho hon day du -> sul_roi_khac dong 62.3% -> dat
+============================== AE3 mo hinh co tim ra co che thu hai cho sulfisoxazole khong
+   serovar  n_co_sul  R_co_sul  auc_co_sul  n_khong_sul  R_khong_sul  auc_khong_sul
+Heidelberg      77.0      75.0      0.7233        234.0          2.0         0.9310
+  Infantis      31.0      30.0      0.8667        116.0          0.0            NaN
+  Kentucky      10.0      10.0         NaN        231.0          0.0            NaN
+Montevideo      16.0      12.0      0.8750        105.0          0.0            NaN
+   Newport      49.0      49.0         NaN         80.0          2.0         0.5321
+ Saintpaul      61.0      60.0      1.0000        243.0          1.0         0.8182
+gop 6 o: khong mang sul n=1009 R=5 AUC=0.5572 | mang sul n=244 R=236 AUC=0.6221
+AE3 du doan: AUC trong nhom khong mang sul duoi 0,70 -> 0.5572 -> dat
+mười họ có trọng số lớn nhất ở FIS (fit trên toàn cohort ngoài, chỉ để đọc):
+sul        5.638
+aadA       2.133
+aph        1.002
+floR       0.977
+ant        0.957
+blaHERA    0.909
+dfrA       0.853
+blaCMY     0.428
+cmlA       0.227
+blaOXA     0.209
+============================== AE4 bo o serovar co loi nhat cho mo hinh
+   serovar   n  R  ap_LR  ap_luat    hieu
+Montevideo 121 12 0.9614   0.8002  0.1611
+  Infantis 147 30 0.9955   0.9718  0.0237
+Heidelberg 311 77 0.9846   0.9618  0.0228
+ Saintpaul 304 61 0.9930   0.9744  0.0186
+  Kentucky 241 10 1.0000   1.0000  0.0000
+   Newport 129 51 0.9772   0.9845 -0.0074
+AE4 du doan: bo o co loi nhat (Montevideo) thi van duong -> +0.0115 [+0.0001; +0.0223] -> dat
+============================== AE5 cohort noi bo Typhimurium, 5 lop ngau nhien
+noi bo: n=1167 R=207 | AP mo hinh 0.9646 | AP luat nhi phan 0.9556
+  AP dem_ho_khac: 0.9618 (mo hinh tru thang +0.0029)
+  AP dem_sul: 0.9498 (mo hinh tru thang +0.0148)
+  AP dem_tat_ca: 0.9618 (mo hinh tru thang +0.0029)
+  AP sul_roi_khac: 0.9618 (mo hinh tru thang +0.0028)
+  AP dem_allele: 0.9589 (mo hinh tru thang +0.0058)
+AE5 du doan: cho hon o noi bo duoi +0,02 -> +0.0090 -> dat
+noi bo, ti le khang theo so allele sul:
+         n    R       p
+n_sul                  
+0.0    962    7  0.0073
+1.0    195  190  0.9744
+2.0     10   10  1.0000

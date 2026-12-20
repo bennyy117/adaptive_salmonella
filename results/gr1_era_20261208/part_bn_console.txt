@@ -1,0 +1,104 @@
+1167 bo gen | accessory sau loc 4073 cot | ho gene 30 cot
+tam ho beta lactamase: blaCARB, blaCMY, blaCTX-M, blaFOX, blaHERA, blaOXA, blaSHV, blaTEM
+so bo gen mang: blaCARB 73, blaCMY 66, blaCTX-M 2, blaFOX 1, blaHERA 1, blaOXA 1, blaSHV 1, blaTEM 48
+  (a) accessory: 4073 cot
+  (b) ho gene 30: 30 cot
+  (c) accessory cong bla: 4081 cot
+  (d) ho gene bo bla: 22 cot
+
+============================== muc phat thoi ky, gop nhom thuoc
+            khong_gian phat  bla4_cu  bla4_moi  dc3_cu  dc3_moi
+         (a) accessory   l2   0.1754    0.0000  0.0785   0.0145
+         (a) accessory   l1   0.0058    0.0687  0.0207   0.0291
+        (b) ho gene 30   l2   0.0000    0.0043  0.0000   0.0000
+        (b) ho gene 30   l1   0.0000    0.0000  0.0000   0.0000
+(c) accessory cong bla   l2   0.1754   -0.0086  0.0785   0.0073
+(c) accessory cong bla   l1   0.0058    0.0129  0.0207   0.0218
+    (d) ho gene bo bla   l2   0.0409   -0.0043 -0.0041   0.0000
+    (d) ho gene bo bla   l1   0.0117    0.0000  0.0000   0.0000
+
+============================== muc phat theo tung thuoc, thoi ky cu, L2
+     (a) accessory  (b) ho gene 30  (c) accessory cong bla  (d) ho gene bo bla
+AMP         0.0928             0.0                  0.1031              0.1031
+AUG         0.2963             0.0                  0.2593             -0.0370
+AXO         0.3077             0.0                  0.2692             -0.0385
+CHL         0.0612             0.0                  0.0612             -0.0204
+FIS         0.0700             0.0                  0.0700              0.0000
+FOX         0.2381             0.0                  0.2857             -0.0476
+TET         0.0968             0.0                  0.0968              0.0000
+
+============================== he so cua tam cot beta lactamase o khong gian (c)
+phat thuoc thoi_ky  bla_duong  bla_lon_nhat  cot_khac_bla_lon_nhat ho_lon_nhat
+  l2   AMP      cu          5        0.7177                 0.3827      blaTEM
+  l1   AMP      cu          3        6.9095                 2.9090      blaTEM
+  l2   AMP     moi          5        0.4319                 0.5759      blaCMY
+  l1   AMP     moi          3        5.6037                 1.8872      blaTEM
+  l2   AUG      cu          3        0.4195                 0.4148      blaCMY
+  l1   AUG      cu          2        4.3207                 2.6922      blaCMY
+  l2   AUG     moi          2        0.4600                 0.4600      blaCMY
+  l1   AUG     moi          1        2.0367                 3.7488      blaCMY
+  l2   AXO      cu          4        0.3923                 0.3870      blaCMY
+  l1   AXO      cu          1        3.9372                 4.6465      blaCMY
+  l2   AXO     moi          3        0.4500                 0.4500      blaCMY
+  l1   AXO     moi          1        3.1194                 2.3882      blaCMY
+  l2   CHL      cu          5        0.2686                 0.3791     blaCARB
+  l1   CHL      cu          1        3.0100                 2.4157     blaCARB
+  l2   CHL     moi          5        0.1515                 0.4673      blaTEM
+  l1   CHL     moi          0        0.0000                 5.1904     blaCARB
+  l2   FIS      cu          5        0.4927                 0.3633      blaTEM
+  l1   FIS      cu          2        2.5698                 2.3208      blaTEM
+  l2   FIS     moi          5        0.2413                 0.4416      blaTEM
+  l1   FIS     moi          1        1.3837                 2.1912      blaTEM
+  l2   FOX      cu          3        0.3876                 0.3835      blaCMY
+  l1   FOX      cu          1        5.0381                 1.7484      blaCMY
+  l2   FOX     moi          1        0.3612                 0.3612      blaCMY
+  l1   FOX     moi          1        4.4978                 3.5751      blaCMY
+  l2   TET      cu          3        0.2297                 0.6966     blaCARB
+  l1   TET      cu          2        1.7598                 3.8952     blaCARB
+  l2   TET     moi          4        0.1714                 0.5143     blaCARB
+  l1   TET     moi          0        0.0000                 4.6984     blaCARB
+
+============================== cham du doan
+BN1 du doan: them tam cot cat muc phat cua bon thuoc beta lactam it nhat mot nua -> +0.1754 sang +0.1754 (0.0 phan tram) -> TRUOT
+BN2 du doan: bo tam cot khoi ma tran 30 lam muc phat tang it nhat 0,05 -> +0.0000 sang +0.0409 (+0.0409) -> TRUOT
+BN3 du doan: o (c) voi L1, cot bla duoc chon he so duong o it nhat 3 trong 4 thuoc beta lactam -> 4 (AMP 3 cot, lon nhat blaTEM 6.9095, AUG 2 cot, lon nhat blaCMY 4.3207, AXO 1 cot, lon nhat blaCMY 3.9372, FOX 1 cot, lon nhat blaCMY 5.0381) -> dat
+BN4 du doan: ba thuoc doi chung doi duoi 0,03 giua (a) va (c) -> +0.0785 sang +0.0785 (0.0000) -> dat
+BN5 du doan: hieu 'co co che' lon hon hieu 'so chieu' -> co che +0.0205 (khong 0.1082 tru co 0.0877), so chieu +0.1550 (nhieu 0.1754 tru it 0.0205) -> TRUOT
+BN6 du doan: khong khong gian nao bo sot it hon 0,0702 cua luat o thoi ky cu -> nho nhat 0.0775 (('(b) ho gene 30', 'l1')) -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) bo sot gop bay thuoc, thoi ky cu, hai nhanh, bon khong gian (L2):
+   (a) accessory: chia ngau nhien 0.1477 | vuot thoi ky 0.2663 | muc phat +0.1186
+   (b) ho gene 30: chia ngau nhien 0.0823 | vuot thoi ky 0.0823 | muc phat +0.0000
+   (c) accessory cong bla: chia ngau nhien 0.1404 | vuot thoi ky 0.2591 | muc phat +0.1186
+   (d) ho gene bo bla: chia ngau nhien 0.2155 | vuot thoi ky 0.2300 | muc phat +0.0145
+(b) dot P bao: ma tran accessory +0,173 (dot S sua thanh +0,115 gop), ma tran 30 cot +0,010
+(c) muc phat cua bon thuoc beta lactam o bon khong gian, L1:
+   (a) accessory: cu +0.0058 | moi +0.0687
+   (b) ho gene 30: cu +0.0000 | moi +0.0000
+   (c) accessory cong bla: cu +0.0058 | moi +0.0129
+   (d) ho gene bo bla: cu +0.0117 | moi +0.0000
+
+============================== GIA THUYET DEM QUA BI BAC, va cho nham la o dau
+       R  muc_phat  cot_co_che
+FOX   21    0.2381           0
+AXO   26    0.3077           0
+AUG   27    0.2963           0
+CHL   49    0.0612           1
+TET   93    0.0968           3
+AMP   97    0.0928           0
+FIS  100    0.0700           2
+
+tuong quan hang Spearman voi muc phat: so ca khang -0.679 (p 0.0938) | so cot co che -0.571 (p 0.1802)
+Dem qua em doc cot co che la nguyen nhan. Nhung bon thuoc beta lactam cung chinh la bon thuoc
+it ca khang nhat o thoi ky cu (FOX 21, AXO 26, AUG 27, AMP 97) con ba thuoc doi chung thi nhieu
+(CHL 49, TET 93, FIS 100). Hai bien trung nhau gan het, va phep thu dem nay cho thay bien that su
+khong phai cot co che: them cot vao ma tran accessory doi muc phat dung 0,0000.
+
+Dieu con dung sau dem nay:
+ 1. Bo tam cot bla khoi ma tran 30 cot lam muc phat cua bon thuoc beta lactam tu 0,0000 len 0,0409,
+    nen o khong gian it chieu thi co che CO vai tro, chi la nho hon nguong 0,05 em chot.
+ 2. O khong gian 4.081 cot, L1 van chon cot bla voi he so duong o ca bon thuoc beta lactam
+    (blaTEM 6,91 cho AMP; blaCMY 4,32 cho AUG; 3,94 cho AXO; 5,04 cho FOX), nhung L1 von da gan
+    nhu khong bi phat (+0,0058), nen viec no chon duoc khong cuu duoc L2.
+ 3. Muc phat van la hien tuong cua L2 tren khong gian nhieu chieu, dung nhu dot AY va BB da noi.

@@ -1,0 +1,79 @@
+C:\Users\naryl\AppData\Roaming\Python\Python313\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+C:\Users\naryl\AppData\Roaming\Python\Python313\site-packages\sklearn\linear_model\_logistic.py:1403: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', l1_ratio set to a float between 0 and 1 instead of penalty='elasticnet', and C=np.inf instead of penalty=None.
+  warnings.warn(
+nua A (9 thuoc): AMP AUG AXO CHL FIS FOX TET NAL GEN
+nua B (7 thuoc): TIO CTX SXT TMP AZM KAN STR
+
+============================== phep thu chinh, bo gen MANG allele
+
+bo sot nua A doan bo sot nua B
+                co bo sot B  khong bo sot B
+co bo sot A               4              10
+khong bo sot A            7             577
+  ti so chenh 32.971 | p Fisher 0.00006 | n = 598
+  ti le bo gen co bo sot o B: khi co bo sot o A 0.2857 | khi khong 0.0120
+
+bao nham nua A doan bao nham nua B
+                  co bao nham B  khong bao nham B
+co bao nham A                25                37
+khong bao nham A             54              1227
+  ti so chenh 15.353 | p Fisher 0.00000 | n = 1343
+
+chieu nguoc: bo sot nua B doan bo sot nua A
+                co bo sot A  khong bo sot A
+co bo sot B               4               7
+khong bo sot B           10             577
+  ti so chenh 32.971 | p Fisher 0.00006 | n = 598
+
+============================== nhom TRONG allele (khong vao phep thu chinh)
+
+bo sot nua A doan bo sot nua B, bo gen trong allele
+                co bo sot B  khong bo sot B
+co bo sot A               6               0
+khong bo sot A            0               0
+  ti so chenh nan | p Fisher 1.00000 | n = 6
+  bo gen trong allele: 984 | tong o khang 50 | tong o bo sot 50 | bang nhau: True
+
+============================== hoi quy logistic co chinh so o khang va so allele (bo gen mang allele)
+he so sot_A               5.6593
+he so log_duB             6.5039
+he so log_allele         -4.9555
+thong ke ti so hop ly    17.2993
+p                         0.0000
+
+============================== cham du doan
+BC1 du doan: bo gen mang allele co bo sot o nua A thi ti le bo sot o nua B cao hon, p duoi 0,05 -> 0.2857 so voi 0.0120, p 0.00006 -> dat
+BC2 du doan: ti so chenh tu 3 -> 32.971 -> dat
+BC3 du doan: dieu tuong tu dung cho bao nham, p duoi 0,05 -> ti so chenh 15.353, p 0.00000 -> dat
+BC4 du doan: trong hoi quy co chinh, he so cua bo sot A duong voi p duoi 0,05 -> he so +5.6593, p 0.00003 -> dat
+BC5 (khong phai phep thu moi) du doan: voi nhom trong allele, moi o khang deu la o bo sot -> True -> dat
+BC6 du doan: chieu nguoc cung cho p duoi 0,05 -> p 0.00006 -> dat
+
+============================== bo gen MANG allele sai o ca hai nua
+  590.12278 | Infantis | bo sot A: AMP AXO | bo sot B: TIO SXT | allele: aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+  590.12579 | Anatum | bo sot A: TET | bo sot B: STR | allele: dfrA14
+  192955.369 | Kentucky | bo sot A: AXO FOX | bo sot B: KAN | allele: aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+  58712.82 | Anatum | bo sot A: AMP AXO CHL FIS TET NAL GEN | bo sot B: STR | allele: dfrA51
+
+bo gen MANG allele bao nham o ca hai nua: 25
+  590.14940 | Saintpaul | bao nham A: AXO FOX TET | bao nham B: TIO
+  611.49 | Heidelberg | bao nham A: GEN | bao nham B: STR
+  28901.9101 | Montevideo | bao nham A: GEN | bao nham B: STR
+  28901.766 | Infantis | bao nham A: GEN | bao nham B: STR
+  590.14659 | Enteritidis | bao nham A: AMP AXO FIS FOX TET | bao nham B: TIO
+  590.12893 | Heidelberg | bao nham A: AMP AXO FIS FOX TET | bao nham B: TIO
+  28901.8897 | Montevideo | bao nham A: FIS GEN | bao nham B: STR
+  595.68 | Infantis | bao nham A: FIS | bao nham B: SXT
+  595.102 | Infantis | bao nham A: CHL GEN | bao nham B: TMP KAN
+  595.104 | Infantis | bao nham A: CHL GEN | bao nham B: TMP STR
+  595.111 | Infantis | bao nham A: CHL GEN | bao nham B: TMP KAN
+  28901.2717 | Infantis | bao nham A: CHL | bao nham B: TMP STR
+  58712.78 | Anatum | bao nham A: AMP CHL FIS TET GEN | bao nham B: AZM
+  58712.65 | Anatum | bao nham A: AXO CHL FIS | bao nham B: TIO STR
+  58712.97 | Anatum | bao nham A: NAL | bao nham B: AZM
+
+============================== HAU NGHIEM, khong cham
+(a) nua B bi streptomycin chi phoi: 608 o khang tren 871 o khang cua nua B
+(b) bo streptomycin ra khoi nua B: ti so chenh inf, p 0.00066, n 214
+(c) so bo gen trong tung tap xet: bo sot mang allele 598, bao nham mang allele 1343, bo sot trong allele 6

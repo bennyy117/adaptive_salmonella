@@ -1,0 +1,93 @@
+{
+  "config": "M1_norm",
+  "drug": "AMP",
+  "moments": [
+    "mean"
+  ],
+  "normalize": true,
+  "weight_mode": "uniform",
+  "use_edges": true,
+  "best_epoch": 183,
+  "epochs": 200,
+  "seed": 7,
+  "tau_prior": 0.17034313082695007,
+  "parameters": 25601,
+  "elapsed_seconds": 1609.2780809402466,
+  "validation": {
+    "bce": 0.13044461709821326,
+    "auroc": 0.9489690721649484,
+    "average_precision": 0.9275315005727377,
+    "n": 117,
+    "n_pos": 20,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 17,
+      "fp": 1,
+      "fn": 3,
+      "tn": 96,
+      "precision": 0.9444444444444444,
+      "recall": 0.85,
+      "f1": 0.8947368421052632,
+      "accuracy": 0.9658119658119658,
+      "vme": 0.15,
+      "me": 0.010309278350515464
+    },
+    "at_prior": {
+      "threshold": 0.17034313082695007,
+      "tp": 18,
+      "fp": 4,
+      "fn": 2,
+      "tn": 93,
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1": 0.8571428571428571,
+      "accuracy": 0.9487179487179487,
+      "vme": 0.1,
+      "me": 0.041237113402061855
+    },
+    "max_probability": 0.998202919960022
+  },
+  "train": {
+    "bce": 0.19303266868433533,
+    "auroc": 0.9534765097818348,
+    "average_precision": 0.8589508240246144,
+    "n": 816,
+    "n_pos": 139,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 109,
+      "fp": 25,
+      "fn": 30,
+      "tn": 652,
+      "precision": 0.8134328358208955,
+      "recall": 0.7841726618705036,
+      "f1": 0.7985347985347986,
+      "accuracy": 0.9325980392156863,
+      "vme": 0.2158273381294964,
+      "me": 0.03692762186115214
+    },
+    "at_prior": {
+      "threshold": 0.17034313082695007,
+      "tp": 117,
+      "fp": 36,
+      "fn": 22,
+      "tn": 641,
+      "precision": 0.7647058823529411,
+      "recall": 0.841726618705036,
+      "f1": 0.8013698630136986,
+      "accuracy": 0.928921568627451,
+      "vme": 0.15827338129496402,
+      "me": 0.053175775480059084
+    },
+    "max_probability": 0.9991397857666016
+  },
+  "diagnostics": {
+    "head_units": 64,
+    "units_dead_on_all_graphs": 0,
+    "active_units_with_positive_output_weight": 31,
+    "positive_weight_units_dead": 0,
+    "sigmoid_final_bias": 0.46823540349754195,
+    "max_probability_cohort": 0.999228835105896
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

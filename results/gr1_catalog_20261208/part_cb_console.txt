@@ -1,0 +1,32 @@
+2518 bo gen | 30 cot | serovar ['Anatum', 'Enteritidis', 'Heidelberg', 'Infantis', 'Kentucky', 'Montevideo', 'Newport', 'Saintpaul']
+   ... AMP xong, 1s
+   ... AUG xong, 1s
+   ... AXO xong, 2s
+   ... CHL xong, 3s
+   ... FIS xong, 4s
+   ... FOX xong, 5s
+   ... TET xong, 6s
+   ... NAL xong, 7s
+   ... GEN xong, 8s
+
+============================== theo serovar giu lai, gop chin thuoc
+              n_tr  n_te  bd_nen  bd_trien_khai  loi_bo  loi_nn  loi_luat     nen  trien_khai    tang    ti_so    phat
+serovar                                                                                                               
+Anatum       13666  2300      31             10      26      27        30  0.0023      0.0043  0.0021   1.9167 -0.0004
+Enteritidis  13626  2340      38              2      34      32        32  0.0028      0.0009 -0.0019   0.3065  0.0009
+Heidelberg   13202  2764      53             35      49      16        16  0.0040      0.0127  0.0086   3.1542  0.0119
+Infantis     14393  1573      18             32      60      17        28  0.0013      0.0203  0.0191  16.2667  0.0273
+Kentucky     13912  2054      42              0       5       5         5  0.0030      0.0000 -0.0030   0.0000  0.0000
+Montevideo   14927  1039      41              0      20      20        20  0.0027      0.0000 -0.0027   0.0000  0.0000
+Newport      14715  1251      43              3       8       8         5  0.0029      0.0024 -0.0005   0.8206  0.0000
+Saintpaul    12893  2645      43              4      26      27        24  0.0033      0.0015 -0.0018   0.4534 -0.0004
+
+gop: bat dong nen 0.0028, trien khai 0.0054, ti so 1.941 | loi: mo hinh bo serovar 228, chia ngau nhien 152, luat 160
+Spearman muc tang bat dong voi muc phat serovar: 0.366
+
+============================== cham du doan
+CB1 du doan: ti so it nhat 1,5 -> 1.941 -> dat
+CB2 du doan: Spearman it nhat 0,5 -> 0.366 -> TRUOT
+CB3 du doan: serovar phat lon nhat (Infantis) cung tang bat dong lon nhat (Infantis) -> dat
+
+xong, 8s

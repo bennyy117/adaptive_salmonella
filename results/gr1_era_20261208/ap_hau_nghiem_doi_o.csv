@@ -1,0 +1,13 @@
+mo_hinh,cach,pham_vi,V0_sot_ma_cach_nay_bat,so_bo_gen_cua_o_bat_them,o_bat_them_ma_luat_goi_khang,V0_bat_ma_cach_nay_sot,ca_hai_cung_sot,o_nhay_sach_duoc_goi_V0,o_nhay_sach_duoc_goi_cach_nay
+L1,V1,huan moi kiem cu,1,1,1,0,11,17,16
+L1,V1,huan cu kiem moi,17,17,17,4,32,55,42
+L1,V1,gop hai chieu,18,18,18,4,43,72,58
+L1,V2,huan moi kiem cu,1,1,1,0,11,17,16
+L1,V2,huan cu kiem moi,14,14,14,2,35,55,43
+L1,V2,gop hai chieu,15,15,15,2,46,72,59
+L2,V1,huan moi kiem cu,6,4,6,8,29,42,46
+L2,V1,huan cu kiem moi,13,9,13,2,60,79,68
+L2,V1,gop hai chieu,19,13,19,10,89,121,114
+L2,V2,huan moi kiem cu,8,5,8,8,27,42,45
+L2,V2,huan cu kiem moi,12,10,12,3,61,79,70
+L2,V2,gop hai chieu,20,15,20,11,88,121,115

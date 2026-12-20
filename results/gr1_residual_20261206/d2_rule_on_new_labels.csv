@@ -1,0 +1,85 @@
+bien_the,chu_giai,thuoc,tap,n,R,FN,FP,VME,ME
+clsi,thong_nhat,AMP,(a) nhan lab 29/11,712,132,4,3,0.0303,0.0052
+clsi,thong_nhat,AMP,(b) o moi tu MIC,1409,394,7,5,0.0178,0.0049
+clsi,thong_nhat,AMP,"(c) Saintpaul, o moi",338,202,4,1,0.0198,0.0074
+clsi,thong_nhat,AUG,(a) nhan lab 29/11,428,53,1,0,0.0189,0.0
+clsi,thong_nhat,AUG,(b) o moi tu MIC,0,0,0,0,,
+clsi,thong_nhat,AUG,"(c) Saintpaul, o moi",0,0,0,0,,
+clsi,thong_nhat,AXO,(a) nhan lab 29/11,399,60,2,2,0.0333,0.0059
+clsi,thong_nhat,AXO,(b) o moi tu MIC,1408,117,6,25,0.0513,0.0194
+clsi,thong_nhat,AXO,"(c) Saintpaul, o moi",337,10,3,13,0.3,0.0398
+clsi,thong_nhat,CHL,(a) nhan lab 29/11,709,52,2,7,0.0385,0.0107
+clsi,thong_nhat,CHL,(b) o moi tu MIC,1390,47,0,1,0.0,0.0007
+clsi,thong_nhat,CHL,"(c) Saintpaul, o moi",333,0,0,0,,0.0
+clsi,thong_nhat,FIS,(a) nhan lab 29/11,411,68,6,5,0.0882,0.0146
+clsi,thong_nhat,FIS,(b) o moi tu MIC,1298,187,5,7,0.0267,0.0063
+clsi,thong_nhat,FIS,"(c) Saintpaul, o moi",304,61,1,1,0.0164,0.0041
+clsi,thong_nhat,FOX,(a) nhan lab 29/11,399,53,1,2,0.0189,0.0058
+clsi,thong_nhat,FOX,(b) o moi tu MIC,1398,106,1,4,0.0094,0.0031
+clsi,thong_nhat,FOX,"(c) Saintpaul, o moi",335,7,0,1,0.0,0.003
+clsi,thong_nhat,TET,(a) nhan lab 29/11,709,215,5,1,0.0233,0.002
+clsi,thong_nhat,TET,(b) o moi tu MIC,1401,659,14,9,0.0212,0.0121
+clsi,thong_nhat,TET,"(c) Saintpaul, o moi",338,227,4,3,0.0176,0.027
+clsi,NDARO_cu,AMP,(a) nhan lab 29/11,826,220,4,8,0.0182,0.0132
+clsi,NDARO_cu,AMP,(b) o moi tu MIC,1449,407,7,5,0.0172,0.0048
+clsi,NDARO_cu,AMP,"(c) Saintpaul, o moi",350,209,4,1,0.0191,0.0071
+clsi,NDARO_cu,AUG,(a) nhan lab 29/11,430,53,0,0,0.0,0.0
+clsi,NDARO_cu,AUG,(b) o moi tu MIC,0,0,0,0,,
+clsi,NDARO_cu,AUG,"(c) Saintpaul, o moi",0,0,0,0,,
+clsi,NDARO_cu,AXO,(a) nhan lab 29/11,505,78,4,2,0.0513,0.0047
+clsi,NDARO_cu,AXO,(b) o moi tu MIC,1449,124,7,27,0.0565,0.0204
+clsi,NDARO_cu,AXO,"(c) Saintpaul, o moi",349,10,3,15,0.3,0.0442
+clsi,NDARO_cu,CHL,(a) nhan lab 29/11,823,78,2,7,0.0256,0.0094
+clsi,NDARO_cu,CHL,(b) o moi tu MIC,1430,48,0,1,0.0,0.0007
+clsi,NDARO_cu,CHL,"(c) Saintpaul, o moi",345,0,0,0,,0.0
+clsi,NDARO_cu,FIS,(a) nhan lab 29/11,423,77,77,0,1.0,0.0
+clsi,NDARO_cu,FIS,(b) o moi tu MIC,1338,192,192,0,1.0,0.0
+clsi,NDARO_cu,FIS,"(c) Saintpaul, o moi",316,63,63,0,1.0,0.0
+clsi,NDARO_cu,FOX,(a) nhan lab 29/11,494,57,0,2,0.0,0.0046
+clsi,NDARO_cu,FOX,(b) o moi tu MIC,1439,112,1,4,0.0089,0.003
+clsi,NDARO_cu,FOX,"(c) Saintpaul, o moi",347,7,0,1,0.0,0.0029
+clsi,NDARO_cu,TET,(a) nhan lab 29/11,823,290,8,4,0.0276,0.0075
+clsi,NDARO_cu,TET,(b) o moi tu MIC,1441,675,15,11,0.0222,0.0144
+clsi,NDARO_cu,TET,"(c) Saintpaul, o moi",350,235,5,3,0.0213,0.0261
+chot,thong_nhat,AMP,(a) nhan lab 29/11,712,132,4,3,0.0303,0.0052
+chot,thong_nhat,AMP,(b) o moi tu MIC,1407,393,6,5,0.0153,0.0049
+chot,thong_nhat,AMP,"(c) Saintpaul, o moi",337,201,3,1,0.0149,0.0074
+chot,thong_nhat,AUG,(a) nhan lab 29/11,428,53,1,0,0.0189,0.0
+chot,thong_nhat,AUG,(b) o moi tu MIC,1409,123,15,3,0.122,0.0023
+chot,thong_nhat,AUG,"(c) Saintpaul, o moi",338,17,10,1,0.5882,0.0031
+chot,thong_nhat,AXO,(a) nhan lab 29/11,399,60,2,2,0.0333,0.0059
+chot,thong_nhat,AXO,(b) o moi tu MIC,1407,117,6,25,0.0513,0.0194
+chot,thong_nhat,AXO,"(c) Saintpaul, o moi",337,10,3,13,0.3,0.0398
+chot,thong_nhat,CHL,(a) nhan lab 29/11,709,52,2,7,0.0385,0.0107
+chot,thong_nhat,CHL,(b) o moi tu MIC,1410,47,0,2,0.0,0.0015
+chot,thong_nhat,CHL,"(c) Saintpaul, o moi",338,0,0,0,,0.0
+chot,thong_nhat,FIS,(a) nhan lab 29/11,411,68,6,5,0.0882,0.0146
+chot,thong_nhat,FIS,(b) o moi tu MIC,1294,187,5,7,0.0267,0.0063
+chot,thong_nhat,FIS,"(c) Saintpaul, o moi",303,61,1,1,0.0164,0.0041
+chot,thong_nhat,FOX,(a) nhan lab 29/11,399,53,1,2,0.0189,0.0058
+chot,thong_nhat,FOX,(b) o moi tu MIC,1409,106,1,6,0.0094,0.0046
+chot,thong_nhat,FOX,"(c) Saintpaul, o moi",338,7,0,1,0.0,0.003
+chot,thong_nhat,TET,(a) nhan lab 29/11,709,215,5,1,0.0233,0.002
+chot,thong_nhat,TET,(b) o moi tu MIC,1397,655,13,9,0.0198,0.0121
+chot,thong_nhat,TET,"(c) Saintpaul, o moi",338,227,4,3,0.0176,0.027
+chot,NDARO_cu,AMP,(a) nhan lab 29/11,826,220,4,8,0.0182,0.0132
+chot,NDARO_cu,AMP,(b) o moi tu MIC,1447,406,6,5,0.0148,0.0048
+chot,NDARO_cu,AMP,"(c) Saintpaul, o moi",349,208,3,1,0.0144,0.0071
+chot,NDARO_cu,AUG,(a) nhan lab 29/11,430,53,0,0,0.0,0.0
+chot,NDARO_cu,AUG,(b) o moi tu MIC,1450,129,15,3,0.1163,0.0023
+chot,NDARO_cu,AUG,"(c) Saintpaul, o moi",350,17,10,1,0.5882,0.003
+chot,NDARO_cu,AXO,(a) nhan lab 29/11,505,78,4,2,0.0513,0.0047
+chot,NDARO_cu,AXO,(b) o moi tu MIC,1448,124,7,27,0.0565,0.0204
+chot,NDARO_cu,AXO,"(c) Saintpaul, o moi",349,10,3,15,0.3,0.0442
+chot,NDARO_cu,CHL,(a) nhan lab 29/11,823,78,2,7,0.0256,0.0094
+chot,NDARO_cu,CHL,(b) o moi tu MIC,1450,48,0,2,0.0,0.0014
+chot,NDARO_cu,CHL,"(c) Saintpaul, o moi",350,0,0,0,,0.0
+chot,NDARO_cu,FIS,(a) nhan lab 29/11,423,77,77,0,1.0,0.0
+chot,NDARO_cu,FIS,(b) o moi tu MIC,1334,192,192,0,1.0,0.0
+chot,NDARO_cu,FIS,"(c) Saintpaul, o moi",315,63,63,0,1.0,0.0
+chot,NDARO_cu,FOX,(a) nhan lab 29/11,494,57,0,2,0.0,0.0046
+chot,NDARO_cu,FOX,(b) o moi tu MIC,1450,112,1,6,0.0089,0.0045
+chot,NDARO_cu,FOX,"(c) Saintpaul, o moi",350,7,0,1,0.0,0.0029
+chot,NDARO_cu,TET,(a) nhan lab 29/11,823,290,8,4,0.0276,0.0075
+chot,NDARO_cu,TET,(b) o moi tu MIC,1437,671,14,11,0.0209,0.0144
+chot,NDARO_cu,TET,"(c) Saintpaul, o moi",350,235,5,3,0.0213,0.0261

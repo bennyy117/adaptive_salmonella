@@ -1,0 +1,346 @@
+============================== du lieu
+1167 bo gen noi bo | 30 cot ho gene | khang NAL (token Nal trong s.pat): 28 | con lai coi la nhay: 1139
+cot NAL cua danh muc goc: ['qnr', 'gyrA', 'parC', 'oqx'] | cua danh muc sua 08/12: ['qnr', 'gyrA', 'parC', 'oqx'] (khong doi)
+cohort ngoai: 2518 bo gen | o NAL co nhan: 1839 | khang: 54
+
+============================== G0 cong kiem: NAL co duoc do moi nam khong
+ nam  n_bo_gen  khang_NAL  mang_gyrA_hoac_parC  trong_so_ay_khang_NAL  mang_gyrA  mang_parC  mang_qnr  mang_oqx  mang_gyrB
+2015       217          8                    1                      1          1          1         3         1          1
+2016       237          7                    1                      1          1          0        11         1          0
+2017       118          2                    1                      1          1          0         2         0          0
+2018       165          4                    2                      2          2          0         7         0          0
+2019       135          4                    3                      3          3          0         2         0          0
+2020       144          0                    0                      0          0          0         1         0          0
+2021       102          2                    0                      0          0          0         6         0          0
+2022        49          1                    0                      0          0          0         1         0          0
+CHU Y cach doc: 'khoi nam lien nhau o cuoi' = chuoi nam DAI NHAT tinh nguoc tu nam cuoi ma moi nam deu co 0 bo gen khang NAL; 'co tu 3 bo gen mang gyrA hoac parC' dem GOP ca khoi.
+khoi nam cuoi co 0 bo gen khang NAL: khong co (nam cuoi 2022 co 1 bo gen khang NAL)
+G0: cong KHONG kich (khong co khoi nam cuoi nao vua 0 bo gen khang NAL vua co tu 3 bo gen mang gyrA hoac parC). Giu ca 8 nam, 1167 bo gen.
+nam co 0 bo gen khang NAL (o bat ky dau): [2020] | nam 2020: 0 bo gen mang gyrA hoac parC, 1 mang qnr
+
+============================== cac tap chot truoc
+S20 (nFN > 0 trong C.genome_table, nhu AH4): 20 bo gen tren bang day du; 20 sau cong kiem
+khang (Concl == R) it nhat mot trong bay thuoc chinh: 248 bo gen | mang 0 tren 30 ho: 916 bo gen
+Z16 (khang it nhat mot thuoc chinh VA mang 0 tren 30 ho): dem ra 16 bo gen (ban chot truoc goi la 16) | trong S20: 16 | ngoai S20: 0
+S20 khong thuoc Z16: 4 bo gen (mang it nhat mot ho, hoac khong R thuoc chinh nao)
+nhom cho (khang it nhat mot thuoc chinh, khong thuoc S20): 228 bo gen, trong do 2015 va 2016: 102
+tap muc nen (0 ho, khong khang thuoc chinh nao): 900 bo gen
+luat NAL (qnr gyrA parC oqx) tren 1167 bo gen: khang 28 | bat dung 21 | bo sot 7 | bao nham 20 | nhay goi dung 1119   (dot L ghi 28 / 21 / 7 / 20)
+
+cac bo gen cua Z16 (16):
+     so_mau  nam      vung  cum_k300     kieu_hinh  thuoc_S20  khang_NAL
+2015AM-0169 2015  Region 6       167           AST       True      False
+2015AM-0170 2015  Region 6       249            AT       True      False
+2015AM-0171 2015  Region 6       174           AST       True      False
+2015AM-0361 2015  Region 2       174           SSu       True      False
+2015AM-0362 2015  Region 2       174             T       True      False
+2015AM-1935 2015 Region 10        13         ASGen       True      False
+2015AM-2808 2015  Region 4       219          SSuT       True      False
+2015AM-3013 2015  Region 3       219        ACSSuT       True      False
+2015AM-3278 2015  Region 3       219         ASSuT       True      False
+2015AM-3339 2015 Region 10       174             A       True      False
+2015AM-3587 2015  Region 4       174           ASu       True      False
+2016AM-1392 2016  Region 5       174            AS       True      False
+2016AM-1393 2016  Region 5       164          SSuT       True      False
+2016AM-2416 2016  Region 4       174             A       True      False
+2016AM-2417 2016  Region 4       174             A       True      False
+2019AM-3554 2019  Region 4       174 ACSSuTAuCxFox       True      False
+
+============================== bang tung bo gen khang NAL trong gene (phai bao)
+7 bo gen khang NAL ma khong mang ho nao trong qnr, gyrA, parC, oqx
+     so_mau  nam     vung  cum_k300           kieu_hinh  n_ho                      ho  gyrB  thuoc_S20  thuoc_Z16  lien_S20 lien_voi  kc_S20_gan_nhat
+2015AM-0140 2015 Region 5       219                 Nal     0          (khong ho nao) False      False      False     False                        29
+2015AM-0759 2015 Region 2       162                 Nal     0          (khong ho nao) False      False      False     False                       111
+2015AM-2222 2015 Region 4       112              SSuNal     2                aadA sul False      False      False     False                       287
+2015AM-2386 2015 Region 9       247 ACSSuTAuCxTioFoxNal     5 aph blaCMY floR sul tet False      False      False     False                       422
+2015AM-2741 2015 Region 2       174                 Nal     0          (khong ho nao) False      False      False     False                        67
+2016AM-0757 2016 Region 3       174                 Nal     0          (khong ho nao) False      False      False     False                       635
+2019AM-3235 2019 Region 5        15                 Nal     2                dfrA sul False      False      False     False                       319
+30 ho cua tung bo gen: cot 'ho' o tren liet du cac ho bo gen mang (cac ho con lai deu 0); 30 cot 0/1 nam trong an_khang_nal_trong_gene.csv
+     so_mau                         genome  cum_k150  n_anh_cum  anh_khang_NAL  ti_le_NAL_dong  chi_Nal
+2015AM-0140 GCA_009327555.1_PDT000220075.2        98        219              0          0.0000     True
+2015AM-0759 GCA_007046365.1_PDT000234140.2        90          1              0          0.0000     True
+2015AM-2222 GCA_010164525.1_PDT000278927.2        75          0              0             NaN    False
+2015AM-2386 GCA_006309445.1_PDT000275484.2       105         33              1          0.0303    False
+2015AM-2741 GCA_006258815.1_PDT000280524.2        90        345              1          0.0029     True
+2016AM-0757 GCA_011200175.1_PDT000651321.1        90        345              1          0.0029     True
+2019AM-3235 GCA_008890615.1_PDT000599848.1        10          0              0             NaN     True
+
+============================== AN1 ti le khang NAL trong nhom cho
+CHU Y cach doc: q_cu la MOT ti le gop hai nam 2015 va 2016 (thoi ky cu), khong phai hai ti le.
+q_tat (ca cohort):      16 tren 228 = 0.0702 [0.0437; 0.1109]
+q_cu  (2015 va 2016):   10 tren 102 = 0.0980 [0.0541; 0.1711]
+nhom cho theo nam:
+ nam  nhom_cho  khang_NAL  ti_le
+2015        44          4 0.0909
+2016        58          6 0.1034
+2017        23          1 0.0435
+2018        31          1 0.0323
+2019        25          2 0.0800
+2020        21          0 0.0000
+2021        15          1 0.0667
+2022        11          1 0.0909
+AN1 du doan: q_tat duoi 0,10 -> q_tat = 0.0702 (16 tren 228) -> dat
+
+============================== AN2 bao nhieu bo gen cua Z16 khang NAL, va ti so hop ly
+k = 0 bo gen khang NAL trong Z16 (16 bo gen)
+muc nen b: 4 tren 900 = 0.00444 [0.00173; 0.01137]
+LR voi q_cu = 0.0980: P(k=0 | quan the khac) = 0.19187; P(k=0 | mat plasmid, b = 0.00444) = 0.93121; LR = 0.206 (so ky vong duoi quan the khac 1.57, duoi mat plasmid 0.071)
+LR voi q_tat = 0.0702: P(k=0 | quan the khac) = 0.31219; P(k=0 | mat plasmid, b = 0.00444) = 0.93121; LR = 0.3352 (so ky vong duoi quan the khac 1.12, duoi mat plasmid 0.071)
+luat doc chot truoc (dung LR voi q_cu, dung dinh nghia):
+  k = 0: gan nhu khong co thong tin. Viet 'khong tach duoc', LR = 0.206; KHONG viet 'ung ho mat plasmid'.
+AN2 du doan: k bang 0 -> k = 0 tren 16 bo gen cua Z16 -> dat
+
+============================== AN3 bo gen khang NAL trong gene co thuoc S20 khong
+0 tren 7 bo gen khang NAL trong gene thuoc S20
+(thuoc Z16: 0 tren 7)
+AN3 du doan: khong qua 1 bo gen khang NAL trong gene thuoc S20 -> 0 tren 7 -> dat
+
+============================== AN4 cac bo gen ay co don vao 2015 va 2016 khong
+theo nam: {2015: 5, 2016: 1, 2017: 0, 2018: 0, 2019: 1, 2020: 0, 2021: 0, 2022: 0}
+6 tren 7 thuoc 2015 va 2016; thoi ky ay chiem 454 tren 1167 bo gen = 0.3890, nen ky vong neu rai theo co thoi ky la 2.72
+AN4 du doan: tu 2 toi 4 tren 7 thuoc 2015 va 2016 -> 6 tren 7 -> TRUOT
+
+============================== AN5 gyrB
+0 tren 7 bo gen khang NAL trong gene mang gyrB (ca cohort: 1 bo gen mang gyrB, trong do khang NAL 1)
+AN5 du doan: duoi 3 tren 7 mang gyrB -> 0 tren 7 -> dat
+
+============================== AN6 lien so mau voi S20
+dinh nghia nhu part_a_posthoc.py: cung tien to cua Specimen ID, so hieu lech khong qua 2, khong tinh chinh no
+     so_mau  thuoc_S20  lien_S20 lien_voi  kc_S20_gan_nhat
+2015AM-0140      False     False                        29
+2015AM-0759      False     False                       111
+2015AM-2222      False     False                       287
+2015AM-2386      False     False                       422
+2015AM-2741      False     False                        67
+2016AM-0757      False     False                       635
+2019AM-3235      False     False                       319
+0 tren 7 bo gen khang NAL trong gene nam lien so mau voi mot bo gen cua S20
+AN6 du doan: khong qua 1 bo gen nam lien so mau voi mot bo gen cua S20 -> 0 tren 7 -> dat
+
+============================== AN7 kieu hinh chi mot chu Nal
+kieu hinh cua tung bo gen: {'Nal': 5, 'SSuNal': 1, 'ACSSuTAuCxTioFoxNal': 1}
+doi chieu: trong 5 bo gen chi mot chu Nal, so bo gen co Concl == R o mot thuoc chinh: 0
+AN7 du doan: tu 4 tren 7 co kieu hinh chi mot chu Nal -> 5 tren 7 -> dat
+
+============================== AN8 o bao nham cua NAL la gi
+20 o bao nham (nhay NAL ma mang it nhat mot ho trong qnr gyrA parC oqx); theo to hop ho:
+ho_NAL
+qnr    19
+oqx     1
+19 tren 20 la bo gen mang qnr ma khong mang gyrA hay parC
+AN8 du doan: tu 18 tren 20 o bao nham la bo gen mang qnr ma khong mang gyrA hay parC -> 19 tren 20 -> dat
+
+============================== AN9 ti le khang NAL cua dong (cum k300, bo chinh no)
+     so_mau  cum_k300  n_anh_cum  anh_khang_NAL  ti_le_NAL_dong
+2015AM-0140       219        219              0          0.0000
+2015AM-0759       162          1              0          0.0000
+2015AM-2222       112          0              0             NaN
+2015AM-2386       247         33              1          0.0303
+2015AM-2741       174        345              1          0.0029
+2016AM-0757       174        345              1          0.0029
+2019AM-3235        15          0              0             NaN
+CHU Y cach doc: 2 bo gen la thanh vien duy nhat cua cum k300, ti le khong dinh nghia duoc; trung vi tinh tren 5 bo gen con lai = 0.0029. Neu coi hai ti le thieu ay la 0 thi trung vi tren 7 bo gen = 0.0000.
+muc so sanh: ti le khang NAL ca cohort 28 tren 1167 = 0.0240
+AN9 du doan: trung vi ti le khang NAL cua dong duoi 0,10 -> trung vi = 0.0029 (n = 5) -> dat
+
+============================== AN10 cohort ngoai: o NAL ma luat bo sot thuoc bo gen nao
+bang nhan ngoai: 1992 o NAL co nhan (156 khang) tren 2675 bo gen. Trong do 153 o (102 khang) thuoc 157 bo gen nam ngoai cohort 2518 bo gen cua K.load_external (giao cua ma tran ho, bang nhan va bang serovar), luat khong cham duoc.
+o NAL co nhan lab trong cohort (ca hai nguon): 1839 | theo nguon: {'MIC': 1409, 'kieu_hinh': 430} | khang 54
+luat (qnr gyrA parC oqx): bat dung 49 | bo sot 5 | bao nham 6   (j0_rule_original.csv ghi 49 / 5 / 6)
+     genome   serovar  nam nguon_nhan  n_ho                                   ho  trong_ho_gene
+  590.14817 Saintpaul 2004        MIC     4                  aadA ant blaTEM sul          False
+ 28901.8326   Newport 2014  kieu_hinh     0                       (khong ho nao)           True
+   58712.82    Anatum 2009  kieu_hinh     1                                 dfrA          False
+   58712.64    Anatum 2008  kieu_hinh     8 aac aadA aph blaTEM dfrA mph sul tet          False
+28901.24543  Infantis 2016  kieu_hinh     5          aph blaCTX-M blaTEM sul tet          False
+1 tren 5 o bo sot thuoc bo gen trong ho gene (0 tren 30 ho)
+AN10 du doan: tu 3 trong 5 o NAL ma luat bo sot o cohort ngoai thuoc bo gen trong ho gene -> 1 tren 5 -> TRUOT
+
+============================== phai bao: q_cu, q_tat, b, k, LR
+q_cu = 0.0980 (10 tren 102) | q_tat = 0.0702 (16 tren 228) | b = 0.00444 (4 tren 900) | k = 0 tren |Z16| = 16
+LR voi q_cu = 0.206 | LR voi q_tat = 0.3352
+
+============================== phai bao: NAL cham lai voi ba luat, tren ca hai cohort (mo ta, khong co du doan)
+cohort                                    luat    n  R  TP  FN  FP   TN  bo_sot  bao_nham     f1
+noi bo         nhu danh muc: qnr gyrA parC oqx 1167 28  21   7  20 1119  0.2500    0.0176 0.6087
+noi bo            chi dot bien diem: gyrA parC 1167 28   8  20   0 1139  0.7143    0.0000 0.4444
+noi bo dot bien diem cong gyrB: gyrA parC gyrB 1167 28   8  20   0 1139  0.7143    0.0000 0.4444
+ ngoai         nhu danh muc: qnr gyrA parC oqx 1839 54  49   5   6 1779  0.0926    0.0034 0.8991
+ ngoai            chi dot bien diem: gyrA parC 1839 54  46   8   0 1785  0.1481    0.0000 0.9200
+ ngoai dot bien diem cong gyrB: gyrA parC gyrB 1839 54  46   8   0 1785  0.1481    0.0000 0.9200
+(noi bo: 1167 bo gen, nhan la token Nal, khong co token coi la nhay; ngoai: 1839 o co nhan lab, ca hai nguon)
+
+============================== phai bao: dinh chinh deck 63 slide 7
+cot danh muc, doc thang tu canon.FAM_DRUG va tu danh muc sua 08/12:
+  CIP goc: ['qnr', 'gyrA', 'parC', 'aac6Ib-cr', 'oqx'] | sua: ['qnr', 'parC', 'aac6Ib-cr', 'oqx'] | goc co gyrA: True, co parC: True | sua co gyrA: False, co parC: True
+  NAL goc: ['qnr', 'gyrA', 'parC', 'oqx'] | sua: ['qnr', 'gyrA', 'parC', 'oqx'] | goc co gyrA: True, co parC: True | sua co gyrA: True, co parC: True
+luat tren hai thuoc ay (danh muc goc va danh muc sua):
+cohort thuoc danh_muc    o  khang  bo_sot  bao_nham     f1
+ ngoai   NAL      goc 1839     54       5         6 0.8991
+ ngoai   NAL      sua 1839     54       5         6 0.8991
+ ngoai   CIP      goc  694      1       0        97 0.0202
+ ngoai   CIP      sua  694      1       0         4 0.3333
+noi bo   NAL      goc 1167     28       7        20 0.6087
+noi bo   NAL      sua 1167     28       7        20 0.6087
+noi bo   CIP      goc 1167      6       0        35 0.2553
+noi bo   CIP      sua 1167      6       0        29 0.2927
+cau cu (deck 63 slide 7): 'Khang ciprofloxacin la do dot bien gyrA va parC, khong nam tren gene thu nhan, nen mot danh muc gene thu nhan o do gan nhu chi sinh bao nham. Bay thuoc chinh deu la thuoc gene thu nhan. CIP va NAL thi khong, va luat khong nen giao nguyen cho hai thuoc ay.'
+sai hai cho:
+  (1) goi danh muc o do la 'danh muc gene thu nhan' la sai: cot goc cua CIP va cua NAL deu CO liet gyrA va parC; danh muc sua 08/12 bo gyrA khoi CIP, con lai qnr parC aac6Ib-cr oqx; cot NAL khong doi.
+  (2) gop NAL voi CIP la sai: o NAL luat tren cohort ngoai co F1 0.90, bo sot 5 tren 54, bao nham 6; noi bo F1 0.61, bo sot 7 tren 28, bao nham 20. O CIP (danh muc sua) luat bo sot 0 tren 1 va 0 tren 6, bao nham 4 va 29.
+cau viet lai: 'Bay thuoc chinh deu la thuoc gene thu nhan. Cot danh muc cua CIP va NAL thi khong chi co gene thu nhan: ca hai liet dot bien diem gyrA va parC canh qnr va oqx (danh muc sua 08/12 bo gyrA khoi CIP, con lai qnr parC aac6Ib-cr oqx; cot NAL khong doi). Voi CIP luat bo sot 0 tren 1 o khang ngoai cohort va 0 tren 6 noi bo ma bao nham 4 va 29, nen loi canh bao la cua CIP. NAL khong duoc gop vao do: ngoai cohort luat bo sot 5 tren 54 o khang, bao nham 6, F1 0.90; noi bo bo sot 7 tren 28, bao nham 20, F1 0.61.'
+ghi them, doc tu bang ba luat o tren: trong so o khang NAL ma luat bat dung, so mang gyrA hoac parC la 46 tren 49 o cohort ngoai va 8 tren 21 o noi bo; phan con lai chi mang qnr hoac oqx. Vi vay cau viet lai khong noi 'khang NAL la do dot bien diem' (xem HN8 o phan hau nghiem).
+(script nay khong sua tep deck nao; cau viet lai o tren la de nguoi giu deck chep vao.)
+
+============================== tong ket du doan
+du_doan                                                                    noi_dung                     quan_sat ket_qua
+    AN1                                                             q_tat duoi 0,10 q_tat = 0.0702 (16 tren 228)     dat
+    AN2                                                                    k bang 0 k = 0 tren 16 bo gen cua Z16     dat
+    AN3                           khong qua 1 bo gen khang NAL trong gene thuoc S20                     0 tren 7     dat
+    AN4                                        tu 2 toi 4 tren 7 thuoc 2015 va 2016                     6 tren 7   TRUOT
+    AN5                                                     duoi 3 tren 7 mang gyrB                     0 tren 7     dat
+    AN6                   khong qua 1 bo gen nam lien so mau voi mot bo gen cua S20                     0 tren 7     dat
+    AN7                                    tu 4 tren 7 co kieu hinh chi mot chu Nal                     5 tren 7     dat
+    AN8     tu 18 tren 20 o bao nham la bo gen mang qnr ma khong mang gyrA hay parC                   19 tren 20     dat
+    AN9                                 trung vi ti le khang NAL cua dong duoi 0,10    trung vi = 0.0029 (n = 5)     dat
+   AN10 tu 3 trong 5 o NAL ma luat bo sot o cohort ngoai thuoc bo gen trong ho gene                     1 tren 5   TRUOT
+dat 8 | TRUOT 2 | khong danh gia duoc 0 | tren 10 du doan
+khong duoc noi: 7 bo gen la so nho, khong phep kiem nao o day du suc de noi 'khong co hieu ung'; noi bo khong co MIC cua NAL nen khong biet o nao sat nguong; k bang 0 khong ung ho mat plasmid.
+
+####################################################################################################
+# HAU NGHIEM (post hoc): moi thu duoi dong nay KHONG chot truoc, chi de mo ta, khong cham diem.
+# So nho (7 bo gen); moi gia tri p o day la hau nghiem va khong sua cho so phep thu.
+####################################################################################################
+
+-------------------- HN1 cot determinant va cot du doan cua chinh NARMS cho cac bo gen khang NAL trong gene
+     so_mau                                determinant_NARMS            du_doan_NARMS  NARMS_co_determinant_quinolone  nFN_sau_lop  nFP_sau_lop  FPset  do_tre_nam  hoi_cuu
+2015AM-0140                         No determinants detected No determinants detected                           False            0            0                  2     True
+2015AM-0759                         No determinants detected No determinants detected                           False            0            0                  2     True
+2015AM-2222                                      aadA2 sul1                       SSu                           False            0            0                  2     True
+2015AM-2386 aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)          ACSSuTAuCxTioFox                           False            0            0                  2     True
+2015AM-2741                         No determinants detected No determinants detected                           False            0            0                  2     True
+2016AM-0757                         No determinants detected No determinants detected                           False            0            0                  3     True
+2019AM-3235                                      dfrA1 sul1                  SuCotTmp                           False            0            2 Su Cot           0    False
+(muc so sanh: ti le bo gen 'hoi cuu' (do tre tu 2 nam) trong 2015 va 2016 la 415 tren 454; trong 7 bo gen nay 6)
+
+-------------------- HN2 bo gen khang NAL ma luat bat dung: mang ho nao
+ho_cot_NAL_va_gyrB  so_bo_gen
+               qnr         12
+              gyrA          6
+    gyrA parC gyrB          1
+          qnr gyrA          1
+           qnr oqx          1
+theo nam, khang NAL bat dung / bo sot / bao nham:
+ nam  bat_dung  bo_sot  bao_nham
+2015         3       5         2
+2016         6       1         6
+2017         2       0         1
+2018         4       0         5
+2019         3       1         1
+2020         0       0         1
+2021         2       0         4
+2022         1       0         0
+
+-------------------- HN3 tung ho cua cot NAL, mang MOT MINH (bang soat cua K.audit), hai cohort
+cohort   ho  trong_danh_muc  n_don  R_don  p_don     lo     hi  n_nen  p_nen
+noi bo gyrA            True      6      6 1.0000 0.6097 1.0000   1126 0.0062
+noi bo  oqx            True      1      0 0.0000 0.0000 0.7935   1126 0.0062
+noi bo  qnr            True     31     12 0.3871 0.2373 0.5618   1126 0.0062
+ ngoai gyrA            True     45     45 1.0000 0.9213 1.0000   1784 0.0028
+ ngoai  qnr            True      9      3 0.3333 0.1206 0.6458   1784 0.0028
+  noi bo mang qnr   (bat ke ho khac):   33 bo gen, khang NAL  14
+  noi bo mang gyrA  (bat ke ho khac):    8 bo gen, khang NAL   8
+  noi bo mang parC  (bat ke ho khac):    1 bo gen, khang NAL   1
+  noi bo mang oqx   (bat ke ho khac):    2 bo gen, khang NAL   1
+  noi bo mang gyrB  (bat ke ho khac):    1 bo gen, khang NAL   1
+  ngoai  mang qnr   (bat ke ho khac):    9 bo gen, khang NAL   3
+  ngoai  mang gyrA  (bat ke ho khac):   46 bo gen, khang NAL  46
+  ngoai  mang parC  (bat ke ho khac):    1 bo gen, khang NAL   1
+  ngoai  mang oqx   (bat ke ho khac):    0 bo gen, khang NAL   0
+  ngoai  mang gyrB  (bat ke ho khac):    0 bo gen, khang NAL   0
+
+-------------------- HN4 S20 va NAL
+trong 20 bo gen S20: khang NAL 1, trong do luat bat dung 1, trong gene 0
+     so_mau  nam       kieu_hinh                                       ho  thuoc_Z16
+2015AM-0648 2015 ACSSuTCipNalCot aadA blaCARB floR gyrA gyrB parC sul tet      False
+k tinh tren S20 giao 0 ho (16 bo gen) thay cho Z16: 0
+
+-------------------- HN5 do nhay cua LR theo q va theo b
+k quan sat = 0; ba cot cuoi la LR neu k la 0, 1, 2
+   q_ten      q               b_ten       b  LR_neu_k_0  LR_neu_k_1  LR_neu_k_2
+    q_cu  0.098          b nhu tren 0.00444       0.206       5.017       122.1
+    q_cu  0.098 b = can tren Wilson 0.01137      0.2304       2.177       20.57
+   q_tat 0.0702          b nhu tren 0.00444      0.3352       5.668       95.81
+   q_tat 0.0702 b = can tren Wilson 0.01137      0.3749        2.46       16.14
+q = 0,05   0.05          b nhu tren 0.00444      0.4726       5.572       65.69
+q = 0,05   0.05 b = can tren Wilson 0.01137      0.5285       2.418       11.07
+q = 0,10    0.1          b nhu tren 0.00444       0.199       4.953       123.3
+q = 0,10    0.1 b = can tren Wilson 0.01137      0.2225       2.149       20.76
+
+-------------------- HN6 cohort ngoai theo nguon nhan (ca hai deu la du lieu phong thi nghiem)
+    nguon                                    luat    n  R  TP  FN  FP   TN  bo_sot  bao_nham     f1
+kieu_hinh         nhu danh muc: qnr gyrA parC oqx  430 39  35   4   1  390  0.1026    0.0026 0.9333
+kieu_hinh            chi dot bien diem: gyrA parC  430 39  34   5   0  391  0.1282    0.0000 0.9315
+kieu_hinh dot bien diem cong gyrB: gyrA parC gyrB  430 39  34   5   0  391  0.1282    0.0000 0.9315
+      MIC         nhu danh muc: qnr gyrA parC oqx 1409 15  14   1   5 1389  0.0667    0.0036 0.8235
+      MIC            chi dot bien diem: gyrA parC 1409 15  12   3   0 1394  0.2000    0.0000 0.8889
+      MIC dot bien diem cong gyrB: gyrA parC gyrB 1409 15  12   3   0 1394  0.2000    0.0000 0.8889
+o bao nham NAL o cohort ngoai, theo to hop ho: {'qnr': 6}
+o khang NAL o cohort ngoai theo serovar (khang / bo sot):
+  serovar  khang  bo_sot
+   Anatum      6       2
+ Infantis     37       1
+ Kentucky      1       0
+  Newport      2       1
+Saintpaul      8       1
+ban ghi phong thi nghiem tho (BV-BRC) cua 5 o bo sot:
+  genome_id          evidence laboratory_typing_method measurement_sign measurement_value resistant_phenotype testing_standard testing_standard_year
+28901.24543 Laboratory Method                      MIC                >                64           Resistant             CLSI                2021.0
+ 28901.8326 Laboratory Method           Broth dilution                =                32           Resistant             CLSI                   NaN
+   58712.64 Laboratory Method           Broth dilution              NaN               NaN           Resistant      CLSI, NARMS                2015.0
+   58712.82 Laboratory Method           Broth dilution              NaN               NaN           Resistant      CLSI, NARMS                2015.0
+  590.14817 Laboratory Method           Broth dilution                >                32                 NaN              NaN                   NaN
+
+-------------------- HN7 bo gen khang NAL trong gene so voi muc nen b
+trong 7 bo gen khang NAL trong gene: mang 0 tren 30 ho 4; khang it nhat mot thuoc chinh 2; nam trong tap muc nen (0 ho, khong khang thuoc chinh) 4
+tuc la 4 bo gen lam nen tu so cua b chinh la 4 trong 7 bo gen khang NAL trong gene.
+
+-------------------- HN8 tien de cua dot: o noi bo, khang NAL co dung la thu 'khong mat theo plasmid' khong
+                   tap    n  khang_NAL  co_gyrA_hoac_parC  chi_qnr_hoac_oqx  trong_gene  n_khong_dot_bien  khang_NAL_khong_dot_bien  ti_le_khong_dot_bien
+             ca cohort 1167         28                  8                13           7              1159                        20                0.0173
+              nhom cho  228         16                  4                10           2               224                        12                0.0536
+nhom cho, 2015 va 2016  102         10                  1                 7           2               101                         9                0.0891
+trong 28 bo gen khang NAL noi bo: 8 mang dot bien diem gyrA hoac parC, 13 chi mang qnr hoac oqx (gene thu nhan), 7 khong mang ho nao cua cot NAL.
+  allele qnr/oqx (cot determinant NARMS) cua cac bo gen khang NAL chi mang qnr hoac oqx: {'qnrB19': 11, 'qnrB6 qnrS1': 1, 'oqxA oqxB qnrB19': 1}
+  allele qnr/oqx cua cac o bao nham: {'qnrB19': 10, 'qnrA1': 3, 'qnrS1': 3, 'oqxA oqxB': 1, 'qnrB2': 1, '': 1, 'qnrS13': 1}
+du lieu nay KHONG cho biet qnr nam tren plasmid hay nhiem sac the. Neu no nam tren plasmid thi mot bo gen 0 ho (da mat het gene thu nhan) cung da mat qnr, va duoi 'mat plasmid' xac suat kieu hinh khang NAL cua mot bo gen Z16 khong phai muc nen b ma la ti le khang NAL cua nhom cho KHONG mang dot bien diem. Tinh lai LR theo cach do (hau nghiem, khong thay LR chot truoc):
+  q_cu = 0.0980; ti le khang NAL cua nhom cho khong mang dot bien = 9 tren 101 = 0.0891; LR voi k quan sat (0) = 0.8542; neu k la 0, 1, 2, 3, 4: 0.854, 0.949, 1.05, 1.17, 1.3
+  q_tat = 0.0702; ti le khang NAL cua nhom cho khong mang dot bien = 12 tren 224 = 0.0536; LR voi k quan sat (0) = 0.7534; neu k la 0, 1, 2, 3, 4: 0.753, 1, 1.34, 1.79, 2.38
+
+-------------------- HN9 AN4 truot ve phia 'don vao 2015 va 2016': cac con so di kem
+6 tren 7 thuoc 2015 va 2016; neu rai theo co thoi ky (0.3890) thi xac suat thay tu 6 tro len la 0.0162 (nhi thuc mot phia)
+                                  phep_so  tu_2015_2016  mau_2015_2016  ti_le_2015_2016  tu_con_lai  mau_con_lai  ti_le_con_lai  p_fisher_hai_phia
+         bo gen khang NAL tren moi bo gen            15            454          0.03304          13          713        0.01823             0.1187
+phan trong gene trong so bo gen khang NAL             6             15              0.4           1           13        0.07692            0.08357
+  khang NAL ma trong gene tren moi bo gen             6            454          0.01322           1          713         0.0014            0.01591
+muc nen b (0 ho, khong khang thuoc chinh)             4            329          0.01216           0          571              0            0.01765
+
+-------------------- HN10 cac bo gen co kieu hinh dung mot chu Nal mang gi
+thoi ky                   2015-2016  2017-2022  tong
+kieu hinh chi Nal                                   
+chi qnr hoac oqx                  0          3     3
+co gyrA hoac parC                 0          3     3
+khong ho nao cua cot NAL          4          1     5
+tong                              4          7    11
+
+-------------------- HN11 dau vet doi mau: bo gen khang NAL trong gene co nam lien so mau voi mot o bao nham NAL khong
+     so_mau lien_bao_nham  kc_bao_nham_gan_nhat lien_khang_NAL_bat_dung  kc_khang_NAL_bat_dung_gan_nhat lien_khang_NAL_trong_gene_khac
+2015AM-0140                                 740                                                     145                               
+2015AM-0759                                 121                                                     111                               
+2015AM-2222                                1342                                                    1236                               
+2015AM-2386                                1333                                                    1400                               
+2015AM-2741                                 978                                                    1755                               
+2016AM-0757                                 249                                                     181                               
+2019AM-3235                                1003                                                     421                               
+so bo gen khang NAL trong gene nam lien so mau (lech khong qua 2) voi mot o bao nham NAL: 0 tren 7

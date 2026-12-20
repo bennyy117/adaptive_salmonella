@@ -1,0 +1,324 @@
+1167 bo gen noi bo | 30 cot ho gene | Specimen ID doc duoc 1167 | tien to dang AM 1163, dang khac 4 ['2017K']
+S20 (nFN > 0): 20 bo gen | mang 0 ho gene: 916 | khang it nhat mot trong bay thuoc chinh: 248 | Z16: 16 (trong do thuoc S20: 16)
+nam trong tien to khac cot Data Year o 1 bo gen: [('2018AM-4296', 2019)]
+tien to cua S20: {'2015AM': 12, '2016AM': 6, '2019AM': 2} | cua Z16: {'2015AM': 11, '2016AM': 4, '2019AM': 1}
+hoan vi: 10000 lan, hat 20261209; moi phep (tap x nen) khoi dong lai bo sinh so tu hat ay, ba thong ke (don vung, lien so mau, lien BioSample) tinh tren cung cac lan rut
+p hoan vi = (so lan thong ke gia >= quan sat + 1) / (so lan + 1), nhu phep A9 dem 06/12; p tho (khong cong 1) in kem
+
+============================== BANG 1 (phai bao): 20 bo gen cua S20
+     so_mau  vung  nam  biosample  do_tre chuoi   Z16 ban_lien_so_mau ban_lien_biosample
+2015AM-0169     6 2015    7489281       2    C1    co              co              khong
+2015AM-0170     6 2015    7498742       2    C1    co              co              khong
+2015AM-0171     6 2015    7489300       2    C1    co              co              khong
+2015AM-0361     2 2015    7518813       2    C2    co              co              khong
+2015AM-0362     2 2015    7518796       2    C2    co              co              khong
+2015AM-0648     4 2015    7415528       2     - khong           khong              khong
+2015AM-1935    10 2015    8289249       2     -    co           khong              khong
+2015AM-2808     4 2015    8383643       2     -    co           khong              khong
+2015AM-3013     3 2015    8385871       2     -    co           khong              khong
+2015AM-3278     3 2015    8389641       2     -    co           khong              khong
+2015AM-3339    10 2015    8289209       2     -    co           khong              khong
+2015AM-3587     4 2015    8446003       2     -    co           khong              khong
+2016AM-1392     5 2016   13691121       3    C3    co              co              khong
+2016AM-1393     5 2016   13866457       3    C3    co              co              khong
+2016AM-2327     6 2016   13866090       3     - khong           khong              khong
+2016AM-2416     4 2016   13810680       3    C4    co              co              khong
+2016AM-2417     4 2016   13927198       3    C4    co              co              khong
+2016AM-3908     4 2016   13691332       3     - khong           khong              khong
+2019AM-1167     6 2019   12036078       0     - khong           khong              khong
+2019AM-3554     4 2019   13795875       0     -    co           khong              khong
+(do_tre = cot lag cua C.load(); chuoi = thanh phan lien thong lien so mau tren S20; hai cot cuoi = co mot bo gen S20 KHAC lien so mau / lien BioSample)
+
+4 chuoi cua S20, gom 9 bo gen:
+chuoi tien_to  n                              so_mau  vung  so_vung  mot_vung               biosample  n_Z16
+   C1  2015AM  3 2015AM-0169 2015AM-0170 2015AM-0171 6 6 6        1      True 7489281 7498742 7489300      3
+   C2  2015AM  2             2015AM-0361 2015AM-0362   2 2        1      True         7518813 7518796      2
+   C3  2016AM  2             2016AM-1392 2016AM-1393   5 5        1      True       13691121 13866457      2
+   C4  2016AM  2             2016AM-2416 2016AM-2417   4 4        1      True       13810680 13927198      2
+
+============================== BANG 2 (phai bao): so bo gen theo vung
+vung ca_cohort nam_2015 nam_2016 nam_2015_2016 mang_0_ho mang_0_ho_2015_2016 Z16 S20
+   1        66        9       14            23        54                  16   0   0
+   2        88       19        8            27        70                  20   2   2
+   3       164       35       36            71       140                  61   2   2
+   4       223       60       48           108       171                  81   5   7
+   5       187       22       41            63       146                  45   2   2
+   6       148       24       42            66       125                  54   3   5
+   7       106       21       13            34        93                  30   0   0
+   8        69       11        9            20        40                  11   0   0
+   9        79       10       15            25        52                  16   0   0
+  10        37        6       11            17        25                  10   2   2
+tong      1167      217      237           454       916                 344  16  20
+
+============================== AO1 cap lien so mau co cung vung nhieu hon cap ngau nhien cung tien_to khong
+tien_to  n_bo_gen  cap_lien  cap_lien_cung_vung  cap_cung_tien_to  cap_cung_tien_to_cung_vung  ti_le_lien  ti_le_ngau_nhien
+ 2015AM       217       161                 161             23436                        3404      1.0000            0.1452
+ 2016AM       237       182                 179             27966                        3832      0.9835            0.1370
+ 2017AM       114        73                  73              6441                         901      1.0000            0.1399
+ 2018AM       166       121                 120             13695                        1746      0.9917            0.1275
+ 2019AM       134        72                  72              8911                        1228      1.0000            0.1378
+ 2020AM       144        78                  76             10296                        1249      0.9744            0.1213
+ 2021AM       102        60                  60              5151                         675      1.0000            0.1310
+ 2022AM        49        22                  22              1176                         158      1.0000            0.1344
+
+cap lien so mau cua ca cohort (dang AM): 769 cap, cung vung 763 = 0.9922 [0.9831; 0.9964]
+cap ngau nhien cung tien_to (dem het moi cap cung tien_to dang AM): 97072 cap, cung vung 13193 = 0.1359
+ti so = 7.300 lan
+AO1 du doan: ti le cung vung cua cap lien so mau gap it nhat ba lan cap ngau nhien cung tien_to -> 0.9922 so voi 0.1359, gap 7.300 lan -> dat
+
+============================== AO2 moi chuoi cua S20 co nam tron trong mot vung khong
+chuoi  n                              so_mau  vung  so_vung  mot_vung
+   C1  3 2015AM-0169 2015AM-0170 2015AM-0171 6 6 6        1      True
+   C2  2             2015AM-0361 2015AM-0362   2 2        1      True
+   C3  2             2016AM-1392 2016AM-1393   5 5        1      True
+   C4  2             2016AM-2416 2016AM-2417   4 4        1      True
+AO2 du doan: moi chuoi cua S20 nam tron trong mot vung -> 4 tren 4 chuoi nam tron trong mot vung -> dat
+
+============================== AO3 (phep chinh) Z16 co don vung khong
+
+Z16, nen chinh: rut trong bo gen mang 0 ho gene cua tien_to
+  so rut moi tien_to: {'2015AM': 11, '2016AM': 4, '2019AM': 1} | co nhom cho: {'2015AM': 170, '2016AM': 174, '2019AM': 107}
+   vung  quan_sat  ky_vong  dong_gop_chi2
+      1         0   0.6375         0.6375
+      2         2   1.2861         0.3962
+      3         2   2.7192         0.1902
+      4         5   3.9823         0.2601
+      5         2   1.7400         0.0388
+      6         3   2.3317         0.1915
+      7         0   1.5103         1.5103
+      8         0   0.5916         0.5916
+      9         0   0.7346         0.7346
+     10         2   0.4665         5.0408
+  ky vong chinh xac so voi trung binh 10000 lan rut: lech lon nhat 0.0218 bo gen
+  vung dong nhat: vung [4] voi 5 tren 16 bo gen (ky vong 3.98)
+  chi binh phuong quan sat 9.5918 | duoi nen: trung binh 8.5636, p95 16.3395 | 3245 tren 10000 lan >= quan sat | p = 0.3246 (p tho 0.3245)
+AO3 du doan: Z16 KHONG don vung, p hoan vi tren 0,05 -> p = 0.3246 (chi2 9.592) -> dat
+
+============================== NHANH PHU cua phep don vung (cung dinh nghia chot truoc, KHONG quyet dinh AO3): nhanh phu cua Z16, va tap phu S20
+
+Z16, nhanh phu: rut trong moi bo gen cua tien_to (nam)
+  so rut moi tien_to: {'2015AM': 11, '2016AM': 4, '2019AM': 1} | co nhom cho: {'2015AM': 217, '2016AM': 237, '2019AM': 134}
+   vung  quan_sat  ky_vong  dong_gop_chi2
+      1         0   0.7821         0.7821
+      2         2   1.2250         0.4903
+      3         2   2.4490         0.0823
+      4         5   4.1203         0.1878
+      5         2   1.9341         0.0022
+      6         3   2.0449         0.4461
+      7         0   1.3212         1.3212
+      8         0   0.7468         0.7468
+      9         0   0.8571         0.8571
+     10         2   0.5197         4.2171
+  ky vong chinh xac so voi trung binh 10000 lan rut: lech lon nhat 0.0137 bo gen
+  vung dong nhat: vung [4] voi 5 tren 16 bo gen (ky vong 4.12)
+  chi binh phuong quan sat 9.1331 | duoi nen: trung binh 8.6059, p95 16.5646 | 3727 tren 10000 lan >= quan sat | p = 0.3728 (p tho 0.3727)
+
+S20, nen chinh: rut trong bo gen mang 0 ho gene cua tien_to
+  so rut moi tien_to: {'2015AM': 12, '2016AM': 6, '2019AM': 2} | co nhom cho: {'2015AM': 170, '2016AM': 174, '2019AM': 107}
+   vung  quan_sat  ky_vong  dong_gop_chi2
+      1         0   0.9018         0.9018
+      2         2   1.5851         0.1086
+      3         2   3.3175         0.5232
+      4         7   4.9038         0.8960
+      5         2   2.3002         0.0392
+      6         5   2.9542         1.4168
+      7         0   1.7766         1.7766
+      8         0   0.7255         0.7255
+      9         0   0.9540         0.9540
+     10         2   0.5814         3.4610
+  ky vong chinh xac so voi trung binh 10000 lan rut: lech lon nhat 0.0407 bo gen
+  vung dong nhat: vung [4] voi 7 tren 20 bo gen (ky vong 4.90)
+  chi binh phuong quan sat 10.8026 | duoi nen: trung binh 8.5434, p95 16.4541 | 2338 tren 10000 lan >= quan sat | p = 0.2339 (p tho 0.2338)
+
+S20, nhanh phu: rut trong moi bo gen cua tien_to (nam)
+  so rut moi tien_to: {'2015AM': 12, '2016AM': 6, '2019AM': 2} | co nhom cho: {'2015AM': 217, '2016AM': 237, '2019AM': 134}
+   vung  quan_sat  ky_vong  dong_gop_chi2
+      1         0   1.0312         1.0312
+      2         2   1.5070         0.1613
+      3         2   2.9812         0.3229
+      4         7   5.0705         0.7343
+      5         2   2.5083         0.1030
+      6         5   2.6293         2.1376
+      7         0   1.5650         1.5650
+      8         0   0.9108         0.9108
+      9         0   1.1268         1.1268
+     10         2   0.6700         2.6403
+  ky vong chinh xac so voi trung binh 10000 lan rut: lech lon nhat 0.0152 bo gen
+  vung dong nhat: vung [4] voi 7 tren 20 bo gen (ky vong 5.07)
+  chi binh phuong quan sat 10.7332 | duoi nen: trung binh 8.6202, p95 16.4607 | 2459 tren 10000 lan >= quan sat | p = 0.2460 (p tho 0.2459)
+
+============================== AO4 cac chuoi cua S20 den tu bao nhieu vung
+vung cua 9 bo gen nam trong chuoi: {2: 2, 4: 2, 5: 2, 6: 3}
+AO4 du doan: cac chuoi cua S20 den tu it nhat ba vung khac nhau -> 4 vung [2, 4, 5, 6] -> dat
+
+============================== AO5 hai thu tu (so mau, so BioSample) co tach duoc khong
+nam 2015: 217 bo gen theo Data Year, tien to {'2015AM': 217}; dung 217 bo gen dang AM
+nam 2016: 237 bo gen theo Data Year, tien to {'2016AM': 237}; dung 237 bo gen dang AM
+ nam   n  spearman            p  so_min  so_max  biosample_min  biosample_max  biosample_khac_nhau
+2015 217    0.7113 9.214232e-35      15    3719        4202520       12098816                  217
+2016 237    0.2022 1.756956e-03      61    3919        4893764       13975377                  237
+AO5 du doan: trong tung nam 2015 va 2016, Spearman giua so mau va so BioSample tu 0,90 tro len -> 2015: 0.7113, 2016: 0.2022 -> TRUOT
+
+============================== BANG 3 (phai bao): hai thong ke lien so (so mau, BioSample) voi p hoan vi
+thong ke = so bo gen cua tap co mot bo gen KHAC cua tap lien so mau (cung tien_to, |so| <= 2) hoac lien BioSample (|samn| <= 2)
+tap  n_tap        nen  thong_ke  quan_sat  ky_vong_nen  p95_nen  so_lan_ge         p  p_tho
+Z16     16       0_ho    so_mau         9       0.9221      4.0          0 9.999e-05      0
+Z16     16       0_ho biosample         0       0.2492      2.0      10000         1      1
+Z16     16 moi_bo_gen    so_mau         9       0.7941      4.0          0 9.999e-05      0
+Z16     16 moi_bo_gen biosample         0       0.2739      2.0      10000         1      1
+S20     20       0_ho    so_mau         9       1.2117      4.0          0 9.999e-05      0
+S20     20       0_ho biosample         0       0.3421      2.0      10000         1      1
+S20     20 moi_bo_gen    so_mau         9       1.0870      4.0          1    0.0002 0.0001
+S20     20 moi_bo_gen biosample         0       0.3666      2.0      10000         1      1
+(nen 0_ho = nen chinh chot truoc; moi_bo_gen = nhanh phu, cung nen voi phep A9 dem 06/12)
+
+============================== AO6 S20 lien nhau theo so mau manh hon theo so BioSample khong (chi cham neu AO5 truot)
+so bo gen S20 co mot bo gen S20 khac lien so mau: 9 tren 20 (p nen chinh 9.999e-05, nhanh phu 0.0002)
+so bo gen S20 co mot bo gen S20 khac lien BioSample: 0 tren 20 (p nen chinh 1, nhanh phu 1)
+AO6 du doan: so bo gen S20 lien so mau lon hon so bo gen S20 lien BioSample -> 9 so voi 0 -> dat
+
+============================== LUAT DOC KET QUA (chot truoc), ap may moc
+  - AO1, AO2, AO3, AO4 deu dat: cac chuoi la lo gui, nhung cua NHIEU vung; hien tuong lap lai o cac lo gui cua cac phong khac nhau nen xay ra SAU khi mau toi noi nhan. Cau hoi gui cho noi nhan va do.
+  - AO5 truot; AO6: 9 so voi 0 (so mau > BioSample). Luat: neu AO6 co chieu ro thi noi duoc buoc nao (do hay giai trinh tu) mang dau vet lo. 'Chieu ro' khong co nguong so trong ban chot truoc; xem hai p hoan vi o BANG 3.
+
+============================== TOM TAT DU DOAN
+ id                                                                               quan_sat ket_qua
+AO1 ti le cung vung 0.9922 (763/769) so voi 0.1359 (13193/97072); gap 7.300 lan (nguong 3)     dat
+AO2                                                 4 tren 4 chuoi nam tron trong mot vung     dat
+AO3                                    Z16 chi2 9.592, p hoan vi 0.3246 (nguong tren 0,05)     dat
+AO4                                        cac chuoi den tu 4 vung [2, 4, 5, 6] (nguong 3)     dat
+AO5                                 Spearman 2015 0.7113, 2016 0.2022 (nguong 0,90 ca hai)   TRUOT
+AO6                                              S20 lien so mau 9 so voi lien BioSample 0     dat
+
+khong duoc noi (chep tu ban chot truoc): vung la vung hanh chinh gom nhieu bang, khong phai mot phong thi nghiem; Specimen ID la thu tu nhan chi la phong doan, AO1 chi kiem gian tiep; 16 va 20 bo gen chia cho 10 vung la so rat nho, khong dat nguong khong co nghia la khong don.
+
+####################################################################################################
+HAU NGHIEM: moi thu tu day tro xuong KHONG chot truoc, chi de doc kem, khong doi ket qua nao o tren
+####################################################################################################
+
+============================== H1 AO1 theo cach doc khac cua 'cap ngau nhien cung tien_to'
+muc nen can theo so cap lien cua tung tien_to (moi cap lien so voi mot cap ngau nhien cua CHINH tien_to ay): 0.1355; ti so 7.325 lan (cach doc chinh: 0.1359, 7.300 lan)
+ti le cung vung theo do rong cua so (chot truoc la 2):
+ cua_so  cap  cung_vung  ti_le  ti_so
+      1  500        498 0.9960  7.328
+      2  769        763 0.9922  7.300
+      3  946        935 0.9884  7.272
+      5 1142       1124 0.9842  7.242
+     10 1396       1307 0.9362  6.889
+ti le cung vung theo khoang cach so mau cua cap cung tien_to (tung khoang rieng, khong cong don):
+    cach_so   cap  cung_vung  ti_le
+    1 toi 2   769        763 0.9922
+    3 toi 5   373        361 0.9678
+   6 toi 10   254        183 0.7205
+  11 toi 20   451        132 0.2927
+  21 toi 50  1431        171 0.1195
+ 51 toi 100  2615        339 0.1296
+101 toi 500 19430       2067 0.1064
+     tu 501 71749       9177 0.1279
+xao vung trong tung tien_to 10000 lan: so cap lien cung vung quan sat 763, duoi nen trung binh 104.1 (p95 120, lon nhat 143); p = 9.999e-05
+
+============================== H2 cap lien BioSample (|samn| <= 2) cua ca cohort co cung vung, cung tien_to khong
+cap lien BioSample: 123 | cung tien_to 121 | cung vung 80 = 0.6504 (cap lien so mau: 763/769 = 0.9922; cap ngau nhien cung tien_to: 0.1359)
+cap vua lien so mau vua lien BioSample: 49 | chi lien so mau 720 | chi lien BioSample 74
+tien_to  cap_lien_so_mau  cung_lien_biosample  trung_vi_cach_biosample  cap_lien_biosample  cung_vung_lien_biosample
+ 2015AM              161                   29                     12.0                  53                        46
+ 2016AM              182                   17                  48207.5                  65                        30
+ 2017AM               73                    1                 160919.0                   1                         1
+ 2018AM              121                    0                 157973.0                   0                         0
+ 2019AM               72                    0                 147873.0                   0                         0
+ 2020AM               78                    0                 394307.5                   0                         0
+ 2021AM               60                    2                 522453.5                   2                         2
+ 2022AM               22                    0                 422961.5                   0                         0
+
+============================== H3 Spearman giua so mau va so BioSample, moi tien_to dang AM
+tien_to   n  spearman  do_tre_trung_vi
+ 2015AM 217    0.7113              2.0
+ 2016AM 237    0.2022              3.0
+ 2017AM 114    0.6579              0.0
+ 2018AM 166    0.7998              0.0
+ 2019AM 134    0.8189              0.0
+ 2020AM 144    0.6548              0.0
+ 2021AM 102    0.7437              0.0
+ 2022AM  49    0.5491              0.0
+rieng 2015 va 2016, tach theo do tre giai trinh tu (nhom tu 5 bo gen):
+tien_to  do_tre   n  spearman  S20
+ 2015AM       2 207    0.7652   12
+ 2015AM       3   5    0.1000    0
+ 2016AM       0  29    0.1857    0
+ 2016AM       1   7    0.4643    0
+ 2016AM       3 200    0.4436    6
+
+============================== H4 cohort quanh tung chuoi cua S20 (so mau tu nho nhat - 5 toi lon nhat + 5)
+chuoi      so_mau  vung  biosample  do_tre S20 Z16  n_ho              kieu_hinh
+   C1 2015AM-0168     6    7489293       2             2                     ST
+   C1 2015AM-0169     6    7489281       2  co  co     0                    AST
+   C1 2015AM-0170     6    7498742       2  co  co     0                     AT
+   C1 2015AM-0171     6    7489300       2  co  co     0                    AST
+   C2 2015AM-0361     2    7518813       2  co  co     0                    SSu
+   C2 2015AM-0362     2    7518796       2  co  co     0                      T
+   C3 2016AM-1391     5   13920777       3             0                      S
+   C3 2016AM-1392     5   13691121       3  co  co     0                     AS
+   C3 2016AM-1393     5   13866457       3  co  co     0                   SSuT
+   C4 2016AM-2415     4    5901206       0             1                      A
+   C4 2016AM-2416     4   13810680       3  co  co     0                      A
+   C4 2016AM-2417     4   13927198       3  co  co     0                      A
+   C4 2016AM-2418     4   13810253       3             0 No resistance detected
+   C4 2016AM-2419     4   13810250       3             0 No resistance detected
+   C4 2016AM-2420     4   13810678       3             0 No resistance detected
+
+============================== H5 cac cap S20 lien nhau: theo so mau, theo BioSample, hay ca hai
+          a           b  vung_a  vung_b  lien_so_mau  lien_biosample  cach_so  cach_biosample
+2015AM-0169 2015AM-0170       6       6         True           False        1            9461
+2015AM-0169 2015AM-0171       6       6         True           False        2              19
+2015AM-0170 2015AM-0171       6       6         True           False        1            9442
+2015AM-0361 2015AM-0362       2       2         True           False        1              17
+2016AM-1392 2016AM-1393       5       5         True           False        1          175336
+2016AM-2416 2016AM-2417       4       4         True           False        1          116518
+cap S20 lien so mau: 6 (cung vung 6) | lien BioSample: 0 | ca hai: 0
+
+============================== H6 do nhay cua phep don vung: thong ke 'vung dong nhat', va chia tang theo Data Year
+tap        nen  quan_sat  ky_vong_nen  p95_nen      p  p_tho
+Z16       0_ho       5.0       4.7961      7.0 0.5478 0.5478
+Z16 moi_bo_gen       5.0       4.7815      7.0 0.5280 0.5280
+S20       0_ho       7.0       5.7379      8.0 0.2537 0.2536
+S20 moi_bo_gen       7.0       5.7174      8.0 0.2589 0.2588
+
+chia tang theo Data Year thay cho tien_to (cach doc khac cua 'moi bo gen cua nam'):
+tap        nen  thong_ke  quan_sat  ky_vong_nen      p                co_nhom_cho
+Z16       0_ho      chi2    9.5918       8.5636 0.3246 2015:170 2016:174 2019:107
+Z16       0_ho    so_mau    9.0000       0.9221 0.0001 2015:170 2016:174 2019:107
+Z16       0_ho biosample    0.0000       0.2492 1.0000 2015:170 2016:174 2019:107
+Z16 moi_bo_gen      chi2    9.1402       8.5796 0.3701 2015:217 2016:237 2019:135
+Z16 moi_bo_gen    so_mau    9.0000       0.7941 0.0001 2015:217 2016:237 2019:135
+Z16 moi_bo_gen biosample    0.0000       0.2741 1.0000 2015:217 2016:237 2019:135
+S20       0_ho      chi2   10.8026       8.5434 0.2339 2015:170 2016:174 2019:107
+S20       0_ho    so_mau    9.0000       1.2117 0.0001 2015:170 2016:174 2019:107
+S20       0_ho biosample    0.0000       0.3421 1.0000 2015:170 2016:174 2019:107
+S20 moi_bo_gen      chi2   10.7495       8.6315 0.2481 2015:217 2016:237 2019:135
+S20 moi_bo_gen    so_mau    9.0000       1.0852 0.0002 2015:217 2016:237 2019:135
+S20 moi_bo_gen biosample    0.0000       0.3660 1.0000 2015:217 2016:237 2019:135
+
+============================== H7 hai thong ke lien so voi cua so khac (so BioSample thua hon so mau rat nhieu)
+ca cohort co 769 cap lien so mau (cua so 2) nhung chi 123 cap lien BioSample (cua so 2); cua so BioSample cho cung so cap: 23
+nen chinh (rut trong bo gen mang 0 ho gene cua tien_to), cung hat:
+tap  thong_ke  cua_so  quan_sat  ky_vong_nen       p
+Z16    so_mau       1         9       0.5797 0.00010
+Z16    so_mau       2         9       0.9221 0.00010
+Z16    so_mau       5         9       1.2457 0.00020
+Z16    so_mau      10         9       1.4049 0.00030
+Z16    so_mau      20         9       1.7210 0.00040
+Z16 biosample       2         0       0.2492 1.00000
+Z16 biosample      20         4       1.6608 0.17778
+Z16 biosample      23         4       1.7956 0.20098
+Z16 biosample     100         6       2.8652 0.11159
+Z16 biosample    1000         6       3.8917 0.24758
+S20    so_mau       1         9       0.7674 0.00010
+S20    so_mau       2         9       1.2117 0.00010
+S20    so_mau       5         9       1.6583 0.00020
+S20    so_mau      10         9       1.8683 0.00040
+S20    so_mau      20         9       2.2954 0.00170
+S20 biosample       2         0       0.3421 1.00000
+S20 biosample      20         4       2.1631 0.27277
+S20 biosample      23         4       2.3364 0.30837
+S20 biosample     100         6       3.7128 0.23658
+S20 biosample    1000        10       5.1125 0.03660

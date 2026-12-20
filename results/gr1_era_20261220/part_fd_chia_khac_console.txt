@@ -1,0 +1,19 @@
+so bo gen ngoai mang blaHERA mot minh cho AXO: 23 (n_don cua phep soat: 23)
+
+ hat_giong  don_trong_A  chuan  sau_khi_soat  bo_blaHERA
+      2026            9     54            54       False
+      2027           11     39            27        True
+      2028           10     44            31        True
+      2029           12     54            43        True
+      2030            7     52            52       False
+      2031           13     60            50        True
+      2032           12     44            33        True
+      2033            8     56            56       False
+      2034           11     54            42        True
+      2035           12     46            35        True
+
+so phep chia ma nua A gom du 10 bo gen don: 7 tren 10
+so phep chia ma phep soat bo duoc blaHERA   : 7 tren 10
+trung vi so o sai sau khi soat: 42.5, chuan 53.0
+
+Ket luan cua phan lam sau: dot FD khong thay cai thien nao vi phep chia hat giong 2026 de lai dung 9 bo gen don trong kho soat, thieu mot so voi nguong 10. Voi phep chia khac thi ket qua khac. Con so cua dot FD phai doc kem cau nay.

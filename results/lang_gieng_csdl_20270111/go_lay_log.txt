@@ -1,0 +1,20 @@
+23:41:56 ban ghi xet 936 | kho tra cuu 16976
+23:42:02 cap lang gieng: 2032 | ban ghi co it nhat mot lang gieng: 729
+23:42:04 khang sinh do 100/1698: 2336 dong
+23:42:08 khang sinh do 200/1698: 4600 dong
+23:42:10 khang sinh do 300/1698: 6073 dong
+23:42:11 khang sinh do 400/1698: 7549 dong
+23:42:13 khang sinh do 500/1698: 9118 dong
+23:42:14 khang sinh do 600/1698: 10428 dong
+23:42:15 khang sinh do 700/1698: 11948 dong
+23:42:17 khang sinh do 800/1698: 13576 dong
+23:42:18 khang sinh do 900/1698: 15217 dong
+23:42:19 khang sinh do 1000/1698: 16911 dong
+23:42:20 khang sinh do 1100/1698: 18447 dong
+23:42:22 khang sinh do 1200/1698: 20476 dong
+23:42:23 khang sinh do 1300/1698: 22218 dong
+23:42:24 khang sinh do 1400/1698: 23851 dong
+23:42:26 khang sinh do 1500/1698: 25728 dong
+23:42:28 khang sinh do 1600/1698: 26985 dong
+23:42:30 khang sinh do 1698/1698: 28376 dong
+23:42:30 XONG

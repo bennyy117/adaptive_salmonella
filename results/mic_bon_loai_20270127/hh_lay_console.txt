@@ -1,0 +1,25 @@
+
+=== Klebsiella pneumoniae: 6737 bo gen, 31 thuoc
+  gene: 40/6737 bo gen, 911 dong
+  gene: 1040/6737 bo gen, 8084 dong
+  gene: 2040/6737 bo gen, 8084 dong
+  gene: 3040/6737 bo gen, 20580 dong
+  gene: 4040/6737 bo gen, 34575 dong
+  gene: 5040/6737 bo gen, 48904 dong
+  gene: 6040/6737 bo gen, 64706 dong
+  gene: xong, 72528 dong
+  mlst: 200/6737 bo gen, 200 dong
+  mlst: 5200/6737 bo gen, 5200 dong
+  mlst: xong, 6737 dong
+
+=== Escherichia coli: 11400 bo gen, 43 thuoc
+  gene: 40/11400 bo gen, 388 dong
+  gene: 1040/11400 bo gen, 10951 dong
+  gene: 2040/11400 bo gen, 29053 dong
+  gene: 3040/11400 bo gen, 45838 dong
+  gene: 4040/11400 bo gen, 61943 dong
+  gene: 5040/11400 bo gen, 73859 dong
+  gene: 6040/11400 bo gen, 85718 dong
+  gene: 7040/11400 bo gen, 104541 dong
+  gene: 8040/11400 bo gen, 115083 dong
+  gene: 9040/11400 bo gen, 129218 dong

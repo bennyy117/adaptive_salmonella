@@ -1,0 +1,10 @@
+{
+ "lam": {
+  "don": 3.0,
+  "gcn": 1.0,
+  "mlp": 3.0,
+  "xao": 1.0
+ },
+ "quy_tac": "lam lon nhat trong vong 1e-4 cua log hop ly gop tot nhat, bo mot serovar, bon thuoc ngoai nghien cuu",
+ "ll_gop_tuyen_tinh": -0.3405081148283532
+}

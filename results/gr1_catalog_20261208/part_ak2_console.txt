@@ -1,0 +1,23 @@
+ti le bo gen CO KHANG ma mang 0 ho gene AMR, sau thuoc chung:
+  cohort ngoai (nhan MIC do that): 9 tren 805 = 0.0112 [0.0059; 0.0211]
+  cohort noi bo:                   16 tren 248 = 0.0645 [0.0401; 0.1022]
+  Fisher mot phia (noi bo cao hon): p = 1.49e-05
+
+neu muc nen that la 0.0112 thi trong 248 bo gen noi bo co khang, ky vong 2.8 bo gen trong ho gene; quan sat 16; thua 13.2 bo gen
+  p nhi thuc mot phia = 3.09e-08
+  noi bo, 2015 toi 2016: 15 tren 120 = 0.1250 [0.0772; 0.1960]; ky vong o muc nen ngoai cohort 1.3
+  noi bo, 2017 toi 2022: 1 tren 128 = 0.0078 [0.0014; 0.0429]; ky vong o muc nen ngoai cohort 1.4
+
+============================== cung phep so, nhung tren TUNG O chu khong tung bo gen
+           R  R_trong   ti_le
+cohort                       
+ngoai   1510       17  0.0113
+noi bo   850       32  0.0376
+cohort  ngoai  noi bo
+thuoc                
+AMP         3      12
+AXO         2       1
+CHL         0       2
+FIS         4       7
+FOX         1       1
+TET         7       9

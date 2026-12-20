@@ -1,0 +1,115 @@
+allele,so_bo_gen,cach_gan,Class,Subclass,ten,thuoc
+mdsB,3681,bang NCBI tai cho,EFFLUX,EFFLUX,multidrug efflux RND transporter permease subunit MdsB,
+mdsA,3681,bang NCBI tai cho,EFFLUX,EFFLUX,multidrug efflux RND transporter periplasmic adaptor subunit MdsA,
+tet(B),509,bang NCBI tai cho,TETRACYCLINE,TETRACYCLINE,tetracycline efflux MFS transporter Tet(B),TET
+fosA7,494,bang NCBI tai cho,FOSFOMYCIN,FOSFOMYCIN,FosA7 family fosfomycin resistance glutathione transferase,
+tet(A),493,bang NCBI tai cho,TETRACYCLINE,TETRACYCLINE,tetracycline efflux MFS transporter Tet(A),TET
+aph(3'')-Ib,489,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,aminoglycoside O-phosphotransferase APH(3'')-Ib,STR
+aph(6)-Id,479,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,aminoglycoside O-phosphotransferase APH(6)-Id,STR
+sul1,450,bang NCBI tai cho,SULFONAMIDE,SULFONAMIDE,sulfonamide-resistant dihydropteroate synthase Sul1,FIS
+blaTEM-1,384,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,broad-spectrum class A beta-lactamase TEM-1,AMP
+aadA1,346,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1,STR
+floR,273,bang NCBI tai cho,PHENICOL,CHLORAMPHENICOL/FLORFENICOL,chloramphenicol/florfenicol efflux MFS transporter FloR,CHL
+sul2,233,bang NCBI tai cho,SULFONAMIDE,SULFONAMIDE,sulfonamide-resistant dihydropteroate synthase Sul2,FIS
+blaCMY-2,228,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,extended-spectrum class C beta-lactamase CMY-2,AMP AUG AXO CTX FOX TIO
+aadA2,186,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2,STR
+mcr-9.1,184,bang NCBI tai cho,COLISTIN,COLISTIN,phosphoethanolamine--lipid A transferase MCR-9.1,
+aac(3)-VIa,151,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN,aminoglycoside N-acetyltransferase AAC(3)-VIa,GEN
+tet(C),135,bang NCBI tai cho,TETRACYCLINE,TETRACYCLINE,tetracycline efflux MFS transporter Tet(C),TET
+aph(3')-Ia,126,bang NCBI tai cho,AMINOGLYCOSIDE,KANAMYCIN,aminoglycoside O-phosphotransferase APH(3')-Ia,KAN
+blaCARB-2,119,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,AMP
+gyrA_D87Y,94,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+aac(3)-IId,82,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN,aminoglycoside N-acetyltransferase AAC(3)-IId,GEN
+ble,77,bang NCBI tai cho,BLEOMYCIN,BLEOMYCIN,BLMT family bleomycin binding protein,
+aph(3')-IIa,75,bang NCBI tai cho,AMINOGLYCOSIDE,KANAMYCIN,aminoglycoside O-phosphotransferase APH(3')-IIa,KAN
+aph(6)-Ic,75,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,aminoglycoside O-phosphotransferase APH(6)-Ic,STR
+dfrA1,67,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA1,SXT TMP
+aph(4)-Ia,62,bang NCBI tai cho,AMINOGLYCOSIDE,HYGROMYCIN,aminoglycoside O-phosphotransferase APH(4)-Ia,
+aac(3)-IVa,62,bang NCBI tai cho,AMINOGLYCOSIDE,APRAMYCIN/GENTAMICIN/TOBRAMYCIN,aminoglycoside N-acetyltransferase AAC(3)-IVa,GEN
+ant(2'')-Ia,60,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN/KANAMYCIN/TOBRAMYCIN,aminoglycoside nucleotidyltransferase ANT(2'')-Ia,GEN KAN
+tet(G),59,bang NCBI tai cho,TETRACYCLINE,TETRACYCLINE,tetracycline efflux MFS transporter Tet(G),TET
+mph(A),58,bang NCBI tai cho,MACROLIDE,AZITHROMYCIN/ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN,Mph(A) family macrolide 2'-phosphotransferase,AZM
+blaCTX-M-65,49,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,extended-spectrum class A beta-lactamase CTX-M-65,AMP AXO CTX TIO
+dfrA14,48,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA14,SXT TMP
+qnrA1,46,bang NCBI tai cho,QUINOLONE,QUINOLONE,quinolone resistance pentapeptide repeat protein QnrA1,CIP NAL
+qnrB19,37,bang NCBI tai cho,QUINOLONE,QUINOLONE,quinolone resistance pentapeptide repeat protein QnrB19,CIP NAL
+gyrA_D87N,25,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+blaCMY,25,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,CMY-2 family class C beta-lactamase,AMP AUG AXO CTX FOX TIO
+blaHER-3,24,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,class A beta-lactamase HER-3,AMP
+gyrA_S83Y,24,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+aac(6')-Ib4,24,goc ho aac(6')-Ib,AMINOGLYCOSIDE,GENTAMICIN,AAC(6')-Ib family aminoglycoside 6'-N-acetyltransferase,GEN
+fosA3,21,bang NCBI tai cho,FOSFOMYCIN,FOSFOMYCIN,fosfomycin resistance glutathione transferase FosA3,
+dfrA12,19,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA12,SXT TMP
+gyrA_S83F,14,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+blaTEM,14,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,TEM family class A beta-lactamase,AMP
+grdA,13,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN/PLAZOMICIN,gentamicin resistance ATP-binding protein GrdA,GEN
+dfrA51,9,goc ho dfrA,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA,SXT TMP
+sul3,8,bang NCBI tai cho,SULFONAMIDE,SULFONAMIDE,sulfonamide-resistant dihydropteroate synthase Sul3,FIS
+gyrA_D87G,8,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+cmlA1,7,bang NCBI tai cho,PHENICOL,CHLORAMPHENICOL,chloramphenicol efflux MFS transporter CmlA1,CHL
+bleO,7,bang NCBI tai cho,BLEOMYCIN,BLEOMYCIN,bleomycin binding protein,
+qnrS1,6,bang NCBI tai cho,QUINOLONE,QUINOLONE,quinolone resistance pentapeptide repeat protein QnrS1,CIP NAL
+estX-3,6,goc ho estX,MACROLIDE,TYLOSIN,macrolide esterase EstX,AZM
+catA1,5,bang NCBI tai cho,PHENICOL,CHLORAMPHENICOL,type A-1 chloramphenicol O-acetyltransferase,CHL
+tet(D),5,bang NCBI tai cho,TETRACYCLINE,TETRACYCLINE,tetracycline efflux MFS transporter Tet(D),TET
+ere(A),4,bang NCBI tai cho,MACROLIDE,ERYTHROMYCIN,EreA family erythromycin esterase,AZM
+blaTEM-135,4,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,broad-spectrum class A beta-lactamase TEM-135,AMP
+dfrA15,4,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA15,SXT TMP
+aac(6')-IIc,4,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN/KANAMYCIN/TOBRAMYCIN,aminoglycoside N-acetyltransferase AAC(6')-IIc,GEN KAN
+mcr-9,4,bang NCBI tai cho,COLISTIN,COLISTIN,MCR-9 family phosphoethanolamine--lipid A transferase,
+cmlA5,4,bang NCBI tai cho,PHENICOL,CHLORAMPHENICOL,chloramphenicol efflux MFS transporter CmlA5,CHL
+arr,4,bang NCBI tai cho,RIFAMYCIN,RIFAMYCIN,NAD(+)--rifampin ADP-ribosyltransferase,
+aac(3)-IIg,4,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN,aminoglycoside N-acetyltransferase AAC(3)-IIg,GEN
+dfrA19,4,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA19,SXT TMP
+catA2,3,bang NCBI tai cho,PHENICOL,CHLORAMPHENICOL,type A-2 chloramphenicol O-acetyltransferase CatII,CHL
+blaSHV-12,3,bang NCBI tai cho,BETA-LACTAM,CEFIDEROCOL/CEPHALOSPORIN,extended-spectrum class A beta-lactamase SHV-12,AMP AXO CTX TIO
+aadA12,3,goc ho aadA,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1,STR
+aadA7,3,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA7,STR
+blaPSE,3,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,PSE family carbenicillin-hydrolyzing class A beta-lactamase,AMP
+dfrA5,2,goc ho dfrA,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA,SXT TMP
+qnrB2,2,bang NCBI tai cho,QUINOLONE,QUINOLONE,quinolone resistance pentapeptide repeat protein QnrB2,CIP NAL
+acrB_R717Q,2,luat dot bien diem,MACROLIDE,AZITHROMYCIN,dot bien diem acrB,AZM
+mph(E),2,bang NCBI tai cho,MACROLIDE,ERYTHROMYCIN,Mph(E) family macrolide 2'-phosphotransferase,AZM
+dfrA17,2,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA17,SXT TMP
+aadA5,2,bang NCBI tai cho,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA5,STR
+blaFOX-5,2,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,cephalosporin-hydrolyzing class C beta-lactamase FOX-5,AMP AUG AXO CTX FOX TIO
+aac(6')-Ib-cr5,2,khong gan (khong co allele cung goc ho),,,,
+arr-3,2,goc ho arr,RIFAMYCIN,RIFAMYCIN,NAD(+)--rifampin ADP-ribosyltransferase,
+msr(E),2,bang NCBI tai cho,MACROLIDE/STREPTOGRAMIN,AZITHROMYCIN/ERYTHROMYCIN/STREPTOGRAMIN,ABC-F type ribosomal protection protein Msr(E),AZM
+catB3,2,khong gan (khong co allele cung goc ho),,,,
+fosA7.2,2,bang NCBI tai cho,FOSFOMYCIN,FOSFOMYCIN,fosfomycin resistance glutathione transferase FosA7.2,
+aac(3)-Id,2,bang NCBI tai cho,AMINOGLYCOSIDE,GENTAMICIN,aminoglycoside N-acetyltransferase AAC(3)-Id,GEN
+blaCTX-M-9,2,goc ho blaCTX-M,BETA-LACTAM,CEPHALOSPORIN,CTX-M family extended-spectrum class A beta-lactamase,AMP AXO CTX TIO
+aph(3')-II,2,bang NCBI tai cho,AMINOGLYCOSIDE,KANAMYCIN,APH(3')-II family aminoglycoside O-phosphotransferase,KAN
+oqxA,2,khong gan (khong co allele cung goc ho),,,,
+oqxB,2,khong gan (khong co allele cung goc ho),,,,
+parC_S80I,2,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+ramR_L74RfsTer9,1,khong gan (ramR),,,,
+ramR_T57HfsTer89,1,khong gan (ramR),,,,
+lnu(G),1,bang NCBI tai cho,LINCOSAMIDE,LINCOSAMIDE,lincosamide nucleotidyltransferase Lnu(G),
+gyrB_S464F,1,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+blaTEM-116,1,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,broad-spectrum class A beta-lactamase TEM-116,AMP
+acrB_R717L,1,luat dot bien diem,MACROLIDE,AZITHROMYCIN,dot bien diem acrB,AZM
+dfrB3,1,bang NCBI tai cho,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrB3,SXT TMP
+aadA16,1,goc ho aadA,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1,STR
+catB11,1,khong gan (khong co allele cung goc ho),,,,
+parC_E84G,1,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+dfrA27,1,goc ho dfrA,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA,SXT TMP
+gyrB_E466D,1,luat dot bien diem,QUINOLONE,QUINOLONE,dot bien diem QRDR,CIP NAL
+qnrB6,1,goc ho qnrB,QUINOLONE,QUINOLONE,QnrB family quinolone resistance pentapeptide repeat protein,CIP NAL
+blaOXA-2,1,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,oxacillin-hydrolyzing class D beta-lactamase OXA-2,AMP
+dfrA16,1,goc ho dfrA,TRIMETHOPRIM,TRIMETHOPRIM,trimethoprim-resistant dihydrofolate reductase DfrA,SXT TMP
+vat,1,bang NCBI tai cho,STREPTOGRAMIN,STREPTOGRAMIN,Vat family streptogramin A O-acetyltransferase,
+mrx(A),1,bang NCBI tai cho,MACROLIDE,AZITHROMYCIN/ERYTHROMYCIN/SPIRAMYCIN/TELITHROMYCIN,phosphorylated macrolide efflux MFS transporter Mrx(A),AZM
+lnu(F),1,khong gan (khong co allele cung goc ho),,,,
+blaOXA-1,1,goc ho blaOXA,BETA-LACTAM,CEPHALOSPORIN,oxacillin-hydrolyzing class D beta-lactamase OXA-10,AMP AXO CTX TIO
+aadA22,1,goc ho aadA,AMINOGLYCOSIDE,STREPTOMYCIN,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1,STR
+aac(6')-Ib3,1,goc ho aac(6')-Ib,AMINOGLYCOSIDE,GENTAMICIN,AAC(6')-Ib family aminoglycoside 6'-N-acetyltransferase,GEN
+blaCTX-M-14,1,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,extended-spectrum class A beta-lactamase CTX-M-14,AMP AXO CTX TIO
+ramR_T50P,1,khong gan (ramR),,,,
+qnrS13,1,goc ho qnrS,QUINOLONE,QUINOLONE,quinolone resistance pentapeptide repeat protein QnrS1,CIP NAL
+mcr-1.1,1,bang NCBI tai cho,COLISTIN,COLISTIN,phosphoethanolamine--lipid A transferase MCR-1.1,
+fosA7.5,1,bang NCBI tai cho,FOSFOMYCIN,FOSFOMYCIN,fosfomycin resistance glutathione transferase FosA7.5,
+blaCTX-M-55,1,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,extended-spectrum class A beta-lactamase CTX-M-55,AMP AXO CTX TIO
+blaCTX-M,1,bang NCBI tai cho,BETA-LACTAM,CEPHALOSPORIN,CTX-M family extended-spectrum class A beta-lactamase,AMP AXO CTX TIO
+bla,1,bang NCBI tai cho,BETA-LACTAM,BETA-LACTAM,metallo-beta-lactamase,AMP

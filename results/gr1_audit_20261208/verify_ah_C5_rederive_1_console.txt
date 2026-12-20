@@ -1,0 +1,66 @@
+so bo gen: 1167
+Data Year (bo dau *) trung voi 4 chu so dau cua Specimen ID: 1166 tren 1167
+dem theo nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+thoi ky cu 2015-2016: 454 | thoi ky moi 2017-2022: 713 | muc nen = 0.389032
+so cot ho gene: 30
+bo gen mang 0 ho gene: 916 = 0.7849
+danh muc goc: o khang 921, bo sot 38 (0.0413), bao nham 12
+  AMP: khang 199, bo sot 12, bao nham 2
+  AUG: khang 71, bo sot 5, bao nham 0
+  AXO: khang 71, bo sot 1, bao nham 0
+  CHL: khang 115, bo sot 3, bao nham 0
+  FIS: khang 207, bo sot 7, bao nham 5
+  FOX: khang 63, bo sot 1, bao nham 0
+  TET: khang 195, bo sot 9, bao nham 4
+danh muc sua: o khang 921, bo sot 38 (0.0413), bao nham 11
+
+=== (A) bo gen co it nhat mot o bo sot theo luat sua, 7 thuoc chinh ===
+       specimen   nam  so_o                        thuoc  n_ho                                                ho_mang                                                                          narms_det        kieu_hinh
+0   2015AM-0169  2015     2                      AMP+TET     0                                                                                                                  No determinants detected              AST
+1   2015AM-0170  2015     2                      AMP+TET     0                                                                                                                  No determinants detected               AT
+2   2015AM-0171  2015     2                      AMP+TET     0                                                                                                                  No determinants detected              AST
+3   2015AM-0361  2015     1                          FIS     0                                                                                                                  No determinants detected              SSu
+4   2015AM-0362  2015     1                          TET     0                                                                                                                  No determinants detected                T
+5   2015AM-0658  2015     1                          AUG     5                              aadA;blaCARB;floR;sul;tet                                                  aadA2 blaCARB-2 floR sul1 tet(G)          ACSSuTAu
+6   2015AM-1935  2015     1                          AMP     0                                                                                                                  No determinants detected            ASGen
+7   2015AM-2808  2015     2                      FIS+TET     0                                                                                                                  No determinants detected             SSuT
+8   2015AM-3013  2015     4              AMP+CHL+FIS+TET     0                                                                                                                  No determinants detected           ACSSuT
+9   2015AM-3278  2015     3                  AMP+FIS+TET     0                                                                                                                  No determinants detected            ASSuT
+10  2015AM-3339  2015     1                          AMP     0                                                                                                                  No determinants detected                A
+11  2015AM-3587  2015     2                      AMP+FIS     0                                                                                                                  No determinants detected              ASu
+12  2016AM-1392  2016     1                          AMP     0                                                                                                                  No determinants detected               AS
+13  2016AM-1393  2016     2                      FIS+TET     0                                                                                                                  No determinants detected             SSuT
+14  2016AM-2416  2016     1                          AMP     0                                                                                                                  No determinants detected                A
+15  2016AM-2417  2016     1                          AMP     0                                                                                                                  No determinants detected                A
+16  2016AM-2553  2016     1                          AUG     2                                            blaCARB;sul                                                                    blaCARB-2 sul1             ASuAu
+17  2016AM-3908  2016     1                          CHL     3                                         blaCMY;sul;tet                                                              blaCMY-2 sul2 tet(A)     ACSSuTAuCxFox
+18  2017AM-2318  2017     1                          AUG    11  aadA;ant;blaCARB;blaFOX;cat;cmlA;dfrA;mph;msr;qnr;sul  aadA2 ant(2'')-Ia blaCARB-2 blaFOX-5 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1   ACSSuAuCxFoxCot
+19  2018AM-2717  2018     1                          AUG     5                              aadA;blaCARB;floR;sul;tet                                                  aadA2 blaCARB-2 floR sul1 tet(G)          ACSSuTAu
+20  2019AM-3554  2019     7  AMP+AUG+AXO+CHL+FIS+FOX+TET     0                                                                                                                  No determinants detected    ACSSuTAuCxFox
+so bo gen (A): 21 | so o: 38
+theo nam (A): {2015: 12, 2016: 6, 2017: 1, 2018: 1, 2019: 1}
+thuoc 2015-2016 (A): 18 tren 21
+
+so token determinant khac nhau: 71
+['ARR-3', 'aac(3)-IId', 'aac(3)-IV', 'aac(3)-VIa', "aac(6')-IIc", "aac(6')-Ib-cr", "aac(6')-Ib3", 'aadA1', 'aadA12', 'aadA16', 'aadA2', 'aadA5', 'aadA7', 'acrB(717)', "ant(2'')-Ia", "ant(3'')-Ia", "aph(3'')-Ib", "aph(3')-IIa", "aph(3')-Ia", 'aph(4)-Ia', 'aph(6)-Ic', 'aph(6)-Id', 'blaCARB-2', 'blaCMY-2', 'blaCTX-M-9', 'blaFOX-5', 'blaHERA-3', 'blaOXA-1', 'blaSHV-12', 'blaTEM-1A', 'blaTEM-1B', 'catA1', 'catA2', 'catB3', 'cmlA1', 'dfrA1', 'dfrA12', 'dfrA14', 'dfrA16', 'dfrA17', 'dfrA19', 'dfrA27', 'dfrA5', 'ere(A)', 'floR', 'fosA7', 'gyrA(83)', 'gyrA(87)', 'gyrB(466)', 'lnu(F)', 'mph(E)', 'msr(E)', 'oqxA', 'oqxB', 'parC(84)', 'qacH', 'qnrA1', 'qnrB19', 'qnrB2', 'qnrB6', 'qnrS1', 'qnrS13', 'strA', 'strB', 'sul1', 'sul2', 'sul3', 'tet(A)', 'tet(B)', 'tet(D)', 'tet(G)']
+
+=== (B) bo gen co it nhat mot lop khang ma cot determinant NARMS khong giai thich ===
+so bo gen (B): 18 | phan bo so lop hut: {1: 8, 2: 7, 3: 1, 4: 2}
+theo nam (B): {2015: 11, 2016: 5, 2019: 2}
+thuoc 2015-2016 (B): 16 tren 18
+cot determinant trong hoan toan (B): 17 tren 18
+mang 0 ho gene trong ma tran chu giai lai (B): 16 tren 18
+
+A giao B: 17 | chi A: ['2015AM-0658', '2016AM-2553', '2017AM-2318', '2018AM-2717'] | chi B: ['2019AM-1167']
+o bo sot thuoc tap B: 34 tren 38 | so bo gen cua cac o ay: 17
+nam cua cac bo gen giu cac o ay: {2015: 11, 2016: 5, 2019: 1} | 2015-2016: 16 tren 17
+o con lai ngoai B:
+       specimen   nam drug mic                                                ho_mang                                                                          narms_det        kieu_hinh
+12  2015AM-0658  2015  AUG  32                              aadA;blaCARB;floR;sul;tet                                                  aadA2 blaCARB-2 floR sul1 tet(G)          ACSSuTAu
+13  2016AM-2553  2016  AUG  32                                            blaCARB;sul                                                                    blaCARB-2 sul1             ASuAu
+14  2017AM-2318  2017  AUG  32  aadA;ant;blaCARB;blaFOX;cat;cmlA;dfrA;mph;msr;qnr;sul  aadA2 ant(2'')-Ia blaCARB-2 blaFOX-5 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1   ACSSuAuCxFoxCot
+15  2018AM-2717  2018  AUG  32                              aadA;blaCARB;floR;sul;tet                                                  aadA2 blaCARB-2 floR sul1 tet(G)          ACSSuTAu
+
+bo gen khang it nhat mot lop (7 thuoc): 248 | trong do cu: 120
+bo gen co Resistance Pattern khac 'No resistance detected': 275 | trong do cu: 132
+da luu: C:/Users/naryl/Downloads/salmonella/salmonella/results/gr1_audit_20261208/verify_ah_C5_rederive_1_genomes.csv

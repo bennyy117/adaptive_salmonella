@@ -1,0 +1,184 @@
+
+====================================================================================================
+0. NAP DU LIEU THO VA KIEM HINH DANG
+====================================================================================================
+danh muc goc chep tay == canon.FAM_DRUG: True | so cap: 51
+ma tran ho: 30 ho | ngoai 2518 | noi bo 1167 | gia tri trong ma tran: {'0': 105098, '1': 5452}
+ho co trong danh muc ma khong co cot trong ma tran (luat bo qua): ['blaACC', 'blaDHA', 'blaKPC', 'blaNDM', 'blaVIM']
+bang nhan ngoai: 2675 dong | bang nguon: 2675 | meta: 2675
+gia tri trong bang nhan: {'1.0': 2970, '': 8888, '0.0': 14892}
+gia tri trong bang nguon: {'MIC': 11416, '': 8888, 'kieu_hinh': 6446}
+cohort ngoai = giao ba bang: 2518 bo gen (tai lieu: 2518)
+o co nhan ma khong co nguon, hoac co nguon ma khong co nhan: 0
+serovar: {'Anatum': 349, 'Enteritidis': 341, 'Heidelberg': 343, 'Infantis': 331, 'Kentucky': 250, 'Montevideo': 219, 'Newport': 347, 'Saintpaul': 338}
+nhan theo thuoc: {'AMP': 2121, 'AUG': 428, 'AXO': 1807, 'CHL': 2099, 'FIS': 1709, 'FOX': 1797, 'TET': 2110, 'CIP': 694, 'NAL': 1839, 'GEN': 2056}
+khang theo thuoc: {'AMP': 526, 'AUG': 53, 'AXO': 177, 'CHL': 99, 'FIS': 255, 'FOX': 159, 'TET': 874, 'CIP': 1, 'NAL': 54, 'GEN': 266}
+o nguon MIC theo thuoc: {'AMP': 1409, 'AUG': 0, 'AXO': 1408, 'CHL': 1390, 'FIS': 1298, 'FOX': 1398, 'TET': 1401, 'CIP': 0, 'NAL': 1409, 'GEN': 1379}
+tong o 16660, tong o khang 2464
+
+====================================================================================================
+C1. BON DONG CUA DANH MUC SUA VA DO ON DINH QUA 8 LAN BO SEROVAR
+====================================================================================================
+phep do tren toan bo cohort ngoai de nghi: [('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'ant', 'them'), ('GEN', 'aph', 'bo')]
+  [KHOP] so dong cua danh muc sua trong mau: tai lieu 4 | tu tinh 4
+  [KHOP] bon dong: tai lieu {('GEN', 'ant', 'them'), ('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'aph', 'bo')} | tu tinh {('GEN', 'ant', 'them'), ('AXO', 'blaHERA', 'bo'), ('GEN', 'aph', 'bo'), ('CIP', 'gyrA', 'bo')}
+so cap co tap don khong rong: 217 | tap don tu 10: 114 (tai lieu J: 217 va 114)
+bon dong, so lieu tren toan bo:
+   bo   blaHERA  AXO: n_don 23, R_don 0, p_don 0.0000, p_nen 0.0050
+   bo   gyrA     CIP: n_don 93, R_don 0, p_don 0.0000, p_nen 0.0000
+   them ant      GEN: n_don 24, R_don 21, p_don 0.8750, p_nen 0.0189
+   bo   aph      GEN: n_don 317, R_don 16, p_don 0.0505, p_nen 0.0189
+
+so lan (tren 8) moi dong duoc de nghi lai:
+  [KHOP] bo blaHERA AXO: tai lieu 8 | tu tinh 8
+  [KHOP] bo gyrA CIP: tai lieu 8 | tu tinh 8
+  [KHOP] them ant GEN: tai lieu 7 | tu tinh 7
+  [KHOP] bo aph GEN: tai lieu 8 | tu tinh 8
+  [KHOP] so dong moi ma phep do toan bo khong de nghi (AL4): tai lieu 0 | tu tinh 0
+
+bien an toan cua tung dong o tung lan bo serovar (n_don can >= 10; bo: p_don <= 0,25; them: p_don >= 0,75):
+   bo serovar              blaHERA/AXO |               gyrA/CIP |                ant/GEN |                aph/GEN
+   Anatum          n  23 R   0 p 0.000 |    n  91 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 316 R  16 p 0.051
+   Enteritidis     n  23 R   0 p 0.000 |    n  48 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 306 R  16 p 0.052
+   Heidelberg      n  13 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  19 R  17 p 0.895 |    n 259 R  10 p 0.039
+   Infantis        n  23 R   0 p 0.000 |    n  49 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 305 R  12 p 0.039
+   Kentucky        n  23 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 145 R  16 p 0.110
+   Montevideo      n  23 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 312 R  16 p 0.051
+   Newport         n  22 R   0 p 0.000 |    n  91 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 278 R  16 p 0.058
+   Saintpaul       n  11 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n   5 R   4 p 0.800 |    n 298 R  10 p 0.034
+
+phan bo tap don cua bon dong theo serovar (toan bo cohort):
+   blaHERA/AXO: Heidelberg 10 (0 khang), Newport 1 (0 khang), Saintpaul 12 (0 khang)
+   gyrA/CIP: Anatum 2 (0 khang), Enteritidis 45 (0 khang), Infantis 44 (0 khang), Newport 2 (0 khang)
+   ant/GEN: Heidelberg 5 (4 khang), Saintpaul 19 (17 khang)
+   aph/GEN: Anatum 1 (0 khang), Enteritidis 11 (0 khang), Heidelberg 58 (6 khang), Infantis 12 (4 khang), Kentucky 172 (0 khang), Montevideo 5 (0 khang), Newport 39 (0 khang), Saintpaul 19 (6 khang)
+
+====================================================================================================
+C2 C3 C4. CHAM TUNG SEROVAR BANG BA DANH MUC
+====================================================================================================
+      serovar      n_bo_gen           n_o             R       sai_goc       sai_boS sai_trong_mau        FN_goc        FN_boS  FN_trong_mau        FP_goc        FP_boS  FP_trong_mau
+       Anatum           349          2481           208            35            32            32            16            16            16            19            16            16
+  Enteritidis           341          2450            88            89            33            33            15            15            15            74            18            18
+   Heidelberg           343          2832           561            81            16            16            11             7             7            70             9             9
+     Infantis           331          1710           295            80            28            28             5             5             5            75            23            23
+     Kentucky           250          2128           290           177             5             5             2             2             2           175             3             3
+   Montevideo           219          1065            69            25            20            20             2             2             2            23            18            18
+      Newport           347          1349           360            48             6             6             5             5             5            43             1             1
+    Saintpaul           338          2645           593            63            44            24            31            37            15            32             7             9
+
+gop tam serovar:
+  [KHOP] tong o: tai lieu 16660 | tu tinh 16660
+  [KHOP] o khang: tai lieu 2464 | tu tinh 2464
+  [KHOP] o sai, danh muc goc: tai lieu 598 | tu tinh 598
+  [KHOP] o sai, danh muc do khong co serovar bi cham: tai lieu 184 | tu tinh 184
+  [KHOP] o sai, danh muc do trong mau: tai lieu 164 | tu tinh 164
+  [KHOP] chi o MIC: goc: tai lieu 348 | tu tinh 348
+  [KHOP] chi o MIC: bo serovar: tai lieu 110 | tu tinh 110
+  [KHOP] chi o MIC: trong mau: tai lieu 90 | tu tinh 90
+  (o MIC: 11092 o, 1733 khang)
+  doi chieu tung o voi al_loso.csv (8 serovar x 18 cot): 0 o lech
+
+C3. phan cai thien lay lai duoc:
+  [KHOP] cai thien trong mau (o): tai lieu 434 | tu tinh 434
+  [KHOP] cai thien bo serovar (o): tai lieu 414 | tu tinh 414
+  ti le lay lai: 414/434 = 0.953917 -> 95.4 phan tram (tai lieu 95,4)
+  chi o MIC: 238/258 = 92.2 phan tram (tai lieu khong neu con so nay)
+  [KHOP] so serovar co tong o sai te hon danh muc goc (AL5): tai lieu 0 | tu tinh 0
+  serovar co O BO SOT te hon danh muc goc: [('Saintpaul', 31, 37)]
+  serovar co o bao nham te hon danh muc goc: []
+  serovar co tong o sai te hon, chi o MIC: []
+
+C4. bao nham va bo sot:
+  [KHOP] bao nham, goc: tai lieu 511 | tu tinh 511
+  [KHOP] bao nham, trong mau: tai lieu 97 | tu tinh 97
+  [KHOP] bo sot, goc: tai lieu 87 | tu tinh 87
+  [KHOP] bo sot, trong mau: tai lieu 67 | tu tinh 67
+  NGOAI MAU (danh muc bo serovar): bao nham 95, bo sot 89  -> bo sot ngoai mau TANG 2 o so voi goc
+  chi o MIC: bo sot goc 57 | bo serovar 61 | trong mau 39 ; bao nham goc 291 | bo serovar 49 | trong mau 51
+
+phan dong gop cua tung dong (sua MOT dong tren danh muc goc, cham tren toan bo 2518 bo gen):
+   bo   blaHERA  AXO: FN 87 -> 87 (+0), FP 511 -> 488 (-23), o sai -23
+   bo   gyrA     CIP: FN 87 -> 87 (+0), FP 511 -> 418 (-93), o sai -93
+   them ant      GEN: FN 87 -> 66 (-21), FP 511 -> 514 (+3), o sai -18
+   bo   aph      GEN: FN 87 -> 103 (+16), FP 511 -> 210 (-301), o sai -285
+   theo thuoc, goc -> sua trong mau (FN, FP):
+     AXO: n 1807, R 177: (8, 27) -> (8, 4)
+     CIP: n 694, R 1: (0, 97) -> (0, 4)
+     GEN: n 2056, R 266: (28, 337) -> (8, 39)
+
+====================================================================================================
+C5. DONG ant VAO GEN
+====================================================================================================
+lan bo serovar co danh muc khac danh muc trong mau: {'Saintpaul': [('GEN', 'ant', 'them')]}
+  [KHOP] dong ant chi mat khi bo Saintpaul: tai lieu {'Saintpaul': [('GEN', 'ant', 'them')]} | tu tinh {'Saintpaul': [('GEN', 'ant', 'them')]}
+  [KHOP] bo gen mang mot minh ant va co nhan GEN: tai lieu 24 | tu tinh 24
+  [KHOP] trong so ay khang: tai lieu 21 | tu tinh 21
+  [KHOP] theo serovar (n, khang): tai lieu {'Saintpaul': (19, 17), 'Heidelberg': (5, 4)} | tu tinh {'Saintpaul': (19, 17), 'Heidelberg': (5, 4)}
+  [KHOP] Saintpaul, bo sot voi danh muc trong mau: tai lieu 15 | tu tinh 15
+  [KHOP] Saintpaul, bo sot voi danh muc bo Saintpaul (khong co dong ant): tai lieu 37 | tu tinh 37
+  [KHOP] Saintpaul, bo sot voi danh muc GOC (de so): tai lieu 31 | tu tinh 31
+   Saintpaul GEN, goc          : n 322, R 78, FN 18, FP 13
+   Saintpaul GEN, bo Saintpaul : n 322, R 78, FN 24, FP 0
+   Saintpaul GEN, trong mau    : n 322, R 78, FN 2, FP 2
+   nguon nhan GEN cua 24 bo gen ay: {'MIC': 21, 'kieu_hinh': 3}
+   mlst / nam cua 24 bo gen ay:
+      Heidelberg ST15    nam       nhan GEN 1 : 1 bo gen
+      Heidelberg ST15    nam 2013  nhan GEN 0 : 1 bo gen
+      Heidelberg ST15    nam 2013  nhan GEN 1 : 3 bo gen
+      Saintpaul  ST      nam 2004  nhan GEN 1 : 1 bo gen
+      Saintpaul  ST27    nam 2002  nhan GEN 1 : 1 bo gen
+      Saintpaul  ST27    nam 2003  nhan GEN 0 : 1 bo gen
+      Saintpaul  ST27    nam 2003  nhan GEN 1 : 3 bo gen
+      Saintpaul  ST27    nam 2004  nhan GEN 0 : 1 bo gen
+      Saintpaul  ST27    nam 2004  nhan GEN 1 : 6 bo gen
+      Saintpaul  ST27    nam 2005  nhan GEN 1 : 2 bo gen
+      Saintpaul  ST27    nam 2006  nhan GEN 1 : 2 bo gen
+      Saintpaul  ST27    nam 2008  nhan GEN 1 : 2 bo gen
+   moi bo gen mang ant co nhan GEN: 39, khang 36
+      aac 0 aph 0 nhan 0: 3
+      aac 0 aph 0 nhan 1: 21
+      aac 0 aph 1 nhan 1: 15
+
+====================================================================================================
+C6. PHEP DO DOC LAP TREN COHORT NOI BO (nhan dung lai tu source_samples.csv)
+====================================================================================================
+bang noi bo 1167 dong | khop khoa voi ma tran ho: 1167 (can 1167)
+o I bi bo o 7 thuoc co MIC: {'CHL': 11, 'AUG': 68, 'FOX': 8, 'TET': 4}
+nhan noi bo theo thuoc: {'AMP': 1167, 'AUG': 1099, 'AXO': 1167, 'CHL': 1156, 'FIS': 1167, 'FOX': 1159, 'TET': 1163, 'CIP': 1167, 'NAL': 1167, 'GEN': 1167}
+khang noi bo theo thuoc: {'AMP': 199, 'AUG': 71, 'AXO': 71, 'CHL': 115, 'FIS': 207, 'FOX': 63, 'TET': 195, 'CIP': 6, 'NAL': 28, 'GEN': 13}
+phep do noi bo de nghi bo: [('CIP', 'qnr'), ('GEN', 'aph')] | them: []
+  [KHOP] so dong phep do noi bo de nghi: tai lieu 2 | tu tinh 2
+  [KHOP] qnr/CIP noi bo (n_don, R_don, p_don): tai lieu (29, 1, '0.034') | tu tinh (29, 1, '0.034')
+  [KHOP] aph/GEN noi bo (n_don, R_don, p_don): tai lieu (92, 0, '0.000') | tu tinh (92, 0, '0.000')
+  [KHOP] blaHERA/AXO noi bo n_don: tai lieu 1 | tu tinh 1
+        R_don 0, p_don 0.000, p_nen 0.0009
+  [KHOP] gyrA/CIP noi bo n_don: tai lieu 6 | tu tinh 6
+        R_don 0, p_don 0.000, p_nen 0.0000
+  [KHOP] ant/GEN noi bo n_don: tai lieu 3 | tu tinh 3
+        R_don 0, p_don 0.000, p_nen 0.0009
+  [KHOP] so dong trung voi bon dong cua cohort ngoai (AL3 can >= 2): tai lieu 1 | tu tinh 1
+
+====================================================================================================
+C7. GIA CUA VIEC BO qnr KHOI CIP, VA DOI CHIEU 97 VOI 4
+====================================================================================================
+danh muc CIP: goc ['qnr', 'gyrA', 'parC', 'aac6Ib-cr', 'oqx'] | sua ['qnr', 'parC', 'aac6Ib-cr', 'oqx'] | sua bo qnr ['parC', 'aac6Ib-cr', 'oqx']
+  [KHOP] cohort ngoai: (o, khang, giu qnr FN, FP, bo qnr FN, FP): tai lieu (694, 1, 0, 4, 0, 0) | tu tinh (694, 1, 0, 4, 0, 0)
+        danh muc GOC tren cung o: FN 0, FP 97
+  [KHOP] cohort noi bo: (o, khang, giu qnr FN, FP, bo qnr FN, FP): tai lieu (1167, 6, 0, 29, 2, 1) | tu tinh (1167, 6, 0, 29, 2, 1)
+        danh muc GOC tren cung o: FN 0, FP 35
+  [KHOP] bao nham CIP cohort ngoai duoi danh muc GOC (dot J): tai lieu 97 | tu tinh 97
+  97 o bao nham cua danh muc goc, theo to hop ho duoc liet cho CIP: {'gyrA': 93, 'qnr': 4}
+  -> 97 = 93 (chi mang gyrA; dong gyrA bi bo trong danh muc sua) + 4 (chi mang qnr). Bang 'giu qnr' cua AL
+     dung danh muc SUA lam moc, nen 4 chu khong phai 97.
+  bo qnr: bao nham bot di (4-0) + (29-1) = 32 o o hai cohort (tai lieu viet 33), doi lay 2 o bo sot
+  o khang CIP noi bo:
+     2015AM-0648  ACSSuTCipNalCot              ho CIP trong ma tran: ['gyrA', 'parC'] | giu qnr: bat | bo qnr: bat
+     2015AM-0285  ACSSuTCipNalGenCot           ho CIP trong ma tran: ['qnr'] | giu qnr: bat | bo qnr: SOT
+     2019AM-2814  ACSSuTAuCxFoxCipNalGenCot    ho CIP trong ma tran: ['gyrA', 'qnr'] | giu qnr: bat | bo qnr: SOT
+     2017AM-1110  SuTCipNalCot                 ho CIP trong ma tran: ['aac6Ib-cr', 'qnr'] | giu qnr: bat | bo qnr: bat
+     2016AM-2154  ACSSuTCipNalGenCot           ho CIP trong ma tran: ['oqx', 'qnr'] | giu qnr: bat | bo qnr: bat
+     2016AM-2166  ACSuTCipCot                  ho CIP trong ma tran: ['aac6Ib-cr', 'qnr'] | giu qnr: bat | bo qnr: bat
+  29 o bao nham noi bo (giu qnr), theo to hop ho: {'qnr': 28, 'oqx': 1}
+  o bao nham con lai sau khi bo qnr: [('2015AM-3719', ['oqx'])]
+
+XONG PHAN 1

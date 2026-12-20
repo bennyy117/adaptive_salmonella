@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.8353413654618473,
+  "precision": 0.5119047619047619,
+  "recall": 1.0,
+  "f1": 0.6771653543307087,
+  "auroc": 1.0,
+  "tp": 43,
+  "fp": 41,
+  "fn": 0,
+  "tn": 165,
+  "threshold": 0.5,
+  "n": 249,
+  "n_R": 43,
+  "drug": "AMP",
+  "serovar": "Kentucky",
+  "best_epoch": 12,
+  "n_train": 1685,
+  "n_test": 249,
+  "seconds": 15.848661661148071
+}

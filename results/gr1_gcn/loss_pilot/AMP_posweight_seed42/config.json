@@ -1,0 +1,45 @@
+{
+  "drug": "AMP",
+  "model_seed": 42,
+  "minibatch_order_seed": 42,
+  "epochs": 200,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "loss": "BCEWithLogitsLoss(pos_weight=n_negative/n_positive)",
+  "n_train_negative": 677,
+  "n_train_positive": 139,
+  "pos_weight": 4.870503597122302,
+  "checkpoint_selection": "minimum unweighted validation BCE",
+  "threshold": 0.5,
+  "torch_version": "2.5.1",
+  "threads": 2,
+  "source_sha256": {
+    "data/gr1_gcn/graphs.npz": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60",
+    "data/gr1_gcn/splits.json": "c8396ab607accb052d5dcbc2a090bef9fcb4065085c3eb8fa2575f8b55ef1412",
+    "results/gr1_gcn/models/classification_AMP_best.pt": "f16149968bf65d6fb3457c7acd1a05bc1ad0a1b89e6c8723a500a65f522e885c",
+    "results/gr1_gcn/classification_AMP_metrics.json": "823433bad67289d2c4cf02557d2fe037c21d4696a548372e5ad5eca68d7e1bf9",
+    "results/gr1_gcn/classification_AMP_history.csv": "88ad611c7a0c020ee3cea7d9ee7d0d6ff4b12e01e422b5c7a946618eb3370a70",
+    "results/gr1_gcn/diagnostics/classification_by_split.csv": "fd2dcc45edffbd3dcb037f28474999a6cae5ac5602c3043f680713247ac107e9",
+    "results/gr1_gcn/manifest.json": "56fe573119b84ecddef2fb15ad786dcc2a3fda1af188978c5e195175dffea618",
+    "code/gr1_gcn/train.py": "dda82fca01543395ba359263d138a5b6fdbc5f28c199bd3245e9f77590e381de",
+    "code/gr1_gcn/seed_pilot.py": "f70f0fae487be57d596ba09f9c25eda61a15e360f4a391daa57156f6949fcb6b",
+    "code/gr1_gcn/audit_results.py": "d11dd6817de504ee14a91ca82fd5e55d7d2713a5834081141691fd7e7893223b",
+    "code/gr1_gcn/diagnose.py": "955cf7d4d26293a87822d0f5331ee6c54e537959ecc4aad3e99b7ede70521ea1",
+    "code/gr1_gcn/loss_pilot.py": "30592a293651f4a31baa7ade086443d6754090eb2e8969a3c0b8e2b6960fa929",
+    "results/gr1_gcn/loss_pilot/AMP_posweight_seed42/PLAN.md": "0141043e7913f68cd9ecfbc2d50c1f7bd5f4cfbcc3a902413166d3a3db8bd691"
+  },
+  "original_test_evaluation": false,
+  "scaler": {
+    "mean": [
+      47.01606838625718,
+      326.47000152904644,
+      386.74301840620814
+    ],
+    "scale": [
+      28.89830199019617,
+      90.78983283614417,
+      238.85364954306505
+    ],
+    "n_train_nodes": 603981
+  }
+}

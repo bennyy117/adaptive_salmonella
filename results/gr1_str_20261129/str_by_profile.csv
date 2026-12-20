@@ -1,0 +1,13 @@
+prof,n,R,ti_le_R
+none,250,5,0.02
+aph(3'')-Ib+aph(6)-Id,64,61,0.953
+aadA1,30,17,0.567
+aph(3'')-Ib+aph(6)-Ic+aph(6)-Id,8,8,1.0
+aadA1+aph(3'')-Ib+aph(6)-Id,7,7,1.0
+aadA1+aph(3'')-Ib+aph(6)-Ic+aph(6)-Id,6,6,1.0
+aadA2+aph(3'')-Ib+aph(6)-Id,5,4,0.8
+aadA1+aph(3'')-Ib,4,4,1.0
+aadA2,3,0,0.0
+aph(3'')-Ib+aph(3'')-Ib+aph(6)-Id,2,2,1.0
+aadA1+aadA2+aph(3'')-Ib+aph(6)-Id,1,1,1.0
+aadA1+aph(3'')-Ib+aph(3'')-Ib+aph(6)-Id+aph(6)-Id,1,1,1.0

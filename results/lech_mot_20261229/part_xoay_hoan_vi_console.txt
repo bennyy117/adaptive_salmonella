@@ -1,0 +1,4 @@
+quan sat: khop ban ghi ke tiep (vong) 13/13, khop chinh no 1/13
+hoan vi bo gen trong bo (200000 lan): khop ke tiep trung binh 2.38, lon nhat 11, so lan dat tu 13: 0
+tan so serovar ghi trong cua so: {'Typhimurium': 0.417, 'Kentucky': 0.183, 'Saintpaul': 0.067, 'Heidelberg': 0.067, 'IIIa': 0.05, 'Enteritidis': 0.05, 'khac:Brandenburg': 0.033, 'khac:Thompson': 0.017, 'Infantis': 0.017, 'khac:Schwarzengrund': 0.017, 'khac:I 4,12:i:-': 0.017, 'khac:I 9,12:non-motile': 0.017, 'khac:Worthington': 0.017, 'khac:Reading': 0.017, 'Newport': 0.017}
+tich xac suat (mo hinh doc lap theo tan so cua so): 3.929e-16

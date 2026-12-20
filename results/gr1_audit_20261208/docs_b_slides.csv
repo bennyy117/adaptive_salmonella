@@ -1,0 +1,933 @@
+deck,ngon_ngu,slide,ham,dong,chuoi
+61,en,1,title,22,The last things on the list were
+61,en,1,title,23,"measurements, not mechanisms"
+61,en,1,title,25,"Five more rounds. Four of the seven open items close, and one of them closes because the gap I could not explain turned out to be my own comparison."
+61,en,1,title,27,The gene lookup comes out of this stronger than it went in.
+61,en,1,title,29,8 December 2026
+61,en,2,residual,33,The last quarter was my own comparison
+61,en,2,residual,35,"Missed at the oracle threshold, old era, 7 drugs"
+61,en,2,residual,35,Training genomes
+61,en,2,residual,35,Missed
+61,en,2,residual,36,"Random split, full size"
+61,en,2,residual,36,about 933
+61,en,2,residual,36,0.1259
+61,en,2,residual,37,"Random split, cut to the same size"
+61,en,2,residual,37,713
+61,en,2,residual,37,0.1450
+61,en,2,residual,38,Trained across the era
+61,en,2,residual,38,713
+61,en,2,residual,38,0.1550
+61,en,2,residual,40,"Deck 60 called the 0.029 that survives an oracle threshold real and unexplained. Round P already had a size matched branch, built for exactly this, and I compared against the full one instead."
+61,en,2,residual,43,"Against the size matched branch the gap is 0.0099, interval 0.0034 below zero to 0.0242 above, so it contains zero. With L1 it is 0.0010 the other way, which is nothing at all."
+61,en,2,residual,45,"So: 75 percent of the penalty is the cut, 16 percent more is training set size, and what is left cannot be measured. A hundred seed run moves the estimate by 0.005, which is the size of the thing being estimated."
+61,en,3,honest,51,A few dozen labels beat knowing the prevalence
+61,en,3,honest,52,"An oracle threshold reads the answers. This one does not: it fits the cut on half the old era cells and scores on the other half, twenty times per seed."
+61,en,3,honest,55,"Missed, old era, threshold fitted on half the cells"
+61,en,3,honest,55,L2
+61,en,3,honest,55,L1
+61,en,3,honest,56,"Random split, full size"
+61,en,3,honest,56,0.1587
+61,en,3,honest,56,0.1297
+61,en,3,honest,57,"Random split, cut to the same size"
+61,en,3,honest,57,0.1742
+61,en,3,honest,57,0.1357
+61,en,3,honest,58,Trained across the era
+61,en,3,honest,58,0.1895
+61,en,3,honest,58,0.1323
+61,en,3,honest,60,"With L2 the penalty left is 0.0153. With L1 the cross era branch beats the size matched one outright, so nothing is left."
+61,en,3,honest,62,This is the cheaper of our two fixes. Cutting at the quantile for the local prevalence needs a surveillance figure; this needs a few dozen labels from wherever the model runs.
+61,en,4,anatum,68,One year of sampling erased the model
+61,en,4,anatum,70,"Anatum, tetracycline, external cohort"
+61,en,4,anatum,70,Genomes
+61,en,4,anatum,70,Resistant
+61,en,4,anatum,70,Carry a tet gene
+61,en,4,anatum,70,Lookup misses
+61,en,4,anatum,71,"Early half, 2002 to 2015"
+61,en,4,anatum,71,215
+61,en,4,anatum,71,146
+61,en,4,anatum,71,143
+61,en,4,anatum,71,4
+61,en,4,anatum,72,"Late half, almost all 2016"
+61,en,4,anatum,72,130
+61,en,4,anatum,72,1
+61,en,4,anatum,72,1
+61,en,4,anatum,72,0
+61,en,4,anatum,74,"Resistance runs at 67.9 percent in the early half and 0.77 percent in the late half, and the late half is 128 genomes from 2016 alone."
+61,en,4,anatum,76,Train on that batch and the model learns that Anatum is susceptible. It calls no genome resistant and misses all 146 cells. The lookup reads the same data and misses 4.
+61,en,4,anatum,78,This is the base rate: the hypothesis I buried at P5 by counting drugs instead of cells. It is also the strongest argument in the project for a rule that does not train.
+61,en,5,outside,84,"Outside our cohort it is worse, and it is all the cut"
+61,en,5,outside,85,"Seven external serovars split at their own median year, five with a scorable cell. Splitting at a fixed 2016 would have split by serovar instead."
+61,en,5,outside,88,"Missed, pooled, both directions"
+61,en,5,outside,88,Hard direction
+61,en,5,outside,88,Easy direction
+61,en,5,outside,89,Random split inside the serovar
+61,en,5,outside,89,0.0481
+61,en,5,outside,89,0.0247
+61,en,5,outside,90,"Trained across the era, threshold 0.5"
+61,en,5,outside,90,0.3508
+61,en,5,outside,90,0.0899
+61,en,5,outside,91,"Trained across the era, oracle threshold"
+61,en,5,outside,91,0.0438
+61,en,5,outside,91,0.0180
+61,en,5,outside,92,"Gene lookup, no training"
+61,en,5,outside,92,0.0311
+61,en,5,outside,92,0.0135
+61,en,5,outside,94,"I predicted the 30 column family model would suffer less than 0.05 here, as it does inside our cohort. It suffers 0.2109, nearly twice what the 4,073 column model suffers internally. The penalty is not about the number of columns, and our cohort is the mild case."
+61,en,5,outside,97,An oracle threshold removes 98 percent of it in the hard direction and 100 percent in the easy one. Outside our cohort the era penalty is almost entirely where you cut.
+61,en,6,geneset,103,The gene set model has the same illness
+61,en,6,geneset,105,"G3 gene set, 5 drugs"
+61,en,6,geneset,105,AP
+61,en,6,geneset,105,Missed at 0.5
+61,en,6,geneset,105,Oracle cut
+61,en,6,geneset,105,Lookup
+61,en,6,geneset,106,"Random split, 234 held out genomes"
+61,en,6,geneset,106,0.9055
+61,en,6,geneset,106,0.1653
+61,en,6,geneset,106,0.1570
+61,en,6,geneset,106,0.1818
+61,en,6,geneset,107,"Trained on the new era, tested on the old"
+61,en,6,geneset,107,0.8777
+61,en,6,geneset,107,0.2454
+61,en,6,geneset,107,0.1599
+61,en,6,geneset,107,0.2230
+61,en,6,geneset,108,"Trained on the old era, tested on the new"
+61,en,6,geneset,108,0.8825
+61,en,6,geneset,108,0.2107
+61,en,6,geneset,108,0.1662
+61,en,6,geneset,108,0.1306
+61,en,6,geneset,110,"Unlike the GCN this one is a real classifier: its probabilities reach 1.0 and its F1 runs from 0.81 up. Its published models had never been scored on the held out 234, so this is the first time."
+61,en,6,geneset,113,"AP falls 0.0278, less than the logistic regression lost, so a bigger model is not hurt more. The oracle cut removes 96.4 percent of its miss gap, against 75 percent for the regression."
+61,en,6,geneset,116,"The lookup still misses fewer in both directions, 60 against 66 and 44 against 71, and it is scored here on a label table that counts intermediate as resistant and so works against it."
+61,en,7,union,122,The model cannot even help the lookup
+61,en,7,union,123,"The project has always asked whether the model replaces the lookup, never whether it adds to it. Keep every cell the lookup calls resistant, then add the k highest scoring cells among the ones it calls susceptible."
+61,en,7,union,127,"Old era, the 29 cells the lookup misses"
+61,en,7,union,127,Extra calls
+61,en,7,union,127,Recovered
+61,en,7,union,127,False alarms
+61,en,7,union,128,Budget equal to the lookup's own false alarms
+61,en,7,union,128,4
+61,en,7,union,128,0
+61,en,7,union,128,4
+61,en,7,union,129,Five times that budget
+61,en,7,union,129,20
+61,en,7,union,129,0
+61,en,7,union,129,20
+61,en,7,union,130,Of the 27 missed cells carrying no gene at all
+61,en,7,union,130,20
+61,en,7,union,130,0
+61,en,7,union,130,20
+61,en,7,union,132,"Every extra call is a false alarm. Not one missed cell comes back, at either budget."
+61,en,7,union,133,"So the cells the lookup misses carry no mechanism the 4,073 column accessory matrix can see either. That makes them a biology question, or a phenotyping error, and not a modelling one."
+61,en,8,central,139,"The central conclusion holds, with our best model"
+61,en,8,central,141,"Internal cohort, trained across the era"
+61,en,8,central,141,"Missed, old era"
+61,en,8,central,141,"Missed, new era"
+61,en,8,central,142,"Gene lookup, no training at all"
+61,en,8,central,142,29 cells
+61,en,8,central,142,9 cells
+61,en,8,central,143,L1 at the lookup's own call budget
+61,en,8,central,143,42 cells
+61,en,8,central,143,57 cells
+61,en,8,central,144,L2 at the lookup's own call budget
+61,en,8,central,144,67 cells
+61,en,8,central,144,81 cells
+61,en,8,central,145,"L2 at a threshold of 0.5, what we run"
+61,en,8,central,145,109 cells
+61,en,8,central,145,84 cells
+61,en,8,central,147,"Round AB reached this conclusion with L2, and L1 beats L2 on every number, so it had to be redone with L1."
+61,en,8,central,149,"At a matched budget of resistant calls, which needs no labels at all, L1 still misses 42 cells against the lookup's 29, and 57 against 9. L1 closes two thirds of L2's deficit and does not close it."
+61,en,8,central,152,"Out of 413 resistant cells in the old era and 508 in the new. The conclusion stands, and now it stands against the best configuration we know of rather than the one in the pipeline."
+61,en,9,sulfa,158,Sulfisoxazole is four genomes in one serovar
+61,en,9,sulfa,160,"Leave one serovar out, external cohort"
+61,en,9,sulfa,160,Model AP
+61,en,9,sulfa,160,Lookup AP
+61,en,9,sulfa,160,Difference
+61,en,9,sulfa,161,Montevideo
+61,en,9,sulfa,161,0.9614
+61,en,9,sulfa,161,0.8002
+61,en,9,sulfa,161,0.1611
+61,en,9,sulfa,162,Infantis
+61,en,9,sulfa,162,0.9955
+61,en,9,sulfa,162,0.9718
+61,en,9,sulfa,162,0.0237
+61,en,9,sulfa,163,Heidelberg
+61,en,9,sulfa,163,0.9846
+61,en,9,sulfa,163,0.9618
+61,en,9,sulfa,163,0.0228
+61,en,9,sulfa,164,Saintpaul
+61,en,9,sulfa,164,0.9930
+61,en,9,sulfa,164,0.9744
+61,en,9,sulfa,164,0.0186
+61,en,9,sulfa,165,Newport
+61,en,9,sulfa,165,0.9772
+61,en,9,sulfa,165,0.9845
+61,en,9,sulfa,165,lookup ahead
+61,en,9,sulfa,167,"One cell carries 0.1611 while the mean of six is 0.0365, so Montevideo is 73 percent of the only advantage left to the model in ten drugs. Gentamicin was Infantis the same way."
+61,en,9,sulfa,169,"There the lookup misses nothing and false alarms on exactly 4 genomes that carry sul and test susceptible. The model scores them 0.776, 0.776, 0.956 and 0.956 against 0.897 to 0.996 for the resistant ones, separating them by how many other resistance families they carry. That is why a counting scale reproduces 62 percent of the gap, and why there was no dose effect to find: one sul allele already gives 95.6 percent resistance."
+61,en,10,narrow,178,One of my two recommendations was too broad
+61,en,10,narrow,180,At a matched call budget
+61,en,10,narrow,180,Missed cells
+61,en,10,narrow,180,False alarms
+61,en,10,narrow,181,"External, 30 family columns, L2"
+61,en,10,narrow,181,60
+61,en,10,narrow,181,83
+61,en,10,narrow,182,"External, 30 family columns, L1"
+61,en,10,narrow,182,79
+61,en,10,narrow,182,102
+61,en,10,narrow,183,"Internal, 4,073 accessory columns, L2"
+61,en,10,narrow,183,67
+61,en,10,narrow,183,42
+61,en,10,narrow,184,"Internal, 4,073 accessory columns, L1"
+61,en,10,narrow,184,42
+61,en,10,narrow,184,17
+61,en,10,narrow,186,"I predicted L1 and L2 would differ by fewer than five cells on the family matrix. They differ by 19, and L1 is the worse one."
+61,en,10,narrow,188,"On 4,073 columns L1 keeps 60 and drops 4,006, and that is where it earns its keep. On 30 columns every column carries a mechanism, and cutting them costs."
+61,en,10,narrow,190,"The recommendation is now: L1 at C of 1 for the accessory matrix, and keep L2 for the family matrix."
+61,en,11,conclusion,195,Where this leaves us
+61,en,11,conclusion,196,Settled
+61,en,11,conclusion,197,"The era penalty in the miss rate is the cut plus training set size, with nothing measurable left, and it holds in a second model family and in a second cohort."
+61,en,11,conclusion,199,"The lookup is the product. It beats every learned configuration at a matched budget, it gains nothing when a model is bolted on, and a single year's sampling batch that destroys a model leaves it almost untouched."
+61,en,11,conclusion,202,"Two changes, both narrow: L1 at C of 1 for the accessory matrix only, and a threshold taken from a few dozen deployment labels instead of 0.5."
+61,en,11,conclusion,204,"Open when this deck was built, closed in deck 62"
+61,en,11,conclusion,206,"Why the accessory matrix sees nothing in the 27 resistant cells that carry no gene. Round AH: because five independent routes say those genomes are susceptible. The lookup misses 4 of 870 cells, not 38 of 921."
+61,en,11,conclusion,209,"The AP half of the penalty. Round AI: it is real, but it is confined to recall 0.9 and above; at recall 0.50 the gap is 0.0004."
+61,en,11,conclusion,211,"And the cheapest question in the project, asked for the fifth round running: ask whoever holds the cohorts about the 2015 and 2016 batch, and about the 128 Anatum genomes from 2016."
+61,vi,1,title,19,"Những chỗ còn lại là phép đo,"
+61,vi,1,title,20,không phải cơ chế
+61,vi,1,title,22,"Năm đợt nữa. Bốn trên bảy điều treo đóng lại, và một trong số đó đóng vì khoảng cách em không giải thích được hóa ra là phép so của chính em."
+61,vi,1,title,24,Luật tra gene ra khỏi đêm nay mạnh hơn lúc vào.
+61,vi,1,title,26,08/12/2026
+61,vi,2,residual,30,Một phần tư cuối là phép so của em
+61,vi,2,residual,32,"Bỏ sót ở ngưỡng thần, thời kỳ cũ, 7 thuốc"
+61,vi,2,residual,32,Bộ gen huấn luyện
+61,vi,2,residual,32,Bỏ sót
+61,vi,2,residual,33,"Chia ngẫu nhiên, đủ cỡ"
+61,vi,2,residual,33,khoảng 933
+61,vi,2,residual,33,"0,1259"
+61,vi,2,residual,34,"Chia ngẫu nhiên, cắt đúng cỡ"
+61,vi,2,residual,34,713
+61,vi,2,residual,34,"0,1450"
+61,vi,2,residual,35,Huấn luyện khác thời kỳ
+61,vi,2,residual,35,713
+61,vi,2,residual,35,"0,1550"
+61,vi,2,residual,37,"Deck 60 gọi 0,029 sống qua ngưỡng thần là phần thật và chưa giải thích được. Đợt P vốn đã có sẵn một nhánh cắt cỡ, dựng ra đúng để làm việc này, mà em lại đem so với nhánh đủ cỡ."
+61,vi,2,residual,39,"So với nhánh cắt cỡ, khoảng cách còn 0,0099, khoảng từ 0,0034 dưới không tới 0,0242 trên không, tức có chứa số không. Với L1 thì nó âm 0,0010, tức không còn gì."
+61,vi,2,residual,41,"Vậy: 75 phần trăm mức phạt là chỗ cắt, 16 phần trăm nữa là cỡ tập huấn luyện, phần còn lại không đo được. Chạy 100 hạt thì ước lượng dịch 0,005, đúng bằng cỡ thứ đang đo."
+61,vi,3,honest,47,Vài chục nhãn hơn cả biết tỉ lệ kháng
+61,vi,3,honest,48,"Ngưỡng thần đọc đáp án. Ngưỡng này thì không: chọn trên một nửa số ô của thời kỳ cũ rồi đọc trên nửa kia, hai mươi lần mỗi hạt."
+61,vi,3,honest,51,"Bỏ sót, thời kỳ cũ, ngưỡng chọn trên nửa tập kiểm"
+61,vi,3,honest,51,L2
+61,vi,3,honest,51,L1
+61,vi,3,honest,52,"Chia ngẫu nhiên, đủ cỡ"
+61,vi,3,honest,52,"0,1587"
+61,vi,3,honest,52,"0,1297"
+61,vi,3,honest,53,"Chia ngẫu nhiên, cắt đúng cỡ"
+61,vi,3,honest,53,"0,1742"
+61,vi,3,honest,53,"0,1357"
+61,vi,3,honest,54,Huấn luyện khác thời kỳ
+61,vi,3,honest,54,"0,1895"
+61,vi,3,honest,54,"0,1323"
+61,vi,3,honest,56,"Với L2, mức phạt còn lại là 0,0153. Với L1, nhánh khác thời kỳ còn tốt hơn nhánh cắt cỡ, tức không còn gì."
+61,vi,3,honest,58,Đây là bản rẻ hơn trong hai cách chữa. Cắt ở phân vị theo tỉ lệ kháng địa phương thì cần số liệu giám sát dịch tễ; cách này chỉ cần vài chục nhãn ở nơi mô hình chạy.
+61,vi,4,anatum,64,Một năm lấy mẫu xóa sạch mô hình
+61,vi,4,anatum,66,"Anatum, tetracycline, cohort ngoài"
+61,vi,4,anatum,66,Bộ gen
+61,vi,4,anatum,66,Kháng
+61,vi,4,anatum,66,Mang gene tet
+61,vi,4,anatum,66,Luật bỏ sót
+61,vi,4,anatum,67,"Nửa sớm, 2002 tới 2015"
+61,vi,4,anatum,67,215
+61,vi,4,anatum,67,146
+61,vi,4,anatum,67,143
+61,vi,4,anatum,67,4
+61,vi,4,anatum,68,"Nửa muộn, gần hết là 2016"
+61,vi,4,anatum,68,130
+61,vi,4,anatum,68,1
+61,vi,4,anatum,68,1
+61,vi,4,anatum,68,0
+61,vi,4,anatum,70,"Tỉ lệ kháng là 67,9 phần trăm ở nửa sớm và 0,77 phần trăm ở nửa muộn, mà nửa muộn là 128 bộ gen của riêng năm 2016."
+61,vi,4,anatum,72,Huấn luyện trên lô ấy thì mô hình học được rằng Anatum nhạy. Nó gọi kháng không bộ gen nào và bỏ sót cả 146 ô. Luật đọc cùng dữ liệu ấy bỏ sót 4 ô.
+61,vi,4,anatum,74,"Đây là mức nền, giả thuyết em đã chôn ở P5 bằng cách đếm thuốc thay vì đếm ô. Nó cũng là lý lẽ mạnh nhất của cả dự án cho một luật không huấn luyện."
+61,vi,5,outside,79,"Ngoài cohort còn tệ hơn, và toàn là chỗ cắt"
+61,vi,5,outside,80,"Bảy serovar ngoài, chia ở trung vị năm của chính nó, năm serovar có ô chấm được. Chia ở mốc 2016 cố định thì hóa ra chia theo serovar."
+61,vi,5,outside,83,"Bỏ sót, gộp, hai chiều"
+61,vi,5,outside,83,Chiều khó
+61,vi,5,outside,83,Chiều dễ
+61,vi,5,outside,84,Chia ngẫu nhiên trong serovar
+61,vi,5,outside,84,"0,0481"
+61,vi,5,outside,84,"0,0247"
+61,vi,5,outside,85,"Khác thời kỳ, ngưỡng 0,5"
+61,vi,5,outside,85,"0,3508"
+61,vi,5,outside,85,"0,0899"
+61,vi,5,outside,86,"Khác thời kỳ, ngưỡng thần"
+61,vi,5,outside,86,"0,0438"
+61,vi,5,outside,86,"0,0180"
+61,vi,5,outside,87,"Luật tra gene, không huấn luyện"
+61,vi,5,outside,87,"0,0311"
+61,vi,5,outside,87,"0,0135"
+61,vi,5,outside,89,"Em đoán mô hình 30 cột họ gene ở đây chịu dưới 0,05 như trong cohort nội bộ. Nó chịu 0,2109, gần gấp đôi mức mà mô hình 4.073 cột chịu ở nội bộ. Mức phạt không phải chuyện số cột, và cohort của chúng ta là trường hợp nhẹ."
+61,vi,5,outside,92,"Ngưỡng thần xóa 98 phần trăm ở chiều khó và 100 phần trăm ở chiều dễ. Ngoài cohort, mức phạt thời kỳ gần như toàn bộ là chỗ cắt."
+61,vi,6,geneset,97,Tập gene G3 mắc đúng bệnh ấy
+61,vi,6,geneset,99,"Tập gene G3, 5 thuốc"
+61,vi,6,geneset,99,AP
+61,vi,6,geneset,99,"Bỏ sót ở 0,5"
+61,vi,6,geneset,99,Ngưỡng thần
+61,vi,6,geneset,99,Luật
+61,vi,6,geneset,100,"Chia ngẫu nhiên, 234 bộ gen giữ lại"
+61,vi,6,geneset,100,"0,9055"
+61,vi,6,geneset,100,"0,1653"
+61,vi,6,geneset,100,"0,1570"
+61,vi,6,geneset,100,"0,1818"
+61,vi,6,geneset,101,"Huấn luyện thời kỳ mới, kiểm thời kỳ cũ"
+61,vi,6,geneset,101,"0,8777"
+61,vi,6,geneset,101,"0,2454"
+61,vi,6,geneset,101,"0,1599"
+61,vi,6,geneset,101,"0,2230"
+61,vi,6,geneset,102,"Huấn luyện thời kỳ cũ, kiểm thời kỳ mới"
+61,vi,6,geneset,102,"0,8825"
+61,vi,6,geneset,102,"0,2107"
+61,vi,6,geneset,102,"0,1662"
+61,vi,6,geneset,102,"0,1306"
+61,vi,6,geneset,104,"Khác GCN, đây là một bộ phân lớp thật: xác suất lên tới 1,0 và F1 từ 0,81 trở lên. Các mô hình đã công bố của nó chưa bao giờ được chấm trên 234 bộ gen giữ lại, nên đây là lần đầu."
+61,vi,6,geneset,106,"AP tụt 0,0278, ít hơn hồi quy logistic, nên mô hình to hơn không bị đau hơn. Ngưỡng thần xóa 96,4 phần trăm khoảng cách bỏ sót, so với 75 phần trăm ở hồi quy logistic."
+61,vi,6,geneset,108,"Luật vẫn bỏ sót ít hơn ở cả hai chiều, 60 so với 66 và 44 so với 71, mà luật ở đây còn bị chấm trên bảng nhãn gộp trung gian vào kháng, tức bảng bất lợi cho nó."
+61,vi,7,union,114,Mô hình không giúp nổi luật một ô nào
+61,vi,7,union,115,"Dự án luôn hỏi mô hình có thay được luật không, chưa bao giờ hỏi nó có cộng thêm được gì không. Giữ mọi ô luật gọi kháng, rồi thêm k ô điểm cao nhất trong nhóm luật gọi nhạy."
+61,vi,7,union,119,"Thời kỳ cũ, 29 ô luật bỏ sót"
+61,vi,7,union,119,Gọi thêm
+61,vi,7,union,119,Vớt được
+61,vi,7,union,119,Báo nhầm
+61,vi,7,union,120,Ngân sách bằng số ô luật báo nhầm
+61,vi,7,union,120,4
+61,vi,7,union,120,0
+61,vi,7,union,120,4
+61,vi,7,union,121,Gấp năm lần ngân sách ấy
+61,vi,7,union,121,20
+61,vi,7,union,121,0
+61,vi,7,union,121,20
+61,vi,7,union,122,Trong 27 ô không mang gene nào
+61,vi,7,union,122,20
+61,vi,7,union,122,0
+61,vi,7,union,122,20
+61,vi,7,union,124,"Mọi ô gọi thêm đều là báo nhầm. Không một ô bỏ sót nào quay về, ở cả hai ngân sách."
+61,vi,7,union,125,"Vậy các ô luật bỏ sót cũng không mang cơ chế nào mà ma trận accessory 4.073 cột nhìn thấy. Chúng là câu hỏi sinh học, hoặc lỗi kiểu hình, không phải câu hỏi mô hình."
+61,vi,8,central,131,Kết luận trung tâm đứng vững với mô hình tốt nhất
+61,vi,8,central,133,"Cohort nội bộ, huấn luyện khác thời kỳ"
+61,vi,8,central,133,"Bỏ sót, thời kỳ cũ"
+61,vi,8,central,133,"Bỏ sót, thời kỳ mới"
+61,vi,8,central,134,"Luật tra gene, không huấn luyện gì"
+61,vi,8,central,134,29 ô
+61,vi,8,central,134,9 ô
+61,vi,8,central,135,L1 ở đúng ngân sách gọi kháng của luật
+61,vi,8,central,135,42 ô
+61,vi,8,central,135,57 ô
+61,vi,8,central,136,L2 ở đúng ngân sách gọi kháng của luật
+61,vi,8,central,136,67 ô
+61,vi,8,central,136,81 ô
+61,vi,8,central,137,"L2 ở ngưỡng 0,5, thứ đang chạy"
+61,vi,8,central,137,109 ô
+61,vi,8,central,137,84 ô
+61,vi,8,central,139,"Đợt AB đi tới kết luận này bằng L2, mà L1 hơn L2 ở mọi con số, nên phải làm lại bằng L1."
+61,vi,8,central,140,"Ở ngân sách gọi kháng bằng nhau, thứ không cần một nhãn nào, L1 vẫn bỏ sót 42 ô so với 29 ô của luật, và 57 so với 9. L1 đóng được hai phần ba chỗ thua của L2 và không đóng hết."
+61,vi,8,central,142,"Trên 413 ca kháng ở thời kỳ cũ và 508 ở thời kỳ mới. Kết luận đứng, và giờ nó đứng trước cấu hình tốt nhất đã biết chứ không phải cấu hình đang nằm trong pipeline."
+61,vi,9,sulfa,148,Sulfisoxazole là bốn bộ gen trong một serovar
+61,vi,9,sulfa,150,"Giữ lại một serovar, cohort ngoài"
+61,vi,9,sulfa,150,AP mô hình
+61,vi,9,sulfa,150,AP luật
+61,vi,9,sulfa,150,Hiệu
+61,vi,9,sulfa,151,Montevideo
+61,vi,9,sulfa,151,"0,9614"
+61,vi,9,sulfa,151,"0,8002"
+61,vi,9,sulfa,151,"0,1611"
+61,vi,9,sulfa,152,Infantis
+61,vi,9,sulfa,152,"0,9955"
+61,vi,9,sulfa,152,"0,9718"
+61,vi,9,sulfa,152,"0,0237"
+61,vi,9,sulfa,153,Heidelberg
+61,vi,9,sulfa,153,"0,9846"
+61,vi,9,sulfa,153,"0,9618"
+61,vi,9,sulfa,153,"0,0228"
+61,vi,9,sulfa,154,Saintpaul
+61,vi,9,sulfa,154,"0,9930"
+61,vi,9,sulfa,154,"0,9744"
+61,vi,9,sulfa,154,"0,0186"
+61,vi,9,sulfa,155,Newport
+61,vi,9,sulfa,155,"0,9772"
+61,vi,9,sulfa,155,"0,9845"
+61,vi,9,sulfa,155,luật hơn
+61,vi,9,sulfa,157,"Một ô mang 0,1611 trong khi trung bình sáu ô là 0,0365, tức Montevideo chiếm 73 phần trăm chỗ hơn duy nhất mà mô hình còn giữ được trong mười thuốc. Gentamicin trước đây cũng chỉ là Infantis như thế."
+61,vi,9,sulfa,160,"Ở đó luật không bỏ sót ô nào và báo nhầm đúng 4 bộ gen mang sul mà kiểu hình nhạy. Mô hình cho chúng 0,776, 0,776, 0,956 và 0,956 so với 0,897 tới 0,996 của nhóm kháng, và nó tách được là nhờ đếm số họ kháng thuốc khác chúng mang theo. Vì thế một thang đếm tái lập được 62 phần trăm, và vì thế không có hiệu ứng liều nào: một allele sul đã cho 95,6 phần trăm."
+61,vi,10,narrow,168,Một trong hai khuyến nghị của em quá rộng
+61,vi,10,narrow,170,Ở ngân sách gọi kháng bằng nhau
+61,vi,10,narrow,170,Ô bỏ sót
+61,vi,10,narrow,170,Ô báo nhầm
+61,vi,10,narrow,171,"Cohort ngoài, 30 cột họ gene, L2"
+61,vi,10,narrow,171,60
+61,vi,10,narrow,171,83
+61,vi,10,narrow,172,"Cohort ngoài, 30 cột họ gene, L1"
+61,vi,10,narrow,172,79
+61,vi,10,narrow,172,102
+61,vi,10,narrow,173,"Nội bộ, 4.073 cột accessory, L2"
+61,vi,10,narrow,173,67
+61,vi,10,narrow,173,42
+61,vi,10,narrow,174,"Nội bộ, 4.073 cột accessory, L1"
+61,vi,10,narrow,174,42
+61,vi,10,narrow,174,17
+61,vi,10,narrow,176,"Em đoán L1 với L2 lệch dưới năm ô trên ma trận họ gene. Chúng lệch 19 ô, và L1 là bên tệ hơn."
+61,vi,10,narrow,178,"Trên 4.073 cột, L1 giữ 60 cột và bỏ 4.006 cột, đó là chỗ nó có ích. Trên 30 cột thì cột nào cũng mang một cơ chế, cắt đi là mất thật."
+61,vi,10,narrow,180,"Khuyến nghị đúng bây giờ: L1 ở C bằng 1 cho ma trận accessory, và giữ L2 cho ma trận họ gene."
+61,vi,11,conclusion,185,Chỗ này để lại gì
+61,vi,11,conclusion,186,Đã chốt
+61,vi,11,conclusion,187,"Mức phạt thời kỳ ở tỉ lệ bỏ sót là chỗ cắt cộng cỡ tập huấn luyện, không còn gì đo được, và điều đó đúng ở một họ mô hình thứ hai và một cohort thứ hai."
+61,vi,11,conclusion,189,"Luật tra gene mới là sản phẩm. Nó hơn mọi cấu hình học ở ngân sách bằng nhau, nó không được thêm gì khi gắn mô hình vào, và một lô mẫu của một năm đủ phá một mô hình thì gần như không chạm được vào nó."
+61,vi,11,conclusion,192,"Hai thay đổi, cả hai đều hẹp: L1 ở C bằng 1, chỉ cho ma trận accessory, và một ngưỡng lấy từ vài chục nhãn của nơi triển khai thay cho 0,5."
+61,vi,11,conclusion,194,"Còn treo khi dựng deck này, nay đã đóng ở deck 62"
+61,vi,11,conclusion,196,"Vì sao ma trận accessory không thấy gì ở 27 ô kháng mà không mang gene nào. Đợt AH: vì năm đường đọc độc lập đều nói các bộ gen ấy nhạy thuốc. Luật bỏ sót 4 trên 870 ô, không phải 38 trên 921."
+61,vi,11,conclusion,199,"Nửa AP của mức phạt. Đợt AI: nó thật, nhưng nằm gọn ở recall từ 0,9 trở lên; tại recall 0,50 khoảng cách là 0,0004."
+61,vi,11,conclusion,201,"Và câu rẻ nhất của dự án, hỏi lần thứ năm: hỏi người giữ cohort về lô 2015 và 2016, và về 128 bộ gen Anatum của năm 2016."
+62,en,1,title,21,The lookup was never wrong
+62,en,1,title,22,on the cells we can check
+62,en,1,title,24,Three rounds. Both remaining open items close. The bigger one closes by finding that 89 percent of the lookup's measured error sits in 17 genomes where five independent routes say susceptible and the phenotype says resistant at full strength.
+62,en,1,title,27,"Its miss rate is 0.0046, not 0.0413."
+62,en,1,title,29,8 December 2026
+62,en,2,question,33,"What the lookup still misses, and where it sits"
+62,en,2,question,35,"Cells the lookup misses, internal cohort, 7 drugs"
+62,en,2,question,35,Old era
+62,en,2,question,35,New era
+62,en,2,question,35,Total
+62,en,2,question,36,Genomes where no route finds a gene
+62,en,2,question,36,27
+62,en,2,question,36,7
+62,en,2,question,36,34
+62,en,2,question,37,Every other genome
+62,en,2,question,37,2
+62,en,2,question,37,2
+62,en,2,question,37,4
+62,en,2,question,39,Round AF found the model recovers 0 of these cells even when handed five times the lookup's budget. I left the reason open and wrote down the question as biology or phenotyping error.
+62,en,2,question,42,"It is neither of the four explanations I had in mind. Three of my ten predictions this round were wrong, and the first two were wrong in the direction that mattered."
+62,en,3,notborderline,48,They are not borderline measurements
+62,en,3,notborderline,50,Internal MIC panel
+62,en,3,notborderline,50,Resistance cut
+62,en,3,notborderline,50,Highest ever tested
+62,en,3,notborderline,50,Resistant cells at the top
+62,en,3,notborderline,51,"AMP, AUG, CHL, FOX"
+62,en,3,notborderline,51,32
+62,en,3,notborderline,51,32
+62,en,3,notborderline,51,100 percent
+62,en,3,notborderline,52,FIS
+62,en,3,notborderline,52,512
+62,en,3,notborderline,52,256
+62,en,3,notborderline,52,100 percent
+62,en,3,notborderline,53,TET
+62,en,3,notborderline,53,16
+62,en,3,notborderline,53,32
+62,en,3,notborderline,53,98 percent
+62,en,3,notborderline,54,AXO
+62,en,3,notborderline,54,4
+62,en,3,notborderline,54,64
+62,en,3,notborderline,54,4 percent
+62,en,3,notborderline,56,"I predicted these cells would sit one dilution above the cut, which is what measurement noise looks like. 33 of the 34 sit at the highest concentration the panel ever tested, and the one exception is two dilutions above its cut."
+62,en,3,notborderline,59,"The panel is censored at the resistance cut for five of seven drugs, which nobody in this project had written down. So how far above the cut is unanswerable for those five. What is answerable is that these cells are resistant at full strength, exactly like the cells that do carry a gene."
+62,en,4,fiveroutes,66,"Five routes, and all five say susceptible"
+62,en,4,fiveroutes,68,Evidence on the 20 genomes
+62,en,4,fiveroutes,68,What it says
+62,en,4,fiveroutes,69,Reannotated family matrix
+62,en,4,fiveroutes,69,16 of 20 carry zero AMR families
+62,en,4,fiveroutes,70,"Same, among the other resistant genomes"
+62,en,4,fiveroutes,70,"0 of 228 carry zero, p of 8 in ten to the 22nd"
+62,en,4,fiveroutes,71,NARMS determinant column
+62,en,4,fiveroutes,71,empty in 17 of 20
+62,en,4,fiveroutes,72,"Raw reads, 600,000 per genome, depth 30x"
+62,en,4,fiveroutes,72,15 of 16 have no read on any expected family
+62,en,4,fiveroutes,73,"4,073 accessory columns, Bonferroni"
+62,en,4,fiveroutes,73,"no column enriched, and the test could win"
+62,en,4,fiveroutes,74,"Lineage, resistance rate of the cluster"
+62,en,4,fiveroutes,74,"2.6 percent, against 81.8 for gene carrying cells"
+62,en,4,fiveroutes,76,"Carrying no AMR gene is ordinary here: 78.5 percent of the cohort does. Among genomes that are resistant to something it is not ordinary at all, and the 16 are the only ones."
+62,en,4,fiveroutes,78,"The accessory test is a real negative, not a weak one. Had a column been present in every one of these cells and absent from every susceptible genome, its p would have been 6 in ten to the 28th, against a bar of 1.2 in ten to the fifth."
+62,en,5,consequence,84,The lookup's headline number was inflated tenfold
+62,en,5,consequence,86,"Missed cells, internal cohort, both eras"
+62,en,5,consequence,86,Gene lookup
+62,en,5,consequence,86,L1 at a matched budget
+62,en,5,consequence,87,As the project has been reporting it
+62,en,5,consequence,87,"38 of 921, 0.0413"
+62,en,5,consequence,87,"99 of 921, 0.1075"
+62,en,5,consequence,88,With those 34 cells set aside
+62,en,5,consequence,88,"4 of 870, 0.0046"
+62,en,5,consequence,88,"61 of 870, 0.0701"
+62,en,5,consequence,90,"34 of the 38 cells the lookup misses, 89.5 percent of them, belong to those genomes. 27 of 29 in the old era, 7 of 9 in the new one."
+62,en,5,consequence,92,"Setting them aside widens the gap rather than closing it, from 38 against 99 to 4 against 61, because the model misses nearly all 34 as well and then misses many more besides."
+62,en,5,consequence,94,"The honest caveat: the criterion for setting them aside is one I built myself, so this number needs a third cohort before anyone leans on it."
+62,en,6,fourcells,99,"Four cells left, and one catalog line to refuse"
+62,en,6,fourcells,101,The four remaining cells
+62,en,6,fourcells,101,Value
+62,en,6,fourcells,102,Drug
+62,en,6,fourcells,102,all four are amoxicillin with clavulanate
+62,en,6,fourcells,103,MIC
+62,en,6,fourcells,103,"all four at 32, the top of the panel"
+62,en,6,fourcells,104,Gene they share
+62,en,6,fourcells,104,all four carry blaCARB
+62,en,6,fourcells,105,blaCARB carriers called intermediate on AUG
+62,en,6,fourcells,105,64 of 73
+62,en,6,fourcells,106,Adding blaCARB to the AUG column
+62,en,6,fourcells,106,"gains 4 cells, costs 5 false alarms"
+62,en,6,fourcells,108,"blaCARB is already in the AMP column, where all 73 carriers are resistant. The reason it is not in the AUG column turns out to be that almost every carrier is intermediate on AUG and so drops out of the labels entirely."
+62,en,6,fourcells,111,"My recommendation is to refuse this line. The right reading is that blaCARB pushes AUG to the intermediate band, and a binary catalog cannot say that."
+62,en,7,apcurve,116,The AP penalty lives where nobody operates
+62,en,7,apcurve,118,"Best precision at a given recall, old era, L2"
+62,en,7,apcurve,118,Cut to size
+62,en,7,apcurve,118,Across the era
+62,en,7,apcurve,118,Gap
+62,en,7,apcurve,119,Recall 0.50
+62,en,7,apcurve,119,0.9822
+62,en,7,apcurve,119,0.9818
+62,en,7,apcurve,119,0.0004
+62,en,7,apcurve,120,Recall 0.80
+62,en,7,apcurve,120,0.9253
+62,en,7,apcurve,120,0.8836
+62,en,7,apcurve,120,0.0417
+62,en,7,apcurve,121,Recall 0.90
+62,en,7,apcurve,121,0.7424
+62,en,7,apcurve,121,0.6399
+62,en,7,apcurve,121,0.1025
+62,en,7,apcurve,122,Recall 0.95
+62,en,7,apcurve,122,0.5251
+62,en,7,apcurve,122,0.4498
+62,en,7,apcurve,122,0.0753
+62,en,7,apcurve,124,The last open item was that an oracle threshold removes the penalty in the miss rate while 0.024 of AP survives. AP summarises the whole curve; a threshold is one point on it.
+62,en,7,apcurve,126,"At recall 0.50 the cross era model is as precise as the one trained on the same amount of data, to four decimal places. At recall 0.95 the gap is 188 times larger. At a budget matched to the lookup, with L1, the cross era branch misses 1.5 cells fewer."
+62,en,7,apcurve,129,"I was wrong that most of the AP drop was a prevalence artefact. AUC falls 0.0132 of the 0.0239, so over half of it is the ranking genuinely getting worse, in the tail."
+62,en,8,warning,135,You can see the collapse coming without any labels
+62,en,8,warning,137,Signal read from the training set only
+62,en,8,warning,137,Spearman with the model's miss rate
+62,en,8,warning,138,Resistant cases in the training set
+62,en,8,warning,138,"0.7645 negative, 0.9085 to 0.4891"
+62,en,8,warning,139,Resistance rate in the training set
+62,en,8,warning,139,0.7648 negative
+62,en,8,warning,140,Share of training genomes from its commonest year
+62,en,8,warning,140,"0.3504 positive, interval crosses zero"
+62,en,8,warning,142,"Nobody deploying a model has labels where they are deploying it. They do have their own training set, and that set already shows the 2016 Anatum batch: one resistant case in 130 genomes."
+62,en,8,warning,145,A rule of fall back to the lookup below ten resistant cases cuts missed cells from 288 to 131. Always using the lookup misses 28. So the signal reads clearly and still does not make the model usable.
+62,en,8,warning,148,"It fires on 2 of 24 external cells, both Anatum, and never on the internal cohort, where the smallest training set has 21. At ten cases this is a description of Anatum, not a law."
+62,en,9,wrong,154,Seven of twenty one predictions were wrong
+62,en,9,wrong,156,Prediction
+62,en,9,wrong,156,What happened
+62,en,9,wrong,157,"AH1, AH2, gene less cells sit near the cut"
+62,en,9,wrong,157,0 of 9 on TET; they sit at the ceiling
+62,en,9,wrong,158,"AH4, the worst genomes carry a third of the cells"
+62,en,9,wrong,158,25.9 percent
+62,en,9,wrong,159,"AI1, L1's AP interval contains zero"
+62,en,9,wrong,159,0.0002 to 0.0049 by the statistic I fixed
+62,en,9,wrong,160,"AI2, AUC falls less than half as much as AP"
+62,en,9,wrong,160,55 percent of it
+62,en,9,wrong,161,"AI4, two drugs carry 60 percent of the AP gap"
+62,en,9,wrong,161,42.3 percent
+62,en,9,wrong,162,"AJ4, single year share adds nothing"
+62,en,9,wrong,162,"coefficient 0.18, interval clear of zero"
+62,en,9,wrong,164,"The first two are the ones worth keeping. They rejected the explanation I leaned on, which was borderline measurement, and that is what forced the five route reading."
+62,en,9,wrong,166,"On AI1 I report both intervals: the preregistered bootstrap excludes zero at the 10 to 90 percentiles, while its own 95 percent interval and the spread across seeds both contain it. I score it as a miss and say so."
+62,en,9,wrong,169,Across three nights: sixteen wrong out of forty nine.
+62,en,10,conclusion,173,Where this leaves us
+62,en,10,conclusion,174,Settled
+62,en,10,conclusion,175,All seven open items from the first night are closed.
+62,en,10,conclusion,176,"On every cell where genome and phenotype agree, the lookup misses 4 of 870. The model at a matched budget misses 61. The product is a table you read, not a model you train."
+62,en,10,conclusion,178,"The era penalty is the threshold plus training set size in the miss rate, and in AP it is confined to recall 0.9 and above. Two narrow changes stand: L1 for the accessory matrix only, and a threshold from a few dozen deployment labels."
+62,en,10,conclusion,182,What we need from other people
+62,en,10,conclusion,183,"Seventeen named genomes, sixteen from the 2015 and 2016 batch: were they sequenced from the colony that was tested, or from a subculture? A lost plasmid and a swapped sample look identical in our data."
+62,en,10,conclusion,186,"The 128 Anatum genomes from 2016, and a third cohort for the two claims that were found and scored on the same cells."
+62,vi,1,title,19,"Trên những ô kiểm được,"
+62,vi,1,title,20,luật tra gene chưa từng sai
+62,vi,1,title,22,"Ba đợt. Hai điều treo cuối đều đóng. Điều lớn hơn đóng bằng cách tìm ra rằng 89 phần trăm chỗ sai đo được của luật nằm trong 17 bộ gen mà năm đường đọc độc lập đều nói nhạy thuốc, còn kiểu hình nói kháng hết mức."
+62,vi,1,title,25,"Tỉ lệ bỏ sót của luật là 0,0046, không phải 0,0413."
+62,vi,1,title,27,Ngày 8 tháng 12 năm 2026
+62,vi,2,question,31,Luật còn bỏ sót ở đâu
+62,vi,2,question,33,"Ô luật bỏ sót, cohort nội bộ, 7 thuốc"
+62,vi,2,question,33,Thời kỳ cũ
+62,vi,2,question,33,Thời kỳ mới
+62,vi,2,question,33,Tổng
+62,vi,2,question,34,Bộ gen mà không đường nào thấy gene
+62,vi,2,question,34,27
+62,vi,2,question,34,7
+62,vi,2,question,34,34
+62,vi,2,question,35,Mọi bộ gen khác
+62,vi,2,question,35,2
+62,vi,2,question,35,2
+62,vi,2,question,35,4
+62,vi,2,question,37,"Đợt AF thấy mô hình vớt được 0 ô trong số này, kể cả khi được tiêu gấp năm lần ngân sách của luật. Em để treo lý do và ghi câu hỏi là sinh học hay lỗi đo kiểu hình."
+62,vi,2,question,39,"Không phải bốn lời giải thích em nghĩ trong đầu. Ba trên mười dự đoán của đợt này trượt, và hai cái đầu trượt đúng vào chỗ quan trọng."
+62,vi,3,notborderline,44,Chúng không phải phép đo sát ngưỡng
+62,vi,3,notborderline,46,Bảng nồng độ nội bộ
+62,vi,3,notborderline,46,Ngưỡng kháng
+62,vi,3,notborderline,46,Cao nhất từng thử
+62,vi,3,notborderline,46,Ô kháng nằm ở trần
+62,vi,3,notborderline,47,"AMP, AUG, CHL, FOX"
+62,vi,3,notborderline,47,32
+62,vi,3,notborderline,47,32
+62,vi,3,notborderline,47,100 phần trăm
+62,vi,3,notborderline,48,FIS
+62,vi,3,notborderline,48,512
+62,vi,3,notborderline,48,256
+62,vi,3,notborderline,48,100 phần trăm
+62,vi,3,notborderline,49,TET
+62,vi,3,notborderline,49,16
+62,vi,3,notborderline,49,32
+62,vi,3,notborderline,49,98 phần trăm
+62,vi,3,notborderline,50,AXO
+62,vi,3,notborderline,50,4
+62,vi,3,notborderline,50,64
+62,vi,3,notborderline,50,4 phần trăm
+62,vi,3,notborderline,52,"Em đoán các ô này nằm cao hơn ngưỡng đúng một nồng độ, tức dáng của nhiễu phép đo. 33 trên 34 ô nằm ở nồng độ cao nhất mà bảng từng thử, ô còn lại cao hơn ngưỡng hai nồng độ."
+62,vi,3,notborderline,54,"Bảng bị chặn đúng ở ngưỡng kháng cho năm trên bảy thuốc, chuyện chưa ai trong dự án viết ra. Nên với năm thuốc ấy câu cách ngưỡng bao xa không trả lời được. Câu trả lời được là: các ô này kháng hết mức, y như ô có mang gene."
+62,vi,4,fiveroutes,60,"Năm đường đọc, cả năm đều nói nhạy thuốc"
+62,vi,4,fiveroutes,62,Bằng chứng trên 20 bộ gen
+62,vi,4,fiveroutes,62,Nó nói gì
+62,vi,4,fiveroutes,63,Ma trận họ gene đã chú giải lại
+62,vi,4,fiveroutes,63,16 trên 20 mang 0 họ gene AMR
+62,vi,4,fiveroutes,64,So với các bộ gen kháng khác
+62,vi,4,fiveroutes,64,"0 trên 228 mang 0 họ, p 8 nhân 10 mũ trừ 22"
+62,vi,4,fiveroutes,65,Cột determinant của NARMS
+62,vi,4,fiveroutes,65,trống ở 17 trên 20
+62,vi,4,fiveroutes,66,"Read thô, 600.000 mỗi bộ gen, độ sâu 30 lần"
+62,vi,4,fiveroutes,66,15 trên 16 không một read nào
+62,vi,4,fiveroutes,67,"4.073 cột accessory, mức Bonferroni"
+62,vi,4,fiveroutes,67,"không cột nào làm giàu, mà phép kiểm đủ sức"
+62,vi,4,fiveroutes,68,"Dòng, tỉ lệ kháng của cụm"
+62,vi,4,fiveroutes,68,"2,6 phần trăm, so với 81,8 ở ô có gene"
+62,vi,4,fiveroutes,70,"Mang 0 họ gene AMR là chuyện thường ở đây, 78,5 phần trăm cohort như thế. Nhưng trong các bộ gen có kháng thì không thường chút nào, và 16 bộ gen ấy là tất cả."
+62,vi,4,fiveroutes,72,"Phép kiểm accessory là một phủ định thật. Nếu có một cột xuất hiện ở mọi ô này và vắng ở mọi bộ gen nhạy, p của nó sẽ là 6 nhân 10 mũ trừ 28, trong khi mức cần là 1,2 nhân 10 mũ trừ 5."
+62,vi,5,consequence,78,Con số đầu đề của luật bị phóng lên mười lần
+62,vi,5,consequence,80,"Ô bỏ sót, cohort nội bộ, cả hai thời kỳ"
+62,vi,5,consequence,80,Luật tra gene
+62,vi,5,consequence,80,L1 ở ngân sách bằng luật
+62,vi,5,consequence,81,Cách dự án vẫn báo
+62,vi,5,consequence,81,"38 trên 921, 0,0413"
+62,vi,5,consequence,81,"99 trên 921, 0,1075"
+62,vi,5,consequence,82,Đặt 34 ô ấy sang một bên
+62,vi,5,consequence,82,"4 trên 870, 0,0046"
+62,vi,5,consequence,82,"61 trên 870, 0,0701"
+62,vi,5,consequence,84,"34 trên 38 ô mà luật bỏ sót, tức 89,5 phần trăm, thuộc về các bộ gen ấy. Thời kỳ cũ 27 trên 29, thời kỳ mới 7 trên 9."
+62,vi,5,consequence,86,"Đặt chúng sang một bên thì khoảng cách rộng ra chứ không hẹp lại, từ 38 so với 99 thành 4 so với 61, vì mô hình cũng bỏ sót gần hết 34 ô ấy rồi còn bỏ sót nhiều ô khác nữa."
+62,vi,5,consequence,88,"Chỗ phải nói thẳng: tiêu chí để đặt chúng sang một bên là do chính em dựng lên, nên con số này cần một cohort thứ ba trước khi ai đó dựa vào."
+62,vi,6,fourcells,93,"Bốn ô còn lại, và một dòng danh mục nên từ chối"
+62,vi,6,fourcells,95,Bốn ô còn lại
+62,vi,6,fourcells,95,Giá trị
+62,vi,6,fourcells,96,Thuốc
+62,vi,6,fourcells,96,cả bốn là amoxicillin cộng clavulanate
+62,vi,6,fourcells,97,Nồng độ
+62,vi,6,fourcells,97,"cả bốn ở 32, tức trần bảng"
+62,vi,6,fourcells,98,Gene chung
+62,vi,6,fourcells,98,cả bốn mang blaCARB
+62,vi,6,fourcells,99,Bộ gen mang blaCARB có kết luận AUG trung gian
+62,vi,6,fourcells,99,64 trên 73
+62,vi,6,fourcells,100,Thêm blaCARB vào cột AUG
+62,vi,6,fourcells,100,"được 4 ô, mất 5 lần báo nhầm"
+62,vi,6,fourcells,102,"blaCARB đã nằm trong cột AMP, nơi cả 73 bộ gen mang nó đều kháng. Lý do nó không nằm trong cột AUG hóa ra là gần như mọi bộ gen mang nó đều ở dải trung gian với AUG, nên rơi khỏi nhãn."
+62,vi,6,fourcells,105,"Em khuyên từ chối dòng này. Câu đúng là blaCARB đẩy AUG vào dải trung gian, và một danh mục nhị phân không nói được điều đó."
+62,vi,7,apcurve,110,Mức phạt AP nằm ở chỗ không ai vận hành
+62,vi,7,apcurve,112,"Độ chính xác cao nhất tại recall, thời kỳ cũ, L2"
+62,vi,7,apcurve,112,Cắt cỡ
+62,vi,7,apcurve,112,Vượt thời kỳ
+62,vi,7,apcurve,112,Khoảng cách
+62,vi,7,apcurve,113,"Recall 0,50"
+62,vi,7,apcurve,113,"0,9822"
+62,vi,7,apcurve,113,"0,9818"
+62,vi,7,apcurve,113,"0,0004"
+62,vi,7,apcurve,114,"Recall 0,80"
+62,vi,7,apcurve,114,"0,9253"
+62,vi,7,apcurve,114,"0,8836"
+62,vi,7,apcurve,114,"0,0417"
+62,vi,7,apcurve,115,"Recall 0,90"
+62,vi,7,apcurve,115,"0,7424"
+62,vi,7,apcurve,115,"0,6399"
+62,vi,7,apcurve,115,"0,1025"
+62,vi,7,apcurve,116,"Recall 0,95"
+62,vi,7,apcurve,116,"0,5251"
+62,vi,7,apcurve,116,"0,4498"
+62,vi,7,apcurve,116,"0,0753"
+62,vi,7,apcurve,118,"Điều treo cuối là ngưỡng thần xóa được mức phạt ở tỉ lệ bỏ sót trong khi 0,024 của AP vẫn sống. AP tóm cả đường cong, ngưỡng là một điểm trên nó."
+62,vi,7,apcurve,120,"Tại recall 0,50 mô hình vượt thời kỳ chính xác y như mô hình cùng lượng dữ liệu, tới bốn chữ số. Tại recall 0,95 khoảng cách lớn gấp 188 lần. Ở ngân sách bằng luật, với L1, nhánh vượt thời kỳ bỏ sót ít hơn 1,5 ô."
+62,vi,7,apcurve,123,"Em đoán sai rằng phần lớn chỗ tụt AP là hiệu ứng tỉ lệ. AUC tụt 0,0132 trên 0,0239, nên hơn một nửa là bảng xếp hạng xấu đi thật, ở đuôi."
+62,vi,8,warning,128,"Nhìn thấy cú sụp trước, không cần nhãn nào"
+62,vi,8,warning,130,Dấu hiệu chỉ đọc tập huấn luyện
+62,vi,8,warning,130,Spearman với tỉ lệ bỏ sót của mô hình
+62,vi,8,warning,131,Số ca kháng trong tập huấn luyện
+62,vi,8,warning,131,"âm 0,7645, khoảng âm 0,9085 tới âm 0,4891"
+62,vi,8,warning,132,Tỉ lệ kháng trong tập huấn luyện
+62,vi,8,warning,132,"âm 0,7648"
+62,vi,8,warning,133,Tỉ lệ bộ gen thuộc năm đông nhất
+62,vi,8,warning,133,"dương 0,3504, khoảng chứa số không"
+62,vi,8,warning,135,"Người triển khai không có nhãn của nơi triển khai. Nhưng họ có tập huấn luyện của chính họ, và tập ấy đã cho thấy lô Anatum 2016: một ca kháng trên 130 bộ gen."
+62,vi,8,warning,137,Luật lùi về dùng luật khi dưới mười ca kháng cắt số ô bỏ sót từ 288 xuống 131. Luôn dùng luật thì bỏ sót 28. Vậy dấu hiệu đọc rất rõ mà vẫn không làm mô hình dùng được.
+62,vi,8,warning,139,"Nó nổ ở 2 trên 24 ô ngoài cohort, cả hai là Anatum, và không nổ lần nào ở cohort nội bộ, nơi tập huấn luyện ít nhất cũng có 21 ca. Ở mức mười ca, đây là mô tả Anatum, không phải một luật."
+62,vi,9,wrong,145,Bảy trên hai mươi mốt dự đoán trượt
+62,vi,9,wrong,147,Dự đoán
+62,vi,9,wrong,147,Kết quả
+62,vi,9,wrong,148,"AH1, AH2, ô không gene nằm sát ngưỡng"
+62,vi,9,wrong,148,"0 trên 9 ở TET, chúng ở trần"
+62,vi,9,wrong,149,"AH4, bộ gen nặng nhất mang một phần ba số ô"
+62,vi,9,wrong,149,"25,9 phần trăm"
+62,vi,9,wrong,150,"AI1, khoảng AP của L1 chứa số không"
+62,vi,9,wrong,150,"0,0002 tới 0,0049 theo thống kê đã chốt"
+62,vi,9,wrong,151,"AI2, AUC tụt dưới nửa chỗ AP tụt"
+62,vi,9,wrong,151,55 phần trăm
+62,vi,9,wrong,152,"AI4, hai thuốc gánh 60 phần trăm chỗ AP tụt"
+62,vi,9,wrong,152,"42,3 phần trăm"
+62,vi,9,wrong,153,"AJ4, dồn một năm không thêm gì"
+62,vi,9,wrong,153,"hệ số 0,18, khoảng không chứa số không"
+62,vi,9,wrong,155,"Hai cái đầu là hai cái đáng giữ. Chúng bác đúng lời giải thích em nghiêng về nhất, tức đo sát ngưỡng, và chính chúng ép em phải đọc theo năm đường."
+62,vi,9,wrong,157,"Với AI1 em báo cả hai khoảng: phép bootstrap đã chốt trước loại số không ở phân vị 10 tới 90, còn khoảng 95 phần trăm của chính nó và khoảng giữa các hạt đều chứa. Em chấm là trượt và nói ra."
+62,vi,9,wrong,160,Cộng cả ba đêm: mười sáu trượt trên bốn mươi chín.
+62,vi,10,conclusion,164,Giờ đứng ở đâu
+62,vi,10,conclusion,165,Đã chốt
+62,vi,10,conclusion,166,Cả bảy điều treo của đêm đầu đã đóng.
+62,vi,10,conclusion,167,"Trên mọi ô mà bộ gen và kiểu hình khớp nhau, luật bỏ sót 4 trên 870. Mô hình ở ngân sách bằng luật bỏ sót 61. Sản phẩm là một bảng để tra, không phải một mô hình để huấn luyện."
+62,vi,10,conclusion,169,"Mức phạt thời kỳ là chỗ đặt ngưỡng cộng cỡ tập huấn luyện ở tỉ lệ bỏ sót, còn ở AP thì gói gọn trong recall từ 0,9 trở lên. Hai thay đổi hẹp vẫn đứng: L1 chỉ cho ma trận accessory, và ngưỡng lấy từ vài chục nhãn của nơi triển khai."
+62,vi,10,conclusion,173,Cần người khác trả lời
+62,vi,10,conclusion,174,"Mười bảy bộ gen có tên, mười sáu thuộc lô 2015 và 2016: chúng được giải trình tự từ chính khuẩn lạc đã đo, hay từ một lần cấy lại? Mất plasmid và ghép nhầm mẫu giống hệt nhau trong dữ liệu của mình."
+62,vi,10,conclusion,177,"128 bộ gen Anatum của năm 2016, và một cohort thứ ba cho hai khẳng định được tìm ra và chấm trên cùng một bộ ô."
+63,en,1,title,21,Both weak spots I named
+63,en,1,title,22,now have numbers
+63,en,1,title,24,"Deck 62 rested on a criterion I invented, scored on the cohort that produced it, and on a catalog revision derived and tested on the same data. Two rounds, two tests."
+63,en,1,title,26,"Both hold, and the one prediction I got badly wrong is what pinned the problem to a single sampling batch."
+63,en,1,title,29,8 December 2026
+63,en,2,cohort,33,"A second cohort, and only the half we can trust"
+63,en,2,cohort,35,"External labels, by where they came from"
+63,en,2,cohort,35,Cells
+63,en,2,cohort,35,Use
+63,en,2,cohort,36,Measured MIC with CLSI cut applied
+63,en,2,cohort,36,"about 1,400 per drug"
+63,en,2,cohort,36,this round
+63,en,2,cohort,37,Phenotype as supplied by the source
+63,en,2,cohort,37,about 500 per drug
+63,en,2,cohort,37,excluded
+63,en,2,cohort,39,"The 29 November correction established that 75.9 percent of the supplied phenotype group is the output of an XGBoost model, not a measurement. Today I found the per cell source column that lets us drop it."
+63,en,2,cohort,42,"What is left is 1,510 resistant cells across six drugs and eight serovars, all from measured MIC. AUG has no measured cell at all and sits out."
+63,en,2,cohort,44,"This replicates two of the five routes from round AH. The external cohort has no accessory matrix and no raw reads, and serovar is far coarser than a lineage cluster. It is a partial replication and I will not call it more than that."
+63,en,3,replicates,51,The phenomenon replicates
+63,en,3,replicates,53,
+63,en,3,replicates,53,Internal cohort
+63,en,3,replicates,53,"External, measured MIC"
+63,en,3,replicates,54,Resistant genomes carrying zero AMR families
+63,en,3,replicates,54,16 of 248
+63,en,3,replicates,54,9 of 805
+63,en,3,replicates,55,Share of the lookup's misses in those genomes
+63,en,3,replicates,55,89.5 percent
+63,en,3,replicates,55,51.5 percent
+63,en,3,replicates,56,"Lookup miss rate, counting them"
+63,en,3,replicates,56,0.0413
+63,en,3,replicates,56,0.0219
+63,en,3,replicates,57,"Lookup miss rate, setting them aside"
+63,en,3,replicates,57,0.0046
+63,en,3,replicates,57,0.0107
+63,en,3,replicates,59,"Those cells sit in serovars where the drug's resistance rate has a median of 3.3 percent, against 47.5 percent for cells that do carry a gene, with p of 0.00027. That is round AH's lineage finding again, at a much coarser unit, and still clear."
+63,en,3,replicates,62,"One thing does not replicate, and should not: externally the nine genomes are spread across 2005 to 2015 and five serovars, with no year holding more than 22 percent. Internally 18 of 20 fall in two adjacent years."
+63,en,4,baserate,68,The wrong prediction is what located the problem
+63,en,4,baserate,70,Resistant genomes carrying zero AMR families
+63,en,4,baserate,70,Genomes
+63,en,4,baserate,70,Zero
+63,en,4,baserate,70,Rate
+63,en,4,baserate,70,Expected
+63,en,4,baserate,71,"External, 8 serovars, measured MIC"
+63,en,4,baserate,71,805
+63,en,4,baserate,71,9
+63,en,4,baserate,71,1.12
+63,en,4,baserate,71,the base rate
+63,en,4,baserate,72,"Internal, 2017 to 2022"
+63,en,4,baserate,72,128
+63,en,4,baserate,72,1
+63,en,4,baserate,72,0.78
+63,en,4,baserate,72,1.4
+63,en,4,baserate,73,"Internal, 2015 and 2016"
+63,en,4,baserate,73,120
+63,en,4,baserate,73,15
+63,en,4,baserate,73,12.5
+63,en,4,baserate,73,1.3
+63,en,4,baserate,75,"I predicted the external rate would come out above the internal 6.5 percent, because eight serovars bring chromosomal mechanisms a 30 column matrix cannot see. It came out six times lower."
+63,en,4,baserate,78,"Take 1.12 percent as the honest background rate for a genome and a phenotype not matching. The internal cohort then carries 13.2 excess genomes, p of 3 in ten to the 8th."
+63,en,4,baserate,80,"Split by era and it is unambiguous. The 2017 to 2022 half matches a completely separate cohort of 805 genomes exactly: one observed against 1.4 expected. The 2015 and 2016 half runs at sixteen times that. The anomaly is the batch, not the cohort."
+63,en,5,loso,87,The catalog revision is not fitted to its own cohort
+63,en,5,loso,89,"Wrong cells, pooled over eight serovars"
+63,en,5,loso,89,All labels
+63,en,5,loso,89,Measured MIC only
+63,en,5,loso,90,Original catalog
+63,en,5,loso,90,598
+63,en,5,loso,90,348
+63,en,5,loso,91,Revised without the serovar being scored
+63,en,5,loso,91,184
+63,en,5,loso,91,110
+63,en,5,loso,92,"Revised on everything, which is what we use"
+63,en,5,loso,92,164
+63,en,5,loso,92,90
+63,en,5,loso,94,"Leave one serovar out of the audit, revise, then score on that serovar. The out of fold catalog recovers 95.4 percent of the improvement the in sample one gets, and no serovar is worse off than under the original catalog."
+63,en,5,loso,97,"The four lines come back in 7 or 8 of the 8 folds, and no fold ever proposes a line the full audit did not. The procedure does not invent rules when you change the data."
+63,en,5,loso,99,"Most of what it buys is false alarms, not misses: 511 down to 97, against 87 down to 67. That is what you expect when three of four lines are deletions."
+63,en,6,antline,104,"One line is thin on sample size, not on direction"
+63,en,6,antline,106,"Genomes carrying ant alone, with a GEN label"
+63,en,6,antline,106,Genomes
+63,en,6,antline,106,Resistant
+63,en,6,antline,107,Saintpaul
+63,en,6,antline,107,19
+63,en,6,antline,107,17
+63,en,6,antline,108,Heidelberg
+63,en,6,antline,108,5
+63,en,6,antline,108,4
+63,en,6,antline,109,Any other serovar
+63,en,6,antline,109,0
+63,en,6,antline,109,0
+63,en,6,antline,111,"Adding ant to the GEN column is the one line that goes missing, and it goes missing in exactly one fold: the one that drops Saintpaul."
+63,en,6,antline,113,"Both serovars that carry the gene agree on what it does. Drop Saintpaul and Heidelberg's five genomes fall under the audit's own minimum of ten, so the line cannot be re derived. Scoring Saintpaul without it takes its misses from 15 to 37."
+63,en,6,antline,116,"So the line is sound and thinly evidenced at once, and whoever owns the catalog should be told both halves of that."
+63,en,7,qnr,121,"A fifth line to hand over, and a drug to warn about"
+63,en,7,qnr,123,Removing qnr from the CIP column
+63,en,7,qnr,123,Keep it
+63,en,7,qnr,123,Remove it
+63,en,7,qnr,124,"External, 694 labelled cells, 1 resistant"
+63,en,7,qnr,124,"0 missed, 4 false alarms"
+63,en,7,qnr,124,"0 missed, 0 false"
+63,en,7,qnr,125,"Internal, 1,167 labelled cells, 6 resistant"
+63,en,7,qnr,125,"0 missed, 29 false alarms"
+63,en,7,qnr,125,"2 missed, 1 false"
+63,en,7,qnr,127,"The independent audit of the internal cohort proposes this line, and the external audit could not: only 4 external genomes carry qnr on its own. Trading 33 false alarms across two cohorts for 2 misses is worth doing, unlike blaCARB on AUG, which I recommended against."
+63,en,7,qnr,131,"The larger point is the drug. On CIP the lookup misses nothing in either cohort and raises 4 and 29 false alarms. Ciprofloxacin resistance is mutational, in gyrA and parC, not carried on an acquired gene, so a catalog of acquired genes there is almost pure false alarm."
+63,en,7,qnr,135,"All seven primary drugs are acquired gene drugs. CIP and NAL are not, and the rule should not be shipped for them as it stands."
+63,en,8,wrong,140,Two of eleven predictions were wrong
+63,en,8,wrong,142,Prediction
+63,en,8,wrong,142,What happened
+63,en,8,wrong,143,"AK6, the external rate is above the internal 6.5"
+63,en,8,wrong,143,"1.12 percent, six times lower"
+63,en,8,wrong,144,"AL3, the internal audit reproduces 2 of the 4 lines"
+63,en,8,wrong,144,it reproduces 1
+63,en,8,wrong,146,"AK6 is the most useful thing I got wrong all week. Being wrong gave us a background rate measured on somebody else's genomes, and that is what turns 16 anomalous genomes into a quantified excess of 13."
+63,en,8,wrong,149,"AL3 is a power failure, not a contradiction. Of the four lines, the internal cohort has 92 genomes carrying aph alone, and 6, 3 and 1 for the other three, against the audit's minimum of ten. The only line it can test, it confirms, with a resistance rate of 0.000."
+63,en,8,wrong,152,Across four nights: eighteen wrong out of sixty.
+63,en,9,conclusion,156,Where this leaves us
+63,en,9,conclusion,157,Settled
+63,en,9,conclusion,158,"The lookup's error is concentrated in cells where the genome and the phenotype disagree, and that now holds in a second cohort on measured MIC labels. Set those aside and it misses 4 of 870 internally and 16 of 1,493 externally."
+63,en,9,conclusion,161,"The catalog revision survives leaving each serovar out, at 95.4 percent. It is the single largest improvement in the project and it is not an artefact of where it came from."
+63,en,9,conclusion,163,"The 2015 and 2016 batch runs at sixteen times a background rate measured on other people's genomes. That is now a number, not a suspicion."
+63,en,9,conclusion,166,What to do next
+63,en,9,conclusion,167,"Hand over five catalog lines, not four, with two caveats attached: ant on GEN is thin, and blaCARB on AUG should be refused."
+63,en,9,conclusion,169,"Ask the lab about seventeen named genomes, and about the 128 Anatum genomes from 2016. One claim still wants a third cohort: the warning rule from round AJ."
+63,vi,1,title,19,Hai chỗ yếu em tự ghi ra
+63,vi,1,title,20,giờ đã có con số
+63,vi,1,title,22,"Deck 62 dựa trên một tiêu chí do em dựng lên rồi chấm trên chính cohort đã sinh ra nó, và trên một danh mục sửa được dò rồi chấm trên cùng một dữ liệu. Hai đợt, hai phép kiểm."
+63,vi,1,title,24,"Cả hai đều đứng, và chỗ em đoán sai nặng nhất lại chính là chỗ chỉ đích danh một lô mẫu."
+63,vi,1,title,26,Ngày 8 tháng 12 năm 2026
+63,vi,2,cohort,30,"Một cohort thứ hai, và chỉ nửa tin được"
+63,vi,2,cohort,32,"Nhãn của cohort ngoài, theo nguồn"
+63,vi,2,cohort,32,Số ô
+63,vi,2,cohort,32,Dùng
+63,vi,2,cohort,33,MIC đo thật rồi áp ngưỡng CLSI
+63,vi,2,cohort,33,khoảng 1.400 mỗi thuốc
+63,vi,2,cohort,33,đợt này
+63,vi,2,cohort,34,Kiểu hình nguyên của nguồn
+63,vi,2,cohort,34,khoảng 500 mỗi thuốc
+63,vi,2,cohort,34,loại
+63,vi,2,cohort,36,"Đính chính 29/11 đã xác lập rằng 75,9 phần trăm nhóm kiểu hình là đầu ra của một mô hình XGBoost, không phải phép đo. Hôm nay em mới tìm ra cột nguồn từng ô cho phép bỏ nó."
+63,vi,2,cohort,38,"Còn lại 1.510 ô kháng, sáu thuốc, tám serovar, tất cả từ MIC đo thật. AUG không có ô đo nào nên đứng ngoài."
+63,vi,2,cohort,40,"Phép này lặp lại hai trong năm đường đọc của đợt AH. Cohort ngoài không có ma trận accessory, không có read thô, và serovar thô hơn cụm dòng rất nhiều. Đây là phép lặp một phần và em không gọi nó hơn thế."
+63,vi,3,replicates,46,Hiện tượng lặp lại
+63,vi,3,replicates,48,
+63,vi,3,replicates,48,Cohort nội bộ
+63,vi,3,replicates,48,"Ngoài, MIC đo thật"
+63,vi,3,replicates,49,Bộ gen có kháng mà mang 0 họ gene
+63,vi,3,replicates,49,16 trên 248
+63,vi,3,replicates,49,9 trên 805
+63,vi,3,replicates,50,Phần ô luật bỏ sót thuộc nhóm ấy
+63,vi,3,replicates,50,"89,5 phần trăm"
+63,vi,3,replicates,50,"51,5 phần trăm"
+63,vi,3,replicates,51,"Tỉ lệ bỏ sót, tính cả"
+63,vi,3,replicates,51,"0,0413"
+63,vi,3,replicates,51,"0,0219"
+63,vi,3,replicates,52,"Tỉ lệ bỏ sót, đặt sang một bên"
+63,vi,3,replicates,52,"0,0046"
+63,vi,3,replicates,52,"0,0107"
+63,vi,3,replicates,54,"Các ô ấy nằm trong serovar có tỉ lệ kháng thuốc ấy trung vị 3,3 phần trăm, so với 47,5 phần trăm ở ô có gene, p bằng 0,00027. Đó là phát hiện về dòng của đợt AH, ở một đơn vị thô hơn nhiều, mà vẫn rõ."
+63,vi,3,replicates,57,"Có một chỗ không lặp lại, và đúng là không nên lặp: ngoài cohort, chín bộ gen ấy rải từ 2005 tới 2015 và thuộc năm serovar, không năm nào quá 22 phần trăm. Nội bộ thì 18 trên 20 rơi vào hai năm liền nhau."
+63,vi,4,baserate,63,Chỗ đoán sai lại là chỗ định vị được vấn đề
+63,vi,4,baserate,65,Bộ gen có kháng mà mang 0 họ gene
+63,vi,4,baserate,65,Bộ gen
+63,vi,4,baserate,65,Trống
+63,vi,4,baserate,65,Tỉ lệ
+63,vi,4,baserate,65,Kỳ vọng
+63,vi,4,baserate,66,"Ngoài cohort, 8 serovar, MIC đo thật"
+63,vi,4,baserate,66,805
+63,vi,4,baserate,66,9
+63,vi,4,baserate,66,"1,12"
+63,vi,4,baserate,66,mức nền
+63,vi,4,baserate,67,"Nội bộ, 2017 tới 2022"
+63,vi,4,baserate,67,128
+63,vi,4,baserate,67,1
+63,vi,4,baserate,67,"0,78"
+63,vi,4,baserate,67,"1,4"
+63,vi,4,baserate,68,"Nội bộ, 2015 và 2016"
+63,vi,4,baserate,68,120
+63,vi,4,baserate,68,15
+63,vi,4,baserate,68,"12,5"
+63,vi,4,baserate,68,"1,3"
+63,vi,4,baserate,70,"Em đoán tỉ lệ ngoài cohort sẽ cao hơn mức 6,5 phần trăm của nội bộ, vì tám serovar mang theo những cơ chế nhiễm sắc thể mà ma trận 30 cột không thấy. Nó thấp hơn sáu lần."
+63,vi,4,baserate,72,"Lấy 1,12 phần trăm làm mức nền thật của chuyện bộ gen và kiểu hình không khớp. Khi ấy cohort nội bộ thừa 13,2 bộ gen, p bằng 3 phần mười mũ 8."
+63,vi,4,baserate,74,"Tách theo thời kỳ thì dứt khoát. Nửa 2017 tới 2022 khớp hệt một cohort 805 bộ gen hoàn toàn khác: quan sát một, kỳ vọng 1,4. Nửa 2015 và 2016 chạy gấp mười sáu lần. Bất thường nằm ở lô mẫu, không ở cohort."
+63,vi,5,loso,80,Danh mục sửa không khớp quá vào cohort của nó
+63,vi,5,loso,82,"Ô sai, gộp tám serovar"
+63,vi,5,loso,82,Mọi nhãn
+63,vi,5,loso,82,Chỉ MIC đo thật
+63,vi,5,loso,83,Danh mục gốc
+63,vi,5,loso,83,598
+63,vi,5,loso,83,348
+63,vi,5,loso,84,Dò không có serovar đang chấm
+63,vi,5,loso,84,184
+63,vi,5,loso,84,110
+63,vi,5,loso,85,"Dò trên tất cả, tức cái đang dùng"
+63,vi,5,loso,85,164
+63,vi,5,loso,85,90
+63,vi,5,loso,87,"Bỏ một serovar khỏi phép dò, sửa danh mục, rồi chấm trên chính serovar ấy. Danh mục ngoài mẫu lấy lại 95,4 phần trăm phần cải thiện của danh mục trong mẫu, và không serovar nào tệ hơn danh mục gốc."
+63,vi,5,loso,90,"Bốn dòng quay lại ở 7 hoặc 8 trên 8 lần, và không lần nào đề nghị một dòng mà phép dò toàn bộ không đề nghị. Thủ tục này không bịa ra luật khi đổi dữ liệu."
+63,vi,5,loso,92,"Phần lớn chỗ nó mua được là báo nhầm chứ không phải bỏ sót: 511 xuống 97, so với 87 xuống 67. Đúng như phải thế khi ba trong bốn dòng là bỏ bớt."
+63,vi,6,antline,97,"Một dòng mỏng về cỡ mẫu, không mỏng về hướng"
+63,vi,6,antline,99,"Bộ gen mang một mình ant, có nhãn GEN"
+63,vi,6,antline,99,Số bộ gen
+63,vi,6,antline,99,Kháng
+63,vi,6,antline,100,Saintpaul
+63,vi,6,antline,100,19
+63,vi,6,antline,100,17
+63,vi,6,antline,101,Heidelberg
+63,vi,6,antline,101,5
+63,vi,6,antline,101,4
+63,vi,6,antline,102,Mọi serovar khác
+63,vi,6,antline,102,0
+63,vi,6,antline,102,0
+63,vi,6,antline,104,"Thêm ant vào cột GEN là dòng duy nhất biến mất, và nó biến mất đúng ở một lần: lần bỏ Saintpaul."
+63,vi,6,antline,106,"Hai serovar có gene ấy đều đồng ý về việc nó làm gì. Bỏ Saintpaul thì năm bộ gen Heidelberg rơi xuống dưới ngưỡng mười của chính thủ tục, nên không dò lại được. Chấm Saintpaul mà thiếu dòng ấy thì số ô bỏ sót của nó nhảy từ 15 lên 37."
+63,vi,6,antline,109,"Vậy dòng này vừa đúng vừa mỏng bằng chứng cùng lúc, và người giữ danh mục phải được nghe cả hai nửa."
+63,vi,7,qnr,114,"Một dòng thứ năm nên giao, và một thuốc nên cảnh báo"
+63,vi,7,qnr,116,Bỏ qnr khỏi cột CIP
+63,vi,7,qnr,116,Giữ lại
+63,vi,7,qnr,116,Bỏ đi
+63,vi,7,qnr,117,"Ngoài cohort, 694 ô có nhãn, 1 kháng"
+63,vi,7,qnr,117,"bỏ sót 0, báo nhầm 4"
+63,vi,7,qnr,117,"bỏ sót 0, báo nhầm 0"
+63,vi,7,qnr,118,"Nội bộ, 1.167 ô có nhãn, 6 kháng"
+63,vi,7,qnr,118,"bỏ sót 0, báo nhầm 29"
+63,vi,7,qnr,118,"bỏ sót 2, báo nhầm 1"
+63,vi,7,qnr,120,"Phép dò độc lập trên cohort nội bộ đề nghị dòng này, còn phép dò ngoài cohort không thể: chỉ có 4 bộ gen ngoài mang một mình qnr. Đổi 33 lần báo nhầm ở hai cohort lấy 2 ô bỏ sót là đáng, khác hẳn blaCARB vào AUG mà em khuyên từ chối."
+63,vi,7,qnr,123,"Chỗ lớn hơn là bản thân thuốc ấy. Với CIP, luật không bỏ sót ô nào ở cả hai cohort mà báo nhầm 4 và 29. Kháng ciprofloxacin là do đột biến gyrA và parC, không nằm trên gene thu nhận, nên một danh mục gene thu nhận ở đó gần như chỉ sinh báo nhầm."
+63,vi,7,qnr,126,"Bảy thuốc chính đều là thuốc gene thu nhận. CIP và NAL thì không, và luật không nên giao nguyên cho hai thuốc ấy."
+63,vi,8,wrong,131,Hai trên mười một dự đoán trượt
+63,vi,8,wrong,133,Dự đoán
+63,vi,8,wrong,133,Kết quả
+63,vi,8,wrong,134,"AK6, tỉ lệ ngoài cohort cao hơn mức 6,5 nội bộ"
+63,vi,8,wrong,134,"1,12 phần trăm, thấp hơn sáu lần"
+63,vi,8,wrong,135,"AL3, phép dò nội bộ lấy lại 2 trong 4 dòng"
+63,vi,8,wrong,135,lấy lại 1
+63,vi,8,wrong,137,"AK6 là chỗ sai có ích nhất cả tuần. Sai ở đó cho mình một mức nền đo trên bộ gen của người khác, và chính nó biến 16 bộ gen bất thường thành một thừa số 13 đo được."
+63,vi,8,wrong,139,"AL3 là thiếu sức dò, không phải mâu thuẫn. Trong bốn dòng, cohort nội bộ có 92 bộ gen mang một mình aph, còn ba dòng kia chỉ có 6, 3 và 1, trong khi ngưỡng của thủ tục là mười. Dòng duy nhất nó kiểm được thì nó xác nhận, với tỉ lệ kháng 0,000."
+63,vi,8,wrong,142,Cộng cả bốn đêm: mười tám trượt trên sáu mươi.
+63,vi,9,conclusion,146,Giờ đứng ở đâu
+63,vi,9,conclusion,147,Đã chốt
+63,vi,9,conclusion,148,"Chỗ sai của luật dồn vào các ô mà bộ gen và kiểu hình không khớp, và điều đó nay đúng ở cohort thứ hai với nhãn MIC đo thật. Đặt chúng sang một bên thì luật bỏ sót 4 trên 870 ô ở nội bộ và 16 trên 1.493 ở ngoài cohort."
+63,vi,9,conclusion,151,"Danh mục sửa sống sót phép bỏ từng serovar, ở mức 95,4 phần trăm. Nó là chỗ cải thiện lớn nhất của cả dự án và không phải là tật của nơi nó sinh ra."
+63,vi,9,conclusion,153,"Lô 2015 và 2016 chạy gấp mười sáu lần một mức nền đo trên bộ gen của người khác. Đó giờ là một con số, không còn là một mối ngờ."
+63,vi,9,conclusion,156,Việc tiếp theo
+63,vi,9,conclusion,157,"Giao năm dòng danh mục chứ không phải bốn, kèm hai lời dặn: ant trên GEN thì mỏng, và blaCARB trên AUG thì từ chối."
+63,vi,9,conclusion,159,"Hỏi phòng thí nghiệm về mười bảy bộ gen có tên, và về 128 bộ gen Anatum của năm 2016. Còn đúng một khẳng định chờ cohort thứ ba: luật canh báo của đợt AJ."

@@ -1,0 +1,31 @@
+bo gen co ket qua: 46 | nhom: {'sinh_doi_khong_khang': np.int64(19), 'bo_sot': np.int64(17), 'dung_khang': np.int64(10)}
+
+GW1: so gene LOF soi duoc tren tung bo gen (tu 7):
+soi_duoc
+7    46
+     bo gen co tu 6 tren 7 gene soi duoc: 46/46 = 1.0000
+
+so bo gen dung duoc (tu 6 tren 7 gene soi duoc): bo sot 17 | sinh doi 19 | dung khang 10
+
+GW2: bo gen bo sot mang LOF: 0/17 (nguong: nhieu nhat 2)
+GW3: bo sot 0/17 so voi sinh doi 0/19 | Fisher mot phia p 1.0000 (nguong: p tu 0,05)
+
+GW4: bo gen bo sot mang SNP dieu hoa khong sinh doi nao mang: 2/17 (nguong: nhieu nhat 3)
+     GCA_006132935.1_PDT000232672.2: ['1597970C>T']
+     GCA_010178175.1_PDT000281685.2: ['1597970C>A']
+
+mo ta kem (khong phai phep thu): do sau trung vi theo gene
+      count   min   50%   max
+gen                          
+acrR   46.0  11.0  33.0  41.0
+marA   46.0  14.0  27.0  38.0
+marR   46.0  14.0  26.5  37.0
+ompC   46.0  16.0  27.0  35.0
+ompD   46.0  14.0  26.5  35.0
+ompF   46.0  13.0  27.0  36.0
+ramA   46.0  15.0  29.5  41.0
+ramR   46.0  18.0  29.2  40.0
+soxR   46.0  17.0  30.0  41.0
+soxS   46.0  14.0  31.0  44.0
+
+TONG KET: {'GW1': 'DAT', 'GW2': 'DAT', 'GW3': 'DAT', 'GW4': 'DAT'}

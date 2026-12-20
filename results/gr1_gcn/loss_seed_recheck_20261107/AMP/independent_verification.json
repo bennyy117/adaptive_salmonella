@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "drug": "AMP",
+  "metric_cases_recomputed": 6,
+  "prediction_instances_checked": 2799,
+  "train_prior_threshold_independently_verified": true,
+  "source_probabilities_unchanged": true,
+  "source_files_unchanged": true,
+  "test_prediction_instances": 0,
+  "verifier_sha256": "ddab729d378cbfc2abd79e714ec0bf86f4f8e7dc269888a758afa700bc8c5cb2"
+}

@@ -1,0 +1,9 @@
+serovar,n_bo_gen,n_dong,n_o_moi_nhan_lab,R_moi_nhan_lab,sai_goc_moi_nhan_lab,FN_goc_moi_nhan_lab,FP_goc_moi_nhan_lab,sai_boS_moi_nhan_lab,FN_boS_moi_nhan_lab,FP_boS_moi_nhan_lab,sai_trong_mau_moi_nhan_lab,FN_trong_mau_moi_nhan_lab,FP_trong_mau_moi_nhan_lab,n_o_chi_kieu_hinh,R_chi_kieu_hinh,sai_goc_chi_kieu_hinh,FN_goc_chi_kieu_hinh,FP_goc_chi_kieu_hinh,sai_boS_chi_kieu_hinh,FN_boS_chi_kieu_hinh,FP_boS_chi_kieu_hinh,sai_trong_mau_chi_kieu_hinh,FN_trong_mau_chi_kieu_hinh,FP_trong_mau_chi_kieu_hinh,n_o_chi_o_suy_tu_MIC,R_chi_o_suy_tu_MIC,sai_goc_chi_o_suy_tu_MIC,FN_goc_chi_o_suy_tu_MIC,FP_goc_chi_o_suy_tu_MIC,sai_boS_chi_o_suy_tu_MIC,FN_boS_chi_o_suy_tu_MIC,FP_boS_chi_o_suy_tu_MIC,sai_trong_mau_chi_o_suy_tu_MIC,FN_trong_mau_chi_o_suy_tu_MIC,FP_trong_mau_chi_o_suy_tu_MIC
+Anatum,349,4,2481,208,35,16,19,32,16,16,32,16,16,1160,45,27,14,13,25,14,11,25,14,11,1321,163,8,2,6,7,2,5,7,2,5
+Enteritidis,341,4,2450,88,89,15,74,33,15,18,33,15,18,757,58,62,4,58,8,4,4,8,4,4,1693,30,27,11,16,25,11,14,25,11,14
+Heidelberg,343,4,2832,561,81,11,70,16,7,9,16,7,9,678,134,12,3,9,2,1,1,2,1,1,2154,427,69,8,61,14,6,8,14,6,8
+Infantis,331,4,1710,295,80,5,75,28,5,23,28,5,23,1105,193,72,2,70,24,2,22,24,2,22,605,102,8,3,5,4,3,1,4,3,1
+Kentucky,250,4,2128,290,177,2,175,5,2,3,5,2,3,738,110,54,2,52,4,2,2,4,2,2,1390,180,123,0,123,1,0,1,1,0,1
+Montevideo,219,4,1065,69,25,2,23,20,2,18,20,2,18,250,11,5,0,5,5,0,5,5,0,5,815,58,20,2,18,15,2,13,15,2,13
+Newport,347,4,1349,360,48,5,43,6,5,1,6,5,1,880,180,18,5,13,6,5,1,6,5,1,469,180,30,0,30,0,0,0,0,0,0
+Saintpaul,338,3,2645,593,63,31,32,44,37,7,24,15,9,0,0,0,0,0,0,0,0,0,0,0,2645,593,63,31,32,44,37,7,24,15,9

@@ -1,0 +1,78 @@
+1167 bo gen | 4073 cot accessory trong dai 1 toi 99 phan tram
+so bo gen moi thoi ky: {'2015 toi 2016': 454, '2017 toi 2022': 713}
+danh muc dung o day la ban sua 08/12:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+============================== P5 ti le khang theo thoi ky
+thuoc  n_cu  n_moi   p_cu  p_moi  chenh
+  AMP   454    713 0.2137 0.1431 0.0706
+  AUG   414    685 0.0652 0.0642 0.0010
+  AXO   454    713 0.0573 0.0631 0.0058
+  CHL   450    706 0.1089 0.0935 0.0154
+  FIS   454    713 0.2203 0.1501 0.0702
+  FOX   449    710 0.0468 0.0592 0.0124
+  TET   451    712 0.2062 0.1433 0.0629
+  CIP   454    713 0.0088 0.0028 0.0060
+  NAL   454    713 0.0330 0.0182 0.0148
+  GEN   454    713 0.0132 0.0098 0.0034
+P5 du doan: tu 4 trong 7 thuoc chinh chenh tu 0,05 -> 3 thuoc -> TRUOT
+============================== P1 toi P3
+-------------------- accessory 4.073 cot
+trung binh 7 thuoc chinh:
+                         bo_sot                          f1              
+thoi_ky           2015 toi 2016 2017 toi 2022 2015 toi 2016 2017 toi 2022
+nhanh                                                                    
+ngau nhien               0.1497        0.1593        0.8901        0.8756
+ngau nhien cat co        0.1814        0.1988        0.8681        0.8544
+khac thoi ky             0.3229        0.1681        0.7795        0.8396
+luat                     0.0535        0.0226        0.9692        0.9837
+gop 7 thuoc chinh:
+                                   R   FN  FP   TP  bo_sot_gop  f1_gop
+nhanh             thoi_ky                                             
+khac thoi ky      2015 toi 2016  413  109  19  304      0.2639  0.8261
+                  2017 toi 2022  508   84  87  424      0.1654  0.8322
+luat              2015 toi 2016  413   29   4  384      0.0702  0.9588
+                  2017 toi 2022  508    9   7  499      0.0177  0.9842
+ngau nhien        2015 toi 2016  413   56  24  357      0.1356  0.8992
+                  2017 toi 2022  508   82  45  426      0.1614  0.8703
+ngau nhien cat co 2015 toi 2016  413   74  26  339      0.1792  0.8715
+                  2017 toi 2022  508  102  41  406      0.2008  0.8503
+  2015 toi 2016: bo sot trung binh, ngau nhien 0.1497 | cat co 0.1814 | khac thoi ky 0.3229 | luat 0.0535
+  2017 toi 2022: bo sot trung binh, ngau nhien 0.1593 | cat co 0.1988 | khac thoi ky 0.1681 | luat 0.0226
+-------------------- ho gene 30 cot
+trung binh 7 thuoc chinh:
+                         bo_sot                          f1              
+thoi_ky           2015 toi 2016 2017 toi 2022 2015 toi 2016 2017 toi 2022
+nhanh                                                                    
+ngau nhien               0.0648        0.0490        0.9617        0.9699
+ngau nhien cat co        0.1031        0.0956        0.9384        0.9439
+khac thoi ky             0.0751        0.0855        0.9559        0.9481
+luat                     0.0535        0.0226        0.9692        0.9837
+gop 7 thuoc chinh:
+                                   R  FN  FP   TP  bo_sot_gop  f1_gop
+nhanh             thoi_ky                                            
+khac thoi ky      2015 toi 2016  413  39   6  374      0.0944  0.9433
+                  2017 toi 2022  508  32   8  476      0.0630  0.9597
+luat              2015 toi 2016  413  29   4  384      0.0702  0.9588
+                  2017 toi 2022  508   9   7  499      0.0177  0.9842
+ngau nhien        2015 toi 2016  413  33   6  380      0.0799  0.9512
+                  2017 toi 2022  508  21   7  487      0.0413  0.9721
+ngau nhien cat co 2015 toi 2016  413  40   7  373      0.0969  0.9407
+                  2017 toi 2022  508  38   7  470      0.0748  0.9543
+  2015 toi 2016: bo sot trung binh, ngau nhien 0.0648 | cat co 0.1031 | khac thoi ky 0.0751 | luat 0.0535
+  2017 toi 2022: bo sot trung binh, ngau nhien 0.0490 | cat co 0.0956 | khac thoi ky 0.0855 | luat 0.0226
+P1 du doan: o 2015 toi 2016, khac thoi ky te hon ngau nhien tu 0,05 -> +0.1732 -> dat
+   (so voi nhanh cat co, de tach phan do it du lieu: +0.1415)
+P2 du doan: khoang cach o 2017 toi 2022 nho hon -> +0.0088 so voi +0.1732 -> dat
+P3 F1 gop: {'2015 toi 2016': (0.9588, 0.8261), '2017 toi 2022': (0.9842, 0.8322)} (luat, khac thoi ky)
+P3 du doan: luat hon o ca hai thoi ky -> dat
+============================== P4 bo cac bo gen co o khang ma trong gene roi chay lai
+bo 20 bo gen | con lai theo thoi ky: {'2015 toi 2016': 436, '2017 toi 2022': 711}
+thoi_ky            2015 toi 2016  2017 toi 2022
+nhanh                                          
+khac thoi ky              0.3076         0.1392
+luat                      0.0110         0.0066
+ngau nhien                0.1665         0.1479
+ngau nhien cat co         0.1958         0.1794
+P4 khoang cach o 2015 toi 2016: +0.1732 truoc, +0.1411 sau khi bo -> giam 18.5% -> du doan giam duoi mot nua -> dat

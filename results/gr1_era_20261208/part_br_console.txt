@@ -1,0 +1,76 @@
+noi bo: 1167 bo gen, 4073 cot | K.PRIMARY = ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET']
+ngoai: 2463 bo gen co nam, cat o 2013: cu 1327, moi 1136 | thuoc ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET', 'NAL', 'GEN']
+   ... noi bo, accessory, L1 chon C | AMP xong, 4s
+   ... noi bo, accessory, L1 chon C | AUG xong, 7s
+   ... noi bo, accessory, L1 chon C | AXO xong, 10s
+   ... noi bo, accessory, L1 chon C | CHL xong, 14s
+   ... noi bo, accessory, L1 chon C | FIS xong, 17s
+   ... noi bo, accessory, L1 chon C | FOX xong, 20s
+   ... noi bo, accessory, L1 chon C | TET xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | AMP xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | AUG xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | AXO xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | CHL xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | FIS xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | FOX xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | TET xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | NAL xong, 24s
+   ... ngoai, 30 cot, L2 C=1 | GEN xong, 24s
+   ... ngoai, 30 cot, L1 chon C | AMP xong, 24s
+   ... ngoai, 30 cot, L1 chon C | AUG xong, 25s
+   ... ngoai, 30 cot, L1 chon C | AXO xong, 25s
+   ... ngoai, 30 cot, L1 chon C | CHL xong, 25s
+   ... ngoai, 30 cot, L1 chon C | FIS xong, 25s
+   ... ngoai, 30 cot, L1 chon C | FOX xong, 25s
+   ... ngoai, 30 cot, L1 chon C | TET xong, 25s
+   ... ngoai, 30 cot, L1 chon C | NAL xong, 25s
+   ... ngoai, 30 cot, L1 chon C | GEN xong, 26s
+
+============================== kiem nhat quan o nguong 0,5 voi bang tren dia
+  so o lech: 0 tren 50
+
+============================== sau o cau hinh nhan chieu
+                                         R  FNk05  FPk05  FNn05  FPn05     FNk_q  FNn_q  phat05  phat_q  tong_loi_05
+cau_hinh                     thoi_ky                                                                                
+ngoai, 30 cot, L1 chon C     cu       1715    123     58     73     61  113.3230   85.0  0.0292  0.0165           47
+                             moi       685     33      8     18      6   19.8369   19.0  0.0219  0.0012           17
+ngoai, 30 cot, L2 C=1        cu       1715    118     62     76     60   97.3750   82.0  0.0245  0.0090           44
+                             moi       685     36      7     15      6   18.0000   14.0  0.0307  0.0058           22
+noi bo, accessory, L1 chon C cu        413     51      8     45     12   38.0000   38.0  0.0145  0.0000            2
+                             moi       508     73     51     49     13   65.0000   32.0  0.0472  0.0650           62
+
+============================== muc phat o cho cat bang nhau theo tung thuoc
+thoi_ky                                 cu     moi
+cau_hinh                     thuoc                
+ngoai, 30 cot, L1 chon C     AMP    0.0235  0.0000
+                             AUG   -0.0001  0.0000
+                             AXO    0.0000 -0.0018
+                             CHL   -0.0004  0.0213
+                             FIS   -0.0003  0.0000
+                             FOX   -0.0013  0.0000
+                             GEN    0.0868  0.0000
+                             NAL   -0.0004 -0.0033
+                             TET   -0.0003 -0.0000
+ngoai, 30 cot, L2 C=1        AMP    0.0369  0.0194
+                             AUG    0.0000  0.0000
+                             AXO    0.0000  0.0000
+                             CHL    0.0625  0.0426
+                             FIS   -0.0053  0.0000
+                             FOX    0.0000  0.0000
+                             GEN   -0.0068  0.0000
+                             NAL   -0.0039  0.0000
+                             TET    0.0000  0.0000
+noi bo, accessory, L1 chon C AMP   -0.0103  0.0784
+                             AUG    0.0000  0.0000
+                             AXO    0.0000  0.0667
+                             CHL    0.0204  0.1212
+                             FIS    0.0000  0.0654
+                             FOX    0.0000  0.0000
+                             TET    0.0000  0.0686
+
+============================== cham du doan
+BR1 du doan: L1 noi bo, hai chieu cach nhau duoi 0,03 o cho cat bang nhau -> cu +0.0000, moi +0.0650, cach 0.0650 (o 0,5 cach 0.0327) -> TRUOT
+BR2 du doan: ngoai, ca bon o trong 0..0,04 -> {('ngoai, 30 cot, L1 chon C', 'cu'): 0.0165, ('ngoai, 30 cot, L1 chon C', 'moi'): 0.0012, ('ngoai, 30 cot, L2 C=1', 'cu'): 0.009, ('ngoai, 30 cot, L2 C=1', 'moi'): 0.0058} -> dat
+BR3 du doan: duong o it nhat 5 tren 6 -> 5 tren 6 -> dat
+
+xong, 26s

@@ -1,0 +1,192 @@
+=== DOT HAG: cham theo chot truoc ===
+thuoc giu: ['nalidixic acid', 'azithromycin', 'amoxicillin/clavulanic acid', 'chloramphenicol', 'ciprofloxacin', 'gentamicin', 'ceftiofur', 'cefoxitin', 'sulfisoxazole']
+o moi du dieu kien do phu: 82, nhom: 10; o doi chung du dieu kien: 25
+quan sat chinh xac ngoai luoi huan luyen (o moi du dk): 1 tren 11764 = 0,0001
+
+--- (a) do phu hai phia, trung binh theo o ---
+  HAG1 (tin 70): DAT  R trung binh theo o 0,9264 tren 82 o, vach 0,88
+  HAG2 (tin 80): DAT  R 0,9264 so voi S 0,8758
+  HAG3 (tin 60): DAT  hieu R tru S 0,0506, vach 0,03
+  HAG4 (tin 55): DAT  ti le o co do phu R tu 0,85: 0,8659 (71 tren 82), vach 0,80
+
+--- (b) bo sot, gop theo quan sat, thuoc co nguong ---
+  HAG5 (tin 60): DAT  R bo sot 49 tren 1065 = 0,0460, vach 0,05
+  HAG6 (tin 80): DAT  R 0,0460 so voi S 0,0563 (60 ca)
+  HAG7 (tin 60): TRUOT  R gentamicin bo sot 23 tren 199 = 0,1156, vach 0,10
+
+--- (c) dam quyet, gop theo quan sat, thuoc co nguong ---
+  HAG8 (tin 65): TRUOT  R dam quyet 10022 tren 14683 = 0,6826, vach 0,70
+  HAG9 (tin 85): DAT  R 0,6826 so voi S 0,8307
+
+--- (d) so voi pham vi bo mot serovar (hr_theo_o.csv, phu_rong) ---
+  HAG10 (tin 65): DAT  duoi min 0,0366 (3 o), vach 0,10
+  HAG11 (tin 55): DAT  trong [min, max] 0,8049, tren max 0,1585; ky vong hoan doi 0,7644; vach 0,70
+
+--- doi chung va khong dong nhat ---
+  HAG12 (tin 60): DAT  doi chung 0,9450 tren 25 o, moi 0,9264
+  HAG13 (tin 30): DAT  thap nhat: IIIa 18:z4,z23:- 0,8563; IIIa 0,8563, hang 1 tren 10
+
+TONG: dat 11, truot 2, khong phai phep thu 0; du kien sai 0.00 -> du kien sai theo do tin: 4.75
+
+=== PHU LUC (mo ta, khong cham) ===
+
+-- theo nhom moi, trung binh theo o (o du dk) --
+                  o   phu_R  rong_R   phu_S  rong_S     n  khang  sot_R  chac_R  sot_S  chac_S   dam_R   dam_S
+nhom                                                                                                          
+Agona             8  0.9254  2.5014  0.8730  2.1886   756   51.0    3.0   506.0    4.0   641.0  0.6693  0.8479
+Derby             7  0.9040  2.1570  0.8672  1.9260   958   43.0    1.0   615.0    3.0   848.0  0.6420  0.8852
+Hadar             9  0.9706  2.9473  0.9427  2.3113  2207   48.0    4.0  1753.0    7.0  2001.0  0.7943  0.9067
+I 4,[5],12:i:-    9  0.9582  3.4182  0.8679  2.4582   824   24.0    1.0   583.0    2.0   696.0  0.7075  0.8447
+IIIa 18:z4,z23:-  7  0.8563  2.1327  0.8273  2.0169   642   19.0    0.0   576.0    0.0   597.0  0.8972  0.9299
+Muenchen          7  0.9762  2.4230  0.9417  2.1751   580    6.0    3.0   506.0    4.0   541.0  0.8724  0.9328
+Reading           9  0.8718  2.2956  0.8541  2.2116  1042   30.0    1.0   966.0    1.0   963.0  0.9271  0.9242
+Schwarzengrund    8  0.9289  2.2636  0.8910  2.1697   981   17.0    3.0   942.0    3.0   943.0  0.9602  0.9613
+Senftenberg       9  0.9288  2.4968  0.9017  2.1896   665   64.0   18.0   511.0   18.0   562.0  0.7684  0.8451
+Typhimurium       9  0.9344  3.9769  0.7947  2.1401  6028  763.0   15.0  3064.0   18.0  4405.0  0.5083  0.7308
+
+-- theo thuoc, o moi --
+                              o   phu_R  rong_R  tron_luoi_R   phu_S  rong_S  hr_min  hr_max  khang  sot_R       n  chac_R  sot_S  chac_S
+thuoc                                                                                                                                    
+amoxicillin/clavulanic acid   7  0.9461  4.7623       0.2163  0.8796  4.1266  0.7000  0.9794  435.0    7.0  2116.0   997.0    8.0  1394.0
+azithromycin                 10  0.9064  2.2696       0.0091  0.8711  1.9274  0.7664  1.0000    NaN    NaN     NaN     NaN    NaN     NaN
+cefoxitin                    10  0.9168  2.7596       0.0725  0.8932  2.0864  0.8287  0.9672  351.0   10.0  2114.0  1684.0   10.0  1689.0
+ceftiofur                    10  0.9059  2.3028       0.0031  0.8636  1.7790  0.3381  0.9805    NaN    NaN     NaN     NaN    NaN     NaN
+chloramphenicol              10  0.9308  1.9472       0.0208  0.8718  1.6189  0.8312  0.9878   69.0    8.0  2117.0  1851.0    8.0  2055.0
+ciprofloxacin                 5  0.9781  4.7797       0.2781  0.7303  1.8030  0.6444  1.0000    1.0    0.0  2098.0   648.0    1.0  2089.0
+gentamicin                   10  0.9042  2.5781       0.0016  0.8846  2.3581  0.5962  0.9681  199.0   23.0  2115.0  1828.0   24.0  1925.0
+nalidixic acid               10  0.9569  2.5174       0.0003  0.9118  1.7540  0.7273  0.9576   10.0    1.0  2116.0  2084.0    9.0  2115.0
+sulfisoxazole                10  0.9241  2.0342       0.0000  0.9044  2.6351  0.6667  0.9837    0.0    0.0  2007.0   930.0    0.0   930.0
+
+-- moi o moi du dieu kien --
+                                              n_te  n_te_all  ngoai_luoi     phu    rong  tron_luoi      vd   phu_S  rong_S  hr_min  hr_max
+nhom             thuoc                                                                                                                     
+Typhimurium      nalidixic acid                865       867           0  0.9457  2.0601     0.0035  0.0069  0.9572  1.9329  0.7273  0.9576
+Hadar            nalidixic acid                317       319           0  0.9558  2.0000     0.0000  0.0063  0.9558  1.9811  0.7273  0.9576
+Reading          nalidixic acid                152       152           0  0.9408  2.6842     0.0000  0.0000  0.9342  1.9211  0.7273  0.9576
+Schwarzengrund   nalidixic acid                142       142           0  0.9930  2.4930     0.0000  0.0000  0.9859  1.9930  0.7273  0.9576
+Derby            nalidixic acid                135       137           0  0.9407  2.3556     0.0000  0.0219  0.7481  1.1704  0.7273  0.9576
+I 4,[5],12:i:-   nalidixic acid                119       119           0  0.9580  2.8739     0.0000  0.0000  0.9328  1.9160  0.7273  0.9576
+Agona            nalidixic acid                108       109           0  0.9352  2.0648     0.0000  0.0275  0.9352  1.1944  0.7273  0.9576
+Senftenberg      nalidixic acid                 96        96           0  0.9688  2.6979     0.0000  0.0000  0.9583  1.7188  0.7273  0.9576
+IIIa 18:z4,z23:- nalidixic acid                 92        92           0  0.9674  2.9565     0.0000  0.0000  0.7826  1.7609  0.7273  0.9576
+Muenchen         nalidixic acid                 83        83           0  0.9639  2.9880     0.0000  0.0000  0.9277  1.9518  0.7273  0.9576
+Typhimurium      azithromycin                  445       446           0  0.9955  3.5910     0.0539  0.0067  0.7730  1.6427  0.7664  1.0000
+Hadar            azithromycin                   86        86           0  1.0000  2.0000     0.0000  0.0000  0.9884  2.0000  0.7664  1.0000
+Reading          azithromycin                   86        86           1  0.7907  2.0116     0.0000  0.0000  0.7907  1.9884  0.7664  1.0000
+Schwarzengrund   azithromycin                   72        74           0  0.8889  2.0833     0.0000  0.0000  0.8889  1.9722  0.7664  1.0000
+Derby            azithromycin                  108       109           0  0.9259  1.8796     0.0093  0.0275  0.9352  1.9630  0.7664  1.0000
+I 4,[5],12:i:-   azithromycin                   73        73           0  1.0000  3.0548     0.0274  0.0137  0.9041  1.8630  0.7664  1.0000
+Agona            azithromycin                   53        54           0  0.8491  1.6792     0.0000  0.0000  0.9057  1.9623  0.7664  1.0000
+Senftenberg      azithromycin                   34        34           0  0.9706  2.3824     0.0000  0.0000  0.8824  1.8824  0.7664  1.0000
+IIIa 18:z4,z23:- azithromycin                   28        28           0  0.6429  2.0000     0.0000  0.0000  0.6429  2.0000  0.7664  1.0000
+Muenchen         azithromycin                   72        72           0  1.0000  2.0139     0.0000  0.0000  1.0000  2.0000  0.7664  1.0000
+Typhimurium      amoxicillin/clavulanic acid   177       868           0  0.9661  4.9379     0.4181  0.4735  0.7401  3.8192  0.7000  0.9794
+Hadar            amoxicillin/clavulanic acid   131       319           0  0.9542  5.6336     0.1374  0.0125  0.9466  4.5496  0.7000  0.9794
+Reading          amoxicillin/clavulanic acid    43       151           0  0.7907  3.7907     0.0000  0.0397  0.7907  3.3721  0.7000  0.9794
+Schwarzengrund   amoxicillin/clavulanic acid    28       142           0  0.9643  3.7857     0.0000  0.0211  0.9286  3.1786  0.7000  0.9794
+I 4,[5],12:i:-   amoxicillin/clavulanic acid    48       119           0  1.0000  6.8958     0.9583  0.0420  0.8542  5.8958  0.7000  0.9794
+Agona            amoxicillin/clavulanic acid    20       109           0  1.0000  3.9500     0.0000  0.4037  0.9500  4.1500  0.7000  0.9794
+Senftenberg      amoxicillin/clavulanic acid    38        96           0  0.9474  4.3421     0.0000  0.1875  0.9474  3.9211  0.7000  0.9794
+Typhimurium      chloramphenicol               819       867           0  0.9499  2.9402     0.2076  0.1453  0.6996  1.3700  0.8312  0.9878
+Hadar            chloramphenicol               315       319           0  0.9778  1.9873     0.0000  0.0000  0.9778  1.9841  0.8312  0.9878
+Reading          chloramphenicol               147       152           0  0.9320  1.9592     0.0000  0.0197  0.8844  1.8231  0.8312  0.9878
+Schwarzengrund   chloramphenicol               142       142           0  0.9859  1.9859     0.0000  0.0000  0.7817  1.5845  0.8312  0.9878
+Derby            chloramphenicol               135       137           0  0.8667  1.2815     0.0000  0.0146  0.8667  1.0519  0.8312  0.9878
+I 4,[5],12:i:-   chloramphenicol               118       119           0  0.9661  1.9322     0.0000  0.0000  0.9576  1.8390  0.8312  0.9878
+Agona            chloramphenicol               104       109           0  0.9327  1.7885     0.0000  0.0459  0.9231  1.0096  0.8312  0.9878
+Senftenberg      chloramphenicol                90        96           0  0.9556  1.8667     0.0000  0.0521  0.9111  1.8222  0.8312  0.9878
+IIIa 18:z4,z23:- chloramphenicol                89        92           0  0.7416  1.7303     0.0000  0.0000  0.7528  1.7416  0.8312  0.9878
+Muenchen         chloramphenicol                82        84           0  1.0000  2.0000     0.0000  0.0000  0.9634  1.9634  0.8312  0.9878
+Typhimurium      ciprofloxacin                 106       864           0  0.9528  6.1698     0.3208  0.9815  0.6887  1.8302  0.6444  1.0000
+Hadar            ciprofloxacin                  82       317           0  0.9878  5.5000     0.5244  0.4826  0.8537  1.9512  0.6444  1.0000
+Reading          ciprofloxacin                  80       151           0  0.9500  2.2625     0.0000  0.0066  0.8250  1.8500  0.6444  1.0000
+I 4,[5],12:i:-   ciprofloxacin                  33       119           0  1.0000  6.6970     0.5455  0.4454  0.5152  1.5758  0.6444  1.0000
+Senftenberg      ciprofloxacin                  26        95           0  1.0000  3.2692     0.0000  0.0737  0.7692  1.8077  0.6444  1.0000
+Typhimurium      gentamicin                    377       866           0  0.8780  1.8541     0.0080  0.0427  0.9257  2.6207  0.5962  0.9681
+Hadar            gentamicin                    233       319           0  0.9871  3.3991     0.0000  0.1129  0.8927  2.3648  0.5962  0.9681
+Reading          gentamicin                    108       152           0  0.9074  2.1019     0.0000  0.0987  0.9167  2.2315  0.5962  0.9681
+Schwarzengrund   gentamicin                    110       142           0  0.7636  2.0364     0.0000  0.0493  0.7727  2.0727  0.5962  0.9681
+Derby            gentamicin                    119       137           0  0.9328  3.3445     0.0084  0.1314  0.8824  2.5546  0.5962  0.9681
+I 4,[5],12:i:-   gentamicin                     88       119           0  0.8750  2.8409     0.0000  0.1008  0.8750  2.4432  0.5962  0.9681
+Agona            gentamicin                     68       109           0  0.9412  3.3235     0.0000  0.1468  0.8529  2.6471  0.5962  0.9681
+Senftenberg      gentamicin                     59        96           0  0.8644  2.3220     0.0000  0.1146  0.8644  2.2712  0.5962  0.9681
+IIIa 18:z4,z23:- gentamicin                     34        92           0  0.9706  2.5588     0.0000  0.2283  0.9412  2.0000  0.5962  0.9681
+Muenchen         gentamicin                     64        83           0  0.9219  2.0000     0.0000  0.0241  0.9219  2.3750  0.5962  0.9681
+Typhimurium      ceftiofur                     613       869           0  0.8271  5.6803     0.0228  0.4281  0.5808  1.2871  0.3381  0.9805
+Hadar            ceftiofur                     316       319           0  0.9715  1.9905     0.0000  0.0094  0.9715  1.9367  0.3381  0.9805
+Reading          ceftiofur                     146       152           0  0.7877  1.9384     0.0000  0.0395  0.7877  1.8904  0.3381  0.9805
+Schwarzengrund   ceftiofur                     139       142           0  0.9640  1.9784     0.0000  0.0000  0.8705  1.7986  0.3381  0.9805
+Derby            ceftiofur                     125       137           0  0.9440  2.0080     0.0080  0.0876  0.9360  1.8560  0.3381  0.9805
+I 4,[5],12:i:-   ceftiofur                     115       119           0  0.9391  1.9913     0.0000  0.0420  0.8870  1.7739  0.3381  0.9805
+Agona            ceftiofur                      95       109           0  0.9263  1.9368     0.0000  0.1193  0.9158  1.8947  0.3381  0.9805
+Senftenberg      ceftiofur                      86        96           0  0.9186  1.7326     0.0000  0.1146  0.9186  1.6279  0.3381  0.9805
+IIIa 18:z4,z23:- ceftiofur                      92        92           0  0.8043  1.7717     0.0000  0.0109  0.8043  1.7609  0.3381  0.9805
+Muenchen         ceftiofur                      83        83           0  0.9759  2.0000     0.0000  0.0000  0.9639  1.9639  0.3381  0.9805
+Typhimurium      cefoxitin                     679       866           0  1.0000  6.6775     0.7172  0.4284  0.8660  2.0869  0.8287  0.9672
+Hadar            cefoxitin                     316       319           0  0.9684  2.0380     0.0000  0.0094  0.9652  2.0253  0.8287  0.9672
+Reading          cefoxitin                     145       151           0  0.8000  2.0276     0.0000  0.0397  0.8000  2.0069  0.8287  0.9672
+Schwarzengrund   cefoxitin                     141       142           0  0.9007  1.7660     0.0000  0.0211  0.9291  2.0426  0.8287  0.9672
+Derby            cefoxitin                     125       137           0  0.8960  2.2160     0.0080  0.0876  0.8800  2.1600  0.8287  0.9672
+I 4,[5],12:i:-   cefoxitin                     114       119           0  0.9298  2.5000     0.0000  0.0420  0.9298  2.0175  0.8287  0.9672
+Agona            cefoxitin                      96       109           0  0.8646  2.4271     0.0000  0.0826  0.8646  2.4688  0.8287  0.9672
+Senftenberg      cefoxitin                      88        96           0  0.8523  1.9773     0.0000  0.1146  0.8977  2.0455  0.8287  0.9672
+IIIa 18:z4,z23:- cefoxitin                      92        92           0  0.9565  1.9783     0.0000  0.0109  0.9565  2.0109  0.8287  0.9672
+Muenchen         cefoxitin                      83        83           0  1.0000  3.9880     0.0000  0.0000  0.8434  2.0000  0.8287  0.9672
+Typhimurium      sulfisoxazole                  76       830           0  0.8947  1.8816     0.0000  0.8723  0.9211  2.6711  0.6667  0.9837
+Hadar            sulfisoxazole                 222       295           0  0.9324  1.9775     0.0000  0.1661  0.9324  2.0090  0.6667  0.9837
+Reading          sulfisoxazole                  95       133           0  0.9474  1.8842     0.0000  0.2406  0.9579  2.8211  0.6667  0.9837
+Schwarzengrund   sulfisoxazole                 102       138           0  0.9706  1.9804     0.0000  0.0797  0.9706  2.7157  0.6667  0.9837
+Derby            sulfisoxazole                  73       137           0  0.8219  2.0137     0.0000  0.4526  0.8219  2.7260  0.6667  0.9837
+I 4,[5],12:i:-   sulfisoxazole                  45       110           0  0.9556  1.9778     0.0000  0.5364  0.9556  2.8000  0.6667  0.9837
+Agona            sulfisoxazole                  44       102           0  0.9545  2.8409     0.0000  0.5490  0.6364  2.1818  0.6667  0.9837
+Senftenberg      sulfisoxazole                  59        90           0  0.8814  1.8814     0.0000  0.2889  0.9661  2.6102  0.6667  0.9837
+IIIa 18:z4,z23:- sulfisoxazole                  45        91           0  0.9111  1.9333     0.0000  0.2418  0.9111  2.8444  0.6667  0.9837
+Muenchen         sulfisoxazole                  35        81           0  0.9714  1.9714     0.0000  0.4444  0.9714  2.9714  0.6667  0.9837
+
+-- do phu gop theo quan sat (moi, o du dk) --
+R 0,9328; S 0,8639
+
+-- bo Typhimurium --
+do phu theo o: R 0,9254 (73 o), S 0,8858
+bo sot: R 34/302 = 0,1126; S 42/302 = 0,1391
+dam quyet: R 0,8039, S 0,9003
+duoi min hr: 0,0411
+
+-- doi chung, theo nhom --
+             o   phu_R  rong_R   phu_S  khang  sot_R     n  chac_R  sot_S
+nhom                                                                     
+Enteritidis  8  0.9466  1.9867  0.9493    2.0    2.0   460   456.0    2.0
+Heidelberg   9  0.9303  2.6037  0.9025  210.0    7.0  2599  1840.0   11.0
+Kentucky     8  0.9601  2.3140  0.9473  172.0    6.0  2942  2670.0    6.0
+doi chung tong: R do phu theo o 0,9450, S 0,9318; bo sot R 15/384, S 19/384; dam quyet R 0,8275, S 0,9038
+
+-- ca bo sot cua R, theo nhom x thuoc --
+                                            n_khang  bo_sot_so
+nhom           thuoc                                          
+Muenchen       nalidixic acid                   2.0        1.0
+Typhimurium    amoxicillin/clavulanic acid    378.0        4.0
+Hadar          amoxicillin/clavulanic acid      4.0        1.0
+Schwarzengrund amoxicillin/clavulanic acid      4.0        1.0
+Agona          amoxicillin/clavulanic acid     15.0        1.0
+Typhimurium    chloramphenicol                 50.0        3.0
+Derby          chloramphenicol                  2.0        1.0
+I 4,[5],12:i:- chloramphenicol                  1.0        1.0
+Senftenberg    chloramphenicol                  8.0        3.0
+Typhimurium    gentamicin                      36.0        1.0
+Hadar          gentamicin                      39.0        2.0
+Reading        gentamicin                      15.0        1.0
+Schwarzengrund gentamicin                       9.0        1.0
+Agona          gentamicin                      17.0        1.0
+Senftenberg    gentamicin                      34.0       15.0
+Muenchen       gentamicin                       4.0        2.0
+Typhimurium    cefoxitin                      297.0        7.0
+Hadar          cefoxitin                        3.0        1.0
+Schwarzengrund cefoxitin                        4.0        1.0
+Agona          cefoxitin                       13.0        1.0
+
+=== QUY TAC DOC ===
+kiem cai dat (R tren X, bo mot serovar) so voi HY phu_11: 1 o chung, lech tuyet doi trung binh 0,0043, lon nhat 0,0043 -> KHOP (<= 0,02)
+  R tren X, bo mot serovar: 1 o, do phu theo o 0,9394
+chua co hag_loso_sp.csv
+
+da ghi ledger_rows.csv (13 dong), hag_cham_so.csv, hag_luoi.csv

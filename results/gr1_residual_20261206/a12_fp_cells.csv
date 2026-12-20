@@ -1,0 +1,14 @@
+lop,mau,nam,gene_cua_lop,kieu_hinh,tat_ca_gene
+BL,2020AM-0666,2020,blaHERA-3,No resistance detected,aac(3)-VIa ant(3'')-Ia blaHERA-3 
+Su,2017AM-0246,2017,sul1,No resistance detected,aac(3)-VIa ant(3'')-Ia sul1 
+Su,2019AM-3235,2019,sul1,Nal,dfrA1 sul1 
+Su,2022AM-1107,2022,sul2,T,sul2 tet(A) 
+T,2018AM-3960,2018,tet(B),No resistance detected,tet(B) 
+Gen,2018AM-2243,2018,ant(2'')-Ia,ACSSuTCx,aadA2 ant(2'')-Ia blaCTX-M-9 blaTEM-1B catA1 qnrA1 sul1 tet(A) 
+Gen,2017AM-2318,2017,ant(2'')-Ia,ACSSuAuCxFoxCot,aadA2 ant(2'')-Ia blaCARB-2 blaFOX-5 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1 
+Gen,2018AM-0767,2018,ant(2'')-Ia,ASSuTCxCot,aadA2 ant(2'')-Ia blaCTX-M-9 dfrA16 qnrA1 sul1 tet(A) 
+Gen,2017AM-0246,2017,aac(3)-VIa,No resistance detected,aac(3)-VIa ant(3'')-Ia sul1 
+Gen,2016AM-2166,2016,aac(3)-IV,ACSuTCipCot,aac(3)-IV aac(6')-Ib-cr aadA2 aph(3')-Ia aph(4)-Ia ARR-3 blaOXA-1 catB3 dfrA12 floR qnrS1 sul1 sul2 tet(D) 
+Gen,2020AM-0666,2020,aac(3)-VIa,No resistance detected,aac(3)-VIa ant(3'')-Ia blaHERA-3 
+Cot,2018AM-4296,2019,dfrA12,ASuTNalGen,aac(3)-IId aadA2 aph(3'')-Ib aph(6)-Id blaTEM-1B dfrA12 gyrA(83) sul2 tet(B) 
+Cot,2019AM-3235,2019,dfrA1,Nal,dfrA1 sul1 

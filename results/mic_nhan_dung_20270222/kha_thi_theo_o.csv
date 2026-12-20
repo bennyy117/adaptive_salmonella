@@ -1,0 +1,212 @@
+dot,thuoc,cham,n_te,n_khang_cu_tep,khang_cu,khang_moi,khop_tep_cu
+HO,nalidixic acid,Anatum,178,3,3,3,True
+HO,nalidixic acid,Enteritidis,245,0,0,0,True
+HO,nalidixic acid,Heidelberg,342,0,0,0,True
+HO,nalidixic acid,Infantis,128,10,10,10,True
+HO,nalidixic acid,Kentucky,245,0,0,0,True
+HO,nalidixic acid,Montevideo,121,0,0,0,True
+HO,nalidixic acid,Newport,80,2,2,2,True
+HO,nalidixic acid,Saintpaul,338,8,8,8,True
+HO,azithromycin,Anatum,156,0,0,0,True
+HO,azithromycin,Enteritidis,143,0,0,0,True
+HO,azithromycin,Heidelberg,149,0,0,0,True
+HO,azithromycin,Infantis,108,0,0,0,True
+HO,azithromycin,Kentucky,189,0,0,0,True
+HO,azithromycin,Montevideo,63,0,0,0,True
+HO,azithromycin,Newport,52,0,0,0,True
+HO,azithromycin,Saintpaul,103,0,0,0,True
+HO,streptomycin,Anatum,154,0,0,0,True
+HO,streptomycin,Enteritidis,87,0,0,0,True
+HO,streptomycin,Heidelberg,201,0,0,0,True
+HO,streptomycin,Infantis,89,0,0,0,True
+HO,streptomycin,Kentucky,213,0,0,0,True
+HO,streptomycin,Montevideo,73,0,0,0,True
+HO,streptomycin,Newport,61,0,0,0,True
+HO,streptomycin,Saintpaul,120,0,0,0,True
+HO,amoxicillin/clavulanic acid,Anatum,172,5,5,5,True
+HO,amoxicillin/clavulanic acid,Enteritidis,245,4,4,4,True
+HO,amoxicillin/clavulanic acid,Heidelberg,338,38,38,38,True
+HO,amoxicillin/clavulanic acid,Infantis,98,11,11,11,True
+HO,amoxicillin/clavulanic acid,Kentucky,245,40,40,40,True
+HO,amoxicillin/clavulanic acid,Montevideo,110,4,4,4,True
+HO,amoxicillin/clavulanic acid,Newport,69,33,33,33,True
+HO,amoxicillin/clavulanic acid,Saintpaul,338,17,17,17,True
+HO,chloramphenicol,Anatum,178,0,0,0,True
+HO,chloramphenicol,Enteritidis,245,0,0,0,True
+HO,chloramphenicol,Heidelberg,342,7,7,7,True
+HO,chloramphenicol,Infantis,128,22,22,22,True
+HO,chloramphenicol,Kentucky,245,0,0,0,True
+HO,chloramphenicol,Montevideo,121,2,2,2,True
+HO,chloramphenicol,Newport,80,35,35,35,True
+HO,chloramphenicol,Saintpaul,338,0,0,0,True
+HO,ciprofloxacin,Anatum,178,1,1,1,True
+HO,ciprofloxacin,Enteritidis,245,0,0,0,True
+HO,ciprofloxacin,Heidelberg,342,0,0,0,True
+HO,ciprofloxacin,Infantis,128,0,0,0,True
+HO,ciprofloxacin,Kentucky,245,0,0,0,True
+HO,ciprofloxacin,Montevideo,121,0,0,0,True
+HO,ciprofloxacin,Newport,80,0,0,0,True
+HO,ciprofloxacin,Saintpaul,338,1,1,1,True
+HO,gentamicin,Anatum,178,7,7,7,True
+HO,gentamicin,Enteritidis,245,1,1,1,True
+HO,gentamicin,Heidelberg,342,123,123,123,True
+HO,gentamicin,Infantis,128,20,20,20,True
+HO,gentamicin,Kentucky,245,9,9,9,True
+HO,gentamicin,Montevideo,121,13,13,13,True
+HO,gentamicin,Newport,80,5,5,5,True
+HO,gentamicin,Saintpaul,338,78,78,78,True
+HO,ceftiofur,Anatum,178,0,0,0,True
+HO,ceftiofur,Enteritidis,245,0,0,0,True
+HO,ceftiofur,Heidelberg,342,0,0,0,True
+HO,ceftiofur,Infantis,127,0,0,0,True
+HO,ceftiofur,Kentucky,245,0,0,0,True
+HO,ceftiofur,Montevideo,121,0,0,0,True
+HO,ceftiofur,Newport,79,0,0,0,True
+HO,ceftiofur,Saintpaul,338,0,0,0,True
+HO,cefoxitin,Anatum,178,5,5,5,True
+HO,cefoxitin,Enteritidis,245,1,1,2,True
+HO,cefoxitin,Heidelberg,342,33,33,35,True
+HO,cefoxitin,Infantis,128,16,16,16,True
+HO,cefoxitin,Kentucky,245,35,35,35,True
+HO,cefoxitin,Montevideo,121,5,5,5,True
+HO,cefoxitin,Newport,79,30,30,37,True
+HO,cefoxitin,Saintpaul,338,7,7,7,True
+HO,sulfisoxazole,Anatum,175,0,0,3,True
+HO,sulfisoxazole,Enteritidis,228,0,0,3,True
+HO,sulfisoxazole,Heidelberg,310,0,0,77,True
+HO,sulfisoxazole,Infantis,126,0,0,28,True
+HO,sulfisoxazole,Kentucky,238,0,0,10,True
+HO,sulfisoxazole,Montevideo,115,0,0,12,True
+HO,sulfisoxazole,Newport,68,0,0,33,True
+HO,sulfisoxazole,Saintpaul,304,0,0,61,True
+HS,nalidixic acid,Anatum,178,3,3,3,True
+HS,nalidixic acid,Enteritidis,245,0,0,0,True
+HS,nalidixic acid,Heidelberg,342,0,0,0,True
+HS,nalidixic acid,Infantis,128,10,10,10,True
+HS,nalidixic acid,Kentucky,245,0,0,0,True
+HS,nalidixic acid,Montevideo,121,0,0,0,True
+HS,nalidixic acid,Newport,80,2,2,2,True
+HS,nalidixic acid,Saintpaul,338,8,8,8,True
+HS,azithromycin,Anatum,156,0,0,0,True
+HS,azithromycin,Enteritidis,143,0,0,0,True
+HS,azithromycin,Heidelberg,149,0,0,0,True
+HS,azithromycin,Infantis,108,0,0,0,True
+HS,azithromycin,Kentucky,189,0,0,0,True
+HS,azithromycin,Montevideo,63,0,0,0,True
+HS,azithromycin,Newport,52,0,0,0,True
+HS,azithromycin,Saintpaul,103,0,0,0,True
+HS,streptomycin,Anatum,154,0,0,0,True
+HS,streptomycin,Enteritidis,87,0,0,0,True
+HS,streptomycin,Heidelberg,201,0,0,0,True
+HS,streptomycin,Infantis,89,0,0,0,True
+HS,streptomycin,Kentucky,213,0,0,0,True
+HS,streptomycin,Montevideo,73,0,0,0,True
+HS,streptomycin,Newport,61,0,0,0,True
+HS,streptomycin,Saintpaul,120,0,0,0,True
+HS,amoxicillin/clavulanic acid,Anatum,172,5,5,5,True
+HS,amoxicillin/clavulanic acid,Enteritidis,245,4,4,4,True
+HS,amoxicillin/clavulanic acid,Heidelberg,338,38,38,38,True
+HS,amoxicillin/clavulanic acid,Infantis,98,11,11,11,True
+HS,amoxicillin/clavulanic acid,Kentucky,245,40,40,40,True
+HS,amoxicillin/clavulanic acid,Montevideo,110,4,4,4,True
+HS,amoxicillin/clavulanic acid,Newport,69,33,33,33,True
+HS,amoxicillin/clavulanic acid,Saintpaul,338,17,17,17,True
+HS,chloramphenicol,Anatum,178,0,0,0,True
+HS,chloramphenicol,Enteritidis,245,0,0,0,True
+HS,chloramphenicol,Heidelberg,342,7,7,7,True
+HS,chloramphenicol,Infantis,128,22,22,22,True
+HS,chloramphenicol,Kentucky,245,0,0,0,True
+HS,chloramphenicol,Montevideo,121,2,2,2,True
+HS,chloramphenicol,Newport,80,35,35,35,True
+HS,chloramphenicol,Saintpaul,338,0,0,0,True
+HS,ciprofloxacin,Anatum,178,1,1,1,True
+HS,ciprofloxacin,Enteritidis,245,0,0,0,True
+HS,ciprofloxacin,Heidelberg,342,0,0,0,True
+HS,ciprofloxacin,Infantis,128,0,0,0,True
+HS,ciprofloxacin,Kentucky,245,0,0,0,True
+HS,ciprofloxacin,Montevideo,121,0,0,0,True
+HS,ciprofloxacin,Newport,80,0,0,0,True
+HS,ciprofloxacin,Saintpaul,338,1,1,1,True
+HS,gentamicin,Anatum,178,7,7,7,True
+HS,gentamicin,Enteritidis,245,1,1,1,True
+HS,gentamicin,Heidelberg,342,123,123,123,True
+HS,gentamicin,Infantis,128,20,20,20,True
+HS,gentamicin,Kentucky,245,9,9,9,True
+HS,gentamicin,Montevideo,121,13,13,13,True
+HS,gentamicin,Newport,80,5,5,5,True
+HS,gentamicin,Saintpaul,338,78,78,78,True
+HS,ceftiofur,Anatum,178,0,0,0,True
+HS,ceftiofur,Enteritidis,245,0,0,0,True
+HS,ceftiofur,Heidelberg,342,0,0,0,True
+HS,ceftiofur,Infantis,127,0,0,0,True
+HS,ceftiofur,Kentucky,245,0,0,0,True
+HS,ceftiofur,Montevideo,121,0,0,0,True
+HS,ceftiofur,Newport,79,0,0,0,True
+HS,ceftiofur,Saintpaul,338,0,0,0,True
+HS,cefoxitin,Anatum,178,5,5,5,True
+HS,cefoxitin,Enteritidis,245,1,1,2,True
+HS,cefoxitin,Heidelberg,342,33,33,35,True
+HS,cefoxitin,Infantis,128,16,16,16,True
+HS,cefoxitin,Kentucky,245,35,35,35,True
+HS,cefoxitin,Montevideo,121,5,5,5,True
+HS,cefoxitin,Newport,79,30,30,37,True
+HS,cefoxitin,Saintpaul,338,7,7,7,True
+HS,sulfisoxazole,Anatum,175,0,0,3,True
+HS,sulfisoxazole,Enteritidis,228,0,0,3,True
+HS,sulfisoxazole,Heidelberg,310,0,0,77,True
+HS,sulfisoxazole,Infantis,126,0,0,28,True
+HS,sulfisoxazole,Kentucky,238,0,0,10,True
+HS,sulfisoxazole,Montevideo,115,0,0,12,True
+HS,sulfisoxazole,Newport,68,0,0,33,True
+HS,sulfisoxazole,Saintpaul,304,0,0,61,True
+HY,nalidixic acid,Anatum,178,3,3,3,True
+HY,nalidixic acid,Enteritidis,245,0,0,0,True
+HY,nalidixic acid,Heidelberg,342,0,0,0,True
+HY,nalidixic acid,Infantis,128,10,10,10,True
+HY,nalidixic acid,Kentucky,245,0,0,0,True
+HY,nalidixic acid,Montevideo,121,0,0,0,True
+HY,nalidixic acid,Newport,80,2,2,2,True
+HY,nalidixic acid,Saintpaul,338,8,8,8,True
+HY,amoxicillin/clavulanic acid,Enteritidis,245,4,4,4,True
+HY,amoxicillin/clavulanic acid,Heidelberg,338,38,38,38,True
+HY,amoxicillin/clavulanic acid,Infantis,98,11,11,11,True
+HY,amoxicillin/clavulanic acid,Kentucky,245,40,40,40,True
+HY,amoxicillin/clavulanic acid,Saintpaul,338,17,17,17,True
+HY,chloramphenicol,Anatum,178,0,0,0,True
+HY,chloramphenicol,Enteritidis,245,0,0,0,True
+HY,chloramphenicol,Heidelberg,342,7,7,7,True
+HY,chloramphenicol,Infantis,128,22,22,22,True
+HY,chloramphenicol,Kentucky,245,0,0,0,True
+HY,chloramphenicol,Montevideo,121,2,2,2,True
+HY,chloramphenicol,Newport,80,35,35,35,True
+HY,chloramphenicol,Saintpaul,338,0,0,0,True
+HY,ciprofloxacin,Anatum,178,1,1,1,True
+HY,ciprofloxacin,Enteritidis,245,0,0,0,True
+HY,ciprofloxacin,Heidelberg,342,0,0,0,True
+HY,ciprofloxacin,Infantis,128,0,0,0,True
+HY,ciprofloxacin,Montevideo,121,0,0,0,True
+HY,ciprofloxacin,Saintpaul,338,1,1,1,True
+HY,gentamicin,Anatum,178,7,7,7,True
+HY,gentamicin,Enteritidis,245,1,1,1,True
+HY,gentamicin,Heidelberg,342,123,123,123,True
+HY,gentamicin,Infantis,128,20,20,20,True
+HY,gentamicin,Kentucky,245,9,9,9,True
+HY,gentamicin,Montevideo,121,13,13,13,True
+HY,gentamicin,Newport,80,5,5,5,True
+HY,gentamicin,Saintpaul,338,78,78,78,True
+HY,cefoxitin,Anatum,178,5,5,5,True
+HY,cefoxitin,Enteritidis,245,1,1,2,True
+HY,cefoxitin,Heidelberg,342,33,33,35,True
+HY,cefoxitin,Infantis,128,16,16,16,True
+HY,cefoxitin,Kentucky,245,35,35,35,True
+HY,cefoxitin,Montevideo,121,5,5,5,True
+HY,cefoxitin,Newport,79,30,30,37,True
+HY,cefoxitin,Saintpaul,338,7,7,7,True
+HY,sulfisoxazole,Anatum,175,0,0,3,True
+HY,sulfisoxazole,Enteritidis,228,0,0,3,True
+HY,sulfisoxazole,Heidelberg,310,0,0,77,True
+HY,sulfisoxazole,Infantis,126,0,0,28,True
+HY,sulfisoxazole,Kentucky,238,0,0,10,True
+HY,sulfisoxazole,Montevideo,115,0,0,12,True
+HY,sulfisoxazole,Newport,68,0,0,33,True
+HY,sulfisoxazole,Saintpaul,304,0,0,61,True

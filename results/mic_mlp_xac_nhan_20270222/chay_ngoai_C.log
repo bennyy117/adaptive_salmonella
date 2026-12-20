@@ -1,0 +1,4 @@
+  ceftiofur                    luoi=[np.float64(-2.0), np.float64(-1.0), np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)] buoc mlp trung binh 556, cham tran 0 tren 9 (39s)
+  cefoxitin                    luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] buoc mlp trung binh 726, cham tran 0 tren 9 (36s)
+  sulfisoxazole                luoi=[np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0)] buoc mlp trung binh 314, cham tran 0 tren 9 (18s)
+da ghi hap_ngoai_C.csv (8775 dong)

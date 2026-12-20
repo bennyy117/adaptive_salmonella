@@ -1,0 +1,124 @@
+
+===== GCA_015919205.1 noi bo Typhimurium ramR_T50P | luot SRR13123675 | toi da 1000000 doc | 22:17:46
+  ENA loi (HTTPError), thu lai lan 2
+  ENA loi (HTTPError), thu lai lan 3
+  (em dung tien trinh nay luc 22:41 ngay 12/12/2026 gio that: ENA chi cho chung 330 KB mot giay cho ca nam luong,
+   nen em bo luong nay de bon tho cua dot GU chay nhanh hon. Se chay lai sau khi GU xong.)
+
+######## hieu chinh GW, toa do CDS da sua (tim khop chuoi trong LT2), bat dau 23:52:27
+ramR  638149-638730 - 582 nt, mo dau GTG, ma dung giua 0, cuoi '*', 193 aa
+ramA  639019-639360 + 342 nt, mo dau ATG, ma dung giua 0, cuoi '*', 113 aa
+acrR  533757-534410 + 654 nt, mo dau ATG, ma dung giua 0, cuoi '*', 217 aa
+marR  1597490-1597924 - 435 nt, mo dau TTG, ma dung giua 0, cuoi '*', 144 aa
+marA  1597087-1597470 - 384 nt, mo dau ATG, ma dung giua 0, cuoi '*', 127 aa
+soxR  4504396-4504854 + 459 nt, mo dau ATG, ma dung giua 0, cuoi '*', 152 aa
+soxS  4503986-4504309 - 324 nt, mo dau ATG, ma dung giua 0, cuoi '*', 107 aa
+ompF  1089784-1090875 - 1092 nt, mo dau ATG, ma dung giua 0, cuoi '*', 363 aa
+ompC  2365442-2366578 - 1137 nt, mo dau ATG, ma dung giua 0, cuoi '*', 378 aa
+ompD  1655166-1656254 + 1089 nt, mo dau ATG, ma dung giua 0, cuoi '*', 362 aa
+cua so ram: 1701 base, 1680 k-mer duy nhat
+cua so acr: 1151 base, 1131 k-mer duy nhat
+cua so mar: 1351 base, 1331 k-mer duy nhat
+cua so sox: 1301 base, 1281 k-mer duy nhat
+cua so ompF: 1591 base, 1559 k-mer duy nhat
+cua so ompC: 1641 base, 1596 k-mer duy nhat
+cua so ompD: 1591 base, 1551 k-mer duy nhat
+
+===== GCA_015919205.1 noi bo Typhimurium | luot SRR13123675 | AMRFinderPlus ghi: ramR_T50P | 23:52:44
+doc da doc 598239, doc dinh vi duoc 1183 (0.198 phan tram)
+gen    vai        sau_tv  phu>=4  aa_N  mat_chuc_nang | thay_aa
+ramR   uc che       26.0   1.000     0  - | T50P
+ramA   hoat hoa     24.0   1.000     0  - | -
+acrR   uc che       26.0   1.000     0  - | -
+marR   uc che       26.0   1.000     0  - | -
+marA   hoat hoa     29.0   1.000     0  - | -
+soxR   cam bien     34.0   1.000     0  - | -
+soxS   hoat hoa     28.0   1.000     0  - | -
+ompF   porin        23.0   1.000     0  - | -
+ompC   porin        23.0   1.000     0  - | -
+ompD   porin        22.0   1.000     0  - | -
+vung dieu hoa:
+  ramR_ramA_giua     sau_tv   26.5 phu>=4 1.000 snp - su kien -
+  acrR_khoi_dong     sau_tv   21.0 phu>=4 1.000 snp - su kien -
+  marO               sau_tv   23.0 phu>=4 1.000 snp - su kien -
+  soxR_soxS_giua     sau_tv   31.0 phu>=4 1.000 snp - su kien -
+  ompF_khoi_dong     sau_tv   24.0 phu>=4 1.000 snp - su kien -
+  ompC_khoi_dong     sau_tv   24.0 phu>=4 1.000 snp - su kien -
+  ompD_khoi_dong     sau_tv   24.5 phu>=4 1.000 snp - su kien -
+su kien manh nhat (indel va diem gay), ke ca chua dat nguong:
+  diem_gay  ompF  vi tri 1089584 lech phai so doc 4 nen 36.0 dat False
+  diem_gay  acr   vi tri 534019 lech phai so doc 1 nen 26.0 dat False
+  diem_gay  ompF  vi tri 1090931 lech phai so doc 1 nen 23.0 dat False
+  diem_gay  ompF  vi tri 1089958 lech trai so doc 1 nen 21.0 dat False
+  diem_gay  ompF  vi tri 1090281 lech trai so doc 1 nen 21.5 dat False
+  diem_gay  ram   vi tri 638635 lech trai so doc 1 nen 25.0 dat False
+  diem_gay  ram   vi tri 638648 lech trai so doc 1 nen 28.0 dat False
+  diem_gay  sox   vi tri 4504986 lech phai so doc 1 nen 28.0 dat False
+xong luot SRR13123675 23:56:18
+
+===== 192955.92 Kentucky | luot SRR2567119 | AMRFinderPlus ghi: ramR_L74RfsTer9 | 23:56:18
+doc da doc 230867, doc dinh vi duoc 573 (0.248 phan tram)
+gen    vai        sau_tv  phu>=4  aa_N  mat_chuc_nang | thay_aa
+ramR   uc che       12.0   0.998     1  lech khung +1 quanh codon 74 (9 doc) | -
+ramA   hoat hoa     16.0   1.000     0  - | L68R
+acrR   uc che       12.0   1.000     0  - | -
+marR   uc che       14.0   1.000     0  - | -
+marA   hoat hoa     13.0   1.000     0  - | -
+soxR   cam bien     11.0   1.000     0  - | -
+soxS   hoat hoa     11.0   1.000     0  - | -
+ompF   porin        13.0   1.000     0  - | G307D
+ompC   porin        14.0   1.000     0  diem gay phai quanh codon 152 (10 doc);diem gay trai quanh codon 162 (13 doc) | A228D
+ompD   porin        11.0   1.000     0  diem gay phai quanh codon 70 (10 doc);diem gay trai quanh codon 60 (5 doc) | -
+vung dieu hoa:
+  ramR_ramA_giua     sau_tv   15.0 phu>=4 1.000 snp 638752G>T;638922T>C su kien -
+  acrR_khoi_dong     sau_tv   12.0 phu>=4 1.000 snp - su kien -
+  marO               sau_tv   16.0 phu>=4 1.000 snp 1598000G>A;1598032G>A;1598098C>T su kien -
+  soxR_soxS_giua     sau_tv   20.0 phu>=4 1.000 snp - su kien -
+  ompF_khoi_dong     sau_tv    2.0 phu>=4 0.045 snp - su kien -
+  ompC_khoi_dong     sau_tv   10.0 phu>=4 1.000 snp 2366737T>C su kien -
+  ompD_khoi_dong     sau_tv    4.0 phu>=4 0.683 snp - su kien -
+su kien manh nhat (indel va diem gay), ke ca chua dat nguong:
+  diem_gay  ompC  vi tri 2366093 lech trai so doc 13 nen 13.0 dat True
+  diem_gay  ompC  vi tri 2366123 lech phai so doc 10 nen 17.0 dat True
+  diem_gay  ompD  vi tri 1655373 lech phai so doc 10 nen 16.0 dat True
+  indel     ram   vi tri 638510 lech 1 so doc 9 nen 12.0 dat True
+  diem_gay  ompD  vi tri 1655345 lech trai so doc 5 nen 15.0 dat True
+  diem_gay  ram   vi tri 638510 lech trai so doc 2 nen 12.0 dat False
+  diem_gay  ompF  vi tri 1089737 lech phai so doc 1 nen 12.5 dat False
+xong luot SRR2567119 00:32:35
+
+===== 28901.814 | luot SRR5573072 | AMRFinderPlus ghi: ramR_T57HfsTer89 | 00:32:35
+doc da doc 596775, doc dinh vi duoc 1370 (0.230 phan tram)
+gen    vai        sau_tv  phu>=4  aa_N  mat_chuc_nang | thay_aa
+ramR   uc che       37.0   1.000     0  lech khung -1 quanh codon 56 (26 doc) | -
+ramA   hoat hoa     25.0   1.000     0  - | -
+acrR   uc che       27.0   1.000     0  - | -
+marR   uc che       42.0   1.000     0  - | -
+marA   hoat hoa     35.0   1.000     0  - | -
+soxR   cam bien     38.0   1.000     0  - | -
+soxS   hoat hoa     35.0   1.000     0  - | -
+ompF   porin        34.0   1.000     0  - | G307D
+ompC   porin        36.0   1.000     0  diem gay phai quanh codon 19 (20 doc) | -
+ompD   porin        32.0   0.989     7  diem gay phai quanh codon 214 (9 doc) | T72V;Q89E;A91S;D107E;G147Q;T149A;G181N;A182E;Y183V;S185A;N214D;N215R;K218R;A219N;A220G;S221T;L223G;N224L;A225Y;G227S;K22
+vung dieu hoa:
+  ramR_ramA_giua     sau_tv   41.0 phu>=4 1.000 snp 638818C>T;638910C>T;638922T>C;638935G>A su kien -
+  acrR_khoi_dong     sau_tv   32.0 phu>=4 1.000 snp - su kien -
+  marO               sau_tv   33.0 phu>=4 1.000 snp - su kien -
+  soxR_soxS_giua     sau_tv   44.0 phu>=4 1.000 snp - su kien -
+  ompF_khoi_dong     sau_tv    4.0 phu>=4 0.678 snp - su kien -
+  ompC_khoi_dong     sau_tv   16.0 phu>=4 1.000 snp - su kien -
+  ompD_khoi_dong     sau_tv    7.0 phu>=4 0.813 snp - su kien -
+su kien manh nhat (indel va diem gay), ke ca chua dat nguong:
+  indel     ompD  vi tri 1655956 lech 12 so doc 33 nen 33.0 dat True
+  indel     ram   vi tri 638564 lech -1 so doc 26 nen 29.0 dat True
+  indel     ompD  vi tri 1656237 lech -3 so doc 25 nen 32.0 dat True
+  diem_gay  ompC  vi tri 2366522 lech phai so doc 20 nen 38.5 dat True
+  indel     ompD  vi tri 1655865 lech -3 so doc 16 nen 48.0 dat True
+  diem_gay  ompD  vi tri 1655805 lech phai so doc 9 nen 32.5 dat True
+  indel     ompD  vi tri 1655874 lech -3 so doc 8 nen 48.0 dat False
+  diem_gay  ompC  vi tri 2366497 lech trai so doc 6 nen 39.0 dat False
+  diem_gay  ompD  vi tri 1656173 lech phai so doc 6 nen 32.5 dat False
+  diem_gay  ompD  vi tri 1656011 lech trai so doc 5 nen 35.0 dat False
+xong luot SRR5573072 00:36:32
+
+XONG hieu chinh 00:36:32

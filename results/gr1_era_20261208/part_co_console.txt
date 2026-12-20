@@ -1,0 +1,20 @@
+   ... AMP xong
+   ... AUG xong
+   ... AXO xong
+   ... CHL xong
+   ... FOX xong
+kiem nhat quan: L1 tren hien dien protein khop dot BW o ca nam thuoc
+            p   C_p       h   C_h     p+h  C_p+h      CF      CL
+thuoc                                                           
+AMP    0.9228  10.0  0.9738   1.0  0.9747   10.0  0.8861  0.9872
+AUG    0.8804   3.0  0.9801  10.0  0.9765   10.0  0.8509  0.9676
+AXO    0.9255  10.0  0.9997  10.0  1.0000   10.0  0.9192  1.0000
+CHL    0.8813   0.3  0.9111   1.0  0.9170    1.0  0.8895  0.9467
+FOX    0.8192   1.0  0.9609   3.0  0.9406    1.0  0.7864  0.9442
+
+trung binh nam thuoc: {'p': 0.8858, 'h': 0.9651, 'p+h': 0.9618, 'CF': 0.8664, 'CL': 0.9691}
+
+============================== cham du doan
+CO1 du doan: (p+h) it nhat bang CL tru 0,01 -> 0.9618 so voi 0.9691 -> dat
+CO2 du doan: (h) it nhat 0,95 -> 0.9651 -> dat
+CO3 du doan: (p+h) hon (h) duoi 0,01 -> -0.0033 -> dat

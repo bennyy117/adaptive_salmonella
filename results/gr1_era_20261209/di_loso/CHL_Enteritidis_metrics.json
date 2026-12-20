@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.9910714285714286,
+  "precision": 0.4,
+  "recall": 1.0,
+  "f1": 0.5714285714285714,
+  "auroc": 1.0,
+  "tp": 2,
+  "fp": 3,
+  "fn": 0,
+  "tn": 331,
+  "threshold": 0.5,
+  "n": 336,
+  "n_R": 2,
+  "drug": "CHL",
+  "serovar": "Enteritidis",
+  "best_epoch": 75,
+  "n_train": 1587,
+  "n_test": 336,
+  "seconds": 23.23823833465576
+}

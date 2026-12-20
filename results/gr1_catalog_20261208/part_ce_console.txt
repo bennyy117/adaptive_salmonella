@@ -1,0 +1,11 @@
+bo gen co nhan streptomycin: 1438 | nguon nhan: {'MIC': 732, 'chu': 706} | luat goi khang: 631 | bao nham: 56 | bo sot: 33
+bao nham theo nguon: {'chu': 50, 'MIC': 6} | theo phien ban: {'4.2.5': 43, '4.2.7': 13}
+allele gay bao nham: {'aadA1': 41, "aph(3'')-Ib": 12, 'aph(6)-Id': 12, 'aadA2': 4}
+bao nham co MIC ghi duoc: 24 | trong do co MIC 16 hoac 32: 21
+MIC cua bao nham: {'32': 18, '16': 3, '8': 3}
+ti phan nhan nhay khi luat goi khang, theo nguon: {'MIC': 0.014, 'chu': 0.2463} | so bo gen: {'MIC': 428, 'chu': 203}
+
+============================== cham du doan
+CE1 du doan: it nhat 60 phan tram bao nham co nhan tu chu -> 0.8929 -> dat
+CE2 du doan: it nhat 60 phan tram bao nham co MIC ghi duoc mang MIC 16 hoac 32 -> 0.8750 -> dat
+CE3 du doan: ti phan nhay o nhan chu it nhat gap doi nhan MIC -> 0.2463 so voi 0.0140 -> dat

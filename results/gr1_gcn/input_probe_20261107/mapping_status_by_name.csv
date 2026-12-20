@@ -1,0 +1,6 @@
+name_kind,status,n_genes
+other_name,accepted,812
+other_name,ambiguous_homology,7
+other_name,no_confident_hit,1229
+other_name,no_query_sequence,14043
+roary_group,no_query_sequence,2034

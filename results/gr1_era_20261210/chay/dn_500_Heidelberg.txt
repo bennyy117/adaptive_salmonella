@@ -1,0 +1,10 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+AMP Heidelberg 1 val 0.62528 best 1 0s
+AMP Heidelberg 25 val 0.1169 best 25 1s
+AMP Heidelberg 50 val 0.10361 best 44 3s
+AMP Heidelberg 75 val 0.11064 best 55 4s
+AMP Heidelberg 100 val 0.12121 best 55 6s
+XONG AMP Heidelberg {"auroc": 0.9766443870575725, "f1": 0.9356223175965666, "n_test": 343}

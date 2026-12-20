@@ -1,0 +1,5 @@
+cham_o,tra_vao,chi_bo_gen_mang_allele,o,o_bat,ti_le_bat,bo_sot,bo_sot_bat,bat_duoc_bo_sot,bao_nham,bao_nham_bat,do_chinh_xac
+ngoai cohort,noi bo,False,12071,4220,0.3496,54,29,0.53704,48,18,0.01114
+ngoai cohort,noi bo,True,7915,64,0.00809,29,4,0.13793,48,18,0.34375
+noi bo,ngoai cohort,False,8078,5601,0.69336,38,34,0.89474,11,1,0.00625
+noi bo,ngoai cohort,True,1686,122,0.07236,5,1,0.2,11,1,0.01639

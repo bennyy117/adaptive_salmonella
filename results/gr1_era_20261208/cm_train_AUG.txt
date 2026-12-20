@@ -1,0 +1,40 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+AUG 1 train 0.61798 val 0.44774 best 1 6s
+AUG 20 train 0.37429 val 0.36779 best 19 108s
+AUG 40 train 0.36564 val 0.36016 best 40 217s
+AUG 60 train 0.36012 val 0.35486 best 60 326s
+AUG 80 train 0.3546 val 0.35073 best 80 433s
+AUG 100 train 0.34787 val 0.34498 best 99 541s
+AUG 120 train 0.34147 val 0.34049 best 117 650s
+AUG 140 train 0.30659 val 0.31999 best 137 759s
+AUG 160 train 0.29986 val 0.26852 best 160 867s
+AUG 180 train 0.26052 val 0.24485 best 180 974s
+AUG 200 train 0.24688 val 0.23394 best 199 1080s
+AUG 220 train 0.24411 val 0.21975 best 219 1187s
+AUG 240 train 0.251 val 0.20963 best 240 1294s
+AUG 260 train 0.23647 val 0.20892 best 251 1401s
+AUG 280 train 0.24544 val 0.27741 best 264 1510s
+AUG 300 train 0.22551 val 0.20078 best 299 1618s
+AUG 320 train 0.23008 val 0.20193 best 316 1726s
+AUG 340 train 0.23251 val 0.19812 best 333 1834s
+AUG 360 train 0.23225 val 0.19375 best 348 1943s
+AUG 380 train 0.22089 val 0.2015 best 371 2051s
+AUG 400 train 0.23693 val 0.35859 best 397 2164s
+AUG 420 train 0.21754 val 0.18864 best 419 2275s
+AUG 440 train 0.24254 val 0.18834 best 426 2383s
+AUG 460 train 0.26676 val 0.35988 best 426 2499s
+AUG 480 train 0.23021 val 0.19197 best 478 2618s
+AUG 500 train 0.21759 val 0.18748 best 492 2731s
+AUG 520 train 0.20526 val 0.18434 best 520 2842s
+AUG 540 train 0.23134 val 0.18918 best 533 2951s
+AUG 560 train 0.21691 val 0.18291 best 560 3059s
+AUG 580 train 0.21523 val 0.18391 best 578 3167s
+AUG 600 train 0.20399 val 0.18276 best 587 3275s
+AUG 620 train 0.21186 val 0.20907 best 587 3383s
+AUG 640 train 0.21384 val 0.18279 best 587 3490s
+AUG 660 train 0.20236 val 0.18362 best 587 3598s
+AUG 680 train 0.24004 val 0.18404 best 587 3706s
+XONG AUG {"200": {"auroc": 0.8354715672676838, "f1": 0.23529411764705882, "best_epoch": 199}, "dai": {"auroc": 0.8703190013869625, "f1": 0.5, "best_epoch": 587}} epochs 687

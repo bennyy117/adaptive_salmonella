@@ -1,0 +1,115 @@
+[nap] dong source_samples: 1167 | khoa npz: 1167 | khong khop: 0 | bo gen duoc gan 1 lan: 1167 | gan >1 lan: 0 | khong duoc gan: 0
+[nap] SAMN trung voi GCA khac nhau: 0 | nam co dau *: 430
+[nap] X shape (1167, 18125) dtype uint8 | gia tri khac 0/1: 0
+[nap] cot trong dai 1..99 phan tram: 4073
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {np.int64(2015): np.int64(217), np.int64(2016): np.int64(237), np.int64(2017): np.int64(118), np.int64(2018): np.int64(165), np.int64(2019): np.int64(135), np.int64(2020): np.int64(144), np.int64(2021): np.int64(102), np.int64(2022): np.int64(49)}
+[nap] gia tri Concl: {'I': np.int64(91), 'R': np.int64(921), 'S': np.int64(7157)}
+
+==================== 1. lap lai dung hat 20261208 cua part_y.py
+
+--- kiem tren thoi ky cu: R 413 | so o co nhan 3126
+thuoc    n   R | FN05_kt FP05_kt | FN05_nn FP05_nn | FNthan_kt FPthan_kt thr | FNthan_nn FPthan_nn thr | AP_nn  AP_kt  AUC_nn AUC_kt | goi_kt  that   pi_train goi_nn | hoa_kt hoa_nn
+AMP   454  97 |   27    3    |   14    6    |   15    8 0.100     |   14    6 0.546     | 0.9061 0.8897 0.9522 0.9258 | 0.1608 0.2137 0.1431   0.1960 |   0   0
+AUG   414  27 |   13    2    |    7    3    |    5    4 0.209     |    2    4 0.150     | 0.9407 0.8808 0.9916 0.9811 | 0.0386 0.0652 0.0642   0.0556 |   0   0
+AXO   454  26 |   12    0    |    4    0    |    5    5 0.134     |    3    1 0.317     | 0.9508 0.8822 0.9809 0.9782 | 0.0308 0.0573 0.0631   0.0485 |   0   0
+CHL   450  49 |   11    4    |    9    5    |   11    2 0.796     |   11    1 0.953     | 0.9114 0.8460 0.9812 0.9328 | 0.0933 0.1089 0.0935   0.1000 |   0   0
+FIS   454 100 |   16    3    |   10    3    |   11    4 0.124     |    9    3 0.479     | 0.9494 0.9123 0.9599 0.9505 | 0.1916 0.2203 0.1501   0.2048 |   0   0
+FOX   449  21 |    9    1    |    5    2    |    2    5 0.076     |    3    2 0.326     | 0.9256 0.9175 0.9960 0.9954 | 0.0290 0.0468 0.0592   0.0401 |   0   0
+TET   451  93 |   21    6    |   12    5    |   15    8 0.180     |   10    7 0.294     | 0.9456 0.9082 0.9582 0.9326 | 0.1729 0.2062 0.1433   0.1907 |   0   0
+gop: bo sot 0,5 nn 61/413 = 0.1477 | kt 109/413 = 0.2639 | khoang cach +0.1162 | bao nham 0,5 nn 24 kt 19
+     nguong than (gop hoa): nn FN 52 FP 24 = 0.1259 | kt FN 64 FP 36 = 0.1550 | khoang cach +0.0291 | phan do cho cat 75.0 phan tram
+     nguong than, ban goc (khong gop hoa): nn FN 52 kt FN 64 | FN nho nhat trong nhom dong F1: nn 52 kt 64
+     AP tb theo thuoc nn 0.9328 kt 0.8910 tut 0.0418 | AUC nn 0.9743 kt 0.9566 tut 0.0177
+     AP trong so theo o khang nn 0.9322 kt 0.8945 tut 0.0377
+     bo sot TB THEO THUOC (macro) 0,5: nn 0.1726 kt 0.3229 khoang cach +0.1503 | nguong than: nn 0.1284 kt 0.1605 khoang cach +0.0321 | phan do cho cat (macro) 78.7 phan tram
+     C3: ti le goi khang (tb theo thuoc) kt 0.1024 | ti le that 0.1312 | ti le tap huan luyen 0.1023 | nhanh ngau nhien goi 0.1194
+     C3 gop theo o: kt goi 323/3126 = 0.1033 | that 413/3126 = 0.1321 | nn goi 376/3126 = 0.1203
+     C3 so thuoc goi THUA 0, goi THIEU 7 tren 7
+
+--- kiem tren thoi ky moi: R 508 | so o co nhan 4952
+thuoc    n   R | FN05_kt FP05_kt | FN05_nn FP05_nn | FNthan_kt FPthan_kt thr | FNthan_nn FPthan_nn thr | AP_nn  AP_kt  AUC_nn AUC_kt | goi_kt  that   pi_train goi_nn | hoa_kt hoa_nn
+AMP   713 102 |   20   13    |   19   11    |   20   13 0.570     |   16   13 0.348     | 0.9289 0.9003 0.9793 0.9701 | 0.1332 0.1431 0.2137   0.1318 |   0   0
+AUG   685  44 |    7    4    |    9    1    |    7    0 0.850     |    9    0 0.919     | 0.9405 0.9512 0.9929 0.9949 | 0.0599 0.0642 0.0652   0.0526 |   0   0
+AXO   713  45 |    9    7    |    8    4    |   10    4 0.792     |    8    1 0.727     | 0.9471 0.9036 0.9940 0.9803 | 0.0603 0.0631 0.0573   0.0575 |   0   0
+CHL   706  66 |   11    6    |    7    5    |    8    8 0.322     |    8    2 0.733     | 0.9501 0.8913 0.9810 0.9568 | 0.0864 0.0935 0.1089   0.0907 |   0   0
+FIS   713 107 |   13   16    |   15    7    |   13    9 0.637     |   15    5 0.619     | 0.9317 0.9237 0.9707 0.9546 | 0.1543 0.1501 0.2203   0.1388 |   0   0
+FOX   710  42 |    7    4    |    8    5    |    8    1 0.727     |    8    2 0.741     | 0.9279 0.9211 0.9905 0.9888 | 0.0549 0.0592 0.0468   0.0549 |   0   0
+TET   712 102 |   17   37    |   17   14    |   24    9 0.919     |   21    6 0.689     | 0.9297 0.8880 0.9708 0.9529 | 0.1713 0.1433 0.2062   0.1390 |   0   0
+gop: bo sot 0,5 nn 83/508 = 0.1634 | kt 84/508 = 0.1654 | khoang cach +0.0020 | bao nham 0,5 nn 47 kt 87
+     nguong than (gop hoa): nn FN 85 FP 29 = 0.1673 | kt FN 90 FP 44 = 0.1772 | khoang cach +0.0098 | phan do cho cat -400.0 phan tram
+     nguong than, ban goc (khong gop hoa): nn FN 85 kt FN 90 | FN nho nhat trong nhom dong F1: nn 85 kt 90
+     AP tb theo thuoc nn 0.9366 kt 0.9113 tut 0.0252 | AUC nn 0.9828 kt 0.9712 tut 0.0116
+     AP trong so theo o khang nn 0.9349 kt 0.9080 tut 0.0269
+     bo sot TB THEO THUOC (macro) 0,5: nn 0.1674 kt 0.1681 khoang cach +0.0007 | nguong than: nn 0.1710 kt 0.1780 khoang cach +0.0070 | phan do cho cat (macro) -946.2 phan tram
+     C3: ti le goi khang (tb theo thuoc) kt 0.1029 | ti le that 0.1023 | ti le tap huan luyen 0.1312 | nhanh ngau nhien goi 0.0951
+     C3 gop theo o: kt goi 511/4952 = 0.1032 | that 508/4952 = 0.1026 | nn goi 472/4952 = 0.0953
+     C3 so thuoc goi THUA 2, goi THIEU 5 tren 7
+
+==================== 2. cac tieu chi cat khac (hat 20261208). Moi dong: bo sot nhanh khac thoi ky, khoang cach, phan cua cho cat
+--- kiem tren cu (khoang cach o 0,5: +0.1162 = 48 o; nhanh ngau nhien o 0,5: FN 61 FP 24)
+  (i)  nguong than F1 o ca hai nhanh [ban goc]   : kt FN 64 FP 36 | nn FN 52 FP 24 | khoang cach +0.0291 | 75.0%
+  (ii) nguong than F1 chi cho kt, nn giu 0,5      : kt FN 64 FP 36 | nn FN 61 FP 24 | khoang cach +0.0073 | 93.8%
+  (iii) kt cung NGAN SACH goi khang voi nn o 0,5   : kt FN 72 FP 35 | nn FN 61 FP 24 | khoang cach +0.0266 | 77.1% (diem hoa bi tach: 0)
+  (iv) kt khop SO BAO NHAM cua nn o 0,5           : kt FN 86..86 FP 24..24 | khoang cach +0.0605..+0.0605 | 47.9%..47.9%
+  (v)  cat o phan vi ti le that o CA HAI nhanh     : kt FN 60 FP 60 | nn FN 47 FP 47 | khoang cach +0.0315 | 72.9%
+  (vi) cat o phan vi chi cho kt, nn giu 0,5 [AA4]  : kt FN 60 FP 60 | nn FN 61 FP 24 | khoang cach -0.0024 | 102.1%
+--- kiem tren moi (khoang cach o 0,5: +0.0020 = 1 o; nhanh ngau nhien o 0,5: FN 83 FP 47)
+  (i)  nguong than F1 o ca hai nhanh [ban goc]   : kt FN 90 FP 44 | nn FN 85 FP 29 | khoang cach +0.0098 | -400.0%
+  (ii) nguong than F1 chi cho kt, nn giu 0,5      : kt FN 90 FP 44 | nn FN 83 FP 47 | khoang cach +0.0138 | -600.0%
+  (iii) kt cung NGAN SACH goi khang voi nn o 0,5   : kt FN 93 FP 57 | nn FN 83 FP 47 | khoang cach +0.0197 | -900.0% (diem hoa bi tach: 0)
+  (iv) kt khop SO BAO NHAM cua nn o 0,5           : kt FN 107..107 FP 47..47 | khoang cach +0.0472..+0.0472 | -2300.0%..-2300.0%
+  (v)  cat o phan vi ti le that o CA HAI nhanh     : kt FN 79 FP 79 | nn FN 70 FP 70 | khoang cach +0.0177 | -800.0%
+  (vi) cat o phan vi chi cho kt, nn giu 0,5 [AA4]  : kt FN 79 FP 79 | nn FN 83 FP 47 | khoang cach -0.0079 | 500.0%
+
+==================== 3. bootstrap theo BO GEN (2.000 lan, diem co dinh, hat 20261208): thoi ky cu
+  khoang cach 0,5                   : trung vi +0.1154 | 2,5%..97,5% +0.0716..+0.1646
+  khoang cach nguong than           : trung vi +0.0344 | 2,5%..97,5% -0.0028..+0.0773
+  phan do cho cat (nguong than)     : trung vi +0.7029 | 2,5%..97,5% +0.3042..+1.0263
+  AP tut (tb thuoc)                 : trung vi +0.0405 | 2,5%..97,5% +0.0209..+0.0706
+  khoang cach cung ngan sach        : trung vi +0.0293 | 2,5%..97,5% +0.0082..+0.0565
+  phan do cho cat (cung ngan sach)  : trung vi +0.7419 | 2,5%..97,5% +0.5526..+0.9130
+  so lan bootstrap AP tut >= 0,05 (nguong Y1): 446/2000 | khoang cach nguong than >= 0,05 (nguong Y2): 466/2000
+
+==================== 4. quet 100 hat chia phan khac cho nhanh ngau nhien (nhanh khac thoi ky khong co hat)
+--- kiem tren cu (100 hat)
+  FN05_nn                     : tb 61.1700 | min 54.0000 | 5% 56.0000 | trung vi 61.0000 | 95% 66.0000 | max 69.0000
+  FP05_nn                     : tb 24.2000 | min 17.0000 | 5% 20.0000 | trung vi 24.0000 | 95% 28.0000 | max 32.0000
+  FNthan_nn                   : tb 52.4200 | min 44.0000 | 5% 46.9500 | trung vi 52.0000 | 95% 58.0500 | max 63.0000
+  khoang_cach_05              : tb 0.1158 | min 0.0969 | 5% 0.1041 | trung vi 0.1162 | 95% 0.1283 | max 0.1332
+  khoang_cach_than            : tb 0.0280 | min 0.0024 | 5% 0.0144 | trung vi 0.0291 | 95% 0.0413 | max 0.0484
+  phan_cho_cat_than           : tb 0.7582 | min 0.5455 | 5% 0.6288 | trung vi 0.7524 | 95% 0.8782 | max 0.9750
+  AP_tut                      : tb 0.0420 | min 0.0291 | 5% 0.0335 | trung vi 0.0423 | 95% 0.0495 | max 0.0522
+  AUC_tut                     : tb 0.0181 | min 0.0093 | 5% 0.0147 | trung vi 0.0182 | 95% 0.0210 | max 0.0226
+  khoang_cach_ngan_sach       : tb 0.0287 | min 0.0194 | 5% 0.0218 | trung vi 0.0291 | 95% 0.0363 | max 0.0436
+  phan_cho_cat_ngan_sach      : tb 0.7531 | min 0.6471 | 5% 0.7034 | trung vi 0.7500 | 95% 0.7957 | max 0.8333
+  khoang_cach_phan_vi_2nhanh  : tb 0.0292 | min 0.0097 | 5% 0.0194 | trung vi 0.0291 | 95% 0.0387 | max 0.0412
+  goi_nn                      : tb 0.1194 | min 0.1155 | 5% 0.1171 | trung vi 0.1194 | 95% 0.1217 | max 0.1232
+  FNq_nn                      : tb 47.9300 | min 43.0000 | 5% 44.0000 | trung vi 48.0000 | 95% 52.0000 | max 56.0000
+  khoang_cach_05_macro        : tb 0.1621 | min 0.1318 | 5% 0.1417 | trung vi 0.1623 | 95% 0.1810 | max 0.1875
+  so hat co AP tut >= 0,05: 4/100 | khoang cach nguong than >= 0,05: 0/100
+  so hat co phan cho cat (nguong than) < 0,65: 9 | > 0,85: 11
+--- kiem tren moi (100 hat)
+  FN05_nn                     : tb 82.1500 | min 74.0000 | 5% 76.9500 | trung vi 82.0000 | 95% 87.0000 | max 89.0000
+  FP05_nn                     : tb 42.8100 | min 34.0000 | 5% 37.0000 | trung vi 43.0000 | 95% 48.0000 | max 50.0000
+  FNthan_nn                   : tb 71.8000 | min 58.0000 | 5% 60.0000 | trung vi 72.0000 | 95% 82.0500 | max 90.0000
+  khoang_cach_05              : tb 0.0036 | min -0.0098 | 5% -0.0059 | trung vi 0.0039 | 95% 0.0139 | max 0.0197
+  khoang_cach_than            : tb 0.0358 | min 0.0000 | 5% 0.0156 | trung vi 0.0354 | 95% 0.0591 | max 0.0630
+  phan_cho_cat_than           : tb -6.5206 | min -24.0000 | 5% -19.9500 | trung vi -4.1667 | 95% -1.2043 | max -0.3333
+  AP_tut                      : tb 0.0273 | min 0.0155 | 5% 0.0219 | trung vi 0.0275 | 95% 0.0323 | max 0.0361
+  AUC_tut                     : tb 0.0109 | min 0.0054 | 5% 0.0085 | trung vi 0.0110 | 95% 0.0131 | max 0.0143
+  khoang_cach_ngan_sach       : tb 0.0214 | min 0.0079 | 5% 0.0118 | trung vi 0.0217 | 95% 0.0296 | max 0.0374
+  phan_cho_cat_ngan_sach      : tb -3.4594 | min -11.0000 | 5% -9.9500 | trung vi -2.8750 | 95% -0.7817 | max -0.6667
+  khoang_cach_phan_vi_2nhanh  : tb 0.0244 | min 0.0138 | 5% 0.0157 | trung vi 0.0256 | 95% 0.0335 | max 0.0394
+  goi_nn                      : tb 0.0944 | min 0.0922 | 5% 0.0928 | trung vi 0.0944 | 95% 0.0955 | max 0.0963
+  FNq_nn                      : tb 66.6000 | min 59.0000 | 5% 62.0000 | trung vi 66.0000 | 95% 71.0000 | max 72.0000
+  khoang_cach_05_macro        : tb 0.0028 | min -0.0105 | 5% -0.0056 | trung vi 0.0023 | 95% 0.0124 | max 0.0173
+
+==================== 5. do nhay voi bo giai va voi buoc loc dai (nhanh khac thoi ky, L2)
+  lbfgs tol 1e-8, max_iter 20000   kiem cu: FN05 112 FP05 17 FNthan 65 | lech diem lon nhat so voi mac dinh 3.79e-01
+  lbfgs tol 1e-8, max_iter 20000   kiem moi: FN05 85 FP05 80 FNthan 86 | lech diem lon nhat so voi mac dinh 4.23e-01
+  newton-cg tol 1e-8               kiem cu: FN05 112 FP05 17 FNthan 65 | lech diem lon nhat so voi mac dinh 3.79e-01
+  newton-cg tol 1e-8               kiem moi: FN05 85 FP05 80 FNthan 86 | lech diem lon nhat so voi mac dinh 4.23e-01
+  dai tinh chi tren tap huan luyen (4052 cot) kiem cu: FN05 111 FP05 19 FNthan 63
+  dai tinh chi tren tap huan luyen (3721 cot) kiem moi: FN05 83 FP05 82 FNthan 80
+
+xong, 762s

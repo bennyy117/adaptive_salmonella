@@ -1,0 +1,34 @@
+tong tang: 17 | tang dung duoc (tu 5 ban ghi moi ben): 9
+       tang  trai  khop  a  b  c   d  dung
+    (trong)    39    72  5 34 15  57  True
+PRJNA292661    30   159  2 28 12 147  True
+PRJNA183848    26    60 13 13  5  55  True
+PRJNA183847    18    43  7 11 11  32  True
+PRJNA183851    18    82  1 17  7  75  True
+PRJNA292666    13    65  2 11  8  57  True
+PRJNA183850    10    74  3  7 16  58  True
+PRJNA287785     9    12  0  9  1  11  True
+PRJNA203445     6     0  2  4  0   0 False
+PRJNA284276     6    25  4  2  2  23  True
+PRJNA219491     2    33  0  2  6  27 False
+          -     1    30  0  1  6  24 False
+PRJNA242614     1    41  0  1  1  40 False
+PRJNA271470     1    21  1  0  2  19 False
+
+GV1: ti so chenh Mantel Haenszel 1.754 (khoang 95 phan tram 1.120 toi 2.746) | z 2.374 | p mot phia 0.0088
+     so tang dung: 9 | ban ghi trai trong do 169 | ban ghi khop 592
+GV2: ti so chenh tho cua dem 51 la 1,92 | Mantel Haenszel 1.754 -> nho hon
+GV3: Breslow Day chi binh phuong 24.194 (8 bac tu do) | p 0.0021
+GV4: tang co ti so chenh tren 1: 5 | duoi 1: 4 | bang 1 hoac khong tinh duoc: 0
+       tang  trai  khop  a  c   or_tang
+    (trong)    39    72  5 15  0.558824
+PRJNA292661    30   159  2 12  0.875000
+PRJNA183848    26    60 13  5 11.000000
+PRJNA183847    18    43  7 11  1.851240
+PRJNA183851    18    82  1  7  0.630252
+PRJNA292666    13    65  2  8  1.295455
+PRJNA183850    10    74  3 16  1.553571
+PRJNA287785     9    12  0  1  0.000000
+PRJNA284276     6    25  4  2 23.000000
+
+TONG KET: {'GV1': 'DAT', 'GV2': 'DAT', 'GV3': 'TRUOT', 'GV4': 'DAT'}

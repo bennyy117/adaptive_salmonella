@@ -1,0 +1,57 @@
+so o khong gene: 34 | so bo gen: 17
+
+=== (A) Ho so 7 thuoc cua 17 bo gen (dau * = o khong gene; con lai la thuoc KHONG bi goi khang) ===
+mode cua o nhay khong gene: {'AMP': '1', 'AUG': '1', 'AXO': '0.25', 'CHL': '8', 'FIS': '32', 'FOX': '2', 'TET': '4'}
+mau          nam   kieu hinh            AMP     AUG     AXO     CHL     FIS     FOX     TET
+2015AM-0169  2015  AST                  32*       4    0.25       4      32       2     32*
+2015AM-0170  2015  AT                   32*       4    0.25       8      64       4     32*
+2015AM-0171  2015  AST                  32*       8    0.25       8      16       2     32*
+2015AM-0361  2015  SSu                    2       2    0.25       8    256*       4       4
+2015AM-0362  2015  T                      1       1    0.25       8      32       2     32*
+2015AM-1935  2015  ASGen                32*       4    0.25       4      32       2       8
+2015AM-2808  2015  SSuT                   1       1    0.25       8    256*       4     32*
+2015AM-3013  2015  ACSSuT               32*      16    0.25     32*    256*       2     32*
+2015AM-3278  2015  ASSuT                32*       8    0.25       8    256*       2     32*
+2015AM-3339  2015  A                    32*       4    0.25       8      32       2       4
+2015AM-3587  2015  ASu                  32*       8    0.25       8    256*       2       4
+2016AM-1392  2016  AS                   32*       8    0.25       4      16       2       4
+2016AM-1393  2016  SSuT                   1       1    0.25       8    256*       4     32*
+2016AM-2416  2016  A                    32*       4    0.25       4      16       2       4
+2016AM-2417  2016  A                    32*       2    0.25       8      16       2       4
+2016AM-3908  2016  ACSSuTAuCxFox         32      32       8     32*     256      32      32
+2019AM-3554  2019* ACSSuTAuCxFox        32*     32*     16*     32*    256*     32*     32*
+trong 17 bo gen ay, o cua thuoc khong bi goi khang va khong co gene: 79; ket luan: {'S': 77, 'I': 2}; nam trong 1 nac quanh mode nhom nhay: 69/79
+  -> neu ca khay bi day len (cay qua day chang han) thi cac thuoc con lai cung phai nhich; o day chung nam o mode.
+
+=== (B) AUG lam thuoc do phu cho o AMP khang (AUG co bang 1..32, S <= 8, I = 16, R >= 32) ===
+nhom                                             n    AUG=1   AUG=2   AUG=4   AUG=8  AUG=16  AUG=32   ti le AUG >= 4
+AMP nhay, khong bla (nen)                      966      904      57       4       1       0       0   0.005
+AMP khang, mang blaCARB                         72        0       0       0       5      64       3   1.000
+AMP khang, mang blaCMY                          65        0       0       0       0       0      65   1.000
+AMP khang, mang blaTEM                          44        0       0       3      39       2       0   1.000
+AMP khang, KHONG GENE (12 o)                    12        0       1       5       4       1       1   0.917
+AMP khang, mang blaSHV+blaTEM                    1        0       0       0       1       0       0   1.000
+AMP khang, mang blaOXA                           1        0       0       0       0       1       0   1.000
+AMP khang, mang blaCMY+blaTEM                    1        0       0       0       0       0       1   1.000
+khac: AMP S, bla blaTEM                          1        1       0       0       0       0       0   0.000
+AMP khang, mang blaCARB+blaFOX                   1        0       0       0       0       0       1   1.000
+AMP khang, mang blaCTX-M                         1        0       0       1       0       0       0   1.000
+AMP khang, mang blaCTX-M+blaTEM                  1        0       0       0       1       0       0   1.000
+khac: AMP S, bla blaHERA                         1        1       0       0       0       0       0   0.000
+o AMP khong gene so voi nen nhay: Mann Whitney hai phia p = 5.12e-38
+o AMP khong gene so voi o AMP co gene: Mann Whitney hai phia p = 2.8e-05
+AUG >= 4: khong gene 11/12, nen nhay 5/966; Fisher hai phia p = 2.81e-21
+  doc: beta lactamase lop A (TEM, CARB) day AUG tu 1 len 4..16; chung nhay that bi doc nham AMP thi AUG van o 1..2.
+
+=== (C) O khong gene co don ve cung bo gen khong ===
+  AMP: 12 o khang trong 978 o khong co ho gene nao cua lop -> p = 0.01227
+  AUG: 1 o khang trong 977 o khong co ho gene nao cua lop -> p = 0.00102
+  AXO: 1 o khang trong 978 o khong co ho gene nao cua lop -> p = 0.00102
+  CHL: 3 o khang trong 1044 o khong co ho gene nao cua lop -> p = 0.00287
+  FIS: 7 o khang trong 962 o khong co ho gene nao cua lop -> p = 0.00728
+  FOX: 1 o khang trong 976 o khong co ho gene nao cua lop -> p = 0.00102
+  TET: 9 o khang trong 973 o khong co ho gene nao cua lop -> p = 0.00925
+so o khong gene moi bo gen (quan sat): {0: 1150, 1: 8, 2: 6, 3: 1, 4: 1, 7: 1} | bo gen co tu 2 o: 9
+ky vong so bo gen co tu 2 o neu moi o la mot su kien doc lap (dung dung p tung thuoc): 0.424
+hoan vi 20000 lan (giu so o khang moi thuoc, rai ngau nhien len cac bo gen khong gene): so bo gen co tu 2 o lon nhat thay duoc = 5; so lan >= 9: 0 -> p <= 5.00e-05
+  doc: nhieu phep do roi tung o thi 34 o phai rai tren khoang 33 den 34 bo gen; that te chung don ve 17 bo gen, 9 bo gen mang tu 2 o.

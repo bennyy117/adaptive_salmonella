@@ -1,0 +1,16 @@
+      cohort          buoc   n_o    R  FN  FP  ti_le_bo_sot
+      noi bo truoc khi loc  8078  921  38  11        0.0413
+      noi bo   sau khi loc  1638  859   2   5        0.0023
+ngoai cohort truoc khi loc 12071 2143  54  48        0.0252
+ngoai cohort   sau khi loc  9453 2021  10  40        0.0049
+
+tren tap kiem noi bo, nam thuoc, o ngan sach goi khang:
+         buoc  R_tap_kiem  luat_bo_sot  mo_hinh_bo_sot
+truoc khi loc         103          5.0             5.0
+  sau khi loc          98          0.0             0.0
+
+============================== cham du doan
+DT1 du doan: bo sot noi bo giam it nhat mot nua tu 38 -> 2 -> dat
+DT2 du doan: ti le bo sot cung giam -> 0.0413 xuong 0.0023 -> dat
+DT3 du doan: luat va mo hinh van bang nhau sau khi loc -> luat 0.0 so mo hinh 0.00 -> dat
+DT4 du doan: con lai it nhat 80 phan tram ca khang noi bo -> 859/921 = 0.9327 -> dat

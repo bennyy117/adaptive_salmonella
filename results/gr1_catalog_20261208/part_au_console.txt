@@ -1,0 +1,24 @@
+bo gen co du hai cot cua so QRDR: 2402 | co dot bien QRDR mo rong: 4
+
+============================== hai bo gen cua dot AS
+              serovar   st cip nal  n_dot  n_pmqr  gyrB_qrdrwin_diffs  parE_qrdrwin_diffs  gyrB_variant  parE_variant  marR_variant  acrR_variant
+genome_id                                                                                                                                        
+28901.8326    Newport  118   I   R    0.0     0.0                 0.0                 0.0           0.0           0.0           0.0           0.0
+590.14817   Saintpaul   27   I   R    0.0     0.0                 0.0                 0.0           0.0           0.0           0.0           0.0
+AU1 du doan: it nhat mot trong hai bo gen co dot bien QRDR mo rong -> 0 tren 2 -> TRUOT
+
+============================== nhom QRDR bon vi tri kieu dai, khong gene plasmid, co lop NAL theo MIC
+dot_bien_mo_rong  False  True 
+NAL_MIC                       
+R                     5      0
+S                  1483      2
+AU2 du doan: trong bo gen khang NAL o nhom ay, khong qua 10 phan tram co dot bien QRDR mo rong -> 0 tren 5 = 0.0000 -> dat
+  serovar cua cac bo gen khang NAL o nhom ay: {'Infantis': 2, 'Newport': 1, 'Saintpaul': 1, 'Montevideo': 1}
+
+============================== cac bo gen mang dot bien QRDR mo rong
+                 serovar   st  cip  nal  n_dot  n_pmqr chu_cip  gyrB_qrdrwin_diffs  parE_qrdrwin_diffs
+genome_id                                                                                             
+28901.10145      Newport   45    S    S    0.0     0.0       S                 0.0                 1.0
+149539.3531  Enteritidis   11  NaN  NaN    0.0     0.0       S                 1.0                 0.0
+590.14423     Heidelberg  NaN    S    S    0.0     0.0     NaN                 NaN                 1.0
+590.13789       Kentucky  152    S    S    0.0     0.0     NaN                 1.0                 0.0

@@ -1,0 +1,165 @@
+====================================================================================================
+PHAN 1. Dung lai con so cua C4 tu tep tho (K300, ti le tinh tren ho hang cung cum, it nhat 5 ho hang co nhan)
+====================================================================================================
+so o khang: 921 | theo nhom: {'co_gene': 883, 'khong_gene': 34, 'carb_aug': 4}
+so bo gen mang o khong gene: 17 | so bo gen mang 4 o carb_aug: 4
+o khong gene: n = 29, trung vi = 0.0262
+o co gene   : n = 491, trung vi = 0.8182
+Mann Whitney muc o, mot phia (khong gene thap hon): p = 7.58e-16 | hai phia: p = 1.52e-15
+so o bi quy tac 5 ho hang loai: khong gene 5 tren 34 | co gene 392 tren 883
+nam o khong gene bi loai:
+       spec drug  cum  n_ho_hang  k_khang     rate
+2015AM-0170  AMP  249          4        0 0.000000
+2015AM-1935  AMP   13          0        0      NaN
+2016AM-1393  FIS  164          3        0 0.000000
+2015AM-0170  TET  249          4        0 0.000000
+2016AM-1393  TET  164          3        2 0.666667
+trung vi theo thuoc:
+        size             median           
+nhom co_gene khong_gene co_gene khong_gene
+drug                                      
+AMP      109         10  0.9412     0.0319
+AUG       42          1  0.8182     0.0087
+AXO       45          1  0.8485     0.0087
+CHL       61          3  0.7045     0.0029
+FIS      105          6  1.0000     0.0232
+FOX       34          1  0.8182     0.0087
+TET       95          7  0.7576     0.0262
+
+====================================================================================================
+PHAN 2. Cau truc phu thuoc: o -> bo gen -> cum
+====================================================================================================
+khong gene: 29 o | 14 bo gen | 4 cum | 9 gia tri ti le khac nhau | 14 cap (cum, thuoc)
+co gene: 491 o | 125 bo gen | 9 cum | 24 gia tri ti le khac nhau | 41 cap (cum, thuoc)
+bo gen co mat o ca hai nhom: ['2016AM-3908']
+o khong gene theo cum:
+      o  bo_gen      tv  lon_nhat
+cum                              
+167   2       1  0.0000    0.0000
+174  17       9  0.0262    0.0319
+219   9       3  0.0320    0.0320
+251   1       1  0.0000    0.0000
+o co gene theo cum:
+       o  bo_gen      tv
+cum                     
+247  192      29  0.8182
+111  156      46  0.9778
+243   52      18  0.8824
+251   32       7  0.8333
+174   25      13  0.0145
+219   23       7  0.0184
+217    9       3  0.2000
+65     1       1  0.0000
+136    1       1  0.0000
+ba cum lon nhat cua nhom co gene chiem 400 tren 491 o = 0.815
+o co gene nam TRONG cac cum cua o khong gene: n = 80, trung vi = 0.0320, lon nhat = 1.0000
+o co gene nam NGOAI cac cum ay            : n = 411, trung vi = 0.8182
+Mann Whitney muc o TRONG cung cac cum (khong gene so voi co gene), mot phia: p = 0.00183  (neu hieu la chuyen cua cum thi o day phai mat)
+phan phuong sai cua ti le do cum giai thich: 0.8735 (so nhom 10)
+phan phuong sai cua ti le do cum+drug giai thich: 1.0000 (so nhom 44)
+phan phuong sai cua ti le do spec giai thich: 0.9083 (so nhom 138)
+
+====================================================================================================
+PHAN 3. Cung thong ke, don vi doc lap khac nhau
+====================================================================================================
+3a. khoi (bo gen x nhom): khong gene 14 | co gene 125 | tong 139
+    Mann Whitney muc bo gen tren tv cua khoi (tiem can, co sua trung hang), mot phia: p = 6.37e-07 | trung vi 0.0276 so voi 0.8444
+    Mann Whitney muc bo gen tren tb cua khoi (tiem can, co sua trung hang), mot phia: p = 5.5e-07 | trung vi 0.0268 so voi 0.8484
+3b. thong ke muc o: z = -7.976 -> p chuan mot phia neu coi o doc lap = 7.54e-16 (khop voi PHAN 1)
+    cung tong hang ay, phuong sai tinh theo hoan vi 139 khoi (rut 14): z = -4.426 -> p chuan mot phia = 4.79e-06
+    ti so phuong sai (he so thiet ke cua tong hang) = 3.25
+    hoan vi nhan giua 139 khoi, 4,000,000 lan: so lan z muc o <= quan sat = 0 -> p = 2.5e-07
+    hoan vi nhan giua 139 khoi, 4,000,000 lan: so lan tong hang MUC KHOI <= quan sat = 0 -> p = 2.5e-07
+    (san cua phep hoan vi nay la 1/4,000,001 = 2.5e-07; 0 lan trung nghia la p that nho hon san)
+3c. khoi co trung vi ti le duoi 0.5: khong gene 14/14 | co gene 26/125 | Fisher mot phia p = 3.96e-09
+3c. khoi co trung vi ti le duoi 0.1: khong gene 14/14 | co gene 23/125 | Fisher mot phia p = 1.04e-09
+3d. don vi (cum x nhom): khong gene 4 | co gene 9
+ cum       nhom     tv     tb   o
+  65    co_gene 0.0000 0.0000   1
+ 111    co_gene 0.9778 0.8719 156
+ 136    co_gene 0.0000 0.0000   1
+ 167 khong_gene 0.0000 0.0000   2
+ 174    co_gene 0.0145 0.0187  25
+ 174 khong_gene 0.0262 0.0220  17
+ 217    co_gene 0.2000 0.2000   9
+ 219    co_gene 0.0184 0.0213  23
+ 219 khong_gene 0.0320 0.0274   9
+ 243    co_gene 0.8824 0.8507  52
+ 247    co_gene 0.8182 0.8040 192
+ 251    co_gene 0.8333 0.9062  32
+ 251 khong_gene 0.0000 0.0000   1
+    tong hang tren tv: liet ke du 715 cach, 87 cach cuc doan bang hoac hon -> p chinh xac = 0.1217 | tiem can = 0.1203 | san = 0.0014
+    tong hang tren tb: liet ke du 715 cach, 87 cach cuc doan bang hoac hon -> p chinh xac = 0.1217 | tiem can = 0.1203 | san = 0.0014
+    moi cum mot don vi:
+ cum  co_kg     tv     tb   o
+  65      0 0.0000 0.0000   1
+ 111      0 0.9778 0.8719 156
+ 136      0 0.0000 0.0000   1
+ 167      1 0.0000 0.0000   2
+ 174      1 0.0262 0.0200  42
+ 217      0 0.2000 0.2000   9
+ 219      1 0.0252 0.0230  32
+ 243      0 0.8824 0.8507  52
+ 247      0 0.8182 0.8040 192
+ 251      1 0.8333 0.8788  33
+    4 cum co o khong gene so voi 6 cum con lai, tong hang tren ti le trung binh: p chinh xac = 0.4619 (san 0.0048)
+3e. tung thuoc (o = bo gen trong cung mot thuoc):
+    AMP: khong gene n=10 (so cum 3) tv=0.0319 | co gene n=109 tv=0.9412 | MW mot phia p=4.59e-07 | duoi 0,5: 10/10 so voi 12/109, Fisher p=6.08e-09
+    AUG: khong gene n= 1 (so cum 1) tv=0.0087 | co gene n= 42 tv=0.8182 | MW mot phia p=0.0533 | duoi 0,5: 1/1 so voi 8/42, Fisher p=0.209
+    AXO: khong gene n= 1 (so cum 1) tv=0.0087 | co gene n= 45 tv=0.8485 | MW mot phia p=0.0445 | duoi 0,5: 1/1 so voi 10/45, Fisher p=0.239
+    CHL: khong gene n= 3 (so cum 3) tv=0.0029 | co gene n= 61 tv=0.7045 | MW mot phia p=0.00109 | duoi 0,5: 3/3 so voi 5/61, Fisher p=0.00134
+    FIS: khong gene n= 6 (so cum 2) tv=0.0232 | co gene n=105 tv=1.0000 | MW mot phia p=2.07e-05 | duoi 0,5: 6/6 so voi 8/105, Fisher p=1.33e-06
+    FOX: khong gene n= 1 (so cum 1) tv=0.0087 | co gene n= 34 tv=0.8182 | MW mot phia p=0.0443 | duoi 0,5: 1/1 so voi 6/34, Fisher p=0.2
+    TET: khong gene n= 7 (so cum 3) tv=0.0262 | co gene n= 95 tv=0.7576 | MW mot phia p=4.75e-05 | duoi 0,5: 7/7 so voi 13/95, Fisher p=4.2e-06
+
+====================================================================================================
+PHAN 4. Dang dem muc bo gen tren TAT CA bo gen khang (khong can quy tac 5 ho hang)
+====================================================================================================
+hai cum K300 lon nhat: {174: 346, 219: 220} | tong bo gen khang: 248
+  cum 174: 346 bo gen, 22 khang it nhat mot thuoc (0.064)
+  cum 219: 220 bo gen, 10 khang it nhat mot thuoc (0.045)
+bo gen mang o khong gene trong hai cum lon: 12/17 = 0.706
+bo gen khang khac trong hai cum lon       : 20/231 = 0.087
+bo gen nhay het trong hai cum lon         : 534/919 = 0.581
+Fisher (khong gene so voi khang khac), mot phia: p = 1.08e-08 | hai phia: p = 1.08e-08
+Fisher (khong gene so voi nhay het), hai phia : p = 0.334
+trong hai cum lon, trong so bo gen khang: 12/32 = 0.375 la bo gen khong gene; ngoai hai cum: 5/216 = 0.023
+
+====================================================================================================
+PHAN 5. Do nhay theo muc cat cum K va theo cach tinh ti le
+====================================================================================================
+  K  bo_chinh_no  it_nhat_ho_hang  n_khong_gene  tv_khong_gene  n_co_gene  tv_co_gene  p_muc_o  bg_khong_gene  bg_co_gene  p_muc_bo_gen  cum_khong_gene  cum_co_gene
+ 10         True                1            34           0.17        875       0.168     0.93             17         230         0.967               1            1
+ 10         True                5            34           0.17        875       0.168     0.93             17         230         0.967               1            1
+ 10        False                1            34           0.17        875       0.168     0.93             17         230         0.967               1            1
+ 10        False                5            34           0.17        875       0.168     0.93             17         230         0.967               1            1
+ 20         True                1            34           0.17        868       0.168    0.891             17         228          0.91               2            3
+ 20         True                5            34           0.17        867       0.168    0.889             17         227         0.905               2            2
+ 20        False                1            34          0.171        868       0.168    0.945             17         228         0.973               2            3
+ 20        False                5            34          0.171        867       0.168    0.947             17         227         0.976               2            2
+ 30         True                1            34          0.171        857       0.167    0.864             17         226         0.906               2            5
+ 30         True                5            34          0.171        847       0.167    0.862             17         221         0.898               2            1
+ 30        False                1            34          0.171        857       0.168    0.878             17         226         0.906               2            5
+ 30        False                5            34          0.171        847       0.168    0.903             17         221         0.934               2            1
+ 50         True                1            34          0.171        848       0.165    0.871             17         224         0.919               2            8
+ 50         True                5            33          0.171        829       0.165    0.932             16         216         0.969               1            2
+ 50        False                1            34          0.172        848       0.166    0.911             17         224         0.963               2            8
+ 50        False                5            33          0.172        829       0.166     0.91             16         216         0.961               1            2
+100         True                1            34          0.124        813       0.125   0.0043             17         213        0.0284               2           16
+100         True                5            33          0.124        726       0.124   0.0443             16         187         0.146               1            5
+100        False                1            34          0.126        813       0.126  0.00579             17         213        0.0423               2           16
+100        False                5            33          0.126        726       0.126   0.0395             16         187          0.13               1            5
+150         True                1            34         0.0369        762       0.703 3.01e-14             17         197      6.29e-06               4           19
+150         True                5            33         0.0369        679       0.703 1.92e-13             16         171      3.12e-05               3            7
+150        False                1            34         0.0434        762       0.708  1.6e-14             17         197      3.95e-06               4           19
+150        False                5            33         0.0404        679       0.708 1.36e-13             16         171      2.19e-05               3            7
+200         True                1            33         0.0337        734       0.717 2.06e-15             16         189      8.05e-07               3           21
+200         True                5            33         0.0337        646       0.717 1.37e-15             16         160      8.02e-07               3            8
+200        False                1            33         0.0362        734       0.721 1.82e-16             16         189      1.43e-07               3           21
+200        False                5            33         0.0362        646       0.721 9.69e-16             16         160      5.42e-07               3            8
+300         True                1            33         0.0262        665       0.849 2.54e-18             16         170      5.76e-08               6           27
+300         True                5            29         0.0262        491       0.818 7.58e-16             14         125      6.37e-07               4            9
+300        False                1            33         0.0347        665       0.853 1.62e-18             16         170      3.27e-08               6           27
+300        False                5            29         0.0347        491       0.824 9.37e-16             14         125      9.92e-07               4            9
+
+xong, 20 giay

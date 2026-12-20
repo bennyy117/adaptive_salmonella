@@ -1,0 +1,22 @@
+============================== cung mot gia tri MIC ma hai nhan khac nhau
+thuoc  mic  so_bo_gen  so_khang                               nam_khang nam_khong  tach_duoc_theo_nam
+  FIS  256        209       207 2015/2016/2017/2018/2019/2020/2021/2022 2015/2022               False
+
+so (thuoc, gia tri MIC) co ca hai nhan: 1 | tach duoc hoan toan theo nam: 0
+============================== vach nam o dau trong tung nam
+  AMP: 2015:32 2016:32 2017:32 2018:32 2019:32 2020:32 2021:32 2022:32
+  AUG: 2015:32 2016:32 2017:32 2018:32 2019:32 2020:32 2021:32 2022:32
+  AXO: 2015:8 2016:4 2017:8 2018:16 2019:8 2020:4 2021:16 2022:16
+  CHL: 2015:32 2016:32 2017:32 2018:32 2019:32 2020:32 2021:32 2022:32
+  FIS: 2015:256 2016:256 2017:256 2018:256 2019:256 2020:256 2021:256 2022:256
+  FOX: 2015:32 2016:32 2017:32 2018:32 2019:32 2020:32 2021:32 2022:32
+  TET: 2015:16 2016:16 2017:32 2018:32 2019:16 2020:32 2021:32 2022:32
+============================== tong so gia tri MIC tren bay luoi
+  AMP: 4 gia tri (1/2/4/32)
+  AUG: 5 gia tri (1/2/4/8/32)
+  AXO: 6 gia tri (0.25/4/8/16/32/64)
+  CHL: 4 gia tri (2/4/8/32)
+  FIS: 5 gia tri (16/32/64/128/256)
+  FOX: 5 gia tri (1/2/4/8/32)
+  TET: 3 gia tri (4/16/32)
+tong: 32 gia tri MIC tren bay luoi, trong do 1 gia tri mang ca hai nhan

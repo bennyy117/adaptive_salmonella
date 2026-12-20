@@ -1,0 +1,350 @@
+{
+  "as_of": "2026-11-10",
+  "source_commit": "e32c4d159772c954339731a35130d67629238d22",
+  "scope": "Metadata and saved prediction audit only. No embedding or model training.",
+  "matched_genomes": 1167,
+  "label_comparisons": 5835,
+  "label_mismatches": 0,
+  "verified_mapping": "0=S; 1=I or R. AMP and AXO contain no source I in this cohort.",
+  "conditional_RS_protocol": "Decode saved 0 as S and 1 as R only for R/S-subset evaluation; exclude reference I. This does not recover a native S/I/R output.",
+  "unresolved_ME": "Under the original 1=I/R output, exact S-to-R errors are not identified; S-to-1 is an upper bound.",
+  "original_breakpoint_edition": "Not established. Agreement with a current public table is not proof of the historical edition.",
+  "cdc_reference": {
+    "url": "https://www.cdc.gov/narms/about/antibiotics-tested.html",
+    "page_date": "2025-02-27",
+    "criteria": {
+      "AMP": [
+        8,
+        32
+      ],
+      "AUG": [
+        8,
+        32
+      ],
+      "AXO": [
+        1,
+        4
+      ],
+      "CHL": [
+        8,
+        32
+      ],
+      "FOX": [
+        8,
+        32
+      ]
+    },
+    "AUG_scalar_assumption": "Amoxicillin component of the 2:1 combination; not independently established by the scalar CSV."
+  },
+  "summary": [
+    {
+      "drug": "AMP",
+      "source_S": 968,
+      "source_I": 0,
+      "source_R": 199,
+      "source_binary_positive": 199,
+      "matched_labels": 1167,
+      "label_mismatches": 0,
+      "label_crosstab": {
+        "0_S": 968,
+        "1_R": 199
+      },
+      "n": 234,
+      "test_S": 194,
+      "test_I": 0,
+      "test_R": 40,
+      "S_0": 191,
+      "S_1": 3,
+      "I_0": 0,
+      "I_1": 0,
+      "R_0": 31,
+      "R_1": 9,
+      "fnr_nonS": 0.775,
+      "fpr_S": 0.015463917525773196,
+      "R_to_pred0_rate": 0.775,
+      "VME_RS_protocol": 0.775,
+      "ME_RS_protocol": 0.015463917525773196,
+      "ME_unresolved_lower": 0,
+      "ME_unresolved_upper": 0.015463917525773196,
+      "RS_evaluated_n": 234,
+      "excluded_I": 0,
+      "cdc_rule_source_mismatches": 0
+    },
+    {
+      "drug": "AUG",
+      "source_S": 1028,
+      "source_I": 68,
+      "source_R": 71,
+      "source_binary_positive": 139,
+      "matched_labels": 1167,
+      "label_mismatches": 0,
+      "label_crosstab": {
+        "0_S": 1028,
+        "1_R": 71,
+        "1_I": 68
+      },
+      "n": 234,
+      "test_S": 206,
+      "test_I": 13,
+      "test_R": 15,
+      "S_0": 204,
+      "S_1": 2,
+      "I_0": 11,
+      "I_1": 2,
+      "R_0": 15,
+      "R_1": 0,
+      "fnr_nonS": 0.9285714285714286,
+      "fpr_S": 0.009708737864077669,
+      "R_to_pred0_rate": 1.0,
+      "VME_RS_protocol": 1.0,
+      "ME_RS_protocol": 0.009708737864077669,
+      "ME_unresolved_lower": 0,
+      "ME_unresolved_upper": 0.009708737864077669,
+      "RS_evaluated_n": 221,
+      "excluded_I": 13,
+      "cdc_rule_source_mismatches": 0
+    },
+    {
+      "drug": "AXO",
+      "source_S": 1096,
+      "source_I": 0,
+      "source_R": 71,
+      "source_binary_positive": 71,
+      "matched_labels": 1167,
+      "label_mismatches": 0,
+      "label_crosstab": {
+        "0_S": 1096,
+        "1_R": 71
+      },
+      "n": 234,
+      "test_S": 220,
+      "test_I": 0,
+      "test_R": 14,
+      "S_0": 220,
+      "S_1": 0,
+      "I_0": 0,
+      "I_1": 0,
+      "R_0": 14,
+      "R_1": 0,
+      "fnr_nonS": 1.0,
+      "fpr_S": 0.0,
+      "R_to_pred0_rate": 1.0,
+      "VME_RS_protocol": 1.0,
+      "ME_RS_protocol": 0.0,
+      "ME_unresolved_lower": 0,
+      "ME_unresolved_upper": 0.0,
+      "RS_evaluated_n": 234,
+      "excluded_I": 0,
+      "cdc_rule_source_mismatches": 0
+    },
+    {
+      "drug": "CHL",
+      "source_S": 1041,
+      "source_I": 11,
+      "source_R": 115,
+      "source_binary_positive": 126,
+      "matched_labels": 1167,
+      "label_mismatches": 0,
+      "label_crosstab": {
+        "0_S": 1041,
+        "1_R": 115,
+        "1_I": 11
+      },
+      "n": 234,
+      "test_S": 209,
+      "test_I": 3,
+      "test_R": 22,
+      "S_0": 209,
+      "S_1": 0,
+      "I_0": 3,
+      "I_1": 0,
+      "R_0": 22,
+      "R_1": 0,
+      "fnr_nonS": 1.0,
+      "fpr_S": 0.0,
+      "R_to_pred0_rate": 1.0,
+      "VME_RS_protocol": 1.0,
+      "ME_RS_protocol": 0.0,
+      "ME_unresolved_lower": 0,
+      "ME_unresolved_upper": 0.0,
+      "RS_evaluated_n": 231,
+      "excluded_I": 3,
+      "cdc_rule_source_mismatches": 0
+    },
+    {
+      "drug": "FOX",
+      "source_S": 1096,
+      "source_I": 8,
+      "source_R": 63,
+      "source_binary_positive": 71,
+      "matched_labels": 1167,
+      "label_mismatches": 0,
+      "label_crosstab": {
+        "0_S": 1096,
+        "1_R": 63,
+        "1_I": 8
+      },
+      "n": 234,
+      "test_S": 220,
+      "test_I": 2,
+      "test_R": 12,
+      "S_0": 220,
+      "S_1": 0,
+      "I_0": 2,
+      "I_1": 0,
+      "R_0": 12,
+      "R_1": 0,
+      "fnr_nonS": 1.0,
+      "fpr_S": 0.0,
+      "R_to_pred0_rate": 1.0,
+      "VME_RS_protocol": 1.0,
+      "ME_RS_protocol": 0.0,
+      "ME_unresolved_lower": 0,
+      "ME_unresolved_upper": 0.0,
+      "RS_evaluated_n": 232,
+      "excluded_I": 2,
+      "cdc_rule_source_mismatches": 0
+    }
+  ],
+  "mic_audit": [
+    {
+      "drug": "AMP",
+      "n": 234,
+      "invalid_total": 0,
+      "invalid_S": 0,
+      "invalid_I": 0,
+      "invalid_R": 0,
+      "min_prediction": 0.08590412,
+      "max_prediction": 36.06684,
+      "raw_MEs_VMEs": "Not calculated: retain continuous-MIC interpretation and censoring issues"
+    },
+    {
+      "drug": "AUG",
+      "n": 234,
+      "invalid_total": 0,
+      "invalid_S": 0,
+      "invalid_I": 0,
+      "invalid_R": 0,
+      "min_prediction": 0.12929153,
+      "max_prediction": 20.891235,
+      "raw_MEs_VMEs": "Not calculated: retain continuous-MIC interpretation and censoring issues"
+    },
+    {
+      "drug": "AXO",
+      "n": 234,
+      "invalid_total": 28,
+      "invalid_S": 28,
+      "invalid_I": 0,
+      "invalid_R": 0,
+      "min_prediction": -1.1711572,
+      "max_prediction": 11.663079,
+      "raw_MEs_VMEs": "Not calculated: retain continuous-MIC interpretation and censoring issues"
+    },
+    {
+      "drug": "CHL",
+      "n": 234,
+      "invalid_total": 0,
+      "invalid_S": 0,
+      "invalid_I": 0,
+      "invalid_R": 0,
+      "min_prediction": 4.1880383,
+      "max_prediction": 27.390018,
+      "raw_MEs_VMEs": "Not calculated: retain continuous-MIC interpretation and censoring issues"
+    },
+    {
+      "drug": "FOX",
+      "n": 234,
+      "invalid_total": 0,
+      "invalid_S": 0,
+      "invalid_I": 0,
+      "invalid_R": 0,
+      "min_prediction": 2.3078997,
+      "max_prediction": 21.924511,
+      "raw_MEs_VMEs": "Not calculated: retain continuous-MIC interpretation and censoring issues"
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/gr1_gcn/source_samples.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/data%20acquisition/Salmonella_resistance_data_samples.csv",
+      "sha256": "46c84778d4bf5d6e6c24de7efb99139d59929556f84ef00d61661b3e39077759",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/SAMN2GCA.txt",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/data%20acquisition/SAMN2GCA.txt",
+      "sha256": "8750016af1e907926e81495b5004ddf3b41cf05280040656dc4058fdba559b9a",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/AMP_label.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/csv/AMP/AMP_label.csv",
+      "sha256": "0c20d2b6995ff5a92e99ceb53b3dda6ec9de201ef1ae1d2717643206f0052f55",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/AUG_label.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/csv/AUG/AUG_label.csv",
+      "sha256": "5977f915f75e525af015a932d08f3b91b06ec436e31219eef66f217df8862f7f",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/AXO_label.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/csv/AXO/AXO_label.csv",
+      "sha256": "a03201d86603ddc54d78a81fd336dfa2f9ccc7ac5c9e576cb87ef47d5ca96904",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/CHL_label.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/csv/CHL/CHL_label.csv",
+      "sha256": "a4b23a8625b4a8c7d149537d46b572edc3a6d4be4bfb15d7f70157b4b63ecd6e",
+      "remote_byte_match": true
+    },
+    {
+      "path": "data/gr1_gcn/FOX_label.csv",
+      "url": "https://raw.githubusercontent.com/347251369/Antimicrobial-resistance-prediction-in-Salmonella/e32c4d159772c954339731a35130d67629238d22/data/csv/FOX/FOX_label.csv",
+      "sha256": "8a22e7e300dae0c8f09d7e84715126519cee0014026cb5bfdce8fbe929969c97",
+      "remote_byte_match": true
+    },
+    {
+      "path": "results/gr1_gcn/classification_AMP_test_predictions.csv",
+      "sha256": "6f0349d0c840259689d5ed4d6a886776d447c345e6ffafd2d869bc40af512af7"
+    },
+    {
+      "path": "results/gr1_gcn/regression_AMP_test_predictions.csv",
+      "sha256": "b8cefe198e5e809103df3dbedb41b12dd0a6e7c96b0cb514cca63d6ff37fabfb"
+    },
+    {
+      "path": "results/gr1_gcn/classification_AUG_test_predictions.csv",
+      "sha256": "424c14e5dfa5af26600853d37c20a8ac96b3e4d0bd8f650bcd146b4fa7817759"
+    },
+    {
+      "path": "results/gr1_gcn/regression_AUG_test_predictions.csv",
+      "sha256": "c716abed3e817c58d1aee1aa20411bae96241cc88f9dfd7981dcdb135ab35e01"
+    },
+    {
+      "path": "results/gr1_gcn/classification_AXO_test_predictions.csv",
+      "sha256": "e34dd3df4a3d8ff50b5ff74167ab21383047db478dfb743c07d0d2d80432760f"
+    },
+    {
+      "path": "results/gr1_gcn/regression_AXO_test_predictions.csv",
+      "sha256": "3c4cb34b4028c8a94e73b57af644718af4d9bf293f288c611a1b58d72af757d1"
+    },
+    {
+      "path": "results/gr1_gcn/classification_CHL_test_predictions.csv",
+      "sha256": "a04d112e1799a5741fa0c7bb90f8ed6ddfbc5d35d269729da947a926189d8784"
+    },
+    {
+      "path": "results/gr1_gcn/regression_CHL_test_predictions.csv",
+      "sha256": "1e13293e927c4635e6ed9eb2286c6c69ca731c3c3d5a548054eea2c057ddf946"
+    },
+    {
+      "path": "results/gr1_gcn/classification_FOX_test_predictions.csv",
+      "sha256": "2b229c60d65177e9e769f5419a84db0e6ce0af68dedaa52ef20c2b42e686b82a"
+    },
+    {
+      "path": "results/gr1_gcn/regression_FOX_test_predictions.csv",
+      "sha256": "2c15ac9463ae37f47fd56aa9d742fafda379d73febc534944c2f18d5a177e79a"
+    }
+  ]
+}

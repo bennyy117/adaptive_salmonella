@@ -1,0 +1,18 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAM,HAM1,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"sulfisoxazole bo sot 0,0136 (pho bien 0,1451); lon nhat o thuoc pho bien >= 0,05: 0,0214"
+HAM,HAM2,91,60,truot,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"cefoxitin bo sot 0,0229 -> 0,0214"
+HAM,HAM3,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"theo thuoc 0,2712, gop 0,0784, ti so 3,46"
+HAM,HAM4,91,95,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"bay so: 0,9029->0,9029; 0,1009->0,1009; 0,8493->0,8493; 1,0->1,0; 0,5625->0,5625; 0,0139->0,0139; 0,0157->0,0157"
+HAM,HAM5,91,75,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"A 0,3230->0,2712; B 0,0390->0,0347; D 0,0852->0,0732; E 0,0297->0,0269; 6 thuoc"
+HAM,HAM6,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"chac B 0,8741, D 0,8355; khoang cach 0,0209->0,0386"
+HAM,HAM7,91,75,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 0,8433->0,8433; 01 0,8421->0,8421; 10 0,9170->0,9170; 11 0,9192->0,9181"
+HAM,HAM8,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 0,3308->0,2777; 01 0,0377->0,0336; 10 0,1469->0,1238; 11 0,0283->0,0250; tap B 6 thuoc"
+HAM,HAM9,91,90,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"HY1 7/7; HY4 |-0,0001| vs 0,0250"
+HAM,HAM10,91,65,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"do phu 10 0,9170, 11 0,9181; bo sot 01 0,0336, 11 0,0250"
+HAM,HAM11,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"tuong tac +0,1453; DONG cheo -0,0812; HY3 TRUOT, HY5 TRUOT"
+HAM,HAM12,91,60,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"gia 01 0,0274->0,0274; ti so be rong 01 1,0674->1,0661"
+HAM,HAM13,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"gia 10 0,2374->0,2753; ti so be rong 10 1,2469->1,2469"
+HAM,HAM14,91,55,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"ti so gia 8,67->10,05"
+HAM,HAM14b,91,90,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"ti so gia 10,05; can >= 5"
+HAM,HAM15,91,80,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,"00 1/7, 11 6/7"
+HAM,HAM16,91,70,dat,results/mic_nhan_dung_20270222/PREREGISTRATION_HAM.md,results/mic_nhan_dung_20270222/cham_ham.txt,lat: khong

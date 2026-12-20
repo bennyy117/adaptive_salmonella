@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3096021	PRJNA305242	SAMN04320936			GG	Lacticaseibacillus rhamnosus GG		590.14138	doi_chung	SRR3096033
+SRR3096024	PRJNA308288	SAMN04390293			ARBOR ACRES broilers	Gallus gallus	D2	590.14138	doi_chung	SRR3096033
+SRR3096026	PRJNA308288	SAMN04390293			ARBOR ACRES broilers	Gallus gallus	N2	590.14138	doi_chung	SRR3096033
+SRR3096027	PRJNA308429	SAMN04395425				marine sediment metagenome		590.14138	doi_chung	SRR3096033
+SRR3096041	PRJNA258022	SAMN04338322			CDPHFDLB-F15M00603F23	Campylobacter jejuni	Campylobacter jejuni Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096042	PRJNA307515	SAMN04382092				soil metagenome	NS-0	590.14138	doi_chung	SRR3096033
+SRR3096030	PRJNA183851	SAMN04217183	Typhimurium		WAPHL-SAL-A00959	Salmonella enterica subsp. enterica serovar Typhimurium	Salmonella enterica subsp. enterica serovar Typhimurium Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096022	PRJNA305242	SAMN04320937			GG	Lacticaseibacillus rhamnosus GG		590.14138	doi_chung	SRR3096033
+SRR3096025	PRJNA308288	SAMN04390293			ARBOR ACRES broilers	Gallus gallus	N1	590.14138	doi_chung	SRR3096033
+SRR3096043	PRJNA307515	SAMN04382092				soil metagenome	NS-100	590.14138	doi_chung	SRR3096033
+SRR3096045	PRJNA307515	SAMN04382092				soil metagenome	S-100	590.14138	doi_chung	SRR3096033
+SRR3096029	PRJNA183851	SAMN04217179	Typhimurium var. 5-		WAPHL-SAL-A00955	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096023	PRJNA308429	SAMN04395424				marine sediment metagenome		590.14138	doi_chung	SRR3096033
+SRR3096037	PRJNA290829	SAMN03938139				Homo sapiens	Lib125174	590.14138	doi_chung	SRR3096033
+SRR3096040	PRJNA289175	SAMN04016268				Homo sapiens	Lib123215	590.14138	doi_chung	SRR3096033
+SRR3096034	PRJNA183851	SAMN04217207	Typhimurium var. 5-		WAPHL-SAL-A00983	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096035	PRJNA183851	SAMN04217220	Saintpaul		WAPHL-SAL-A00996	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096039	PRJNA258022	SAMN04338321			CDPHFDLB-F15M00516E1	Campylobacter jejuni	Campylobacter jejuni Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096044	PRJNA307515	SAMN04382092				soil metagenome	S-0	590.14138	doi_chung	SRR3096033
+SRR3096028	PRJNA183851	SAMN04217222	Saintpaul		WAPHL-SAL-A00998	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096031	PRJNA183851	SAMN04217196	Kentucky		WAPHL-SAL-A00972	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica subsp. enterica serovar Kentucky Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096033	PRJNA183851	SAMN04217206	Montevideo		WAPHL-SAL-A00982	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica subsp. enterica serovar Montevideo Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096036	PRJNA183851	SAMN04217221	Saintpaul		WAPHL-SAL-A00997	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.14138	doi_chung	SRR3096033
+SRR3096038	PRJNA289175	SAMN04015873				Homo sapiens	Lib123769	590.14138	doi_chung	SRR3096033
+SRR3096032	PRJNA183851	SAMN04217205	Typhimurium var. 5-		WAPHL-SAL-A00981	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14138	doi_chung	SRR3096033

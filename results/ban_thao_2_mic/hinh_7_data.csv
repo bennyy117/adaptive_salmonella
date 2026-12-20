@@ -1,0 +1,6 @@
+cach,chac,bo_sot
+allele catalogue rule,0.918273804376027,0.0345622119815668
+"pipeline, baseline objective",0.7619994811035199,0.0403225806451612
+"pipeline, class-weighted objective",0.7593185159560668,0.0218894009216589
+"rule and pipeline, baseline objective",0.7591455504626827,0.0161290322580645
+"rule and pipeline, class-weighted objective",0.7578483092623022,0.0149769585253456

@@ -1,0 +1,209 @@
+antibiotic,measurement_value,evidence,genome_id,measurement_unit,measurement,laboratory_typing_method,measurement_sign,resistant_phenotype
+amoxicillin/clavulanic acid,1.0,Computational Method,590.12892,mg/L,1.0,,,
+ampicillin,1.0,Computational Method,590.12892,mg/L,1.0,,,
+azithromycin,4.0,Computational Method,590.12892,mg/L,4.0,,,
+ceftazidime,4.0,Computational Method,590.12892,mg/L,4.0,,,
+chloramphenicol,8.0,Computational Method,590.12892,mg/L,8.0,,,
+ciprofloxacin,0.015625,Computational Method,590.12892,mg/L,0.015625,,,
+ceftriaxone,0.25,Computational Method,590.12892,mg/L,0.25,,,
+cefotaxime,32.0,Computational Method,590.12892,mg/L,32.0,,,
+sulfisoxazole,32.0,Computational Method,590.12892,mg/L,32.0,,,
+cefoxitin,2.0,Computational Method,590.12892,mg/L,2.0,,,
+gentamicin,0.5,Computational Method,590.12892,mg/L,0.5,,,
+kanamycin,8.0,Computational Method,590.12892,mg/L,8.0,,,
+meropenem,0.125,Computational Method,590.12892,mg/L,0.125,,,
+nalidixic acid,4.0,Computational Method,590.12892,mg/L,4.0,,,
+streptomycin,32.0,Computational Method,590.12892,mg/L,32.0,,,
+tetracycline,4.0,Computational Method,590.12892,mg/L,4.0,,,
+ceftiofur,1.0,Computational Method,590.12892,mg/L,1.0,,,
+amoxicillin/clavulanic acid,1.0,Computational Method,590.12894,mg/L,1.0,,,
+ampicillin,2.0,Computational Method,590.12894,mg/L,2.0,,,
+azithromycin,4.0,Computational Method,590.12894,mg/L,4.0,,,
+ceftazidime,16.0,Computational Method,590.12894,mg/L,16.0,,,
+chloramphenicol,4.0,Computational Method,590.12894,mg/L,4.0,,,
+ciprofloxacin,0.03125,Computational Method,590.12894,mg/L,0.03125,,,
+ceftriaxone,0.25,Computational Method,590.12894,mg/L,0.25,,,
+cefotaxime,32.0,Computational Method,590.12894,mg/L,32.0,,,
+sulfisoxazole,32.0,Computational Method,590.12894,mg/L,32.0,,,
+cefoxitin,2.0,Computational Method,590.12894,mg/L,2.0,,,
+gentamicin,0.5,Computational Method,590.12894,mg/L,0.5,,,
+kanamycin,8.0,Computational Method,590.12894,mg/L,8.0,,,
+meropenem,0.25,Computational Method,590.12894,mg/L,0.25,,,
+nalidixic acid,4.0,Computational Method,590.12894,mg/L,4.0,,,
+streptomycin,32.0,Computational Method,590.12894,mg/L,32.0,,,
+tetracycline,4.0,Computational Method,590.12894,mg/L,4.0,,,
+ceftiofur,1.0,Computational Method,590.12894,mg/L,1.0,,,
+amoxicillin/clavulanic acid,1.0,Computational Method,590.12897,mg/L,1.0,,,
+ampicillin,1.0,Computational Method,590.12897,mg/L,1.0,,,
+azithromycin,4.0,Computational Method,590.12897,mg/L,4.0,,,
+ceftazidime,16.0,Computational Method,590.12897,mg/L,16.0,,,
+chloramphenicol,4.0,Computational Method,590.12897,mg/L,4.0,,,
+ciprofloxacin,0.015625,Computational Method,590.12897,mg/L,0.015625,,,
+ceftriaxone,0.25,Computational Method,590.12897,mg/L,0.25,,,
+cefotaxime,16.0,Computational Method,590.12897,mg/L,16.0,,,
+sulfisoxazole,16.0,Computational Method,590.12897,mg/L,16.0,,,
+cefoxitin,2.0,Computational Method,590.12897,mg/L,2.0,,,
+gentamicin,0.5,Computational Method,590.12897,mg/L,0.5,,,
+kanamycin,8.0,Computational Method,590.12897,mg/L,8.0,,,
+meropenem,0.125,Computational Method,590.12897,mg/L,0.125,,,
+nalidixic acid,2.0,Computational Method,590.12897,mg/L,2.0,,,
+streptomycin,32.0,Computational Method,590.12897,mg/L,32.0,,,
+tetracycline,4.0,Computational Method,590.12897,mg/L,4.0,,,
+ceftiofur,0.5,Computational Method,590.12897,mg/L,0.5,,,
+amoxicillin/clavulanic acid,1.0,Computational Method,590.12898,mg/L,1.0,,,
+ampicillin,2.0,Computational Method,590.12898,mg/L,2.0,,,
+azithromycin,4.0,Computational Method,590.12898,mg/L,4.0,,,
+ceftazidime,16.0,Computational Method,590.12898,mg/L,16.0,,,
+chloramphenicol,4.0,Computational Method,590.12898,mg/L,4.0,,,
+ciprofloxacin,0.03125,Computational Method,590.12898,mg/L,0.03125,,,
+ceftriaxone,0.25,Computational Method,590.12898,mg/L,0.25,,,
+cefotaxime,32.0,Computational Method,590.12898,mg/L,32.0,,,
+sulfisoxazole,32.0,Computational Method,590.12898,mg/L,32.0,,,
+cefoxitin,2.0,Computational Method,590.12898,mg/L,2.0,,,
+gentamicin,0.5,Computational Method,590.12898,mg/L,0.5,,,
+kanamycin,8.0,Computational Method,590.12898,mg/L,8.0,,,
+meropenem,0.25,Computational Method,590.12898,mg/L,0.25,,,
+nalidixic acid,4.0,Computational Method,590.12898,mg/L,4.0,,,
+streptomycin,32.0,Computational Method,590.12898,mg/L,32.0,,,
+tetracycline,4.0,Computational Method,590.12898,mg/L,4.0,,,
+ceftiofur,1.0,Computational Method,590.12898,mg/L,1.0,,,
+ceftiofur,0.5,Laboratory Method,590.12892,mg/L,0.5,Broth dilution,,
+ceftriaxone,16,Laboratory Method,590.12894,mg/L,16,Broth dilution,,
+chloramphenicol,4,Laboratory Method,590.12892,mg/L,4,Broth dilution,,
+azithromycin,4,Laboratory Method,590.12897,mg/L,4,Broth dilution,,
+chloramphenicol,4,Laboratory Method,590.12897,mg/L,4,Broth dilution,,
+ampicillin,32,Laboratory Method,590.12894,mg/L,>32,Broth dilution,>,
+kanamycin,8,Laboratory Method,590.12898,mg/L,<=8,Broth dilution,<=,
+amoxicillin/clavulanic acid,1,Laboratory Method,590.12892,mg/L,<=1,Broth dilution,<=,
+ceftriaxone,0.25,Laboratory Method,590.12892,mg/L,<=0.25,Broth dilution,<=,
+tetracycline,4,Laboratory Method,590.12898,mg/L,<=4,Broth dilution,<=,
+tetracycline,32,Laboratory Method,590.12894,mg/L,>32,Broth dilution,>,
+ciprofloxacin,0.015,Laboratory Method,590.12897,mg/L,<=0.015,Broth dilution,<=,
+trimethoprim/sulfamethoxazole,0.12,Laboratory Method,590.12892,mg/L,<=0.12,Broth dilution,<=,
+amoxicillin/clavulanic acid,1,Laboratory Method,590.12898,mg/L,<=1,Broth dilution,<=,
+nalidixic acid,2,Laboratory Method,590.12897,mg/L,2,Broth dilution,,
+nalidixic acid,2,Laboratory Method,590.12892,mg/L,2,Broth dilution,,
+ciprofloxacin,0.015,Laboratory Method,590.12898,mg/L,<=0.015,Broth dilution,<=,
+azithromycin,2,Laboratory Method,590.12894,mg/L,2,Broth dilution,,
+tetracycline,4,Laboratory Method,590.12892,mg/L,<=4,Broth dilution,<=,
+ampicillin,1,Laboratory Method,590.12898,mg/L,<=1,Broth dilution,<=,
+ceftriaxone,0.25,Laboratory Method,590.12898,mg/L,<=0.25,Broth dilution,<=,
+trimethoprim/sulfamethoxazole,0.12,Laboratory Method,590.12898,mg/L,<=0.12,Broth dilution,<=,
+cefoxitin,2,Laboratory Method,590.12892,mg/L,2,Broth dilution,,
+cefoxitin,2,Laboratory Method,590.12897,mg/L,2,Broth dilution,,
+gentamicin,0.25,Laboratory Method,590.12898,mg/L,<=0.25,Broth dilution,<=,
+gentamicin,0.25,Laboratory Method,590.12897,mg/L,<=0.25,Broth dilution,<=,
+amoxicillin/clavulanic acid,32,Laboratory Method,590.12894,mg/L,>32,Broth dilution,>,
+sulfisoxazole,16,Laboratory Method,590.12898,mg/L,<=16,Broth dilution,<=,
+sulfisoxazole,256,Laboratory Method,590.12894,mg/L,>256,Broth dilution,>,
+cefoxitin,2,Laboratory Method,590.12898,mg/L,2,Broth dilution,,
+kanamycin,8,Laboratory Method,590.12894,mg/L,<=8,Broth dilution,<=,
+ampicillin,1,Laboratory Method,590.12892,mg/L,<=1,Broth dilution,<=,
+gentamicin,0.25,Laboratory Method,590.12892,mg/L,<=0.25,Broth dilution,<=,
+chloramphenicol,4,Laboratory Method,590.12894,mg/L,4,Broth dilution,,
+kanamycin,8,Laboratory Method,590.12897,mg/L,<=8,Broth dilution,<=,
+nalidixic acid,2,Laboratory Method,590.12898,mg/L,2,Broth dilution,,
+ceftiofur,8,Laboratory Method,590.12894,mg/L,>8,Broth dilution,>,
+amoxicillin/clavulanic acid,1,Laboratory Method,590.12897,mg/L,<=1,Broth dilution,<=,
+sulfisoxazole,16,Laboratory Method,590.12897,mg/L,<=16,Broth dilution,<=,
+ceftiofur,0.5,Laboratory Method,590.12897,mg/L,0.5,Broth dilution,,
+sulfisoxazole,16,Laboratory Method,590.12892,mg/L,<=16,Broth dilution,<=,
+tetracycline,4,Laboratory Method,590.12897,mg/L,<=4,Broth dilution,<=,
+ciprofloxacin,0.015,Laboratory Method,590.12894,mg/L,<=0.015,Broth dilution,<=,
+chloramphenicol,4,Laboratory Method,590.12898,mg/L,4,Broth dilution,,
+trimethoprim/sulfamethoxazole,0.12,Laboratory Method,590.12894,mg/L,<=0.12,Broth dilution,<=,
+ciprofloxacin,0.015,Laboratory Method,590.12892,mg/L,<=0.015,Broth dilution,<=,
+gentamicin,0.25,Laboratory Method,590.12894,mg/L,<=0.25,Broth dilution,<=,
+azithromycin,4,Laboratory Method,590.12898,mg/L,4,Broth dilution,,
+ampicillin,1,Laboratory Method,590.12897,mg/L,<=1,Broth dilution,<=,
+nalidixic acid,4,Laboratory Method,590.12894,mg/L,4,Broth dilution,,
+cefoxitin,32,Laboratory Method,590.12894,mg/L,>32,Broth dilution,>,
+kanamycin,8,Laboratory Method,590.12892,mg/L,<=8,Broth dilution,<=,
+ceftriaxone,0.25,Laboratory Method,590.12897,mg/L,<=0.25,Broth dilution,<=,
+ceftiofur,0.5,Laboratory Method,590.12898,mg/L,0.5,Broth dilution,,
+trimethoprim/sulfamethoxazole,0.12,Laboratory Method,590.12897,mg/L,<=0.12,Broth dilution,<=,
+azithromycin,4,Laboratory Method,590.12892,mg/L,4,Broth dilution,,
+amoxicillin/clavulanic acid,,Computational Method,590.12892,,,,,Susceptible
+ampicillin,,Computational Method,590.12892,,,,,Susceptible
+azithromycin,,Computational Method,590.12892,,,,,Susceptible
+chloramphenicol,,Computational Method,590.12892,,,,,Susceptible
+ciprofloxacin,,Computational Method,590.12892,,,,,Susceptible
+ceftriaxone,,Computational Method,590.12892,,,,,Susceptible
+cefotaxime,,Computational Method,590.12892,,,,,Susceptible
+sulfisoxazole,,Computational Method,590.12892,,,,,Susceptible
+cefoxitin,,Computational Method,590.12892,,,,,Susceptible
+gentamicin,,Computational Method,590.12892,,,,,Susceptible
+kanamycin,,Computational Method,590.12892,,,,,Susceptible
+nalidixic acid,,Computational Method,590.12892,,,,,Susceptible
+pefloxacin,,Computational Method,590.12892,,,,,Susceptible
+sulfamethoxazole,,Computational Method,590.12892,,,,,Susceptible
+spectinomycin,,Computational Method,590.12892,,,,,Susceptible
+streptomycin,,Computational Method,590.12892,,,,,Susceptible
+tetracycline,,Computational Method,590.12892,,,,,Susceptible
+ceftiofur,,Computational Method,590.12892,,,,,Susceptible
+trimethoprim,,Computational Method,590.12892,,,,,Susceptible
+amoxicillin/clavulanic acid,,Computational Method,590.12894,,,,,Susceptible
+ampicillin,,Computational Method,590.12894,,,,,Susceptible
+azithromycin,,Computational Method,590.12894,,,,,Susceptible
+chloramphenicol,,Computational Method,590.12894,,,,,Susceptible
+ciprofloxacin,,Computational Method,590.12894,,,,,Susceptible
+ceftriaxone,,Computational Method,590.12894,,,,,Susceptible
+cefotaxime,,Computational Method,590.12894,,,,,Susceptible
+sulfisoxazole,,Computational Method,590.12894,,,,,Susceptible
+cefoxitin,,Computational Method,590.12894,,,,,Susceptible
+gentamicin,,Computational Method,590.12894,,,,,Susceptible
+kanamycin,,Computational Method,590.12894,,,,,Susceptible
+nalidixic acid,,Computational Method,590.12894,,,,,Susceptible
+pefloxacin,,Computational Method,590.12894,,,,,Susceptible
+sulfamethoxazole,,Computational Method,590.12894,,,,,Susceptible
+spectinomycin,,Computational Method,590.12894,,,,,Susceptible
+streptomycin,,Computational Method,590.12894,,,,,Susceptible
+tetracycline,,Computational Method,590.12894,,,,,Susceptible
+ceftiofur,,Computational Method,590.12894,,,,,Susceptible
+trimethoprim,,Computational Method,590.12894,,,,,Susceptible
+amoxicillin/clavulanic acid,,Computational Method,590.12897,,,,,Susceptible
+ampicillin,,Computational Method,590.12897,,,,,Susceptible
+azithromycin,,Computational Method,590.12897,,,,,Susceptible
+chloramphenicol,,Computational Method,590.12897,,,,,Susceptible
+ciprofloxacin,,Computational Method,590.12897,,,,,Susceptible
+ceftriaxone,,Computational Method,590.12897,,,,,Susceptible
+cefotaxime,,Computational Method,590.12897,,,,,Susceptible
+sulfisoxazole,,Computational Method,590.12897,,,,,Susceptible
+cefoxitin,,Computational Method,590.12897,,,,,Susceptible
+gentamicin,,Computational Method,590.12897,,,,,Susceptible
+kanamycin,,Computational Method,590.12897,,,,,Susceptible
+nalidixic acid,,Computational Method,590.12897,,,,,Susceptible
+pefloxacin,,Computational Method,590.12897,,,,,Susceptible
+sulfamethoxazole,,Computational Method,590.12897,,,,,Susceptible
+spectinomycin,,Computational Method,590.12897,,,,,Susceptible
+streptomycin,,Computational Method,590.12897,,,,,Susceptible
+tetracycline,,Computational Method,590.12897,,,,,Susceptible
+ceftiofur,,Computational Method,590.12897,,,,,Susceptible
+trimethoprim,,Computational Method,590.12897,,,,,Susceptible
+amoxicillin/clavulanic acid,,Computational Method,590.12898,,,,,Susceptible
+ampicillin,,Computational Method,590.12898,,,,,Susceptible
+azithromycin,,Computational Method,590.12898,,,,,Susceptible
+chloramphenicol,,Computational Method,590.12898,,,,,Susceptible
+ciprofloxacin,,Computational Method,590.12898,,,,,Susceptible
+ceftriaxone,,Computational Method,590.12898,,,,,Susceptible
+cefotaxime,,Computational Method,590.12898,,,,,Susceptible
+sulfisoxazole,,Computational Method,590.12898,,,,,Susceptible
+cefoxitin,,Computational Method,590.12898,,,,,Susceptible
+gentamicin,,Computational Method,590.12898,,,,,Susceptible
+kanamycin,,Computational Method,590.12898,,,,,Susceptible
+nalidixic acid,,Computational Method,590.12898,,,,,Susceptible
+pefloxacin,,Computational Method,590.12898,,,,,Susceptible
+sulfamethoxazole,,Computational Method,590.12898,,,,,Susceptible
+spectinomycin,,Computational Method,590.12898,,,,,Susceptible
+streptomycin,,Computational Method,590.12898,,,,,Susceptible
+tetracycline,,Computational Method,590.12898,,,,,Susceptible
+ceftiofur,,Computational Method,590.12898,,,,,Susceptible
+trimethoprim,,Computational Method,590.12898,,,,,Susceptible
+trimethoprim/sulfamethoxazole,0.125,Computational Method,590.12892,mg/L,0.125,,,
+trimethoprim/sulfamethoxazole,0.125,Computational Method,590.12894,mg/L,0.125,,,
+trimethoprim/sulfamethoxazole,0.125,Computational Method,590.12897,mg/L,0.125,,,
+trimethoprim/sulfamethoxazole,0.125,Computational Method,590.12898,mg/L,0.125,,,
+trimethoprim/sulfamethoxazole,,Computational Method,590.12892,,,,,Susceptible
+trimethoprim/sulfamethoxazole,,Computational Method,590.12894,,,,,Susceptible
+trimethoprim/sulfamethoxazole,,Computational Method,590.12897,,,,,Susceptible
+trimethoprim/sulfamethoxazole,,Computational Method,590.12898,,,,,Susceptible

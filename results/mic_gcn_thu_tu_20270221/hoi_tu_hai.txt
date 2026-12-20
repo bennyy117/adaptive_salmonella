@@ -1,0 +1,8 @@
+gcn, lam 1.0, thuoc ngoai nghien cuu; log hop ly giu lai theo so buoc toi da
+  ampicillin    Infantis   1500 buoc: -0.8861 (1500 buoc, grad 4.7e-02)  3000 buoc: -0.9226 (3000 buoc, grad 6.9e-03)  6000 buoc: -0.9227 (4304 buoc, grad 7.5e-05)
+  ampicillin    Kentucky   1500 buoc: -0.5459 (1500 buoc, grad 2.5e-01)  3000 buoc: -0.5506 (3000 buoc, grad 1.1e-01)  6000 buoc: -0.5510 (6000 buoc, grad 5.2e-02)
+  ampicillin    Newport    1500 buoc: -0.3057 (1500 buoc, grad 1.2e-01)  3000 buoc: -0.3173 (3000 buoc, grad 7.0e-02)  6000 buoc: -0.3381 (6000 buoc, grad 1.3e-02)
+  tetracycline  Infantis   1500 buoc: -0.2045 (1500 buoc, grad 8.2e-03)  3000 buoc: -0.2046 (3000 buoc, grad 3.0e-04)  6000 buoc: -0.2046 (4510 buoc, grad 6.7e-05)
+  tetracycline  Kentucky   1500 buoc: -0.1065 (1500 buoc, grad 4.9e-03)  3000 buoc: -0.1065 (2427 buoc, grad 1.0e-04)  6000 buoc: -0.1065 (2427 buoc, grad 1.0e-04)
+  tetracycline  Newport    1500 buoc: -0.0588 (1500 buoc, grad 6.0e-03)  3000 buoc: -0.0588 (3000 buoc, grad 5.3e-04)  6000 buoc: -0.0588 (5154 buoc, grad 4.7e-05)
+trung binh: 1500 buoc -0.3513  3000 buoc -0.3601  6000 buoc -0.3636

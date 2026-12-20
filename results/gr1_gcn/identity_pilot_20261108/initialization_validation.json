@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "backbone_parameters_bitwise_equal": true,
+  "dropout_rng_preserved": true,
+  "n_train_graphs_compared": 32,
+  "maximum_initial_logit_difference": 0.0
+}

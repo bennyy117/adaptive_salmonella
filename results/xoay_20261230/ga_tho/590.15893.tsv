@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR1299220	PRJNA215333	SAMN02646777	Kentucky		MDH-2014-0003	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. MDH-2014-0003 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299228	PRJNA247490	SAMN02781586				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299230	PRJNA247490	SAMN02781587				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299218	PRJNA183851	SAMN02640907	Newport		WAPHL-SAL-A00344	Salmonella enterica subsp. enterica serovar Newport	Salmonella enterica str. WAPHL-SAL-A00344 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299219	PRJNA183851	SAMN02640918	Montevideo		WAPHL-SAL-A00355	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica str. WAPHL-SAL-A00355 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299213	PRJNA248471	SAMN02798697			missing	Macaria distribuaria	GNV12-0029_CAGATC_R1	590.15893	doi_chung	SRR1299219
+SRR1299215	PRJNA227458	SAMN02742629	Enteritidis		NY-swgs1263	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. NY-swgs1263 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299222	PRJNA247490	SAMN02781583				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299231	PRJNA247490	SAMN02781600				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299207	PRJNA248305	SAMN02799182				fish metagenome		590.15893	doi_chung	SRR1299219
+SRR1299209	PRJNA248471	SAMN02798720			missing	Zeuzerodes maculata	FG12-0079_AGTTCC_R1	590.15893	doi_chung	SRR1299219
+SRR1299217	PRJNA248471	SAMN02798766			missing	Megalopyge tharops	FG12-0024_CTTGTA_R1	590.15893	doi_chung	SRR1299219
+SRR1299223	PRJNA247490	SAMN02781596				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299224	PRJNA247490	SAMN02781584				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299208	PRJNA248471	SAMN02798763			missing	Dalcera abrasa	FG12-0035_CTTGTA_R1	590.15893	doi_chung	SRR1299219
+SRR1299210	PRJNA248471	SAMN02798717			missing	Lantanophaga pusillidactylus	GNV12-0027_GCCAAT_R1	590.15893	doi_chung	SRR1299219
+SRR1299225	PRJNA247490	SAMN02781597				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299227	PRJNA247490	SAMN02781598				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299229	PRJNA247490	SAMN02781599				human oral metagenome		590.15893	doi_chung	SRR1299219
+SRR1299216	PRJNA183848	SAMN02766957	Typhimurium var. 5-		FL-NRM012	Salmonella enterica subsp. enterica	Salmonella enterica str. FL-NRM012 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299211	PRJNA248471	SAMN02798716			missing	Semomesia capanea	FG12-0077_AGTCAA_R1	590.15893	doi_chung	SRR1299219
+SRR1299212	PRJNA248471	SAMN02798705			missing	Lacosoma ludolpha	FG12-0046B_AGTTCC_R1	590.15893	doi_chung	SRR1299219
+SRR1299214	PRJNA248471	SAMN02798694			missing	Morpheis mathani	FG12-0022_CCGTCC_R1	590.15893	doi_chung	SRR1299219
+SRR1299221	PRJNA215333	SAMN02646811	Worthington		MDH-2014-00037	Salmonella enterica subsp. enterica serovar Worthington	Salmonella enterica str. MDH-2014-0037 shotgun	590.15893	doi_chung	SRR1299219
+SRR1299226	PRJNA247490	SAMN02781585				human oral metagenome		590.15893	doi_chung	SRR1299219

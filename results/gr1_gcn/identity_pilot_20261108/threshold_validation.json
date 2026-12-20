@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "metric_cases": 8,
+  "prediction_instances": 3732,
+  "test_prediction_instances": 0,
+  "output_sha256": {
+    "threshold_config.json": "91414320cb2884c349e72c755857c00317d51597af112bf5a9fa6910e6397a96",
+    "threshold_metrics.csv": "b5b69052fad1a15809fbc1fb2093bb2582cdff1ba7712446fd9d2015097fdb3d",
+    "threshold_predictions.csv.gz": "2628df38a5b8887f2ae8294d9d701b70241d76fae9e29afecb8efb7df3e96752"
+  }
+}

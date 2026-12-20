@@ -1,0 +1,2 @@
+bo gen: 83 | doc ung ho tren moi kb o mot ban sao: trung vi 139.7, thap nhat 52.6, phan vi 10 80.0
+nguong vet 3 doc cho gene 1 kb: o bo gen trung vi phat hien duoc ti le te bao 0.0215, o bo gen yeu nhat 0.0571

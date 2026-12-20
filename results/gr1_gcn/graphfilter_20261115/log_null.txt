@@ -1,0 +1,37 @@
+configuration under test: {'theta': 0, 'weight': 'unweighted', 'k': 1, 'form': 'filtered'}
+real graph (theta 0, unweighted, k 1, filtered, 19461 edges): mean dAP +0.0196
+  null 5/50: mean +0.0399, max +0.0554
+  null 10/50: mean +0.0460, max +0.0641
+  null 15/50: mean +0.0450, max +0.0641
+  null 20/50: mean +0.0446, max +0.0641
+  null 25/50: mean +0.0455, max +0.0641
+  null 30/50: mean +0.0463, max +0.0641
+  null 35/50: mean +0.0476, max +0.0688
+  null 40/50: mean +0.0485, max +0.0688
+  null 45/50: mean +0.0495, max +0.0693
+  null 50/50: mean +0.0494, max +0.0693
+{
+  "config": {
+    "theta": 0,
+    "weight": "unweighted",
+    "k": 1,
+    "form": "filtered"
+  },
+  "n_edges": 19461,
+  "real_mean_d_ap": 0.01961370750529317,
+  "real_per_drug": [
+    0.041281536513203626,
+    0.0012293258566051658,
+    0.05111213237857989,
+    0.007567175516157026,
+    -0.0031216327380798625
+  ],
+  "null_draws": 50,
+  "null_mean": 0.04940454814062167,
+  "null_sd": 0.010934507524486603,
+  "null_max": 0.06933827713306187,
+  "null_p95": 0.06505069918397455,
+  "empirical_p": 1.0,
+  "verdict": "smoothing helps; topology not demonstrated"
+}
+stage3 1346s

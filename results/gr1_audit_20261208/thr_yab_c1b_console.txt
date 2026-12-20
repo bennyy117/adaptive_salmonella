@@ -1,0 +1,12 @@
+==================== A. moi bo gen, lang gieng gan nhat trong tap huan luyen: chia ngau nhien 5 phan so voi khac thoi ky
+  kiem tren cu: trung vi NN, chia ngau nhien (50 hat) 0.0719 [0.0696; 0.0760] | khac thoi ky (du co) 0.1125 | xa them x1.565 (+0.0406)
+  kiem tren moi: trung vi NN, chia ngau nhien (50 hat) 0.1257 [0.1231; 0.1279] | khac thoi ky (du co) 0.1641 | xa them x1.306 (+0.0384)
+
+==================== B. cung co dam may (454): lang gieng cung thoi ky (bo chinh no) so voi khac thoi ky
+  cu : toi bo gen CU khac (453) 0.0739 | toi dam may MOI (454) 0.1231 | x1.667
+  moi: toi bo gen MOI khac (~454) 0.1416 | toi dam may CU (454) 0.1641 | x1.159
+
+==================== C. rieng cac o KHANG: lang gieng KHANG gan nhat trong tap huan luyen
+   (chia ngau nhien 5 phan theo tung thuoc, 30 hat; so voi dam may khang cua thoi ky kia)
+  o khang thoi ky cu (413 o): NN khang, chia ngau nhien 0.1059 | khac thoi ky 0.1683 | xa them x1.589 (+0.0624)
+  o khang thoi ky moi (508 o): NN khang, chia ngau nhien 0.1503 | khac thoi ky 0.1797 | xa them x1.195 (+0.0294)

@@ -1,0 +1,144 @@
+    nalidixic acid       Anatum       phu=0.9605 rong=2.011 chac=0.9944
+    nalidixic acid       Enteritidis  phu=0.9224 rong=2.029 chac=1.0000
+    nalidixic acid       Heidelberg   phu=0.9181 rong=2.576 chac=0.9006
+    nalidixic acid       Infantis     phu=0.9576 rong=2.814 chac=0.9297
+    nalidixic acid       Kentucky     phu=0.9755 rong=3.371 chac=0.7796
+    nalidixic acid       Montevideo   phu=0.7934 rong=1.983 chac=1.0000
+    nalidixic acid       Newport      phu=0.9500 rong=2.913 chac=0.9875
+    nalidixic acid       Saintpaul    phu=0.8333 rong=2.176 chac=0.9438
+  nalidixic acid               (200s)
+    azithromycin         Anatum       phu=0.9872 rong=2.814 chac=nan
+    azithromycin         Enteritidis  phu=0.9790 rong=2.035 chac=nan
+    azithromycin         Heidelberg   phu=1.0000 rong=3.208 chac=nan
+    azithromycin         Infantis     phu=0.7850 rong=2.065 chac=nan
+    azithromycin         Kentucky     phu=0.8936 rong=2.367 chac=nan
+    azithromycin         Montevideo   phu=0.9677 rong=2.823 chac=nan
+    azithromycin         Newport      phu=0.9808 rong=3.904 chac=nan
+    azithromycin         Saintpaul    phu=0.9709 rong=2.786 chac=nan
+  azithromycin                 (30s)
+    amoxicillin/clavulan Enteritidis  phu=0.9688 rong=3.688 chac=0.9306
+    amoxicillin/clavulan Heidelberg   phu=0.9485 rong=6.289 chac=0.1775
+    amoxicillin/clavulan Infantis     phu=0.7000 rong=3.900 chac=0.8061
+    amoxicillin/clavulan Kentucky     phu=1.0000 rong=5.810 chac=0.6571
+    amoxicillin/clavulan Saintpaul    phu=0.9808 rong=6.601 chac=0.4142
+  amoxicillin/clavulanic acid  (24s)
+    chloramphenicol      Anatum       phu=0.8427 rong=1.197 chac=1.0000
+    chloramphenicol      Enteritidis  phu=0.9878 rong=1.967 chac=0.9959
+    chloramphenicol      Heidelberg   phu=0.9881 rong=2.766 chac=0.8772
+    chloramphenicol      Infantis     phu=0.9151 rong=1.887 chac=0.8281
+    chloramphenicol      Kentucky     phu=0.9394 rong=2.242 chac=0.9102
+    chloramphenicol      Montevideo   phu=0.8908 rong=1.235 chac=0.9752
+    chloramphenicol      Newport      phu=0.9778 rong=1.956 chac=0.5625
+    chloramphenicol      Saintpaul    phu=0.9734 rong=2.278 chac=0.9763
+  chloramphenicol              (76s)
+    ciprofloxacin        Anatum       phu=0.8696 rong=3.739 chac=0.9944
+    ciprofloxacin        Enteritidis  phu=1.0000 rong=5.986 chac=0.0612
+    ciprofloxacin        Heidelberg   phu=0.9375 rong=4.625 chac=0.4532
+    ciprofloxacin        Infantis     phu=0.8444 rong=3.000 chac=0.9219
+    ciprofloxacin        Montevideo   phu=1.0000 rong=2.500 chac=0.9587
+    ciprofloxacin        Saintpaul    phu=1.0000 rong=7.540 chac=0.1154
+  ciprofloxacin                (20s)
+    gentamicin           Anatum       phu=0.9574 rong=2.691 chac=0.9551
+    gentamicin           Enteritidis  phu=0.9603 rong=2.063 chac=0.9918
+    gentamicin           Heidelberg   phu=0.9947 rong=6.638 chac=0.4152
+    gentamicin           Infantis     phu=0.9405 rong=3.214 chac=0.7578
+    gentamicin           Kentucky     phu=1.0000 rong=3.913 chac=0.8857
+    gentamicin           Montevideo   phu=0.8077 rong=2.788 chac=0.7603
+    gentamicin           Newport      phu=0.9344 rong=3.705 chac=0.5125
+    gentamicin           Saintpaul    phu=0.9381 rong=3.171 chac=0.7219
+  gentamicin                   (53s)
+    ceftiofur            Anatum       phu=0.9191 rong=1.728 chac=nan
+    ceftiofur            Enteritidis  phu=0.9547 rong=1.942 chac=nan
+    ceftiofur            Heidelberg   phu=0.9805 rong=2.380 chac=nan
+    ceftiofur            Infantis     phu=0.9238 rong=2.000 chac=nan
+    ceftiofur            Kentucky     phu=0.9810 rong=2.295 chac=nan
+    ceftiofur            Montevideo   phu=0.9569 rong=1.974 chac=nan
+    ceftiofur            Newport      phu=0.9524 rong=1.929 chac=nan
+    ceftiofur            Saintpaul    phu=0.9606 rong=2.200 chac=nan
+  ceftiofur                    (71s)
+    cefoxitin            Anatum       phu=0.8902 rong=2.092 chac=0.9719
+    cefoxitin            Enteritidis  phu=0.9672 rong=2.012 chac=0.9918
+    cefoxitin            Heidelberg   phu=0.8193 rong=2.084 chac=0.8246
+    cefoxitin            Infantis     phu=0.8378 rong=2.000 chac=0.8516
+    cefoxitin            Kentucky     phu=0.9367 rong=3.274 chac=0.8367
+    cefoxitin            Montevideo   phu=0.9828 rong=3.612 chac=0.9587
+    cefoxitin            Newport      phu=0.9583 rong=2.083 chac=0.5443
+    cefoxitin            Saintpaul    phu=0.9367 rong=3.238 chac=0.8609
+  cefoxitin                    (49s)
+    sulfisoxazole        Anatum       phu=0.9481 rong=1.974 chac=0.9829
+    sulfisoxazole        Enteritidis  phu=0.9565 rong=1.957 chac=0.9912
+    sulfisoxazole        Heidelberg   phu=0.8917 rong=3.178 chac=0.7032
+    sulfisoxazole        Infantis     phu=0.9394 rong=1.939 chac=0.7698
+    sulfisoxazole        Kentucky     phu=0.9837 rong=3.168 chac=0.8025
+    sulfisoxazole        Montevideo   phu=0.6389 rong=1.819 chac=0.8609
+    sulfisoxazole        Newport      phu=0.9032 rong=1.968 chac=0.5147
+    sulfisoxazole        Saintpaul    phu=0.9419 rong=2.158 chac=0.7993
+  sulfisoxazole                (21s)
+   dac_trung                        thuoc         cham nhanh  so_muc  n_te  n_te_all  ngoai_luoi       phu      rong  tron_luoi        vd  n_khang      chac  so_chac  bo_sot_so    bo_sot
+0          X               nalidixic acid       Anatum     R       8   177       178           0  0.960452  2.011299   0.000000  0.005618      3.0  0.994382    177.0        2.0  0.666667
+1          X               nalidixic acid  Enteritidis     R       8   245       245           0  0.922449  2.028571   0.000000  0.000000      0.0  1.000000    245.0        0.0       NaN
+2          X               nalidixic acid   Heidelberg     R       8   342       342           0  0.918129  2.576023   0.096491  0.096491      0.0  0.900585    308.0        0.0       NaN
+3          X               nalidixic acid     Infantis     R       7   118       128           0  0.957627  2.813559   0.000000  0.062500     10.0  0.929688    119.0        1.0  0.100000
+4          X               nalidixic acid     Kentucky     R       7   245       245           1  0.975510  3.371429   0.028571  0.028571      0.0  0.779592    191.0        0.0       NaN
+5          X               nalidixic acid   Montevideo     R       8   121       121           0  0.793388  1.983471   0.000000  0.000000      0.0  1.000000    121.0        0.0       NaN
+6          X               nalidixic acid      Newport     R       8    80        80           0  0.950000  2.912500   0.000000  0.012500      2.0  0.987500     79.0        1.0  0.500000
+7          X               nalidixic acid    Saintpaul     R       8   330       338           0  0.833333  2.175758   0.000000  0.020710      8.0  0.943787    319.0        0.0  0.000000
+8          X                 azithromycin       Anatum     R       6   156       156           0  0.987179  2.814103   0.000000  0.000000      NaN       NaN      NaN        NaN       NaN
+9          X                 azithromycin  Enteritidis     R       6   143       143           0  0.979021  2.034965   0.000000  0.000000      NaN       NaN      NaN        NaN       NaN
+10         X                 azithromycin   Heidelberg     R       6   149       149           0  1.000000  3.208054   0.100671  0.100671      NaN       NaN      NaN        NaN       NaN
+11         X                 azithromycin     Infantis     R       6   107       108           0  0.785047  2.065421   0.018692  0.009259      NaN       NaN      NaN        NaN       NaN
+12         X                 azithromycin     Kentucky     R       5   188       189           6  0.893617  2.367021   0.106383  0.052910      NaN       NaN      NaN        NaN       NaN
+13         X                 azithromycin   Montevideo     R       5    62        63           0  0.967742  2.822581   0.000000  0.000000      NaN       NaN      NaN        NaN       NaN
+14         X                 azithromycin      Newport     R       6    52        52           0  0.980769  3.903846   0.307692  0.250000      NaN       NaN      NaN        NaN       NaN
+15         X                 azithromycin    Saintpaul     R       6   103       103           0  0.970874  2.786408   0.000000  0.000000      NaN       NaN      NaN        NaN       NaN
+16         X  amoxicillin/clavulanic acid  Enteritidis     R       7    32       245           0  0.968750  3.687500   0.000000  0.008163      4.0  0.930612    228.0        1.0  0.250000
+17         X  amoxicillin/clavulanic acid   Heidelberg     R       7    97       338           0  0.948454  6.288660   0.804124  0.677515     38.0  0.177515     60.0        0.0  0.000000
+18         X  amoxicillin/clavulanic acid     Infantis     R       7    20        98           0  0.700000  3.900000   0.100000  0.132653     11.0  0.806122     79.0        0.0  0.000000
+19         X  amoxicillin/clavulanic acid     Kentucky     R       7    21       245           0  1.000000  5.809524   0.476190  0.330612     40.0  0.657143    161.0        0.0  0.000000
+20         X  amoxicillin/clavulanic acid    Saintpaul     R       7   208       338           0  0.980769  6.600962   0.841346  0.082840     17.0  0.414201    140.0        0.0  0.000000
+21         X              chloramphenicol       Anatum     R       6   178       178           0  0.842697  1.196629   0.000000  0.000000      0.0  1.000000    178.0        0.0       NaN
+22         X              chloramphenicol  Enteritidis     R       6   245       245           0  0.987755  1.967347   0.000000  0.004082      0.0  0.995918    244.0        0.0       NaN
+23         X              chloramphenicol   Heidelberg     R       6   337       342           0  0.988131  2.765579   0.115727  0.122807      7.0  0.877193    300.0        0.0  0.000000
+24         X              chloramphenicol     Infantis     R       6   106       128           0  0.915094  1.886792   0.000000  0.171875     22.0  0.828125    106.0        0.0  0.000000
+25         X              chloramphenicol     Kentucky     R       5   231       245           0  0.939394  2.242424   0.103896  0.081633      0.0  0.910204    223.0        0.0       NaN
+26         X              chloramphenicol   Montevideo     R       6   119       121           0  0.890756  1.235294   0.000000  0.016529      2.0  0.975207    118.0        0.0  0.000000
+27         X              chloramphenicol      Newport     R       6    45        80           0  0.977778  1.955556   0.000000  0.437500     35.0  0.562500     45.0        0.0  0.000000
+28         X              chloramphenicol    Saintpaul     R       6   338       338           0  0.973373  2.278107   0.023669  0.023669      0.0  0.976331    330.0        0.0       NaN
+29         X                ciprofloxacin       Anatum     R       8    23       178           0  0.869565  3.739130   0.304348  0.005618      1.0  0.994382    177.0        1.0  1.000000
+30         X                ciprofloxacin  Enteritidis     R       8   147       245           0  1.000000  5.986395   0.000000  0.000000      0.0  0.061224     15.0        0.0       NaN
+31         X                ciprofloxacin   Heidelberg     R       8    32       342           0  0.937500  4.625000   0.250000  0.546784      0.0  0.453216    155.0        0.0       NaN
+32         X                ciprofloxacin     Infantis     R       8    45       128           0  0.844444  3.000000   0.155556  0.078125      0.0  0.921875    118.0        0.0       NaN
+33         X                ciprofloxacin   Montevideo     R       8    20       121           0  1.000000  2.500000   0.000000  0.016529      0.0  0.958678    116.0        0.0       NaN
+34         X                ciprofloxacin    Saintpaul     R       8    50       338           0  1.000000  7.540000   0.540000  0.443787      1.0  0.115385     39.0        0.0  0.000000
+35         X                   gentamicin       Anatum     R       8    94       178           0  0.957447  2.691489   0.000000  0.039326      7.0  0.955056    170.0        0.0  0.000000
+36         X                   gentamicin  Enteritidis     R       8   126       245           0  0.960317  2.063492   0.000000  0.008163      1.0  0.991837    243.0        1.0  1.000000
+37         X                   gentamicin   Heidelberg     R       8   188       342           0  0.994681  6.638298   0.239362  0.385965    123.0  0.415205    142.0        1.0  0.008130
+38         X                   gentamicin     Infantis     R       8    84       128           0  0.940476  3.214286   0.011905  0.171875     20.0  0.757812     97.0        0.0  0.000000
+39         X                   gentamicin     Kentucky     R       8   183       245           0  1.000000  3.912568   0.098361  0.073469      9.0  0.885714    217.0        0.0  0.000000
+40         X                   gentamicin   Montevideo     R       8   104       121           0  0.807692  2.788462   0.000000  0.239669     13.0  0.760331     92.0        1.0  0.076923
+41         X                   gentamicin      Newport     R       8    61        80           0  0.934426  3.704918   0.000000  0.062500      5.0  0.512500     41.0        0.0  0.000000
+42         X                   gentamicin    Saintpaul     R       8   210       338           0  0.938095  3.171429   0.095238  0.210059     78.0  0.721893    244.0        2.0  0.025641
+43         X                    ceftiofur       Anatum     R       7   173       178           0  0.919075  1.728324   0.000000  0.028090      NaN       NaN      NaN        NaN       NaN
+44         X                    ceftiofur  Enteritidis     R       7   243       245           0  0.954733  1.942387   0.000000  0.008163      NaN       NaN      NaN        NaN       NaN
+45         X                    ceftiofur   Heidelberg     R       7   308       342           0  0.980519  2.379870   0.077922  0.187135      NaN       NaN      NaN        NaN       NaN
+46         X                    ceftiofur     Infantis     R       7   105       127           0  0.923810  2.000000   0.000000  0.133858      NaN       NaN      NaN        NaN       NaN
+47         X                    ceftiofur     Kentucky     R       6   210       245           1  0.980952  2.295238   0.014286  0.163265      NaN       NaN      NaN        NaN       NaN
+48         X                    ceftiofur   Montevideo     R       7   116       121           0  0.956897  1.974138   0.000000  0.041322      NaN       NaN      NaN        NaN       NaN
+49         X                    ceftiofur      Newport     R       7    42        79           0  0.952381  1.928571   0.000000  0.455696      NaN       NaN      NaN        NaN       NaN
+50         X                    ceftiofur    Saintpaul     R       7   330       338           0  0.960606  2.200000   0.051515  0.062130      NaN       NaN      NaN        NaN       NaN
+51         X                    cefoxitin       Anatum     R       7   173       178           0  0.890173  2.092486   0.000000  0.028090      5.0  0.971910    173.0        0.0  0.000000
+52         X                    cefoxitin  Enteritidis     R       7   244       245           0  0.967213  2.012295   0.000000  0.008163      1.0  0.991837    243.0        1.0  1.000000
+53         X                    cefoxitin   Heidelberg     R       7   321       342           0  0.819315  2.084112   0.084112  0.108187     33.0  0.824561    282.0        0.0  0.000000
+54         X                    cefoxitin     Infantis     R       7   111       128           0  0.837838  2.000000   0.009009  0.132812     16.0  0.851562    109.0        0.0  0.000000
+55         X                    cefoxitin     Kentucky     R       7   237       245           0  0.936709  3.274262   0.071730  0.163265     35.0  0.836735    205.0        0.0  0.000000
+56         X                    cefoxitin   Montevideo     R       7   116       121           0  0.982759  3.612069   0.000000  0.041322      5.0  0.958678    116.0        0.0  0.000000
+57         X                    cefoxitin      Newport     R       7    48        79           0  0.958333  2.083333   0.000000  0.455696     30.0  0.544304     43.0        1.0  0.033333
+58         X                    cefoxitin    Saintpaul     R       7   332       338           0  0.936747  3.237952   0.060241  0.050296      7.0  0.860947    291.0        0.0  0.000000
+59         X                sulfisoxazole       Anatum     R       6   154       175           0  0.948052  1.974026   0.000000  0.017143      0.0  0.982857    172.0        0.0       NaN
+60         X                sulfisoxazole  Enteritidis     R       6   184       228           0  0.956522  1.956522   0.000000  0.008772      0.0  0.991228    226.0        0.0       NaN
+61         X                sulfisoxazole   Heidelberg     R       6   157       310           0  0.891720  3.178344   0.318471  0.296774      0.0  0.703226    218.0        0.0       NaN
+62         X                sulfisoxazole     Infantis     R       6    66       126           0  0.939394  1.939394   0.000000  0.230159      0.0  0.769841     97.0        0.0       NaN
+63         X                sulfisoxazole     Kentucky     R       6   184       238           0  0.983696  3.168478   0.211957  0.197479      0.0  0.802521    191.0        0.0       NaN
+64         X                sulfisoxazole   Montevideo     R       6    72       115           0  0.638889  1.819444   0.000000  0.139130      0.0  0.860870     99.0        0.0       NaN
+65         X                sulfisoxazole      Newport     R       6    31        68           0  0.903226  1.967742   0.000000  0.485294      0.0  0.514706     35.0        0.0       NaN
+66         X                sulfisoxazole    Saintpaul     R       6   241       304           0  0.941909  2.157676   0.000000  0.200658      0.0  0.799342    243.0        0.0       NaN

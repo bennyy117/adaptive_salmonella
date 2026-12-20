@@ -1,0 +1,4 @@
+graph,n_nodes,n_edges,n_features,edge_change_fraction
+string,810,1679,40,0.0
+rewired_0,810,1679,34,0.9720071471113758
+string_nontext,810,1511,40,

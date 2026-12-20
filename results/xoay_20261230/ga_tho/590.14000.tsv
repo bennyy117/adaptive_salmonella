@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3665157	PRJNA292661	SAMN02699243	18:z4,z23:-		CVM N31597	Salmonella enterica subsp. arizonae serovar 18:z4,z23:- str. CVM N31597	CVM N31597	590.14000	doi_chung	SRR3665166
+SRR3665158	PRJNA292661	SAMN05201625	Heidelberg		CVM N31830	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N31830	590.14000	doi_chung	SRR3665166
+SRR3665162	PRJNA292661	SAMN05201629	Schwarzengrund		CVM N31834	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N31834	590.14000	doi_chung	SRR3665166
+SRR3665163	PRJNA292661	SAMN05201630	18:z4,z23:-		CVM N31835	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	CVM N31835	590.14000	doi_chung	SRR3665166
+SRR3665169	PRJNA292661	SAMN05201636	Hadar		CVM N31841	Salmonella enterica subsp. enterica serovar Hadar	CVM N31841	590.14000	doi_chung	SRR3665166
+SRR3665175	PRJNA292661	SAMN05201640	Hadar		CVM N32040	Salmonella enterica subsp. enterica serovar Hadar	CVM N32040	590.14000	doi_chung	SRR3665166
+SRR3665178	PRJNA292661	SAMN05201642	Hadar		CVM N32043	Salmonella enterica subsp. enterica serovar Hadar	CVM N32043	590.14000	doi_chung	SRR3665166
+SRR3665154	PRJNA292661	SAMN05201622	Infantis		CVM N31594	Salmonella enterica subsp. enterica serovar Infantis	CVM N31594	590.14000	doi_chung	SRR3665166
+SRR3665156	PRJNA292661	SAMN05201624	Brandenburg		CVM N31596	Salmonella enterica subsp. enterica serovar Brandenburg	CVM N31596	590.14000	doi_chung	SRR3665166
+SRR3665161	PRJNA292661	SAMN05201628	Heidelberg		CVM N31833	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N31833	590.14000	doi_chung	SRR3665166
+SRR3665174	PRJNA292661	SAMN05201639	Hadar		CVM N32039	Salmonella enterica subsp. enterica serovar Hadar	CVM N32039	590.14000	doi_chung	SRR3665166
+SRR3665176	PRJNA292661	SAMN05201641	Montevideo		CVM N32041	Salmonella enterica subsp. enterica serovar Montevideo	CVM N32041	590.14000	doi_chung	SRR3665166
+SRR3665177	PRJNA292661	SAMN02699246	Litchfield		CVM N32042	Salmonella enterica subsp. enterica serovar Litchfield	CVM N32042	590.14000	doi_chung	SRR3665166
+SRR3665160	PRJNA292661	SAMN05201627	Saintpaul		CVM N31832	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31832	590.14000	doi_chung	SRR3665166
+SRR3665166	PRJNA292661	SAMN05201633	Saintpaul		CVM N31838	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31838	590.14000	doi_chung	SRR3665166
+SRR3665168	PRJNA292661	SAMN05201635	Saintpaul		CVM N31840	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31840	590.14000	doi_chung	SRR3665166
+SRR3665170	PRJNA292661	SAMN05201637	Hadar		CVM N31842	Salmonella enterica subsp. enterica serovar Hadar	CVM N31842	590.14000	doi_chung	SRR3665166
+SRR3665171	PRJNA292661	SAMN02699244	Heidelberg		CVM N31844	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N31844	590.14000	doi_chung	SRR3665166
+SRR3665172	PRJNA292661	SAMN05201638	Saintpaul		CVM N31845	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31845	590.14000	doi_chung	SRR3665166
+SRR3665165	PRJNA292661	SAMN05201632	Schwarzengrund		CVM N31837	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N31837	590.14000	doi_chung	SRR3665166
+SRR3665155	PRJNA292661	SAMN05201623	Kentucky		CVM N31595	Salmonella enterica subsp. enterica serovar Kentucky	CVM N31595	590.14000	doi_chung	SRR3665166
+SRR3665159	PRJNA292661	SAMN05201626	Saintpaul		CVM N31831	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31831	590.14000	doi_chung	SRR3665166
+SRR3665164	PRJNA292661	SAMN05201631	Saintpaul		CVM N31836	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31836	590.14000	doi_chung	SRR3665166
+SRR3665167	PRJNA292661	SAMN05201634	Albany		CVM N31839	Salmonella enterica subsp. enterica serovar Albany	CVM N31839	590.14000	doi_chung	SRR3665166
+SRR3665173	PRJNA292661	SAMN02699245	Saintpaul		CVM N31846	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N31846	590.14000	doi_chung	SRR3665166

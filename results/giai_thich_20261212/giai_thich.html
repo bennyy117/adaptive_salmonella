@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đêm 60 tới 63, giải thích dễ hiểu</title>
+<style>
+  @page { size: A4; margin: 16mm 17mm 16mm 17mm; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: Arial, "Segoe UI", sans-serif; color: #191919; background: #ffffff;
+         font-size: 11pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 22pt; line-height: 1.2; margin: 0 0 4pt 0; font-weight: bold; }
+  h2 { font-size: 15pt; margin: 16pt 0 5pt 0; font-weight: bold; break-after: avoid; }
+  p { margin: 0 0 8pt 0; }
+  .phu { color: #666666; font-size: 10pt; }
+  .hop { border: 1.2pt solid #191919; padding: 10pt 14pt; margin: 10pt 0 12pt 0; break-inside: avoid; }
+  .hop h3 { font-size: 12.5pt; margin: 0 0 6pt 0; }
+  .hop ul, .hop ol { margin: 0; padding-left: 16pt; }
+  .hop li { margin-bottom: 4pt; }
+  ul, ol { margin: 0 0 8pt 0; padding-left: 18pt; }
+  li { margin-bottom: 4pt; }
+  table { border-collapse: collapse; width: 100%; margin: 6pt 0 12pt 0; font-size: 10.5pt; }
+  tr { break-inside: avoid; }
+  .hop table { break-inside: avoid; }
+  th, td { text-align: left; vertical-align: top; padding: 5pt 7pt; border-bottom: 0.8pt solid #cccccc; }
+  th { border-bottom: 1.2pt solid #191919; font-weight: bold; }
+  td.so { white-space: nowrap; }
+  figure { margin: 8pt 0 12pt 0; break-inside: avoid; }
+  figure img { width: 94%; display: block; margin: 0 auto; }
+  figcaption { color: #666666; font-size: 9.5pt; margin-top: 4pt; }
+  .so-do { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; margin: 8pt 0 6pt 0; break-inside: avoid; }
+  .o { border: 1.2pt solid #191919; padding: 8pt 10pt; }
+  .o b { display: block; font-size: 12pt; margin-bottom: 4pt; }
+  .buoc { margin: 3pt 0; }
+  .ket { margin-top: 6pt; font-weight: bold; }
+  .giua { text-align: center; margin: 4pt 0 10pt 0; }
+  .ngat { break-before: page; }
+  .tu-dien td:first-child { width: 28%; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>Đêm 60 tới 63: em đã làm gì</h1>
+<p class="phu">Giải thích dễ hiểu, không cần biết thống kê. Tình trạng lúc 23:13 ngày 12/12/2026.</p>
+
+<div class="hop">
+  <h3>Đọc trong một phút</h3>
+  <ol>
+    <li><b>Máy mất điện</b> lúc 13:21 làm dừng một phép đo đang chạy. Em đã chạy lại, nó đang tiếp tục, nhưng chậm vì mạng.</li>
+    <li><b>Một người soát độc lập đọc cả bài</b> và tìm ra 16 lỗi. Em đã sửa hết, kể cả một câu khoe sai.</li>
+    <li><b>Đêm 62:</b> em kiểm xem có phải chỉ một phòng thí nghiệm làm sai mà ra mọi chuyện không. Câu trả lời: <b>không</b>, vì lỗi
+        rải ra sáu vùng khác nhau.</li>
+    <li><b>Đêm 63:</b> con số "2%" mà bài hay dùng nay có khoảng sai số. Tính cẩn thận thì khoảng ấy <b>chạm tới không</b>, nên bài
+        phải nói nhẹ đi. Em đã viết đúng như thế.</li>
+    <li>Đã gửi <b>deck 108</b>. Tối nay 8 dự đoán mới, đúng cả 8. Chưa commit gì.</li>
+  </ol>
+</div>
+
+<h2>1. Bài nghiên cứu này nói gì</h2>
+<p>Người ta có thể đoán một con vi khuẩn Salmonella có kháng thuốc hay không chỉ bằng cách đọc ADN của nó và tìm gen kháng. Cách đoán
+này khớp với phòng thí nghiệm khoảng 99%. Bài của mình hỏi: <b>trong 1% không khớp, chuyện gì đang xảy ra?</b></p>
+<p>Câu trả lời của bài: một phần không phải do sinh học bí ẩn, mà vì <b>ống đem đọc ADN và ống đem thử thuốc không phải cùng một con
+vi khuẩn</b>. Giống như hai phiếu xét nghiệm bị dán nhầm tên.</p>
+
+<div class="so-do">
+  <div class="o">
+    <b>Ống A: đem đọc ADN</b>
+    <div class="buoc">Máy đọc ADN không thấy gen kháng nào.</div>
+    <div class="ket">Gen nói: NHẠY thuốc</div>
+  </div>
+  <div class="o">
+    <b>Ống B: đem thử thuốc</b>
+    <div class="buoc">Vi khuẩn vẫn sống khi có thuốc.</div>
+    <div class="ket">Phòng thí nghiệm nói: KHÁNG thuốc</div>
+  </div>
+</div>
+<p class="giua">Nếu A và B là cùng một con vi khuẩn, hai kết quả phải khớp.<br>
+Nếu A và B bị lẫn, hai kết quả lệch nhau, <b>dù cả hai phép đo đều làm đúng</b>.</p>
+
+<h2>2. Tối nay đã xảy ra gì</h2>
+<table>
+  <tr><th>Giờ</th><th>Việc</th></tr>
+  <tr><td class="so">13:21</td><td>Máy tắt đột ngột (mất điện). Phép đọc ADN ở mức protein của đêm 60 dừng ở 10 trên 92 bộ gen.</td></tr>
+  <tr><td class="so">19:58</td><td>Máy được bật lại, sau một lần tắt bằng nút nguồn.</td></tr>
+  <tr><td class="so">21:42</td><td>Em chạy lại phép đọc protein. Nó tự bỏ qua phần đã xong và làm tiếp.</td></tr>
+  <tr><td class="so">sau đó</td><td>Nhận báo cáo của người soát độc lập, kiểm từng lỗi, sửa cả 16.</td></tr>
+  <tr><td class="so">22:21</td><td>Đêm 62: viết dự đoán trước, rồi mới chạy phép so theo vùng.</td></tr>
+  <tr><td class="so">22:37</td><td>Gửi deck 108, tiếng Anh và tiếng Việt.</td></tr>
+  <tr><td class="so">22:54</td><td>Đêm 63: viết dự đoán trước, rồi mới tính khoảng sai số.</td></tr>
+  <tr><td class="so">23:13</td><td>Phép đọc protein mới tới 28 trên 92, vì máy chủ dữ liệu công khai chỉ cho tốc độ rất chậm.</td></tr>
+</table>
+
+<div class="hop">
+  <h3>Vài chữ hay gặp</h3>
+  <table class="tu-dien">
+    <tr><td>Ô bỏ sót</td><td>Phòng thí nghiệm nói vi khuẩn kháng thuốc, nhưng gen nói nhạy. Đây là loại lỗi bài tập trung vào.</td></tr>
+    <tr><td>Đọc thô</td><td>Các mảnh ADN gốc từ máy giải trình tự, chưa qua xử lý. Nhìn vào đây thì không bị phần mềm đánh lừa.</td></tr>
+    <tr><td>Đăng ký trước</td><td>Viết dự đoán và cách chấm ra giấy <b>trước</b> khi nhìn dữ liệu, để không thể tự lừa mình sau đó.</td></tr>
+    <tr><td>p</td><td>Nếu thật ra không có gì cả, thì khả năng thấy chênh lệch lớn như vậy chỉ do may rủi. p dưới 0,05 nghĩa là khó
+        do may rủi.</td></tr>
+    <tr><td>Khoảng tin 95%</td><td>Dải giá trị mà con số thật rất có thể nằm trong đó. Dải càng hẹp, con số càng chắc.</td></tr>
+  </table>
+</div>
+
+<h2>3. Người soát độc lập tìm thấy gì</h2>
+<p>Lần đầu tiên em cho một người soát riêng đọc <b>cả</b> bài, chứ không chỉ phần mới viết. Họ dò từng con số về tệp gốc. Phần lớn số liệu
+khớp, nhưng có <b>16 chỗ sai hoặc nói quá</b>. Em kiểm lại từng chỗ và sửa hết. Hai chỗ nặng nhất:</p>
+<ul>
+  <li><b>Một câu khoe sai.</b> Bài viết rằng có hai trường hợp "được tìm ra mà không ai mách trước". Thật ra một trong hai trường hợp em đã
+      nhìn thấy từ mấy đêm trước, và nó thuộc đúng dự án mà chính bài nói là chưa đủ bằng chứng. Câu ấy nay đã viết lại cho đúng.</li>
+  <li><b>Khai thiếu lỗi lập trình.</b> Bài nói có 4 lỗi lập trình đã sửa, nhưng thật ra có 6. Thiếu đúng cái lỗi duy nhất từng làm một dự
+      đoán đổi từ "sai" thành "đúng". Nay bài khai đủ cả 6, và nói rõ cái nào đổi kết quả.</li>
+</ul>
+<p>Vài chỗ khác: một con số đếm đã cũ, một câu nói "gần như mọi bộ gen" trong khi thật ra là 52 tới 75%, và một câu nói "loại trừ" trong
+khi bằng chứng chỉ đủ để nói "không ủng hộ". <b>Vì sao chuyện này quan trọng:</b> nếu người phản biện bắt được một câu nói quá, họ sẽ nghi
+cả bài.</p>
+
+<h2>4. Đêm 62: có phải chỉ một phòng thí nghiệm làm sai?</h2>
+<p><b>Nỗi lo.</b> Gần như mọi vi khuẩn có vấn đề đều thuộc một đợt lấy mẫu năm 2015 và 2016. Ở đợt ấy, máy đoán bỏ sót <b>29 trên 413</b>
+lần vi khuẩn kháng thuốc (7,0%), còn các năm 2017 tới 2022 chỉ bỏ sót <b>9 trên 508</b> lần (1,8%). Nếu tất cả đến từ <b>một</b> phòng
+thí nghiệm làm nhầm <b>một</b> lần, thì lập luận của bài yếu đi rất nhiều.</p>
+<p><b>Cách kiểm.</b> Hệ thống giám sát NARMS chia các phòng thí nghiệm thành 10 vùng. Em so hai thời kỳ <b>bên trong từng vùng</b>, để
+vùng này không lẫn với vùng kia.</p>
+
+<figure>
+  <img src="hinh_vung.png" alt="Tỉ lệ ô bỏ sót theo vùng, hai thời kỳ">
+  <figcaption>Mỗi dòng là một vùng. Chấm xanh là 2015 và 2016, chấm cam là 2017 tới 2022. Ở dòng có hai số, số đầu là 2015 và 2016.
+  Nguồn: results/theo_vung_20270120/part_gx_console.txt.</figcaption>
+</figure>
+
+<p><b>Kết quả.</b></p>
+<ul>
+  <li>Trong hầu hết các vùng, chấm xanh nằm bên phải chấm cam: <b>6 trên 7 vùng</b> đi cùng một hướng.</li>
+  <li>Khi so trong từng vùng, chênh lệch giữa hai thời kỳ vẫn rõ (p 0,0012), và <b>độ lớn giống nhau giữa các vùng</b>.</li>
+  <li>Các lần bỏ sót của 2015 và 2016 nằm ở <b>sáu vùng khác nhau</b>, không dồn vào một chỗ.</li>
+  <li>Em kiểm thêm hai cách khác: đếm mỗi bộ gen một lần thay vì mỗi ô, và xáo trộn nhãn thời kỳ 200.000 lần. Cả hai cho cùng kết luận
+      (p 0,0018 và p 0,0012).</li>
+</ul>
+<p><b>Nghĩa là gì.</b> Không phải chỉ một phòng thí nghiệm gây ra tất cả. Nó giống một thay đổi chung của cả chương trình hơn: các mẫu lưu
+trữ của hai năm ấy được đem giải trình tự muộn, ở khắp nơi.</p>
+<p><b>Không được nói quá.</b> Một vùng gồm <b>nhiều</b> phòng thí nghiệm, nên phép này chưa loại trừ được lỗi phòng thí nghiệm nói chung.
+Và em phải khai thật: bảng đếm theo vùng của 16 bộ gen đã được in ra từ một đêm trước, em đã đọc nó, nên em không đặt dự đoán nào về việc
+chúng trải mấy vùng. Cái thật sự mới là tỉ lệ <b>bên trong</b> từng vùng. Bốn dự đoán, đúng cả bốn.</p>
+
+<h2>5. Đêm 63: con số 2% chắc tới đâu?</h2>
+<p><b>Nỗi lo.</b> Bài hay nói: "trong dữ liệu công khai, kiểu lỗi lẫn mẫu này giải thích khoảng 2 tới 3% số ca sai". Đây là câu bài dùng
+để <b>tự giới hạn</b>, tức là để nói rằng mình không giải thích được hết. Nhưng con số ấy chưa có khoảng sai số, và người phản biện chắc
+chắn sẽ đòi.</p>
+<p><b>Cách kiểm.</b> Em lấy mẫu lại dữ liệu 20.000 lần để xem con số dao động tới đâu. Có hai cách lấy mẫu lại: theo từng bản ghi, và theo
+từng dự án. Cách thứ hai trung thực hơn, vì đêm 61 đã cho thấy lỗi dồn vào vài dự án chứ không rải đều.</p>
+
+<figure>
+  <img src="hinh_khoang.png" alt="Con số 2% và khoảng tin 95% của nó">
+  <figcaption>Đường ngang là khoảng tin 95%. Vạch đứt là số không. Nguồn: results/khoang_tin_20270121/part_gy_console.txt.</figcaption>
+</figure>
+
+<p><b>Kết quả.</b> Tính theo từng bản ghi, con số nằm trong khoảng <b>0,58% tới 3,75%</b>. Tính theo dự án, khoảng ấy rộng hơn, từ
+<b>âm 0,18% tới 5,35%</b>, tức là <b>chạm tới không</b>.</p>
+<p><b>Nghĩa là gì.</b> Khi tính đúng việc lỗi dồn vào vài dự án, dữ liệu công khai <b>không loại trừ được</b> khả năng đóng góp bằng không.
+Bài yếu đi một chút, nhưng trung thực hơn, và chính quy tắc em viết trước buộc em phải đưa câu này vào bài. Bù lại, giờ con số có cả
+<b>cận trên</b>: không ai đọc bài này thành "lẫn mẫu giải thích phần lớn các ca sai" được nữa. Bốn dự đoán, đúng cả bốn.</p>
+
+<h2>6. Đêm 61, chấm trước khi mất điện, tối nay đưa vào bài</h2>
+<p>Câu hỏi: trong dữ liệu công khai, bản ghi có nhãn lệch thì hay đi cùng ca sai hơn. Nhưng có phải chỉ vì so dự án này với dự án kia?
+Khi so <b>bên trong cùng một dự án</b>, mối liên hệ vẫn còn. Nhưng độ mạnh khác nhau rất nhiều: có dự án gần như không có gì, có dự án rất
+mạnh. Nên cách nói đúng là <b>"vài sự cố trong vài dự án"</b>, không phải "một tỉ lệ chung của cả cơ sở dữ liệu". Đây cũng là lý do ở
+đêm 63, cách tính theo dự án mới là cách trung thực.</p>
+<p>Đặt cạnh đêm 62 thì thấy một điều thú vị: cùng một cách kiểm, dữ liệu công khai cho <b>độ lớn không đều</b> (vài sự cố), còn dữ liệu
+của mình cho <b>độ lớn đều</b> (một thay đổi chung). Chính chỗ khác nhau ấy quyết định mỗi kết quả được phép nói gì.</p>
+
+<h2>7. Còn đang dở</h2>
+<ul>
+  <li><b>Đêm 60, đọc ADN ở mức protein</b> (28 trên 92 bộ gen). Mục đích: xem có gen kháng nào "họ hàng xa" mà phép đọc cũ không nhận ra
+      không. <b>Chưa chấm chính thức.</b> Nhìn sơ trên 26 bộ gen đầu: vài họ gen hiện lên ở <b>mọi</b> bộ gen, kể cả bộ gen sạch dùng làm
+      đối chứng, nên đó là "tiếng ồn nền" của phép đo và phải trừ đi khi chấm. Sau khi trừ nền, các bộ gen bị bỏ sót trông gần như bộ gen
+      sạch (vài chỗ chỉ vượt nền khoảng 1,1 lần), còn các bộ gen kháng thật thì hiện đúng gen của chúng (5 trên 5).</li>
+  <li><b>Công cụ đọc gen trên nhiễm sắc thể</b> (ramR, acrR và các gen làm cửa cho thuốc đi vào tế bào). Em đã viết xong công cụ. Thử trên
+      một bộ gen công khai đã biết có đột biến ở ramR, công cụ tìm đúng chỗ. Em tạm dừng vì mạng chậm. Chưa viết dự đoán trước, nên
+      <b>chưa có kết quả nào</b>.</li>
+  <li><b>Một người soát thứ hai</b> đã được giao đọc lại các chỗ vừa sửa, vì lần trước chính việc sửa đã sinh ra lỗi mới. Em chưa có
+      kết quả của lượt này.</li>
+</ul>
+
+<h2>8. Con số tổng</h2>
+<table>
+  <tr><th>Thứ</th><th>Hiện nay</th></tr>
+  <tr><td>Phép tính lại độc lập (một chương trình khác tính lại mọi con số chính)</td><td>1.277 phép kiểm, khớp hết</td></tr>
+  <tr><td>Sổ dự đoán, mọi đợt</td><td>227 lần sai trên 724 phép thử thật</td></tr>
+  <tr><td>Dự đoán mới tối nay (đêm 62 và 63)</td><td>8, đúng cả 8</td></tr>
+  <tr><td>Bản thảo để nộp</td><td>tóm tắt 246 chữ; chính văn khoảng 7.500 chữ</td></tr>
+  <tr><td>Slide</td><td>deck 108 đã gửi, bố cục không lỗi, mọi con số dò được về tệp gốc</td></tr>
+</table>
+
+<div class="hop">
+  <h3>Việc chỉ bạn làm được</h3>
+  <ul>
+    <li>Máy tắt đột ngột hai lần hôm nay. Nếu để máy chạy qua đêm, nên bật <b>"Keep awake"</b> cho phiên này (menu ở tên phiên) và giữ
+        nguồn điện ổn định.</li>
+    <li>Chưa commit gì, chưa gửi thư nào, chưa tải gì cần xin phép.</li>
+  </ul>
+</div>
+
+<p class="phu">Các tệp chi tiết: results/theo_vung_20270120/SUMMARY_VI.md (đêm 62), results/khoang_tin_20270121/SUMMARY_VI.md (đêm 63),
+results/ban_thao_q1/SOAT_LAN_11_VI.md (16 lỗi), slides/108_inside_the_groups_vi.pptx.</p>
+
+</body>
+</html>

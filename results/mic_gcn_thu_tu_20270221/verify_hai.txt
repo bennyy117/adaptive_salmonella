@@ -1,0 +1,8 @@
+phan 1: tinh lai 74 o x 88 cot tu du doan da luu
+phan 2: so 204 con so bao cao voi ban tinh lai
+phan 4b: chay lai hai bang mo ta (hieu ung theo ho, tran so buoc) va so khop
+phan 5: 233 con so thap phan trong SUMMARY_VI.md, 0 khong tim thay
+phan 5b: 97 dong bang va cau dung lai tu so tinh lai, 0 khong khop
+
+8020 phep kiem, 0 loi
+TAT CA KHOP

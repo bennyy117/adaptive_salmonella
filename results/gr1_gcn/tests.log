@@ -1,0 +1,9 @@
+test_block_batch_matches_individual_graphs_and_keeps_gradients_separate (test_gcn.GCNTests.test_block_batch_matches_individual_graphs_and_keeps_gradients_separate) ... /Users/nloan/Downloads/salmonella/code/gr1_gcn/test_gcn.py:26: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  a = self.a.to_sparse_csr()
+ok
+test_node_permutation_does_not_change_graph_prediction (test_gcn.GCNTests.test_node_permutation_does_not_change_graph_prediction) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.062s
+
+OK

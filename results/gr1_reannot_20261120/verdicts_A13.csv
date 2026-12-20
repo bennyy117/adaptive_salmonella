@@ -1,0 +1,10 @@
+code,value,passed,rule
+A13.1_so_cau_hinh_dat,11.0,False,15/15
+A13.1_vme_xau_nhat,0.048356402952141296,False,<= 0.045
+A13.1_ap_xau_nhat,0.9666986500114193,True,>= 0.9611
+A13.2_ap_lo,0.0043661316560568665,True,can duoi khoang AP > 0
+A13.2_vme_chua_0,-0.0007240219549735143,True,khoang VME chua 0
+A13.3_vao,-0.0005763222551388725,True,cm - luat <= 0.010
+A13.3_ra,-0.00420168067226891,True,cm - luat <= 0.015
+A13.5,0.08179661036054671,False,<= 0.080
+A13.6,0.09136611986591699,False,>= 0.120

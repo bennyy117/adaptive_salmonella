@@ -1,0 +1,65 @@
+luot chay cua PRJNA292661: 11038
+run_accession sample_accession library_name      bvbrc first_public                                                                                    experiment_title
+   SRR3664685     SAMN05201808   CVM N38928 28901.8754   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38928
+   SRR3664686     SAMN02699305   CVM N38929  590.12876   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38929
+   SRR3664687     SAMN05201809   CVM N38930  590.12877   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N38930
+   SRR3664688     SAMN05201810   CVM N38931  590.12878   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38931
+   SRR3664689     SAMN05201811   CVM N38932  590.12879   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38932
+   SRR3664690     SAMN05201812   CVM N38933  590.12880   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38933
+   SRR3664691     SAMN05201813   CVM N38934  590.12881   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38934
+   SRR3664692     SAMN05201814   CVM N38935  590.12882   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38935
+   SRR3664693     SAMN05201815   CVM N38936  590.12883   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N38936
+   SRR3664694     SAMN05201816   CVM N38937  590.12884   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N38937
+   SRR3664695     SAMN05201817   CVM N38938  590.12885   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38938
+   SRR3664696     SAMN05201818   CVM N38939              2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38939
+   SRR3664697     SAMN05201819   CVM N38940  590.12886   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38940
+   SRR3664698     SAMN05201820   CVM N38941  590.12887   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38941
+   SRR3664699     SAMN05201821   CVM N38942  590.12888   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38942
+   SRR3664700     SAMN02699306   CVM N38943  590.12889   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N38943
+   SRR3664701     SAMN02699307   CVM N38944  590.12890   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N38944
+   SRR3664702     SAMN05202020   CVM N39589 28901.8768   2016-06-22      Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Pork Chop: Sample CVM N39589
+   SRR3664703     SAMN05201822   CVM N39847  590.12892   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N39847
+   SRR3664704     SAMN05201823   CVM N39848  590.12893   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39848
+   SRR3664705     SAMN05201824   CVM N39849  590.12894   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39849
+   SRR3664706     SAMN05201825   CVM N39850  590.12895   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39850
+   SRR3664707     SAMN05201826   CVM N39851  590.12896   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39851
+   SRR3664708     SAMN05201827   CVM N39852  590.12897   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N39852
+   SRR3664709     SAMN05201828   CVM N39853  590.12898   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N39853
+   SRR3664710     SAMN05201829   CVM N39854  590.12899   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39854
+   SRR3664711     SAMN05201830   CVM N39855  590.12900   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N39855
+   SRR3664712     SAMN05201831   CVM N39856  590.12901   2016-06-22   Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Wing: Sample CVM N39856
+   SRR3664713     SAMN05201832   CVM N39857  590.12902   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39857
+   SRR3664714     SAMN05202019   CVM N39858  590.12903   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39858
+   SRR3664715     SAMN05201833   CVM N39860  590.12904   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39860
+   SRR3664716     SAMN05201834   CVM N39861  590.12905   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39861
+   SRR3664717     SAMN05201835   CVM N39862  590.12906   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39862
+   SRR3664718     SAMN02699308   CVM N39863 192955.129   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39863
+   SRR3664719     SAMN05201836   CVM N39864  590.12908   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39864
+   SRR3664720     SAMN05201837   CVM N39865  590.12909   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N39865
+   SRR3664721     SAMN02699309   CVM N39866  590.12910   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N39866
+   SRR3664722     SAMN05201838   CVM N40363  590.12911   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40363
+   SRR3664723     SAMN05201839   CVM N40364  590.12912   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40364
+   SRR3664724     SAMN05201840   CVM N40365  590.12913   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40365
+   SRR3664725     SAMN02950159   CVM N40366  590.12914   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40366
+   SRR3664726     SAMN02699310   CVM N40367  590.12915   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40367
+   SRR3664727     SAMN02699311   CVM N40368  590.12916   2016-06-22      Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Pork Chop: Sample CVM N40368
+   SRR3664728     SAMN05201841   CVM N40369  590.12917   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40369
+   SRR3664729     SAMN05201842   CVM N40370  590.12918   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40370
+   SRR3664730     SAMN05201843   CVM N40371  590.12919   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40371
+   SRR3664731     SAMN05201844   CVM N40372  590.12920   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40372
+   SRR3664732     SAMN05201845   CVM N40373  590.12921   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40373
+   SRR3664733     SAMN02699312   CVM N40374  590.12922   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40374
+   SRR3664734     SAMN02699313   CVM N40375  590.12923   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40375
+   SRR3664735     SAMN05201846   CVM N40378  590.12924   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40378
+   SRR3664736     SAMN02699314   CVM N40379  590.12925   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40379
+   SRR3664737     SAMN05201847   CVM N40380 28901.8795   2016-06-22    Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Beef: Sample CVM N40380
+   SRR3664738     SAMN05201848   CVM N40381  590.12927   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40381
+   SRR3664739     SAMN05201849   CVM N40382  590.12928   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40382
+   SRR3664740     SAMN05201850   CVM N40383  590.12929   2016-06-22 Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Chicken Breast: Sample CVM N40383
+   SRR3664741     SAMN02699315   CVM N40384  590.12930   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40384
+   SRR3664742     SAMN05201851   CVM N40385  590.12931   2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40385
+   SRR3664743     SAMN02699316   CVM N40386              2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40386
+   SRR3664744     SAMN02699317   CVM N40387              2016-06-22    Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Beef: Sample CVM N40387
+   SRR3664745     SAMN05201852   CVM N40388              2016-06-22  Illumina MiSeq sequencing: WGS of Salmonella enterica: 2012 NARMS Ground Turkey: Sample CVM N40388
+
+luot chay trong khoang khong co ban ghi BV-BRC: ['SRR3664696', 'SRR3664743', 'SRR3664744', 'SRR3664745']

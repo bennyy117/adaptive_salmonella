@@ -1,0 +1,9 @@
+cap PRJNA817369: 30 | bo gen can kiem: 41
+dong khang sinh do: 569
+  xong 28901.24437
+  xong 28901.24438
+  xong 28901.24439
+  xong 28901.24442
+  xong 28901.24446
+  xong 28901.24449
+  xong 28901.24452

@@ -1,0 +1,35 @@
+bo gen bao nham co o duoi muc mot ban sao:
+
+== 590.12691 | ngoai Saintpaul, nam thu 2011.0
+   allele lap rap: sul2 tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.4796, 'muc': 'mot phan'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'sul2': 0.547, 'tet(A)': 0.48}
+
+== 590.13463 | ngoai Enteritidis, nam thu 2005.0
+   allele lap rap: tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.1311, 'muc': 'vet'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'tet(A)': 0.131, 'sul2': 0.053, 'blaCMY': 0.037}
+
+== 590.14659 | ngoai Enteritidis, nam thu 2009.0
+   allele lap rap: blaCMY-2 sul2 tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'FIS', 'ho_ncbi': 'sul2', 'do_phu': 0.499, 'muc': 'mot phan'}, {'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.4108, 'muc': 'mot phan'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'blaCMY': 1.01, 'sul2': 0.499, 'tet(A)': 0.411}
+
+== GCA_007078245.1_PDT000250431.2 | noi bo 2017AM-0246, nam 2017, do tre 0, kieu hinh NARMS 'No resistance detected', gene NARMS 'aac(3)-VIa ant(3'')-Ia sul1 '
+   allele lap rap: aac(3)-VIa aadA1 blaTEM blaTEM-116 sul1 tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'AMP', 'ho_ncbi': 'blaTEM', 'do_phu': 0.2656, 'muc': 'mot phan'}, {'thuoc': 'FIS', 'ho_ncbi': 'sul1', 'do_phu': 0.3978, 'muc': 'mot phan'}, {'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.4397, 'muc': 'mot phan'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'tet(A)': 0.44, 'sul1': 0.398, 'blaTEM': 0.266}
+
+== GCA_011209365.1_PDT000672878.1 | noi bo 2016AM-3206, nam 2016, do tre 3, kieu hinh NARMS 'No resistance detected', gene NARMS 'qnrB19 '
+   allele lap rap: aph(3'')-Ib aph(6)-Id qnrB19 sul2 tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'FIS', 'ho_ncbi': 'sul2', 'do_phu': 0.1922, 'muc': 'vet'}, {'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.1307, 'muc': 'vet'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'sul2': 0.192, 'tet(A)': 0.131}
+
+== GCA_011219865.1_PDT000669545.1 | noi bo 2016AM-3081, nam 2016, do tre 3, kieu hinh NARMS 'No resistance detected', gene NARMS 'No determinants detected'
+   allele lap rap: aph(3'')-Ib aph(6)-Id sul2 tet(A)
+   o bao nham duoi muc mot ban sao: [{'thuoc': 'FIS', 'ho_ncbi': 'sul2', 'do_phu': 0.1337, 'muc': 'vet'}, {'thuoc': 'TET', 'ho_ncbi': 'tet(A)', 'do_phu': 0.1162, 'muc': 'vet'}]
+   moi ho co tu 3 doc (do phu tuong doi): {'sul2': 0.134, 'tet(A)': 0.116, 'blaEC': 0.016}
+
+== 192955.369 (Kentucky, dot FP) | allele lap rap: aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+   moi ho co tu 3 doc: {'blaVIM': 7.039, 'sul1': 4.806, 'blaTEM': 1.391, 'tet(A)': 1.14}
+   nhan cua bo gen nay: {'AMP': np.float64(1.0), 'AUG': np.float64(nan), 'AXO': np.float64(1.0), 'CHL': np.float64(0.0), 'FIS': np.float64(nan), 'FOX': np.float64(1.0), 'TET': np.float64(1.0)}

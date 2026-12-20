@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAN,HAN1,91,85,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"tang cuong, bo sot nhan dung 0,0684 so voi nen 0,0808"
+HAN,HAN2,91,70,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia tang cuong nhan dung 0,229 so voi 0,053"
+HAN,HAN3,91,90,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"bo ti le odds, bo sot nhan dung 0,0274 so voi nen 0,0808"
+HAN,HAN4,91,70,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia bo ti le odds nhan dung 0,948 so voi 0,677"
+HAN,HAN5,91,80,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"ti so be rong nhan dung 1,011 / 1,066 / 1,247 / 1,922"
+HAN,HAN6,91,45,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia nhan dung 0,229 / 0,027 / 0,275 / 0,948"
+HAN,HAN7,91,65,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"Pearson nhan dung 0,965 (cu 0,993)"
+HAN,HAN8,91,55,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia trong so can bang nhan dung 0,027, tang cuong 0,229"
+HAN,HAN9,91,60,truot,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia trong so can bang 0,02738 -> 0,02740; nguong 0,027 la so cu lam tron nen theo quy tac dem 32 cham truot (theo chu thi dat)"
+HAN,HAN10,91,50,dat,results/mic_nhan_dung_mo_hinh_20270222/PREREGISTRATION_HAN.md,results/mic_nhan_dung_mo_hinh_20270222/cham_han.txt,"gia gop cheo dong cong trong so nhan dung 0,275 so voi 0,237"

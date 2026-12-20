@@ -1,0 +1,15 @@
+============================== AB1 cohort ngoai, 41 o LOSO
+41 o | ca khang 2350
+  luat sua                         bo sot 0.0213 (50 o) | bao nham 73 o
+  mo hinh o nguong 0,5             bo sot 0.0536 (126 o) | bao nham 70 o
+  mo hinh, khop so o cua luat      bo sot 0.0255 (60 o) | bao nham 83 o
+AB1 du doan: mo hinh khop so o VAN bo sot nhieu hon luat -> 60 so voi 50 -> dat
+============================== AB2 cohort noi bo, chia theo thoi ky
+           R  bo_sot_luat  bo_sot_05  bo_sot_khop  FP_luat  FP_05  FP_khop
+thoi_ky                                                                   
+cu       413       0.0702     0.2639       0.1622        4     19       42
+moi      508       0.0177     0.1654       0.1594        7     87       79
+AB2 du doan: mo hinh khop so o van bo sot nhieu hon luat o ca hai thoi ky -> dat
+  cu: cho thua o nguong 0,5 la 80 o, khi khop so o con 38 o
+  moi: cho thua o nguong 0,5 la 75 o, khi khop so o con 72 o
+AB3 du doan: it nhat mot nua cho thua bien mat | cohort ngoai con 13.2% -> dat

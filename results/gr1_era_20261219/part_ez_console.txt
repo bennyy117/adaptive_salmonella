@@ -1,0 +1,12 @@
+danh muc nen: 100 o sai (29 bo sot, 71 bao nham)
+duong di tham lam tren cohort ngoai:
+  buoc 1: bo (AXO, blaHERA), lai rong 23, con 77 o sai (29 bo sot, 48 bao nham)
+
+dung lai o: 77 o sai (29 bo sot, 48 bao nham), bo 1 cap
+cac cap da bo: [('AXO', 'blaHERA')]
+muc giam tong o sai: 0.2300
+============================== cham du doan
+EZ1 (tin 70): DAT | tong o sai giam 0.2300, can tu 0,20
+EZ2 (tin 60): DAT | bo 1 cap, can nhieu nhat 5
+EZ3 (tin 65): DAT | so cap duy nhat cua mot thuoc bi bo: 0
+EZ4 (tin 50): TRUOT | bao nham con 48, can duoi 35,5

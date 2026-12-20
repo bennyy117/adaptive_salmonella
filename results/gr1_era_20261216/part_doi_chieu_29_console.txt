@@ -1,0 +1,7 @@
+dem 29: 16 du doan, 14 phep thu that, 3 truot, 2 khong phai phep thu
+  do tin trung binh 63.0, ti le dat 0.7857, truot ky vong 5.2, Brier 0.1672
+dem 2 toi 29: 474 phep thu that, 145 truot, do tin trung binh 61.7, ti le dat 0.6941
+  tong du doan da cham 533, trong do 59 khong phai phep thu
+
+EO, bon thuoc co o trung gian: 1680468 cap, 23981 cap lech ba lop, 13148 cap co trung gian
+phan lam sau EO: 12194 cap lech co trung gian, ti le ke nhau 0.6145

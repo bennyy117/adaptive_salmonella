@@ -1,0 +1,23 @@
+{
+  "scope": "Post-hoc partition followup after primary results",
+  "plan_sha256": "20883f0ea630243adfdc317e8734e107d7e634ef67499b43225ba18b01634656",
+  "script_sha256": "e7e4ef9713af5111eb7b4496194938ee196a07ec5e80e36922f35c2c7d057ee2",
+  "primary_config_sha256": "d06fe18b4cc9dd5dd85635bfec7756e516bfd025a0bd289cb07d3cac2f0a94a8",
+  "primary_folds_sha256": "45416b0290ed9de4a46e5692eb91d51d083b52ff69a2d9ca1c500f4df094f7a7",
+  "representations": {
+    "no_query_gene_presence": 16077,
+    "queried_unmapped_gene_presence": 1236
+  },
+  "inherited_model": {
+    "type": "LogisticRegression",
+    "penalty": "L2",
+    "C": 1,
+    "solver": "liblinear",
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "tol": 0.0001
+  },
+  "threshold": 0.5,
+  "original_validation_used": false,
+  "original_test_used": false
+}

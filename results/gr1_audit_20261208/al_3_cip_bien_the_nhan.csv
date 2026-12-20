@@ -1,0 +1,7 @@
+bien_the,n,R,gyrA_n_don,gyrA_R_don,gyrA_bo,qnr_n_don,qnr_R_don,qnr_bo,FN_goc,FP_goc,FN_sua (bo gyrA),FP_sua (bo gyrA),FN_sua va bo qnr,FP_sua va bo qnr
+V0 nhu tai lieu: chi kieu hinh ghi san,694,1,93,0,True,4,0,False,0,97,0,4,0,0
+"V1 quy tac cua du an cho 8 thuoc kia: kieu hinh truoc, thieu thi MIC theo CLSI, I bo",2085,3,94,1,True,5,1,False,0,97,1,4,2,0
+"V2 chi MIC theo CLSI, I bo",1653,2,2,1,False,1,1,False,0,1,1,0,2,0
+"V3 MIC theo CLSI truoc (I bo), thieu MIC thi kieu hinh ghi san",2082,3,92,1,True,4,1,False,0,94,1,3,2,0
+"V4 chi MIC, I tinh la NHAY (cach nhan ghi san dang lam)",1677,2,17,1,True,8,1,False,0,23,1,7,2,0
+"V5 chi MIC, I tinh la KHANG (khong nhay, DSC)",1677,26,17,16,False,8,8,False,2,1,18,0,26,0

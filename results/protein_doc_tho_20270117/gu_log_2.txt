@@ -1,0 +1,35 @@
+12:30:43 tong bo gen can chay: 92 (tho 2/4)
+12:34:40 GCA_006133735.1_PDT000232859.2 (bo_sot) luot SRR5927419: xong, 599898 doc dung, neo 565
+12:36:53 GCA_010178175.1_PDT000281685.2 (bo_sot) luot SRR6505989: xong, 599731 doc dung, neo 604
+12:37:41 loi GCA_010729975.1_PDT000658568.1 urllib.error.HTTPError: HTTP Error 500: 
+21:42:27 tong bo gen can chay: 92 (tho 2/4)
+21:51:37 GCA_010729975.1_PDT000658568.1 (bo_sot) luot SRR10859375: xong, 598907 doc dung, neo 597
+23:08:35 tong bo gen can chay: 92 (tho 2/4)
+23:14:44 GCA_006258735.1_PDT000280513.2 (bo_sot) luot SRR6489791: xong, 599587 doc dung, neo 627
+23:22:43 loi GCA_005416075.1_PDT000388550.1 zlib.error: Error -3 while decompressing data: incorrect data check
+23:51:33 tong bo gen can chay: 92 (tho 2/4)
+23:52:39 loi GCA_005416075.1_PDT000388550.1 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+00:19:14 GCA_005416075.1_PDT000388550.1 (dung_khang) luot SRR7963977: xong, 592068 doc dung, neo 496
+00:22:59 GCA_005416575.1_PDT000390384.1 (dung_khang) luot SRR8030014: xong, 585968 doc dung, neo 494
+00:23:58 GCA_011235835.1_PDT000672864.1 (dung_khang) luot SRR10992604: xong, 599630 doc dung, neo 591
+00:26:03 loi GCA_011282585.1_PDT000673650.1 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+00:41:56 tong bo gen can chay: 92 (tho 2/4)
+00:46:32 GCA_011282585.1_PDT000673650.1 (sinh_doi_khong_khang) luot SRR10995489: xong, 599089 doc dung, neo 648
+00:48:16 GCA_011270415.1_PDT000669789.1 (sinh_doi_khong_khang) luot SRR10967477: xong, 599804 doc dung, neo 533
+00:59:47 GCA_010730765.1_PDT000658713.1 (sinh_doi_khong_khang) luot SRR10861705: xong, 599696 doc dung, neo 586
+01:08:02 GCA_010706755.1_PDT000655963.1 (sinh_doi_khong_khang) luot SRR10843773: xong, 206020 doc dung, neo 174
+01:10:08 590.12350 (bo_sot) luot SRR3056931: xong, 529644 doc dung, neo 473
+01:15:03 590.15276 (bo_sot) luot SRR3184189: xong, 581565 doc dung, neo 689
+01:25:09 loi 108619.181 zlib.error: Error -3 while decompressing data: invalid distance code
+01:33:05 108619.181 (bo_sot) luot SRR11496235: xong, 389981 doc dung, neo 371
+15:32:01 loi 28901.22512 ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+15:33:46 28901.22512 (dung_khang) luot SRR14145361: xong, 596756 doc dung, neo 594
+15:36:39 590.13559 (dung_khang) luot SRR1805680: xong, 541967 doc dung, neo 530
+15:40:56 108619.17 (sinh_doi_khong_khang) luot SRR2567031: xong, 498361 doc dung, neo 561
+15:48:29 595.46 (sinh_doi_khong_khang) luot SRR3664606: xong, 587482 doc dung, neo 545
+15:54:47 590.13400 (sinh_doi_khong_khang) luot SRR1181547: xong, 580838 doc dung, neo 596
+16:02:12 590.13509 (sinh_doi_khong_khang) luot SRR3664811: xong, 574661 doc dung, neo 576
+16:04:09 590.13986 (ngoai) luot SRR3665164: xong, 424627 doc dung, neo 433
+16:06:15 590.13337 (ngoai) luot SRR1525277: xong, 27039 doc dung, neo 26
+16:09:05 590.12579 (ngoai) luot SRR3001181: xong, 585283 doc dung, neo 619
+16:09:05 XONG tho 2, chay moi 16 bo gen

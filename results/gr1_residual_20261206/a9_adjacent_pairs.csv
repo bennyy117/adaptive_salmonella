@@ -1,0 +1,9 @@
+a,b,kc,cung_cum,cum_a,cum_b,kieu_hinh_a,kieu_hinh_b,gene_a,gene_b
+2015AM-0169,2015AM-0170,440,False,90,105,AST,AT,No determinants detected,No determinants detected
+2015AM-0169,2015AM-0171,131,True,90,90,AST,AST,No determinants detected,No determinants detected
+2015AM-0170,2015AM-0171,505,False,105,90,AT,AST,No determinants detected,No determinants detected
+2015AM-0361,2015AM-0362,129,True,90,90,SSu,T,No determinants detected,No determinants detected
+2016AM-1392,2016AM-1393,218,True,90,90,AS,SSuT,No determinants detected,No determinants detected
+2016AM-1392,2016AM-1391,353,True,90,90,AS,S,No determinants detected,No determinants detected
+2016AM-2416,2016AM-2417,82,True,90,90,A,A,No determinants detected,No determinants detected
+2016AM-1393,2016AM-1391,269,True,90,90,SSuT,S,No determinants detected,No determinants detected

@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "elapsed_seconds": 17.4332377910614,
+  "n_predictions": 28560,
+  "n_model_evaluations": 105,
+  "warnings": 0,
+  "original_validation_used": false,
+  "original_test_used": false,
+  "source_files_unchanged": true,
+  "output_sha256": {
+    "representative_coverage_audit.json": "35d8cb40c9d37a78b89ced752cc3d61b9ed7c8ff15de7dc932e59b26f37906f9",
+    "warnings.csv": "a50d3feefaef75bce9c216e28c2d7a9cbb53ec07d43cfdf97d9e03c5cb206f0e",
+    "mapping_inventory.csv": "1d592d2faa0aa06a857c4b9080a559ad030a424e0f7fd6d1e2c5512defa33809",
+    "oof_predictions.csv.gz": "daebd96df7039b3b53ad2c9bc270e47f3122014deb55ab6f83dab7912fa03b73",
+    "config.json": "d06fe18b4cc9dd5dd85635bfec7756e516bfd025a0bd289cb07d3cac2f0a94a8",
+    "metrics.csv": "5b60187f510bc285a88537895300cdefec1f69e2e8c5f4dae7444f05972380b2",
+    "protein_columns.csv": "2a30263380e083a3e3c929cdf990b4e268046ea5b0f879aabb204417c031cf99",
+    "fold_assignments.csv": "45416b0290ed9de4a46e5692eb91d51d083b52ff69a2d9ca1c500f4df094f7a7",
+    "fold_metrics.csv": "2e4b37ed9622be4feed50bb4349474b5caab648a2d0fcbd974a0bb0c9853276a",
+    "mapping_status_by_name.csv": "5136e8c6b83935a9415093c236bf7da410d2deef298af3a82e192a56757a9d69"
+  }
+}

@@ -1,0 +1,28 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+1. TI SO TI LE (khong phai ti so chenh): 0.2222 chia 0.1296 = 1.714; ti so chenh de so sanh = 1.918
+
+2. PHAN DONG GOP, tinh lai voi ti le trai cua dung quan the cua phep so nay
+   ti le trai 0.0311 (quan the ngoai cohort, phan giai duoc (407/13.080)) -> phan dong gop 0.0217
+   ti le trai 0.0285 (ca co so du lieu, phan giai duoc (426/14.933)) -> phan dong gop 0.0200
+   ti le trai 0.0431 (co trong so theo kha nang co bang thuoc (180/407 so voi 756/2.400)) -> phan dong gop 0.0299
+   ba con so tren deu la uoc luong tho, khong phai phep thu, va khong co khoang tin cay.
+
+3. BAO NHAM O MUC BAN GHI (o sai trong cung mot ban ghi khong doc lap nhau)
+   trai: ban ghi co it nhat mot o bao nham 15/180 | it nhat mot o bo sot 30/180
+   doi chung: ban ghi co it nhat mot o bao nham 8/756 | it nhat mot o bo sot 91/756
+   Fisher muc ban ghi cho bao nham: 15/180 so voi 8/756 | ti so chenh 8.50 | p mot phia 1.26e-06
+   so o sai: nhom trai bao nham 30 so voi bo sot 72 (bo sot van la phan lon: 0.706)
+
+4. CO BAN LAP RAP, co phep thu chu khong chi trung vi
+   trung vi trai 4,841,524 | doi chung 4,866,738 | Mann-Whitney p 0.340
+   lon nhat trai 5,553,387 | doi chung 9,647,117 | tren 5,5 trieu: trai 1, doi chung 3
+
+5. GL2 SAU KHI BO TUNG DU AN (de xem lien he co dua vao mot hai du an khong)
+   bo (khong bo)     | trai 34/136 (0.250) | doi chung 78/488 (0.160) | ti so chenh 1.75 | p 0.0124
+   bo (trong)        | trai 29/104 (0.279) | doi chung 68/459 (0.148) | ti so chenh 2.22 | p 0.0018
+   bo PRJNA183848    | trai 21/110 (0.191) | doi chung 73/428 (0.171) | ti so chenh 1.15 | p 0.3535
+   bo PRJNA183851    | trai 33/118 (0.280) | doi chung 71/406 (0.175) | ti so chenh 1.83 | p 0.0100
+   bo PRJNA183847    | trai 27/118 (0.229) | doi chung 67/445 (0.151) | ti so chenh 1.67 | p 0.0322
+   bo PRJNA292666    | trai 32/123 (0.260) | doi chung 70/423 (0.165) | ti so chenh 1.77 | p 0.0143
+   bo PRJNA183850    | trai 31/126 (0.246) | doi chung 62/414 (0.150) | ti so chenh 1.85 | p 0.0104

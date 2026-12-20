@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3271899	PRJNA215355	SAMN04558469			FDA938020-04	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271902	PRJNA215355	SAMN04558472			FDA938020-52	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271886	PRJNA183848	SAMN04255345	18:z4,z23:-		CVM-N23589	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271892	PRJNA183848	SAMN04255348	18:z4,z23:-		CVM-N23597	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271893	PRJNA183848	SAMN04255353	18:z4,z23:-		CVM-N23609	Salmonella enterica subsp. arizonae serovar 18:z4,z23:-	Salmonella enterica subsp. arizonae serovar IIIa 18:z4,z23:- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271904	PRJNA215355	SAMN04558474			FDA938020-62	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271883	PRJNA183848	SAMN04255317	Typhimurium var. 5-		CVM-N23549	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271895	PRJNA183848	SAMN04255405	Typhimurium var. 5-		CVM-N23659	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271896	PRJNA183848	SAMN04255374	4,12:d:-		CVM-N23630	Salmonella enterica subsp. enterica serovar 4,12:d:-	Salmonella enterica subsp. enterica serovar I 4,12:d:- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271884	PRJNA183848	SAMN04255319	Typhimurium var. 5-		CVM-N23551	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271887	PRJNA183848	SAMN04255407	Saintpaul		CVM-N23661	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271885	PRJNA315868	SAMN04571683				bovine gut metagenome	Rumen microbiome	590.14659	lech	SRR3271894
+SRR3271903	PRJNA215355	SAMN04558473			FDA938020-53	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271889	PRJNA315850	SAMN04571675				Arabidopsis thaliana	wt-bio1	590.14659	lech	SRR3271894
+SRR3271898	PRJNA215355	SAMN04558468			FDA938020-02	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271901	PRJNA215355	SAMN04558471			FDA938020-49	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271906	PRJNA215355	SAMN04558476			FDA938021-102	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271890	PRJNA183848	SAMN04255344	Saintpaul		CVM-N23588	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271894	PRJNA183848	SAMN04255356	Enteritidis		CVM-N23612	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica subsp. enterica serovar Enteritidis Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271897	PRJNA183848	SAMN04255340	Heidelberg		CVM-N23584	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271900	PRJNA215355	SAMN04558470			FDA938020-48	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271905	PRJNA215355	SAMN04558475			FDA938020-63	Listeria monocytogenes	Listeria monocytogenes Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271882	PRJNA183848	SAMN04255332	I 9,12:nonmotile	I 9,12:nonmotile	CVM-N23570	Salmonella enterica subsp. enterica	Salmonella enterica subsp. enterica serovar I 9,12:nonmotile Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271888	PRJNA183848	SAMN04255327	Typhimurium var. 5-		CVM-N23565	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14659	lech	SRR3271894
+SRR3271891	PRJNA183848	SAMN04255375	Typhimurium var. 5-		CVM-N23631	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.14659	lech	SRR3271894

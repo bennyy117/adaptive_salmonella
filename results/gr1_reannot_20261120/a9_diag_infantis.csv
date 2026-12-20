@@ -1,0 +1,8 @@
+drug,n_R,miss_rule,miss_model,model_only,n_R_broth,miss_rule_broth,miss_rule_not_broth
+AMP,54,4,30,26,13,0,3
+AUG,18,0,0,0,8,0,0
+AXO,85,31,67,36,10,0,30
+CHL,73,21,19,0,19,0,1
+FIS,92,0,0,0,11,0,0
+FOX,18,0,0,0,8,0,0
+TET,112,1,1,0,17,0,1

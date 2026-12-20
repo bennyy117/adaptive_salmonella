@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2102376	PRJNA280335	SAMN03734298	Johannesburg		ADRDL-14-12460	Salmonella enterica subsp. enterica	Salmonella enterica str. ADRDL-14-12460 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102379	PRJNA241776	SAMN02691095			SaS2_none_120m	Staphylococcus aureus	Roby Bhattacharyya_RB004_none_120m	590.14422	doi_chung	SRR2102388
+SRR2102385	PRJNA215355	SAMN03840677			FDA00009213	Listeria monocytogenes	Listeria monocytogenes str. FDA00009213 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102386	PRJNA241745	SAMN02691064			PaS2_cip_60m	Pseudomonas aeruginosa	Roby Bhattacharyya_RB019_cip_60m	590.14422	doi_chung	SRR2102388
+SRR2102390	PRJNA241736	SAMN02691055			PaS2_none_30m	Pseudomonas aeruginosa	Roby Bhattacharyya_RB019_none_30m	590.14422	doi_chung	SRR2102388
+SRR2102394	PRJNA241954	SAMN02691269			PaS1_gent_30m	Pseudomonas aeruginosa	Roby Bhattacharyya_RB019_gent_30m	590.14422	doi_chung	SRR2102388
+SRR2102396	PRJNA241722	SAMN02691041			PaR2_none_0m	Pseudomonas aeruginosa	Roby Bhattacharyya_RB017_none_0m	590.14422	doi_chung	SRR2102388
+SRR2102397	PRJNA241911	SAMN02691230			AcbR1_Amp_Sul_0m	Acinetobacter baumannii	Roby Bhattacharyya_RB200_Amp_Sul_0m	590.14422	doi_chung	SRR2102388
+SRR2102400	PRJNA237212	SAMN03854529	Enteritidis		15MN00276	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. 15MN00276 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102388	PRJNA183850	SAMN03276108	Heidelberg		NY-N14653	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica str. NY-N14653 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102393	PRJNA183850	SAMN03276109	Hadar		NY-N14654	Salmonella enterica subsp. enterica serovar Hadar	Salmonella enterica str. NY-N14654 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102382	PRJNA186035	SAMN02845807	Oranienburg var. O 14+ (Thielallee)		FDA385824 C-1	Salmonella enterica subsp. enterica	Salmonella enterica str. FDA00002423 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102387	PRJNA241574	SAMN02690895			RB001a-027_Abx_30m(EcCip-EntVanc)	uncultured bacterium	Jonathan Livny_EcS-VSE-Abx-30m	590.14422	doi_chung	SRR2102388
+SRR2102391	PRJNA186035	SAMN02844118	Weltevreden		FDA306637	Salmonella enterica subsp. enterica	Salmonella enterica str. FDA00000733 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102395	PRJNA215355	SAMN03776996			FDA886735-17	Listeria monocytogenes	Listeria monocytogenes str. FDA00009167 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102389	PRJNA183850	SAMN03276112	Typhimurium		NY-N14668	Salmonella enterica subsp. enterica serovar Typhimurium	Salmonella enterica str. NY-N14668 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102398	PRJNA284276	SAMN03702751			TX-844352.SUB.10	Salmonella enterica	Salmonella enterica str. TX-844352.SUB.10 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102377	PRJNA290167	SAMN03840567				Homo sapiens		590.14422	doi_chung	SRR2102388
+SRR2102380	PRJNA289896	SAMN03858320				Mus musculus		590.14422	doi_chung	SRR2102388
+SRR2102383	PRJNA183851	SAMN03291657	Kentucky		WAPHL_SAL-A00828	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. WAPHL_SAL-A00828 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102378	PRJNA270761	SAMN03268594				Uroteuthis edulis		590.14422	doi_chung	SRR2102388
+SRR2102381	PRJNA289896	SAMN03858321				Mus musculus		590.14422	doi_chung	SRR2102388
+SRR2102392	PRJNA186035	SAMN02845612	Potsdam		FDA314670 1-2	Salmonella enterica subsp. enterica	Salmonella enterica str. FDA00002228 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102399	PRJNA186035	SAMN03770518			FDA913751-1	Salmonella enterica	Salmonella enterica str. FDA00009163 shotgun	590.14422	doi_chung	SRR2102388
+SRR2102384	PRJNA284276	SAMN03702750			TX-844352.SUB.9	Salmonella enterica	Salmonella enterica str. TX-844352.SUB.9 shotgun	590.14422	doi_chung	SRR2102388

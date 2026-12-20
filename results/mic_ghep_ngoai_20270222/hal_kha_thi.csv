@@ -1,0 +1,15 @@
+tap,thuoc,n,n_cx,khang_dung,khang_cu,them_do_sua,mang,khang_mang,khang_khong_mang,quy_tac_chac
+doi_chung,amoxicillin/clavulanic acid,868,132,130,130,0,125,123,7,743
+doi_chung,cefoxitin,869,818,122,114,8,126,119,3,743
+doi_chung,chloramphenicol,867,836,12,12,0,11,11,1,856
+doi_chung,ciprofloxacin,865,112,0,0,0,2,0,0,863
+doi_chung,gentamicin,867,496,125,125,0,129,120,5,738
+doi_chung,nalidixic acid,867,865,3,3,0,2,2,1,865
+doi_chung,sulfisoxazole,798,585,110,0,110,104,100,10,694
+moi,amoxicillin/clavulanic acid,2116,504,435,435,0,427,421,14,1689
+moi,cefoxitin,2114,1879,370,351,19,425,360,10,1689
+moi,chloramphenicol,2117,2041,69,69,0,68,67,2,2049
+moi,ciprofloxacin,2098,378,1,1,0,29,1,0,2069
+moi,gentamicin,2115,1260,199,199,0,208,193,6,1907
+moi,nalidixic acid,2116,2109,10,10,0,29,10,0,2087
+moi,sulfisoxazole,2007,796,1088,0,1088,1081,1071,17,926

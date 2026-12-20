@@ -1,0 +1,262 @@
+=== Tep moi co mat: HO co, HS co, HY co
+
+=== D1 tai lap (thuoc khong doi nhan, MOI cot) va D2 (cot khong dung nhan, MOI thuoc) ===
+  HO: D1 lech lon nhat 0 tren 64 o (22 cot), o le 0 -> KHOP;  D2 lech lon nhat 0 tren 80 o (12 cot) -> KHOP
+  HS: D1 lech lon nhat 0 tren 64 o (22 cot), o le 0 -> KHOP;  D2 lech lon nhat 0 tren 80 o (9 cot) -> KHOP
+  HY: D1 lech lon nhat 0 tren 35 o (24 cot), o le 0 -> KHOP;  D2 lech lon nhat 0 tren 51 o (10 cot) -> KHOP
+
+=== D3 so cu (tinh lai tu tep theo o cu) so voi so ban thao in ===
+                                   con_so        cu ban_thao_in  khop
+                   HO.1 do phu trung binh  0.902863      0.9029  True
+                  HO.1 vo dung trung binh  0.100915       0.101  True
+          HO.1 ti le chac nhay trung binh  0.849259       0.849  True
+        HO.3 bo sot trung binh theo thuoc  0.322995       0.323  True
+              HO.3 bo sot gop theo bo gen  0.102941       0.103  True
+             HO.2 pho bien nalidixic acid  0.013715       0.014  True
+               HO.2 bo sot nalidixic acid  1.000000       1.000  True
+            HO.2 pho bien chloramphenicol  0.039356       0.039  True
+              HO.2 bo sot chloramphenicol  0.562500      0.5625  True
+                  HO.2 pho bien cefoxitin  0.078759       0.079  True
+                    HO.2 bo sot cefoxitin  0.022901       0.023  True
+HO.2 pho bien amoxicillin/clavulanic acid  0.094118       0.094  True
+  HO.2 bo sot amoxicillin/clavulanic acid  0.013889       0.014  True
+                 HO.2 pho bien gentamicin  0.152654       0.153  True
+                   HO.2 bo sot gentamicin  0.015686       0.016  True
+                            HS.1 bo sot A  0.322995       0.323  True
+                            HS.1 bo sot B  0.039039       0.039  True
+                            HS.1 bo sot D  0.085220       0.085  True
+                            HS.1 bo sot E  0.029664      0.0297  True
+                        HS.2 ti le chac B  0.878448       0.878  True
+                        HS.2 ti le chac D  0.857598       0.858  True
+     HS.2 loi goi mat cua chot chan A - D  0.029240       0.029  True
+            HS.4 chloramphenicol bo sot D  0.000000       0.000  True
+             HS.4 nalidixic acid bo sot D  0.388889       0.389  True
+                           HY.1 do phu 00  0.843316       0.843  True
+                           HY.1 do phu 01  0.842074       0.842  True
+                           HY.1 do phu 10  0.917035       0.917  True
+                           HY.1 do phu 11  0.919249       0.919  True
+                           HY.2 bo sot 00  0.330811       0.331  True
+                           HY.2 bo sot 01  0.037669       0.038  True
+                           HY.2 bo sot 10  0.146855       0.147  True
+                           HY.2 bo sot 11  0.028294       0.028  True
+                      HY.3 loi goi mat 01  0.008027      0.0080  True
+                      HY.3 loi goi mat 10  0.043668      0.0437  True
+                      HY.3 loi goi mat 11  0.053479       0.053  True
+                           HY.4 so muc 00  2.152231        2.15  True
+                           HY.4 so muc 10  2.683694        2.68  True
+                 HY.4 so muc them 11 - 00  0.776500        0.78  True
+                     HY.5 DONG len do phu  0.075447      0.0754  True
+                 HY.5 LOP cheo len do phu  0.000486      0.0005  True
+                HY.5 tuong tac len bo sot  0.174581      0.1746  True
+             HY.6 thuoc dat danh nghia 00  1.000000           1  True
+             HY.6 thuoc dat danh nghia 11  6.000000           6  True
+                HY.6 ti so bo sot 00 / 11 11.691758          12  True
+                              HY.7 gia 01  0.027383       0.027  True
+                              HY.7 gia 10  0.237384       0.237  True
+                    HY.7 ti so be rong 01  1.067418       1.067  True
+                    HY.7 ti so be rong 10  1.246936       1.247  True
+                   HY.7 ti so gia 10 / 01  8.669024         8.7  True
+  D3: 49 / 49 khop (mot don vi o chu so cuoi ban thao in)
+
+=== BANG CU DOI MOI (moi con so dau bai) ===
+  ma                                                 con_so   in_cu  in_moi dich_chuyen ban_thao_in
+HO.1                                      do phu trung binh  0.9029  0.9029   khong doi      0.9029
+HO.1                             ti le chac nhay trung binh   0.849   0.849   khong doi       0.849
+HO.1                                     vo dung trung binh   0.101   0.101   khong doi       0.101
+HO.2                     bo sot amoxicillin/clavulanic acid   0.014   0.014   khong doi       0.014
+HO.2                                       bo sot cefoxitin   0.023   0.021          co       0.023
+HO.2                                 bo sot chloramphenicol  0.5625  0.5625   khong doi      0.5625
+HO.2                                      bo sot gentamicin   0.016   0.016   khong doi       0.016
+HO.2                                  bo sot nalidixic acid   1.000   1.000   khong doi       1.000
+HO.2                                   bo sot sulfisoxazole          0.0136         moi            
+HO.2                   ca khang amoxicillin/clavulanic acid     152     152   khong doi            
+HO.2                                     ca khang cefoxitin     132     142          co            
+HO.2                               ca khang chloramphenicol      66      66   khong doi            
+HO.2                                    ca khang gentamicin     256     256   khong doi            
+HO.2                                ca khang nalidixic acid      23      23   khong doi            
+HO.2                                 ca khang sulfisoxazole             227         moi            
+HO.2                   pho bien amoxicillin/clavulanic acid   0.094   0.094   khong doi       0.094
+HO.2                                     pho bien cefoxitin   0.079   0.085          co       0.079
+HO.2                               pho bien chloramphenicol   0.039   0.039   khong doi       0.039
+HO.2                                    pho bien gentamicin   0.153   0.153   khong doi       0.153
+HO.2                                pho bien nalidixic acid   0.014   0.014   khong doi       0.014
+HO.2                                 pho bien sulfisoxazole          0.1451         moi            
+HO.3                                 bo sot gop theo bo gen   0.103   0.078          co       0.103
+HO.3                           bo sot trung binh theo thuoc   0.323   0.271          co       0.323
+HO.3                                    ca khang tren tap o     631     868          co            
+HO.3                             ca khang trong o co bo sot     612     842          co            
+HO.3 ca khang trong o co bo sot amoxicillin/clavulanic acid     144     144   khong doi            
+HO.3                   ca khang trong o co bo sot cefoxitin     131     140          co            
+HO.3             ca khang trong o co bo sot chloramphenicol      64      64   khong doi            
+HO.3                  ca khang trong o co bo sot gentamicin     255     255   khong doi            
+HO.3              ca khang trong o co bo sot nalidixic acid      18      18   khong doi            
+HO.3               ca khang trong o co bo sot sulfisoxazole             221         moi            
+HO.3                                     so thuoc co bo sot       5       6          co            
+HO.3                                 ti so theo thuoc / gop  3.1377  3.4596          co            
+HS.0                                  so thuoc trong tap du       5       6          co            
+HS.1                                               bo sot A   0.323   0.271          co       0.323
+HS.1                                               bo sot B   0.039   0.035          co       0.039
+HS.1                                               bo sot C  0.3230  0.2712          co            
+HS.1                                               bo sot D   0.085   0.073          co       0.085
+HS.1                                               bo sot E  0.0297  0.0269          co      0.0297
+HS.2                                 khoang cach chac B - D  0.0209  0.0386          co            
+HS.2                        loi goi mat cua chot chan A - D   0.029   0.046          co       0.029
+HS.2                                           ti le chac A  0.8868  0.8811          co            
+HS.2                                           ti le chac B   0.878   0.874          co       0.878
+HS.2                                           ti le chac C  0.8852  0.8797          co            
+HS.2                                           ti le chac D   0.858   0.836          co       0.858
+HS.2                                           ti le chac E  0.8560  0.8342          co            
+HS.3                                        Hinh 2 bo sot A  0.3230  0.2712          co            
+HS.3                                        Hinh 2 bo sot B  0.0390  0.0347          co            
+HS.3                                        Hinh 2 bo sot D  0.0852  0.0732          co            
+HS.3                                        Hinh 2 bo sot E  0.0297  0.0269          co            
+HS.3                                     Hinh 2 dam quyet A  0.8868  0.8811          co            
+HS.3                                     Hinh 2 dam quyet B  0.8784  0.8741          co            
+HS.3                                     Hinh 2 dam quyet D  0.8576  0.8355          co            
+HS.3                                     Hinh 2 dam quyet E  0.8560  0.8342          co            
+HS.4                                     cefoxitin bo sot A  0.0229  0.0214          co            
+HS.4                                     cefoxitin bo sot B  0.0076  0.0071          co            
+HS.4                                     cefoxitin bo sot D  0.0076  0.0071          co            
+HS.4                                     cefoxitin bo sot E  0.0076  0.0071          co            
+HS.4                               chloramphenicol bo sot A  0.5625  0.5625   khong doi            
+HS.4                               chloramphenicol bo sot B  0.0469  0.0469   khong doi            
+HS.4                               chloramphenicol bo sot D   0.000   0.000   khong doi       0.000
+HS.4                               chloramphenicol bo sot E  0.0000  0.0000   khong doi            
+HS.4                                nalidixic acid bo sot A  1.0000  1.0000   khong doi            
+HS.4                                nalidixic acid bo sot B  0.1111  0.1111   khong doi            
+HS.4                                nalidixic acid bo sot D   0.389   0.389   khong doi       0.389
+HS.4                                nalidixic acid bo sot E  0.1111  0.1111   khong doi            
+HS.4                                 sulfisoxazole bo sot A          0.0136         moi            
+HS.4                                 sulfisoxazole bo sot B          0.0136         moi            
+HS.4                                 sulfisoxazole bo sot D          0.0136         moi            
+HS.4                                 sulfisoxazole bo sot E          0.0136         moi            
+HY.0                                   so o bi loc suy bien       6       6   khong doi            
+HY.0                                         so thuoc tap B       5       6          co            
+HY.0                                        so thuoc tap mp       7       7   khong doi            
+HY.1                                              do phu 00   0.843   0.843   khong doi       0.843
+HY.1                                              do phu 01   0.842   0.842   khong doi       0.842
+HY.1                                              do phu 10   0.917   0.917   khong doi       0.917
+HY.1                                              do phu 11   0.919   0.918          co       0.919
+HY.2                                              bo sot 00   0.331   0.278          co       0.331
+HY.2                                              bo sot 01   0.038   0.034          co       0.038
+HY.2                                              bo sot 10   0.147   0.124          co       0.147
+HY.2                                              bo sot 11   0.028   0.025          co       0.028
+HY.3                                         loi goi mat 01  0.0080  0.0067          co      0.0080
+HY.3                                         loi goi mat 10  0.0437  0.0424          co      0.0437
+HY.3                                         loi goi mat 11   0.053   0.053   khong doi       0.053
+HY.3                                          ti le chac 00  0.9279  0.9153          co            
+HY.3                                          ti le chac 01  0.9199  0.9086          co            
+HY.3                                          ti le chac 10  0.8842  0.8730          co            
+HY.3                                          ti le chac 11  0.8744  0.8619          co            
+HY.4                                              so muc 00    2.15    2.15   khong doi        2.15
+HY.4                                              so muc 01  2.2973  2.2944          co            
+HY.4                                              so muc 10    2.68    2.68   khong doi        2.68
+HY.4                                              so muc 11  2.9287  2.9340          co            
+HY.4                                    so muc them 11 - 00    0.78    0.78   khong doi        0.78
+HY.5                                   DONG cheo len bo sot -0.0967 -0.0812          co            
+HY.5                                        DONG len do phu  0.0754  0.0749          co      0.0754
+HY.5                                    LOP cheo len do phu  0.0005 -0.0001          co      0.0005
+HY.5                                         LOP len bo sot -0.2059 -0.1715          co            
+HY.5                                   tuong tac len bo sot  0.1746  0.1453          co      0.1746
+HY.6                                thuoc dat danh nghia 00       1       1   khong doi           1
+HY.6                                thuoc dat danh nghia 11       6       6   khong doi           6
+HY.6                                   ti so bo sot 00 / 11      12      11          co          12
+HY.7                                                 gia 01   0.027   0.027   khong doi       0.027
+HY.7                                                 gia 10   0.237   0.275          co       0.237
+HY.7                                                 gia 11  0.1768  0.2114          co            
+HY.7                                       ti so be rong 01   1.067   1.066          co       1.067
+HY.7                                       ti so be rong 10   1.247   1.247   khong doi       1.247
+HY.7                                       ti so be rong 11  1.3608  1.3633          co            
+HY.7                                      ti so gia 10 / 01     8.7    10.0          co         8.7
+HY.8                          HY1 so thuoc DONG tang do phu       7       7   khong doi            
+HY.8                           HY2 so thuoc LOP giam bo sot       4       4   khong doi            
+
+=== Ket luan ban thao: LAT hay GIU (tren nhan cu, roi nhan dung) ===
+  K1: nhan cu GIU   nhan dung GIU
+  K2: nhan cu GIU   nhan dung GIU
+  K3: nhan cu GIU   nhan dung GIU
+  K4: nhan cu GIU   nhan dung GIU
+  K5: nhan cu GIU   nhan dung GIU
+  K6: nhan cu GIU   nhan dung GIU
+  K7: nhan cu GIU   nhan dung GIU
+  K8: nhan cu GIU   nhan dung GIU
+  K9: nhan cu GIU   nhan dung GIU
+  K10: nhan cu GIU   nhan dung GIU
+
+=== Du doan cu cua HY, cham lai tren nhan dung (mo ta) ===
+  HY1: nhan cu DAT  nhan dung DAT
+  HY2: nhan cu DAT  nhan dung DAT
+  HY3: nhan cu TRUOT  nhan dung TRUOT
+  HY4: nhan cu DAT  nhan dung DAT
+  HY5: nhan cu TRUOT  nhan dung TRUOT
+  HY6: nhan cu DAT  nhan dung DAT
+  o bi loc suy bien, nhan cu (6): ['amoxicillin/clavulanic acid|Heidelberg', 'amoxicillin/clavulanic acid|Saintpaul', 'ciprofloxacin|Enteritidis', 'ciprofloxacin|Heidelberg', 'ciprofloxacin|Saintpaul', 'gentamicin|Heidelberg']
+  o bi loc suy bien, nhan dung (6): ['amoxicillin/clavulanic acid|Heidelberg', 'amoxicillin/clavulanic acid|Saintpaul', 'ciprofloxacin|Enteritidis', 'ciprofloxacin|Heidelberg', 'ciprofloxacin|Saintpaul', 'gentamicin|Heidelberg']
+
+=== Hinh 5A (hai diem HY moi, hai diem khac giu nhan cu: so sanh TRON NHAN) ===
+                             nhan  ti_so    gia             nguon
+                gradient boosting 1.0110 0.0530 dot khac, nhan cu
+        class weighted likelihood 1.0661 0.0274    HAM, nhan dung
+pooled cross lineage plus weights 1.2469 0.2753    HAM, nhan dung
+        relaxed proportional odds 1.9220 0.6770 dot khac, nhan cu
+  Pearson r 0.993 -> 0.986;  Spearman rho 0.800 -> 0.800
+  duong thang tai ti so be rong 1: 0.0265 -> 0.0379
+  do doc: 0.7121 -> 0.7070
+  he so tu do: -0.6856 -> -0.6691
+  Pearson p: 0.0071 -> 0.0138
+  Spearman p: 0.2000 -> 0.2000
+  r bo mot diem nho nhat: 0.9418 -> 0.9495
+  r bo mot diem lon nhat: 0.9992 -> 0.9961
+
+=== CHAM DU DOAN HAM ===
+  HAM1 (80%): DAT  sulfisoxazole bo sot 0.0136 (pho bien 0.1451); lon nhat o thuoc pho bien >= 0,05: 0.0214
+  HAM2 (60%): TRUOT  cefoxitin bo sot 0.0229 -> 0.0214
+  HAM3 (80%): DAT  theo thuoc 0.2712, gop 0.0784, ti so 3.46
+  HAM4 (95%): DAT  bay so: 0.9029->0.9029; 0.1009->0.1009; 0.8493->0.8493; 1.0->1.0; 0.5625->0.5625; 0.0139->0.0139; 0.0157->0.0157
+  HAM5 (75%): DAT  A 0.3230->0.2712; B 0.0390->0.0347; D 0.0852->0.0732; E 0.0297->0.0269; 6 thuoc
+  HAM6 (70%): DAT  chac B 0.8741, D 0.8355; khoang cach 0.0209->0.0386
+  HAM7 (75%): DAT  00 0.8433->0.8433; 01 0.8421->0.8421; 10 0.9170->0.9170; 11 0.9192->0.9181
+  HAM8 (70%): DAT  00 0.3308->0.2777; 01 0.0377->0.0336; 10 0.1469->0.1238; 11 0.0283->0.0250; tap B 6 thuoc
+  HAM9 (90%): DAT  HY1 7/7; HY4 |-0.0001| vs 0.0250
+  HAM10 (65%): DAT  do phu 10 0.9170, 11 0.9181; bo sot 01 0.0336, 11 0.0250
+  HAM11 (80%): DAT  tuong tac +0.1453; DONG cheo -0.0812; HY3 TRUOT, HY5 TRUOT
+  HAM12 (60%): DAT  gia 01 0.0274->0.0274; ti so be rong 01 1.0674->1.0661
+  HAM13 (70%): DAT  gia 10 0.2374->0.2753; ti so be rong 10 1.2469->1.2469
+  HAM14 (55%): DAT  ti so gia 8.67->10.05
+  HAM14b (90%): DAT  ti so gia 10.05; can >= 5
+  HAM15 (80%): DAT  00 1/7, 11 6/7
+  HAM16 (70%): DAT  lat: khong
+
+  17 phep thu, 1 truot; du bao 4.35
+
+=== Chi tiet hai thuoc doi nhan ===
+-- HO, nhan cu
+                  phu  phu_chuan  phu_khang  ti_chac_nhay     vme  n_khang
+thuoc                                                                     
+cefoxitin      0.9254     0.9254     0.8473        0.9129  0.0229      132
+sulfisoxazole  0.9322     0.9348        NaN        0.8523     NaN        0
+-- HO, nhan dung
+                  phu  phu_chuan  phu_khang  ti_chac_nhay     vme  n_khang
+thuoc                                                                     
+cefoxitin      0.9254     0.9254     0.8571        0.9129  0.0214      142
+sulfisoxazole  0.9322     0.9348     0.9864        0.8523  0.0136      227
+-- HS, nhan cu
+               bo_sot_A  bo_sot_B  bo_sot_C  bo_sot_D  bo_sot_E  chac_A   phu_A  chac_B   phu_B  chac_C   phu_C  chac_D   phu_D  chac_E   phu_E  n_khang
+thuoc                                                                                                                                                   
+cefoxitin        0.0229    0.0076    0.0229    0.0076    0.0076  0.9129  0.9254  0.9111  0.9308  0.9129  0.9254  0.8872  0.9254  0.8866  0.9308      132
+sulfisoxazole       NaN       NaN       NaN       NaN       NaN  0.8523  0.9322  0.8523  0.9329  0.8523  0.9329  0.8523  0.9322  0.8523  0.9329        0
+-- HS, nhan dung
+               bo_sot_A  bo_sot_B  bo_sot_C  bo_sot_D  bo_sot_E  chac_A   phu_A  chac_B   phu_B  chac_C   phu_C  chac_D   phu_D  chac_E   phu_E  n_khang
+thuoc                                                                                                                                                   
+cefoxitin        0.0214    0.0071    0.0214    0.0071    0.0071  0.9129  0.9254  0.9111  0.9308  0.9129  0.9254  0.8162  0.9254  0.8156  0.9308      142
+sulfisoxazole    0.0136    0.0136    0.0136    0.0136    0.0136  0.8523  0.9322  0.8523  0.9329  0.8523  0.9329  0.7960  0.9322  0.7960  0.9329      227
+-- HY, nhan cu
+               phu_00  rong_00  bo_sot_00  chac_00  phu_01  rong_01  bo_sot_01  chac_01  phu_10  rong_10  bo_sot_10  chac_10  phu_11  rong_11  bo_sot_11  chac_11  n_khang
+thuoc                                                                                                                                                                     
+cefoxitin      0.8881   2.0114     0.0229   0.9129  0.8812   2.1283     0.0076   0.9111  0.9204   2.5727     0.0076   0.8950  0.9159   2.8489     0.0076   0.8771      132
+sulfisoxazole  0.9137   2.3352        NaN   0.8523  0.9045   2.2911        NaN   0.8523  0.9238   2.3572        NaN   0.8165  0.9256   2.3499        NaN   0.8165        0
+-- HY, nhan dung
+               phu_00  rong_00  bo_sot_00  chac_00  phu_01  rong_01  bo_sot_01  chac_01  phu_10  rong_10  bo_sot_10  chac_10  phu_11  rong_11  bo_sot_11  chac_11  n_khang
+thuoc                                                                                                                                                                     
+cefoxitin      0.8881   2.0114     0.0214   0.9129  0.8812   2.1264     0.0071   0.9111  0.9204   2.5727     0.0071   0.8950  0.9172   2.8622     0.0071   0.8771      142
+sulfisoxazole  0.9137   2.3352     0.0136   0.8523  0.9045   2.2727     0.0136   0.8523  0.9238   2.3572     0.0090   0.8165  0.9164   2.3737     0.0090   0.7992      227

@@ -1,0 +1,17 @@
+cohort,chi_bo_gen_mang_allele,phan_tram_do_lai,so_o_do_lai,o_sai_lay_lai,ti_le_lay_lai
+noi bo,False,0.1,644,1,0.0238
+noi bo,False,0.25,1610,2,0.0476
+noi bo,False,0.5,3220,4,0.0952
+noi bo,False,1.0,6440,42,1.0
+noi bo,True,0.1,5,1,0.1111
+noi bo,True,0.25,12,1,0.1111
+noi bo,True,0.5,24,3,0.3333
+noi bo,True,1.0,48,9,1.0
+ngoai cohort,False,0.1,262,1,0.0192
+ngoai cohort,False,0.25,654,3,0.0577
+ngoai cohort,False,0.5,1309,9,0.1731
+ngoai cohort,False,1.0,2618,52,1.0
+ngoai cohort,True,0.1,51,1,0.037
+ngoai cohort,True,0.25,128,1,0.037
+ngoai cohort,True,0.5,255,3,0.1111
+ngoai cohort,True,1.0,510,27,1.0

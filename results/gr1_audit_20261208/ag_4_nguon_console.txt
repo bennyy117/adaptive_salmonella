@@ -1,0 +1,16 @@
+Nhan co nguon 'kieu_hinh' trong cohort ngoai 2.518 bo gen, 7 thuoc chinh:
+  AMP: 712 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 709 | nhan trung voi ban ghi lab do: 709
+  AUG: 428 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 428 | nhan trung voi ban ghi lab do: 428
+  AXO: 399 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 396 | nhan trung voi ban ghi lab do: 396
+  CHL: 709 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 706 | nhan trung voi ban ghi lab do: 706
+  FIS: 411 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 409 | nhan trung voi ban ghi lab do: 409
+  FOX: 399 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 397 | nhan trung voi ban ghi lab do: 397
+  TET: 709 o 'kieu_hinh' | co ban ghi 'Laboratory Method' kem chu S hoac R: 707 | nhan trung voi ban ghi lab do: 707
+  TONG: 3767 o | co ban ghi lab kem S/R: 3752 = 0.9960 | nhan trung ban ghi lab: 3752 | chi co ban ghi may: 15
+  phuong phap lab cua cac o do: {'Broth dilution': 2668, 'Disk diffusion': 231, 'Agar dilution': 793, 'khong ghi': 56, 'MIC': 4}
+Nhan co nguon 'MIC':
+  8304 o | co ban ghi lab kem gia tri MIC: 8304 = 1.0000
+=> trong bang external_labels_lab_plus_mic_clsi, 'kieu_hinh' la chu S/R cua mot ban ghi 'Laboratory Method' (broth, agar, disk),
+   KHONG phai du doan XGBoost. Con so 75,9 phan tram la ti le o chi co nhan may trong bang nhan CU (external_labels.csv), khong phai trong nhom nay.
+15 o con lai: co ban ghi voi cot evidence TRONG (khong phai 'Computational Method') kem dung chu S/R cua nhan: 15 | phuong phap ghi trong cac ban ghi do: {'Broth dilution': 12, 'MIC': 3}
+so o 'kieu_hinh' ma nhan chi co the den tu ban ghi may: 0

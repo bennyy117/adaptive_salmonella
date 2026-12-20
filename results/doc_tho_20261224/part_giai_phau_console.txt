@@ -1,0 +1,29 @@
+
+== noi: 49 o sai (38 bo sot, 11 bao nham) tren 28 bo gen
+                                                                  o  bo_gen
+chieu    loai                                                              
+bao nham bao nham, gene muc du                                    4       4
+         bao nham, gene muc mot phan                              3       1
+         bao nham, gene muc vet                                   4       2
+bo sot   bo sot, gene co trong doc tho (lo hong danh muc)         4       4
+         bo sot, gene vang trong doc tho, bo gen co allele khac   1       1
+         bo sot, gene vang trong doc tho, bo gen trong allele    33      16
+
+== ngoai: 125 o sai (54 bo sot, 71 bao nham) tren 83 bo gen
+                                                                             o  bo_gen
+chieu    loai                                                                         
+bao nham bao nham, chua soi doc tho                                          5       5
+         bao nham, gene muc du                                              39      22
+         bao nham, gene muc du (AXO voi blaHERA)                            23      23
+         bao nham, gene muc mot phan                                         3       2
+         bao nham, gene muc vet                                              1       1
+bo sot   bo sot, chi co vet trong doc tho                                    1       1
+         bo sot, chua soi doc tho (co allele)                                2       1
+         bo sot, chua soi doc tho (trong allele)                             4       2
+         bo sot, gene co trong doc tho (lo hong danh muc)                    5       4
+         bo sot, gene co trong doc tho ma ban lap rap khong goi (danh roi)   2       1
+         bo sot, gene vang trong doc tho, bo gen co allele khac             19      13
+         bo sot, gene vang trong doc tho, bo gen trong allele               21      11
+
+hai cohort: 92 o bo sot, 86 o da soi doc tho, 74 o vang moi gene da biet cua lop thuoc
+hai cohort: 82 o bao nham, 77 o da soi, 66 o gene muc du

@@ -1,0 +1,23 @@
+doi chieu dot DB (dem thu hai muoi hai): blaCARB co o 46 bo gen cohort ngoai, khong bo nao duoc do AUG
+                 nhom   n  R  ti_le     lo     hi
+       a mang blaCARB   0  0    NaN    NaN    NaN
+b beta lactamase khac  89 53 0.5955 0.4916 0.6915
+    c khong co ho nao 339  0 0.0000 0.0000 0.0112
+doi chieu dot DS (dem thu hai muoi tu), co trong cung cohort:
+      cohort  chi_bo_gen_mang_allele     o  o_bat_co  ti_le_bat  bo_sot  bo_sot_bat  bat_duoc_bo_sot  bao_nham  bao_nham_bat  bat_duoc_bao_nham  do_chinh_xac_co
+      noi bo                   False  8078      6440     0.7972      38          36           0.9474        11             6             0.5454           0.0065
+      noi bo                    True  1686        48     0.0285       5           3           0.6000        11             6             0.5454           0.1875
+ngoai cohort                   False 12071      2618     0.2169      54          44           0.8148        48             8             0.1667           0.0199
+ngoai cohort                    True  7915       510     0.0644      29          19           0.6552        48             8             0.1667           0.0529
+
+doi chieu dot DT (dem thu hai muoi tu):
+      cohort          buoc   n_o    R  FN  FP  ti_le_bo_sot
+      noi bo truoc khi loc  8078  921  38  11        0.0413
+      noi bo   sau khi loc  1638  859   2   5        0.0023
+ngoai cohort truoc khi loc 12071 2143  54  48        0.0252
+ngoai cohort   sau khi loc  9453 2021  10  40        0.0050
+
+dem 25: 16 du doan, 16 phep thu that, 2 truot
+do tin trung binh 63.1 phan tram, ti le dat 0.8750, truot ky vong 5.9, Brier 0.1513
+
+dem 2 toi 25: 413 phep thu that, 130 truot, do tin trung binh 61.5, ti le dat 0.6852

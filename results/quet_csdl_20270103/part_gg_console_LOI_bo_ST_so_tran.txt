@@ -1,0 +1,41 @@
+ban ghi AMR Panel: 24002 | co SRA: 20195 | co serovar: 22150 | co ST: 17194 | danh gia duoc: 10984
+phan giai duoc: 9983 | trai MLST: 262 = 0.0262 | trong bo da biet: 11 / 13 ban ghi cua bo co mat
+chuoi chat tu ba ban ghi: [('SRR3330386', 'SRR3330388', 3, False), ('SRR3664702', 'SRR3664708', 7, True), ('SRR3664709', 'SRR3664711', 3, True), ('SRR3664712', 'SRR3664714', 3, True)]
+GG0: lien ket cua bo da biet tim lai: 10 tren 12 cap lien nhau co mat
+cap trao doi ngoai bo xoay va sau cap da biet: 33
+  SRR1763849 (590.15759, ghi heidelberg, ST 152 -> kentucky)  <->  SRR1763853 (590.15823, ghi kentucky, ST 15 -> heidelberg), cach 4
+  SRR3052022 (590.17546, ghi albany, ST 11 -> enteritidis)  <->  SRR3052023 (590.17547, ghi enteritidis, ST 292 -> albany), cach 1
+  SRR3136893 (590.17313, ghi IIIa, ST 15 -> heidelberg)  <->  SRR3136894 (590.12643, ghi heidelberg, ST 869 -> IIIa), cach 1
+  SRR21991565 (28901.24476, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991570 (28901.24475, ghi Typhimurium, ST 11 -> enteritidis), cach 5
+  SRR21991570 (28901.24475, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991572 (28901.24477, ghi enteritidis, ST 34 -> Typhimurium), cach 2
+  SRR21991581 (28901.24486, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991583 (28901.24491, ghi Typhimurium, ST 11 -> enteritidis), cach 2
+  SRR21991583 (28901.24491, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991585 (28901.24487, ghi enteritidis, ST 19 -> Typhimurium), cach 2
+  SRR21991588 (28901.24495, ghi agona, ST 11 -> enteritidis)  <->  SRR21991589 (28901.24489, ghi enteritidis, ST 13 -> agona), cach 1
+  SRR21991589 (28901.24489, ghi enteritidis, ST 13 -> agona)  <->  SRR21991594 (28901.24527, ghi agona, ST 11 -> enteritidis), cach 5
+  SRR21991594 (28901.24527, ghi agona, ST 11 -> enteritidis)  <->  SRR21991595 (28901.24530, ghi enteritidis, ST 13 -> agona), cach 1
+  SRR21991594 (28901.24527, ghi agona, ST 11 -> enteritidis)  <->  SRR21991598 (28901.24531, ghi enteritidis, ST 13 -> agona), cach 4
+  SRR21991595 (28901.24530, ghi enteritidis, ST 13 -> agona)  <->  SRR21991597 (28901.24534, ghi agona, ST 11 -> enteritidis), cach 2
+  SRR21991597 (28901.24534, ghi agona, ST 11 -> enteritidis)  <->  SRR21991598 (28901.24531, ghi enteritidis, ST 13 -> agona), cach 1
+  SRR21991606 (28901.24539, ghi enteritidis, ST 13 -> agona)  <->  SRR21991607 (28901.24538, ghi agona, ST 11 -> enteritidis), cach 1
+  SRR21991652 (28901.24437, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991653 (28901.24439, ghi enteritidis, ST 34 -> Typhimurium), cach 1
+  SRR21991652 (28901.24437, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991654 (28901.24546, ghi enteritidis, ST 34 -> Typhimurium), cach 2
+  SRR21991653 (28901.24439, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991655 (28901.24438, ghi Typhimurium, ST 11 -> enteritidis), cach 2
+  SRR21991654 (28901.24546, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991655 (28901.24438, ghi Typhimurium, ST 11 -> enteritidis), cach 1
+  SRR21991663 (28901.24500, ghi stanley, ST 36 -> Typhimurium)  <->  SRR21991664 (28901.24502, ghi Typhimurium, ST 29 -> stanley), cach 1
+  SRR21991667 (28901.24504, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991670 (28901.24508, ghi enteritidis, ST 34 -> Typhimurium), cach 3
+  SRR21991667 (28901.24504, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991672 (28901.24555, ghi enteritidis, ST 34 -> Typhimurium), cach 5
+  SRR21991670 (28901.24508, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991673 (28901.24509, ghi Typhimurium, ST 11 -> enteritidis), cach 3
+  SRR21991672 (28901.24555, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991673 (28901.24509, ghi Typhimurium, ST 11 -> enteritidis), cach 1
+  SRR21991684 (28901.24521, ghi thompson, ST 34 -> Typhimurium)  <->  SRR21991685 (28901.24517, ghi Typhimurium, ST 26 -> thompson), cach 1
+  SRR21991727 (28901.24442, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991730 (28901.24449, ghi Typhimurium, ST 11 -> enteritidis), cach 3
+  SRR21991730 (28901.24449, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991731 (28901.24446, ghi enteritidis, ST 34 -> Typhimurium), cach 1
+  SRR21991731 (28901.24446, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991734 (28901.24549, ghi Typhimurium, ST 11 -> enteritidis), cach 2
+  SRR21991738 (28901.24452, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991741 (28901.24454, ghi enteritidis, ST 34 -> Typhimurium), cach 3
+  SRR21991741 (28901.24454, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991742 (28901.24458, ghi Typhimurium, ST 11 -> enteritidis), cach 1
+  SRR21991748 (28901.24462, ghi enteritidis, ST 19 -> Typhimurium)  <->  SRR21991753 (28901.24468, ghi Typhimurium, ST 11 -> enteritidis), cach 4
+  SRR21991752 (28901.24469, ghi enteritidis, ST 34 -> Typhimurium)  <->  SRR21991753 (28901.24468, ghi Typhimurium, ST 11 -> enteritidis), cach 1
+  SRR21991753 (28901.24468, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991756 (28901.24568, ghi enteritidis, ST 34 -> Typhimurium), cach 3
+  SRR21991753 (28901.24468, ghi Typhimurium, ST 11 -> enteritidis)  <->  SRR21991757 (28901.24556, ghi enteritidis, ST 34 -> Typhimurium), cach 4
+GG3: hoan vi trung binh 1.46, phan vi 99 5, p 0.0000
+
+TONG KET: {'GG1': 'DAT', 'GG0': 'DAT', 'GG2': 'DAT', 'GG3': 'DAT'}

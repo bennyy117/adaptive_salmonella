@@ -1,0 +1,20 @@
+GCA_003737005.1 candidate supports 0 global collision candidates 0
+GCA_006036355.1 candidate supports 77 global collision candidates 0
+GCA_006775925.1 candidate supports 0 global collision candidates 0
+GCA_006959785.1 candidate supports 12 global collision candidates 0
+GCA_008432185.1 candidate supports 99 global collision candidates 0
+GCA_008434825.1 candidate supports 21 global collision candidates 0
+GCA_008528055.1 candidate supports 10 global collision candidates 0
+GCA_008901145.1 candidate supports 34 global collision candidates 0
+GCA_009072085.1 candidate supports 0 global collision candidates 0
+GCA_009164985.1 candidate supports 5 global collision candidates 0
+GCA_009165225.1 candidate supports 7 global collision candidates 0
+GCA_009178985.1 candidate supports 17 global collision candidates 0
+GCA_009280165.1 candidate supports 5 global collision candidates 0
+GCA_009280255.1 candidate supports 39 global collision candidates 0
+GCA_009280445.1 candidate supports 24 global collision candidates 0
+GCA_011212425.1 candidate supports 0 global collision candidates 0
+GCA_011341305.1 candidate supports 0 global collision candidates 0
+GCA_011357145.1 candidate supports 32 global collision candidates 0
+GCA_020234855.1 candidate supports 0 global collision candidates 0
+{"status": "complete", "original_query_features": 2048, "n_original_sources": 6, "n_added_sources": 13, "new_query_features": 304, "new_feature_sequence_pairs": 314, "n_globally_blocked_features": 0, "n_new_mapping_candidates": 46, "original_mapped_features": 812, "combined_candidate_mapped_features": 858, "original_string_proteins": 810, "combined_candidate_string_proteins": 850, "genomes_with_added_nodes": 1167, "mean_nodes_added": 13.027420736932305, "original_median_present_gene_coverage": 0.3315673289183223, "candidate_median_present_gene_coverage": 0.3374833259226323, "original_unique_memberships": 1045, "candidate_unique_memberships": 1077, "n_new_query_features_supported_in_original_six": 0, "elapsed_seconds": 6.84902811050415, "labels_used": false, "model_trained": false}

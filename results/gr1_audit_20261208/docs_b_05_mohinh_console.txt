@@ -1,0 +1,45 @@
+1167 bo gen | cot trong dai 1 toi 99 phan tram: 4073 | cu 454 | moi 713
+L2: da khop 7 thuoc sau 1 giay | so he so khac 0 tung thuoc: [4071, 4035, 4071, 4071, 4071, 4071, 4071]
+L1: da khop 7 thuoc sau 2 giay | so he so khac 0 tung thuoc: [77, 47, 43, 60, 85, 54, 51]
+
+============================== (2) so cot khac khong, huan luyen thoi ky moi
+  L2: trung binh 4065.9 cot tren 4073 | tu 4035 toi 4071
+  L1: trung binh 59.6 cot tren 4073 | tu 43 toi 85
+  L1 bo di so voi 4.073 cot: 4013 | L1 it hon L2: 4006
+  deck 61 slide 10 viet 'Tren 4.073 cot, L1 giu 60 cot va bo 4.006 cot': 60 + 4.006 = 4.066, khong phai 4.073.
+
+============================== (1) nguong chon tren n bo gen co nhan, doc tren phan con lai (nhanh vuot thoi ky, kiem thoi ky cu)
+  L2: R 413 | nguong 0,5: bo sot 109 = 0.2639, bao nham 19 | nguong than: bo sot 64 = 0.1550, bao nham 36
+  L1: R 413 | nguong 0,5: bo sot 52 = 0.1259, bao nham 8 | nguong than: bo sot 42 = 0.1017, bao nham 10
+phat n_nhan_moi_thuoc  nhan_tong_7_thuoc  lan_khong_du_2_ca_khang  bo_sot_chi_lan_dat_duoc  bo_sot_lui_ve_05  bao_nham_lui_ve_05   pv10   pv90  bo_sot_o_05_cung_phan  bao_nham_o_05_cung_phan
+  L2               24                168                    0.309                   0.2989            0.3138              0.0116 0.2233 0.4052                 0.2641                   0.0070
+  L2               36                252                    0.183                   0.2695            0.2830              0.0124 0.2136 0.3705                 0.2643                   0.0070
+  L2               48                336                    0.103                   0.2469            0.2561              0.0138 0.1934 0.3282                 0.2640                   0.0070
+  L2              100                700                    0.006                   0.2076            0.2084              0.0160 0.1671 0.2562                 0.2639                   0.0071
+  L2              nua               1562                    0.000                   0.1884            0.1884              0.0166 0.1515 0.2207                 0.2642                   0.0071
+  L1               24                168                    0.309                   0.2777            0.2451              0.0066 0.1564 0.3401                 0.1260                   0.0030
+  L1               36                252                    0.183                   0.2442            0.2280              0.0058 0.1588 0.3142                 0.1261                   0.0029
+  L1               48                336                    0.103                   0.2166            0.2084              0.0055 0.1503 0.2718                 0.1259                   0.0029
+  L1              100                700                    0.006                   0.1639            0.1634              0.0053 0.1254 0.2049                 0.1258                   0.0030
+  L1              nua               1562                    0.000                   0.1280            0.1280              0.0048 0.0989 0.1606                 0.1256                   0.0030
+  doc: 'bo_sot_lui_ve_05' la ti le bo sot gop khi nguong chon tren n bo gen co nhan moi thuoc, va lui ve 0,5 khi mau co duoi 2 ca khang;
+       pv10 va pv90 la phan vi cua ti le bo sot gop qua 400 lan rut. So sanh voi 'bo_sot_o_05_cung_phan'.
+  so sanh them (console cua du an): cat o phan vi ung voi ti le khang that, khong nhan nao: L2 0,1453 (dot AA), L1 0,0969 (dot AF).
+
+============================== (3) AH5: Fisher hai phia, doi chung cung nam (dung chu cua PREREGISTRATION_AH.md)
+  muc Bonferroni 1.23e-05 | 20 bo gen
+thuoc  nA                doi_chung     nB                                        nam_cua_A  qua_mot_phia_giau  p_nho_nhat_giau  qua_mot_phia_ngheo  p_nho_nhat_ngheo  qua_hai_phia  p_nho_nhat_hai_phia cot_nho_nhat  tan_suat_A  tan_suat_B                   ghi_chu
+  AMP  12 moi nam (nhu part_ah.py)  968.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.000171                 0.0          0.000536           0.0             0.000171  DOQ03_24640       0.417       0.046                       NaN
+  AMP  12   cung nam (nhu da chot)  473.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.001201                 0.0          0.000213           0.0             0.000213         ccmB       0.417       0.882                       NaN
+  AUG   1                      NaN    NaN                                              NaN                NaN              NaN                 NaN               NaN           NaN                  NaN          NaN         NaN         NaN duoi 3 o, khong kiem duoc
+  AXO   1                      NaN    NaN                                              NaN                NaN              NaN                 NaN               NaN           NaN                  NaN          NaN         NaN         NaN duoi 3 o, khong kiem duoc
+  CHL   3 moi nam (nhu part_ah.py) 1041.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.008485                 0.0          0.047225           0.0             0.008485  EXU92_11095       0.667       0.053                       NaN
+  CHL   3   cung nam (nhu da chot)  521.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.011780                 0.0          0.083945           0.0             0.011780  EXU92_11095       0.667       0.061                       NaN
+  FIS   7 moi nam (nhu part_ah.py)  960.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.007892                 0.0          0.035347           0.0             0.007892  CEQ68_25185       0.571       0.131                       NaN
+  FIS   7   cung nam (nhu da chot)  468.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.007932                 0.0          0.072040           0.0             0.007932  C2K40_05650       0.286       0.017                       NaN
+  FOX   1                      NaN    NaN                                              NaN                NaN              NaN                 NaN               NaN           NaN                  NaN          NaN         NaN         NaN duoi 3 o, khong kiem duoc
+  TET   9 moi nam (nhu part_ah.py)  968.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.009015                 0.0          0.014741           0.0             0.009015    group_873       0.333       0.050                       NaN
+  TET   9   cung nam (nhu da chot)  470.0 [np.int64(2015), np.int64(2016), np.int64(2019)]                0.0         0.006287                 0.0          0.024247           0.0             0.006287  CQY04_07960       0.222       0.011                       NaN
+  tong so cot qua Bonferroni, hai phia, moi thuoc va ca hai kieu doi chung: 0
+
+xong sau 35 giay

@@ -1,0 +1,8 @@
+du_doan,loi,quan_sat,ket_qua
+AM1,tu mot nua so o luat bo sot tren nua kieu_hinh thuoc bo gen trong ho gene,8 tren 20 = 40.0%,TRUOT
+AM2,ti le bo sot tren nua kieu_hinh giam it nhat mot phan ba,giam 39.2%,dat
+AM3,"ti le bo gen co khang cua nua kieu_hinh mang 0 ho gene nam giua 0,5 va 4 phan tram",4 tren 244 = 1.64%,dat
+AM4,"ti le ay cao hon 1,12 phan tram cua nua MIC","1.64% so voi 1,12% (nua MIC tinh lai 1.12%)",dat
+AM5,"lo noi bo 2015 va 2016 gap it nhat nam lan muc nen gop cua cohort ngoai, va noi bo 2017 toi 2022 nam trong khoang Wilson 95 phan tram cua muc nen gop",gap 10.1 lan; 0.0078 trong [0.0073; 0.0211],dat
+AM6,"o khong gene nam trong serovar co ti le khang thuoc ay thap hon o co gene, Mann Whitney mot phia p duoi 0,01",p = 0.0127 (n 8 so voi 560),TRUOT
+AM7,duoi mot nua so o luat bo sot o nua kieu_hinh thuoc bo gen co ban ghi Agar dilution cho thuoc ay,0 tren 20 = 0.0%,dat

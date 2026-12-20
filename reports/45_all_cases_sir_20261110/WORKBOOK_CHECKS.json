@@ -1,0 +1,20 @@
+{
+  "matched_AST_cases": 406,
+  "permuted_confusions_verified": 80,
+  "zero_R_denominator_cases": 5,
+  "exported_counts_and_rates_checked": true,
+  "formula_errors": 0,
+  "formula_count": 2705,
+  "sheet_names": [
+    "Salmonella",
+    "Table2_Kp",
+    "Table2_Salmonella",
+    "Saved_metrics",
+    "Label_audit"
+  ],
+  "source_workbook_unchanged": true,
+  "original_sheet_views_preserved": true,
+  "visual_review": "All changed views reviewed",
+  "workbook_sha256": "07afeb641afa021dd84aa3dfc78ae8beb507785da26b0b4659cd85afea25c7e3",
+  "audit_json_sha256": "ebc133abb8461f79e2efdfa54c741f94bc71ee1d9d7e112873d951c44f7d9e16"
+}

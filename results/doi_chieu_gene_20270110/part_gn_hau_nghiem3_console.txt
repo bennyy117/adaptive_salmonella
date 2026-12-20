@@ -1,0 +1,20 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+allele sul1 trong csdl AMRFinderPlus: 23 | do dai: [828, 840, 852, 882]
+
+=== 590.12302 | allele khop nhat: WP_000259018.1 | ti le k-mer doc nhat 0.442
+  vi tri k-mer cua allele: 810 | co mat 358 | so khoi lien tuc 1 | khoi dai nhat 358 vi tri
+  vung co mat chay tu vi tri 452 toi 809 tren 810
+  doc hieu: mot khoi lien tuc o mot dau gene nghia la gene bi cat; nhieu khoi ngan rai rac nghia la allele khac voi tham chieu.
+
+=== 590.12603 | allele khop nhat: WP_000259018.1 | ti le k-mer doc nhat 0.442
+  vi tri k-mer cua allele: 810 | co mat 358 | so khoi lien tuc 1 | khoi dai nhat 358 vi tri
+  vung co mat chay tu vi tri 452 toi 809 tren 810
+  doc hieu: mot khoi lien tuc o mot dau gene nghia la gene bi cat; nhieu khoi ngan rai rac nghia la allele khac voi tham chieu.
+
+
+=== manh sul1 nam o dau trong ban lap rap ===
+  590.12302 | contig 590.12302.con.0028 dai 53674 base | khoi lien tuc dai 358 vi tri k-mer
+     khoi chay tu vi tri 53286 toi 53643 tren 53644 vi tri cua contig; cach dau contig 53286 base, cach cuoi contig 0 base
+  590.12603 | contig 590.12603.con.0031 dai 53674 base | khoi lien tuc dai 358 vi tri k-mer
+     khoi chay tu vi tri 53286 toi 53643 tren 53644 vi tri cua contig; cach dau contig 53286 base, cach cuoi contig 0 base

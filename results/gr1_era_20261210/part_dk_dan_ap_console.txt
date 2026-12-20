@@ -1,0 +1,38 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+floR cong dung mot ho khac (xac suat cua mo hinh CHL bo Infantis):
+     them  xac_suat
+  blaCARB    0.0001
+     gyrA    0.9742
+   blaOXA    1.0000
+aac6Ib-cr    1.0000
+   blaFOX    1.0000
+     gyrB    1.0000
+     dfrA    1.0000
+      arr    1.0000
+     fosA    1.0000
+     parC    1.0000
+      msr    1.0000
+      aph    1.0000
+...
+so ho lam tut xuong duoi 0,5: 1 tren 29
+
+moi tap con cua ho so Infantis dien hinh co chua floR:
+                   bo_gen  so_ho  xac_suat
+             floR tet aac      3    0.0001
+        floR tet aac aadA      4    0.0003
+         floR sul tet aac      4    0.0019
+    floR sul tet aac aadA      5    0.0025
+         floR aph tet aac      4    0.0030
+    floR aph tet aac aadA      5    0.0038
+floR aph sul tet aac aadA      6    0.0131
+     floR aph sul tet aac      5    0.0143
+    floR aph sul aac aadA      5    0.9991
+    floR aph sul tet aadA      5    0.9996
+
+so tap con duoi 0,5: 8 tren 32
+
+=> doc: neu khong ho nao mot minh dan ap duoc ma vai ho cung nhau thi moi dan ap, thi do la tuong tac,
+   khong phai 'hoc ca bang gene' nhu em viet dem truoc.

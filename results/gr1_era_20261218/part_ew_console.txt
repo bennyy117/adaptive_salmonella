@@ -1,0 +1,20 @@
+                o  bo_sot_chung  bao_nham_chung  bo_sot_rieng  bao_nham_rieng  sai_chung  sai_rieng
+serovar                                                                                            
+Saintpaul    1618             9              19             9              17         28         26
+Heidelberg   2025             4              17             4              17         21         21
+Enteritidis   352             2              15             2              15         17         17
+Anatum        921             6               7             6               7         13         13
+Infantis      411             3               5             3               5          8          8
+Kentucky     1239             2               3             2               3          5          5
+Montevideo    732             1               4             1               4          5          5
+Newport       444             2               1             2               1          3          3
+
+gop: 7742 o (6212 o co kho du 50 bo gen, 1530 o phai roi ve danh muc chung)
+  danh muc chung: 100 o sai (29 bo sot, 71 bao nham)
+  danh muc rieng: 98 o sai (29 bo sot, 69 bao nham)
+  bao nham giam 0.0282; bo sot khong tang (29 len 29)
+============================== cham du doan
+EW1 (tin 68): DAT | tong o sai 100 xuong 98
+EW2 (tin 72): TRUOT | bao nham 71 xuong 69, giam 0.0282
+EW3 (tin 60): TRUOT | bo sot 29 len 29
+EW4 can ket qua co sinh doi, cham o part_ew_hau_kiem.py

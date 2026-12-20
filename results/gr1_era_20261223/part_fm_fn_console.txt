@@ -1,0 +1,61 @@
+bo gen: 2518 | Z (trong allele, co thuoc chinh khang): 13 | F (co o bao nham): 51 | Q: 1030 | P: 751
+co do tre: 2312 | hoi cuu 1530 | ngay 782 | bo do tre am: 0
+
+tang dung duoc (2013 toi 2018, co ca hai loai): [2014.0, 2015.0, 2016.0, 2017.0, 2018.0] | hoi cuu 234 | ngay 396
+
+== Z, Mantel Haenszel trong tang: OR 7.193 | p mot phia 0.3535 | so bo gen Z trong tang 2
+ nam  hoi_cuu  ngay  ket_hoi_cuu  ket_ngay
+2014       17    69            1         0
+2015       29   231            0         1
+2016      131    20            0         0
+2017       15    75            0         0
+2018       42     1            0         0
+
+== F, Mantel Haenszel trong tang: OR 3.346 | p mot phia 0.1738 | so bo gen F trong tang 5
+ nam  hoi_cuu  ngay  ket_hoi_cuu  ket_ngay
+2014       17    69            0         1
+2015       29   231            2         0
+2016      131    20            0         0
+2017       15    75            0         2
+2018       42     1            0         0
+
+== FM2, Fisher tho moi nam: Z o hoi cuu 11 tren 1530 (0.0072), o ngay 1 tren 782 (0.0013) | OR 5.656 | p mot phia 0.049896
+   (mo ta) F o hoi cuu 47 tren 1530, o ngay 3 tren 782
+   Z theo nam thu mau va loai (mo ta):
+hoi_cuu  False  True 
+nam_thu              
+1977         0      1
+2005         0      1
+2008         0      2
+2009         0      1
+2010         0      2
+2012         0      2
+2013         0      1
+2014         0      1
+2015         1      0
+
+FM4: bo gen co BioSample va nam: 2463 | tien to: {'SAMN': 2462, 'SAMEA': 1} | Z trong do: 13
+FM4: so cap lech khong qua 2 (hai chieu): 4252 | T quan sat 0 | rong trung binh 0.093, phan vi 97,5 2 | p 1.0000
+
+FN: bo gen co MLST: 2445 | D co MLST: 12 | Q: 1002 | P: 737
+FN trong: pi 0.00 [0.00; 0.00] | doi chung: trung vi rut tu Q 1.00, rut tu P 0.00 | hieu luc True
+FN gop: pi 0.00 [0.00; 0.00] | doi chung: trung vi rut tu Q 1.00, rut tu P 0.00 | hieu luc True
+D theo serovar: {'Enteritidis': 4, 'Saintpaul': 2, 'Anatum': 2, 'Newport': 2, 'Infantis': 1, 'Heidelberg': 1}
+D theo dong (serovar|MLST):
+Enteritidis|MLST.senterica_achtman_2.11    4
+Anatum|MLST.senterica_achtman_2.64         2
+Newport|MLST.senterica_achtman_2.118       2
+Infantis|MLST.senterica_achtman_2.32       1
+Heidelberg|MLST.senterica_achtman_2.869    1
+Saintpaul|MLST.senterica_achtman_2.65      1
+Saintpaul|MLST.senterica_achtman_2.1973    1
+
+============================== cham du doan
+FM1 (tin 35): KHONG PHAI PHEP THU | hoi cuu 234, ngay 396, Z 2
+FM2 (tin 70): DAT | OR 5.656, p 0.049896
+FM3 (tin 60): DAT | OR 3.346, p 0.1738
+FM4 (tin 30): TRUOT | T 0, rong 0.093, p 1.0000
+FN1 (tin 40): DAT | Q 1.00, P 0.00
+FN2 (tin 55): DAT | pi 0.00
+FN3 (tin 75): DAT | Q 1.00, P 0.00
+FN4 (tin 70): DAT | pi 0.00

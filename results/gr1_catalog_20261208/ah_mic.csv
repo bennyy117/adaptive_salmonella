@@ -1,0 +1,8 @@
+thuoc,nguong_R,thap_nhat_con_khang,tran,bi_chan,n_khong_gene,n_co_gene,o_thap_khong_gene,o_thap_co_gene,o_tran_khang,p_mwu
+AMP,32,32.0,32.0,True,12,187,1.0,1.0,1.0,1.0
+AUG,32,32.0,32.0,True,1,66,1.0,1.0,1.0,1.0
+AXO,4,4.0,64.0,False,1,70,0.0,0.0286,0.0423,0.4791
+CHL,32,32.0,32.0,True,3,112,1.0,1.0,1.0,1.0
+FIS,512,256.0,256.0,True,7,200,1.0,1.0,1.0,1.0
+FOX,32,32.0,32.0,True,1,62,1.0,1.0,1.0,1.0
+TET,16,16.0,32.0,False,9,186,0.0,0.0215,0.9795,0.6757

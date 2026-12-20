@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "source_files_unchanged": true,
+  "epochs_checked": 200,
+  "test_evaluated": false,
+  "output_sha256": {
+    "metrics.json": "5b4e42c85a20d4ade7879549f75a7e944e0b74984a0a71bd90408e32caea3696",
+    "initialization_validation.json": "f73a9ee460d76824cba3131fa19351a1f8b7fb77b921924449f61334a84b15fb",
+    "last.pt": "b7d91498bc8591e087438bd997af5234544ef9fefb2cd34a302be8f80d0f2a9c",
+    "vocabulary.csv": "91e96b44c1d5ec8a81fc656133f860e6bb73e206b137abfca42bd7291b5c7b41",
+    "config.json": "8d44c13712491adb3ebbf24cc6637c669181316b3404e22bb2fd3085cdfe05ce",
+    "history.csv": "f29b740e03b1ee8a1ac17f6df9e8e1899dfd54cc9b7cdea1cf88705a3e6b6602",
+    "best.pt": "03da4d290c543144ee9b971e2bd7d3eaf1391ed766df3bbac9db6716b5552d4e",
+    "activation_trace.csv": "b84c4990c05cfa1a79d5a9d9be03ba4babaf5db516d0ce4c4e204473edc82f35",
+    "comparison.csv": "c2082d30aa15aa056896700821fd64b7025c36b31c89b843e89c62b9854c3bb7",
+    "PLAN.md": "2f58a3613d600695d4daebdb3946a6f818a42224f4f7fd3ced95daffa105d758",
+    "predictions_train_val.csv": "31a78356db5e95ac4fcda33de6bf6ccfcb2a1b99799e6020f5eb79be57fdc352"
+  }
+}

@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3295502	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM6	590.15420	doi_chung	SRR3295506
+SRR3295508	PRJNA292661	SAMN04576592	Enteritidis		CVM N55853	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55853	590.15420	doi_chung	SRR3295506
+SRR3295509	PRJNA292661	SAMN04576593	Heidelberg		CVM N55854	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N55854	590.15420	doi_chung	SRR3295506
+SRR3295515	PRJNA292661	SAMN04576599	Enteritidis		CVM N55862	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55862	590.15420	doi_chung	SRR3295506
+SRR3295496	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM1	590.15420	doi_chung	SRR3295506
+SRR3295503	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM7	590.15420	doi_chung	SRR3295506
+SRR3295505	PRJNA292661	SAMN04576589	Kentucky		CVM N55849	Salmonella enterica subsp. enterica serovar Kentucky	CVM N55849	590.15420	doi_chung	SRR3295506
+SRR3295513	PRJNA292661	SAMN04576597	Reading		CVM N55858	Salmonella enterica subsp. enterica serovar Reading	CVM N55858	590.15420	doi_chung	SRR3295506
+SRR3295518	PRJNA292661	SAMN04576602	Typhimurium		CVM N55869	Salmonella enterica subsp. enterica serovar Typhimurium	CVM N55869	590.15420	doi_chung	SRR3295506
+SRR3295506	PRJNA292661	SAMN04576590	Enteritidis		CVM N55851	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55851	590.15420	doi_chung	SRR3295506
+SRR3295507	PRJNA292661	SAMN04576591	Enteritidis		CVM N55852	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55852	590.15420	doi_chung	SRR3295506
+SRR3295511	PRJNA292661	SAMN04576595	Enteritidis		CVM N55856	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55856	590.15420	doi_chung	SRR3295506
+SRR3295494	PRJNA316325	SAMN04579020				rhizosphere metagenome	exp3_vortex_PM9	590.15420	doi_chung	SRR3295506
+SRR3295500	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM4	590.15420	doi_chung	SRR3295506
+SRR3295504	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM8	590.15420	doi_chung	SRR3295506
+SRR3295497	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM2	590.15420	doi_chung	SRR3295506
+SRR3295499	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM3	590.15420	doi_chung	SRR3295506
+SRR3295516	PRJNA292661	SAMN04576600	4,[5],12:i:-		CVM N55865	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	CVM N55865	590.15420	doi_chung	SRR3295506
+SRR3295495	PRJNA316325	SAMN04579020				rhizosphere metagenome	exp3_vortex_PM10	590.15420	doi_chung	SRR3295506
+SRR3295498	PRJNA316325	SAMN04578964				rhizosphere metagenome	exp1_42h-a	590.15420	doi_chung	SRR3295506
+SRR3295501	PRJNA316325	SAMN04579021				rhizosphere metagenome	exp3_sonicate_AM5	590.15420	doi_chung	SRR3295506
+SRR3295510	PRJNA292661	SAMN04576594	Heidelberg		CVM N55855	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N55855	590.15420	doi_chung	SRR3295506
+SRR3295512	PRJNA292661	SAMN04576596	Kentucky		CVM N55857	Salmonella enterica subsp. enterica serovar Kentucky	CVM N55857	590.15420	doi_chung	SRR3295506
+SRR3295514	PRJNA292661	SAMN04576598	Enteritidis		CVM N55861	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55861	590.15420	doi_chung	SRR3295506
+SRR3295517	PRJNA292661	SAMN04576601	Saintpaul		CVM N55866	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N55866	590.15420	doi_chung	SRR3295506

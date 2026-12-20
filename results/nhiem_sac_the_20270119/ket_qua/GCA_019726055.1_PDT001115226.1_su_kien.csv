@@ -1,0 +1,8 @@
+loai,cua_so,vi_tri,lech,so_doc,vi_tri_cuoi,do_sau_quanh,dat,bo_gen,nhom
+diem_gay,acr,533842,phai,1,533842,29.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+diem_gay,ompC,2366468,trai,1,2366468,39.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+diem_gay,ompF,1091021,trai,1,1091021,27.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+diem_gay,ram,638167,trai,1,638167,24.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+diem_gay,sox,4504226,phai,1,4504226,29.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+indel,ompF,1090568,1,1,1090568,32.5,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang
+indel,ram,637936,1,1,637936,28.0,False,GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang

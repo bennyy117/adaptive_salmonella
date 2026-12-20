@@ -1,0 +1,45 @@
+bon dong cua danh muc sua trong mau:
+  bo blaHERA khoi AXO
+  bo gyrA khoi CIP
+  them ant vao GEN
+  bo aph khoi GEN
+
+============================== cham tung serovar bang ba danh muc
+    serovar  n_bo_gen  n_o   R  n_dong  sai_goc  sai_boS  sai_trong_mau  FN_goc  FN_boS  FN_trong_mau  FP_goc  FP_boS  FP_trong_mau
+     Anatum       349 2481 208       4       35       32             32      16      16            16      19      16            16
+Enteritidis       341 2450  88       4       89       33             33      15      15            15      74      18            18
+ Heidelberg       343 2832 561       4       81       16             16      11       7             7      70       9             9
+   Infantis       331 1710 295       4       80       28             28       5       5             5      75      23            23
+   Kentucky       250 2128 290       4      177        5              5       2       2             2     175       3             3
+ Montevideo       219 1065  69       4       25       20             20       2       2             2      23      18            18
+    Newport       347 1349 360       4       48        6              6       5       5             5      43       1             1
+  Saintpaul       338 2645 593       3       63       44             24      31      37            15      32       7             9
+
+gop tam serovar: goc 598 o sai | bo serovar 184 | trong mau 164 (tren 16660 o, 2464 o khang)
+chi o MIC do that: goc 348 | bo serovar 110 | trong mau 90
+
+============================== AL1 AL4 bon dong ay co on dinh khong
+  bo blaHERA AXO: xuat hien o 8 tren 8 lan bo serovar
+  bo gyrA CIP: xuat hien o 8 tren 8 lan bo serovar
+  them ant GEN: xuat hien o 7 tren 8 lan bo serovar
+  bo aph GEN: xuat hien o 8 tren 8 lan bo serovar
+AL1 du doan: moi dong xuat hien o it nhat 6 tren 8 lan -> [7, 8, 8, 8] -> dat
+AL4 du doan: khong lan nao de nghi dong moi -> 0 dong moi  -> dat
+
+============================== AL2 AL5 bo serovar lay lai duoc bao nhieu phan cai thien
+cai thien cua danh muc trong mau: 434 o; cua danh muc bo serovar: 414 o
+AL2 du doan: bo serovar lay lai tu 70 phan tram -> 95.4% -> dat
+AL5 du doan: khong serovar nao bi te di so voi danh muc goc -> 0 serovar te di  -> dat
+
+============================== AL3 do doc lap tren cohort noi bo
+phep do tren 1.167 bo gen Typhimurium de nghi 2 dong:
+  bo qnr khoi CIP  (n_don 29, p_don 0.034)
+  bo aph khoi GEN  (n_don 92, p_don 0.000)
+trung voi danh muc sua cua cohort ngoai: 1 dong [('GEN', 'aph', 'bo')]
+AL3 du doan: trung it nhat 2 trong 4 dong -> 1 -> TRUOT
+
+vi sao cac dong con lai khong duoc de nghi o noi bo (n_don la so bo gen mang mot minh ho ay):
+  blaHERA AXO: n_don 1 (can tu 10), p_don 0.000, p_nen 0.001
+  gyrA CIP: n_don 6 (can tu 10), p_don 0.000, p_nen 0.000
+  ant GEN: n_don 3 (can tu 10), p_don 0.000, p_nen 0.001
+  aph GEN: n_don 92 (can tu 10), p_don 0.000, p_nen 0.001

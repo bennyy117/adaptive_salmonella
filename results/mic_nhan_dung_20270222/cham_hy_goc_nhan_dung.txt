@@ -1,0 +1,53 @@
+=== 51 o, 7 thuoc, 8 serovar ===
+    nhanh 00 nen, 01 doi ham muc tieu, 10 doi hieu chuan, 11 ca hai
+
+CHAN NGHIEM SUY BIEN: bo 6 / 51 o, con 45
+
+=== Do phu hai phia, bon nhanh ===
+                             phu_00  phu_01  phu_10  phu_11
+thuoc                                                      
+amoxicillin/clavulanic acid  0.8904  0.7808  0.9041  0.9041
+cefoxitin                    0.8881  0.8812  0.9204  0.9172
+chloramphenicol              0.8261  0.8480  0.9600  0.9493
+ciprofloxacin                0.7045  0.7386  0.8750  0.8864
+gentamicin                   0.8794  0.8608  0.9072  0.9258
+nalidixic acid               0.8010  0.8806  0.9288  0.9276
+sulfisoxazole                0.9137  0.9045  0.9238  0.9164
+
+=== Ti le bo sot, bon nhanh ===
+                             bo_sot_00  bo_sot_01  bo_sot_10  bo_sot_11  n_khang
+thuoc                                                                           
+amoxicillin/clavulanic acid     0.0000     0.0000     0.0000     0.0000       55
+cefoxitin                       0.0214     0.0071     0.0071     0.0071      142
+chloramphenicol                 0.5781     0.0469     0.0625     0.0000       66
+ciprofloxacin                      NaN        NaN        NaN        NaN        1
+gentamicin                      0.0530     0.0227     0.0530     0.0227      133
+nalidixic acid                  1.0000     0.1111     0.6111     0.1111       23
+sulfisoxazole                   0.0136     0.0136     0.0090     0.0090      227
+
+=== So muc va ti le dam quyet ===
+                             rong_00  rong_01  rong_10  rong_11  chac_00  chac_01  chac_10  chac_11
+thuoc                                                                                              
+amoxicillin/clavulanic acid   3.3288   3.4521   3.9315   4.3425   0.8741   0.8741   0.8010   0.7976
+cefoxitin                     2.0114   2.1264   2.5727   2.8622   0.9129   0.9111   0.8950   0.8771
+chloramphenicol               1.4284   1.6435   2.0557   2.0969   0.9821   0.9612   0.9177   0.9147
+ciprofloxacin                 2.0227   2.3977   3.0114   3.1705   0.9344   0.8642   0.9180   0.9696
+gentamicin                    2.3005   2.2193   2.7483   3.1497   0.8704   0.8637   0.8397   0.8352
+nalidixic acid                1.6387   1.9493   2.1092   2.5428   1.0000   0.9893   0.9678   0.9475
+sulfisoxazole                 2.3352   2.2727   2.3572   2.3737   0.8523   0.8523   0.8165   0.7992
+
+NHAT QUAN nhanh 00 voi phu_hep cua HR tren 45 o: lech lon nhat 0.0000  -> KHOP
+NHAT QUAN bo sot nhanh 01 voi bo_sot_B cua HS tren 5 thuoc: lech lon nhat 0.0139  -> LECH, NGHI CAI DAT
+
+=== CHAM DU DOAN (7 thuoc du do phu, 6 thuoc du bo sot) ===
+HY1 tac dong chinh DONG len do phu, tren tu 7 thuoc: 7 / 7 -> DAT  (trung binh +0.0749)
+HY4 tac dong cheo LOP len do phu nho hon mot phan ba tac dong chinh DONG: |-0.0001| vs |+0.0749|/3 = 0.0250 -> DAT
+HY2 tac dong chinh LOP len bo sot, tren tu 4 thuoc: 4 / 6 -> DAT  (trung binh -0.1715)
+HY3 tac dong cheo DONG len bo sot nho hon mot phan ba tac dong chinh LOP: |-0.0812| vs |-0.1715|/3 = 0.0572 -> TRUOT
+HY5 tuong tac tren bo sot nho hon mot nua tac dong chinh LOP: |+0.1453| vs 0.0857 -> TRUOT
+HY6 nhanh 11 tot nhat o CA HAI ket cuc: do phu cao nhat la phu_11, bo sot thap nhat la bo_sot_11 -> DAT
+     trung binh bon nhanh, do phu roi bo sot:
+       00: phu 0.8433  bo sot 0.2777  so muc 2.1522  dam quyet 0.9153
+       01: phu 0.8421  bo sot 0.0336  so muc 2.2944  dam quyet 0.9086
+       10: phu 0.9170  bo sot 0.1238  so muc 2.6837  dam quyet 0.8730
+       11: phu 0.9181  bo sot 0.0250  so muc 2.9340  dam quyet 0.8619

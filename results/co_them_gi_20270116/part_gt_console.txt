@@ -1,0 +1,31 @@
+ban ghi: 936 | trai 180 | doi chung 756
+
+phan bo luong gene theo nhom (muc 0 toi 4 tro len):
+muc_gene     0    1    2   3    4
+nhom                             
+doi_chung  253  146  172  54  131
+trai        76   40   43  12    9
+
+phan bo luong khang theo nhom (muc 0 toi 3 tro len):
+muc_khang    0    1    2    3
+nhom                         
+doi_chung  240  153  141  222
+trai        64   49   31   36
+
+GT1, mo hinh chinh (co trai va luong gene): ti so chenh hieu chinh 2.17 (khoang 95 phan tram 1.41 toi 3.34) | p hai phia 0.0004
+         Coef.  Std.Err.   P>|z|
+const  -2.5255    0.2080  0.0000
+trai    0.7758    0.2202  0.0004
+gene_1  0.0809    0.3153  0.7974
+gene_2  1.0136    0.2572  0.0001
+gene_3  1.7482    0.3263  0.0000
+gene_4  0.7831    0.3077  0.0109
+
+GT2, mo hinh phu (them luong khang): ti so chenh hieu chinh 1.78 (khoang 95 phan tram 1.03 toi 3.07) | p hai phia 0.0389
+
+GT3: chi binh phuong ti so hop ly, co trai 11.73 (1 bac tu do, p 0.0006) | khoi luong gene 38.72 (4 bac tu do, p 7.95e-08)
+
+GT4: bo gen trong gene: trai 76 | doi chung 253
+     co it nhat mot o bo sot: trai 17/76 (0.224) | doi chung 13/253 (0.051) | ti so chenh 5.32 | p mot phia 2.981e-05
+
+TONG KET: {'GT1': 'DAT', 'GT2': 'DAT', 'GT3': 'DAT', 'GT4': 'DAT'}

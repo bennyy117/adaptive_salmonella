@@ -1,0 +1,113 @@
+============================== cohort NOI BO, bay thuoc co MIC tho
+o co MIC va lop: 8078 | o khang 921
+bac khang thap nhat cua tung thuoc (mg/L): AMP 32, AUG 32, AXO 4, CHL 32, FIS 256, FOX 32, TET 16
+
+noi bo, bay thuoc: 2 thuoc do duoc ca hai nhom (AXO TET)
+  bac thap nhat: 0/6 = 0.0000 (Wilson 0.0000 toi 0.3903)
+  bac cao hon:   10/260 = 0.0385 (Wilson 0.0210 toi 0.0693)
+  ti so BH: 0.000
+                       o  bo_sot   ti_le
+thuoc nhom                              
+AMP   bac thap nhat  199      12  0.0603
+AUG   bac thap nhat   71       4  0.0563
+AXO   bac cao hon     69       1  0.0145
+      bac thap nhat    2       0  0.0000
+CHL   bac thap nhat  115       3  0.0261
+FIS   bac thap nhat  207       7  0.0338
+FOX   bac thap nhat   63       1  0.0159
+TET   bac cao hon    191       9  0.0471
+      bac thap nhat    4       0  0.0000
+
+============================== THUOC MOI cua dot AW, o nguon MIC
+o xet duoc: 4415 | o khang 597 | theo thuoc: AZM 696, KAN 261, STR 732, SXT 1318, TIO 1408
+
+thuoc moi: 1 thuoc do duoc ca hai nhom (STR)
+  bac thap nhat: 15/33 = 0.4545 (Wilson 0.2984 toi 0.6201)
+  bac cao hon:   10/414 = 0.0242 (Wilson 0.0132 toi 0.0439)
+  ti so BH: 18.818
+                       o  bo_sot   ti_le
+thuoc nhom                              
+AZM   bac thap nhat    1       0  0.0000
+KAN   bac thap nhat   14       1  0.0714
+STR   bac cao hon    414      10  0.0242
+      bac thap nhat   33      15  0.4545
+SXT   bac thap nhat   23       1  0.0435
+TIO   bac thap nhat  112       2  0.0179
+
+gop noi bo va thuoc moi: bac thap nhat 46/844 = 0.0545 | bac cao hon 20/674 = 0.0297 | ti so 1.837
+
+cohort ngoai muoi thuoc cu (doi chieu, khong cham): 3 thuoc do duoc ca hai nhom (AXO FOX TET)
+  bac thap nhat: 2/19 = 0.1053 (Wilson 0.0294 toi 0.3139)
+  bac cao hon:   19/863 = 0.0220 (Wilson 0.0141 toi 0.0341)
+  ti so BH: 4.781
+                       o  bo_sot   ti_le
+thuoc nhom                              
+AMP   bac thap nhat  394       7  0.0178
+AXO   bac cao hon    112       5  0.0446
+      bac thap nhat    5       1  0.2000
+CHL   bac thap nhat   47       0  0.0000
+FIS   bac thap nhat  187       5  0.0267
+FOX   bac cao hon     96       1  0.0104
+      bac thap nhat   10       0  0.0000
+GEN   bac thap nhat  208       4  0.0192
+NAL   bac thap nhat   15       1  0.0667
+TET   bac cao hon    655      13  0.0198
+      bac thap nhat    4       1  0.2500
+
+============================== chieu bao nham
+
+noi bo: bac nhay cao nhat 1/678 = 0.0015 | bac thap hon 6/4415 = 0.0014 | ti so 1.085
+
+thuoc moi: bac nhay cao nhat 4/101 = 0.0396 | bac thap hon 15/3717 = 0.0040 | ti so 9.814
+
+cohort ngoai (doi chieu): bac nhay cao nhat 13/1027 = 0.0127 | bac thap hon 29/7590 = 0.0038 | ti so 3.313
+
+============================== cham du doan
+BH1 du doan: noi bo, ti so BH tu 2,0 -> 0.000 -> TRUOT
+BH2 du doan: thuoc moi, ti so BH tu 2,0 -> 18.818 -> dat
+BH3 du doan: gop hai tap, ti so BH tu 1,5 -> 1.837 -> dat
+BH4 du doan: noi bo, bao nham o bac nhay cao nhat tu 2 lan bac thap hon -> 0.0015 so voi 0.0014 -> TRUOT
+BH5 du doan: it nhat 4 trong 7 thuoc noi bo cung huong -> 0 tren 2 (AXO 0.000 so voi 0.014, TET 0.000 so voi 0.047) -> TRUOT
+BH6 du doan: duoi mot nua o bo sot noi bo nam o bac khang thap nhat -> 0.7297 (27/37) -> TRUOT
+
+============================== HAU NGHIEM, khong cham
+(a) ti so BH cua ba tap: noi bo 0.000 | thuoc moi 18.818 | cohort ngoai 4.781
+(b) noi bo: 37 o bo sot, trong do 33 o o bo gen trong allele; theo nhom: {'bac thap nhat': np.int64(27), 'bac cao hon': np.int64(10)}
+(b) thuoc moi: 29 o bo sot, trong do 12 o o bo gen trong allele; theo nhom: {'bac thap nhat': np.int64(19), 'bac cao hon': np.int64(10)}
+(c) so bac pha loang khac nhau quan sat duoc moi thuoc (o khang):
+tap        thuoc
+ngoai      AMP      1
+           AXO      5
+           CHL      1
+           FIS      1
+           FOX      2
+           GEN      1
+           NAL      1
+           TET      2
+noi bo     AMP      1
+           AUG      1
+           AXO      5
+           CHL      1
+           FIS      1
+           FOX      1
+           TET      2
+thuoc moi  AZM      1
+           KAN      1
+           STR      2
+           SXT      1
+           TIO      1
+
+============================== VI SAO PHEP THU NOI BO KHONG CHAY DUOC (hau nghiem, khong cham)
+Bang NARMS cong khai ghi MIC da bi CHAN TREN o dinh dai do, va khong co dau lon hon de biet.
+Cac gia tri MIC khac nhau quan sat duoc o cohort noi bo, theo thuoc:
+   AMP: toan bo ['1', '2', '4', '32'] | o khang ['32'] | nguong 32
+   AUG: toan bo ['1', '2', '4', '8', '16', '32'] | o khang ['32'] | nguong 32
+   AXO: toan bo ['0.25', '4', '8', '16', '32', '64'] | o khang ['4', '8', '16', '32', '64'] | nguong 4
+   CHL: toan bo ['2', '4', '8', '16', '32'] | o khang ['32'] | nguong 32
+   FIS: toan bo ['16', '32', '64', '128', '256'] | o khang ['256'] | nguong 512
+   FOX: toan bo ['1', '2', '4', '8', '16', '32'] | o khang ['32'] | nguong 32
+   TET: toan bo ['4', '8', '16', '32'] | o khang ['16', '32'] | nguong 16
+Nam trong bay thuoc chi co DUNG MOT bac khang (AMP, AUG, CHL, FIS, FOX), nen khong co nhom 'bac
+cao hon' de so. Phep thu chi chay duoc o AXO va TET, voi 6 o o bac thap nhat. Day khong phai
+ket qua am; day la cau hoi khong hoi duoc tren bang nay.
+Cung the o thuoc moi: chi streptomycin co hai nhom, va no cho ti so 18,8.

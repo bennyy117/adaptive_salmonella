@@ -1,0 +1,106 @@
+ban ghi: 83241; evidence: {'Laboratory Method': 83241}; don vi: {'mg/L': 83241}
+lam sach: {'ban_ghi_vao': 83241, 'cap_mau_thuan': 91, 'ban_ghi_bo_vi_mau_thuan': 182, 'cap_giu': 46970}
+bo gen: 5276; trong cohort raw: 1450; serovar tam: 2413; trung biosample: 169
+
+=== moi: theo nhom ===
+                  bo_gen  thuoc_ge20_chinh_xac  thuoc_ge60_tat  bo_gen_co_mic  bo_gen_ge5_thuoc
+nhom                                                                                           
+Typhimurium          869                    10              10            870               870
+Hadar                319                    10              10            319               319
+Reading              152                    10              10            152               152
+Schwarzengrund       142                     9              10            142               142
+Derby                137                     8              10            137               137
+I 4,[5],12:i:-       119                    10              10            119               119
+Agona                109                     9               8            109               109
+Senftenberg           96                     9               8             96                96
+IIIa 18:z4,z23:-      92                     7               8             92                92
+Muenchen              84                     8               9             84                83
+Mbandaka              56                     7               0             56                56
+Albany                44                     7               0             44                44
+Berta                 44                     5               0             44                44
+Brandenburg           38                     6               0             38                38
+Muenster              35                     6               0             35                35
+Johannesburg          31                     7               0             31                31
+Cerro                 31                     8               0             31                31
+Braenderup            27                     5               0             27                27
+Thompson              26                     6               0             26                26
+I 4,12:d:-            25                     6               0             25                25
+Dublin                23                     2               0             23                23
+Worthington           18                     0               0             18                18
+Bredeney              17                     0               0             17                17
+I 4,5,12:r:-          15                     0               0             15                15
+IIIa 18:z4,z32:-      13                     0               0             13                13
+Ohio                  11                     0               0             11                11
+Meleagridis           10                     0               0             10                10
+Blockley               9                     0               0              9                 9
+Uganda                 9                     0               0              9                 9
+Adelaide               9                     0               0              9                 9
+Minnesota              8                     0               0              8                 8
+Rissen                 8                     0               0              8                 8
+Chailey                7                     0               0              7                 7
+Alachua                7                     0               0              7                 7
+Litchfield             7                     0               0              7                 7
+London                 7                     0               0              7                 7
+Livingstone            6                     0               0              6                 6
+I 4,12:r:-             6                     0               0              6                 6
+Chester                5                     0               0              5                 5
+Haardt                 5                     0               0              5                 5
+
+=== doi_chung_serovar_cu: theo nhom ===
+             bo_gen  thuoc_ge20_chinh_xac  thuoc_ge60_tat  bo_gen_co_mic  bo_gen_ge5_thuoc
+nhom                                                                                      
+Kentucky        425                     9              10            425               425
+Heidelberg      378                    10              10            378               378
+Enteritidis      66                     8               8             66                66
+Saintpaul        53                     7               0             53                53
+
+=== moi: so do chinh xac theo nhom x thuoc (nhom >= 40 bo gen) ===
+thuoc             amoxicillin/clavulanic acid  azithromycin  cefoxitin  ceftiofur  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid  streptomycin  sulfisoxazole
+nhom                                                                                                                                                                      
+Agona                                      20            53         96         95              104             18          68             108            46             44
+Albany                                      6            21         37         35               43              3          22              44            23             14
+Berta                                      15            14         43         40               44              5          28              44            13             14
+Derby                                       8           108        125        125              135             18         119             135            61             73
+Hadar                                     131            86        316        316              315             82         233             317           185            222
+I 4,[5],12:i:-                             48            73        114        115              118             33          88             119            22             45
+IIIa 18:z4,z23:-                            3            28         92         92               89              6          34              92            17             45
+Mbandaka                                    5            23         56         56               56              2          49              56            14             41
+Muenchen                                    8            72         83         83               82              8          64              83            55             35
+Reading                                    43            86        145        146              147             80         108             152            64             95
+Schwarzengrund                             28            72        141        139              142              1         110             142            38            102
+Senftenberg                                38            34         88         86               90             26          59              96            19             59
+Typhimurium                               177           445        679        613              819            106         377             865           244             76
+
+=== moi: so bo gen co MIC (moi loai) theo nhom x thuoc ===
+thuoc             amoxicillin/clavulanic acid  azithromycin  cefoxitin  ceftiofur  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid  streptomycin  sulfisoxazole
+nhom                                                                                                                                                                      
+Agona                                     109            54        109        109              109            109         109             109            57            102
+Albany                                     44            21         44         44               44             44          44              44            27             44
+Berta                                      44            14         44         44               44             43          44              44            14             43
+Derby                                     137           109        137        137              137            136         137             137           116            137
+Hadar                                     319            86        319        319              319            317         319             319           292            295
+I 4,[5],12:i:-                            119            73        119        119              119            119         119             119            69            110
+IIIa 18:z4,z23:-                           92            28         92         92               92             91          92              92            21             91
+Mbandaka                                   56            23         56         56               56             56          56              56            17             48
+Muenchen                                   83            72         83         83               84             83          83              83            56             81
+Reading                                   151            86        151        152              152            151         152             152            82            133
+Schwarzengrund                            142            74        142        142              142            133         142             142            64            138
+Senftenberg                                96            34         96         96               96             95          96              96            49             90
+Typhimurium                               868           446        866        869              867            864         866             867           333            830
+
+=== moi: so ca khang CLSI theo nhom x thuoc ===
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid  sulfisoxazole
+nhom                                                                                                                               
+Agona                                      15         13                5              0          17               1              0
+Albany                                      8          8                1              0          20               0              0
+Berta                                       4          4                0              0          10               0              0
+Derby                                      12         12                2              1          14               2              0
+Hadar                                       4          3                0              0          39               2              0
+I 4,[5],12:i:-                              5          5                1              0          12               1              0
+IIIa 18:z4,z23:-                            0          0                0              0          19               0              0
+Mbandaka                                    0          0                0              0           2               0              0
+Muenchen                                    0          0                0              0           4               2              0
+Reading                                     6          6                3              0          15               0              0
+Schwarzengrund                              4          4                0              0           9               0              0
+Senftenberg                                11         11                8              0          34               0              0
+Typhimurium                               378        297               50              0          36               2              0

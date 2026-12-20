@@ -1,0 +1,163 @@
+allele duoc luat may tinh cho tung thuoc moi:
+  TIO (ceftiofur): blaCMY, blaCMY-2, blaCTX-M, blaCTX-M-14, blaCTX-M-55, blaCTX-M-65, blaCTX-M-9, blaFOX-5, blaOXA-1, blaSHV-12
+  CTX (cefotaxime): blaCMY, blaCMY-2, blaCTX-M, blaCTX-M-14, blaCTX-M-55, blaCTX-M-65, blaCTX-M-9, blaFOX-5, blaOXA-1, blaSHV-12
+  MEM (meropenem): khong allele nao
+  SXT (trimethoprim/sulfamethoxazole): dfrA1, dfrA12, dfrA14, dfrA15, dfrA16, dfrA17, dfrA19, dfrA27, dfrA5, dfrA51, dfrB3
+  TMP (trimethoprim): dfrA1, dfrA12, dfrA14, dfrA15, dfrA16, dfrA17, dfrA19, dfrA27, dfrA5, dfrA51, dfrB3
+  AZM (azithromycin): acrB_R717L, acrB_R717Q, ere(A), estX-3, mph(A), mph(E), mrx(A), msr(E)
+  KAN (kanamycin): aac(6')-IIc, ant(2'')-Ia, aph(3')-II, aph(3')-IIa, aph(3')-Ia
+  STR (streptomycin): aadA1, aadA12, aadA16, aadA2, aadA22, aadA5, aadA7, aph(3'')-Ib, aph(6)-Ic, aph(6)-Id
+  SPT (spectinomycin): khong allele nao
+
+cohort ngoai 2518 bo gen | khoa khong co trong bang goi allele: 0
+
+nguon nhan (o chu = bo gen co chu lab ghi; MIC chi dung khi khong co chu):
+thuoc  o_chu  chu_hoa  chu_I  o_MIC  MIC_trung_gian  MIC_hoa  MIC_khong_xep  MIC_khong_co_nguong
+  TIO    395        0      0   1408               1        0              0                    0
+  CTX    299        0      0      0               0        0              0                    0
+  MEM    267        0      0      0               0        0              0                    0
+  SXT    400        0      0   1409               0        0              0                    0
+  TMP    299        0      0      0               0        0              0                    0
+  AZM    646        0      0    696               0        0              0                    0
+  KAN    323        0      0    261               2        0              0                    0
+  STR    706        0      0    732               0        0              0                    0
+  SPT    264        0      0      0               0        0              0                    0
+
+============================== bang moi thuoc (bo sot = FN/R, bao nham = FP/S; cong: do nhay can R tu 10, bao nham can S tu 10)
+
+-- nhanh nhan: ca hai
+thuoc    n  o_chu  o_MIC   R    S  TP  FN  FP   TN  bo_sot  bao_nham     f1
+  TIO 1803    395   1408 168 1635 166   2   4 1631  0.0119    0.0024 0.9822
+  CTX  299    299      0  19  280  19   0   1  279  0.0000    0.0036 0.9744
+  MEM  267    267      0   0  267   0   0   0  267     NaN    0.0000    NaN
+  SXT 1809    400   1409  36 1773  35   1  10 1763  0.0278    0.0056 0.8642
+  TMP  299    299      0  10  289  10   0   5  284  0.0000    0.0173 0.8000
+  AZM 1342    646    696   3 1339   3   0   7 1332  0.0000    0.0052 0.4615
+  KAN  584    323    261  27  557  25   2   3  554  0.0741    0.0054 0.9091
+  STR 1438    706    732 608  830 575  33  56  774  0.0543    0.0675 0.9282
+  SPT  264    264      0  16  248   0  16   0  248  1.0000    0.0000 0.0000
+
+-- nhanh nhan: chi chu
+thuoc   n  o_chu  o_MIC   R   S  TP  FN  FP  TN  bo_sot  bao_nham     f1
+  TIO 395    395      0  56 339  56   0   1 338  0.0000    0.0029 0.9912
+  CTX 299    299      0  19 280  19   0   1 279  0.0000    0.0036 0.9744
+  MEM 267    267      0   0 267   0   0   0 267     NaN    0.0000    NaN
+  SXT 400    400      0  13 387  13   0   2 385  0.0000    0.0052 0.9286
+  TMP 299    299      0  10 289  10   0   5 284  0.0000    0.0173 0.8000
+  AZM 646    646      0   2 644   2   0   5 639  0.0000    0.0078 0.4444
+  KAN 323    323      0  13 310  12   1   3 307  0.0769    0.0097 0.8571
+  STR 706    706      0 161 545 153   8  50 495  0.0497    0.0917 0.8407
+  SPT 264    264      0  16 248   0  16   0 248  1.0000    0.0000 0.0000
+
+-- nhanh nhan: chi MIC
+thuoc    n  o_chu  o_MIC   R    S  TP  FN  FP   TN  bo_sot  bao_nham     f1
+  TIO 1408      0   1408 112 1296 110   2   3 1293  0.0179    0.0023 0.9778
+  SXT 1409      0   1409  23 1386  22   1   8 1378  0.0435    0.0058 0.8302
+  AZM  696      0    696   1  695   1   0   2  693  0.0000    0.0029 0.5000
+  KAN  261      0    261  14  247  13   1   0  247  0.0714    0.0000 0.9630
+  STR  732      0    732 447  285 422  25   6  279  0.0559    0.0211 0.9646
+
+gop tam thuoc (tru streptomycin): R 279, S 6388, bo sot 21 (0.0753), bao nham 30 (0.0047), F1 0.9101
+
+============================== cham du doan
+AW1 du doan: gop tam thuoc bo sot <= 0,08 va bao nham <= 0,03 -> 0.0753, 0.0047 -> dat
+AW2 du doan: TIO bo sot <= 0.05 va bao nham <= 0.01 -> 0.0119 (2/168), 0.0024 (4/1635) -> dat
+AW3 du doan: SXT bo sot <= 0.1 va bao nham <= 0.05 -> 0.0278 (1/36), 0.0056 (10/1773) -> dat
+AW4 du doan: KAN bo sot <= 0.15 va bao nham <= 0.05 -> 0.0741 (2/27), 0.0054 (3/557) -> dat
+AW5 du doan: AZM duoi 30 o khang (va do nhay tu 0,5 neu tu 10 o) -> R 3, do nhay 1.0000 -> dat
+AW6 (khong phai phep thu moi) du doan: STR bao nham >= 0,05 -> 0.0675 (56/830) -> dat
+
+============================== bao nham theo allele gay ra va serovar; bo sot theo serovar va allele mang
+
+-- TIO (ceftiofur)
+  bao nham 4, theo allele gay ra:
+   allele
+   blaCMY-2     3
+   blaSHV-12    1
+  theo serovar: Saintpaul 1, Enteritidis 1, Heidelberg 1, Anatum 1
+  bo sot 2, theo serovar: Infantis 1, Enteritidis 1
+  allele hay gap nhat trong cac bo gen bi bo sot: aac(3)-IVa 1, aadA1 1, aph(4)-Ia 1, floR 1, gyrA_D87Y 1, sul1 1, tet(A) 1
+  bo gen bi bo sot khong mang allele nao ngoai mdsA, mdsB: 1
+
+-- CTX (cefotaxime)
+  bao nham 1, theo allele gay ra:
+   allele
+   blaCTX-M-55    1
+  theo serovar: Infantis 1
+
+-- SXT (trimethoprim/sulfamethoxazole)
+  bao nham 10, theo allele gay ra:
+   allele
+   dfrA51    6
+   dfrA14    2
+   dfrA1     1
+   dfrB3     1
+  theo serovar: Anatum 5, Infantis 3, Heidelberg 1, Montevideo 1
+  bo sot 1, theo serovar: Infantis 1
+  allele hay gap nhat trong cac bo gen bi bo sot: aac(3)-IVa 1, aadA1 1, aph(4)-Ia 1, floR 1, gyrA_D87Y 1, sul1 1, tet(A) 1
+  bo gen bi bo sot khong mang allele nao ngoai mdsA, mdsB: 0
+
+-- TMP (trimethoprim)
+  bao nham 5, theo allele gay ra:
+   allele
+   dfrA14    5
+  theo serovar: Infantis 5
+
+-- AZM (azithromycin)
+  bao nham 7, theo allele gay ra:
+   allele
+   estX-3           3
+   ere(A)           2
+   acrB_R717L       1
+   mph(E) msr(E)    1
+  theo serovar: Heidelberg 3, Newport 2, Anatum 2
+
+-- KAN (kanamycin)
+  bao nham 3, theo allele gay ra:
+   allele
+   aph(3')-Ia    3
+  theo serovar: Infantis 3
+  bo sot 2, theo serovar: Montevideo 1, Kentucky 1
+  allele hay gap nhat trong cac bo gen bi bo sot: aac(6')-Ib4 1, aadA1 1, aac(3)-Id 1, aadA7 1, blaTEM-1 1, gyrA_D87N 1, gyrA_S83F 1, parC_S80I 1, sul1 1, tet(A) 1
+  bo gen bi bo sot khong mang allele nao ngoai mdsA, mdsB: 0
+
+-- STR (streptomycin)
+  bao nham 56, theo allele gay ra:
+   allele
+   aadA1                          41
+   aph(3'')-Ib aph(6)-Id          11
+   aadA2                           3
+   aadA2 aph(3'')-Ib aph(6)-Id     1
+  theo serovar: Infantis 31, Heidelberg 11, Kentucky 5, Enteritidis 5, Montevideo 3, Anatum 1
+  bo sot 33, theo serovar: Anatum 15, Kentucky 5, Montevideo 4, Enteritidis 4, Heidelberg 2, Saintpaul 2, Newport 1
+  allele hay gap nhat trong cac bo gen bi bo sot: fosA7 5, tet(C) 4, dfrA51 2, blaCMY-2 2, mcr-9.1 1, tet(B) 1, dfrA14 1
+  bo gen bi bo sot khong mang allele nao ngoai mdsA, mdsB: 18
+
+-- SPT (spectinomycin)
+  bo sot 16, theo serovar: Infantis 15, Kentucky 1
+  allele hay gap nhat trong cac bo gen bi bo sot: sul1 16, tet(A) 16, aadA1 15, aac(3)-IVa 13, aph(4)-Ia 13, blaCTX-M-65 13, gyrA_D87Y 13, aph(3')-Ia 10, floR 10, dfrA14 8
+  bo gen bi bo sot khong mang allele nao ngoai mdsA, mdsB: 0
+
+============================== AW7 noi bo, ceftiofur (chu Tio trong kieu hinh)
+nam co chu Tio: [np.int64(2015)] | bo gen trong cac nam ay 217 | mang chu Tio 9 | khoa khong co trong bang goi allele 0
+  Tio: GCA_009332295.1_PDT000221177.2 nam 2015 | luat bao | allele: blaCMY-2
+  Tio: GCA_009332135.1_PDT000221179.2 nam 2015 | luat bao | allele: aph(3')-Ia blaCMY-2 sul2 tet(A)
+  Tio: GCA_006129135.1_PDT000231388.2 nam 2015 | luat bao | allele: blaCMY-2
+  Tio: GCA_006134555.1_PDT000233560.2 nam 2015 | luat bao | allele: aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  Tio: GCA_006136235.1_PDT000234113.2 nam 2015 | luat bao | allele: blaCMY-2 sul2 tet(A)
+  Tio: GCA_006309445.1_PDT000275484.2 nam 2015 | luat bao | allele: aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  Tio: GCA_007551595.1_PDT000278692.2 nam 2015 | luat bao | allele: aac(3)-VIa aadA1 blaCMY-2 sul1
+  Tio: GCA_007480205.1_PDT000282774.2 nam 2015 | luat bao | allele: aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  Tio: GCA_007555455.1_PDT000283256.2 nam 2015 | luat bao | allele: aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+AW7 du doan: bo sot <= 1 va bao nham <= 3 -> bo sot 0, bao nham 0 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) gop bay thuoc, bo ca spectinomycin: R 263, bo sot 5 (0.0190), bao nham 30 (0.0049)
+(b) SXT voi luat 'dfr va sul': bo sot 2/36, bao nham 2/1773 (luat chi dfr: 1, 10); bao nham cua luat chi dfr ma khong mang sul: 8
+(c) SXT chi ten chuan: 1795 o, R 36, bo sot 1, bao nham 10
+(d) bo ban trung BioSample (131 khoa): gop tam thuoc bo sot 20/249 (0.0803), bao nham 29/5932 (0.0049)
+(e) KAN neu aac(6')-Ib duoc tinh (gia tri thieu so trong bang NCBI la AMIKACIN/KANAMYCIN/TOBRAMYCIN): bo sot 2 -> 1, bao nham 3 -> 3; o co nhan KAN mang aac(6')-Ib: 1
+(f) hai bo gen bo sot ceftiofur:
+thuoc   loai       key     serovar nguon                                                allele
+  TIO bo sot 590.12278    Infantis   MIC aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+  TIO bo sot 590.14838 Enteritidis   MIC                                          khong allele

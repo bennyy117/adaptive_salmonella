@@ -1,0 +1,25 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR1257303	PRJNA186035	SAMN02678824			FSW0097	Salmonella enterica	Salmonella enterica str. FSW0097 shotgun	590.15523	lech	SRR1257306
+SRR1257310	PRJNA186035	SAMN02678839	Lansing		FSW0112	Salmonella enterica subsp. enterica serovar Lansing	Salmonella enterica str. FSW0112 shotgun	590.15523	lech	SRR1257306
+SRR1257313	PRJNA186035	SAMN02678825	B 1,4,5,12:b:-		FSW0098	Salmonella enterica subsp. enterica	Salmonella enterica str. FSW0098 shotgun	590.15523	lech	SRR1257306
+SRR1257314	PRJNA186035	SAMN02678827	Weltevreden		FSW0100	Salmonella enterica subsp. enterica	Salmonella enterica str. FSW0100 shotgun	590.15523	lech	SRR1257306
+SRR1257298	PRJNA183850	SAMN02664860	Meleagridis		NY-FSL-R8-0165	Salmonella enterica subsp. enterica serovar Meleagridis	Salmonella enterica str. NY-FSL-R8-0165 shotgun	590.15523	lech	SRR1257306
+SRR1257301	PRJNA183851	SAMN02640930	Saintpaul		WAPHL-SAL-A00367	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. WAPHL-SAL-A00367 shotgun	590.15523	lech	SRR1257306
+SRR1257312	PRJNA183851	SAMN02640904	Saintpaul		WAPHL-SAL-A00341	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. WAPHL-SAL-A00341 shotgun	590.15523	lech	SRR1257306
+SRR1257306	PRJNA183851	SAMN02640905	Saintpaul		WAPHL-SAL-A00342	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. WAPHL-SAL-A00342 shotgun	590.15523	lech	SRR1257306
+SRR1257316	PRJNA183850	SAMN02664850	Typhimurium		NY-FSL-R6-0793	Salmonella enterica subsp. enterica serovar Typhimurium	Salmonella enterica str. NY-FSL-R6-0793 shotgun	590.15523	lech	SRR1257306
+SRR1257295	PRJNA186035	SAMN02678832	Putten		FSW0105	Salmonella enterica subsp. enterica	Salmonella enterica str. FSW0105 shotgun	590.15523	lech	SRR1257306
+SRR1257296	PRJNA186035	SAMN02678833	Bareilly		FSW0106	Salmonella enterica subsp. enterica serovar Bareilly	Salmonella enterica str. FSW0106 shotgun	590.15523	lech	SRR1257306
+SRR1257305	PRJNA237212	SAMN02726037	Enteritidis		MDH-2014-00783	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. MDH-2014-00783 shotgun	590.15523	lech	SRR1257306
+SRR1257300	PRJNA183851	SAMN02640911	Dublin		WAPHL-SAL-A00348	Salmonella enterica subsp. enterica serovar Dublin	Salmonella enterica str. WAPHL-SAL-A00348 shotgun	590.15523	lech	SRR1257306
+SRR1257308	PRJNA183851	SAMN02640932	Typhimurium var. 5-		WAPHL-SAL-A00369	Salmonella enterica subsp. enterica	Salmonella enterica str. WAPHL-SAL-A00369 shotgun	590.15523	lech	SRR1257306
+SRR1257315	PRJNA186035	SAMN02678837	Litchfield		FSW0110	Salmonella enterica subsp. enterica serovar Litchfield	Salmonella enterica str. FSW0110 shotgun	590.15523	lech	SRR1257306
+SRR1257318	PRJNA237212	SAMN02726036	Enteritidis		MDH-2014-00782	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. MDH-2014-00782 shotgun	590.15523	lech	SRR1257306
+SRR1257294	PRJNA183851	SAMN02640927	IIIa 18:z4,z32:-		WAPHL-SAL-A00364	Salmonella enterica subsp. arizonae	Salmonella enterica str. WAPHL-SAL-A00364 shotgun	590.15523	lech	SRR1257306
+SRR1257311	PRJNA183850	SAMN02664858	Kentucky (Newport)		NY-FSL-R6-1000	Salmonella enterica subsp. enterica	Salmonella enterica str. NY-FSL-R6-1000 shotgun	590.15523	lech	SRR1257306
+SRR1257307	PRJNA183851	SAMN02640912	Dublin		WAPHL-SAL-A00349	Salmonella enterica subsp. enterica serovar Dublin	Salmonella enterica str. WAPHL-SAL-A00349 shotgun	590.15523	lech	SRR1257306
+SRR1257317	PRJNA183850	SAMN02664851	Typhimurium		NY-FSL-R6-0794	Salmonella enterica subsp. enterica serovar Typhimurium	Salmonella enterica str. NY-FSL-R6-0794 shotgun	590.15523	lech	SRR1257306
+SRR1257309	PRJNA186035	SAMN02678838	Weltevreden		FSW0111	Salmonella enterica subsp. enterica	Salmonella enterica str. FSW0111 shotgun	590.15523	lech	SRR1257306
+SRR1257297	PRJNA183850	SAMN02664855	Anatum var. 15+		NY-FSL-R6-0929	Salmonella enterica subsp. enterica	Salmonella enterica str. NY-FSL-R6-0929 shotgun	590.15523	lech	SRR1257306
+SRR1257304	PRJNA183850	SAMN02664854	Anatum		NY-FSL-R6-0928	Salmonella enterica subsp. enterica serovar Anatum	Salmonella enterica str. NY-FSL-R6-0928 shotgun	590.15523	lech	SRR1257306
+SRR1257299	PRJNA215355	SAMN02727338			CFSAN012370	Listeria monocytogenes	Listeria monocytogenes str. CFSAN012370 shotgun	590.15523	lech	SRR1257306

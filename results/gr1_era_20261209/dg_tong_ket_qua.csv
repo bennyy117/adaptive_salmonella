@@ -1,0 +1,31 @@
+mo_hinh,thuoc,auc
+CX trung binh,AMP,0.9762
+CX trung binh,AUG,0.9802
+CX trung binh,AXO,1.0
+CX trung binh,CHL,0.8781
+CX trung binh,FOX,0.9698
+CX hat 7,AMP,0.9742
+CX hat 7,AUG,0.9823
+CX hat 7,AXO,1.0
+CX hat 7,CHL,0.8796
+CX hat 7,FOX,0.9692
+CX hat 2026,AMP,0.9732
+CX hat 2026,AUG,0.9804
+CX hat 2026,AXO,1.0
+CX hat 2026,CHL,0.8834
+CX hat 2026,FOX,0.9698
+DG tong,AMP,0.9759
+DG tong,AUG,0.9802
+DG tong,AXO,0.9997
+DG tong,CHL,0.8752
+DG tong,FOX,0.9692
+DG tong hat 7,AMP,0.9762
+DG tong hat 7,AUG,0.9795
+DG tong hat 7,AXO,1.0
+DG tong hat 7,CHL,0.8834
+DG tong hat 7,FOX,0.9688
+DG tong hat 2026,AMP,0.976
+DG tong hat 2026,AUG,0.9806
+DG tong hat 2026,AXO,1.0
+DG tong hat 2026,CHL,0.876
+DG tong hat 2026,FOX,0.9701

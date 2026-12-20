@@ -1,0 +1,71 @@
+=== 617 o, 10 thuoc, 8 serovar, k = [np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(7)] ===
+
+CHAN NGHIEM SUY BIEN: bo 120 / 617 o, con 497
+
+=== Do phu theo k, nhanh A ===
+k                                 2       3       4       5       7
+thuoc                                                              
+amoxicillin/clavulanic acid     NaN  0.8472  0.6164  0.8562  0.8767
+azithromycin                 0.9082  0.8725  0.8574  0.8913  0.8521
+cefoxitin                    0.8927  0.8378  0.8556  0.8751  0.8963
+ceftiofur                    0.9247  0.8132  0.8382  0.8310  0.8677
+chloramphenicol              0.8062  0.8635  0.8630  0.8555  0.8887
+ciprofloxacin                0.4731  1.0000  0.7273  0.9292  0.8770
+gentamicin                   0.9544  0.8804  0.8896  0.8923  0.8990
+nalidixic acid               0.8927  0.8511  0.8721  0.8534  0.8040
+streptomycin                 0.9767  0.6361  0.8616  0.8660  0.8648
+sulfisoxazole                0.9681  0.9178  0.9041  0.9435  0.9385
+
+=== Do phu theo k, nhanh C ===
+k                                 2       3       4       5       7
+thuoc                                                              
+amoxicillin/clavulanic acid     NaN  0.8065  0.7043  0.8836  0.8767
+azithromycin                 0.9163  0.9245  0.8999  0.9047  0.9292
+cefoxitin                    0.8575  0.9469  0.9249  0.8994  0.9083
+ceftiofur                    0.9639  0.8645  0.8402  0.8572  0.8677
+chloramphenicol              0.8736  0.8681  0.8837  0.9287  0.9281
+ciprofloxacin                0.7634  1.0000  0.8564  0.9327  0.8959
+gentamicin                   0.9509  0.9141  0.9242  0.9074  0.9067
+nalidixic acid               0.9401  0.8921  0.9261  0.9463  0.9150
+streptomycin                 0.9302  0.7183  0.8913  0.8833  0.9148
+sulfisoxazole                0.9439  0.8906  0.8447  0.9416  0.9238
+
+=== Do phu theo k, nhanh D ===
+k                                 2       3       4       5       7
+thuoc                                                              
+amoxicillin/clavulanic acid     NaN  0.9892  0.7841  0.8973  0.9041
+azithromycin                 0.9490  0.9323  0.9225  0.9277  0.9375
+cefoxitin                    0.9060  0.9395  0.9219  0.9173  0.9185
+ceftiofur                    0.9485  0.9144  0.9283  0.9479  0.9574
+chloramphenicol              0.9497  0.9455  0.9293  0.9606  0.9600
+ciprofloxacin                0.9247  1.0000  0.9392  0.9861  0.9369
+gentamicin                   0.9579  0.9729  0.9331  0.9336  0.9276
+nalidixic acid               0.9560  0.9088  0.9089  0.9231  0.9282
+streptomycin                 0.9302  0.8169  0.8887  0.8997  0.9056
+sulfisoxazole                0.9477  0.9386  0.9501  0.9425  0.9238
+
+=== So muc trung binh theo k, nhanh D ===
+k                                 2       3       4       5       7
+thuoc                                                              
+amoxicillin/clavulanic acid     NaN  4.4839  5.1894  4.3288  3.7123
+azithromycin                 3.5510  2.6731  2.8428  2.5768  2.6458
+cefoxitin                    2.5364  3.1401  2.6083  2.9363  2.5619
+ceftiofur                    2.5804  2.0462  2.1133  2.1487  2.1087
+chloramphenicol              2.6190  2.4449  2.1795  2.1163  2.0613
+ciprofloxacin                2.8280  6.6500  3.4696  5.5861  4.6530
+gentamicin                   3.6414  3.9538  3.5790  3.0690  3.1067
+nalidixic acid               2.8588  2.5329  2.2744  2.3776  2.0929
+streptomycin                 4.0233  3.7136  4.6624  4.5641  4.7148
+sulfisoxazole                3.2285  3.2669  2.6268  2.7896  2.3609
+
+NHAT QUAN o k=7: nhanh A so voi phu_hep cua HR, lech trung binh 0.0263  -> KHOP
+
+NHAT QUAN o k=7: nhanh C so voi phu_rong cua HR, lech trung binh 0.0078  -> KHOP
+
+=== CHAM DU DOAN (9 thuoc co du lieu o ca nam muc k) ===
+HV1 do phu cua D tang theo k tren tu 7 thuoc: 4 / 9 -> TRUOT  (rho trung binh -0.056)
+HV2 o k=2, D duoi 0,90 tren tu 7 thuoc: 0 / 9 -> TRUOT  (do phu trung binh o k=2: 0.9411)
+HV4 A tang it hon D tu k=2 den k=7: A +0.0101 vs D -0.0083 -> TRUOT
+HV5 so muc cua D GIAM khi k tang, tren tu 6 thuoc: 6 / 9 -> DAT  (trung binh 3.096 -> 2.923)
+HV6 k thap D khong hon A, k cao thi co: D hon A o 15 / 18 cap k thap, 25 / 27 cap k cao -> TRUOT
+HV3 muc loi bao hoa: tang k=2 den 3 la -0.0112, tang k=5 den 7 la -0.0048 -> TRUOT

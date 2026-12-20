@@ -1,0 +1,24 @@
+o lab lech may: 668 | nhan dang dung di theo MAY: 583 | theo LAB: 85
+so bo gen co nhan lab theo thuoc: {'AMP': 826, 'AUG': 430, 'AXO': 505, 'CHL': 823, 'FIS': 423, 'FOX': 494, 'TET': 823, 'CIP': 798, 'NAL': 542, 'GEN': 782}
+so bo gen co nhan broth theo thuoc: {'AMP': 396, 'AUG': 382, 'AXO': 395, 'CHL': 395, 'FIS': 395, 'FOX': 385, 'TET': 396, 'CIP': 380, 'NAL': 392, 'GEN': 391}
+serovar x co nhan lab (AMP): {'Anatum': 182, 'Enteritidis': 124, 'Heidelberg': 68, 'Infantis': 159, 'Kentucky': 167, 'Montevideo': 26, 'Newport': 100, 'Saintpaul': 0}
+            o  VME_luat  VME_LR  FP_luat   FP_LR  AP_luat_nn   AP_LR
+nhan                                                                
+dang_dung  39    0.2073  0.1372   0.0147  0.0130      0.8068  0.9509
+lab        24    0.1442  0.1655   0.0082  0.0086      0.8826  0.9651
+                o  VME_luat  VME_LR  AP_luat_nn   AP_LR
+nhan      drug                                         
+dang_dung AMP   8    0.0154  0.0539      0.8908  0.9740
+          AUG   4    0.0288  0.0288      0.9734  0.9803
+          AXO   4    0.1039  0.2300      0.8466  0.9414
+          CHL   5    0.4534  0.5487      0.6943  0.7995
+          FIS   6    0.8323  0.1402      0.3760  0.9660
+          FOX   4    0.0000  0.0053      0.9961  0.9954
+          TET   8    0.0213  0.0348      0.9185  0.9788
+lab       AMP   5    0.0140  0.1178      0.9630  0.9690
+          AUG   2    0.0000  0.0000      1.0000  1.0000
+          AXO   3    0.0462  0.2915      0.9622  0.9770
+          CHL   3    0.0000  0.2281      0.9711  0.9606
+          FIS   3    1.0000  0.5031      0.3122  0.9568
+          FOX   2    0.0000  0.0312      0.9461  0.9546
+          TET   6    0.0422  0.0422      0.9565  0.9541

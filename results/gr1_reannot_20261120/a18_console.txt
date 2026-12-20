@@ -1,0 +1,39 @@
+direction  arm           
+ra         dem_tang_am       0.9376
+           dem_tang_duong    0.9218
+           luat_dem          0.9283
+           rule              0.9311
+vao        dem_tang_am       0.9628
+           dem_tang_duong    0.9621
+           luat_dem          0.9679
+           rule              0.9570
+cm: {'ra': 0.9649, 'vao': 0.9703}
+arm
+dem_tang_am       0.9116
+dem_tang_duong    0.8951
+luat_dem          0.9130
+rule              0.8937
+           arm  ap_clean
+          rule    0.9561
+      luat_dem    0.9655
+   dem_tang_am    0.9620
+dem_tang_duong    0.9596
+ ngau_nhien_tb    0.9626
+ngau_nhien_min    0.9552
+ngau_nhien_max    0.9676
+
+===== phan xu A18 =====
+     code   value  passed                       rule
+A18.1_vao -0.0024    True                  >= -0.005
+ A18.1_ra -0.0366   False                  >= -0.005
+    A18.2  0.9130   False                  >= 0.9309
+    A18.3  0.0065   False ngau nhien - luat <= 0.003
+arm   dem_tang_am  dem_tang_duong  luat_dem    rule
+drug                                               
+AMP        0.8913          0.8752    0.8799  0.8865
+AUG        0.9886          0.9838    0.9922  0.9802
+AXO        0.8939          0.8476    0.8890  0.8525
+CHL        0.7433          0.6551    0.7433  0.6551
+FIS        0.9517          0.9591    0.9592  0.9516
+FOX        0.9933          0.9929    0.9969  0.9893
+TET        0.9159          0.9216    0.9273  0.9102

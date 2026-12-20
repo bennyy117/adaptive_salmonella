@@ -1,0 +1,27 @@
+bo gen co it nhat mot o bo sot (danh muc sua, bay thuoc chinh): 21
+  nhom A, trong ho gene: 16 bo gen, 33 o
+  nhom B, co mang ho gene: 5 bo gen, 5 o
+             nhom specimen_id       wgs_id    biosample  nam      vung  do_tre           chuoi  o_bo_sot                thuoc_bo_sot  so_ho       kieu_hinh mau_cho_trong_2_so       mau_cho_trong_5_so_hau_nghiem
+ A, trong ho gene 2015AM-0169  2015AM-0169 SAMN07489281 2015  Region 6       2              C1         2                     AMP TET      0             AST                                                       
+ A, trong ho gene 2015AM-0170  2015AM-0170 SAMN07498742 2015  Region 6       2              C1         2                     AMP TET      0              AT                                                       
+ A, trong ho gene 2015AM-0171  2015AM-0171 SAMN07489300 2015  Region 6       2              C1         2                     AMP TET      0             AST                                                       
+ A, trong ho gene 2015AM-0361  2015AM-0361 SAMN07518813 2015  Region 2       2              C2         1                         FIS      0             SSu                                                       
+ A, trong ho gene 2015AM-0362  2015AM-0362 SAMN07518796 2015  Region 2       2              C2         1                         TET      0               T                                                       
+ A, trong ho gene 2015AM-1935  2015AM-1935 SAMN08289249 2015 Region 10       2               -         1                         AMP      0           ASGen                                                       
+ A, trong ho gene 2015AM-2808  2015AM-2808 SAMN08383643 2015  Region 4       2               -         2                     FIS TET      0            SSuT                                                       
+ A, trong ho gene 2015AM-3013  2015AM-3013 SAMN08385871 2015  Region 3       2               -         4             AMP CHL FIS TET      0          ACSSuT        2015AM-3012                         2015AM-3012
+ A, trong ho gene 2015AM-3278  2015AM-3278 SAMN08389641 2015  Region 3       2               -         3                 AMP FIS TET      0           ASSuT                                                       
+ A, trong ho gene 2015AM-3339  2015AM-3339 SAMN08289209 2015 Region 10       2               -         1                         AMP      0               A                                                       
+ A, trong ho gene 2015AM-3587  2015AM-3587 SAMN08446003 2015  Region 4       2               -         2                     AMP FIS      0             ASu                    2015AM-3584 2015AM-3582 2015AM-3583
+ A, trong ho gene 2016AM-1392  2016AM-1392 SAMN13691121 2016  Region 5       3              C3         1                         AMP      0              AS                                                       
+ A, trong ho gene 2016AM-1393  2016AM-1393 SAMN13866457 2016  Region 5       3              C3         2                     FIS TET      0            SSuT                                                       
+ A, trong ho gene 2016AM-2416  2016AM-2416 SAMN13810680 2016  Region 4       3              C4         1                         AMP      0               A        2016AM-2415                         2016AM-2415
+ A, trong ho gene 2016AM-2417  2016AM-2417 SAMN13927198 2016  Region 4       3              C4         1                         AMP      0               A        2016AM-2415                         2016AM-2415
+ A, trong ho gene 2019AM-3554 PNUSAS127714 SAMN13795875 2019  Region 4       0               -         7 AMP AUG AXO CHL FIS FOX TET      0   ACSSuTAuCxFox        2019AM-3555                         2019AM-3555
+B, thieu mot gene 2015AM-0658  2015AM-0658 SAMN07277065 2015  Region 3       2 khong thuoc S20         1                         AUG      5        ACSSuTAu                                                       
+B, thieu mot gene 2016AM-2553 PNUSAS009663 SAMN06481440 2016  Region 4       0 khong thuoc S20         1                         AUG      2           ASuAu                                                       
+B, thieu mot gene 2016AM-3908  2016AM-3908 SAMN13691332 2016  Region 4       3               -         1                         CHL      3   ACSSuTAuCxFox                                                       
+B, thieu mot gene 2017AM-2318 PNUSAS023213 SAMN07710736 2017  Region 2       0 khong thuoc S20         1                         AUG     11 ACSSuAuCxFoxCot                                                       
+B, thieu mot gene 2018AM-2717 PNUSAS053198 SAMN10096113 2018  Region 8       0 khong thuoc S20         1                         AUG      5        ACSSuTAu                                                       
+
+ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\gr1_catalog_20261208\hoi_lab_bo_gen.csv

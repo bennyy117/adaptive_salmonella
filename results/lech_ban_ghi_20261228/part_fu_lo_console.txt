@@ -1,0 +1,56 @@
+ban ghi lech (quy tac da so): 36
+     bo_gen     serovar       da_so  o_sai  bioproject    nam
+ 108619.158     Newport    Kentucky  False PRJNA433689 2009.0
+ 149539.391 Enteritidis     Newport  False PRJNA242614 2012.0
+ 149539.890 Enteritidis   Saintpaul   True PRJNA354706 1992.0
+ 192955.121    Kentucky      Anatum  False PRJNA242614 2012.0
+ 192955.128    Kentucky   Saintpaul  False PRJNA242614 2012.0
+ 28901.8768    Infantis  Montevideo  False PRJNA292661 2012.0
+ 28901.8897  Montevideo    Kentucky   True PRJNA292661 2012.0
+28901.24543    Infantis   Saintpaul  False PRJNA817369 2016.0
+  590.12051  Montevideo    Kentucky  False PRJNA292666 2014.0
+  590.12643  Heidelberg  Montevideo   True PRJNA284276 2010.0
+  590.12650    Kentucky   Saintpaul  False PRJNA183847 2006.0
+  590.12836    Kentucky  Heidelberg  False                   
+  590.12893  Heidelberg   Saintpaul   True             2012.0
+  590.12895 Enteritidis  Heidelberg  False             2012.0
+  590.12896  Heidelberg  Montevideo  False             2012.0
+  590.12899 Enteritidis   Saintpaul   True PRJNA292661 2012.0
+  590.12900   Saintpaul Enteritidis   True PRJNA292661 2012.0
+  590.12901 Enteritidis    Kentucky  False             2012.0
+  590.12902    Kentucky  Heidelberg  False             2012.0
+  590.12903  Heidelberg    Infantis  False             2012.0
+  590.13676   Saintpaul  Montevideo   True PRJNA183847 2005.0
+  590.13820 Enteritidis   Saintpaul   True PRJNA183847 2005.0
+  590.14011   Saintpaul    Kentucky  False             2011.0
+  590.14165  Heidelberg     Newport  False PRJNA292661 2012.0
+  590.14216  Montevideo    Kentucky   True             2012.0
+  590.14503   Saintpaul    Kentucky  False             2011.0
+  590.14659 Enteritidis   Saintpaul   True PRJNA183848 2009.0
+  590.14913   Saintpaul     Newport   True PRJNA183851 2004.0
+  590.15129 Enteritidis    Kentucky  False             2012.0
+  590.15523   Saintpaul     Newport  False PRJNA183851 2003.0
+  590.15867     Newport    Kentucky  False PRJNA183851 2003.0
+  590.16159   Saintpaul  Heidelberg  False             2014.0
+  590.16835   Saintpaul Enteritidis  False PRJNA292661 2015.0
+  590.17877     Newport    Kentucky  False PRJNA183851 2003.0
+    595.133    Infantis  Montevideo  False PRJNA292661 2014.0
+    595.155    Infantis     Newport  False PRJNA433689 2015.0
+
+ban ghi lech theo BioProject (so lech / tong so bo gen cua BioProject):
+             tong  lech
+bioproject             
+              163    12
+PRJNA292661   330     7
+PRJNA183851   225     4
+PRJNA242614   206     3
+PRJNA183847   103     3
+PRJNA433689   115     2
+PRJNA183848    74     1
+PRJNA284276    62     1
+PRJNA292666   251     1
+PRJNA354706    14     1
+PRJNA817369     1     1
+
+cap ban ghi lech cach nhau khong qua 10 so hieu: 30 | [('192955.121', '192955.128'), ('590.12643', '590.12650'), ('590.12893', '590.12895'), ('590.12893', '590.12896'), ('590.12893', '590.12899'), ('590.12893', '590.12900'), ('590.12893', '590.12901'), ('590.12893', '590.12902'), ('590.12893', '590.12903'), ('590.12895', '590.12896'), ('590.12895', '590.12899'), ('590.12895', '590.12900'), ('590.12895', '590.12901'), ('590.12895', '590.12902'), ('590.12895', '590.12903'), ('590.12896', '590.12899'), ('590.12896', '590.12900'), ('590.12896', '590.12901'), ('590.12896', '590.12902'), ('590.12896', '590.12903'), ('590.12899', '590.12900'), ('590.12899', '590.12901'), ('590.12899', '590.12902'), ('590.12899', '590.12903'), ('590.12900', '590.12901'), ('590.12900', '590.12902'), ('590.12900', '590.12903'), ('590.12901', '590.12902'), ('590.12901', '590.12903'), ('590.12902', '590.12903')]
+rong (2.000 lan boc ngau nhien cung so ban ghi): trung binh 1.93, phan vi 97,5 5, ti le lan rong tu 30 cap tro len 0.0000

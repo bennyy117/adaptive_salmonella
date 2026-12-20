@@ -1,0 +1,108 @@
+===== A2.1 FIS, chuyen vao Typhimurium =====
+drug annotation   vocab     ap     f1    vme  vme_lo  vme_hi
+ FIS     sul_cu  a_full 0.9399 0.3033 0.8213  0.7667  0.8701
+ FIS     sul_cu b_drop3 0.9638 0.9529 0.0725  0.0398  0.1081
+ FIS     sul_va  a_full 0.9582 0.5404 0.6280  0.5634  0.6897
+ FIS     sul_va b_drop3 0.9565 0.9731 0.0386  0.0146  0.0660
+
+VME trung binh 7 thuoc theo o:
+                        ap      f1     vme
+annotation vocab                          
+sul_cu     a_full   0.9623  0.8365  0.2229
+           b_drop3  0.9652  0.9624  0.0648
+sul_va     a_full   0.9654  0.8701  0.1887
+           b_drop3  0.9659  0.9648  0.0593
+
+===== A2.2 chieu nguoc: Typhimurium -> 8 serovar ngoai =====
+-- nhan all, du 31 ho --
+target_annotation  sul_cu  sul_va
+drug                             
+AMP                0.0524  0.0247
+AUG                0.0423  0.0423
+AXO                0.3419  0.3419
+CHL                0.5518  0.5470
+FIS                0.7629  0.0100
+FOX                0.0055  0.0055
+TET                0.0086  0.0086
+target_annotation  sul_cu  sul_va
+drug                             
+AMP                0.9257  0.9518
+AUG                0.9693  0.9758
+AXO                0.8914  0.9148
+CHL                0.6872  0.6734
+FIS                0.5891  0.9211
+FOX                0.9950  0.9959
+TET                0.9261  0.9373
+-- nhan broth, du 31 ho --
+target_annotation  sul_cu  sul_va
+drug                             
+AMP                0.1683  0.0693
+AUG                0.0000  0.0000
+AXO                0.2857  0.2857
+CHL                0.0500  0.0500
+FIS                0.8654  0.0769
+FOX                0.0000  0.0000
+TET                0.0064  0.0064
+target_annotation  sul_cu  sul_va
+drug                             
+AMP                0.9532  0.9600
+AUG                1.0000  1.0000
+AXO                0.9763  0.9767
+CHL                0.9459  0.9487
+FIS                0.6471  0.8653
+FOX                0.9773  0.9851
+TET                0.9843  0.9751
+trung binh 7 thuoc, nhan all:
+                               ap      f1     vme
+target_annotation vocab                          
+sul_cu            a_full   0.8548  0.8088  0.2522
+                  b_drop3  0.8500  0.8075  0.2559
+sul_va            a_full   0.9100  0.8966  0.1400
+                  b_drop3  0.9077  0.8946  0.1441
+trung binh 7 thuoc, nhan broth:
+                               ap      f1     vme
+target_annotation vocab                          
+sul_cu            a_full   0.9263  0.8416  0.1965
+                  b_drop3  0.9244  0.8474  0.1911
+sul_va            a_full   0.9587  0.9439  0.0698
+                  b_drop3  0.9559  0.9459  0.0668
+
+===== A2.3 hieu chinh it mau =====
+drug  vme_no_calibration  n_target  vme_median  vme_q25  vme_q75  frac_below_020  one_class_draws
+ AMP              0.4573        10      0.1429   0.1414   0.4487           0.640               35
+ AMP              0.4573        20      0.1429   0.0722   0.1465           0.885                2
+ AMP              0.4573        50      0.0745   0.0684   0.1451           0.995                0
+ AMP              0.4573       100      0.0769   0.0695   0.1438           1.000                0
+ AUG              0.0704        10      0.0704   0.0704   0.0714           0.995              105
+ AUG              0.0704        20      0.0714   0.0704   0.0725           0.990               58
+ AUG              0.0704        50      0.0725   0.0704   0.0735           0.995                5
+ AUG              0.0704       100      0.0735   0.0606   0.0769           1.000                0
+ AXO              0.0563        10      0.0563   0.0563   0.0571           1.000              110
+ AXO              0.0563        20      0.0571   0.0563   0.0580           0.990               56
+ AXO              0.0563        50      0.0580   0.0571   0.0597           0.990               10
+ AXO              0.0563       100      0.0597   0.0476   0.0615           1.000                0
+ CHL              0.0261        10      0.0263   0.0261   0.0351           0.995               64
+ CHL              0.0261        20      0.0351   0.0265   0.0357           1.000               28
+ CHL              0.0261        50      0.0360   0.0354   0.0367           1.000                0
+ CHL              0.0261       100      0.0374   0.0294   0.0388           1.000                0
+ FIS              0.6280        10      0.0392   0.0390   0.4053           0.730               28
+ FIS              0.6280        20      0.0394   0.0390   0.0397           0.935                4
+ FIS              0.6280        50      0.0400   0.0357   0.0406           0.995                0
+ FIS              0.6280       100      0.0411   0.0366   0.0421           1.000                0
+ FOX              0.0317        10      0.0317   0.0317   0.0323           0.995              116
+ FOX              0.0317        20      0.0323   0.0317   0.0328           0.995               61
+ FOX              0.0317        50      0.0328   0.0323   0.0335           0.990                9
+ FOX              0.0317       100      0.0345   0.0333   0.0357           1.000                0
+ TET              0.0513        10      0.0515   0.0513   0.0518           1.000               31
+ TET              0.0513        20      0.0521   0.0515   0.0524           0.985                8
+ TET              0.0513        50      0.0529   0.0484   0.0538           0.995                0
+ TET              0.0513       100      0.0514   0.0497   0.0556           1.000                0
+
+===== phan xu A2 =====
+           code  value  passed    rule
+           A2.1 0.0725   False >= 0.50
+ A2.2_FIS_truoc 0.7629    True  > 0.70
+   A2.2_FIS_sau 0.0100    True <= 0.10
+A2.2_thuoc_khac 0.0277   False <= 0.01
+ A2.2_bo_ba_cot 0.0041    True  < 0.01
+           A2.3 0.1429    True <= 0.15

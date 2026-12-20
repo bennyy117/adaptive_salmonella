@@ -1,0 +1,5 @@
+code,value,passed,rule
+A11.1,,khong ket luan,>= 0.8 trong 0 bo gen co ghi
+A11.2_C_tru_S,131381.5,True,>= 30 kb
+A11.2_D_gan_S,-131381.5,True,|D-S| < |D-C|
+A11.2_MW_p,1.1203842848186709e-08,True,< 0.05 thi 'manh'

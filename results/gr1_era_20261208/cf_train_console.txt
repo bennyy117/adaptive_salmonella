@@ -1,0 +1,61 @@
+dinh danh nut dung lai: 864114 nut, 810 protein, khop do dai protein: co
+AMP 1 val 0.47479 best 1 7s
+AMP 20 val 0.39972 best 20 136s
+AMP 40 val 0.19162 best 37 271s
+AMP 60 val 0.16753 best 54 406s
+AMP 80 val 0.16515 best 78 563s
+AMP 100 val 0.16286 best 91 716s
+AMP 120 val 0.16548 best 91 861s
+AMP 140 val 0.16063 best 91 1010s
+AMP 160 val 0.16488 best 91 1170s
+AMP 180 val 0.16761 best 91 1322s
+AMP 200 val 0.17206 best 91 1471s
+XONG AMP {"auroc": 0.8860824742268041, "f1": 0.7428571428571429, "best_epoch": 91}
+AUG 1 val 0.40065 best 1 7s
+AUG 20 val 0.2891 best 20 149s
+AUG 40 val 0.14913 best 40 304s
+AUG 60 val 0.16927 best 54 461s
+AUG 80 val 0.15215 best 78 611s
+AUG 100 val 0.13835 best 93 760s
+AUG 120 val 0.13296 best 105 929s
+AUG 140 val 0.12915 best 140 1101s
+AUG 160 val 0.13191 best 140 1272s
+AUG 180 val 0.131 best 175 1443s
+AUG 200 val 0.13342 best 183 1614s
+XONG AUG {"auroc": 0.8509015256588072, "f1": 0.7636363636363637, "best_epoch": 183}
+AXO 1 val 0.31592 best 1 8s
+AXO 20 val 0.23068 best 19 168s
+AXO 40 val 0.22405 best 33 338s
+AXO 60 val 0.22837 best 33 507s
+AXO 80 val 0.23385 best 33 679s
+AXO 100 val 0.2252 best 33 850s
+AXO 120 val 0.22744 best 33 1020s
+AXO 140 val 0.25036 best 33 1192s
+AXO 160 val 0.27829 best 33 1368s
+AXO 180 val 0.24657 best 33 1540s
+AXO 200 val 0.25298 best 33 1723s
+XONG AXO {"auroc": 0.9191558441558442, "f1": 0.0, "best_epoch": 33}
+CHL 1 val 0.38594 best 1 9s
+CHL 20 val 0.32137 best 20 179s
+CHL 40 val 0.24096 best 40 352s
+CHL 60 val 0.23362 best 54 523s
+CHL 80 val 0.22581 best 80 694s
+CHL 100 val 0.23581 best 99 864s
+CHL 120 val 0.21379 best 118 1033s
+CHL 140 val 0.22556 best 137 1202s
+CHL 160 val 0.21264 best 156 1361s
+CHL 180 val 0.21238 best 156 1520s
+CHL 200 val 0.23432 best 156 1679s
+XONG CHL {"auroc": 0.8894736842105263, "f1": 0.7555555555555555, "best_epoch": 156}
+FOX 1 val 0.31511 best 1 8s
+FOX 20 val 0.22325 best 19 166s
+FOX 40 val 0.12745 best 40 335s
+FOX 60 val 0.10801 best 60 504s
+FOX 80 val 0.10733 best 73 671s
+FOX 100 val 0.10252 best 100 840s
+FOX 120 val 0.10057 best 120 1008s
+FOX 140 val 0.10217 best 122 1178s
+FOX 160 val 0.10309 best 122 1357s
+FOX 180 val 0.11423 best 122 1526s
+FOX 200 val 0.1097 best 122 1694s
+XONG FOX {"auroc": 0.7863636363636364, "f1": 0.6086956521739131, "best_epoch": 122}

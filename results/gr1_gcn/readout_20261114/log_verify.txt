@@ -1,0 +1,34 @@
+/Users/nloan/Downloads/salmonella/code/gr1_readout/readout_model.py:109: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  adjacency = torch.sparse_csr_tensor(ar, ar[:-1], torch.ones(node_offset),
+PASS A1_M2_noedge_AMP  metrics gap 0.00e+00  numpy/torch logit gap 1.57e-04
+PASS A1_M2_noedge_AUG  metrics gap 0.00e+00  numpy/torch logit gap 3.81e-05
+PASS A1_M2_noedge_AXO  metrics gap 0.00e+00  numpy/torch logit gap 1.96e-05
+PASS A1_M2_noedge_CHL  metrics gap 0.00e+00  numpy/torch logit gap 7.15e-05
+PASS A1_M2_noedge_FOX  metrics gap 0.00e+00  numpy/torch logit gap 1.96e-04
+PASS A2_M3_noedge_AMP  metrics gap 0.00e+00  numpy/torch logit gap 1.22e-05
+PASS A2_M3_noedge_AUG  metrics gap 0.00e+00  numpy/torch logit gap 1.17e-05
+PASS A2_M3_noedge_AXO  metrics gap 0.00e+00  numpy/torch logit gap 6.68e-06
+PASS A2_M3_noedge_CHL  metrics gap 0.00e+00  numpy/torch logit gap 8.25e-05
+PASS A2_M3_noedge_FOX  metrics gap 0.00e+00  numpy/torch logit gap 5.13e-06
+PASS M0_native_AMP  metrics gap 0.00e+00  numpy/torch logit gap 7.87e-06
+PASS M0_native_AUG  metrics gap 0.00e+00  numpy/torch logit gap 6.20e-06
+PASS M0_native_AXO  metrics gap 0.00e+00  numpy/torch logit gap 2.38e-07
+PASS M0_native_CHL  metrics gap 0.00e+00  numpy/torch logit gap 7.51e-06
+PASS M0_native_FOX  metrics gap 0.00e+00  numpy/torch logit gap 9.54e-07
+PASS M1_norm_AMP  metrics gap 0.00e+00  numpy/torch logit gap 1.76e-05
+PASS M1_norm_AUG  metrics gap 0.00e+00  numpy/torch logit gap 3.43e-05
+PASS M1_norm_AXO  metrics gap 0.00e+00  numpy/torch logit gap 4.39e-05
+PASS M1_norm_CHL  metrics gap 0.00e+00  numpy/torch logit gap 1.38e-05
+PASS M1_norm_FOX  metrics gap 0.00e+00  numpy/torch logit gap 1.91e-05
+PASS M2_moments_AMP  metrics gap 0.00e+00  numpy/torch logit gap 1.05e-05
+PASS M2_moments_AUG  metrics gap 0.00e+00  numpy/torch logit gap 6.20e-06
+PASS M2_moments_AXO  metrics gap 0.00e+00  numpy/torch logit gap 1.29e-05
+PASS M2_moments_CHL  metrics gap 0.00e+00  numpy/torch logit gap 1.12e-05
+PASS M2_moments_FOX  metrics gap 0.00e+00  numpy/torch logit gap 2.15e-05
+PASS M3_weighted_AMP  metrics gap 0.00e+00  numpy/torch logit gap 6.68e-06
+PASS M3_weighted_AUG  metrics gap 0.00e+00  numpy/torch logit gap 5.72e-06
+PASS M3_weighted_AXO  metrics gap 0.00e+00  numpy/torch logit gap 3.10e-06
+PASS M3_weighted_CHL  metrics gap 0.00e+00  numpy/torch logit gap 7.63e-06
+PASS M3_weighted_FOX  metrics gap 0.00e+00  numpy/torch logit gap 4.29e-06
+
+30/30 runs replayed exactly

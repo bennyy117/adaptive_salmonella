@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2567095	PRJNA292661	SAMN03894293	Montevideo		CVM N48706	Salmonella enterica subsp. enterica serovar Montevideo	CVM N48706	192955.89	doi_chung	SRR2567103
+SRR2567098	PRJNA292661	SAMN03894296	Kentucky		CVM N48710	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48710	192955.89	doi_chung	SRR2567103
+SRR2567101	PRJNA292661	SAMN03894299	Kentucky		CVM N50419	Salmonella enterica subsp. enterica serovar Kentucky	CVM N50419	192955.89	doi_chung	SRR2567103
+SRR2567102	PRJNA292661	SAMN03894300	4,5,12:i-		CVM N50420	Salmonella enterica subsp. enterica serovar 4,5,12:i:-	CVM N50420	192955.89	doi_chung	SRR2567103
+SRR2567110	PRJNA292661	SAMN03894308	Heidelberg		CVM N50428	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N50428	192955.89	doi_chung	SRR2567103
+SRR2567093	PRJNA292661	SAMN03894291	Heidelberg		CVM N48704	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N48704	192955.89	doi_chung	SRR2567103
+SRR2567094	PRJNA292661	SAMN03894292	Kentucky		CVM N48705	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48705	192955.89	doi_chung	SRR2567103
+SRR2567103	PRJNA292661	SAMN03894301	Kentucky		CVM N50421	Salmonella enterica subsp. enterica serovar Kentucky	CVM N50421	192955.89	doi_chung	SRR2567103
+SRR2567105	PRJNA292661	SAMN03894303	Saintpaul		CVM N50423	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N50423	192955.89	doi_chung	SRR2567103
+SRR2567106	PRJNA292661	SAMN03894304	Enteritidis		CVM N50424	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N50424	192955.89	doi_chung	SRR2567103
+SRR2567113	PRJNA292661	SAMN03894311	Enteritidis		CVM N50431	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N50431	192955.89	doi_chung	SRR2567103
+SRR2567104	PRJNA292661	SAMN03894302	Saintpaul		CVM N50422	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N50422	192955.89	doi_chung	SRR2567103
+SRR2567108	PRJNA292661	SAMN03894306	Enteritidis		CVM N50426	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N50426	192955.89	doi_chung	SRR2567103
+SRR2567092	PRJNA292661	SAMN03894290	Muenchen		CVM N48703	Salmonella enterica subsp. enterica serovar Muenchen	CVM N48703	192955.89	doi_chung	SRR2567103
+SRR2567099	PRJNA292661	SAMN03894297	Kentucky		CVM N48711	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48711	192955.89	doi_chung	SRR2567103
+SRR2567100	PRJNA292661	SAMN03894298	Hadar		CVM N48712	Salmonella enterica subsp. enterica serovar Hadar	CVM N48712	192955.89	doi_chung	SRR2567103
+SRR2567111	PRJNA292661	SAMN03894309	Kentucky		CVM N50429	Salmonella enterica subsp. enterica serovar Kentucky	CVM N50429	192955.89	doi_chung	SRR2567103
+SRR2567112	PRJNA292661	SAMN03894310	Typhimurium var. 5-		CVM N50430	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N50430	192955.89	doi_chung	SRR2567103
+SRR2567114	PRJNA292661	SAMN03894312	Montevideo		CVM N50432	Salmonella enterica subsp. enterica serovar Montevideo	CVM N50432	192955.89	doi_chung	SRR2567103
+SRR2567115	PRJNA292661	SAMN03894313	Typhimurium var. 5-		CVM N50433	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N50433	192955.89	doi_chung	SRR2567103
+SRR2567091	PRJNA292661	SAMN03894289	Enteritidis		CVM N48702	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N48702	192955.89	doi_chung	SRR2567103
+SRR2567096	PRJNA292661	SAMN03894294	Kentucky		CVM N48707	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48707	192955.89	doi_chung	SRR2567103
+SRR2567097	PRJNA292661	SAMN03894295	Typhimurium var. 5-		CVM N48708	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N48708	192955.89	doi_chung	SRR2567103
+SRR2567107	PRJNA292661	SAMN03894305	Typhimurium var. 5-		CVM N50425	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N50425	192955.89	doi_chung	SRR2567103
+SRR2567109	PRJNA292661	SAMN03894307	Braenderup		CVM N50427	Salmonella enterica subsp. enterica serovar Braenderup	CVM N50427	192955.89	doi_chung	SRR2567103

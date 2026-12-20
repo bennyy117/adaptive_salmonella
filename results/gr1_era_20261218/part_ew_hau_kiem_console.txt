@@ -1,0 +1,5 @@
+danh muc chung: 7742 o, 100 o sai, hau kiem bat 21 (0.2100), con lai 79
+danh muc rieng theo serovar: 7742 o, 98 o sai, hau kiem bat 21 (0.2143), con lai 77
+
+============================== cham du doan
+EW4 (tin 52): DAT | ti le hau kiem lay lai duoc: chung 0.2100, rieng 0.2143

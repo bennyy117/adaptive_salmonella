@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "epochs": 200,
+  "model_split_replays": 4,
+  "threshold_metric_cases_recomputed": 8,
+  "parameter_count": 40305,
+  "unit_tests_passed": 4,
+  "train_only_vocabulary_verified": true,
+  "initial_native_equivalence_and_rng_verified": true,
+  "previous_protected_files_checked": 156,
+  "previous_sources_and_results_unchanged": true,
+  "test_prediction_instances": 0,
+  "lr_coefficient_replays": 2,
+  "lr_metric_cases_recomputed": 4,
+  "finalizer_sha256": "1b1dbbdb820a29422f25fcc8f1b3586df114846e73e52754a08896d81d6ed379",
+  "report_writer_sha256": "e12e418257cc92cf9c8da31b7c259bb9de602884ec3e4444ae0eda690263b983"
+}

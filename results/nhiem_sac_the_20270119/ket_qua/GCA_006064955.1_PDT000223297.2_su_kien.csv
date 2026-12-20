@@ -1,0 +1,12 @@
+loai,cua_so,vi_tri,lech,so_doc,vi_tri_cuoi,do_sau_quanh,dat,bo_gen,nhom
+diem_gay,mar,1597855,phai,1,1597855,26.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,ompC,2365951,phai,1,2365951,32.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,ompD,1655982,phai,1,1655982,35.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,ompD,1655675,trai,1,1655675,32.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,ompF,1089586,phai,3,1089586,22.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,ram,638636,trai,1,638636,30.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,sox,4503952,trai,1,4503952,38.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+diem_gay,sox,4504077,trai,1,4504077,30.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+indel,mar,1597159,1,1,1597159,31.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+indel,ompD,1655153,1,1,1655153,27.0,False,GCA_006064955.1_PDT000223297.2,dung_khang
+indel,ompF,1090498,1,1,1090498,33.0,False,GCA_006064955.1_PDT000223297.2,dung_khang

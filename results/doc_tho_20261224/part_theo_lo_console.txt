@@ -1,0 +1,8 @@
+                  o  o_khang  sot  nham  bo_gen  ti_le_sot_tren_o_khang  ti_le_sai_tren_o
+ky                                                                                       
+2015 toi 2016  3126      413   29     4     454                  0.0702            0.0106
+2017 toi 2022  4952      508    9     7     713                  0.0177            0.0032
+
+ca cohort: o khang 921, bo sot 38 (0.0413 o khang), bao nham 11
+noi bo, dinh nghia nhu FM, Z: hoi cuu 15 tren 416 (0.0361), ngay 1 tren 751 (0.0013)
+noi bo, dinh nghia nhu FM, coF: hoi cuu 2 tren 416 (0.0048), ngay 5 tren 751 (0.0067)

@@ -1,0 +1,23 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+chung: nguon trong 0.592 cua ban ghi | trai khi trong 0.0196 | trai khi co nguon 0.0416
+
+nguon trong theo du an (du an co it nhat 200 ban ghi):
+                        so  phan_trong      trai
+bioproject_accession                            
+PRJNA230403           5362    0.999627  0.030959
+PRJNA319593           1916    0.960334  0.002088
+PRJNA292661           1102    0.000000  0.030853
+PRJNA183851            700    0.000000  0.034286
+PRJNA292666            661    0.000000  0.021180
+PRJNA183850            531    0.000000  0.018832
+PRJNA183848            432    0.000000  0.062500
+PRJNA242614            352    0.000000  0.011364
+PRJNA183847            343    0.000000  0.061224
+PRJEB48506             328    1.000000  0.000000
+
+so trong tung du an (chi du an co ca hai ben, moi ben it nhat 50 ban ghi):
+      du_an  trong_n  trong_trai  co_n  co_trai    chenh
+PRJNA319593     1840    0.002174    76      0.0 0.002174
+
+so du an ma nguon trong co ti le trai cao hon: 1 tren 1

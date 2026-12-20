@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.985207100591716,
+  "precision": 1.0,
+  "recall": 0.2857142857142857,
+  "f1": 0.4444444444444444,
+  "auroc": 0.946914113077255,
+  "tp": 2,
+  "fp": 0,
+  "fn": 5,
+  "tn": 331,
+  "threshold": 0.5,
+  "n": 338,
+  "n_R": 7,
+  "drug": "CHL",
+  "serovar": "Heidelberg",
+  "best_epoch": 95,
+  "n_train": 1585,
+  "n_test": 338,
+  "seconds": 21.134527444839478
+}

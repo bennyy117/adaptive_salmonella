@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3224082	PRJNA313185	SAMN04538588				Mycobacterium ulcerans	ITM_993355_lib	590.13676	lech	SRR3224091
+SRR3224083	PRJNA313185	SAMN04538589				Mycobacterium ulcerans	Mu_282-5_lib	590.13676	lech	SRR3224091
+SRR3224086	PRJNA313185	SAMN04538592			ITM_9537	Mycobacterium ulcerans	ITM_9537_lib	590.13676	lech	SRR3224091
+SRR3224087	PRJNA314284	SAMN04531376				Gossypium hirsutum		590.13676	lech	SRR3224091
+SRR3224088	PRJNA314284	SAMN04531376				Gossypium hirsutum		590.13676	lech	SRR3224091
+SRR3224098	PRJNA314284	SAMN04531376				Gossypium hirsutum		590.13676	lech	SRR3224091
+SRR3224090	PRJNA183847	SAMN02894142	Panama		AZ-TG74364	Salmonella enterica subsp. enterica serovar Panama	Salmonella enterica subsp. enterica Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224096	PRJNA183847	SAMN02894184	Typhimurium var. 5-		AZ-TG74408	Salmonella enterica subsp. enterica	Salmonella enterica subsp. enterica Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224097	PRJNA314284	SAMN04531376				Gossypium hirsutum		590.13676	lech	SRR3224091
+SRR3224099	PRJNA309775	SAMN04549523				Brassica napus	CMS_1	590.13676	lech	SRR3224091
+SRR3224101	PRJNA309775	SAMN04549533				Brassica napus	H9_2	590.13676	lech	SRR3224091
+SRR3224089	PRJNA183847	SAMN02894047	Heidelberg		AZ-TG74404	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica subsp. enterica serovar Heidelberg Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224095	PRJNA183847	SAMN02894162	Schwarzengrund		AZ-TG74428	Salmonella enterica subsp. enterica serovar Schwarzengrund	Salmonella enterica subsp. enterica serovar Schwarzengrund Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224079	PRJNA313185	SAMN04538585			ITM_990012	Mycobacterium ulcerans	ITM_990012_lib	590.13676	lech	SRR3224091
+SRR3224092	PRJNA183847	SAMN02894148	Saintpaul		AZ-TG74392	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224080	PRJNA313185	SAMN04538586			ITM_990321	Mycobacterium ulcerans	ITM_990321_lib	590.13676	lech	SRR3224091
+SRR3224085	PRJNA313185	SAMN04538591				Mycobacterium ulcerans	Mu_V71_2005_lib	590.13676	lech	SRR3224091
+SRR3224093	PRJNA314284	SAMN04531376				Gossypium hirsutum		590.13676	lech	SRR3224091
+SRR3224100	PRJNA309775	SAMN04549524				Brassica napus	CMS_2	590.13676	lech	SRR3224091
+SRR3224091	PRJNA183847	SAMN02894147	Saintpaul		AZ-TG74360	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224094	PRJNA183847	SAMN02894161	Schwarzengrund		AZ-TG74424	Salmonella enterica subsp. enterica serovar Schwarzengrund	Salmonella enterica subsp. enterica serovar Schwarzengrund Nextera XT shotgun	590.13676	lech	SRR3224091
+SRR3224081	PRJNA313185	SAMN04538587				Mycobacterium ulcerans	ITM_991770_lib	590.13676	lech	SRR3224091
+SRR3224084	PRJNA313185	SAMN04538590				Mycobacterium ulcerans	Mu_283-8_lib	590.13676	lech	SRR3224091
+SRR3224102	PRJNA309775	SAMN04549534				Brassica napus	H9_4	590.13676	lech	SRR3224091
+SRR3224103	PRJNA309775	SAMN04549525				Brassica napus	CMS_3	590.13676	lech	SRR3224091

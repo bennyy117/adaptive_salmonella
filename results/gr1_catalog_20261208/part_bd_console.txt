@@ -1,0 +1,74 @@
+cohort ngoai 2518 bo gen | trong allele 984 | nhom bat thuong N (trong allele va co nhan khang) 28
+so hieu BioSample doc duoc cho 2517 khoa
+
+N theo serovar: Anatum 11, Enteritidis 7, Newport 3, Kentucky 2, Saintpaul 2, Infantis 1, Heidelberg 1, Montevideo 1
+N theo nam: 1956 1, 1970 1, 1977 1, 2005 1, 2008 2, 2009 3, 2010 2, 2011 1, 2012 3, 2013 2, 2014 3, 2015 7, nan 1
+N theo vung: nan 21, North America 7
+so thuoc khang cua tung bo trong N: 6, 5, 4, 4, 4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+
+============================== so bo gen cua N co mau dung canh trung khop
+truc    khoa BV-BRC cung taxon  so hieu BioSample
+cua_so                                           
+1                            2                  3
+2                            2                  3
+5                            3                  4
+10                           3                  4
+  tang cua 149539.883 khong du 5 bo gen, noi sang cung vung moi nam: 419 bo
+  tang cua 149539.884 khong du 5 bo gen, noi sang cung vung moi nam: 419 bo
+  tang cua 149539.886 khong du 5 bo gen, noi sang cung vung moi nam: 419 bo
+
+so hieu BioSample, cua so 2: that 3 | rong trung binh 1.133 | phan vi 97,5 3 | p 0.0925
+
+khoa BV-BRC cung taxon, cua so 2: that 2 | rong trung binh 0.541 | phan vi 97,5 2 | p 0.0971
+
+============================== cac cap trung khop (cua so 2, truc so hieu BioSample)
+bat_thuong  serovar_bt                       mlst_bt   samn_bt       kieu_hinh  dung_canh  serovar_dc                     mlst_dc   samn_dc    kieu_gene_dc                             allele_dc  khac_serovar  khac_mlst
+ 590.13676   Saintpaul   MLST.senterica_achtman_2.65 2894147.0             TET  590.13692   Saintpaul MLST.senterica_achtman_2.27 2894148.0             TET                        mcr-9.1 tet(B)         False       True
+ 590.12900   Saintpaul MLST.senterica_achtman_2.1973 5201830.0 AMP GEN STR TET  590.12899 Enteritidis MLST.senterica_achtman_2.27 5201829.0 AMP GEN STR TET      aac(3)-IId aadA1 blaTEM-1 tet(A)          True       True
+149539.886 Enteritidis   MLST.senterica_achtman_2.11 6050730.0     AMP STR TET 149539.885 Enteritidis MLST.senterica_achtman_2.11 6050729.0     AMP STR TET aph(3'')-Ib aph(6)-Id blaTEM-1 tet(A)         False      False
+
+============================== cham du doan
+BD1 du doan: co it nhat mot bo gen cua N co mau dung canh trung khop o cua so 2 -> 3 -> dat
+BD2 du doan: so bo gen trung khop vuot phan vi 97,5 cua phan bo rong -> 3 so voi 3 -> TRUOT
+BD3 du doan: duoi mot nua N co mau dung canh trung khop -> 3 tren 28 -> dat
+BD4 du doan: it nhat mot cap khac serovar hoac khac MLST -> True -> dat
+BD5 du doan: truc khoa BV-BRC cung huong voi truc BioSample -> BioSample 3 so voi 3, BV-BRC 2 so voi 2 -> dat
+BD6 du doan: nam dong nhat giu tu 40 phan tram cua N -> 2015 co 7/28 = 0.2500 -> TRUOT
+
+============================== HAU NGHIEM, khong cham
+(a) kieu hinh cua tung bo gen trong N, va so bo gen trong ca cohort co kieu gene bang dung kieu hinh ay:
+   590.14838 | Enteritidis | nam 2009 | kieu hinh AMP AXO FIS FOX TET TIO | 0 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   58712.80 | Anatum | nam 2012 | kieu hinh AMP CHL FIS GEN TET | 0 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12643 | Heidelberg | nam 2010 | kieu hinh FIS GEN STR TET | 12 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12900 | Saintpaul | nam 2012 | kieu hinh AMP GEN STR TET | 62 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 1
+   590.16068 | Enteritidis | nam 2008 | kieu hinh FIS GEN STR TET | 12 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   149539.886 | Enteritidis | nam 1977 | kieu hinh AMP STR TET | 8 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 1
+   108619.181 | Newport | nam 2013 | kieu hinh FIS STR | 1 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.16138 | Enteritidis | nam 2008 | kieu hinh FIS TET | 1 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   108619.182 | Newport | nam 2014 | kieu hinh FIS | 2 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   149539.883 | Enteritidis | nam 1956 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   149539.884 | Enteritidis | nam 1970 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   192955.203 | Kentucky | nam 2009 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   28901.8326 | Newport | nam 2014 | kieu hinh NAL | 41 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   58712.71 | Anatum | nam 2012 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   58712.9 | Anatum | nam 2011 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   58712.90 | Anatum | nam 2013 | kieu hinh GEN | 2 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12239 | Anatum | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12340 | Anatum | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12350 | Infantis | nam 2015 | kieu hinh AMP | 18 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12437 | Anatum | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12540 | Anatum | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12553 | Anatum | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.12581 | Kentucky | nam 2015 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.13639 | Montevideo | nam 2009 | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.13676 | Saintpaul | nam 2005 | kieu hinh TET | 248 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 1
+   590.13727 | Anatum | nam nan | kieu hinh STR | 44 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.15276 | Enteritidis | nam 2010 | kieu hinh AXO | 0 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 0
+   590.15818 | Anatum | nam 2014 | kieu hinh TET | 248 bo gen trong cohort co kieu gene ay | dung canh trong cua so 10: 3
+(b) so bo gen trong cohort co kieu gene khac rong: 1278
+(c) mat do truc BioSample: 2386 so khac nhau, 1313 cap lien tiep cach nhau khong qua 2
+(d) so bo gen cua N co mau dung canh bat ky (khong doi trung khop), cua so 2: 22
+(e) han vao cac bo gen co kieu hinh tu 3 thuoc (dac hieu hon, giong dot AR voi bay thuoc):
+   6 bo gen | trung khop that 2 | rong trung binh 0.240 | phan vi 97,5 1 | p 0.0120
+   so bo gen trong cohort mang dung kieu gene ay, cho tung bo: 590.12643 12, 590.14838 0, 590.16068 12, 590.12900 62, 149539.886 8, 58712.80 0
+(f) vi sao phep thu nay yeu hon dot AR: kieu hinh cua N phan lon chi mot thuoc, va kieu gene ay rat pho bien trong cohort (44 bo gen chi co STR, 248 bo chi co TET), nen mot trung khop ngau nhien de xay ra. Dot AR dung bay thuoc cua NARMS nen moi kieu hinh hiem hon nhieu.

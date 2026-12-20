@@ -1,0 +1,19 @@
+                              R  bo_sot_ngau_nhien  bo_sot_khac_thoi_ky  khoang_cach  FP_nn  FP_kt  f1_ngau_nhien  f1_khac_thoi_ky     cot
+phat               thoi_ky                                                                                                                
+L2, C=1 (hien nay) cu       413             0.1477               0.2639       0.1162     24     19         0.8923           0.8261  4066.0
+                   moi      508             0.1634               0.1654       0.0020     47     87         0.8673           0.8322  3906.0
+L1, C=1            cu       413             0.1041               0.1259       0.0218     11      8         0.9320           0.9233    60.0
+                   moi      508             0.1102               0.1634       0.0532     17     31         0.9253           0.8817    51.0
+L1, C=0,1          cu       413             0.2228               0.3099       0.0871     19     16         0.8526           0.7983    14.0
+                   moi      508             0.2008               0.3130       0.1122     24     46         0.8657           0.7730    12.0
+L1, C=0,03         cu       413             0.4625               0.6489       0.1864     40     18         0.6578           0.5035     4.0
+                   moi      508             0.3839               0.5551       0.1712     59     68         0.7114           0.5636     4.0
+L1, C=0,01         cu       413             0.4673               0.6392       0.1719     54     28         0.6405           0.5051     2.0
+                   moi      508             0.3819               0.4567       0.0748    113    141         0.6717           0.5968     3.0
+  L1, C=1: khoang cach +0.0218 | bo sot chia ngau nhien 0.1041 (L2 la 0.1477) | cot khac 0 60
+  L1, C=0,1: khoang cach +0.0871 | bo sot chia ngau nhien 0.2228 (L2 la 0.1477) | cot khac 0 14
+  L1, C=0,03: khoang cach +0.1864 | bo sot chia ngau nhien 0.4625 (L2 la 0.1477) | cot khac 0 4
+  L1, C=0,01: khoang cach +0.1719 | bo sot chia ngau nhien 0.4673 (L2 la 0.1477) | cot khac 0 2
+U1 du doan: co mot muc L1 voi khoang cach duoi 0,05 -> dat, L1, C=1
+U2 du doan: o muc do, bo sot chia ngau nhien khong te hon 0,02 so voi L2 -> -0.0436 -> dat
+U3 du doan: duoi 100 cot khac 0 -> 60 -> dat

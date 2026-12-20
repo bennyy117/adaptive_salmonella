@@ -1,0 +1,159 @@
+screen,genome,group,biosample,run
+"night 34, internal",GCA_006132935.1_PDT000232672.2,bo_sot,SAMN07489281,SRR5924436
+"night 34, internal",GCA_007042725.1_PDT000232683.2,bo_sot,SAMN07489300,SRR5924447
+"night 34, internal",GCA_006133735.1_PDT000232859.2,bo_sot,SAMN07498742,SRR5927419
+"night 34, internal",GCA_010134855.1_PDT000275496.2,bo_sot,SAMN08289209,SRR6437616
+"night 34, internal",GCA_010134955.1_PDT000275520.2,bo_sot,SAMN08289249,SRR6437640
+"night 34, internal",GCA_010176895.1_PDT000280956.2,bo_sot,SAMN08385871,SRR6491367
+"night 34, internal",GCA_010178175.1_PDT000281685.2,bo_sot,SAMN08389641,SRR6505989
+"night 34, internal",GCA_007480505.1_PDT000283282.2,bo_sot,SAMN08446003,SRR6656942
+"night 34, internal",GCA_010449795.1_PDT000650954.1,bo_sot,SAMN13691121,SRR10776715
+"night 34, internal",GCA_010462165.1_PDT000657028.1,bo_sot,SAMN13795875,SRR10857075
+"night 34, internal",GCA_010729975.1_PDT000658568.1,bo_sot,SAMN13810680,SRR10859375
+"night 34, internal",GCA_011203135.1_PDT000671081.1,bo_sot,SAMN13927198,SRR10969175
+"night 34, internal",GCA_009280255.1_PDT000195197.2,bo_sot,SAMN06481440,SRR5361023
+"night 34, internal",GCA_008433925.1_PDT000220838.2,bo_sot,SAMN07277065,SRR5755461
+"night 34, internal",GCA_006502515.1_PDT000247424.2,bo_sot,SAMN07710736,SRR6129437
+"night 34, internal",GCA_016301685.1_PDT000382072.1,bo_sot,SAMN10096113,SRR7882154
+"night 34, internal",GCA_010791675.1_PDT000651276.1,bo_sot,SAMN13691332,SRR10777207
+"night 34, internal",GCA_007046125.1_PDT000234129.2,bo_sot,SAMN07518813,SRR5944120
+"night 34, internal",GCA_006258735.1_PDT000280513.2,bo_sot,SAMN08383643,SRR6489791
+"night 34, internal",GCA_010841385.1_PDT000663444.1,bo_sot,SAMN13866457,SRR10897343
+"night 34, internal",GCA_007046165.1_PDT000234124.2,bo_sot,SAMN07518796,SRR5944115
+"night 34, internal",GCA_009178985.1_PDT000198293.2,dung_khang,SAMN06642205,SRR5387102
+"night 34, internal",GCA_005416075.1_PDT000388550.1,dung_khang,SAMN10176993,SRR7963977
+"night 34, internal",GCA_006309445.1_PDT000275484.2,dung_khang,SAMN08289198,SRR6437604
+"night 34, internal",GCA_011357145.1_PDT000671082.1,dung_khang,SAMN13927194,SRR10969176
+"night 34, internal",GCA_005915125.1_PDT000504812.1,dung_khang,SAMN11823053,SRR9106262
+"night 34, internal",GCA_005416575.1_PDT000390384.1,dung_khang,SAMN10231674,SRR8030014
+"night 34, internal",GCA_006064955.1_PDT000223297.2,dung_khang,SAMN07322524,SRR5812347
+"night 34, internal",GCA_010477245.1_PDT000639765.1,dung_khang,SAMN13477345,SRR10584125
+"night 34, internal",GCA_003767445.1_PDT000400730.1,dung_khang,SAMN10366706,SRR8145231
+"night 34, internal",GCA_011235835.1_PDT000672864.1,dung_khang,SAMN13948580,SRR10992604
+"night 34, internal",GCA_007560345.1_PDT000289751.2,sinh_doi_khong_khang,SAMN08616393,SRR6786507
+"night 34, internal",GCA_007044985.1_PDT000233598.2,sinh_doi_khong_khang,SAMN07508327,SRR5934110
+"night 34, internal",GCA_022640595.1_PDT001270906.1,sinh_doi_khong_khang,SAMN26749240,SRR18344821
+"night 34, internal",GCA_011282585.1_PDT000673650.1,sinh_doi_khong_khang,SAMN13955905,SRR10995489
+"night 34, internal",GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang,SAMN20931762,SRR15567221
+"night 34, internal",GCA_007480445.1_PDT000283293.2,sinh_doi_khong_khang,SAMN08446024,SRR6656953
+"night 34, internal",GCA_010804725.1_PDT000658574.1,sinh_doi_khong_khang,SAMN13810780,SRR10859476
+"night 34, internal",GCA_011270415.1_PDT000669789.1,sinh_doi_khong_khang,SAMN13924692,SRR10967477
+"night 34, internal",GCA_013733785.1_PDT000762770.1,sinh_doi_khong_khang,SAMN15199055,SRR11977737
+"night 34, internal",GCA_008553195.1_PDT000227227.2,sinh_doi_khong_khang,SAMN07415555,SRR5868307
+"night 34, internal",GCA_008181845.1_PDT000573119.1,sinh_doi_khong_khang,SAMN12627929,SRR10016012
+"night 34, internal",GCA_010730765.1_PDT000658713.1,sinh_doi_khong_khang,SAMN13812656,SRR10861705
+"night 34, internal",GCA_014996745.1_PDT000863970.1,sinh_doi_khong_khang,SAMN16486583,SRR12850804
+"night 34, internal",GCA_010525875.1_PDT000660793.1,sinh_doi_khong_khang,SAMN13840591,SRR10881909
+"night 34, internal",GCA_005583255.1_PDT000465557.1,sinh_doi_khong_khang,SAMN10925178,SRR8570604
+"night 34, internal",GCA_010706755.1_PDT000655963.1,sinh_doi_khong_khang,SAMN13747554,SRR10843773
+"night 34, internal",GCA_006710985.1_PDT000330187.1,sinh_doi_khong_khang,SAMN09430472,SRR7348219
+"night 34, internal",GCA_008488745.1_PDT000232847.2,sinh_doi_khong_khang,SAMN07498643,SRR5927338
+"night 34, internal",GCA_006309185.1_PDT000275165.2,sinh_doi_khong_khang,SAMN08226013,SRR6434076
+"night 34, external",590.12350,bo_sot,SAMN04370507,SRR3056931
+"night 34, external",590.14838,bo_sot,SAMN04217429,SRR3182552
+"night 34, external",590.12900,bo_sot,SAMN05201830,SRR3664711
+"night 34, external",149539.886,bo_sot,SAMN06050730,
+"night 34, external",58712.80,bo_sot,SAMN08514400,SRR11496271
+"night 34, external",590.15276,bo_sot,SAMN04255154,SRR3184189
+"night 34, external",590.12643,bo_sot,SAMN04255122,SRR3136894
+"night 34, external",590.16068,bo_sot,SAMN04218090,SRR3194564
+"night 34, external",590.16138,bo_sot,SAMN04218109,SRR3194571
+"night 34, external",108619.182,bo_sot,SAMN08514440,SRR11496227
+"night 34, external",108619.181,bo_sot,SAMN08514433,SRR11496235
+"night 34, external",590.13676,bo_sot,SAMN02894147,SRR3224091
+"night 34, external",590.15818,bo_sot,SAMN04577425,SRR3295878
+"night 34, external",590.13233,dung_khang,SAMN04255133,SRR3146662
+"night 34, external",28901.22512,dung_khang,SAMN18620154,SRR14145361
+"night 34, external",590.15512,dung_khang,SAMN02640930,SRR1257301
+"night 34, external",590.12873,dung_khang,SAMN05201806,SRR3664683
+"night 34, external",590.12822,dung_khang,SAMN05201769,SRR3664632
+"night 34, external",590.13559,dung_khang,SAMN02777820,SRR1805680
+"night 34, external",590.16060,dung_khang,SAMN02777783,SRR2533584
+"night 34, external",590.14331,dung_khang,SAMN03276099,SRR2085784
+"night 34, external",108619.51,dung_khang,SAMN04394805,SRR3097521
+"night 34, external",611.422,dung_khang,SAMN12648954,
+"night 34, external",108619.17,sinh_doi_khong_khang,SAMN03894229,SRR2567031
+"night 34, external",108619.149,sinh_doi_khong_khang,SAMN08514299,SRR11496130
+"night 34, external",590.13217,sinh_doi_khong_khang,SAMN02640779,SRR1181525
+"night 34, external",28901.22202,sinh_doi_khong_khang,SAMN18617624,SRR14142890
+"night 34, external",595.46,sinh_doi_khong_khang,SAMN02699279,SRR3664606
+"night 34, external",590.14165,sinh_doi_khong_khang,SAMN05201948,SRR3664861
+"night 34, external",590.12780,sinh_doi_khong_khang,SAMN04255315,SRR3606700
+"night 34, external",590.16179,sinh_doi_khong_khang,SAMN04224330,SRR3111265
+"night 34, external",590.13400,sinh_doi_khong_khang,SAMN02640791,SRR1181547
+"night 34, external",590.13188,sinh_doi_khong_khang,SAMN05201586,SRR3665100
+"night 34, external",28901.22499,sinh_doi_khong_khang,SAMN18618156,SRR14143506
+"night 34, external",590.13475,sinh_doi_khong_khang,SAMN05416443,SRR3932949
+"night 34, external",590.13509,sinh_doi_khong_khang,SAMN05201909,SRR3664811
+"night 36, false alarms",GCA_007078245.1_PDT000250431.2,noi,SAMN07719473,SRR6158710
+"night 36, false alarms",GCA_011693255.1_PDT000690508.1,noi,SAMN14206742,SRR11179372
+"night 36, false alarms",GCA_008890615.1_PDT000599848.1,noi,SAMN12906560,SRR10225077
+"night 36, false alarms",GCA_011219865.1_PDT000669545.1,noi,SAMN13920776,SRR10963573
+"night 36, false alarms",GCA_011209365.1_PDT000672878.1,noi,SAMN13948593,SRR10992640
+"night 36, false alarms",GCA_023730395.1_PDT001327787.1,noi,SAMN29012305,SRR19638730
+"night 36, false alarms",GCA_004246265.1_PDT000413021.1,noi,SAMN10505572,SRR8268183
+"night 36, false alarms",590.13820,ngoai,SAMN02894014,SRR1646555
+"night 36, false alarms",590.14817,ngoai,SAMN02777733,SRR1735408
+"night 36, false alarms",590.14659,ngoai,SAMN04255356,SRR3271894
+"night 36, false alarms",590.12893,ngoai,SAMN05201823,SRR3664704
+"night 36, false alarms",590.12899,ngoai,SAMN05201829,SRR3664710
+"night 36, false alarms",149539.3556,ngoai,SAMN07739219,SRR6132048
+"night 36, false alarms",149539.3560,ngoai,SAMN07739243,SRR6132141
+"night 36, false alarms",58712.78,ngoai,SAMN08514383,SRR11496289
+"night 36, false alarms",590.14940,ngoai,SAMN02894155,SRR1752721
+"night 36, false alarms",590.13573,ngoai,SAMN03269499,SRR1812788
+"night 36, false alarms",590.13600,ngoai,SAMN03269397,SRR1812825
+"night 36, false alarms",590.13720,ngoai,SAMN03276085,SRR2071016
+"night 36, false alarms",590.13752,ngoai,SAMN03276089,SRR2071081
+"night 36, false alarms",590.14311,ngoai,SAMN03276100,SRR2085688
+"night 36, false alarms",590.14331,ngoai,SAMN03276099,SRR2085784
+"night 36, false alarms",590.14948,ngoai,SAMN03842238,SRR2143425
+"night 36, false alarms",590.14866,ngoai,SAMN03276117,SRR2533383
+"night 36, false alarms",590.15064,ngoai,SAMN03842289,SRR2533448
+"night 36, false alarms",590.15971,ngoai,SAMN03842264,SRR2533559
+"night 36, false alarms",590.14195,ngoai,SAMN03842415,SRR2669157
+"night 36, false alarms",590.14257,ngoai,SAMN03842418,SRR2669160
+"night 36, false alarms",28901.769,ngoai,SAMN02911944,SRR5573074
+"night 36, false alarms",590.13780,ngoai,SAMN02699240,SRR3665149
+"night 36, false alarms",590.15032,ngoai,SAMN04255409,SRR3184161
+"night 36, false alarms",590.15133,ngoai,SAMN04255410,SRR3184167
+"night 36, false alarms",590.13450,ngoai,SAMN04218182,SRR3223103
+"night 36, false alarms",590.13847,ngoai,SAMN04255220,SRR3225372
+"night 36, false alarms",590.13924,ngoai,SAMN04218184,SRR3242212
+"night 36, false alarms",590.14074,ngoai,SAMN04218191,SRR3242335
+"night 36, false alarms",590.12711,ngoai,SAMN04218278,SRR3344473
+"night 36, false alarms",590.12736,ngoai,SAMN04218365,SRR3418338
+"night 36, false alarms",590.13026,ngoai,SAMN05201576,SRR3665087
+"night 36, false alarms",58712.65,ngoai,SAMN08514267,SRR11496165
+"night 36, false alarms",115981.19,ngoai,SAMN03894312,SRR2567114
+"night 36, false alarms",590.15704,ngoai,SAMN03894312,SRR2567114
+"night 36, false alarms",590.13577,ngoai,SAMN03842377,SRR2584394
+"night 36, false alarms",590.12691,ngoai,SAMN04255262,SRR3330387
+"night 36, false alarms",590.14216,ngoai,SAMN05201950,SRR3664865
+"night 36, false alarms",28901.8897,ngoai,SAMN05201950,SRR3664865
+"night 36, false alarms",595.68,ngoai,SAMN03988471,SRR2407791
+"night 36, false alarms",192955.103,ngoai,SAMN03894110,SRR2566912
+"night 36, false alarms",192955.111,ngoai,SAMN02699322,SRR3664783
+"night 36, false alarms",590.13157,ngoai,SAMN02699322,SRR3664783
+"night 36, false alarms",590.14913,ngoai,SAMN02782486,SRR1544391
+"night 36, false alarms",590.14349,ngoai,SAMN02894049,SRR1664275
+"night 36, false alarms",590.13463,ngoai,SAMN02894016,SRR3223149
+"night 36, missed in allele-carrying external genomes",590.14913,ngoai,SAMN02782486,SRR1544391
+"night 36, missed in allele-carrying external genomes",590.12278,ngoai,SAMN04285054,SRR2939561
+"night 36, missed in allele-carrying external genomes",28901.823,ngoai,SAMN02911958,SRR5573088
+"night 36, missed in allele-carrying external genomes",590.12694,ngoai,SAMN04224343,SRR3330602
+"night 36, missed in allele-carrying external genomes",590.13986,ngoai,SAMN05201631,SRR3665164
+"night 36, missed in allele-carrying external genomes",58712.82,ngoai,SAMN08514227,SRR11496340
+"night 36, missed in allele-carrying external genomes",590.14845,ngoai,SAMN03842363,SRR2670714
+"night 36, missed in allele-carrying external genomes",590.15812,ngoai,SAMN02777793,SRR2912642
+"night 36, missed in allele-carrying external genomes",590.13318,ngoai,SAMN04255140,SRR3146668
+"night 36, missed in allele-carrying external genomes",192955.369,ngoai,SAMN08784247,SRR6898583
+"night 36, missed in allele-carrying external genomes",611.83,ngoai,SAMN02699350,SRR3664904
+"night 36, missed in allele-carrying external genomes",590.14538,ngoai,SAMN02640854,SRR1200752
+"night 36, missed in allele-carrying external genomes",590.12649,ngoai,SAMN02782512,SRR1521524
+"night 36, missed in allele-carrying external genomes",590.13337,ngoai,SAMN02777650,SRR1525277
+"night 36, missed in allele-carrying external genomes",590.14592,ngoai,SAMN02782483,SRR1544238
+"night 36, missed in allele-carrying external genomes",590.13721,ngoai,SAMN02894038,SRR1646540
+"night 36, missed in allele-carrying external genomes",590.15385,ngoai,SAMN03894293,SRR2567095
+"night 36, missed in allele-carrying external genomes",590.12579,ngoai,SAMN04338161,SRR3001181
+"night 36, missed in allele-carrying external genomes",595.150,ngoai,SAMN08514387,SRR11496284

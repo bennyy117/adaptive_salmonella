@@ -1,0 +1,80 @@
+[nap] dong source_samples: 1167 | khoa npz: 1167 | khong khop: 0 | bo gen duoc gan 1 lan: 1167 | gan >1 lan: 0 | khong duoc gan: 0
+[nap] SAMN trung voi GCA khac nhau: 0 | nam co dau *: 430
+[nap] X shape (1167, 18125) dtype uint8 | gia tri khac 0/1: 0
+[nap] cot trong dai 1..99 phan tram: 4073
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {np.int64(2015): np.int64(217), np.int64(2016): np.int64(237), np.int64(2017): np.int64(118), np.int64(2018): np.int64(165), np.int64(2019): np.int64(135), np.int64(2020): np.int64(144), np.int64(2021): np.int64(102), np.int64(2022): np.int64(49)}
+[nap] gia tri Concl: {'I': np.int64(91), 'R': np.int64(921), 'S': np.int64(7157)}
+
+==================== 1. EM (AA1..AA3), chinh theo ti le that va cat o phan vi (AA4), cat phan vi theo ti le EM / huan luyen (AA5)
+--- kiem tren cu
+thuoc    n   R | pi_train pi_that pi_em  vong | FN05 FP05 | FNem FPem | FNtile FPtile | FNq FPq thr_q  (np.quantile: FN FP thr) | q theo EM: FN FP | q theo train: FN FP | EM gom ca o I: pi  FN FP
+AMP   454  97 | 0.1431  0.2137  0.1652   14 |  27   3  |  27   3  |  23   5      |  14  14 0.0757 ( 14  14 0.0688) |  26   4 |  34   2 | 0.1652  27   3
+AUG   414  27 | 0.0642  0.0652  0.0433   17 |  13   2  |  13   1  |  13   2      |   5   5 0.2058 (  5   5 0.1865) |  11   2 |   5   5 | 0.0499  13   1
+AXO   454  26 | 0.0631  0.0573  0.0356   16 |  12   0  |  12   0  |  12   0      |   5   5 0.1338 (  5   5 0.0999) |  11   2 |   4   7 | 0.0356  12   0
+CHL   450  49 | 0.0935  0.1089  0.0952   11 |  11   4  |  11   4  |  10   4      |   9   9 0.0767 (  9   9 0.0688) |  10   4 |  11   4 | 0.0943  11   4
+FIS   454 100 | 0.1501  0.2203  0.1941   10 |  16   3  |  16   3  |  16   3      |  10  10 0.0347 ( 10  10 0.0292) |  15   3 |  34   2 | 0.1941  16   3
+FOX   449  21 | 0.0592  0.0468  0.0304   16 |   9   1  |   9   0  |   9   1      |   4   4 0.2011 (  4   4 0.1267) |   9   2 |   1   7 | 0.0337   9   0
+TET   451  93 | 0.1433  0.2062  0.1770   12 |  21   6  |  20   6  |  19   7      |  13  13 0.0709 ( 13  13 0.0701) |  20   7 |  29   1 | 0.1757  20   6
+gop: R 413 n 3126
+  nguong 0,5                      : FN 109 = 0.2639 | FP 19
+  sau EM                          : FN 108 = 0.2615 | FP 17 | lay lai +0.0024 (1 o)
+  chinh thang theo ti le that     : FN 102 = 0.2470 | FP 22 | lay lai +0.0169 (7 o)
+  cat o phan vi ti le that (top R): FN 60 = 0.1453 | FP 60 | lay lai +0.1186 (49 o), bao nham them 41 o
+     (cung phep do qua np.quantile nhu ban goc: FN 60 FP 60) | nguong phan vi tb theo thuoc 0.0928 (min 0.0292, max 0.1865)
+  cat o phan vi, ti le do EM uoc  : FN 102 = 0.2470 | FP 24
+  cat o phan vi, ti le huan luyen : FN 118 = 0.2857 | FP 28
+  MOT nguong chung 0,093 moi thuoc: FN 64 = 0.1550 | FP 53
+  (a) EM gom ca o I cua tap kiem  : FN 108 FP 17 | cat phan vi theo ti le EM do: FN 102 FP 23
+  nhanh ngau nhien o 0,5: lan rut 1 FN 61 = 0.1477 FP 24 | lan rut 2 FN 57 = 0.1380 FP 21
+  (b) nhanh ngau nhien CUNG cat o phan vi ti le that: lan rut 1 FN 47 = 0.1138 FP 47 | lan rut 2 FN 44 = 0.1065 FP 44
+      khoang cach cat phan vi, HAI ve cung cach cat: +0.0315 (lan rut 1) | +0.0387 (lan rut 2)
+      khoang cach nhu ban goc (kt cat phan vi, nn o 0,5): -0.0024 (lan rut 1) | +0.0073 (lan rut 2)
+  AA2: |pi_em - pi_that| tb 0.0254 | |pi_train - pi_that| tb 0.0341 | so thuoc EM gan hon: 4/7
+--- kiem tren moi
+thuoc    n   R | pi_train pi_that pi_em  vong | FN05 FP05 | FNem FPem | FNtile FPtile | FNq FPq thr_q  (np.quantile: FN FP thr) | q theo EM: FN FP | q theo train: FN FP | EM gom ca o I: pi  FN FP
+AMP   713 102 | 0.2137  0.1431  0.1380   15 |  20  13  |  21  12  |  21  13      |  18  18 0.3996 ( 18  18 0.3754) |  19  16 |   6  57 | 0.1380  21  12
+AUG   685  44 | 0.0652  0.0642  0.0649   12 |   7   4  |   7   4  |   7   3      |   6   6 0.3250 (  6   6 0.3204) |   6   7 |   6   7 | 0.0727   6   4
+AXO   713  45 | 0.0573  0.0631  0.0670   14 |   9   7  |   9   8  |   9   8      |   8   8 0.4522 (  8   8 0.3969) |   7  10 |  10   6 | 0.0670   9   8
+CHL   706  66 | 0.1089  0.0935  0.0842   16 |  11   6  |  12   6  |  11   6      |   8   8 0.3220 (  8   8 0.3183) |  12   6 |   7  18 | 0.0833  12   6
+FIS   713 107 | 0.2203  0.1501  0.1626   16 |  13  16  |  13  13  |  13  11      |  13  13 0.5964 ( 13  13 0.5533) |  12  21 |   8  58 | 0.1626  13  13
+FOX   710  42 | 0.0468  0.0592  0.0604   14 |   7   4  |   7   4  |   7   4      |   7   7 0.3793 (  7   7 0.3306) |   7   8 |   9   1 | 0.0601   7   4
+TET   712 102 | 0.2062  0.1433  0.1805   18 |  17  37  |  18  33  |  19  31      |  19  19 0.7751 ( 19  19 0.7482) |  15  42 |  13  58 | 0.1803  18  33
+gop: R 508 n 4952
+  nguong 0,5                      : FN 84 = 0.1654 | FP 87
+  sau EM                          : FN 87 = 0.1713 | FP 80 | lay lai -0.0059 (-3 o)
+  chinh thang theo ti le that     : FN 87 = 0.1713 | FP 76 | lay lai -0.0059 (-3 o)
+  cat o phan vi ti le that (top R): FN 79 = 0.1555 | FP 79 | lay lai +0.0098 (5 o), bao nham them -8 o
+     (cung phep do qua np.quantile nhu ban goc: FN 79 FP 79) | nguong phan vi tb theo thuoc 0.4347 (min 0.3183, max 0.7482)
+  cat o phan vi, ti le do EM uoc  : FN 78 = 0.1535 | FP 110
+  cat o phan vi, ti le huan luyen : FN 59 = 0.1161 | FP 205
+  MOT nguong chung 0,093 moi thuoc: FN 43 = 0.0846 | FP 271
+  (a) EM gom ca o I cua tap kiem  : FN 86 FP 80 | cat phan vi theo ti le EM do: FN 78 FP 110
+  nhanh ngau nhien o 0,5: lan rut 1 FN 83 = 0.1634 FP 47 | lan rut 2 FN 81 = 0.1594 FP 42
+  (b) nhanh ngau nhien CUNG cat o phan vi ti le that: lan rut 1 FN 70 = 0.1378 FP 70 | lan rut 2 FN 65 = 0.1280 FP 65
+      khoang cach cat phan vi, HAI ve cung cach cat: +0.0177 (lan rut 1) | +0.0276 (lan rut 2)
+      khoang cach nhu ban goc (kt cat phan vi, nn o 0,5): -0.0079 (lan rut 1) | -0.0039 (lan rut 2)
+  AA2: |pi_em - pi_that| tb 0.0100 | |pi_train - pi_that| tb 0.0341 | so thuoc EM gan hon: 7/7
+
+==================== 2. so sanh voi cac con so da neu (thoi ky cu)
+  'EM lay lai 0,002 tren 0,119': lay lai 0.0024 | 'co the lay' = 0,5 tru cat phan vi = 0.1186
+  'cho ti le that roi chinh thang lay lai 0,017': 0.0169
+  'bo sot 0,1453 thay vi 0,2639 (chia ngau nhien 0,1477)': 0.1453 | 0.2639 | 0.1477
+  'nguong tuong ung 0,093': 0.0928 | '41 o bao nham them, 49 ca bat lai': 41 | 49
+
+==================== 3. (c) moc chia ngau nhien phu thuoc hat: doc ket qua quet 100 hat cua C2
+  nhanh ngau nhien o 0,5, thoi ky cu: FN tb 61.2 (min 54, max 69) = 0.1481 [0.1308; 0.1671] | FP tb 24.2 (min 17, max 32)
+  khoang cach nhu ban goc (kt cat phan vi tru nn o 0,5): tb -0.0028 | min -0.0218 | max +0.0145 | so hat <= 0: 70/100
+  nhanh ngau nhien cat o phan vi ti le that: FN tb 47.9 (min 43, max 56) = 0.1161
+  khoang cach khi HAI ve cung cat o phan vi: tb +0.0292 | min +0.0097 | max +0.0412 | so hat <= 0: 0/100
+  so sanh: khoang cach o 0,5 tb +0.1158 -> phan con lai sau khi cat phan vi hai ve: 25.2 phan tram
+
+==================== 4. do nhay cua cat phan vi voi sai so cua ti le dua vao (thoi ky cu, nhan ti le that voi he so)
+  he so 0.7: FN 137 = 0.3317 | FP 13
+  he so 0.8: FN 104 = 0.2518 | FP 22
+  he so 0.9: FN 76 = 0.1840 | FP 34
+  he so 1.0: FN 60 = 0.1453 | FP 60
+  he so 1.1: FN 54 = 0.1308 | FP 96
+  he so 1.2: FN 48 = 0.1162 | FP 130
+  he so 1.3: FN 46 = 0.1114 | FP 170
+
+xong, 18s

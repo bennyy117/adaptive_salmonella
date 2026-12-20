@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.8547008547008547,
+  "precision": 0.75,
+  "recall": 0.225,
+  "f1": 0.34615384615384615,
+  "auroc": 0.789110824742268,
+  "tp": 9,
+  "fp": 3,
+  "fn": 31,
+  "tn": 191,
+  "threshold": 0.5,
+  "n": 234,
+  "n_R": 40,
+  "drug": "AMP",
+  "task": "classification",
+  "best_epoch": 194,
+  "best_val_loss": 0.2834038838871524,
+  "final_test_loss": 0.3600231014255785,
+  "epochs": 200,
+  "n_train": 816,
+  "n_val": 117,
+  "elapsed_seconds": 783.7323360443115,
+  "torch_version": "2.5.1",
+  "device": "cpu",
+  "threads": 2,
+  "scaler": {
+    "mean": [
+      47.01606838625718,
+      326.47000152904644,
+      386.74301840620814
+    ],
+    "scale": [
+      28.89830199019617,
+      90.78983283614417,
+      238.85364954306505
+    ],
+    "n_train_nodes": 603981
+  },
+  "graphs_sha256": "132f60222d22cd0d769f4e2e78cfda9963415b172f80d9f739f1d7d5a55d6d60"
+}

@@ -1,0 +1,8 @@
+du_doan,loi,quan_sat,ket_qua
+AQ1,"tu 80 phan tram bo gen cua L (trong so co ban ghi lab tetracycline) mang cung mot chu ky nguon, va chu ky ay chiem duoi 20 phan tram bo gen cua E",L 128 tren 128 = 100.0%; E 0 tren 215 = 0.0%,dat
+AQ2,chu ky dong nhat cua L co phuong phap la Agar dilution,Agar dilution,dat
+AQ3,"trong cac bo gen cua L co geo, tu 80 phan tram cung mot gia tri, va gia tri ay khac gia tri dong nhat cua E (chi cham neu L co tu 30 bo gen co geo)","L 128 tren 128 = 100.0% la Oceania; gia tri dong nhat cua E la North America (50 tren 50 bo gen E co geo, 165 bo gen E trong geo)",dat
+AQ4,kieu MLST dong nhat cua L trung kieu dong nhat cua E,L MLST.senterica_achtman_2.64 (118 tren 128) so voi E MLST.senterica_achtman_2.64 (199 tren 203),dat
+AQ5,"tu 80 phan tram bo gen cua L mang 0 ho gene, trong khi o E khong qua 35 phan tram",L 128 tren 128 = 100.0%; E 64 tren 215 = 29.8%,dat
+AQ6,"tren L, luat va nhan trung nhau o tetracycline tu 98 phan tram so o","128 tren 128 o = 100.0% (khang 0, luat goi khang 0)",dat
+AQ7,"trong sau serovar con lai cua dot AG, khong serovar nao co mot nam don le chiem tu 30 phan tram so bo gen va mang mot chu ky nguon rieng (tu 80 phan tram bo gen cua nam ay cung chu ky, chu ky ay duoi 20 phan tram o cac nam khac)","0 cap (serovar, nam) chiem tu 30 phan tram (nam lon nhat: Newport 2023, 25.7%); 0 cap vua chiem tu 30 phan tram vua mang chu ky rieng",dat

@@ -1,0 +1,45 @@
+thuoc thoi_ky   R   n  pi_train  pi_that  pi_em  FN_ngau_nhien  FN_05  FP_05  FN_em  FP_em
+  AMP      cu  97 454    0.1431   0.2137 0.1652             14     27      3     27      3
+  AMP     moi 102 713    0.2137   0.1431 0.1380             19     20     13     21     12
+  AUG      cu  27 414    0.0642   0.0652 0.0433              7     13      2     13      1
+  AUG     moi  44 685    0.0652   0.0642 0.0649              9      7      4      7      4
+  AXO      cu  26 454    0.0631   0.0573 0.0356              4     12      0     12      0
+  AXO     moi  45 713    0.0573   0.0631 0.0670              8      9      7      9      8
+  CHL      cu  49 450    0.0935   0.1089 0.0952              9     11      4     11      4
+  CHL     moi  66 706    0.1089   0.0935 0.0842              7     11      6     12      6
+  FIS      cu 100 454    0.1501   0.2203 0.1941             10     16      3     16      3
+  FIS     moi 107 713    0.2203   0.1501 0.1626             15     13     16     13     13
+  FOX      cu  21 449    0.0592   0.0468 0.0304              5      9      1      9      0
+  FOX     moi  42 710    0.0468   0.0592 0.0604              8      7      4      7      4
+  TET      cu  93 451    0.1433   0.2062 0.1770             12     21      6     20      6
+  TET     moi 102 712    0.2062   0.1433 0.1805             17     17     37     18     33
+
+           R  bo_sot_ngau_nhien  bo_sot_05  bo_sot_em  khoang_cach_05  khoang_cach_em  FP05  FPem
+thoi_ky                                                                                          
+cu       413             0.1477     0.2639     0.2615          0.1162          0.1138    19    17
+moi      508             0.1634     0.1654     0.1713          0.0020          0.0079    87    80
+
+AA1 du doan: khoang cach o thoi ky cu duoi 0,0727 -> +0.1138 -> TRUOT (nguong than la +0,0291, nguong 0,5 la +0,1162)
+  cu: |pi_em tru pi_that| 0.0254 | |pi_train tru pi_that| 0.0341
+  moi: |pi_em tru pi_that| 0.0100 | |pi_train tru pi_that| 0.0341
+AA2 du doan: EM gan ti le that hon tap huan luyen o ca hai chieu -> dat
+AA3 du doan: o thoi ky moi, EM lam xau di duoi 0,02 -> +0.0059 -> dat
+
+============================== AA4 (lam sau): neu biet truoc ti le khang that cua noi trien khai
+Khong phai nhan tung bo gen, chi mot con so tong: thu duoc tu giam sat dich te.
+           R  bo_sot_05  bo_sot_t  bo_sot_q  FP05  FPt  FPq
+thoi_ky                                                    
+cu       413     0.2639    0.2470    0.1453    19   22   60
+moi      508     0.1654    0.1713    0.1555    87   76   79
+  cu: khoang cach so voi chia ngau nhien | nguong 0,5 +0.1162 | chinh theo ti le that +0.0993 | cat o phan vi -0.0024
+  moi: khoang cach so voi chia ngau nhien | nguong 0,5 +0.0020 | chinh theo ti le that +0.0079 | cat o phan vi -0.0079
+nguong phan vi trung binh theo thuoc: {'cu': 0.0929, 'moi': 0.4347}
+
+============================== AA5 (lam sau): cat o phan vi, nhung dung ti le do CHINH EM uoc luong
+Hoan toan khong dung nhan nao cua tap kiem, cung khong dung so lieu ben ngoai.
+           R  bo_sot_nn  bo_sot_em  bo_sot_train  bo_sot_that  FP_nn  FP_em  FP_train  FP_that
+thoi_ky                                                                                       
+cu       413     0.1380     0.2470        0.2857       0.1453     21     24        28       60
+moi      508     0.1594     0.1535        0.1161       0.1555     42    110       205       79
+  cu: khoang cach so voi chia ngau nhien | EM +0.1090 | ti le tap huan luyen +0.1477 | ti le that +0.0073
+  moi: khoang cach so voi chia ngau nhien | EM -0.0059 | ti le tap huan luyen -0.0433 | ti le that -0.0039

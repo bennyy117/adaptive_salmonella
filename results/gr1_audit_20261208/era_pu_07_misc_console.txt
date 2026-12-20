@@ -1,0 +1,15 @@
+[nap] 1167 bo gen | accessory (1167, 18125) dtype uint8 | dai 1..99%: 4073 cot | ho gene (1167, 30)
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+============================== a. cot Data Year: gia tri tho
+[('2015', 217), ('2016', 237), ('2017', 118), ('2018', 165), ('2019*', 135), ('2020*', 144), ('2021*', 102), ('2022*', 49)]
+AST Approved: {'yes': 1167} | WGS Approved: {'yes': 1167} | Serotype: {'Typhimurium': 1167}
+============================== b. nhanh khac thoi ky, L2 C=1: hoi tu va do nhay voi tol cua lbfgs
+  accessory 4.073 cot, tol 0.0001, max_iter 3000: so vong lap tu 20 toi 61 | cu FN 109 FP 19 R 413 | moi FN 84 FP 87 R 508 | trong so o cu bi bo sot, luat bat duoc 80
+  accessory 4.073 cot, tol 1e-08, max_iter 20000: so vong lap tu 101 toi 437 | cu FN 112 FP 17 R 413 | moi FN 85 FP 80 R 508 | trong so o cu bi bo sot, luat bat duoc 83
+  ho gene 30 cot, tol 0.0001, max_iter 3000: so vong lap tu 9 toi 13 | cu FN 39 FP 6 R 413 | moi FN 32 FP 8 R 508 | trong so o cu bi bo sot, luat bat duoc 10
+  ho gene 30 cot, tol 1e-08, max_iter 20000: so vong lap tu 18 toi 26 | cu FN 39 FP 6 R 413 | moi FN 32 FP 8 R 508 | trong so o cu bi bo sot, luat bat duoc 10
+============================== c. 109 o bi bo sot nam trong bao nhieu bo gen (cac o cua mot bo gen khong doc lap)
+  o khang thoi ky cu: 413 o trong 120 bo gen | o bi mo hinh bo sot: 109 o trong 52 bo gen | o luat bat duoc: 80 o trong 35 bo gen
+  phan bo so o bi bo sot moi bo gen: [(1, 24), (2, 11), (3, 7), (4, 8), (5, 2)]
+  so bo gen ma MOI o khang cua no deu bi bo sot: 32 tren 52
+  theo nam: {'2015': 58, '2016': 51}

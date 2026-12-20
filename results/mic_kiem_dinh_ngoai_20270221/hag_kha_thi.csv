@@ -1,0 +1,856 @@
+tap,nhom,thuoc,n_tat,n_chinh_xac,n_trai,n_phai,n_khang,co_clsi
+moi,"3,10:e,h:-",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"3,10:e,h:-",azithromycin,1,1,0,0,,False
+moi,"3,10:e,h:-",cefoxitin,1,1,0,0,0.0,True
+moi,"3,10:e,h:-",ceftiofur,1,1,0,0,,False
+moi,"3,10:e,h:-",chloramphenicol,1,1,0,0,0.0,True
+moi,"3,10:e,h:-",ciprofloxacin,1,1,0,0,0.0,True
+moi,"3,10:e,h:-",gentamicin,1,1,0,0,0.0,True
+moi,"3,10:e,h:-",nalidixic acid,1,1,0,0,0.0,True
+moi,"3,10:e,h:-",streptomycin,1,1,0,0,,False
+moi,"3,10:e,h:-",sulfisoxazole,1,1,0,0,0.0,True
+moi,"3,10:y:-",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"3,10:y:-",azithromycin,1,1,0,0,,False
+moi,"3,10:y:-",cefoxitin,1,1,0,0,0.0,True
+moi,"3,10:y:-",ceftiofur,1,1,0,0,,False
+moi,"3,10:y:-",chloramphenicol,1,1,0,0,0.0,True
+moi,"3,10:y:-",ciprofloxacin,1,0,1,0,0.0,True
+moi,"3,10:y:-",gentamicin,1,1,0,0,0.0,True
+moi,"3,10:y:-",nalidixic acid,1,1,0,0,0.0,True
+moi,"3,10:y:-",streptomycin,1,1,0,0,,False
+moi,"3,10:y:-",sulfisoxazole,1,0,0,1,0.0,True
+moi,"6,7:g,m,s:e,n,z15",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",azithromycin,1,1,0,0,,False
+moi,"6,7:g,m,s:e,n,z15",cefoxitin,1,1,0,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",ceftiofur,1,1,0,0,,False
+moi,"6,7:g,m,s:e,n,z15",chloramphenicol,1,1,0,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",ciprofloxacin,1,0,1,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",gentamicin,1,1,0,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",nalidixic acid,1,1,0,0,0.0,True
+moi,"6,7:g,m,s:e,n,z15",streptomycin,1,1,0,0,,False
+moi,"6,7:g,m,s:e,n,z15",sulfisoxazole,1,1,0,0,0.0,True
+moi,Adelaide,amoxicillin/clavulanic acid,9,5,4,0,0.0,True
+moi,Adelaide,azithromycin,6,6,0,0,,False
+moi,Adelaide,cefoxitin,9,9,0,0,0.0,True
+moi,Adelaide,ceftiofur,9,9,0,0,,False
+moi,Adelaide,chloramphenicol,9,9,0,0,0.0,True
+moi,Adelaide,ciprofloxacin,9,4,5,0,1.0,True
+moi,Adelaide,gentamicin,9,6,2,1,3.0,True
+moi,Adelaide,nalidixic acid,9,9,0,0,1.0,True
+moi,Adelaide,streptomycin,8,8,0,0,,False
+moi,Adelaide,sulfisoxazole,9,2,4,3,0.0,True
+moi,Agona,amoxicillin/clavulanic acid,109,20,77,12,15.0,True
+moi,Agona,azithromycin,54,53,0,1,,False
+moi,Agona,cefoxitin,109,96,0,13,13.0,True
+moi,Agona,ceftiofur,109,95,0,14,,False
+moi,Agona,chloramphenicol,109,104,0,5,5.0,True
+moi,Agona,ciprofloxacin,109,18,91,0,0.0,True
+moi,Agona,gentamicin,109,68,31,10,17.0,True
+moi,Agona,nalidixic acid,109,108,0,1,1.0,True
+moi,Agona,streptomycin,57,46,0,11,,False
+moi,Agona,sulfisoxazole,102,44,3,55,0.0,True
+moi,Alachua,amoxicillin/clavulanic acid,7,2,3,2,4.0,True
+moi,Alachua,azithromycin,1,1,0,0,,False
+moi,Alachua,cefoxitin,7,3,0,4,4.0,True
+moi,Alachua,ceftiofur,7,4,0,3,,False
+moi,Alachua,chloramphenicol,7,6,1,0,0.0,True
+moi,Alachua,ciprofloxacin,7,1,6,0,0.0,True
+moi,Alachua,gentamicin,7,5,0,2,2.0,True
+moi,Alachua,nalidixic acid,7,7,0,0,0.0,True
+moi,Alachua,streptomycin,5,1,0,4,,False
+moi,Alachua,sulfisoxazole,7,1,0,6,0.0,True
+moi,Albany,amoxicillin/clavulanic acid,44,6,30,8,8.0,True
+moi,Albany,azithromycin,21,21,0,0,,False
+moi,Albany,cefoxitin,44,37,0,7,8.0,True
+moi,Albany,ceftiofur,44,35,0,9,,False
+moi,Albany,chloramphenicol,44,43,0,1,1.0,True
+moi,Albany,ciprofloxacin,44,3,41,0,0.0,True
+moi,Albany,gentamicin,44,22,5,17,20.0,True
+moi,Albany,nalidixic acid,44,44,0,0,0.0,True
+moi,Albany,streptomycin,27,23,0,4,,False
+moi,Albany,sulfisoxazole,44,14,17,13,0.0,True
+moi,Altona,amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,Altona,azithromycin,4,4,0,0,,False
+moi,Altona,cefoxitin,4,4,0,0,0.0,True
+moi,Altona,ceftiofur,4,4,0,0,,False
+moi,Altona,chloramphenicol,4,3,0,1,1.0,True
+moi,Altona,ciprofloxacin,4,1,3,0,0.0,True
+moi,Altona,gentamicin,4,3,1,0,0.0,True
+moi,Altona,nalidixic acid,4,4,0,0,0.0,True
+moi,Altona,streptomycin,4,4,0,0,,False
+moi,Altona,sulfisoxazole,4,2,0,2,0.0,True
+moi,Apapa,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Apapa,azithromycin,1,1,0,0,,False
+moi,Apapa,cefoxitin,1,1,0,0,0.0,True
+moi,Apapa,ceftiofur,1,1,0,0,,False
+moi,Apapa,chloramphenicol,1,1,0,0,0.0,True
+moi,Apapa,ciprofloxacin,1,1,0,0,0.0,True
+moi,Apapa,gentamicin,1,0,1,0,0.0,True
+moi,Apapa,nalidixic acid,1,1,0,0,0.0,True
+moi,Apapa,streptomycin,1,1,0,0,,False
+moi,Apapa,sulfisoxazole,1,1,0,0,0.0,True
+moi,Bareilly,amoxicillin/clavulanic acid,3,0,3,0,0.0,True
+moi,Bareilly,cefoxitin,3,3,0,0,0.0,True
+moi,Bareilly,ceftiofur,3,3,0,0,,False
+moi,Bareilly,chloramphenicol,3,3,0,0,0.0,True
+moi,Bareilly,ciprofloxacin,3,0,3,0,0.0,True
+moi,Bareilly,gentamicin,3,3,0,0,0.0,True
+moi,Bareilly,nalidixic acid,3,3,0,0,0.0,True
+moi,Bareilly,sulfisoxazole,3,3,0,0,0.0,True
+moi,Berta,amoxicillin/clavulanic acid,44,15,26,3,4.0,True
+moi,Berta,azithromycin,14,14,0,0,,False
+moi,Berta,cefoxitin,44,43,0,1,4.0,True
+moi,Berta,ceftiofur,44,40,0,4,,False
+moi,Berta,chloramphenicol,44,44,0,0,0.0,True
+moi,Berta,ciprofloxacin,43,5,38,0,0.0,True
+moi,Berta,gentamicin,44,28,10,6,10.0,True
+moi,Berta,nalidixic acid,44,44,0,0,0.0,True
+moi,Berta,streptomycin,14,13,0,1,,False
+moi,Berta,sulfisoxazole,43,14,17,12,0.0,True
+moi,Blockley,amoxicillin/clavulanic acid,9,0,9,0,0.0,True
+moi,Blockley,azithromycin,5,5,0,0,,False
+moi,Blockley,cefoxitin,9,9,0,0,0.0,True
+moi,Blockley,ceftiofur,9,9,0,0,,False
+moi,Blockley,chloramphenicol,9,9,0,0,0.0,True
+moi,Blockley,ciprofloxacin,9,3,6,0,0.0,True
+moi,Blockley,gentamicin,9,7,2,0,0.0,True
+moi,Blockley,nalidixic acid,9,9,0,0,0.0,True
+moi,Blockley,streptomycin,5,5,0,0,,False
+moi,Blockley,sulfisoxazole,8,7,1,0,0.0,True
+moi,Bovismorbificans,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Bovismorbificans,azithromycin,1,1,0,0,,False
+moi,Bovismorbificans,cefoxitin,1,1,0,0,0.0,True
+moi,Bovismorbificans,ceftiofur,1,1,0,0,,False
+moi,Bovismorbificans,chloramphenicol,1,1,0,0,0.0,True
+moi,Bovismorbificans,ciprofloxacin,1,0,1,0,0.0,True
+moi,Bovismorbificans,gentamicin,1,0,1,0,0.0,True
+moi,Bovismorbificans,nalidixic acid,1,1,0,0,0.0,True
+moi,Bovismorbificans,streptomycin,1,1,0,0,,False
+moi,Bovismorbificans,sulfisoxazole,1,1,0,0,0.0,True
+moi,Braenderup,amoxicillin/clavulanic acid,27,0,26,1,1.0,True
+moi,Braenderup,azithromycin,9,9,0,0,,False
+moi,Braenderup,cefoxitin,27,26,0,1,1.0,True
+moi,Braenderup,ceftiofur,27,26,0,1,,False
+moi,Braenderup,chloramphenicol,27,27,0,0,0.0,True
+moi,Braenderup,ciprofloxacin,27,1,26,0,0.0,True
+moi,Braenderup,gentamicin,27,14,13,0,0.0,True
+moi,Braenderup,nalidixic acid,27,27,0,0,0.0,True
+moi,Braenderup,streptomycin,5,5,0,0,,False
+moi,Braenderup,sulfisoxazole,27,27,0,0,0.0,True
+moi,Brandenburg,amoxicillin/clavulanic acid,38,5,30,3,3.0,True
+moi,Brandenburg,azithromycin,14,14,0,0,,False
+moi,Brandenburg,cefoxitin,38,35,0,3,3.0,True
+moi,Brandenburg,ceftiofur,38,35,0,3,,False
+moi,Brandenburg,chloramphenicol,38,38,0,0,0.0,True
+moi,Brandenburg,ciprofloxacin,38,14,24,0,1.0,True
+moi,Brandenburg,gentamicin,38,23,12,3,3.0,True
+moi,Brandenburg,nalidixic acid,38,37,0,1,2.0,True
+moi,Brandenburg,streptomycin,12,8,0,4,,False
+moi,Brandenburg,sulfisoxazole,32,22,2,8,0.0,True
+moi,Bredeney,amoxicillin/clavulanic acid,17,5,8,4,4.0,True
+moi,Bredeney,azithromycin,6,6,0,0,,False
+moi,Bredeney,cefoxitin,17,13,0,4,4.0,True
+moi,Bredeney,ceftiofur,17,13,0,4,,False
+moi,Bredeney,chloramphenicol,17,17,0,0,0.0,True
+moi,Bredeney,ciprofloxacin,17,7,10,0,0.0,True
+moi,Bredeney,gentamicin,17,7,5,5,5.0,True
+moi,Bredeney,nalidixic acid,17,17,0,0,0.0,True
+moi,Bredeney,streptomycin,15,1,0,14,,False
+moi,Bredeney,sulfisoxazole,13,6,3,4,0.0,True
+moi,Cerro,amoxicillin/clavulanic acid,31,1,30,0,0.0,True
+moi,Cerro,azithromycin,29,29,0,0,,False
+moi,Cerro,cefoxitin,31,31,0,0,0.0,True
+moi,Cerro,ceftiofur,31,31,0,0,,False
+moi,Cerro,chloramphenicol,31,31,0,0,0.0,True
+moi,Cerro,ciprofloxacin,31,3,28,0,0.0,True
+moi,Cerro,gentamicin,31,28,3,0,0.0,True
+moi,Cerro,nalidixic acid,31,31,0,0,0.0,True
+moi,Cerro,streptomycin,27,26,0,1,,False
+moi,Cerro,sulfisoxazole,31,22,9,0,0.0,True
+moi,Chailey,amoxicillin/clavulanic acid,7,0,7,0,0.0,True
+moi,Chailey,azithromycin,7,7,0,0,,False
+moi,Chailey,cefoxitin,7,7,0,0,0.0,True
+moi,Chailey,ceftiofur,7,7,0,0,,False
+moi,Chailey,chloramphenicol,7,7,0,0,0.0,True
+moi,Chailey,ciprofloxacin,7,0,7,0,0.0,True
+moi,Chailey,gentamicin,7,5,2,0,0.0,True
+moi,Chailey,nalidixic acid,7,7,0,0,0.0,True
+moi,Chailey,streptomycin,7,7,0,0,,False
+moi,Chailey,sulfisoxazole,7,1,6,0,0.0,True
+moi,Chester,amoxicillin/clavulanic acid,5,3,2,0,0.0,True
+moi,Chester,cefoxitin,5,5,0,0,0.0,True
+moi,Chester,ceftiofur,5,5,0,0,,False
+moi,Chester,chloramphenicol,5,5,0,0,0.0,True
+moi,Chester,ciprofloxacin,5,4,1,0,0.0,True
+moi,Chester,gentamicin,5,3,2,0,0.0,True
+moi,Chester,nalidixic acid,5,5,0,0,0.0,True
+moi,Chester,streptomycin,3,1,0,2,,False
+moi,Chester,sulfisoxazole,4,4,0,0,0.0,True
+moi,Cubana,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Cubana,azithromycin,2,2,0,0,,False
+moi,Cubana,cefoxitin,2,2,0,0,0.0,True
+moi,Cubana,ceftiofur,2,2,0,0,,False
+moi,Cubana,chloramphenicol,2,2,0,0,0.0,True
+moi,Cubana,ciprofloxacin,2,0,2,0,0.0,True
+moi,Cubana,gentamicin,2,0,2,0,0.0,True
+moi,Cubana,nalidixic acid,2,2,0,0,0.0,True
+moi,Cubana,streptomycin,2,2,0,0,,False
+moi,Cubana,sulfisoxazole,2,1,0,1,0.0,True
+moi,Derby,amoxicillin/clavulanic acid,137,8,117,12,12.0,True
+moi,Derby,azithromycin,109,108,0,1,,False
+moi,Derby,cefoxitin,137,125,0,12,12.0,True
+moi,Derby,ceftiofur,137,125,0,12,,False
+moi,Derby,chloramphenicol,137,135,0,2,2.0,True
+moi,Derby,ciprofloxacin,136,18,118,0,1.0,True
+moi,Derby,gentamicin,137,119,5,13,14.0,True
+moi,Derby,nalidixic acid,137,135,0,2,2.0,True
+moi,Derby,streptomycin,116,61,0,55,,False
+moi,Derby,sulfisoxazole,137,73,2,62,0.0,True
+moi,Dublin,amoxicillin/clavulanic acid,23,4,2,17,17.0,True
+moi,Dublin,azithromycin,14,14,0,0,,False
+moi,Dublin,cefoxitin,23,8,0,15,13.0,True
+moi,Dublin,ceftiofur,23,12,0,11,,False
+moi,Dublin,chloramphenicol,23,3,0,20,20.0,True
+moi,Dublin,ciprofloxacin,23,19,4,0,0.0,True
+moi,Dublin,gentamicin,23,21,0,2,3.0,True
+moi,Dublin,nalidixic acid,23,20,0,3,3.0,True
+moi,Dublin,streptomycin,20,1,0,19,,False
+moi,Dublin,sulfisoxazole,20,1,1,18,0.0,True
+moi,Eko,amoxicillin/clavulanic acid,5,0,5,0,0.0,True
+moi,Eko,azithromycin,5,5,0,0,,False
+moi,Eko,cefoxitin,5,5,0,0,0.0,True
+moi,Eko,ceftiofur,5,5,0,0,,False
+moi,Eko,chloramphenicol,5,5,0,0,0.0,True
+moi,Eko,ciprofloxacin,5,0,5,0,0.0,True
+moi,Eko,gentamicin,5,3,2,0,0.0,True
+moi,Eko,nalidixic acid,5,5,0,0,0.0,True
+moi,Eko,streptomycin,5,5,0,0,,False
+moi,Eko,sulfisoxazole,5,3,2,0,0.0,True
+moi,Gaminara,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Gaminara,azithromycin,2,2,0,0,,False
+moi,Gaminara,cefoxitin,2,2,0,0,0.0,True
+moi,Gaminara,ceftiofur,2,2,0,0,,False
+moi,Gaminara,chloramphenicol,2,2,0,0,0.0,True
+moi,Gaminara,ciprofloxacin,2,2,0,0,0.0,True
+moi,Gaminara,gentamicin,2,2,0,0,0.0,True
+moi,Gaminara,nalidixic acid,2,2,0,0,0.0,True
+moi,Gaminara,sulfisoxazole,2,2,0,0,0.0,True
+moi,Give,amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,Give,azithromycin,3,3,0,0,,False
+moi,Give,cefoxitin,4,4,0,0,0.0,True
+moi,Give,ceftiofur,4,4,0,0,,False
+moi,Give,chloramphenicol,4,4,0,0,0.0,True
+moi,Give,ciprofloxacin,4,1,3,0,0.0,True
+moi,Give,gentamicin,4,1,3,0,0.0,True
+moi,Give,nalidixic acid,4,4,0,0,0.0,True
+moi,Give,streptomycin,3,3,0,0,,False
+moi,Give,sulfisoxazole,4,4,0,0,0.0,True
+moi,Haardt,amoxicillin/clavulanic acid,5,0,5,0,0.0,True
+moi,Haardt,cefoxitin,5,5,0,0,0.0,True
+moi,Haardt,ceftiofur,5,5,0,0,,False
+moi,Haardt,chloramphenicol,5,5,0,0,0.0,True
+moi,Haardt,ciprofloxacin,5,1,4,0,0.0,True
+moi,Haardt,gentamicin,5,3,2,0,0.0,True
+moi,Haardt,nalidixic acid,5,5,0,0,0.0,True
+moi,Haardt,sulfisoxazole,1,1,0,0,0.0,True
+moi,Hadar,amoxicillin/clavulanic acid,319,131,184,4,4.0,True
+moi,Hadar,azithromycin,86,86,0,0,,False
+moi,Hadar,cefoxitin,319,316,0,3,3.0,True
+moi,Hadar,ceftiofur,319,316,0,3,,False
+moi,Hadar,chloramphenicol,319,315,4,0,0.0,True
+moi,Hadar,ciprofloxacin,317,82,235,0,0.0,True
+moi,Hadar,gentamicin,319,233,52,34,39.0,True
+moi,Hadar,nalidixic acid,319,317,0,2,2.0,True
+moi,Hadar,streptomycin,292,185,0,107,,False
+moi,Hadar,sulfisoxazole,295,222,21,52,0.0,True
+moi,Hvittingfoss,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Hvittingfoss,cefoxitin,1,1,0,0,0.0,True
+moi,Hvittingfoss,ceftiofur,1,1,0,0,,False
+moi,Hvittingfoss,chloramphenicol,1,1,0,0,0.0,True
+moi,Hvittingfoss,ciprofloxacin,1,0,1,0,0.0,True
+moi,Hvittingfoss,gentamicin,1,1,0,0,0.0,True
+moi,Hvittingfoss,nalidixic acid,1,1,0,0,0.0,True
+moi,"I 3,10:non-motile",amoxicillin/clavulanic acid,1,1,0,0,1.0,True
+moi,"I 3,10:non-motile",cefoxitin,1,1,0,0,1.0,True
+moi,"I 3,10:non-motile",ceftiofur,1,0,0,1,,False
+moi,"I 3,10:non-motile",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 3,10:non-motile",ciprofloxacin,1,1,0,0,0.0,True
+moi,"I 3,10:non-motile",gentamicin,1,1,0,0,0.0,True
+moi,"I 3,10:non-motile",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 3,10:non-motile",streptomycin,1,0,0,1,,False
+moi,"I 3,10:non-motile",sulfisoxazole,1,0,0,1,0.0,True
+moi,"I 4,12:d:-",amoxicillin/clavulanic acid,25,6,19,0,0.0,True
+moi,"I 4,12:d:-",azithromycin,3,3,0,0,,False
+moi,"I 4,12:d:-",cefoxitin,25,25,0,0,0.0,True
+moi,"I 4,12:d:-",ceftiofur,24,24,0,0,,False
+moi,"I 4,12:d:-",chloramphenicol,25,25,0,0,0.0,True
+moi,"I 4,12:d:-",ciprofloxacin,25,2,23,0,0.0,True
+moi,"I 4,12:d:-",gentamicin,25,22,3,0,0.0,True
+moi,"I 4,12:d:-",nalidixic acid,24,24,0,0,0.0,True
+moi,"I 4,12:d:-",streptomycin,2,2,0,0,,False
+moi,"I 4,12:d:-",sulfisoxazole,24,21,1,2,0.0,True
+moi,"I 4,12:non-motile",amoxicillin/clavulanic acid,3,0,2,1,1.0,True
+moi,"I 4,12:non-motile",cefoxitin,3,2,0,1,1.0,True
+moi,"I 4,12:non-motile",ceftiofur,3,2,0,1,,False
+moi,"I 4,12:non-motile",chloramphenicol,3,3,0,0,0.0,True
+moi,"I 4,12:non-motile",ciprofloxacin,3,1,2,0,0.0,True
+moi,"I 4,12:non-motile",gentamicin,3,1,2,0,0.0,True
+moi,"I 4,12:non-motile",nalidixic acid,3,3,0,0,0.0,True
+moi,"I 4,12:non-motile",sulfisoxazole,3,1,0,2,0.0,True
+moi,"I 4,12:r:-",amoxicillin/clavulanic acid,6,2,3,1,2.0,True
+moi,"I 4,12:r:-",azithromycin,1,1,0,0,,False
+moi,"I 4,12:r:-",cefoxitin,6,6,0,0,1.0,True
+moi,"I 4,12:r:-",ceftiofur,6,4,0,2,,False
+moi,"I 4,12:r:-",chloramphenicol,6,5,0,1,1.0,True
+moi,"I 4,12:r:-",ciprofloxacin,6,1,5,0,0.0,True
+moi,"I 4,12:r:-",gentamicin,6,3,2,1,1.0,True
+moi,"I 4,12:r:-",nalidixic acid,6,6,0,0,0.0,True
+moi,"I 4,12:r:-",streptomycin,3,1,0,2,,False
+moi,"I 4,12:r:-",sulfisoxazole,4,2,1,1,0.0,True
+moi,"I 4,5,12:-:1,2",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"I 4,5,12:-:1,2",cefoxitin,1,1,0,0,0.0,True
+moi,"I 4,5,12:-:1,2",ceftiofur,1,1,0,0,,False
+moi,"I 4,5,12:-:1,2",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 4,5,12:-:1,2",ciprofloxacin,1,0,1,0,0.0,True
+moi,"I 4,5,12:-:1,2",gentamicin,1,0,1,0,0.0,True
+moi,"I 4,5,12:-:1,2",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 4,5,12:-:1,2",sulfisoxazole,1,1,0,0,0.0,True
+moi,"I 4,5,12:d:-",amoxicillin/clavulanic acid,2,2,0,0,0.0,True
+moi,"I 4,5,12:d:-",cefoxitin,2,2,0,0,0.0,True
+moi,"I 4,5,12:d:-",ceftiofur,2,2,0,0,,False
+moi,"I 4,5,12:d:-",chloramphenicol,2,2,0,0,0.0,True
+moi,"I 4,5,12:d:-",ciprofloxacin,2,0,2,0,0.0,True
+moi,"I 4,5,12:d:-",gentamicin,2,2,0,0,0.0,True
+moi,"I 4,5,12:d:-",nalidixic acid,2,2,0,0,0.0,True
+moi,"I 4,5,12:d:-",sulfisoxazole,2,2,0,0,0.0,True
+moi,"I 4,5,12:non-motile",amoxicillin/clavulanic acid,1,0,0,1,1.0,True
+moi,"I 4,5,12:non-motile",cefoxitin,1,0,0,1,1.0,True
+moi,"I 4,5,12:non-motile",ceftiofur,1,0,0,1,,False
+moi,"I 4,5,12:non-motile",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 4,5,12:non-motile",ciprofloxacin,1,0,1,0,0.0,True
+moi,"I 4,5,12:non-motile",gentamicin,1,0,1,0,0.0,True
+moi,"I 4,5,12:non-motile",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 4,5,12:non-motile",sulfisoxazole,1,0,0,1,0.0,True
+moi,"I 4,5,12:r:-",amoxicillin/clavulanic acid,15,12,3,0,0.0,True
+moi,"I 4,5,12:r:-",cefoxitin,15,15,0,0,0.0,True
+moi,"I 4,5,12:r:-",ceftiofur,15,15,0,0,,False
+moi,"I 4,5,12:r:-",chloramphenicol,15,15,0,0,0.0,True
+moi,"I 4,5,12:r:-",ciprofloxacin,15,0,15,0,0.0,True
+moi,"I 4,5,12:r:-",gentamicin,15,11,2,2,6.0,True
+moi,"I 4,5,12:r:-",nalidixic acid,15,15,0,0,0.0,True
+moi,"I 4,5,12:r:-",streptomycin,8,4,0,4,,False
+moi,"I 4,5,12:r:-",sulfisoxazole,15,6,0,9,0.0,True
+moi,"I 4,[5],12:i:-",amoxicillin/clavulanic acid,119,48,66,5,5.0,True
+moi,"I 4,[5],12:i:-",azithromycin,73,73,0,0,,False
+moi,"I 4,[5],12:i:-",cefoxitin,119,114,0,5,5.0,True
+moi,"I 4,[5],12:i:-",ceftiofur,119,115,0,4,,False
+moi,"I 4,[5],12:i:-",chloramphenicol,119,118,0,1,1.0,True
+moi,"I 4,[5],12:i:-",ciprofloxacin,119,33,86,0,0.0,True
+moi,"I 4,[5],12:i:-",gentamicin,119,88,23,8,12.0,True
+moi,"I 4,[5],12:i:-",nalidixic acid,119,119,0,0,1.0,True
+moi,"I 4,[5],12:i:-",streptomycin,69,22,0,47,,False
+moi,"I 4,[5],12:i:-",sulfisoxazole,110,45,6,59,0.0,True
+moi,"I 6,7:-:1,5",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"I 6,7:-:1,5",cefoxitin,1,1,0,0,0.0,True
+moi,"I 6,7:-:1,5",ceftiofur,1,1,0,0,,False
+moi,"I 6,7:-:1,5",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 6,7:-:1,5",ciprofloxacin,1,0,1,0,0.0,True
+moi,"I 6,7:-:1,5",gentamicin,1,0,1,0,0.0,True
+moi,"I 6,7:-:1,5",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 6,7:-:1,5",sulfisoxazole,1,1,0,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",azithromycin,1,1,0,0,,False
+moi,"I 6,7:g,m,s:e,n,z15",cefoxitin,1,1,0,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",ceftiofur,1,1,0,0,,False
+moi,"I 6,7:g,m,s:e,n,z15",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",ciprofloxacin,1,0,1,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",gentamicin,1,1,0,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 6,7:g,m,s:e,n,z15",streptomycin,1,1,0,0,,False
+moi,"I 6,7:g,m,s:e,n,z15",sulfisoxazole,1,1,0,0,0.0,True
+moi,"I 6,7:k:-",amoxicillin/clavulanic acid,4,2,2,0,0.0,True
+moi,"I 6,7:k:-",azithromycin,2,2,0,0,,False
+moi,"I 6,7:k:-",cefoxitin,4,4,0,0,0.0,True
+moi,"I 6,7:k:-",ceftiofur,4,4,0,0,,False
+moi,"I 6,7:k:-",chloramphenicol,4,4,0,0,0.0,True
+moi,"I 6,7:k:-",ciprofloxacin,4,1,3,0,0.0,True
+moi,"I 6,7:k:-",gentamicin,4,2,2,0,0.0,True
+moi,"I 6,7:k:-",nalidixic acid,4,4,0,0,0.0,True
+moi,"I 6,7:k:-",streptomycin,2,2,0,0,,False
+moi,"I 6,7:k:-",sulfisoxazole,2,1,1,0,0.0,True
+moi,"I 6,7:non-motile",amoxicillin/clavulanic acid,1,1,0,0,0.0,True
+moi,"I 6,7:non-motile",cefoxitin,1,1,0,0,0.0,True
+moi,"I 6,7:non-motile",ceftiofur,1,1,0,0,,False
+moi,"I 6,7:non-motile",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 6,7:non-motile",ciprofloxacin,1,1,0,0,0.0,True
+moi,"I 6,7:non-motile",gentamicin,1,0,1,0,0.0,True
+moi,"I 6,7:non-motile",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 6,7:non-motile",sulfisoxazole,1,1,0,0,0.0,True
+moi,"I 8,20:-:z6",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"I 8,20:-:z6",azithromycin,1,1,0,0,,False
+moi,"I 8,20:-:z6",cefoxitin,1,1,0,0,0.0,True
+moi,"I 8,20:-:z6",ceftiofur,1,1,0,0,,False
+moi,"I 8,20:-:z6",chloramphenicol,1,1,0,0,0.0,True
+moi,"I 8,20:-:z6",ciprofloxacin,1,0,1,0,0.0,True
+moi,"I 8,20:-:z6",gentamicin,1,1,0,0,0.0,True
+moi,"I 8,20:-:z6",nalidixic acid,1,1,0,0,0.0,True
+moi,"I 8,20:-:z6",streptomycin,1,0,0,1,,False
+moi,"I 8,20:-:z6",sulfisoxazole,1,0,1,0,0.0,True
+moi,"I 9,12:non-motile",amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,"I 9,12:non-motile",azithromycin,1,1,0,0,,False
+moi,"I 9,12:non-motile",cefoxitin,4,4,0,0,0.0,True
+moi,"I 9,12:non-motile",ceftiofur,4,4,0,0,,False
+moi,"I 9,12:non-motile",chloramphenicol,4,4,0,0,0.0,True
+moi,"I 9,12:non-motile",ciprofloxacin,4,4,0,0,0.0,True
+moi,"I 9,12:non-motile",gentamicin,4,2,2,0,0.0,True
+moi,"I 9,12:non-motile",nalidixic acid,4,4,0,0,0.0,True
+moi,"I 9,12:non-motile",sulfisoxazole,4,4,0,0,0.0,True
+moi,"IIIa -:z4,z23:-",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"IIIa -:z4,z23:-",cefoxitin,1,1,0,0,0.0,True
+moi,"IIIa -:z4,z23:-",ceftiofur,1,1,0,0,,False
+moi,"IIIa -:z4,z23:-",chloramphenicol,1,1,0,0,0.0,True
+moi,"IIIa -:z4,z23:-",ciprofloxacin,1,0,1,0,0.0,True
+moi,"IIIa -:z4,z23:-",gentamicin,1,0,1,0,0.0,True
+moi,"IIIa -:z4,z23:-",nalidixic acid,1,1,0,0,0.0,True
+moi,"IIIa -:z4,z23:-",sulfisoxazole,1,1,0,0,0.0,True
+moi,"IIIa 18:z4,z23:-",amoxicillin/clavulanic acid,92,3,89,0,0.0,True
+moi,"IIIa 18:z4,z23:-",azithromycin,28,28,0,0,,False
+moi,"IIIa 18:z4,z23:-",cefoxitin,92,92,0,0,0.0,True
+moi,"IIIa 18:z4,z23:-",ceftiofur,92,92,0,0,,False
+moi,"IIIa 18:z4,z23:-",chloramphenicol,92,89,3,0,0.0,True
+moi,"IIIa 18:z4,z23:-",ciprofloxacin,91,6,85,0,0.0,True
+moi,"IIIa 18:z4,z23:-",gentamicin,92,34,53,5,19.0,True
+moi,"IIIa 18:z4,z23:-",nalidixic acid,92,92,0,0,0.0,True
+moi,"IIIa 18:z4,z23:-",streptomycin,21,17,1,3,,False
+moi,"IIIa 18:z4,z23:-",sulfisoxazole,91,45,27,19,0.0,True
+moi,"IIIa 18:z4,z32:-",amoxicillin/clavulanic acid,13,1,12,0,0.0,True
+moi,"IIIa 18:z4,z32:-",cefoxitin,13,13,0,0,0.0,True
+moi,"IIIa 18:z4,z32:-",ceftiofur,13,13,0,0,,False
+moi,"IIIa 18:z4,z32:-",chloramphenicol,13,13,0,0,0.0,True
+moi,"IIIa 18:z4,z32:-",ciprofloxacin,13,2,11,0,0.0,True
+moi,"IIIa 18:z4,z32:-",gentamicin,13,4,9,0,0.0,True
+moi,"IIIa 18:z4,z32:-",nalidixic acid,13,13,0,0,0.0,True
+moi,"IIIa 18:z4,z32:-",sulfisoxazole,10,10,0,0,0.0,True
+moi,"IIIa 35:z4,z23:-",amoxicillin/clavulanic acid,2,1,1,0,1.0,True
+moi,"IIIa 35:z4,z23:-",cefoxitin,2,2,0,0,0.0,True
+moi,"IIIa 35:z4,z23:-",ceftiofur,2,2,0,0,,False
+moi,"IIIa 35:z4,z23:-",chloramphenicol,2,2,0,0,0.0,True
+moi,"IIIa 35:z4,z23:-",ciprofloxacin,2,1,1,0,0.0,True
+moi,"IIIa 35:z4,z23:-",gentamicin,2,0,2,0,0.0,True
+moi,"IIIa 35:z4,z23:-",nalidixic acid,2,2,0,0,0.0,True
+moi,"IIIa 35:z4,z23:-",sulfisoxazole,2,2,0,0,0.0,True
+moi,"IIIa 40:z4,z23:-",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"IIIa 40:z4,z23:-",azithromycin,1,1,0,0,,False
+moi,"IIIa 40:z4,z23:-",cefoxitin,1,1,0,0,0.0,True
+moi,"IIIa 40:z4,z23:-",ceftiofur,1,1,0,0,,False
+moi,"IIIa 40:z4,z23:-",chloramphenicol,1,1,0,0,0.0,True
+moi,"IIIa 40:z4,z23:-",ciprofloxacin,1,0,1,0,0.0,True
+moi,"IIIa 40:z4,z23:-",gentamicin,1,0,1,0,0.0,True
+moi,"IIIa 40:z4,z23:-",nalidixic acid,1,1,0,0,0.0,True
+moi,"IIIa 40:z4,z23:-",streptomycin,1,0,1,0,,False
+moi,"IIIa 40:z4,z23:-",sulfisoxazole,1,0,1,0,0.0,True
+moi,"IIIa 51:z4,z23:-",amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,"IIIa 51:z4,z23:-",azithromycin,1,1,0,0,,False
+moi,"IIIa 51:z4,z23:-",cefoxitin,1,1,0,0,0.0,True
+moi,"IIIa 51:z4,z23:-",ceftiofur,1,1,0,0,,False
+moi,"IIIa 51:z4,z23:-",chloramphenicol,1,1,0,0,0.0,True
+moi,"IIIa 51:z4,z23:-",ciprofloxacin,1,0,1,0,0.0,True
+moi,"IIIa 51:z4,z23:-",gentamicin,1,0,1,0,0.0,True
+moi,"IIIa 51:z4,z23:-",nalidixic acid,1,1,0,0,0.0,True
+moi,"IIIa 51:z4,z23:-",streptomycin,1,0,1,0,,False
+moi,"IIIa 51:z4,z23:-",sulfisoxazole,1,1,0,0,0.0,True
+moi,Idikan,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Idikan,azithromycin,2,2,0,0,,False
+moi,Idikan,cefoxitin,2,2,0,0,0.0,True
+moi,Idikan,ceftiofur,2,2,0,0,,False
+moi,Idikan,chloramphenicol,2,2,0,0,0.0,True
+moi,Idikan,ciprofloxacin,2,0,2,0,0.0,True
+moi,Idikan,gentamicin,2,2,0,0,0.0,True
+moi,Idikan,nalidixic acid,2,2,0,0,0.0,True
+moi,Idikan,streptomycin,2,2,0,0,,False
+moi,Idikan,sulfisoxazole,2,0,0,2,0.0,True
+moi,Javiana,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Javiana,azithromycin,1,1,0,0,,False
+moi,Javiana,cefoxitin,1,1,0,0,0.0,True
+moi,Javiana,ceftiofur,1,1,0,0,,False
+moi,Javiana,chloramphenicol,1,1,0,0,0.0,True
+moi,Javiana,ciprofloxacin,1,1,0,0,0.0,True
+moi,Javiana,gentamicin,1,1,0,0,0.0,True
+moi,Javiana,nalidixic acid,1,1,0,0,0.0,True
+moi,Javiana,streptomycin,1,1,0,0,,False
+moi,Javiana,sulfisoxazole,1,1,0,0,0.0,True
+moi,Johannesburg,amoxicillin/clavulanic acid,31,3,27,1,1.0,True
+moi,Johannesburg,azithromycin,25,25,0,0,,False
+moi,Johannesburg,cefoxitin,31,31,0,0,1.0,True
+moi,Johannesburg,ceftiofur,31,30,0,1,,False
+moi,Johannesburg,chloramphenicol,31,31,0,0,0.0,True
+moi,Johannesburg,ciprofloxacin,31,12,19,0,1.0,True
+moi,Johannesburg,gentamicin,31,25,5,1,1.0,True
+moi,Johannesburg,nalidixic acid,31,31,0,0,1.0,True
+moi,Johannesburg,streptomycin,22,21,0,1,,False
+moi,Johannesburg,sulfisoxazole,29,13,13,3,0.0,True
+moi,Krefeld,amoxicillin/clavulanic acid,2,2,0,0,0.0,True
+moi,Krefeld,azithromycin,2,2,0,0,,False
+moi,Krefeld,cefoxitin,2,2,0,0,0.0,True
+moi,Krefeld,ceftiofur,2,2,0,0,,False
+moi,Krefeld,chloramphenicol,2,1,0,1,1.0,True
+moi,Krefeld,ciprofloxacin,2,2,0,0,0.0,True
+moi,Krefeld,gentamicin,2,2,0,0,0.0,True
+moi,Krefeld,nalidixic acid,2,2,0,0,0.0,True
+moi,Krefeld,streptomycin,2,1,0,1,,False
+moi,Krefeld,sulfisoxazole,2,0,1,1,0.0,True
+moi,Lille,amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,Lille,azithromycin,4,4,0,0,,False
+moi,Lille,cefoxitin,4,4,0,0,0.0,True
+moi,Lille,ceftiofur,4,4,0,0,,False
+moi,Lille,chloramphenicol,4,4,0,0,0.0,True
+moi,Lille,ciprofloxacin,4,1,3,0,0.0,True
+moi,Lille,gentamicin,4,1,3,0,0.0,True
+moi,Lille,nalidixic acid,4,4,0,0,0.0,True
+moi,Lille,streptomycin,4,4,0,0,,False
+moi,Lille,sulfisoxazole,4,3,0,1,0.0,True
+moi,Litchfield,amoxicillin/clavulanic acid,7,1,6,0,0.0,True
+moi,Litchfield,azithromycin,4,4,0,0,,False
+moi,Litchfield,cefoxitin,7,7,0,0,0.0,True
+moi,Litchfield,ceftiofur,7,7,0,0,,False
+moi,Litchfield,chloramphenicol,7,7,0,0,0.0,True
+moi,Litchfield,ciprofloxacin,7,0,7,0,0.0,True
+moi,Litchfield,gentamicin,7,6,1,0,0.0,True
+moi,Litchfield,nalidixic acid,7,7,0,0,0.0,True
+moi,Litchfield,sulfisoxazole,7,7,0,0,0.0,True
+moi,Liverpool,amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,Liverpool,azithromycin,4,4,0,0,,False
+moi,Liverpool,cefoxitin,4,4,0,0,0.0,True
+moi,Liverpool,ceftiofur,4,4,0,0,,False
+moi,Liverpool,chloramphenicol,4,4,0,0,0.0,True
+moi,Liverpool,ciprofloxacin,4,1,3,0,0.0,True
+moi,Liverpool,gentamicin,4,3,1,0,0.0,True
+moi,Liverpool,nalidixic acid,4,4,0,0,0.0,True
+moi,Liverpool,streptomycin,3,2,0,1,,False
+moi,Liverpool,sulfisoxazole,4,2,1,1,0.0,True
+moi,Livingstone,amoxicillin/clavulanic acid,6,0,6,0,0.0,True
+moi,Livingstone,azithromycin,4,4,0,0,,False
+moi,Livingstone,cefoxitin,6,6,0,0,0.0,True
+moi,Livingstone,ceftiofur,6,6,0,0,,False
+moi,Livingstone,chloramphenicol,6,6,0,0,0.0,True
+moi,Livingstone,ciprofloxacin,6,1,5,0,0.0,True
+moi,Livingstone,gentamicin,6,5,1,0,0.0,True
+moi,Livingstone,nalidixic acid,6,6,0,0,0.0,True
+moi,Livingstone,streptomycin,3,3,0,0,,False
+moi,Livingstone,sulfisoxazole,6,4,2,0,0.0,True
+moi,London,amoxicillin/clavulanic acid,7,0,7,0,0.0,True
+moi,London,azithromycin,7,7,0,0,,False
+moi,London,cefoxitin,7,7,0,0,0.0,True
+moi,London,ceftiofur,7,7,0,0,,False
+moi,London,chloramphenicol,7,7,0,0,0.0,True
+moi,London,ciprofloxacin,7,1,6,0,0.0,True
+moi,London,gentamicin,7,5,2,0,1.0,True
+moi,London,nalidixic acid,7,7,0,0,0.0,True
+moi,London,streptomycin,6,6,0,0,,False
+moi,London,sulfisoxazole,7,6,0,1,0.0,True
+moi,Manhattan,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Manhattan,azithromycin,1,1,0,0,,False
+moi,Manhattan,cefoxitin,1,1,0,0,0.0,True
+moi,Manhattan,ceftiofur,1,1,0,0,,False
+moi,Manhattan,chloramphenicol,1,1,0,0,0.0,True
+moi,Manhattan,ciprofloxacin,1,0,1,0,0.0,True
+moi,Manhattan,gentamicin,1,1,0,0,0.0,True
+moi,Manhattan,nalidixic acid,1,1,0,0,0.0,True
+moi,Manhattan,streptomycin,1,1,0,0,,False
+moi,Manhattan,sulfisoxazole,1,1,0,0,0.0,True
+moi,Mbandaka,amoxicillin/clavulanic acid,56,5,51,0,0.0,True
+moi,Mbandaka,azithromycin,23,23,0,0,,False
+moi,Mbandaka,cefoxitin,56,56,0,0,0.0,True
+moi,Mbandaka,ceftiofur,56,56,0,0,,False
+moi,Mbandaka,chloramphenicol,56,56,0,0,0.0,True
+moi,Mbandaka,ciprofloxacin,56,2,54,0,0.0,True
+moi,Mbandaka,gentamicin,56,49,5,2,2.0,True
+moi,Mbandaka,nalidixic acid,56,56,0,0,0.0,True
+moi,Mbandaka,streptomycin,17,14,0,3,,False
+moi,Mbandaka,sulfisoxazole,48,41,2,5,0.0,True
+moi,Meleagridis,amoxicillin/clavulanic acid,10,2,8,0,0.0,True
+moi,Meleagridis,azithromycin,8,8,0,0,,False
+moi,Meleagridis,cefoxitin,10,10,0,0,0.0,True
+moi,Meleagridis,ceftiofur,10,10,0,0,,False
+moi,Meleagridis,chloramphenicol,10,7,0,3,3.0,True
+moi,Meleagridis,ciprofloxacin,10,2,8,0,0.0,True
+moi,Meleagridis,gentamicin,10,8,2,0,0.0,True
+moi,Meleagridis,nalidixic acid,10,10,0,0,0.0,True
+moi,Meleagridis,streptomycin,8,4,0,4,,False
+moi,Meleagridis,sulfisoxazole,10,6,0,4,0.0,True
+moi,Minnesota,amoxicillin/clavulanic acid,8,1,7,0,0.0,True
+moi,Minnesota,azithromycin,1,1,0,0,,False
+moi,Minnesota,cefoxitin,8,8,0,0,0.0,True
+moi,Minnesota,ceftiofur,8,8,0,0,,False
+moi,Minnesota,chloramphenicol,8,8,0,0,0.0,True
+moi,Minnesota,ciprofloxacin,8,0,8,0,0.0,True
+moi,Minnesota,gentamicin,8,4,3,1,1.0,True
+moi,Minnesota,nalidixic acid,8,8,0,0,0.0,True
+moi,Minnesota,streptomycin,7,4,0,3,,False
+moi,Minnesota,sulfisoxazole,8,2,0,6,0.0,True
+moi,Muenchen,amoxicillin/clavulanic acid,83,8,75,0,0.0,True
+moi,Muenchen,azithromycin,72,72,0,0,,False
+moi,Muenchen,cefoxitin,83,83,0,0,0.0,True
+moi,Muenchen,ceftiofur,83,83,0,0,,False
+moi,Muenchen,chloramphenicol,84,82,2,0,0.0,True
+moi,Muenchen,ciprofloxacin,83,8,75,0,0.0,True
+moi,Muenchen,gentamicin,83,64,15,4,4.0,True
+moi,Muenchen,nalidixic acid,83,83,0,0,2.0,True
+moi,Muenchen,streptomycin,56,55,0,1,,False
+moi,Muenchen,sulfisoxazole,81,35,10,36,0.0,True
+moi,Muenster,amoxicillin/clavulanic acid,35,5,30,0,1.0,True
+moi,Muenster,azithromycin,10,10,0,0,,False
+moi,Muenster,cefoxitin,35,34,0,1,1.0,True
+moi,Muenster,ceftiofur,35,34,0,1,,False
+moi,Muenster,chloramphenicol,35,34,0,1,1.0,True
+moi,Muenster,ciprofloxacin,31,5,26,0,0.0,True
+moi,Muenster,gentamicin,35,22,10,3,5.0,True
+moi,Muenster,nalidixic acid,35,33,0,2,2.0,True
+moi,Muenster,streptomycin,13,5,0,8,,False
+moi,Muenster,sulfisoxazole,31,24,1,6,0.0,True
+moi,Norwich,amoxicillin/clavulanic acid,5,1,4,0,0.0,True
+moi,Norwich,cefoxitin,5,5,0,0,0.0,True
+moi,Norwich,ceftiofur,5,5,0,0,,False
+moi,Norwich,chloramphenicol,5,5,0,0,0.0,True
+moi,Norwich,ciprofloxacin,5,0,5,0,0.0,True
+moi,Norwich,gentamicin,5,5,0,0,0.0,True
+moi,Norwich,nalidixic acid,5,5,0,0,0.0,True
+moi,Norwich,sulfisoxazole,5,4,1,0,0.0,True
+moi,Ohio,amoxicillin/clavulanic acid,11,2,9,0,1.0,True
+moi,Ohio,azithromycin,6,6,0,0,,False
+moi,Ohio,cefoxitin,11,10,0,1,2.0,True
+moi,Ohio,ceftiofur,11,10,0,1,,False
+moi,Ohio,chloramphenicol,11,10,0,1,1.0,True
+moi,Ohio,ciprofloxacin,11,4,7,0,0.0,True
+moi,Ohio,gentamicin,11,5,3,3,3.0,True
+moi,Ohio,nalidixic acid,11,9,0,2,2.0,True
+moi,Ohio,streptomycin,5,3,0,2,,False
+moi,Ohio,sulfisoxazole,11,6,0,5,0.0,True
+moi,Oranienburg,amoxicillin/clavulanic acid,4,0,4,0,0.0,True
+moi,Oranienburg,azithromycin,1,1,0,0,,False
+moi,Oranienburg,cefoxitin,4,4,0,0,0.0,True
+moi,Oranienburg,ceftiofur,4,4,0,0,,False
+moi,Oranienburg,chloramphenicol,4,4,0,0,0.0,True
+moi,Oranienburg,ciprofloxacin,4,1,3,0,0.0,True
+moi,Oranienburg,gentamicin,4,1,3,0,0.0,True
+moi,Oranienburg,nalidixic acid,4,4,0,0,0.0,True
+moi,Oranienburg,streptomycin,1,1,0,0,,False
+moi,Oranienburg,sulfisoxazole,4,4,0,0,0.0,True
+moi,Orion,amoxicillin/clavulanic acid,3,1,2,0,0.0,True
+moi,Orion,azithromycin,2,2,0,0,,False
+moi,Orion,cefoxitin,3,3,0,0,0.0,True
+moi,Orion,ceftiofur,3,3,0,0,,False
+moi,Orion,chloramphenicol,3,3,0,0,0.0,True
+moi,Orion,ciprofloxacin,3,0,3,0,0.0,True
+moi,Orion,gentamicin,3,2,0,1,1.0,True
+moi,Orion,nalidixic acid,3,3,0,0,0.0,True
+moi,Orion,streptomycin,2,2,0,0,,False
+moi,Orion,sulfisoxazole,3,2,0,1,0.0,True
+moi,Panama,amoxicillin/clavulanic acid,4,1,3,0,0.0,True
+moi,Panama,cefoxitin,4,4,0,0,0.0,True
+moi,Panama,ceftiofur,4,4,0,0,,False
+moi,Panama,chloramphenicol,4,4,0,0,0.0,True
+moi,Panama,ciprofloxacin,4,2,2,0,0.0,True
+moi,Panama,gentamicin,4,3,1,0,0.0,True
+moi,Panama,nalidixic acid,4,4,0,0,0.0,True
+moi,Panama,streptomycin,1,1,0,0,,False
+moi,Panama,sulfisoxazole,4,4,0,0,0.0,True
+moi,Quakam,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Quakam,cefoxitin,2,2,0,0,0.0,True
+moi,Quakam,ceftiofur,2,2,0,0,,False
+moi,Quakam,chloramphenicol,2,2,0,0,0.0,True
+moi,Quakam,ciprofloxacin,2,0,2,0,0.0,True
+moi,Quakam,gentamicin,2,0,2,0,0.0,True
+moi,Quakam,nalidixic acid,2,2,0,0,0.0,True
+moi,Quakam,streptomycin,1,1,0,0,,False
+moi,Quakam,sulfisoxazole,2,2,0,0,0.0,True
+moi,Reading,amoxicillin/clavulanic acid,151,43,103,5,6.0,True
+moi,Reading,azithromycin,86,86,0,0,,False
+moi,Reading,cefoxitin,151,145,0,6,6.0,True
+moi,Reading,ceftiofur,152,146,0,6,,False
+moi,Reading,chloramphenicol,152,147,2,3,3.0,True
+moi,Reading,ciprofloxacin,151,80,71,0,0.0,True
+moi,Reading,gentamicin,152,108,38,6,15.0,True
+moi,Reading,nalidixic acid,152,152,0,0,0.0,True
+moi,Reading,streptomycin,82,64,2,16,,False
+moi,Reading,sulfisoxazole,133,95,6,32,0.0,True
+moi,Rissen,amoxicillin/clavulanic acid,8,0,8,0,0.0,True
+moi,Rissen,azithromycin,8,8,0,0,,False
+moi,Rissen,cefoxitin,8,8,0,0,0.0,True
+moi,Rissen,ceftiofur,8,8,0,0,,False
+moi,Rissen,chloramphenicol,8,8,0,0,0.0,True
+moi,Rissen,ciprofloxacin,8,2,6,0,0.0,True
+moi,Rissen,gentamicin,8,3,3,2,2.0,True
+moi,Rissen,nalidixic acid,8,8,0,0,0.0,True
+moi,Rissen,streptomycin,8,8,0,0,,False
+moi,Rissen,sulfisoxazole,8,5,1,2,0.0,True
+moi,Rough/ Nonmotile Isolate,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Rough/ Nonmotile Isolate,azithromycin,2,2,0,0,,False
+moi,Rough/ Nonmotile Isolate,cefoxitin,2,2,0,0,0.0,True
+moi,Rough/ Nonmotile Isolate,ceftiofur,2,2,0,0,,False
+moi,Rough/ Nonmotile Isolate,chloramphenicol,2,1,0,1,1.0,True
+moi,Rough/ Nonmotile Isolate,ciprofloxacin,2,1,1,0,0.0,True
+moi,Rough/ Nonmotile Isolate,gentamicin,2,2,0,0,0.0,True
+moi,Rough/ Nonmotile Isolate,nalidixic acid,2,1,0,1,1.0,True
+moi,Rough/ Nonmotile Isolate,streptomycin,2,2,0,0,,False
+moi,Rough/ Nonmotile Isolate,sulfisoxazole,2,0,1,1,0.0,True
+moi,"S roughOs:i:1,2",amoxicillin/clavulanic acid,1,0,0,1,1.0,True
+moi,"S roughOs:i:1,2",cefoxitin,1,0,0,1,0.0,True
+moi,"S roughOs:i:1,2",ceftiofur,1,0,0,1,,False
+moi,"S roughOs:i:1,2",chloramphenicol,1,1,0,0,0.0,True
+moi,"S roughOs:i:1,2",ciprofloxacin,1,1,0,0,0.0,True
+moi,"S roughOs:i:1,2",gentamicin,1,0,1,0,0.0,True
+moi,"S roughOs:i:1,2",nalidixic acid,1,1,0,0,0.0,True
+moi,Sandiego,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Sandiego,cefoxitin,1,1,0,0,0.0,True
+moi,Sandiego,ceftiofur,1,1,0,0,,False
+moi,Sandiego,chloramphenicol,1,1,0,0,0.0,True
+moi,Sandiego,ciprofloxacin,1,0,1,0,0.0,True
+moi,Sandiego,gentamicin,1,1,0,0,0.0,True
+moi,Sandiego,nalidixic acid,1,1,0,0,0.0,True
+moi,Schwarzengrund,amoxicillin/clavulanic acid,142,28,110,4,4.0,True
+moi,Schwarzengrund,azithromycin,74,72,0,2,,False
+moi,Schwarzengrund,cefoxitin,142,141,0,1,4.0,True
+moi,Schwarzengrund,ceftiofur,142,139,0,3,,False
+moi,Schwarzengrund,chloramphenicol,142,142,0,0,0.0,True
+moi,Schwarzengrund,ciprofloxacin,133,1,132,0,0.0,True
+moi,Schwarzengrund,gentamicin,142,110,23,9,9.0,True
+moi,Schwarzengrund,nalidixic acid,142,142,0,0,0.0,True
+moi,Schwarzengrund,streptomycin,64,38,1,25,,False
+moi,Schwarzengrund,sulfisoxazole,138,102,20,16,0.0,True
+moi,Senftenberg,amoxicillin/clavulanic acid,96,38,51,7,11.0,True
+moi,Senftenberg,azithromycin,34,34,0,0,,False
+moi,Senftenberg,cefoxitin,96,88,0,8,11.0,True
+moi,Senftenberg,ceftiofur,96,86,0,10,,False
+moi,Senftenberg,chloramphenicol,96,90,0,6,8.0,True
+moi,Senftenberg,ciprofloxacin,95,26,69,0,0.0,True
+moi,Senftenberg,gentamicin,96,59,5,32,34.0,True
+moi,Senftenberg,nalidixic acid,96,96,0,0,0.0,True
+moi,Senftenberg,streptomycin,49,19,0,30,,False
+moi,Senftenberg,sulfisoxazole,90,59,1,30,0.0,True
+moi,Sinstorf,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Sinstorf,cefoxitin,1,1,0,0,0.0,True
+moi,Sinstorf,ceftiofur,1,1,0,0,,False
+moi,Sinstorf,chloramphenicol,1,1,0,0,0.0,True
+moi,Sinstorf,ciprofloxacin,1,1,0,0,0.0,True
+moi,Sinstorf,gentamicin,1,1,0,0,0.0,True
+moi,Sinstorf,nalidixic acid,1,1,0,0,0.0,True
+moi,Sinstorf,sulfisoxazole,1,1,0,0,0.0,True
+moi,Soerenga,amoxicillin/clavulanic acid,2,0,2,0,0.0,True
+moi,Soerenga,azithromycin,2,2,0,0,,False
+moi,Soerenga,cefoxitin,2,2,0,0,0.0,True
+moi,Soerenga,ceftiofur,2,2,0,0,,False
+moi,Soerenga,chloramphenicol,2,2,0,0,0.0,True
+moi,Soerenga,ciprofloxacin,2,0,2,0,0.0,True
+moi,Soerenga,gentamicin,2,2,0,0,0.0,True
+moi,Soerenga,nalidixic acid,2,2,0,0,0.0,True
+moi,Soerenga,streptomycin,2,2,0,0,,False
+moi,Soerenga,sulfisoxazole,2,1,0,1,0.0,True
+moi,Tennessee,amoxicillin/clavulanic acid,5,0,5,0,0.0,True
+moi,Tennessee,azithromycin,2,2,0,0,,False
+moi,Tennessee,cefoxitin,5,5,0,0,0.0,True
+moi,Tennessee,ceftiofur,5,5,0,0,,False
+moi,Tennessee,chloramphenicol,5,5,0,0,0.0,True
+moi,Tennessee,ciprofloxacin,5,1,4,0,0.0,True
+moi,Tennessee,gentamicin,5,5,0,0,0.0,True
+moi,Tennessee,nalidixic acid,5,5,0,0,0.0,True
+moi,Tennessee,streptomycin,1,1,0,0,,False
+moi,Tennessee,sulfisoxazole,5,5,0,0,0.0,True
+moi,Thompson,amoxicillin/clavulanic acid,26,1,24,1,1.0,True
+moi,Thompson,azithromycin,21,21,0,0,,False
+moi,Thompson,cefoxitin,26,26,0,0,1.0,True
+moi,Thompson,ceftiofur,26,25,0,1,,False
+moi,Thompson,chloramphenicol,26,25,0,1,1.0,True
+moi,Thompson,ciprofloxacin,26,5,21,0,0.0,True
+moi,Thompson,gentamicin,26,23,2,1,1.0,True
+moi,Thompson,nalidixic acid,26,26,0,0,0.0,True
+moi,Thompson,streptomycin,6,5,0,1,,False
+moi,Thompson,sulfisoxazole,25,10,14,1,0.0,True
+moi,Typhimurium,amoxicillin/clavulanic acid,868,177,381,310,378.0,True
+moi,Typhimurium,azithromycin,446,445,0,1,,False
+moi,Typhimurium,cefoxitin,866,679,0,187,297.0,True
+moi,Typhimurium,ceftiofur,869,613,0,256,,False
+moi,Typhimurium,chloramphenicol,867,819,0,48,50.0,True
+moi,Typhimurium,ciprofloxacin,864,106,758,0,0.0,True
+moi,Typhimurium,gentamicin,866,377,474,15,36.0,True
+moi,Typhimurium,nalidixic acid,867,865,0,2,2.0,True
+moi,Typhimurium,streptomycin,333,244,0,89,,False
+moi,Typhimurium,sulfisoxazole,830,76,27,727,0.0,True
+moi,Uganda,amoxicillin/clavulanic acid,9,1,8,0,0.0,True
+moi,Uganda,azithromycin,2,2,0,0,,False
+moi,Uganda,cefoxitin,9,9,0,0,0.0,True
+moi,Uganda,ceftiofur,9,9,0,0,,False
+moi,Uganda,chloramphenicol,9,8,0,1,1.0,True
+moi,Uganda,ciprofloxacin,9,1,8,0,0.0,True
+moi,Uganda,gentamicin,9,7,0,2,4.0,True
+moi,Uganda,nalidixic acid,9,9,0,0,0.0,True
+moi,Uganda,streptomycin,5,1,0,4,,False
+moi,Uganda,sulfisoxazole,9,7,0,2,0.0,True
+moi,Urbana,amoxicillin/clavulanic acid,1,0,1,0,0.0,True
+moi,Urbana,cefoxitin,1,1,0,0,0.0,True
+moi,Urbana,ceftiofur,1,1,0,0,,False
+moi,Urbana,chloramphenicol,1,1,0,0,0.0,True
+moi,Urbana,ciprofloxacin,1,0,1,0,0.0,True
+moi,Urbana,gentamicin,1,1,0,0,0.0,True
+moi,Urbana,nalidixic acid,1,1,0,0,0.0,True
+moi,Urbana,sulfisoxazole,1,0,1,0,0.0,True
+moi,Worthington,amoxicillin/clavulanic acid,18,1,17,0,0.0,True
+moi,Worthington,azithromycin,15,15,0,0,,False
+moi,Worthington,cefoxitin,18,18,0,0,0.0,True
+moi,Worthington,ceftiofur,18,18,0,0,,False
+moi,Worthington,chloramphenicol,18,18,0,0,1.0,True
+moi,Worthington,ciprofloxacin,17,1,16,0,0.0,True
+moi,Worthington,gentamicin,18,18,0,0,0.0,True
+moi,Worthington,nalidixic acid,18,18,0,0,0.0,True
+moi,Worthington,streptomycin,11,10,0,1,,False
+moi,Worthington,sulfisoxazole,18,9,9,0,0.0,True
+moi,d,amoxicillin/clavulanic acid,1,1,0,0,0.0,True
+moi,d,azithromycin,1,1,0,0,,False
+moi,d,cefoxitin,1,1,0,0,0.0,True
+moi,d,ceftiofur,1,1,0,0,,False
+moi,d,chloramphenicol,1,1,0,0,0.0,True
+moi,d,ciprofloxacin,1,0,1,0,0.0,True
+moi,d,gentamicin,1,1,0,0,0.0,True
+moi,d,nalidixic acid,1,1,0,0,0.0,True
+moi,d,streptomycin,1,0,0,1,,False
+moi,d,sulfisoxazole,1,0,0,1,0.0,True
+doi_chung_serovar_cu,Enteritidis,amoxicillin/clavulanic acid,66,8,57,1,1.0,True
+doi_chung_serovar_cu,Enteritidis,azithromycin,36,36,0,0,,False
+doi_chung_serovar_cu,Enteritidis,cefoxitin,66,66,0,0,1.0,True
+doi_chung_serovar_cu,Enteritidis,ceftiofur,66,65,0,1,,False
+doi_chung_serovar_cu,Enteritidis,chloramphenicol,66,66,0,0,0.0,True
+doi_chung_serovar_cu,Enteritidis,ciprofloxacin,66,45,21,0,0.0,True
+doi_chung_serovar_cu,Enteritidis,gentamicin,66,26,40,0,0.0,True
+doi_chung_serovar_cu,Enteritidis,nalidixic acid,66,66,0,0,0.0,True
+doi_chung_serovar_cu,Enteritidis,streptomycin,22,13,9,0,,False
+doi_chung_serovar_cu,Enteritidis,sulfisoxazole,64,61,2,1,0.0,True
+doi_chung_serovar_cu,Heidelberg,amoxicillin/clavulanic acid,378,96,240,42,48.0,True
+doi_chung_serovar_cu,Heidelberg,azithromycin,109,108,0,1,,False
+doi_chung_serovar_cu,Heidelberg,cefoxitin,378,356,0,22,43.0,True
+doi_chung_serovar_cu,Heidelberg,ceftiofur,378,334,0,44,,False
+doi_chung_serovar_cu,Heidelberg,chloramphenicol,376,370,0,6,8.0,True
+doi_chung_serovar_cu,Heidelberg,ciprofloxacin,375,48,327,0,0.0,True
+doi_chung_serovar_cu,Heidelberg,gentamicin,377,211,76,90,109.0,True
+doi_chung_serovar_cu,Heidelberg,nalidixic acid,377,375,0,2,2.0,True
+doi_chung_serovar_cu,Heidelberg,streptomycin,181,76,0,105,,False
+doi_chung_serovar_cu,Heidelberg,sulfisoxazole,338,189,56,93,0.0,True
+doi_chung_serovar_cu,Kentucky,amoxicillin/clavulanic acid,424,28,319,77,81.0,True
+doi_chung_serovar_cu,Kentucky,azithromycin,185,185,0,0,,False
+doi_chung_serovar_cu,Kentucky,cefoxitin,425,396,0,29,70.0,True
+doi_chung_serovar_cu,Kentucky,ceftiofur,425,347,0,78,,False
+doi_chung_serovar_cu,Kentucky,chloramphenicol,425,400,21,4,4.0,True
+doi_chung_serovar_cu,Kentucky,ciprofloxacin,424,19,405,0,0.0,True
+doi_chung_serovar_cu,Kentucky,gentamicin,424,259,150,15,16.0,True
+doi_chung_serovar_cu,Kentucky,nalidixic acid,424,424,0,0,1.0,True
+doi_chung_serovar_cu,Kentucky,streptomycin,319,203,1,115,,False
+doi_chung_serovar_cu,Kentucky,sulfisoxazole,396,335,45,16,0.0,True
+doi_chung_serovar_cu,Saintpaul,amoxicillin/clavulanic acid,53,35,17,1,6.0,True
+doi_chung_serovar_cu,Saintpaul,azithromycin,4,4,0,0,,False
+doi_chung_serovar_cu,Saintpaul,cefoxitin,53,52,0,1,1.0,True
+doi_chung_serovar_cu,Saintpaul,ceftiofur,53,52,0,1,,False
+doi_chung_serovar_cu,Saintpaul,chloramphenicol,53,52,0,1,1.0,True
+doi_chung_serovar_cu,Saintpaul,ciprofloxacin,51,5,46,0,1.0,True
+doi_chung_serovar_cu,Saintpaul,gentamicin,53,37,10,6,14.0,True
+doi_chung_serovar_cu,Saintpaul,nalidixic acid,53,52,0,1,1.0,True
+doi_chung_serovar_cu,Saintpaul,streptomycin,23,16,0,7,,False
+doi_chung_serovar_cu,Saintpaul,sulfisoxazole,44,29,0,15,0.0,True

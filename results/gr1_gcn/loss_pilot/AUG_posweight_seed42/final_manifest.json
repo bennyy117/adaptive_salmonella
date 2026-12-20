@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "output_sha256": {
+    "PLAN.md": "77fa7b9f7e1a56028f3859b7b03014715bc32ff01d0aa2f161f8c513b7a077e5",
+    "SUMMARY_VI.md": "f1ec8212a6bddac222e1a2c4e0fa64720c48e56ae58171307e381a047ec484bf",
+    "activation_trace.csv": "c0887539236001237f29e05218e3bf0f0a03991e79934be26ea47f203e2592be",
+    "best.pt": "914bb013a26a542c505c03b8200d9621933847c59bfce4afb5cd973ce1c462a4",
+    "comparison.csv": "d612e1cf7a3a07725b651712633ce2d5564d0d94a22270a93fe7add0a24b58c1",
+    "config.json": "6951bb8c99989cb00aa829f9029d8d7ee1f644f8a1f657f6abf07b601c12f76b",
+    "history.csv": "0902572239f5a275c220ee3c2a2795ac36338d70b4957cfaa163aba9c252adde",
+    "independent_verification.json": "92d1282dcbb1fc880de44804763eec6b40d792f1eee09cfa74e6ab936a69506a",
+    "last.pt": "6ceb9816a3e4687c4a7d40f63efab876e0b2d68007ef29fbc09c10822eacda54",
+    "loss_control.pdf": "e481593bb44059d56fd059bee228e81ab68ff9184556fca076264b6e8ce67bf1",
+    "loss_control.png": "54237d55f089cf84dd58e0c33cdc2e75e44dc32d0d700c40c9187eec34a5b21e",
+    "metrics.json": "8eee320994f21dda0565474d07d35cc662b91418d87a8476e3569b1548690fc1",
+    "predictions_train_val.csv": "23aa2abeba4fccb7359bb2ca40d6b08a217299b41fb4ea68cf6581ba6c5ff334",
+    "run.log": "962885f1adac16f8f5149693a2d8b098d1ab95fc393149a2e1d44807e9c6ebe0",
+    "status.json": "57cdb33e1226312b388eceed2be4d34490bab5a122710f4a4411eebdf7321c76",
+    "validation.json": "ccc5197573b6fd868b0c5e0d246da6b92b754ae6c9aeb4f218f3a0d1368cf8aa"
+  }
+}

@@ -1,0 +1,5 @@
+thuoc,ho,n_allele_du,allele_cao,p_cao,n_cao,allele_thap,p_thap,n_thap,p_fisher
+GEN,aac,4,aac(3)-IId,0.9867,75,aac(3)-IVa,0.2174,23,0.0
+TET,tet,3,tet(C),1.0,120,tet(A),0.973,259,0.102792
+FIS,sul,2,sul1,0.9684,158,sul2,0.9254,67,0.168091
+GEN,aph,2,aph(3'')-Ib,0.4762,21,aph(3')-Ia,0.4706,17,1.0

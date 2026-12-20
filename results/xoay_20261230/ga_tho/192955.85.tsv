@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2567085	PRJNA292661	SAMN03894283	Muenchen		CVM N48696	Salmonella enterica subsp. enterica serovar Muenchen	CVM N48696	192955.85	doi_chung	SRR2567096
+SRR2567088	PRJNA292661	SAMN03894286	Heidelberg		CVM N48699	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N48699	192955.85	doi_chung	SRR2567096
+SRR2567089	PRJNA292661	SAMN03894287	Montevideo		CVM N48700	Salmonella enterica subsp. enterica serovar Montevideo	CVM N48700	192955.85	doi_chung	SRR2567096
+SRR2567093	PRJNA292661	SAMN03894291	Heidelberg		CVM N48704	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N48704	192955.85	doi_chung	SRR2567096
+SRR2567094	PRJNA292661	SAMN03894292	Kentucky		CVM N48705	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48705	192955.85	doi_chung	SRR2567096
+SRR2567103	PRJNA292661	SAMN03894301	Kentucky		CVM N50421	Salmonella enterica subsp. enterica serovar Kentucky	CVM N50421	192955.85	doi_chung	SRR2567096
+SRR2567105	PRJNA292661	SAMN03894303	Saintpaul		CVM N50423	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N50423	192955.85	doi_chung	SRR2567096
+SRR2567106	PRJNA292661	SAMN03894304	Enteritidis		CVM N50424	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N50424	192955.85	doi_chung	SRR2567096
+SRR2567095	PRJNA292661	SAMN03894293	Montevideo		CVM N48706	Salmonella enterica subsp. enterica serovar Montevideo	CVM N48706	192955.85	doi_chung	SRR2567096
+SRR2567098	PRJNA292661	SAMN03894296	Kentucky		CVM N48710	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48710	192955.85	doi_chung	SRR2567096
+SRR2567101	PRJNA292661	SAMN03894299	Kentucky		CVM N50419	Salmonella enterica subsp. enterica serovar Kentucky	CVM N50419	192955.85	doi_chung	SRR2567096
+SRR2567102	PRJNA292661	SAMN03894300	4,5,12:i-		CVM N50420	Salmonella enterica subsp. enterica serovar 4,5,12:i:-	CVM N50420	192955.85	doi_chung	SRR2567096
+SRR2567087	PRJNA292661	SAMN03894285	Saintpaul		CVM N48698	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N48698	192955.85	doi_chung	SRR2567096
+SRR2567092	PRJNA292661	SAMN03894290	Muenchen		CVM N48703	Salmonella enterica subsp. enterica serovar Muenchen	CVM N48703	192955.85	doi_chung	SRR2567096
+SRR2567099	PRJNA292661	SAMN03894297	Kentucky		CVM N48711	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48711	192955.85	doi_chung	SRR2567096
+SRR2567100	PRJNA292661	SAMN03894298	Hadar		CVM N48712	Salmonella enterica subsp. enterica serovar Hadar	CVM N48712	192955.85	doi_chung	SRR2567096
+SRR2567086	PRJNA292661	SAMN03894284	Saintpaul		CVM N48697	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N48697	192955.85	doi_chung	SRR2567096
+SRR2567090	PRJNA292661	SAMN03894288	Braenderup		CVM N48701	Salmonella enterica subsp. enterica serovar Braenderup	CVM N48701	192955.85	doi_chung	SRR2567096
+SRR2567091	PRJNA292661	SAMN03894289	Enteritidis		CVM N48702	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N48702	192955.85	doi_chung	SRR2567096
+SRR2567096	PRJNA292661	SAMN03894294	Kentucky		CVM N48707	Salmonella enterica subsp. enterica serovar Kentucky	CVM N48707	192955.85	doi_chung	SRR2567096
+SRR2567097	PRJNA292661	SAMN03894295	Typhimurium var. 5-		CVM N48708	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N48708	192955.85	doi_chung	SRR2567096
+SRR2567107	PRJNA292661	SAMN03894305	Typhimurium var. 5-		CVM N50425	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N50425	192955.85	doi_chung	SRR2567096
+SRR2567084	PRJNA292661	SAMN03894282	Infantis		CVM N48695	Salmonella enterica subsp. enterica serovar Infantis	CVM N48695	192955.85	doi_chung	SRR2567096
+SRR2567104	PRJNA292661	SAMN03894302	Saintpaul		CVM N50422	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N50422	192955.85	doi_chung	SRR2567096
+SRR2567108	PRJNA292661	SAMN03894306	Enteritidis		CVM N50426	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N50426	192955.85	doi_chung	SRR2567096

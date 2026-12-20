@@ -1,0 +1,7 @@
+nhanh,thoi_ky,R,FN,FP,TP,bo_sot_gop,f1_gop
+GCN khac thoi ky,cu,269,269,0,0,1.0,0.0
+GCN khac thoi ky,moi,337,330,13,7,0.9792,0.0392
+LR accessory khac thoi ky,cu,269,114,10,155,0.4238,0.7143
+LR accessory khac thoi ky,moi,337,86,34,251,0.2552,0.8071
+luat tra gene,cu,269,60,0,209,0.223,0.8745
+luat tra gene,moi,337,44,2,293,0.1306,0.9272

@@ -1,0 +1,172 @@
+1167 bo gen | thoi ky cu 454 | moi 713 | cot accessory 4073
+
+============================== quet 14 cau hinh (bo sot gop bay thuoc; nn = chia ngau nhien, tb qua 5 hat)
+                      R  bo_sot_nn_tb  nn_bien_do  bo_sot_kt  FP_kt          cot
+phat C     thoi_ky                                                              
+l1   0.01  cu       413        0.4712      0.0484     0.6392     28     2.285714
+           moi      508        0.4083      0.0334     0.4567    141     3.000000
+     0.03  cu       413        0.4455      0.0290     0.6489     18     4.000000
+           moi      508        0.3957      0.0157     0.5551     68     4.285714
+     0.10  cu       413        0.2111      0.0169     0.3099     16    14.428571
+           moi      508        0.2000      0.0118     0.3130     46    12.000000
+     0.30  cu       413        0.1211      0.0073     0.1550      9    24.428571
+           moi      508        0.1114      0.0177     0.1831     25    27.428571
+     1.00  cu       413        0.1089      0.0097     0.1259      8    59.571429
+           moi      508        0.1035      0.0354     0.1634     31    51.285714
+     3.00  cu       413        0.1104      0.0097     0.1162      6    87.714286
+           moi      508        0.1020      0.0315     0.1476     45    72.000000
+     10.00 cu       413        0.1070      0.0145     0.1162      6   142.285714
+           moi      508        0.0988      0.0177     0.1280     51   117.142857
+l2   0.01  cu       413        0.2557      0.0145     0.3438     19  4065.857143
+           moi      508        0.2134      0.0078     0.2087     43  3905.571429
+     0.03  cu       413        0.2184      0.0048     0.3148     20  4065.857143
+           moi      508        0.1909      0.0039     0.1791     55  3905.571429
+     0.10  cu       413        0.1729      0.0315     0.2881     20  4065.857143
+           moi      508        0.1728      0.0079     0.1614     70  3905.571429
+     0.30  cu       413        0.1525      0.0290     0.2736     20  4065.857143
+           moi      508        0.1650      0.0119     0.1614     76  3905.571429
+     1.00  cu       413        0.1477      0.0339     0.2663     18  4065.857143
+           moi      508        0.1614      0.0158     0.1634     85  3905.571429
+     3.00  cu       413        0.1448      0.0267     0.2615     17  4065.857143
+           moi      508        0.1602      0.0158     0.1634     97  3905.571429
+     10.00 cu       413        0.1429      0.0145     0.2567     17  4065.857143
+           moi      508        0.1563      0.0177     0.1575    103  3905.571429
+
+============================== AY6 va AY7
+L2 C=1, khac thoi ky: cu 0.2663 (dot P bao 0,2639; dot U bao 0,2639) | moi 0.1634 (dot P bao 0,1654)
+AY6 du doan: cac o khac thoi ky cua bang dot P tai lap dung -> TRUOT
+L2 C=1, chia ngau nhien, thoi ky cu, 5 hat: 0.1283, 0.1429, 0.1622, 0.1525, 0.1525 | bien do 0.0339
+  (dot P bao 0,1356; dot U bao 0,1477 cho cung o nay)
+AY7 du doan: bien do qua nam hat khong qua 0,02 -> 0.0339 -> TRUOT
+
+============================== chon C trung thuc (CV trong tap huan luyen) va chon theo tap do
+phat thuoc thoi_ky   R  C_trung_thuc  so_hat_dong_y  FN_tt  FP_tt  cot_tt  C_theo_tap_do  FN_td  FP_td  cot_td
+  l1   AMP      cu  97          3.00              2     14      2     116           1.00     14      2      77
+  l1   AMP     moi 102          1.00              2     18     10      76           3.00     17     11     108
+  l1   AUG      cu  27          3.00              3      2      0      74           0.30      2      0      12
+  l1   AUG     moi  44          1.00              4      8      0      35          10.00      4      0      86
+  l1   AXO      cu  26          3.00              2      1      0      69           0.30      1      0      14
+  l1   AXO     moi  45          1.00              5     10      0      16          10.00      5      0      36
+  l1   CHL      cu  49          1.00              2      9      1      60          10.00      7      1     149
+  l1   CHL     moi  66          3.00              3     15      7      70          10.00     13      4     111
+  l1   FIS      cu 100          1.00              3     16      3      85           3.00     11      2     115
+  l1   FIS     moi 107          1.00              3     17      8      77           0.30     17      6      31
+  l1   FOX      cu  21          1.00              2      0      0      54           1.00      0      0      54
+  l1   FOX     moi  42          1.00              3      4      0      37          10.00      3      0     124
+  l1   TET      cu  93          3.00              3     12      1      89           1.00     10      2      51
+  l1   TET     moi 102          3.00              4      8     15     103           1.00     10      9      75
+  l2   AMP      cu  97          0.03              3     34      4    4071           1.00     27      3    4071
+  l2   AMP     moi 102          0.03              2     19     14    3911           0.03     19     14    3911
+  l2   AUG      cu  27          0.03              4     15      1    4035          10.00     12      2    4035
+  l2   AUG     moi  44          0.30              2      7      3    3897           0.10      6      3    3897
+  l2   AXO      cu  26          0.03              2     13      1    4071           3.00     12      0    4071
+  l2   AXO     moi  45          3.00              3      8      6    3911          10.00      7      6    3911
+  l2   CHL      cu  49         10.00              3     10      4    4071           3.00     10      4    4071
+  l2   CHL     moi  66         10.00              2     12      8    3899           0.30      9      6    3899
+  l2   FIS      cu 100          0.01              2     25      3    4071           1.00     16      3    4071
+  l2   FIS     moi 107          3.00              2     12     21    3911           0.30     13     12    3911
+  l2   FOX      cu  21          0.10              2      9      0    4071           0.10      9      0    4071
+  l2   FOX     moi  42         10.00              2      7      4    3899           0.03      7      2    3899
+  l2   TET      cu  93          1.00              2     22      5    4071          10.00     20      5    4071
+  l2   TET     moi 102          0.10              2     17     25    3911           0.01     23     11    3911
+
+============================== gop bay thuoc, khac thoi ky
+                R  bo_sot_trung_thuc  bo_sot_theo_tap_do  lac_quan  FP_tt       cot_tt
+phat thoi_ky                                                                          
+l1   cu       413             0.1308              0.1090    0.0218      7    78.142857
+     moi      508             0.1575              0.1358    0.0217     40    59.142857
+l2   cu       413             0.3099              0.2567    0.0532     18  4065.857143
+     moi      508             0.1614              0.1654   -0.0040     81  3905.571429
+
+============================== cham du doan
+AY1 du doan: L1 chon trung thuc bo sot it hon L2 mac dinh (khac thoi ky, thoi ky cu) -> 0.1308 so voi 0.2663 -> dat
+AY2 du doan: L1 chon trung thuc te hon 0,1259 ma dot U bao -> 0.1308 -> dat
+AY3 du doan: do lac quan cua phep chon cho L1 tu 0,02 -> 0.0218 -> dat
+AY4 du doan: L2 chon C bo sot it hon L2 mac dinh tu 0,02 -> 0.3099 so voi 0.2663 (-0.0436) -> TRUOT
+AY5 du doan: so cot khac 0 trung binh cua L1 chon trung thuc duoi 200 -> 78.1 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) luat tra gene, chep tu dot P: bo sot 0,0702 (29 tren 413) o thoi ky cu va 0,0177 (9 tren 508) o moi
+(b) khoang cach (khac thoi ky tru chia ngau nhien) cho tung cau hinh, thoi ky cu:
+                    bo_sot_kt  bo_sot_nn_tb  khoang_cach
+phat C     thoi_ky                                      
+l1   0.01  cu          0.6392        0.4712       0.1680
+     0.03  cu          0.6489        0.4455       0.2034
+     0.10  cu          0.3099        0.2111       0.0988
+     0.30  cu          0.1550        0.1211       0.0339
+     1.00  cu          0.1259        0.1089       0.0170
+     3.00  cu          0.1162        0.1104       0.0058
+     10.00 cu          0.1162        0.1070       0.0092
+l2   0.01  cu          0.3438        0.2557       0.0881
+     0.03  cu          0.3148        0.2184       0.0964
+     0.10  cu          0.2881        0.1729       0.1152
+     0.30  cu          0.2736        0.1525       0.1211
+     1.00  cu          0.2663        0.1477       0.1186
+     3.00  cu          0.2615        0.1448       0.1167
+     10.00 cu          0.2567        0.1429       0.1138
+(c) C duoc chon trung thuc, dem theo thuoc:
+phat  thoi_ky  C_trung_thuc
+l1    cu       1.00            3
+               3.00            4
+      moi      1.00            5
+               3.00            2
+l2    cu       0.01            1
+               0.03            3
+               0.10            1
+               1.00            1
+               10.00           1
+      moi      0.03            1
+               0.10            1
+               0.30            1
+               3.00            2
+               10.00           2
+(d) C chon theo tap do, dem theo thuoc:
+phat  thoi_ky  C_theo_tap_do
+l1    cu       0.30             2
+               1.00             3
+               3.00             1
+               10.00            1
+      moi      0.30             1
+               1.00             1
+               3.00             1
+               10.00            4
+l2    cu       0.10             1
+               1.00             2
+               3.00             2
+               10.00            2
+      moi      0.01             1
+               0.03             2
+               0.10             1
+               0.30             2
+               10.00            1
+
+============================== so o bo sot (khong phai ti le), de phep soat so deck doi chieu duoc
+  l1 C=0.01 cu: khac thoi ky 264 o | chia ngau nhien theo hat 190 206 191 186 200 tren 413 ca khang
+  l1 C=0.01 moi: khac thoi ky 232 o | chia ngau nhien theo hat 202 215 213 198 209 tren 508 ca khang
+  l1 C=0.03 cu: khac thoi ky 268 o | chia ngau nhien theo hat 188 177 189 184 182 tren 413 ca khang
+  l1 C=0.03 moi: khac thoi ky 282 o | chia ngau nhien theo hat 202 198 206 198 201 tren 508 ca khang
+  l1 C=0.1 cu: khac thoi ky 128 o | chia ngau nhien theo hat 87 83 90 90 86 tren 413 ca khang
+  l1 C=0.1 moi: khac thoi ky 159 o | chia ngau nhien theo hat 99 102 105 100 102 tren 508 ca khang
+  l1 C=0.3 cu: khac thoi ky 64 o | chia ngau nhien theo hat 48 51 51 50 50 tren 413 ca khang
+  l1 C=0.3 moi: khac thoi ky 93 o | chia ngau nhien theo hat 54 63 56 55 55 tren 508 ca khang
+  l1 C=1.0 cu: khac thoi ky 52 o | chia ngau nhien theo hat 45 44 44 44 48 tren 413 ca khang
+  l1 C=1.0 moi: khac thoi ky 83 o | chia ngau nhien theo hat 42 54 57 50 60 tren 508 ca khang
+  l1 C=3.0 cu: khac thoi ky 48 o | chia ngau nhien theo hat 47 47 44 43 47 tren 413 ca khang
+  l1 C=3.0 moi: khac thoi ky 75 o | chia ngau nhien theo hat 43 50 55 52 59 tren 508 ca khang
+  l1 C=10.0 cu: khac thoi ky 48 o | chia ngau nhien theo hat 45 44 44 41 47 tren 413 ca khang
+  l1 C=10.0 moi: khac thoi ky 65 o | chia ngau nhien theo hat 45 46 53 53 54 tren 508 ca khang
+  l2 C=0.01 cu: khac thoi ky 142 o | chia ngau nhien theo hat 105 103 105 106 109 tren 413 ca khang
+  l2 C=0.01 moi: khac thoi ky 106 o | chia ngau nhien theo hat 108 106 109 110 109 tren 508 ca khang
+  l2 C=0.03 cu: khac thoi ky 130 o | chia ngau nhien theo hat 89 90 91 91 90 tren 413 ca khang
+  l2 C=0.03 moi: khac thoi ky 91 o | chia ngau nhien theo hat 96 96 98 97 98 tren 508 ca khang
+  l2 C=0.1 cu: khac thoi ky 119 o | chia ngau nhien theo hat 65 69 78 71 74 tren 413 ca khang
+  l2 C=0.1 moi: khac thoi ky 82 o | chia ngau nhien theo hat 88 88 89 89 85 tren 508 ca khang
+  l2 C=0.3 cu: khac thoi ky 113 o | chia ngau nhien theo hat 56 59 68 66 66 tren 413 ca khang
+  l2 C=0.3 moi: khac thoi ky 82 o | chia ngau nhien theo hat 83 81 87 84 84 tren 508 ca khang
+  l2 C=1.0 cu: khac thoi ky 110 o | chia ngau nhien theo hat 53 59 67 63 63 tren 413 ca khang
+  l2 C=1.0 moi: khac thoi ky 83 o | chia ngau nhien theo hat 80 81 87 79 83 tren 508 ca khang
+  l2 C=3.0 cu: khac thoi ky 108 o | chia ngau nhien theo hat 53 61 64 60 61 tren 413 ca khang
+  l2 C=3.0 moi: khac thoi ky 83 o | chia ngau nhien theo hat 78 81 86 79 83 tren 508 ca khang
+  l2 C=10.0 cu: khac thoi ky 106 o | chia ngau nhien theo hat 55 61 61 59 59 tren 413 ca khang
+  l2 C=10.0 moi: khac thoi ky 80 o | chia ngau nhien theo hat 78 76 85 78 80 tren 508 ca khang
+tong o bo sot khi chon C: l1 cu trung thuc 54 o, theo tap do 45 o | l1 moi trung thuc 80 o, theo tap do 69 o | l2 cu trung thuc 128 o, theo tap do 106 o | l2 moi trung thuc 82 o, theo tap do 84 o

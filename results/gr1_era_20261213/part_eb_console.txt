@@ -1,0 +1,15 @@
+nhom luat goi am gop bay thuoc: 1129 bo gen, trong do bi bo sot o it nhat mot thuoc: 21
+
+                     ban            dac_trung  n_dung_duoc    auc                  chieu
+                     tho  asm_stats_length_bp         1129 0.5839 thap hon thi de bo sot
+                     tho   asm_stats_n_contig         1129 0.7606 thap hon thi de bo sot
+                     tho asm_stats_contig_n50         1129 0.7120  cao hon thi de bo sot
+chuan hoa trong cum k150  asm_stats_length_bp         1022 0.6510 thap hon thi de bo sot
+chuan hoa trong cum k150   asm_stats_n_contig         1019 0.7525 thap hon thi de bo sot
+chuan hoa trong cum k150 asm_stats_contig_n50         1010 0.7271  cao hon thi de bo sot
+
+============================== cham du doan
+EB1 du doan: do dai lap rap tho duoi 0,70 -> 0.5839 -> dat
+EB2 du doan: ban chuan hoa cao hon ban tho it nhat 0,05 -> 0.6510 so 0.5839 -> dat
+EB3 du doan: khong dac trung nao dat 0,80 -> cao nhat 0.7606 (asm_stats_n_contig, tho) -> dat
+EB4 du doan: so contig tho duoi 0,60 -> 0.7606 -> TRUOT

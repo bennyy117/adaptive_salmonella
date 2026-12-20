@@ -1,0 +1,22 @@
+bo gen theo nhom: {'sinh_doi_khong_khang': np.int64(19), 'bo_sot': np.int64(17), 'dung_khang': np.int64(10)}
+
+moi SNP vung dieu hoa, ca ba nhom:
+                        bo_gen                 nhom           vung        snp  vi_tri
+GCA_008181845.1_PDT000573119.1 sinh_doi_khong_khang           marO 1597967G>A 1597967
+GCA_006132935.1_PDT000232672.2               bo_sot           marO 1597970C>T 1597970
+GCA_010178175.1_PDT000281685.2               bo_sot           marO 1597970C>A 1597970
+GCA_006309185.1_PDT000275165.2 sinh_doi_khong_khang           marO 1597974C>A 1597974
+GCA_008181845.1_PDT000573119.1 sinh_doi_khong_khang ompF_khoi_dong 1091071T>C 1091071
+GCA_005915125.1_PDT000504812.1           dung_khang ompF_khoi_dong 1091087A>G 1091087
+
+vung marO: cac vi tri co SNP tu 1597967 toi 1597974, trai 8 base
+bo gen co SNP o marO: bo sot 2/17 | sinh doi 2/19 | dung khang 0/10
+Fisher mot phia (bo sot nhieu hon sinh doi): p 0.6545
+  GCA_006132935.1_PDT000232672.2 1597970C>T: SNP sinh doi gan nhat cach 3 base
+  GCA_010178175.1_PDT000281685.2 1597970C>A: SNP sinh doi gan nhat cach 3 base
+
+cum dong loi (cluster_L150, core SNP) cua cac bo gen co SNP o marO:
+  GCA_008181845.1_PDT000573119.1 (sinh_doi_khong_khang): cum 90
+  GCA_006132935.1_PDT000232672.2 (bo_sot): cum 90
+  GCA_010178175.1_PDT000281685.2 (bo_sot): cum 98
+  GCA_006309185.1_PDT000275165.2 (sinh_doi_khong_khang): cum 75

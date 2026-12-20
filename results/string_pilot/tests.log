@@ -1,0 +1,10 @@
+test_present_nodes_do_not_create_nonexistent_interactions (test_string_pilot.BiologicalFeatureTests.test_present_nodes_do_not_create_nonexistent_interactions) ... ok
+test_threshold_can_recover_rare_positives_without_test_labels (test_string_pilot.BiologicalFeatureTests.test_threshold_can_recover_rare_positives_without_test_labels) ... ok
+test_disagreeing_isolate_representatives_reject_feature (test_string_pilot.HomologyAuditTests.test_disagreeing_isolate_representatives_reject_feature) ... ok
+test_paralogs_partial_hits_and_missing_sequences_are_not_accepted (test_string_pilot.HomologyAuditTests.test_paralogs_partial_hits_and_missing_sequences_are_not_accepted) ... ok
+test_same_symbol_with_absent_roary_call_is_rejected (test_string_pilot.HomologyAuditTests.test_same_symbol_with_absent_roary_call_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.029s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "output_sha256": {
+    "AMP/config.json": "2c14ff4101ab4c7137d0d312394c84ffc0c9795c257077e6bf08777f79171f23",
+    "AMP/disagreements.csv": "6d86226a011c472b2588b42aee2388a3a2d9412635d647c7ad1571e379c58490",
+    "AMP/independent_verification.json": "8d8474bd6a29c91e7c58806638ca585fae2e9e6c2fbc73dd2e0b159e1625e0d6",
+    "AMP/metrics.csv": "c5fbdf8800df5bc79b57b5961494d410f0d90dd0730034f592a0c2349a421e2a",
+    "AMP/predictions.csv.gz": "c6305c3ef83dbe6edc9d7f8dec41659eb59c90a149f1bf56fbe300c4814fb920",
+    "AMP/validation.json": "7b3ab2c54c4ef1cf1e190ba41d92b9ad770037108f5199099431539a76bd1415",
+    "PLAN.md": "13db91083b90d3d225cf6f438ae7c91257b67e48fa5c1cc2ddc7643b145053a1",
+    "SUMMARY_VI.md": "b64aaabc42b53d9201a4018c0a4fc25e8bc3f4b223bf649405cb665be57793c7",
+    "final_verification.json": "e41ffa008300a0201c444cb9994275e7561e76ea95b987405780b0542089887e",
+    "metrics_by_seed.csv": "40f1af5f1c7a42c2b2a8486bd3991389589b7ed57a9f8883b8d5ed4d764af8ae",
+    "seed7_loss_control.pdf": "5e2eaaf6094e34bb7f32c5c3cd475126331c16f6ea3763ebe16ce64d98c7bef8",
+    "seed7_loss_control.png": "be5d81323119d538c6e789bc7981e841fd54e2c0a52eaf5bd4dd7b23343731f7",
+    "seed_threshold_control.pdf": "397d35492ab0467dd9021a5fc199d40d6637296b1d32867b1db6c58430b8febe",
+    "seed_threshold_control.png": "16519a14463d16b1b350d5c9b692958ba0ef82f60e4db719d692b918453b8cb6"
+  }
+}

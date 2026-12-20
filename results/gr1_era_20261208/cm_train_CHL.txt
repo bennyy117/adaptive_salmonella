@@ -1,0 +1,56 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+CHL 1 train 0.61216 val 0.43779 best 1 6s
+CHL 20 train 0.34612 val 0.3472 best 19 118s
+CHL 40 train 0.3438 val 0.34557 best 40 245s
+CHL 60 train 0.34123 val 0.34224 best 60 365s
+CHL 80 train 0.34005 val 0.3406 best 80 482s
+CHL 100 train 0.33587 val 0.34606 best 98 594s
+CHL 120 train 0.33795 val 0.33667 best 117 707s
+CHL 140 train 0.3361 val 0.33106 best 139 820s
+CHL 160 train 0.32191 val 0.32419 best 158 931s
+CHL 180 train 0.31088 val 0.30715 best 180 1042s
+CHL 200 train 0.30579 val 0.29672 best 193 1154s
+CHL 220 train 0.27675 val 0.28228 best 220 1264s
+CHL 240 train 0.27704 val 0.2782 best 236 1375s
+CHL 260 train 0.27306 val 0.25954 best 251 1486s
+CHL 280 train 0.25798 val 0.25312 best 279 1597s
+CHL 300 train 0.25038 val 0.25213 best 282 1709s
+CHL 320 train 0.27035 val 0.25325 best 317 1819s
+CHL 340 train 0.24442 val 0.25799 best 338 1929s
+CHL 360 train 0.26095 val 0.24562 best 338 2041s
+CHL 380 train 0.25639 val 0.25591 best 366 2166s
+CHL 400 train 0.25409 val 0.25147 best 399 2289s
+CHL 420 train 0.23585 val 0.23817 best 412 2405s
+CHL 440 train 0.24247 val 0.24095 best 428 2520s
+CHL 460 train 0.23965 val 0.24202 best 449 2633s
+CHL 480 train 0.26534 val 0.26166 best 470 2754s
+CHL 500 train 0.23212 val 0.23311 best 500 48412s
+CHL 520 train 0.23493 val 0.23539 best 502 48541s
+CHL 540 train 0.23349 val 0.2337 best 531 48669s
+CHL 560 train 0.24948 val 0.23987 best 554 48795s
+CHL 580 train 0.23338 val 0.23366 best 563 48917s
+CHL 600 train 0.23701 val 0.23263 best 563 49040s
+CHL 620 train 0.25047 val 0.2442 best 615 49163s
+CHL 640 train 0.2305 val 0.23042 best 622 49286s
+CHL 660 train 0.22986 val 0.24523 best 622 49410s
+CHL 680 train 0.22696 val 0.23841 best 674 49531s
+CHL 700 train 0.24177 val 0.24445 best 687 49657s
+CHL 720 train 0.22456 val 0.25554 best 687 49773s
+CHL 740 train 0.23148 val 0.245 best 687 49886s
+CHL 760 train 0.21433 val 0.24107 best 759 49999s
+CHL 780 train 0.22212 val 0.24696 best 759 50112s
+CHL 800 train 0.24585 val 0.24275 best 786 50226s
+CHL 820 train 0.22997 val 0.22819 best 786 50338s
+CHL 840 train 0.21162 val 0.23209 best 786 50450s
+CHL 860 train 0.23213 val 0.23575 best 786 50562s
+CHL 880 train 0.22255 val 0.23407 best 786 50677s
+CHL 900 train 0.21546 val 0.2259 best 899 50790s
+CHL 920 train 0.21766 val 0.225 best 899 50902s
+CHL 940 train 0.21475 val 0.23412 best 899 51015s
+CHL 960 train 0.22738 val 0.26022 best 943 51126s
+CHL 980 train 0.20756 val 0.22948 best 943 51239s
+CHL 1000 train 0.20064 val 0.234 best 943 51352s
+XONG CHL {"200": {"auroc": 0.8481339712918661, "f1": 0.0, "best_epoch": 193}, "dai": {"auroc": 0.8760765550239235, "f1": 0.6808510638297872, "best_epoch": 943}} epochs 1000

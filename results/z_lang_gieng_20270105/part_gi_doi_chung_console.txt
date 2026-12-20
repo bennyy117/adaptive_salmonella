@@ -1,0 +1,10 @@
+doi chung: 30 bo gen khang dung kieu, cung du an voi bo gen Z
+bo gen Z co lang gieng khang du cac thuoc ay (theo khang sinh do): 7 tren 7
+doi chung khang dung kieu co lang gieng khang du cac thuoc ay: 18 tren 26
+  590.12350: doi chung 3 tren 5
+  590.14838: doi chung 1 tren 2
+  590.15276: doi chung 0 tren 3
+  590.16068: doi chung 3 tren 3
+  590.16138: doi chung 3 tren 3
+  590.13676: doi chung 4 tren 5
+  590.15818: doi chung 4 tren 5

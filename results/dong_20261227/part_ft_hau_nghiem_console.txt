@@ -1,0 +1,43 @@
+khoang cach toi bo gen cung serovar gan nhat, theo nhom (phan vi 50, 90, 99, lon nhat):
+  P: n 203 | [0.0009, 0.0049, 0.197] | lon nhat 0.2241 | so bo gen xa hon 0,05: 8
+  Q: n 240 | [0.001, 0.0029, 0.2223] | lon nhat 0.2353 | so bo gen xa hon 0,05: 6
+  Z: n 13 | [0.0016, 0.1582, 0.2319] | lon nhat 0.2367 | so bo gen xa hon 0,05: 2
+
+moi bo gen xa bo gen cung serovar gan nhat hon 0,05:
+     bo_gen     serovar nhom  so_kmer_co  contig  do_dai  d_cung_serovar_gan_nhat serovar_gan_nhat  d_gan_nhat_moi_serovar da_so_5_gan_nhat
+ 149539.391 Enteritidis    Q      149671      71 4728848                 0.202145       Heidelberg                0.175995          Newport
+ 149539.890 Enteritidis    Q      194735       2 5028552                 0.235320         Infantis                0.023390        Saintpaul
+  590.15129 Enteritidis    Q      136139      49 4914752                 0.222700        Saintpaul                0.170555         Infantis
+149539.1592 Enteritidis    P      146770       1 4703625                 0.157060      Enteritidis                0.157060      Enteritidis
+  590.12903  Heidelberg    P      142185      35 4662036                 0.194535         Infantis                0.000785         Infantis
+  590.14165  Heidelberg    P      150006      29 4713213                 0.194535      Enteritidis                0.175995          Newport
+28901.24543    Infantis    Q      193487      48 5013786                 0.230505      Enteritidis                0.023390        Saintpaul
+    595.155    Infantis    P      149990      62 4751701                 0.202990          Newport                0.002360          Newport
+28901.24076     Newport    Q      145836      55 4797205                 0.086040          Newport                0.086040          Newport
+ 108619.158     Newport    P      134652      55 4655433                 0.224050        Saintpaul                0.165850         Infantis
+28901.22219     Newport    P      147790      52 4988260                 0.171090          Newport                0.171090          Newport
+  590.13676   Saintpaul    Z      125668      20 4634606                 0.236680        Saintpaul                0.236680         Infantis
+  590.12900   Saintpaul    Z      145422      27 4697480                 0.197005      Enteritidis                0.000605      Enteritidis
+  590.14011   Saintpaul    Q      136130      32 4912975                 0.221785          Newport                0.165850         Infantis
+  590.15523   Saintpaul    P      148167      24 4692925                 0.197005          Newport                0.001940          Newport
+  590.15557   Saintpaul    P      164799      39 4816603                 0.109330        Saintpaul                0.109330        Saintpaul
+
+bo gen Z:
+    bo_gen     serovar nhom  so_kmer_co  contig  do_dai  d_cung_serovar_gan_nhat serovar_gan_nhat  d_gan_nhat_moi_serovar da_so_5_gan_nhat
+ 590.15818      Anatum    Z      146006      29 4782852                 0.002735           Anatum                0.002735           Anatum
+  58712.80      Anatum    Z      146063      50 4694017                 0.001615           Anatum                0.001615           Anatum
+ 590.14838 Enteritidis    Z      145338      36 4640297                 0.001065        Saintpaul                0.000990      Enteritidis
+ 590.15276 Enteritidis    Z      145085     107 4680268                 0.002000      Enteritidis                0.002000      Enteritidis
+ 590.16068 Enteritidis    Z      145362      23 4696208                 0.000425      Enteritidis                0.000425      Enteritidis
+ 590.16138 Enteritidis    Z      145171      46 4638663                 0.001550      Enteritidis                0.001550      Enteritidis
+149539.886 Enteritidis    Z      145284       1 4686089                 0.002125      Enteritidis                0.002125      Enteritidis
+ 590.12643  Heidelberg    Z       36586      54 4485178                 0.000190       Heidelberg                0.000190        Saintpaul
+ 590.12350    Infantis    Z      141954      45 4730181                 0.001255         Infantis                0.001255         Infantis
+108619.182     Newport    Z      149361      41 4729648                 0.000955          Newport                0.000955          Newport
+108619.181     Newport    Z      149076      46 4729758                 0.000625          Newport                0.000625          Newport
+ 590.13676   Saintpaul    Z      125668      20 4634606                 0.236680        Saintpaul                0.236680         Infantis
+ 590.12900   Saintpaul    Z      145422      27 4697480                 0.197005      Enteritidis                0.000605      Enteritidis
+
+bo gen xa serovar cua chinh minh: Z 2 tren 13, Q va P 14 tren 443 | Fisher mot phia p 0.072
+590.12900 (Saintpaul, 145422 k-mer): gan nhat 590.15189 (Enteritidis, P, 145421 k-mer, 121 k-mer khac); 590.15686 (Enteritidis, P, 145399 k-mer, 139 k-mer khac); 590.14747 (Enteritidis, P, 145406 k-mer, 142 k-mer khac)
+590.12643 (Heidelberg, 36586 k-mer): gan nhat 590.12896 (Heidelberg, P, 36600 k-mer, 38 k-mer khac); 590.13676 (Saintpaul, Z, 125668 k-mer, 98942 k-mer khac); 108619.158 (Newport, P, 134652 k-mer, 106650 k-mer khac)

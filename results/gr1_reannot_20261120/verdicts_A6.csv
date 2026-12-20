@@ -1,0 +1,12 @@
+code,value,passed,rule
+A6_AXO_gia_thuyet,0.7857142857142857,False,>= 0.80 mang blaCTX-M
+A6.1_tb,0.02413594858028077,True,<= 0.05
+A6.1_AXO,0.04081632653061224,True,<= 0.06
+A6.2,0.043807919911207756,True,<= 0.05
+A6.3,0.07564438853143236,True,<= 0.09
+A6.4_me_ra_ngoai_broth,0.0009398496240601503,True,<= 0.015
+A6.4_ap_ra_ngoai_broth,0.012166617635538057,False,<= 0.01
+A6.4_me_vao_Typhimurium,0.0005755428490995843,True,<= 0.015
+A6.4_ap_vao_Typhimurium,0.002733226066700456,True,<= 0.01
+A6.4_me_trong_cohort_ngoai,0.00714998385143289,True,<= 0.015
+A6.4_ap_trong_cohort_ngoai,0.03426365575781942,False,<= 0.01

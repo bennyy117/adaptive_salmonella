@@ -1,0 +1,62 @@
+1167 bo gen | so nut: trung vi 744 (min 663, max 757) | so canh trung vi 17671
+tap nut dung lai: 810 protein, khop so nut cua tung bo gen: co
+   ... AMP xong
+   ... AUG xong
+   ... AXO xong
+   ... CHL xong
+   ... FOX xong
+
+============================== dien tich ROC tren 234 bo gen tap kiem, nhan cua GCN
+thuoc  R_kiem    GCN  S1_so_nut     S5  dong_k300  nut_dinh_danh  accessory  C_S5  C_nut  C_acc  spearman_so_nut_nhan
+  AMP      40 0.7891     0.5701 0.7625     0.9093         0.9228     0.9812  0.03   10.0   10.0               -0.1387
+  AUG      28 0.8346     0.6571 0.7920     0.9095         0.8804     0.9790  0.01    3.0   10.0               -0.1093
+  AXO      14 0.6692     0.4779 0.7490     0.8912         0.9255     1.0000 10.00   10.0    3.0                0.0290
+  CHL      25 0.8478     0.6556 0.8368     0.8908         0.8813     0.9045  0.10    0.3   10.0               -0.1053
+  FOX      14 0.6494     0.4916 0.5659     0.7580         0.8192     0.9649 10.00    1.0   10.0                0.0205
+
+trung binh nam thuoc: {'GCN': 0.758, 'S1_so_nut': 0.5705, 'S5': 0.7412, 'dong_k300': 0.8718, 'nut_dinh_danh': 0.8858, 'accessory': 0.9659}
+
+============================== cham du doan
+BW1 du doan: S5 trung binh it nhat 0,708 -> 0.7412 -> dat
+BW2 du doan: dong hon GCN o it nhat 3 tren 5 -> 5/5 -> dat
+BW3 du doan: nut co dinh danh hon GCN o it nhat 4 tren 5 -> 5/5 -> dat
+BW4 du doan: accessory hon nut co dinh danh it nhat 0,05 -> +0.0801 -> dat
+
+============================== SU THAT TRA DUOC (khong phai du doan): gene khang nao la nut cua do thi GCN
+cot accessory: 18125 | trang thai anh xa: {'no_query_sequence': 16077, 'no_confident_hit': 1229, 'accepted': 812, 'ambiguous_homology': 7}
+cot mang ten gene khang: 35 | trong do la nut (accepted): 3
+   aphA           so bo gen mang 1165 tren 1167 | accepted
+   aadA           so bo gen mang 1165 tren 1167 | accepted
+   aac(6')        so bo gen mang 1154 tren 1167 | accepted
+   tetR(A)        so bo gen mang   97 tren 1167 | no_query_sequence
+   tet(A)         so bo gen mang   94 tren 1167 | no_query_sequence
+   sul2           so bo gen mang   78 tren 1167 | no_query_sequence
+   qacE           so bo gen mang   58 tren 1167 | no_query_sequence
+   aadA1          so bo gen mang   49 tren 1167 | no_query_sequence
+   aph(6)-I       so bo gen mang   48 tren 1167 | no_query_sequence
+   floR           so bo gen mang   44 tren 1167 | no_query_sequence
+   sul1           so bo gen mang   41 tren 1167 | no_query_sequence
+   tet(G)         so bo gen mang   36 tren 1167 | no_query_sequence
+   tetR(G)        so bo gen mang   32 tren 1167 | no_query_sequence
+   tet(B)         so bo gen mang   31 tren 1167 | no_query_sequence
+   tetR(B)        so bo gen mang   30 tren 1167 | no_query_sequence
+   tetC           so bo gen mang   12 tren 1167 | no_query_sequence
+   dfrA12         so bo gen mang    7 tren 1167 | no_query_sequence
+   aph(3')-I      so bo gen mang    7 tren 1167 | no_query_sequence
+   aac(3)-VIa     so bo gen mang    5 tren 1167 | no_query_sequence
+   sul3           so bo gen mang    5 tren 1167 | no_query_sequence
+   qac            so bo gen mang    5 tren 1167 | no_query_sequence
+   dfrA19         so bo gen mang    2 tren 1167 | no_query_sequence
+   oqxB           so bo gen mang    2 tren 1167 | no_query_sequence
+   oqxA           so bo gen mang    2 tren 1167 | no_query_sequence
+   aac(3)         so bo gen mang    2 tren 1167 | no_query_sequence
+   aph(4)-Ia      so bo gen mang    2 tren 1167 | no_query_sequence
+   tet(D)         so bo gen mang    2 tren 1167 | no_query_sequence
+   tetR(D)        so bo gen mang    2 tren 1167 | no_query_sequence
+   aadB           so bo gen mang    2 tren 1167 | no_query_sequence
+   cmlA           so bo gen mang    1 tren 1167 | no_query_sequence
+   mph(E)         so bo gen mang    1 tren 1167 | no_query_sequence
+   aph(3')-II     so bo gen mang    1 tren 1167 | no_query_sequence
+   lnu(F)         so bo gen mang    1 tren 1167 | no_query_sequence
+   blaTEM         so bo gen mang    1 tren 1167 | no_query_sequence
+   aac(3)-IId     so bo gen mang    1 tren 1167 | no_query_sequence

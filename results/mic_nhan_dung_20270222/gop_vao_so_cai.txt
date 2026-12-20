@@ -1,0 +1,15 @@
+  HAG: 0 dong moi, 0 phep thu that, 0 truot, du bao sai 0.00
+     verify_hag.py: TAT CA KHOP
+  HAH: 0 dong moi, 0 phep thu that, 0 truot, du bao sai 0.00
+     verify_hah.py: TAT CA KHOP
+  HAI: 0 dong moi, 0 phep thu that, 0 truot, du bao sai 0.00
+     verify_hai.py: TAT CA KHOP
+  HAL: 0 dong moi, 0 phep thu that, 0 truot, du bao sai 0.00
+     verify_hal.py: TAT CA KHOP
+  HAN: 0 dong moi, 0 phep thu that, 0 truot, du bao sai 0.00
+     verify_han.py: TAT CA KHOP
+  HAM: 17 dong moi, 17 phep thu that, 1 truot, du bao sai 4.35
+     verify_ham.py: TAT CA KHOP
+
+DA GHI 17 dong vao C:\Users\naryl\Downloads\salmonella\salmonella\results\du_doan_tat_ca.csv
+so cai: 972 phep thu that, 309 sai

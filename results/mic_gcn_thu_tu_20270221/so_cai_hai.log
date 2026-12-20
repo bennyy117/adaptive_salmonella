@@ -1,0 +1,11 @@
+  pred_id confidence              outcome                                                                                                 note
+0    HAI1         90                  dat  gcn nang log hop ly giu lai tren 4 / 10 thuoc (can 6 de la manh hon); trung binh -1,0003 -> -1,0786
+1    HAI2         75                truot                         mlp nang log hop ly giu lai tren 6 / 10 thuoc; trung binh -1,0003 -> -1,0040
+2    HAI3         80                  dat                               gcn hon do thi xao giu bac tren 5 / 10 thuoc, chenh trung binh -0,0258
+3    HAI4         75                  dat                                     do thi rong hon gcn tren 7 / 10 thuoc, chenh gcn tru don -0,0942
+4    HAI5         60                  dat                                                do dong thuan gop gcn 0,9359 so voi tuyen tinh 0,9428
+5    HAI6         55                truot                                                                       ti so be rong P1 cua gcn 0,948
+6    HAI7         55                  dat                                   do phu P2 cua gcn cach tuyen tinh khong qua 0,03 tren 8 / 10 thuoc
+7    HAI8         45  khong_phai_phep_thu                  bo sot gop P1 doi 0,0261; gia moi don vi khong xac dinh, duong Hinh 5 du bao -0,011
+8    HAI9         35                truot                                                                       bo sot gop P1 0,1080 -> 0,1341
+9   HAI10         50                truot                                                  tuong quan hang loi theo o gcn voi tang cuong 0,161

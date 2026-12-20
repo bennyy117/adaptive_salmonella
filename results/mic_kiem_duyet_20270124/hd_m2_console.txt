@@ -1,0 +1,32 @@
+amoxicillin/clavulanic acid: EA ky vong 0.9529 / bac lon 0.9721 | trung khoang 0.2272 / 0.8495 | log hop ly rieng -0.6369
+ampicillin: EA ky vong 0.9356 / bac lon 0.8843 | trung khoang 0.3703 / 0.8605 | log hop ly rieng -0.5413
+azithromycin: EA ky vong 0.9896 / bac lon 0.9896 | trung khoang 0.4424 / 0.7072 | log hop ly rieng -0.9469
+cefoxitin: EA ky vong 0.9505 / bac lon 0.9391 | trung khoang 0.3544 / 0.4946 | log hop ly rieng -1.0827
+ceftiofur: EA ky vong 0.9893 / bac lon 0.9893 | trung khoang 0.6442 / 0.7415 | log hop ly rieng -0.7488
+ceftriaxone: EA ky vong 0.9552 / bac lon 0.9773 | trung khoang 0.0239 / 0.9439 | log hop ly rieng -0.2352
+chloramphenicol: EA ky vong 0.9881 / bac lon 0.9690 | trung khoang 0.6327 / 0.6530 | log hop ly rieng -0.8942
+ciprofloxacin: EA ky vong 0.8396 / bac lon 0.8020 | trung khoang 0.4550 / 0.7996 | log hop ly rieng -0.6361
+gentamicin: EA ky vong 0.9636 / bac lon 0.9595 | trung khoang 0.5039 / 0.5742 | log hop ly rieng -1.0320
+nalidixic acid: EA ky vong 0.9779 / bac lon 0.9767 | trung khoang 0.6404 / 0.6410 | log hop ly rieng -0.9714
+streptomycin: EA ky vong 0.8176 / bac lon 0.8036 | trung khoang 0.6363 / 0.7535 | log hop ly rieng -1.4971
+sulfisoxazole: EA ky vong 0.9501 / bac lon 0.9476 | trung khoang 0.4853 / 0.4840 | log hop ly rieng -1.0640
+tetracycline: EA ky vong 0.9833 / bac lon 0.9833 | trung khoang 0.4091 / 0.9332 | log hop ly rieng -0.3709
+trimethoprim/sulfamethoxazole: EA ky vong 0.9851 / bac lon 0.9864 | trung khoang 0.0440 / 0.9498 | log hop ly rieng -0.2097
+
+                        thuoc    n  kiem_duyet  EA_chat_ky_vong  EA_chat_bac_lon  trung_khoang_ky_vong  trung_khoang_bac_lon  log_hop_ly_RIENG
+  amoxicillin/clavulanic acid 1615      0.7418           0.9529           0.9721                0.2272                0.8495           -0.6369
+                   ampicillin 1677      0.8748           0.9356           0.8843                0.3703                0.8605           -0.5413
+                 azithromycin  963      0.0031           0.9896           0.9896                0.4424                0.7072           -0.9469
+                    cefoxitin 1676      0.0561           0.9505           0.9391                0.3544                0.4946           -1.0827
+                    ceftiofur 1675      0.0884           0.9893           0.9893                0.6442                0.7415           -0.7488
+                  ceftriaxone 1675      0.9033           0.9552           0.9773                0.0239                0.9439           -0.2352
+              chloramphenicol 1677      0.0465           0.9881           0.9690                0.6327                0.6530           -0.8942
+                ciprofloxacin 1677      0.8014           0.8396           0.8020                0.4550                0.7996           -0.6361
+                   gentamicin 1677      0.3739           0.9636           0.9595                0.5039                0.5742           -1.0320
+               nalidixic acid 1677      0.0113           0.9779           0.9767                0.6404                0.6410           -0.9714
+                 streptomycin  998      0.4429           0.8176           0.8036                0.6363                0.7535           -1.4971
+                sulfisoxazole 1564      0.3037           0.9501           0.9476                0.4853                0.4840           -1.0640
+                 tetracycline 1677      0.9445           0.9833           0.9833                0.4091                0.9332           -0.3709
+trimethoprim/sulfamethoxazole 1615      0.9579           0.9851           0.9864                0.0440                0.9498           -0.2097
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_kiem_duyet_20270124\hd_m2_rieng.csv

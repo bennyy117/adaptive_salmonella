@@ -1,0 +1,26 @@
+dem 31: 16 du doan, 15 phep thu that, 8 truot, 1 khong phai phep thu
+  do tin trung binh 61.5, ti le dat 0.4667, truot ky vong 5.8, Brier 0.2641
+dem 2 toi 31: 504 phep thu that, 157 truot, do tin trung binh 61.6, ti le dat 0.6885
+  dem sai nhieu nhat: dem 22 voi 17 du doan sai
+
+EV, so o theo trang thai nhom:
+                   o bao nham  o bo sot
+trang_thai                             
+nhom co nhan khac           4        17
+nhom nhat quan              7         0
+nhom rong                  60        12
+
+bon dem co ti le dat thap nhat:
+          n   sai  ti_le_dat
+night                       
+19.0    7.0   4.0     0.4286
+23.0   20.0  11.0     0.4500
+3.0    13.0   7.0     0.4615
+31.0   15.0   8.0     0.4667
+
+EV, phan bo trang thai tren MOI o duoc cham:
+  nhom nhat quan: 0.6554
+  nhom rong: 0.3104
+  nhom co nhan khac: 0.0342
+
+EU, ti le bao nham: cao nhat 0.0426, thap nhat 0.0076, ti so 5.61 lan

@@ -1,0 +1,55 @@
+nua,thuoc,genome,serovar,year,n_ho,trong_ho_gene,ho,agar_dilution,phuong_phap
+kieu_hinh,AMP,28901.823,Newport,2011.0,4,False,blaFOX mph msr sul,False,Broth dilution
+kieu_hinh,AMP,149539.886,Enteritidis,1977.0,0,True,,False,khong ghi
+kieu_hinh,AMP,58712.82,Anatum,2009.0,1,False,dfrA,False,Broth dilution
+kieu_hinh,AMP,58712.80,Anatum,2012.0,0,True,,False,Broth dilution
+kieu_hinh,AXO,192955.369,Kentucky,2010.0,7,False,aac aadA blaTEM gyrA parC sul tet,False,Disk diffusion
+kieu_hinh,AXO,58712.82,Anatum,2009.0,1,False,dfrA,False,Broth dilution
+kieu_hinh,CHL,58712.82,Anatum,2009.0,1,False,dfrA,False,Broth dilution
+kieu_hinh,CHL,58712.80,Anatum,2012.0,0,True,,False,Broth dilution
+kieu_hinh,FIS,611.83,Heidelberg,2012.0,6,False,aac aadA aph blaTEM fosA tet,False,Broth dilution
+kieu_hinh,FIS,149539.895,Enteritidis,1981.0,2,False,aph blaTEM,False,khong ghi
+kieu_hinh,FIS,58712.82,Anatum,2009.0,1,False,dfrA,False,Broth dilution
+kieu_hinh,FIS,58712.80,Anatum,2012.0,0,True,,False,Broth dilution
+kieu_hinh,FIS,108619.182,Newport,2014.0,0,True,,False,Broth dilution
+kieu_hinh,FIS,108619.181,Newport,2013.0,0,True,,False,Broth dilution
+kieu_hinh,FOX,192955.369,Kentucky,2010.0,7,False,aac aadA blaTEM gyrA parC sul tet,False,Disk diffusion
+kieu_hinh,TET,149539.886,Enteritidis,1977.0,0,True,,False,khong ghi
+kieu_hinh,TET,149539.895,Enteritidis,1981.0,2,False,aph blaTEM,False,khong ghi
+kieu_hinh,TET,58712.82,Anatum,2009.0,1,False,dfrA,False,Broth dilution
+kieu_hinh,TET,58712.80,Anatum,2012.0,0,True,,False,Broth dilution
+kieu_hinh,TET,595.150,Infantis,2011.0,3,False,aph dfrA sul,False,Broth dilution
+kieu_hinh,AUG,28901.823,Newport,2011.0,4,False,blaFOX mph msr sul,False,Broth dilution
+MIC,AMP,590.14913,Saintpaul,2004.0,2,False,aph tet,False,
+MIC,AMP,590.12278,Infantis,2015.0,7,False,aac aadA aph floR gyrA sul tet,False,
+MIC,AMP,590.12350,Infantis,2015.0,0,True,,False,
+MIC,AMP,590.14838,Enteritidis,2009.0,0,True,,False,
+MIC,AMP,590.12694,Saintpaul,2009.0,1,False,tet,False,
+MIC,AMP,590.12900,Saintpaul,2012.0,0,True,,False,
+MIC,AMP,590.13986,Saintpaul,2011.0,1,False,tet,False,
+MIC,AXO,590.14845,Saintpaul,2008.0,4,False,aadA ant blaTEM sul,False,
+MIC,AXO,590.15812,Saintpaul,2004.0,4,False,aadA ant blaTEM sul,False,
+MIC,AXO,590.12278,Infantis,2015.0,7,False,aac aadA aph floR gyrA sul tet,False,
+MIC,AXO,590.13318,Saintpaul,2010.0,2,False,blaTEM tet,False,
+MIC,AXO,590.14838,Enteritidis,2009.0,0,True,,False,
+MIC,AXO,590.15276,Enteritidis,2010.0,0,True,,False,
+MIC,FIS,590.14913,Saintpaul,2004.0,2,False,aph tet,False,
+MIC,FIS,590.12643,Heidelberg,2010.0,0,True,,False,
+MIC,FIS,590.14838,Enteritidis,2009.0,0,True,,False,
+MIC,FIS,590.16068,Enteritidis,2008.0,0,True,,False,
+MIC,FIS,590.16138,Enteritidis,2008.0,0,True,,False,
+MIC,FOX,590.14838,Enteritidis,2009.0,0,True,,False,
+MIC,TET,590.14538,Heidelberg,2003.0,4,False,aac aadA fosA sul,False,
+MIC,TET,590.12649,Heidelberg,2005.0,1,False,fosA,False,
+MIC,TET,590.13337,Saintpaul,2003.0,4,False,aadA ant blaTEM sul,False,
+MIC,TET,590.14592,Saintpaul,2005.0,4,False,aadA ant blaTEM sul,False,
+MIC,TET,590.13721,Heidelberg,2005.0,2,False,blaCMY fosA,False,
+MIC,TET,590.15385,Montevideo,2013.0,1,False,fosA,False,
+MIC,TET,590.12579,Anatum,2015.0,1,False,dfrA,False,
+MIC,TET,590.12643,Heidelberg,2010.0,0,True,,False,
+MIC,TET,590.14838,Enteritidis,2009.0,0,True,,False,
+MIC,TET,590.16068,Enteritidis,2008.0,0,True,,False,
+MIC,TET,590.16138,Enteritidis,2008.0,0,True,,False,
+MIC,TET,590.13676,Saintpaul,2005.0,0,True,,False,
+MIC,TET,590.15818,Anatum,2014.0,0,True,,False,
+MIC,TET,590.12900,Saintpaul,2012.0,0,True,,False,

@@ -1,0 +1,62 @@
+=== Bo sot, nam nhanh, in ca nam ===
+                             bo_sot_A  bo_sot_B  bo_sot_C  bo_sot_D  bo_sot_E  n_khang
+thuoc                                                                                 
+amoxicillin/clavulanic acid    0.0139    0.0139    0.0139    0.0139    0.0139      152
+azithromycin                      NaN       NaN       NaN       NaN       NaN        0
+cefoxitin                      0.0214    0.0071    0.0214    0.0071    0.0071      142
+ceftiofur                         NaN       NaN       NaN       NaN       NaN        0
+chloramphenicol                0.5625    0.0469    0.5625    0.0000    0.0000       66
+ciprofloxacin                     NaN       NaN       NaN       NaN       NaN        2
+gentamicin                     0.0157    0.0157    0.0157    0.0157    0.0157      256
+nalidixic acid                 1.0000    0.1111    1.0000    0.3889    0.1111       23
+streptomycin                      NaN       NaN       NaN       NaN       NaN        0
+sulfisoxazole                  0.0136    0.0136    0.0136    0.0136    0.0136      227
+
+=== Ti le dam quyet ===
+                             chac_A  chac_B  chac_C  chac_D  chac_E
+thuoc                                                              
+amoxicillin/clavulanic acid  0.7294  0.7399  0.7276  0.7269  0.7375
+azithromycin                    NaN     NaN     NaN     NaN     NaN
+cefoxitin                    0.9129  0.9111  0.9129  0.8162  0.8156
+ceftiofur                       NaN     NaN     NaN     NaN     NaN
+chloramphenicol              0.9815  0.9612  0.9815  0.9112  0.9106
+ciprofloxacin                0.6583  0.7382  0.8360  0.6583  0.7382
+gentamicin                   0.8104  0.7979  0.8044  0.7883  0.7770
+nalidixic acid               1.0000  0.9821  0.9994  0.9744  0.9684
+streptomycin                    NaN     NaN     NaN     NaN     NaN
+sulfisoxazole                0.8523  0.8523  0.8523  0.7960  0.7960
+
+=== Do phu mot phia ===
+                              phu_A   phu_B   phu_C   phu_D   phu_E
+thuoc                                                              
+amoxicillin/clavulanic acid  0.9839  0.9789  0.9858  0.9839  0.9789
+azithromycin                 0.9034     NaN  0.9034  0.9034     NaN
+cefoxitin                    0.9254  0.9308  0.9254  0.9254  0.9308
+ceftiofur                    0.8203     NaN  0.8155  0.8203     NaN
+chloramphenicol              0.9064  0.9535  0.9064  0.9064  0.9535
+ciprofloxacin                0.9541  0.9040  0.9541  0.9541  0.9040
+gentamicin                   0.9392  0.9302  0.9404  0.9392  0.9302
+nalidixic acid               0.8551  0.8748  0.8557  0.8551  0.8748
+streptomycin                 0.8086     NaN  0.8126  0.8086     NaN
+sulfisoxazole                0.9322  0.9329  0.9329  0.9322  0.9329
+
+NHAT QUAN nhanh A voi dot HQ tren 5 thuoc: lech lon nhat 0.0015  -> KHOP
+
+NHAT QUAN nhanh D voi dot HQ tren 5 thuoc: lech lon nhat 0.0005  -> KHOP
+
+=== CHAN NGHIEM SUY BIEN (ti le dam quyet duoi 0.5) ===
+  nhanh A: loai khong loai thuoc nao
+  nhanh B: loai khong loai thuoc nao
+  nhanh C: loai khong loai thuoc nao
+  nhanh D: loai khong loai thuoc nao
+  nhanh E: loai khong loai thuoc nao
+  con 6 thuoc du CA NAM nhanh (da bo thuoc nao thieu bat ky nhanh nao)
+
+=== CHAM DU DOAN ===
+HS1 B giam bo sot so voi A tren tu 4 thuoc: 3 / 6 -> TRUOT
+     trung binh: A 0.2712  B 0.0347  C 0.2712  D 0.0732  E 0.0269
+HS2 cai tot hon trong B, C VAN cao hon D: 0.0347 vs D 0.0732 -> TRUOT
+HS3 dam quyet cua B thap hon cua D: 0.8741 vs 0.8355 -> TRUOT
+HS4 C hon B ve bo sot: 0.2712 vs 0.0347 -> TRUOT
+HS5 E hon D it nhat 0,02: muc hon +0.0463 -> DAT
+HS6 KHONG PHAI PHEP THU (can tu 8 thuoc co do phu ca A lan B, co 7)

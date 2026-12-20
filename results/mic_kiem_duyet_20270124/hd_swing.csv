@@ -1,0 +1,15 @@
+thuoc,kiem_duyet,EA_chat,EA_khoan,swing
+trimethoprim/sulfamethoxazole,0.958,0.038,0.948,0.91
+tetracycline,0.944,0.383,0.939,0.556
+ceftriaxone,0.903,0.056,0.955,0.899
+ampicillin,0.875,0.46,0.868,0.408
+ciprofloxacin,0.801,0.429,0.809,0.38
+amoxicillin/clavulanic acid,0.742,0.835,0.887,0.052
+streptomycin,0.443,0.722,0.892,0.169
+gentamicin,0.374,0.925,0.925,0.0
+sulfisoxazole,0.304,0.939,0.939,0.0
+ceftiofur,0.088,0.971,0.971,0.0
+cefoxitin,0.056,0.951,0.951,0.0
+chloramphenicol,0.046,0.985,0.985,0.0
+nalidixic acid,0.011,0.958,0.958,0.0
+azithromycin,0.003,0.955,0.955,0.0

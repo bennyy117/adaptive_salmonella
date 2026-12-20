@@ -1,0 +1,31 @@
+     ho cung_mang  n_ho  n_cung  ti_le
+   floR       tet   107     107 1.0000
+   floR       sul   107     106 0.9907
+   floR      aadA   107      71 0.6636
+   floR   blaCARB   107      57 0.5327
+   floR    blaCMY   107      38 0.3551
+    cat       tet     5       3 0.6000
+    cat       sul     5       4 0.8000
+    cat      aadA     5       4 0.8000
+    cat   blaCARB     5       1 0.2000
+    cat    blaCMY     5       0 0.0000
+    cat      floR     5       1 0.2000
+   cmlA       tet     4       3 0.7500
+   cmlA       sul     4       4 1.0000
+   cmlA      aadA     4       4 1.0000
+   cmlA   blaCARB     4       1 0.2500
+   cmlA    blaCMY     4       0 0.0000
+   cmlA      floR     4       2 0.5000
+ blaCMY       tet    66      52 0.7879
+ blaCMY       sul    66      55 0.8333
+ blaCMY      aadA    66       7 0.1061
+ blaCMY   blaCARB    66       0 0.0000
+ blaCMY      floR    66      38 0.5758
+blaCARB       tet    73      58 0.7945
+blaCARB       sul    73      73 1.0000
+blaCARB      aadA    73      58 0.7945
+blaCARB    blaCMY    73       0 0.0000
+blaCARB      floR    73      57 0.7808
+
+so bo gen mang floR: 107; trong do mang tet: 107; mang sul: 106
+nguong cua tep chot truoc CT2 (de phep soat so tim duoc): 0.10

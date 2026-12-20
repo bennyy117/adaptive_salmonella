@@ -1,0 +1,22 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train_families.py:73: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adj = torch.sparse_csr_tensor(torch.from_numpy(np.concatenate(crow).astype(np.int64)),
+mo hinh CHL bo Infantis, bo gen tong hop:
+  chi floR                     (floR): 1.0000
+  floR cong blaCMY             (floR blaCMY): 1.0000
+  floR cong aac aadA           (floR aac aadA): 1.0000
+  ho so Infantis dien hinh     (floR aph sul tet aac aadA): 0.0131
+
+phan thuc: 37 bo gen Infantis that mang floR; them blaCMY lam diem tang o 23 bo gen (0.6216); trung vi 0.0001 len 0.2239
+
+mo hinh AMP bo Infantis, bo gen tong hop:
+  chi blaCTX M            : 0.9995
+  blaCTX M cong blaCMY    : 0.9999
+  chi blaTEM              : 1.0000
+
+============================== cham du doan
+DK1 du doan: chi floR duoi 0,5 -> 1.0000 -> TRUOT
+DK2 du doan: floR cong blaCMY cao hon chi floR it nhat 0,2 -> +0.0000 -> TRUOT
+DK3 du doan: them blaCMY lam tang diem o it nhat 80 phan tram bo gen that -> 0.6216 -> TRUOT
+DK4 du doan: chi blaCTX M duoi 0,5 o mo hinh AMP -> 0.9995 -> TRUOT

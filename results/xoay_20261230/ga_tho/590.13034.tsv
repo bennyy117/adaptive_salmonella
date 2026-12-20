@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR2566903	PRJNA292661	SAMN03894101	Typhimurium		CVM N43829	Salmonella enterica subsp. enterica serovar Typhimurium	CVM N43829	590.13034	doi_chung	SRR2566914
+SRR2566909	PRJNA292661	SAMN03894107	Kentucky		CVM N43835	Salmonella enterica subsp. enterica serovar Kentucky	CVM N43835	590.13034	doi_chung	SRR2566914
+SRR2566912	PRJNA292661	SAMN03894110	Kentucky		CVM N44693	Salmonella enterica subsp. enterica serovar Kentucky	CVM N44693	590.13034	doi_chung	SRR2566914
+SRR2566924	PRJNA292661	SAMN03894122	Infantis		CVM N44705	Salmonella enterica subsp. enterica serovar Infantis	CVM N44705	590.13034	doi_chung	SRR2566914
+SRR2566905	PRJNA292661	SAMN03894103	Typhimurium var. 5-		CVM N43831	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N43831	590.13034	doi_chung	SRR2566914
+SRR2566906	PRJNA292661	SAMN03894104	Typhimurium var. 5-		CVM N43832	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N43832	590.13034	doi_chung	SRR2566914
+SRR2566908	PRJNA292661	SAMN03894106	Enteritidis		CVM N43834	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N43834	590.13034	doi_chung	SRR2566914
+SRR2566922	PRJNA292661	SAMN03894120	Heidelberg		CVM N44703	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44703	590.13034	doi_chung	SRR2566914
+SRR2566913	PRJNA292661	SAMN03894111	Hadar		CVM N44694	Salmonella enterica subsp. enterica serovar Hadar	CVM N44694	590.13034	doi_chung	SRR2566914
+SRR2566917	PRJNA292661	SAMN03894115	Anatum		CVM N44698	Salmonella enterica subsp. enterica serovar Anatum	CVM N44698	590.13034	doi_chung	SRR2566914
+SRR2566921	PRJNA292661	SAMN03894119	Heidelberg		CVM N44702	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44702	590.13034	doi_chung	SRR2566914
+SRR2566925	PRJNA292661	SAMN03894123	Heidelberg		CVM N44706	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44706	590.13034	doi_chung	SRR2566914
+SRR2566902	PRJNA292661	SAMN03894100	Heidelberg		CVM N43828	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N43828	590.13034	doi_chung	SRR2566914
+SRR2566907	PRJNA292661	SAMN03894105	Enteritidis		CVM N43833	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N43833	590.13034	doi_chung	SRR2566914
+SRR2566910	PRJNA292661	SAMN03894108	Hadar		CVM N43836	Salmonella enterica subsp. enterica serovar Hadar	CVM N43836	590.13034	doi_chung	SRR2566914
+SRR2566915	PRJNA292661	SAMN03894113	Heidelberg		CVM N44696	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44696	590.13034	doi_chung	SRR2566914
+SRR2566923	PRJNA292661	SAMN03894121	Enteritidis		CVM N44704	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N44704	590.13034	doi_chung	SRR2566914
+SRR2566926	PRJNA292661	SAMN03894124	Heidelberg		CVM N44707	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44707	590.13034	doi_chung	SRR2566914
+SRR2566904	PRJNA292661	SAMN03894102	Typhimurium var. 5-		CVM N43830	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N43830	590.13034	doi_chung	SRR2566914
+SRR2566911	PRJNA292661	SAMN03894109	Typhimurium var. 5-		CVM N44692	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N44692	590.13034	doi_chung	SRR2566914
+SRR2566914	PRJNA292661	SAMN03894112	Heidelberg		CVM N44695	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44695	590.13034	doi_chung	SRR2566914
+SRR2566916	PRJNA292661	SAMN03894114	Typhimurium var. 5-		CVM N44697	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N44697	590.13034	doi_chung	SRR2566914
+SRR2566918	PRJNA292661	SAMN03894116	Anatum		CVM N44699	Salmonella enterica subsp. enterica serovar Anatum	CVM N44699	590.13034	doi_chung	SRR2566914
+SRR2566919	PRJNA292661	SAMN03894117	Schwarzengrund		CVM N44700	Salmonella enterica subsp. enterica serovar Schwarzengrund	CVM N44700	590.13034	doi_chung	SRR2566914
+SRR2566920	PRJNA292661	SAMN03894118	Heidelberg		CVM N44701	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N44701	590.13034	doi_chung	SRR2566914

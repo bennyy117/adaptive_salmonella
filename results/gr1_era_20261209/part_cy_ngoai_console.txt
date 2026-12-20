@@ -1,0 +1,19 @@
+            mo_hinh thuoc    n   R   k  chong  mo_goi_khong_mang  luat_bi_day_ra  FN_luat  FN_mo
+gop trung binh (CX)   AMP 2121 526 523    472                 51              51       11     60
+gop trung binh (CX)   AUG  428  53  52     51                  1               1        1      1
+gop trung binh (CX)   AXO 1807 177 173    160                 13              13        8     19
+gop trung binh (CX)   CHL 2099  99 105    101                  4               4        2      6
+gop trung binh (CX)   FOX 1797 159 163    163                  0               0        2      2
+      gop tong (DG)   AMP 2121 526 523    416                107             107       11    115
+      gop tong (DG)   AUG  428  53  52     52                  0               0        1      1
+      gop tong (DG)   AXO 1807 177 173    167                  6               6        8     14
+      gop tong (DG)   CHL 2099  99 105    104                  1               1        2      3
+      gop tong (DG)   FOX 1797 159 163    163                  0               0        2      2
+
+gop qua nam thuoc:
+                        k  chong  mo_goi_khong_mang  luat_bi_day_ra  FN_luat  FN_mo     R  ti_chong
+mo_hinh                                                                                            
+gop tong (DG)        1016    902                114             114       24    135  1014    0.8878
+gop trung binh (CX)  1016    947                 69              69       24     88  1014    0.9321
+
+=> o tap kiem noi bo hai tap trung khit (98 tren 98, dot CY); o cohort ngoai ti le chong tut xuong con 0.9321, va mo hinh dung 69 lan goi cho bo gen khong mang ho nao trong danh muc.

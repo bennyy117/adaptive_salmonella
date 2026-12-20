@@ -1,0 +1,8 @@
+thuoc,nhan,luoi,K,s,smax,rmin,so_o,n,n_khang
+amoxicillin/clavulanic acid,quy_uoc,0;1;2;3;4;5;6,7,3,8.0,32,8,1615,152
+chloramphenicol,quy_uoc,1;2;3;4;5;6,6,2,8.0,32,8,1677,66
+sulfisoxazole,quy_uoc,4;5;6;7;8;9,6,4,256.0,512,0,1564,0
+cefoxitin,quy_uoc,0;1;2;3;4;5;6,7,3,8.0,32,8,1676,132
+ciprofloxacin,quy_uoc,-7;-6;-5;-4;-3;-2;-1;0,8,2,0.06,1,8,1677,2
+nalidixic acid,quy_uoc,0;1;2;3;4;5;6;7,8,4,16.0,32,8,1677,23
+gentamicin,quy_uoc,-2;-1;0;1;2;3;4;5,8,4,4.0,16,8,1677,256

@@ -1,0 +1,55 @@
+bo gen ngoai co nhan: 2518
+  BV-BRC 100/2518
+  BV-BRC 200/2518
+  BV-BRC 300/2518
+  BV-BRC 400/2518
+  BV-BRC 500/2518
+  BV-BRC 600/2518
+  BV-BRC 700/2518
+  BV-BRC 800/2518
+  BV-BRC 900/2518
+  BV-BRC 1000/2518
+  BV-BRC 1100/2518
+  BV-BRC 1200/2518
+  BV-BRC 1300/2518
+  BV-BRC 1400/2518
+  BV-BRC 1500/2518
+  BV-BRC 1600/2518
+  BV-BRC 1700/2518
+  BV-BRC 1800/2518
+  BV-BRC 1900/2518
+  BV-BRC 2000/2518
+  BV-BRC 2100/2518
+  BV-BRC 2200/2518
+  BV-BRC 2300/2518
+  BV-BRC 2400/2518
+  BV-BRC 2500/2518
+  BV-BRC 2518/2518
+BV-BRC tra ve 2518 dong; thieu 0 bo gen
+  co biosample_accession: 2518
+  co sra_accession: 2296
+  co completion_date: 1052
+  co sequencing_centers: 391
+  co collection_year: 2463
+  ENA 150/2387
+  ENA 300/2387
+  thu lai 1: HTTPError HTTP Error 500: Internal Server Error
+  ENA 450/2387
+  thu lai 1: HTTPError HTTP Error 500: Internal Server Error
+  ENA 600/2387
+  ENA 750/2387
+  ENA 900/2387
+  thu lai 1: HTTPError HTTP Error 500: Internal Server Error
+  ENA 1050/2387
+  ENA 1200/2387
+  ENA 1350/2387
+  ENA 1500/2387
+  ENA 1650/2387
+  ENA 1800/2387
+  ENA 1950/2387
+  ENA 2100/2387
+  ENA 2250/2387
+  ENA 2387/2387
+ENA tra ve 2210 luot doc cho 2182 BioSample
+nen tang: {'ILLUMINA': 2196, 'PACBIO_SMRT': 13, 'OXFORD_NANOPORE': 1}
+trung tam pho bien: {'CFSAN': 337, 'SUB4022523': 115, 'SUB9427200': 97, 'SUB9427185': 47, 'SUB9430234': 23, 'SUB9430091': 17, 'SUB14221705': 6, 'SUB6907702': 4}

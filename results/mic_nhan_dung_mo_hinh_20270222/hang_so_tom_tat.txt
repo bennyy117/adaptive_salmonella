@@ -1,0 +1,11 @@
+Hang so duoc phep xuat hien trong SUMMARY_VI.md ma KHONG phai ket qua tinh cua dot HAN.
+verify_han.py chi doc cac chuoi so co dau phay; chu thich ben canh chi de nguoi doc.
+
+Nguong chot truoc (PREREGISTRATION_HAN.md):
+0,01 nguong giam bo sot de gia xac dinh
+0,10 alpha cua conformal; cung la bien quanh 0,237 cua HAN10
+0,50 nguong bo o suy bien
+0,90 nguong Pearson cua HAN7
+
+Duong Hinh 5A cu cua ban thao (KET_QUA_GON_EN.md), trich nguyen:
+0,712 0,686

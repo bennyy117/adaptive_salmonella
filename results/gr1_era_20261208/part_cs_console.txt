@@ -1,0 +1,14 @@
+                             size  median    mean
+mo_hinh           bi_bo_sot                      
+CF                0            67  0.5509  0.5808
+                  1            36  0.0404  0.2186
+CL                0            98  0.5251  0.4701
+                  1             5  0.0404  0.1417
+chuan hoa readout 0            68  0.5976  0.5823
+                  1            35  0.0404  0.2053
+
+ban chuan hoa: 35 ca bi bo sot, 68 ca duoc goi; chenh trung vi 0.5572; Mann Whitney mot phia p 0.00000
+phan bo ti le dong o ca bi bo sot: [0.01, 0.01, 0.012, 0.012, 0.012, 0.012, 0.016, 0.023, 0.025, 0.038, 0.038, 0.038, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.064, 0.17, 0.17, 0.17, 0.343, 0.411, 0.413, 0.517, 0.525, 0.525, 0.525, 0.525, 0.551, 0.551, 0.598, 0.598]
+
+============================== cham du doan
+CS1 du doan: chenh trung vi it nhat 0,2 va p duoi 0,05 -> 0.5572, p 0.00000 -> dat

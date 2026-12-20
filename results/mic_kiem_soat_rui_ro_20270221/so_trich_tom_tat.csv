@@ -1,0 +1,184 @@
+mo_ta,nguon,nhanh,tap_o,thuoc,cham,cot,gia_tri,chu_so
+crc_lop_gop_10 o kha thi,tong,crc_lop_gop_10,O_kha_thi,,,n_o,40.0,0
+crc_lop_gop_10 ca khang thu,tong,crc_lop_gop_10,O_kha_thi,,,n_te_R,629.0,0
+crc_lop_gop_10 bo sot,tong,crc_lop_gop_10,O_kha_thi,,,n_bo_sot,98.0,0
+crc_lop_gop_10 vme,tong,crc_lop_gop_10,O_kha_thi,,,vme,0.1558,4
+crc_lop_gop_05 o kha thi,tong,crc_lop_gop_05,O_kha_thi,,,n_o,38.0,0
+crc_lop_gop_05 ca khang thu,tong,crc_lop_gop_05,O_kha_thi,,,n_te_R,611.0,0
+crc_lop_gop_05 bo sot,tong,crc_lop_gop_05,O_kha_thi,,,n_bo_sot,72.0,0
+crc_lop_gop_05 vme,tong,crc_lop_gop_05,O_kha_thi,,,vme,0.1178,4
+crc_lop_chia_10 o kha thi,tong,crc_lop_chia_10,O_kha_thi,,,n_o,32.0,0
+crc_lop_chia_10 ca khang thu,tong,crc_lop_chia_10,O_kha_thi,,,n_te_R,584.0,0
+crc_lop_chia_10 bo sot,tong,crc_lop_chia_10,O_kha_thi,,,n_bo_sot,78.0,0
+crc_lop_chia_10 vme,tong,crc_lop_chia_10,O_kha_thi,,,vme,0.1336,4
+crc_lop_chia_05 o kha thi,tong,crc_lop_chia_05,O_kha_thi,,,n_o,24.0,0
+crc_lop_chia_05 ca khang thu,tong,crc_lop_chia_05,O_kha_thi,,,n_te_R,509.0,0
+crc_lop_chia_05 bo sot,tong,crc_lop_chia_05,O_kha_thi,,,n_bo_sot,41.0,0
+crc_lop_chia_05 vme,tong,crc_lop_chia_05,O_kha_thi,,,vme,0.0806,4
+khuyen_nghi vme,tong,khuyen_nghi,O_tat_ca,,,vme,0.0222,4
+khuyen_nghi chac,tong,khuyen_nghi,O_tat_ca,,,chac,0.7504,4
+khuyen_nghi bo sot,tong,khuyen_nghi,O_tat_ca,,,n_bo_sot,14.0,0
+khuyen_nghi ca khang,tong,khuyen_nghi,O_tat_ca,,,n_te_R,631.0,0
+gop05 amoxicillin/clavulanic acid vme,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid,,vme,0.0329,4
+gop05 amoxicillin/clavulanic acid bo sot,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid,,n_bo_sot,5.0,0
+gop05 amoxicillin/clavulanic acid ca khang,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid,,n_te_R,152.0,0
+gop05 chloramphenicol vme,thuoc,crc_lop_gop_05,O_kha_thi,chloramphenicol,,vme,0.0455,4
+gop05 chloramphenicol bo sot,thuoc,crc_lop_gop_05,O_kha_thi,chloramphenicol,,n_bo_sot,3.0,0
+gop05 chloramphenicol ca khang,thuoc,crc_lop_gop_05,O_kha_thi,chloramphenicol,,n_te_R,66.0,0
+gop05 cefoxitin vme,thuoc,crc_lop_gop_05,O_kha_thi,cefoxitin,,vme,0.2424,4
+gop05 cefoxitin bo sot,thuoc,crc_lop_gop_05,O_kha_thi,cefoxitin,,n_bo_sot,32.0,0
+gop05 cefoxitin ca khang,thuoc,crc_lop_gop_05,O_kha_thi,cefoxitin,,n_te_R,132.0,0
+gop05 gentamicin vme,thuoc,crc_lop_gop_05,O_kha_thi,gentamicin,,vme,0.125,4
+gop05 gentamicin bo sot,thuoc,crc_lop_gop_05,O_kha_thi,gentamicin,,n_bo_sot,32.0,0
+gop05 gentamicin ca khang,thuoc,crc_lop_gop_05,O_kha_thi,gentamicin,,n_te_R,256.0,0
+gop05 nalidixic ca khang,thuoc,crc_lop_gop_05,O_kha_thi,nalidixic acid,,n_te_R,5.0,0
+cefoxitin Heidelberg gop05 bo sot,o,crc_lop_gop_05,,cefoxitin,Heidelberg,n_bo_sot,30.0,0
+cefoxitin Heidelberg ca khang,o,crc_lop_gop_05,,cefoxitin,Heidelberg,n_te_R,33.0,0
+cefoxitin Heidelberg lambda gop05,o,crc_lop_gop_05,,cefoxitin,Heidelberg,lam,0.0402,4
+cefoxitin Heidelberg goi,o,crc_lop_gop_05,,cefoxitin,Heidelberg,n_goi,338.0,0
+cefoxitin Heidelberg so bo gen,o,crc_lop_gop_05,,cefoxitin,Heidelberg,n_te,342.0,0
+cefoxitin Heidelberg q phu_gop_10,o,phu_gop_10,,cefoxitin,Heidelberg,lam,0.6436,4
+cefoxitin Heidelberg phu bo sot,o,phu_gop_10,,cefoxitin,Heidelberg,n_bo_sot,0.0,0
+cefoxitin Heidelberg c,o,crc_lop_gop_05,,cefoxitin,Heidelberg,c,4.0,0
+cefoxitin Heidelberg ca khang hieu chuan,o,crc_lop_gop_05,,cefoxitin,Heidelberg,n_hc_R,99.0,0
+gentamicin Saintpaul gop05 bo sot,o,crc_lop_gop_05,,gentamicin,Saintpaul,n_bo_sot,25.0,0
+gentamicin Saintpaul ca khang,o,crc_lop_gop_05,,gentamicin,Saintpaul,n_te_R,78.0,0
+gentamicin Saintpaul lambda gop05,o,crc_lop_gop_05,,gentamicin,Saintpaul,lam,0.2104,4
+gentamicin Saintpaul gop10 bo sot,o,crc_lop_gop_10,,gentamicin,Saintpaul,n_bo_sot,34.0,0
+gentamicin Saintpaul phu bo sot,o,phu_gop_10,,gentamicin,Saintpaul,n_bo_sot,2.0,0
+m nho nhat ca bo sot cefoxitin Heidelberg,m_bo,crc_lop_gop_05,,cefoxitin,Heidelberg,min,0.065,3
+m lon nhat ca bo sot cefoxitin Heidelberg,m_bo,crc_lop_gop_05,,cefoxitin,Heidelberg,max,0.23,2
+hieu chuan amoxicillin/clavulanic acid,hc_thu,crc_lop_gop_05,,amoxicillin/clavulanic acid,,vme_hieu_chuan,0.0329,4
+thu amoxicillin/clavulanic acid,hc_thu,crc_lop_gop_05,,amoxicillin/clavulanic acid,,vme_thu,0.0329,4
+hieu chuan chloramphenicol,hc_thu,crc_lop_gop_05,,chloramphenicol,,vme_hieu_chuan,0.0043,4
+thu chloramphenicol,hc_thu,crc_lop_gop_05,,chloramphenicol,,vme_thu,0.0455,4
+hieu chuan gentamicin,hc_thu,crc_lop_gop_05,,gentamicin,,vme_hieu_chuan,0.0379,4
+thu gentamicin,hc_thu,crc_lop_gop_05,,gentamicin,,vme_thu,0.125,4
+hieu chuan cefoxitin,hc_thu,crc_lop_gop_05,,cefoxitin,,vme_hieu_chuan,0.0271,4
+thu cefoxitin,hc_thu,crc_lop_gop_05,,cefoxitin,,vme_thu,0.2424,4
+crc_lop_gop_05 tong bo sot,vuot,crc_lop_gop_05,,,,tong_bo,72.0,0
+crc_lop_gop_05 bo sot vuot moi ca khang hieu chuan,vuot,crc_lop_gop_05,,,,vuot_bo,5.0,0
+phu_gop_10 tong bo sot,vuot,phu_gop_10,,,,tong_bo,17.0,0
+phu_gop_10 bo sot vuot moi ca khang hieu chuan,vuot,phu_gop_10,,,,vuot_bo,7.0,0
+trung vi q phu_gop_10 cefoxitin,trung_vi_lam,phu_gop_10,,cefoxitin,,lam,0.6976,4
+ca hai 10 so o,ca_hai,crc_lop_chia_10,10,,,n_o,32.0,0
+ca hai 10 ca khang,ca_hai,crc_lop_chia_10,10,,,n_te_R,584.0,0
+ca hai 10 vme chia,ca_hai,crc_lop_chia_10,10,,,vme,0.1336,4
+ca hai 10 bo sot chia,ca_hai,crc_lop_chia_10,10,,,n_bo_sot,78.0,0
+ca hai 10 chac chia,ca_hai,crc_lop_chia_10,10,,,chac,0.917,4
+ca hai 10 vme gop,ca_hai,crc_lop_gop_10,10,,,vme,0.1644,4
+ca hai 10 bo sot gop,ca_hai,crc_lop_gop_10,10,,,n_bo_sot,96.0,0
+ca hai 10 chac gop,ca_hai,crc_lop_gop_10,10,,,chac,0.8818,4
+ca hai 05 so o,ca_hai,crc_lop_chia_05,05,,,n_o,24.0,0
+ca hai 05 ca khang,ca_hai,crc_lop_chia_05,05,,,n_te_R,509.0,0
+ca hai 05 vme chia,ca_hai,crc_lop_chia_05,05,,,vme,0.0806,4
+ca hai 05 bo sot chia,ca_hai,crc_lop_chia_05,05,,,n_bo_sot,41.0,0
+ca hai 05 chac chia,ca_hai,crc_lop_chia_05,05,,,chac,0.5515,4
+ca hai 05 vme gop,ca_hai,crc_lop_gop_05,05,,,vme,0.0766,4
+ca hai 05 bo sot gop,ca_hai,crc_lop_gop_05,05,,,n_bo_sot,39.0,0
+ca hai 05 chac gop,ca_hai,crc_lop_gop_05,05,,,chac,0.8426,4
+crc_bien_chia_10 vme,tong,crc_bien_chia_10,O_tat_ca,,,vme,0.7908,4
+crc_bien_chia_10 chac,tong,crc_bien_chia_10,O_tat_ca,,,chac,0.9865,4
+crc_bien_gop_10 vme,tong,crc_bien_gop_10,O_tat_ca,,,vme,0.8621,4
+crc_bien_gop_10 chac,tong,crc_bien_gop_10,O_tat_ca,,,chac,0.9909,4
+crc_bien_chia_05 vme,tong,crc_bien_chia_05,O_tat_ca,,,vme,0.5277,4
+crc_bien_gop_05 vme,tong,crc_bien_gop_05,O_tat_ca,,,vme,0.4564,4
+cefoxitin rui ro bien,thuoc,crc_bien_gop_05,O_tat_ca,cefoxitin,,rr,0.0525,4
+gop05 tren 48 o vme,tong,crc_lop_gop_05,O_tat_ca,,,vme,0.1141,4
+gop05 tren 48 o chac,tong,crc_lop_gop_05,O_tat_ca,,,chac,0.6006,4
+gop05 o kha thi vme_kn,tong,crc_lop_gop_05,O_kha_thi,,,vme_kn,0.0196,4
+gop05 o kha thi chac,tong,crc_lop_gop_05,O_kha_thi,,,chac,0.7644,4
+gop05 o kha thi chac_kn,tong,crc_lop_gop_05,O_kha_thi,,,chac_kn,0.807,4
+gop05 o kha thi vme_nen,tong,crc_lop_gop_05,O_kha_thi,,,vme_nen,0.0966,4
+gop05 o kha thi chac_nen,tong,crc_lop_gop_05,O_kha_thi,,,chac_nen,0.8844,4
+ba thuoc lon chac,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid+cefoxitin+gentamicin,,chac,0.85,4
+ba thuoc lon chac_kn,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid+cefoxitin+gentamicin,,chac_kn,0.7397,4
+ba thuoc lon vme,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid+cefoxitin+gentamicin,,vme,0.1278,4
+ba thuoc lon vme_kn,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid+cefoxitin+gentamicin,,vme_kn,0.0167,4
+nalidixic chac,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,chac,0.3655,4
+nalidixic chac_kn,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,chac_kn,0.9296,4
+nalidixic vme,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,vme,0.0435,4
+nalidixic vme_kn,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,vme_kn,0.1739,4
+nalidixic n_bo_sot,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,n_bo_sot,1.0,0
+nalidixic n_bo_sot_kn,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,n_bo_sot_kn,4.0,0
+nalidixic n_te_R,thuoc,crc_lop_gop_10,O_kha_thi,nalidixic acid,,n_te_R,23.0,0
+hinh5 phu_gop_10 ti so rong,tong,phu_gop_10,O_tat_ca,,,ti_so_rong,1.0307,4
+hinh5 phu_gop_10 vme,tong,phu_gop_10,O_tat_ca,,,vme,0.0269,4
+hinh5 phu_gop_10 chac,tong,phu_gop_10,O_tat_ca,,,chac,0.8558,4
+hinh5 phu_gop_10 gia,tong,phu_gop_10,O_tat_ca,,,gia,0.1593,4
+hinh5 phu_chia_10 ti so rong,tong,phu_chia_10,O_tat_ca,,,ti_so_rong,1.0375,4
+hinh5 phu_chia_10 vme,tong,phu_chia_10,O_tat_ca,,,vme,0.038,4
+hinh5 phu_chia_10 chac,tong,phu_chia_10,O_tat_ca,,,chac,0.8539,4
+hinh5 phu_chia_10 gia,tong,phu_chia_10,O_tat_ca,,,gia,0.2022,4
+hinh5 phu_chia_05 ti so rong,tong,phu_chia_05,O_tat_ca,,,ti_so_rong,1.2136,4
+hinh5 phu_chia_05 vme,tong,phu_chia_05,O_tat_ca,,,vme,0.0285,4
+hinh5 phu_chia_05 chac,tong,phu_chia_05,O_tat_ca,,,chac,0.7825,4
+hinh5 phu_chia_05 gia,tong,phu_chia_05,O_tat_ca,,,gia,0.9329,4
+hinh5 phu_gop_05 ti so rong,tong,phu_gop_05,O_tat_ca,,,ti_so_rong,1.2302,4
+hinh5 phu_gop_05 vme,tong,phu_gop_05,O_tat_ca,,,vme,0.0238,4
+hinh5 phu_gop_05 chac,tong,phu_gop_05,O_tat_ca,,,chac,0.7615,4
+hinh5 phu_gop_05 gia,tong,phu_gop_05,O_tat_ca,,,gia,1.0989,4
+hinh5 khuyen_nghi ti so rong,tong,khuyen_nghi,O_tat_ca,,,ti_so_rong,1.2621,4
+hinh5 khuyen_nghi gia,tong,khuyen_nghi,O_tat_ca,,,gia,1.1911,4
+hinh5 crc_lop_gop_05 ti so rong,tong,crc_lop_gop_05,O_tat_ca,,,ti_so_rong,1.3305,4
+hinh5 crc_lop_gop_05 gia,tong,crc_lop_gop_05,O_tat_ca,,,gia,28.46,2
+hinh5 crc_lop_chia_05 ti so rong,tong,crc_lop_chia_05,O_tat_ca,,,ti_so_rong,1.8675,4
+hinh5 crc_lop_chia_05 vme,tong,crc_lop_chia_05,O_tat_ca,,,vme,0.065,4
+hinh5 crc_lop_chia_05 chac,tong,crc_lop_chia_05,O_tat_ca,,,chac,0.2618,4
+hinh5 crc_lop_chia_05 gia,tong,crc_lop_chia_05,O_tat_ca,,,gia,10.39,2
+hinh5 crc_lop_gop_10 ti so rong,tong,crc_lop_gop_10,O_tat_ca,,,ti_so_rong,1.1773,4
+hinh5 crc_lop_gop_10 vme,tong,crc_lop_gop_10,O_tat_ca,,,vme,0.1553,4
+hinh5 crc_lop_gop_10 chac,tong,crc_lop_gop_10,O_tat_ca,,,chac,0.6681,4
+hinh5 crc_lop_chia_10 ti so rong,tong,crc_lop_chia_10,O_tat_ca,,,ti_so_rong,1.2895,4
+hinh5 crc_lop_chia_10 vme,tong,crc_lop_chia_10,O_tat_ca,,,vme,0.1236,4
+hinh5 crc_lop_chia_10 chac,tong,crc_lop_chia_10,O_tat_ca,,,chac,0.6202,4
+nen vme,tong,nen,O_tat_ca,,,vme,0.1236,4
+nen chac,tong,nen,O_tat_ca,,,chac,0.8712,4
+Spearman HAH7,rho,,,,,rho,0.964,3
+mondrian amoxicillin/clavulanic acid crc,thuoc,crc_lop_gop_05,O_kha_thi,amoxicillin/clavulanic acid,,n_bo_sot,5.0,0
+mondrian amoxicillin/clavulanic acid phu,thuoc,phu_gop_10,O_tat_ca,amoxicillin/clavulanic acid,,n_bo_sot,3.0,0
+mondrian cefoxitin crc,thuoc,crc_lop_gop_05,O_kha_thi,cefoxitin,,n_bo_sot,32.0,0
+mondrian cefoxitin phu,thuoc,phu_gop_10,O_tat_ca,cefoxitin,,n_bo_sot,2.0,0
+mondrian gentamicin crc,thuoc,crc_lop_gop_05,O_kha_thi,gentamicin,,n_bo_sot,32.0,0
+mondrian gentamicin phu,thuoc,phu_gop_10,O_tat_ca,gentamicin,,n_bo_sot,5.0,0
+mondrian chloramphenicol crc,thuoc,crc_lop_gop_05,O_kha_thi,chloramphenicol,,n_bo_sot,3.0,0
+mondrian chloramphenicol phu,thuoc,phu_gop_10,O_tat_ca,chloramphenicol,,n_bo_sot,3.0,0
+m ca bo sot chloramphenicol,m_bo,crc_lop_gop_05,,chloramphenicol,Heidelberg,max,0.8539,4
+m ca bo sot chloramphenicol nho nhat,m_bo,crc_lop_gop_05,,chloramphenicol,Heidelberg,min,0.8539,4
+m ca khang hieu chuan cao nhat chloramphenicol Heidelberg,m_hc_max,,,chloramphenicol,Heidelberg,,0.0583,4
+chloramphenicol Heidelberg q phu,o,phu_gop_10,,chloramphenicol,Heidelberg,lam,0.4296,4
+chloramphenicol Heidelberg lambda gop05,o,crc_lop_gop_05,,chloramphenicol,Heidelberg,lam,0.0398,4
+trung vi lambda gop05 chloramphenicol,trung_vi_lam,crc_lop_gop_05,,chloramphenicol,,lam,0.8179,4
+trung vi q phu_gop_10 chloramphenicol,trung_vi_lam,phu_gop_10,,chloramphenicol,,lam,0.464,4
+"0,015 gop n_o",tong,crc_lop_gop_015,O_kha_thi,,,n_o,28.0,0
+"0,015 gop n_te_R",tong,crc_lop_gop_015,O_kha_thi,,,n_te_R,540.0,0
+"0,015 gop vme",tong,crc_lop_gop_015,O_kha_thi,,,vme,0.013,4
+"0,015 gop n_bo_sot",tong,crc_lop_gop_015,O_kha_thi,,,n_bo_sot,7.0,0
+"0,015 gop chac",tong,crc_lop_gop_015,O_kha_thi,,,chac,0.5437,4
+"0,015 gop chac_kn",tong,crc_lop_gop_015,O_kha_thi,,,chac_kn,0.7784,4
+"0,015 gop vme_kn",tong,crc_lop_gop_015,O_kha_thi,,,vme_kn,0.0167,4
+"0,015 amox chac",thuoc,crc_lop_gop_015,O_tat_ca,amoxicillin/clavulanic acid,,chac,0.252,4
+"0,015 chia so o",tong,crc_lop_chia_015,O_kha_thi,,,n_o,2.0,0
+nhan sulfisoxazole lech,nhan,,,sulfisoxazole,,lech,227.0,0
+nhan cefoxitin lech,nhan,,,cefoxitin,,lech,10.0,0
+nhan sulfisoxazole quy_uoc,nhan,,,sulfisoxazole,,quy_uoc,0.0,0
+nhan sulfisoxazole kiem_duyet,nhan,,,sulfisoxazole,,kiem_duyet,227.0,0
+nhan cefoxitin quy_uoc,nhan,,,cefoxitin,,quy_uoc,132.0,0
+nhan cefoxitin kiem_duyet,nhan,,,cefoxitin,,kiem_duyet,142.0,0
+phu sulfisoxazole khuyen_nghi vme,phu,khuyen_nghi,,sulfisoxazole,,vme,0.022,4
+phu sulfisoxazole khuyen_nghi n_bo_sot,phu,khuyen_nghi,,sulfisoxazole,,n_bo_sot,5.0,0
+phu sulfisoxazole khuyen_nghi n_te_R,phu,khuyen_nghi,,sulfisoxazole,,n_te_R,227.0,0
+phu sulfisoxazole khuyen_nghi chac,phu,khuyen_nghi,,sulfisoxazole,,chac,0.8165,4
+phu cefoxitin khuyen_nghi vme,phu,khuyen_nghi,,cefoxitin,,vme,0.0141,4
+phu cefoxitin khuyen_nghi n_bo_sot,phu,khuyen_nghi,,cefoxitin,,n_bo_sot,2.0,0
+phu cefoxitin khuyen_nghi n_te_R,phu,khuyen_nghi,,cefoxitin,,n_te_R,142.0,0
+phu sulfisoxazole crc_lop_gop_05 vme,phu,crc_lop_gop_05,,sulfisoxazole,,vme,0.1542,4
+phu sulfisoxazole crc_lop_gop_05 n_bo_sot,phu,crc_lop_gop_05,,sulfisoxazole,,n_bo_sot,35.0,0
+phu cefoxitin crc_lop_gop_05 vme,phu,crc_lop_gop_05,,cefoxitin,,vme,0.2394,4
+phu cefoxitin crc_lop_gop_05 n_bo_sot,phu,crc_lop_gop_05,,cefoxitin,,n_bo_sot,34.0,0
+D3 trung binh theo thuoc,d3,,,,,,0.3322,4
+nen chloramphenicol,thuoc,nen,O_tat_ca,chloramphenicol,,vme,0.5758,4
+nen nalidixic,thuoc,nen,O_tat_ca,nalidixic acid,,vme,1.0,4
+cham so_thu,du_bao,,,,,so_thu,10.0,0
+cham so_sai,du_bao,,,,,so_sai,3.0,0
+cham du_bao,du_bao,,,,,du_bao,3.55,2

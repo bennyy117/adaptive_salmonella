@@ -1,0 +1,44 @@
+dong cua luot mot so voi danh muc goc: [('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'ant', 'them'), ('GEN', 'aph', 'bo')]
+dong luot hai them so voi luot mot: khong co
+
+tap don cua ant cho GEN sau luot mot: 39 bo gen, 36 khang, p_don 0.923
+            bo_gen  khang
+serovar                  
+Heidelberg      11   10.0
+Infantis         4    4.0
+Saintpaul       24   22.0
+  chi nhan suy tu MIC: 33 bo gen, 31 khang
+AT2 du doan: tap don cua ant sau luot mot tu 40 bo gen -> 39 -> TRUOT
+
+============================== bo tung serovar, do mot luot so voi do hai luot
+    serovar  sai_goc  sai_mot_luot  sai_hai_luot  ant_mot_luot  ant_hai_luot  dong_hai_luot
+     Anatum       35            32            32          True          True              4
+Enteritidis       89            33            33          True          True              4
+ Heidelberg       81            16            16          True          True              4
+   Infantis       80            28            28          True          True              4
+   Kentucky      177             5             5          True          True              4
+ Montevideo       25            20            20          True          True              4
+    Newport       48             6             6          True          True              4
+  Saintpaul       63            44            24         False          True              4
+gop: goc 598 | mot luot 184 | hai luot 164 | trong mau 164 (danh muc sua) / 164 (hai luot tren toan bo)
+AT1 du doan: o lan bo Saintpaul, do hai luot de nghi them ant vao GEN -> True -> dat
+AT3 du doan: do hai luot khong de nghi dong nao ngoai nam dong da biet -> dong la: khong co -> dat
+
+============================== AT4 them blaFOX vao AMP va AUG
+  ngoai AMP: bo sot 11 -> 10 | bao nham 8 -> 8
+  ngoai AUG: bo sot 1 -> 0 | bao nham 0 -> 0
+  ngoai: 1 bo gen mang blaFOX
+    28901.823 | {'AMP': 1, 'AUG': 1, 'AXO': 1, 'FOX': 1} | ho: blaFOX mph msr sul
+  noi bo AMP: bo sot 12 -> 12 | bao nham 2 -> 2
+  noi bo AUG: bo sot 5 -> 4 | bao nham 0 -> 0
+  noi bo: 1 bo gen mang blaFOX
+    GCA_006502515.1_PDT000247424.2 | {'AMP': 1, 'AUG': 1, 'AXO': 1, 'FOX': 1} | ho: aadA ant blaCARB blaFOX cat cmlA dfrA mph msr qnr sul
+AT4 du doan: bo sot giam it nhat 1, bao nham tang khong qua 1, gop hai cohort -> bo sot -3, bao nham +0 -> dat
+
+============================== HAU NGHIEM, khong cham: tap don cua ant tinh theo chung (gop ban trung BioSample)
+            khoa  chung  chung_khang
+serovar                             
+Heidelberg    11      8            7
+Infantis       4      2            2
+Saintpaul     24     24           22
+tong: 39 khoa, 34 chung, 31 chung khang

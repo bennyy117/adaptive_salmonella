@@ -1,0 +1,13 @@
+1129 bo gen, 9 dac trung, 21 ca duong
+dac trung: ['asm_stats_length_bp', 'asm_stats_length_bp_z', 'asm_stats_n_contig', 'asm_stats_n_contig_z', 'asm_stats_contig_n50', 'asm_stats_contig_n50_z', 'co_nhom_sinh_doi', 'co_cum_k150', 'so_allele']
+
+dien tich ROC CV long nhau: 0.7510; doi chung hoan vi 200 lan: trung vi 0.4810, phan vi 95 0.6201
+o ngan sach 5 phan tram (56 bo gen): bat duoc 4 tren 21 ca bo sot
+
+============================== cham du doan
+EC1 du doan: dien tich ROC duoi 0,75 -> 0.7510 -> TRUOT
+EC2 du doan: cao hon phan vi 95 cua hoan vi -> 0.7510 so 0.6201 -> dat
+EC3 du doan: khong cao hon dac trung tot nhat cua EB qua 0,05 -> 0.7510 so 0.7606 -> dat
+EC4 du doan: o ngan sach 5 phan tram bat duoc duoi mot nua -> 4 tren 21 -> dat
+
+[exited with code 0]

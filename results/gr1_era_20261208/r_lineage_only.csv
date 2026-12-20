@@ -1,0 +1,113 @@
+dac_trung,thuoc,thoi_ky,nhanh,R,FN,FP,TP,bo_sot
+accessory 4.073 cot,AMP,cu,ngau nhien,97,14,6,83,0.1443
+accessory 4.073 cot,AMP,cu,khac thoi ky,97,27,3,70,0.2784
+accessory 4.073 cot,AMP,moi,ngau nhien,102,19,11,83,0.1863
+accessory 4.073 cot,AMP,moi,khac thoi ky,102,20,13,82,0.1961
+accessory 4.073 cot,AUG,cu,ngau nhien,27,7,3,20,0.2593
+accessory 4.073 cot,AUG,cu,khac thoi ky,27,13,2,14,0.4815
+accessory 4.073 cot,AUG,moi,ngau nhien,44,9,1,35,0.2045
+accessory 4.073 cot,AUG,moi,khac thoi ky,44,7,4,37,0.1591
+accessory 4.073 cot,AXO,cu,ngau nhien,26,4,0,22,0.1538
+accessory 4.073 cot,AXO,cu,khac thoi ky,26,12,0,14,0.4615
+accessory 4.073 cot,AXO,moi,ngau nhien,45,8,4,37,0.1778
+accessory 4.073 cot,AXO,moi,khac thoi ky,45,9,7,36,0.2
+accessory 4.073 cot,CHL,cu,ngau nhien,49,9,5,40,0.1837
+accessory 4.073 cot,CHL,cu,khac thoi ky,49,11,4,38,0.2245
+accessory 4.073 cot,CHL,moi,ngau nhien,66,7,5,59,0.1061
+accessory 4.073 cot,CHL,moi,khac thoi ky,66,11,6,55,0.1667
+accessory 4.073 cot,FIS,cu,ngau nhien,100,10,3,90,0.1
+accessory 4.073 cot,FIS,cu,khac thoi ky,100,16,3,84,0.16
+accessory 4.073 cot,FIS,moi,ngau nhien,107,15,7,92,0.1402
+accessory 4.073 cot,FIS,moi,khac thoi ky,107,13,16,94,0.1215
+accessory 4.073 cot,FOX,cu,ngau nhien,21,5,2,16,0.2381
+accessory 4.073 cot,FOX,cu,khac thoi ky,21,9,1,12,0.4286
+accessory 4.073 cot,FOX,moi,ngau nhien,42,8,5,34,0.1905
+accessory 4.073 cot,FOX,moi,khac thoi ky,42,7,4,35,0.1667
+accessory 4.073 cot,TET,cu,ngau nhien,93,12,5,81,0.129
+accessory 4.073 cot,TET,cu,khac thoi ky,93,21,6,72,0.2258
+accessory 4.073 cot,TET,moi,ngau nhien,102,17,14,85,0.1667
+accessory 4.073 cot,TET,moi,khac thoi ky,102,17,37,85,0.1667
+chi dong K150,AMP,cu,ngau nhien,97,35,9,62,0.3608
+chi dong K150,AMP,cu,khac thoi ky,97,35,9,62,0.3608
+chi dong K150,AMP,moi,ngau nhien,102,40,10,62,0.3922
+chi dong K150,AMP,moi,khac thoi ky,102,40,8,62,0.3922
+chi dong K150,AUG,cu,ngau nhien,27,17,15,10,0.6296
+chi dong K150,AUG,cu,khac thoi ky,27,11,17,16,0.4074
+chi dong K150,AUG,moi,ngau nhien,44,24,14,20,0.5455
+chi dong K150,AUG,moi,khac thoi ky,44,44,0,0,1.0
+chi dong K150,AXO,cu,ngau nhien,26,13,16,13,0.5
+chi dong K150,AXO,cu,khac thoi ky,26,10,17,16,0.3846
+chi dong K150,AXO,moi,ngau nhien,45,27,13,18,0.6
+chi dong K150,AXO,moi,khac thoi ky,45,45,0,0,1.0
+chi dong K150,CHL,cu,ngau nhien,49,23,12,26,0.4694
+chi dong K150,CHL,cu,khac thoi ky,49,23,12,26,0.4694
+chi dong K150,CHL,moi,ngau nhien,66,47,7,19,0.7121
+chi dong K150,CHL,moi,khac thoi ky,66,47,7,19,0.7121
+chi dong K150,FIS,cu,ngau nhien,100,37,8,63,0.37
+chi dong K150,FIS,cu,khac thoi ky,100,35,8,65,0.35
+chi dong K150,FIS,moi,ngau nhien,107,39,8,68,0.3645
+chi dong K150,FIS,moi,khac thoi ky,107,44,9,63,0.4112
+chi dong K150,FOX,cu,ngau nhien,21,19,7,2,0.9048
+chi dong K150,FOX,cu,khac thoi ky,21,7,16,14,0.3333
+chi dong K150,FOX,moi,ngau nhien,42,32,9,10,0.7619
+chi dong K150,FOX,moi,khac thoi ky,42,42,0,0,1.0
+chi dong K150,TET,cu,ngau nhien,93,39,18,54,0.4194
+chi dong K150,TET,cu,khac thoi ky,93,39,18,54,0.4194
+chi dong K150,TET,moi,ngau nhien,102,43,17,59,0.4216
+chi dong K150,TET,moi,khac thoi ky,102,47,17,55,0.4608
+chi dong K300,AMP,cu,ngau nhien,97,44,4,53,0.4536
+chi dong K300,AMP,cu,khac thoi ky,97,49,3,48,0.5052
+chi dong K300,AMP,moi,ngau nhien,102,53,5,49,0.5196
+chi dong K300,AMP,moi,khac thoi ky,102,56,4,46,0.549
+chi dong K300,AUG,cu,ngau nhien,27,20,2,7,0.7407
+chi dong K300,AUG,cu,khac thoi ky,27,20,2,7,0.7407
+chi dong K300,AUG,moi,ngau nhien,44,23,4,21,0.5227
+chi dong K300,AUG,moi,khac thoi ky,44,23,4,21,0.5227
+chi dong K300,AXO,cu,ngau nhien,26,19,2,7,0.7308
+chi dong K300,AXO,cu,khac thoi ky,26,19,2,7,0.7308
+chi dong K300,AXO,moi,ngau nhien,45,23,3,22,0.5111
+chi dong K300,AXO,moi,khac thoi ky,45,23,3,22,0.5111
+chi dong K300,CHL,cu,ngau nhien,49,20,11,29,0.4082
+chi dong K300,CHL,cu,khac thoi ky,49,43,3,6,0.8776
+chi dong K300,CHL,moi,ngau nhien,66,39,12,27,0.5909
+chi dong K300,CHL,moi,khac thoi ky,66,57,5,9,0.8636
+chi dong K300,FIS,cu,ngau nhien,100,47,4,53,0.47
+chi dong K300,FIS,cu,khac thoi ky,100,51,4,49,0.51
+chi dong K300,FIS,moi,ngau nhien,107,52,4,55,0.486
+chi dong K300,FIS,moi,khac thoi ky,107,61,5,46,0.5701
+chi dong K300,FOX,cu,ngau nhien,21,14,2,7,0.6667
+chi dong K300,FOX,cu,khac thoi ky,21,14,2,7,0.6667
+chi dong K300,FOX,moi,ngau nhien,42,21,4,21,0.5
+chi dong K300,FOX,moi,khac thoi ky,42,42,0,0,1.0
+chi dong K300,TET,cu,ngau nhien,93,44,12,49,0.4731
+chi dong K300,TET,cu,khac thoi ky,93,53,12,40,0.5699
+chi dong K300,TET,moi,ngau nhien,102,53,11,49,0.5196
+chi dong K300,TET,moi,khac thoi ky,102,63,12,39,0.6176
+ho gene 30 cot,AMP,cu,ngau nhien,97,13,2,84,0.134
+ho gene 30 cot,AMP,cu,khac thoi ky,97,17,2,80,0.1753
+ho gene 30 cot,AMP,moi,ngau nhien,102,6,2,96,0.0588
+ho gene 30 cot,AMP,moi,khac thoi ky,102,6,2,96,0.0588
+ho gene 30 cot,AUG,cu,ngau nhien,27,2,0,25,0.0741
+ho gene 30 cot,AUG,cu,khac thoi ky,27,2,0,25,0.0741
+ho gene 30 cot,AUG,moi,ngau nhien,44,3,0,41,0.0682
+ho gene 30 cot,AUG,moi,khac thoi ky,44,9,0,35,0.2045
+ho gene 30 cot,AXO,cu,ngau nhien,26,1,0,25,0.0385
+ho gene 30 cot,AXO,cu,khac thoi ky,26,1,0,25,0.0385
+ho gene 30 cot,AXO,moi,ngau nhien,45,4,0,41,0.0889
+ho gene 30 cot,AXO,moi,khac thoi ky,45,4,0,41,0.0889
+ho gene 30 cot,CHL,cu,ngau nhien,49,3,0,46,0.0612
+ho gene 30 cot,CHL,cu,khac thoi ky,49,4,0,45,0.0816
+ho gene 30 cot,CHL,moi,ngau nhien,66,3,0,63,0.0455
+ho gene 30 cot,CHL,moi,khac thoi ky,66,4,1,62,0.0606
+ho gene 30 cot,FIS,cu,ngau nhien,100,6,2,94,0.06
+ho gene 30 cot,FIS,cu,khac thoi ky,100,7,2,93,0.07
+ho gene 30 cot,FIS,moi,ngau nhien,107,1,3,106,0.0093
+ho gene 30 cot,FIS,moi,khac thoi ky,107,1,3,106,0.0093
+ho gene 30 cot,FOX,cu,ngau nhien,21,0,0,21,0.0
+ho gene 30 cot,FOX,cu,khac thoi ky,21,0,0,21,0.0
+ho gene 30 cot,FOX,moi,ngau nhien,42,2,0,40,0.0476
+ho gene 30 cot,FOX,moi,khac thoi ky,42,7,0,35,0.1667
+ho gene 30 cot,TET,cu,ngau nhien,93,8,2,85,0.086
+ho gene 30 cot,TET,cu,khac thoi ky,93,8,2,85,0.086
+ho gene 30 cot,TET,moi,ngau nhien,102,1,2,101,0.0098
+ho gene 30 cot,TET,moi,khac thoi ky,102,1,2,101,0.0098

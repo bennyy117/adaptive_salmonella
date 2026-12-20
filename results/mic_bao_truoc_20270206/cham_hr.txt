@@ -1,0 +1,56 @@
+=== 74 o (thuoc x serovar giu lai), 10 thuoc, 8 serovar ===
+
+NHAT QUAN voi hk_theo_o.csv tren 74 o chung: lech lon nhat 0.0000, trung binh 0.0000
+  -> KHOP
+
+DOI CHUNG RONG: chia ngau nhien chinh tap huan luyen lam doi, auc trung binh 0.4975 (phai gan 0,50)
+
+=== Tuong quan hang (Spearman) voi hut_phu = 0,90 tru do phu, tren 74 o ===
+    Em thu NAM dai luong. Day la ca nam, khong phai chi cai tot nhat.
+  auc_mien   AUC phan biet mien (chuan nganh)   rho -0.099  p 0.3996
+  nghi_ngo   mo hinh tu nghi ngo                rho -0.272  p 0.0190
+  kc_gene    khoang cach gene gan nhat          rho +0.258  p 0.0267
+  gene_la    ho gene chua tung thay             rho +0.205  p 0.0802
+  lech_tam   lech tam du doan                   rho -0.231  p 0.0473
+
+  manh nhat: nghi_ngo  |rho| 0.272
+
+=== Noi rong co chon loc, theo nghi_ngo, nguong o trung vi 0.3342 ===
+  gan co 37 / 74 o, 4 / 10 thuoc co ca co lan khong
+  loi do phu  HK toan bo +0.0359   chon loc +0.0244   ti le 0.681
+  gia do rong HK toan bo +0.2124   chon loc +0.1550   ti le 0.730
+  doi chung NGAU NHIEN cung so o: loi trung binh +0.0179, ti le lan ngau nhien bang hoac hon chan doan 0.1515
+  QUY TAC DOC, co co don thuan la o it mau khong: rho(co, n_te) +0.120 p 0.3102
+
+=== DICH CHUYEN O NHAN (them sau chot truoc, khong cham du doan nao) ===
+  hiem_nhan  rho +0.299  p 0.00967  tren 74 o
+  lech_nhan  rho +0.006  p 0.96154  tren 74 o
+  lech_tb    rho -0.029  p 0.80539  tren 74 o
+  manh nhat trong cac dai luong CAN NHAN: hiem_nhan |rho| 0.299
+  manh nhat trong cac dai luong KHONG CAN NHAN: nghi_ngo |rho| 0.272
+
+=== TRAN NHIEU (them sau chot truoc, khong cham du doan nao) ===
+  phuong sai quan sat cua do phu 0.02331, phan do lay mau 0.00124
+  do tin cay 0.947, tran tren cua |rho| khoang 0.973
+  n_te tu 20 den 342, trung vi 120
+
+=== Trung vi auc_mien theo thuoc ===
+thuoc
+amoxicillin/clavulanic acid    0.917
+azithromycin                   0.887
+cefoxitin                      0.894
+ceftiofur                      0.887
+chloramphenicol                0.885
+ciprofloxacin                  0.872
+gentamicin                     0.870
+nalidixic acid                 0.889
+streptomycin                   0.918
+sulfisoxazole                  0.893
+
+=== CHAM DU DOAN ===
+HR1 cai tot nhat dat |rho| tu 0,30: nghi_ngo 0.272 -> TRUOT
+HR2 nghi_ngo manh hon auc_mien: |-0.272| vs |-0.099| -> DAT
+HR6 gene_la yeu, |rho| duoi 0,20: 0.205 -> TRUOT
+HR3 trung vi auc_mien vuot 0,80 tren tu 6 thuoc: 10 / 10 -> DAT
+HR4 KHONG PHAI PHEP THU (can tu 6 thuoc co ca co lan khong, co 4)
+HR5 KHONG PHAI PHEP THU (can tu 6 thuoc co ca co lan khong, co 4)

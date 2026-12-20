@@ -1,0 +1,21 @@
+mo_hinh,thuoc,auc,auc_trong_dong,cap,eta2
+ban da cong bo,AMP,0.7891,0.4609,729.0,0.8272
+ban da cong bo,AUG,0.8346,0.2486,350.0,0.8533
+ban da cong bo,AXO,0.6692,0.3757,189.0,0.2344
+ban da cong bo,CHL,0.8478,0.4192,266.0,0.7774
+ban da cong bo,FOX,0.6494,0.4083,338.0,0.3296
+ban chuan hoa,AMP,0.8937,0.7627,729.0,0.9868
+ban chuan hoa,AUG,0.9003,0.5,350.0,0.9438
+ban chuan hoa,AXO,0.9435,0.5556,189.0,0.8733
+ban chuan hoa,CHL,0.9163,0.7274,266.0,0.8704
+ban chuan hoa,FOX,0.8305,0.6124,338.0,0.9497
+CF dinh danh,AMP,0.8861,0.6982,729.0,0.9878
+CF dinh danh,AUG,0.8509,0.36,350.0,0.8911
+CF dinh danh,AXO,0.9192,0.4921,189.0,0.8357
+CF dinh danh,CHL,0.8895,0.3289,266.0,0.8466
+CF dinh danh,FOX,0.7864,0.5503,338.0,0.6561
+CL dinh danh cong ho gene,AMP,0.9872,0.9095,729.0,0.6536
+CL dinh danh cong ho gene,AUG,0.9676,0.8486,350.0,0.5893
+CL dinh danh cong ho gene,AXO,1.0,1.0,189.0,0.4227
+CL dinh danh cong ho gene,CHL,0.9467,0.8816,266.0,0.6736
+CL dinh danh cong ho gene,FOX,0.9442,0.9911,338.0,0.2869

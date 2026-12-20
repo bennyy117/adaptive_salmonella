@@ -1,0 +1,8 @@
+thuoc,n_khang,bs_dong,bs_ghep,chac_dong,chac_ghep,troi
+amoxicillin/clavulanic acid,152,2,1,0.5988,0.5981,True
+cefoxitin,142,2,1,0.8723,0.8717,True
+chloramphenicol,66,0,0,0.9207,0.9207,True
+ciprofloxacin,2,1,0,0.4323,0.4281,True
+gentamicin,256,5,4,0.743,0.7424,True
+nalidixic acid,23,4,2,0.9296,0.9255,True
+sulfisoxazole,227,5,5,0.8165,0.8165,True

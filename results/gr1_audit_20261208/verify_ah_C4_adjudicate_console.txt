@@ -1,0 +1,141 @@
+
+==============================================================================================================
+0. NAP DU LIEU THO (khong qua helper nao cua ban goc hay cua kiem toan)
+==============================================================================================================
+danh muc sua, 7 thuoc chinh: {'AMP': ['blaTEM', 'blaCARB', 'blaOXA', 'blaSHV', 'blaCMY', 'blaCTX-M', 'blaHERA', 'blaDHA', 'blaACC', 'blaNDM', 'blaVIM', 'blaKPC'], 'AUG': ['blaCMY', 'blaDHA', 'blaACC', 'blaNDM', 'blaVIM', 'blaKPC'], 'AXO': ['blaCTX-M', 'blaSHV', 'blaCMY', 'blaFOX', 'blaDHA', 'blaACC', 'blaNDM', 'blaVIM', 'blaKPC'], 'CHL': ['floR', 'cat', 'cmlA'], 'FIS': ['sul'], 'FOX': ['blaCMY', 'blaFOX', 'blaDHA', 'blaACC', 'blaNDM', 'blaVIM', 'blaKPC'], 'TET': ['tet']}
+bo gen noi bo: 1167; ma tran ho gene: (1167, 30)
+bo gen co it nhat mot lop khang ma cot determinant khong giai thich (6 lop): 20  (ban goc: 20)
+cluster_L300 (folds.csv) trung cluster_K300 (lineage_clusters.csv): True
+so cum K300: 300; nam cum lon nhat: {174: 346, 219: 220, 111: 46, 94: 41, 247: 34}; hai cum lon nhat chua 566 bo gen = 48.5%
+cach dung cum (doc code/seqgraph_pipeline/lineage_cluster.py): khoang cach Hamming tren core SNP, lien ket trung binh, cat thanh K cum -> KHONG dung noi dung accessory hay gene khang.
+
+==============================================================================================================
+1. TINH LAI DUNG GIAO THUC CUA part_ah3.py (cum K300, tu 5 bo gen cung cum co nhan, bo chinh no)
+==============================================================================================================
+so o khang theo loai (truoc khi loc cum): {'co_gene': 883, 'khong_gene': 34, 'khac': 4} | tong 921 (ban goc: 883 co gene, 34 khong gene, 4 khac, 921 o)
+              n  trung_vi     q25     q75
+loai                                     
+co_gene     491    0.8182  0.7111  0.8824
+khac          4    0.2857  0.2154  0.2857
+khong_gene   29    0.0262  0.0145  0.0319
+Mann Whitney mot phia, don vi = O: p = 7.58e-16   (ban goc: 7,58e-16; kiem toan: 7,58e-16)
+so o bi loai boi dieu kien 'tu 5 bo gen cung cum co nhan': khong gene 5 tren 34; co gene 392 tren 883 = 44.4%
+doi chieu ah_cum_khang.csv cua ban goc (524 dong): trung tung gia tri theo (thuoc, loai) = True
+doi chieu ah_cells.csv cua ban goc (921 o): ghep du = True, loai trung = True
+doi chieu ah_lineage_cells.csv cua kiem toan (524 o): ghep du = True, ti le trung = True, cum trung = True
+
+==============================================================================================================
+2. 520 O NAY CO DOC LAP KHONG: dem bo gen, cum, gia tri khac nhau
+==============================================================================================================
+  khong_gene: 29 o | 14 bo gen | 4 cum | 14 cap (cum, thuoc) | 9 gia tri khac nhau | so o moi bo gen: trung vi 2, lon nhat 7
+      so o theo cum: {174: 17, 219: 9, 167: 2, 251: 1}
+  co_gene: 491 o | 125 bo gen | 9 cum | 41 cap (cum, thuoc) | 24 gia tri khac nhau | so o moi bo gen: trung vi 4, lon nhat 7
+      so o theo cum: {247: 192, 111: 156, 243: 52, 251: 32, 174: 25, 219: 23, 217: 9, 65: 1, 136: 1}
+  ba cum nhieu o co gene nhat [247, 111, 243] chiem 81.5% so o co gene; kich thuoc cac cum: {247: 34, 111: 46, 243: 18, 251: 7, 174: 346, 219: 220, 217: 11, 65: 7, 136: 27}
+  bo gen co o o CA HAI nhom: ['GCA_010791675.1_PDT000651276.1'] -> so bo gen khac nhau: 138
+  o CO gene nam trong chinh cac cum chua o khong gene [167, 174, 219, 251]: 80 o, trung vi 0.0320; o co gene o cac cum khac: 411 o, trung vi 0.8182
+  theo tung cum chung, trung vi ti le cua hai loai o:
+        size             median           
+loai co_gene khong_gene co_gene khong_gene
+cum                                       
+167      NaN        2.0     NaN     0.0000
+174     25.0       17.0  0.0145     0.0262
+219     23.0        9.0  0.0184     0.0320
+251     32.0        1.0  0.8333     0.0000
+  phan phuong sai cua ti_le nam giua cac cum: 0.8735; giua cac cap (cum, thuoc): 1.000000 -> gia tri cua mot o gan nhu do cap (cum, thuoc) quyet dinh, khong do o hay bo gen
+
+==============================================================================================================
+3. GOP VE BO GEN (mot gia tri moi bo gen cho moi nhom)
+==============================================================================================================
+  mot gia tri moi bo gen = trung binh cac o cua no: 14 so voi 125 bo gen; trung vi 0.0268 so voi 0.8484; Mann Whitney mot phia p = 5.5e-07
+  mot gia tri moi bo gen = trung vi cac o cua no: 14 so voi 125 bo gen; trung vi 0.0276 so voi 0.8444; Mann Whitney mot phia p = 6.37e-07
+  truong hop bat loi nhat (o khong gene lay gia tri LON nhat cua bo gen, o co gene lay gia tri NHO nhat): p = 3.68e-06
+  => p muc bo gen 5.5e-07 so voi p muc o 7.58e-16: lech 8.86 bac thap phan
+  p CHINH XAC cua tong hang (chon 14 trong 139 khoi, 5.859e+18 cach): 3.01e-08; san thap nhat co the dat = 1.71e-19
+     tong hang nhan doi quan sat 580; nho nhat co the 210; so khoi co gia tri <= gia tri lon nhat cua nhom khong gene (0.0320): 36
+
+==============================================================================================================
+4. HIEU CHUAN THONG KE CUA CHINH BAN GOC: hoan vi nhan giua cac khoi (bo gen x nhom), giu nguyen o trong khoi
+==============================================================================================================
+  cong thuc tu viet tren du lieu that: p = 7.58384e-16; scipy: 7.58384e-16; trung = True
+  (a) khoi = bo gen x nhom: 139 khoi, 14 khoi mang nhan khong gene; p muc o quan sat = 7.58e-16
+      3,000,000 lan hoan vi: so lan p muc o <= quan sat: 0 -> p hieu chuan = 3.33e-07 (san cua mo phong 3.33e-07); p muc o nho nhat gap trong mo phong: 1.02e-15
+      muc sai lam loai I cua phep kiem muc O khi nhan duoc gan ngau nhien cho bo gen (danh nghia -> thuc te):
+        danh nghia 0.05: thuc te 0.1192  (phong len 2.4 lan)
+        danh nghia 0.001: thuc te 0.01739  (phong len 17.4 lan)
+        danh nghia 1e-06: thuc te 0.0007837  (phong len 783.7 lan)
+  (b) khoi = bo gen nguyen ven: 138 bo gen, 14 mang nhan; p muc o quan sat (35 so voi 485 o) = 9.13e-12
+      3,000,000 lan hoan vi: so lan p <= quan sat: 13 -> p hieu chuan = 4.67e-06; p nho nhat gap: 4.3e-14
+        danh nghia 0.05: thuc te 0.1179  (phong len 2.4 lan)
+        danh nghia 0.001: thuc te 0.01679  (phong len 16.8 lan)
+        danh nghia 1e-06: thuc te 0.0007547  (phong len 754.7 lan)
+  (c) thong ke cua kiem toan (trung vi cua nhom, 138 bo gen, chon 14): quan sat 0.0319; 100,000 lan -> p = 0.00018   (kiem toan: 0,00035 voi 20.000 lan; 0,000225 voi 200.000 lan)
+
+==============================================================================================================
+5. MUC CUM
+==============================================================================================================
+  lap lai kiem toan: moi cum mot gia tri cho moi nhom: 4 so voi 9 cum; trung vi 0.0110 so voi 0.2000; Mann Whitney mot phia p = 0.12; san chinh xac 1/C(13,4) = 0.0014
+  NHUNG hai mau nay khong roi nhau: cum co mat o CA HAI nhom: [174, 219, 251] (trong 10 cum khac nhau) -> phep Mann Whitney hai mau doc lap cung khong hop le o muc nay
+ cum  kich_thuoc  bg_khong_gene  bg_co_gene  o_khong_gene  o_co_gene  ti_le_tb
+  65           7              0           1             0          1    0.0000
+ 111          46              0          46             0        156    0.8719
+ 136          27              0           1             0          1    0.0000
+ 167           7              1           0             2          0    0.0000
+ 174         346              9          13            17         25    0.0200
+ 217          11              0           3             0          9    0.2000
+ 219         220              3           7             9         23    0.0230
+ 243          18              0          18             0         52    0.8507
+ 247          34              0          29             0        192    0.8040
+ 251           7              1           7             1         32    0.8788
+  bootstrap theo CUM (10 cum, 20.000 lan; mo ta, khong chot truoc): 108 lan mot nhom rong; hieu trung vi (co gene tru khong gene) quan sat 0.7920; phan vi 2,5 / 50 / 97,5 = 0.0058 / 0.7959 / 0.9229; ti le lan boc co hieu <= 0,10: 0.0276; hieu <= 0: 0.0091
+
+==============================================================================================================
+6. DANG DEM: bo gen nam trong hai cum lon nhat (174, 219)
+==============================================================================================================
+  bo gen co it nhat mot o khang (7 thuoc): 248; bo gen co o luat bo sot: 21; trong 20 bo gen: 17; so o cua chung: 34
+  17 bo gen: 12 trong hai cum lon, 5 ngoai; 231 bo gen khang khac: 20 trong, 211 ngoai; Fisher hai phia p = 1.08e-08, mot phia p = 1.08e-08
+  bo gen nhay ca 7 thuoc: 534 tren 919 = 58.1% trong hai cum lon; 17 bo gen: 70.6%; Fisher hai phia p = 0.334
+  cum cua 17 bo gen: {174: 9, 219: 3, 249: 1, 167: 1, 13: 1, 164: 1, 251: 1}
+  5 o khong gene bi loai vi cum nho: [{'thuoc': 'AMP', 'cum': 249, 'n_anh': 4, 'ti_le': 0.0}, {'thuoc': 'AMP', 'cum': 13, 'n_anh': 0, 'ti_le': nan}, {'thuoc': 'FIS', 'cum': 164, 'n_anh': 3, 'ti_le': 0.0}, {'thuoc': 'TET', 'cum': 249, 'n_anh': 4, 'ti_le': 0.0}, {'thuoc': 'TET', 'cum': 164, 'n_anh': 3, 'ti_le': 0.6667}]
+  trong 29 o giu lai: 29 o co dong duoi 10% khang, lon nhat 0.0320
+
+==============================================================================================================
+7. DO NHAY voi muc cat cum K va so bo gen cung cum toi thieu
+==============================================================================================================
+  K  toi_thieu  n_kg  n_cg  tv_kg  tv_cg      p_o  bg_kg  bg_cg  p_bo_gen  cum_kg  cum_cg
+ 50          1    34   848  0.171  0.165    0.871     17    224     0.978       2       8
+ 50          5    33   829  0.171  0.165    0.932     16    216     0.994       1       2
+ 50         10    33   829  0.171  0.165    0.932     16    216     0.994       1       2
+100          1    34   813  0.124  0.125   0.0043     17    213    0.0443       2      16
+100          5    33   726  0.124  0.124   0.0443     16    187     0.208       1       5
+100         10    33   720  0.124  0.124    0.051     16    184     0.236       1       4
+150          1    34   762 0.0369  0.703 3.01e-14     17    197  8.02e-06       4      19
+150          5    33   679 0.0369  0.703 1.92e-13     16    171  4.08e-05       3       7
+150         10    33   652 0.0369  0.703 2.78e-13     16    166  5.22e-05       3       6
+200          1    33   734 0.0337  0.717 2.06e-15     16    189  7.55e-07       3      21
+200          5    33   646 0.0337  0.717 1.37e-15     16    160  7.46e-07       3       8
+200         10    33   618 0.0337  0.717 1.68e-15     16    154  6.51e-07       3       6
+300          1    33   665 0.0262  0.849 2.54e-18     16    170  3.54e-08       6      27
+300          5    29   491 0.0262  0.818 7.58e-16     14    125   5.5e-07       4       9
+300         10    26   458  0.029  0.818 6.61e-14     12    117  6.68e-06       2       7
+
+==============================================================================================================
+8. THU TU THOI GIAN cua cac tep (mtime) va noi dung tep ah_lineage.csv do part_ah2 ghi
+==============================================================================================================
+  2026-12-07 15:42:52  results/gr1_catalog_20261208/part_ah2_console.txt
+  2026-12-07 15:42:52  results/gr1_catalog_20261208/ah_lineage.csv
+  2026-12-07 15:43:51  results/gr1_catalog_20261208/PREREGISTRATION_AH.md
+  2026-12-07 15:44:27  code/gr1_catalog/part_ah3.py
+  2026-12-07 15:44:37  results/gr1_catalog_20261208/ah_cum_khang.csv
+  2026-12-07 15:44:48  results/gr1_catalog_20261208/part_ah3_console.txt
+  ah_lineage.csv (part_ah2, 'mo ta, khong chot truoc'): 34 o khong gene, 29 o co cum tu 5 bo gen co nhan, trung vi ti_le_khang_cum = 0.0262, lon nhat 0.0320
+  -> nhanh 'khong gene' cua AH9 (29 o, trung vi 0,0262) da nam tren man hinh truoc lan sua cuoi cua tep chot truoc.
+
+==============================================================================================================
+9. TOM TAT PHAN XU
+==============================================================================================================
+  so cua ban goc tai lap: trung vi 0.0262 (n 29) so voi 0.8182 (n 491), p muc o 7.58e-16
+  don vi doc lap thuc: 14 so voi 125 bo gen, trong 4 va 9 cum
+  p muc bo gen: Mann Whitney tiem can 5.5e-07; chinh xac 3.01e-08; thong ke cua ban goc hieu chuan bang hoan vi khoi: 3.33e-07; thong ke trung vi cua kiem toan: 0.00018
+  nguong chot truoc p < 0,001: muc bo gen DAT; muc cum khong the dat (san 0.0014 > 0,001)
+  thoi gian chay: 31.2 giay

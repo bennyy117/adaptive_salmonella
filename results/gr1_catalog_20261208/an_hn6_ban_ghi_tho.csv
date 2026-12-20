@@ -1,0 +1,6 @@
+genome_id,evidence,laboratory_typing_method,measurement_sign,measurement_value,resistant_phenotype,testing_standard,testing_standard_year
+28901.24543,Laboratory Method,MIC,>,64,Resistant,CLSI,2021.0
+28901.8326,Laboratory Method,Broth dilution,=,32,Resistant,CLSI,
+58712.64,Laboratory Method,Broth dilution,,,Resistant,"CLSI, NARMS",2015.0
+58712.82,Laboratory Method,Broth dilution,,,Resistant,"CLSI, NARMS",2015.0
+590.14817,Laboratory Method,Broth dilution,>,32,,,

@@ -1,0 +1,39 @@
+22:53:29 bat dau
+22:53:29 quan the ngoai cohort phan giai duoc 13080 | trai 0 | doi chung 1600
+22:53:31 khang sinh do 100/1600: 1021 dong
+22:53:32 khang sinh do 200/1600: 2124 dong
+22:53:33 khang sinh do 300/1600: 3429 dong
+22:53:34 khang sinh do 400/1600: 4991 dong
+22:53:35 khang sinh do 500/1600: 6251 dong
+22:53:37 khang sinh do 600/1600: 8094 dong
+22:53:39 khang sinh do 700/1600: 9998 dong
+22:53:40 khang sinh do 800/1600: 10312 dong
+22:53:41 khang sinh do 900/1600: 10781 dong
+22:53:44 khang sinh do 1000/1600: 12081 dong
+22:53:45 khang sinh do 1100/1600: 13381 dong
+22:53:46 khang sinh do 1200/1600: 13381 dong
+22:53:47 khang sinh do 1300/1600: 13655 dong
+22:53:48 khang sinh do 1400/1600: 14431 dong
+22:53:49 khang sinh do 1500/1600: 14431 dong
+22:53:50 khang sinh do 1600/1600: 14431 dong
+22:53:50 ban ghi co kieu hinh it nhat nam thuoc: 493
+22:55:18 25/493 590.17400 xong 0 ho
+22:56:35 50/493 590.17245 xong 0 ho
+22:57:44 75/493 590.16567 xong 0 ho
+22:58:52 100/493 590.15851 xong 0 ho
+23:00:07 125/493 28901.8983 xong 2 ho
+23:01:42 150/493 590.14060 xong 2 ho
+23:03:09 175/493 28144.27 xong 2 ho
+23:04:05 200/493 590.15336 xong 2 ho
+23:05:34 225/493 590.17556 xong 0 ho
+23:06:53 250/493 590.16872 xong 4 ho
+23:08:24 275/493 590.16998 xong 0 ho
+23:09:50 300/493 590.16102 xong 1 ho
+23:10:53 325/493 590.17083 xong 2 ho
+23:11:49 350/493 28901.8743 xong 0 ho
+23:13:10 375/493 28901.8920 xong 4 ho
+23:14:31 400/493 590.13548 xong 5 ho
+23:15:30 425/493 590.16794 xong 3 ho
+23:16:34 450/493 590.15796 xong 1 ho
+23:17:24 475/493 28901.40253 xong 7 ho
+23:17:54 XONG

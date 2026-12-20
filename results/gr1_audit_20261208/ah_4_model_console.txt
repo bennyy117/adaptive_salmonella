@@ -1,0 +1,107 @@
+1167 bo gen | 4073 cot trong dai | 20 bo gen: 20
+
+====================================================================================================
+THU TU DONG: npz (nhu ban goc)
+lap lai ban goc (tung thuoc va thoi ky): R | luat_FN | mh_FN  va sau khi bo MOI o cua 20 bo gen
+thuoc thoi_ky   R  luat_goi  luat_FN  mh_FN  R_sach  luat_FN_sach  mh_FN_sach
+  AMP      cu  97        86       11     14      83             0           3
+  AMP     moi 102       103        1     14     101             0          13
+  AUG      cu  27        25        2      2      26             2           2
+  AUG     moi  44        41        3      5      43             2           4
+  AXO      cu  26        26        0      1      24             0           0
+  AXO     moi  45        44        1      5      44             0           4
+  CHL      cu  49        47        2      6      45             0           3
+  CHL     moi  66        65        1     12      65             0          11
+  FIS      cu 100        96        6      9      91             0           3
+  FIS     moi 107       109        1     11     105             0          10
+  FOX      cu  21        21        0      0      20             0           0
+  FOX     moi  42        41        1      2      41             0           1
+  TET      cu  93        87        8     10      82             0           1
+  TET     moi 102       103        1      8     100             0           6
+  luat, tinh ca: 38 tren 921 = 0.0413 [0.0302; 0.0561]   (ban goc 38/921 = 0,0413 [0,0302; 0,0561])
+  L1,   tinh ca: 99 tren 921 = 0.1075 [0.0891; 0.1292]   (ban goc 99/921 = 0,1075 [0,0891; 0,1292])
+  luat, bo 20 bo gen: 4 tren 870 = 0.0046 [0.0018; 0.0118]   (ban goc 4/870 = 0,0046 [0,0018; 0,0118])
+  L1,   bo 20 bo gen: 61 tren 870 = 0.0701 [0.0550; 0.0890]   (ban goc 61/870 = 0,0701 [0,0550; 0,0890])
+  so voi ah4_hau_qua.csv: R khop True; luat_FN khop True; mh_FN khop True (lech lon nhat 0)
+
+CAI GI BI BO KHOI MAU SO (921 -> 870)
+  o khang cua 20 bo gen: 51 = 34 o luat bo sot + 17 o luat BAT DUNG
+  => 'dat 34 o sang mot ben' thuc ra bo 51 o khang (ca 17 o luat bat dung), va bo ca 86 o nhay cua 20 bo gen khoi phan bao nham
+  cac o luat bat dung ma van bi bo, theo bo gen:
+     GCA_006124515.1_PDT000227189.2 2015AM-0648 so ho 8 FNset [Cot]: AMP CHL FIS TET | mo hinh bo sot 0 trong 4 o nay
+     GCA_010791675.1_PDT000651276.1 2016AM-3908 so ho 3 FNset [C]: AMP AUG AXO FIS FOX TET | mo hinh bo sot 0 trong 6 o nay
+     GCA_010841865.1_PDT000663431.1 2016AM-2327 so ho 12 FNset [Gen]: AMP AXO CHL FIS TET | mo hinh bo sot 3 trong 5 o nay
+     GCA_016262905.1_PDT000521384.1 2019AM-1167 so ho 4 FNset [Su T Gen]: FIS TET | mo hinh bo sot 1 trong 2 o nay
+  mo hinh tren 51 o ay: bo sot 38; trong 34 o luat bo sot mo hinh bo sot 34, bat duoc 0; trong 17 o luat bat dung mo hinh bo sot 4
+
+CAC CACH DAT SANG MOT BEN, CUNG MOT QUY TAC CHO LUAT VA MO HINH
+  A. ban goc: bo MOI o cua 20 bo gen | ngan sach goc : R 870; luat goi 877, mo hinh goi 881; luat FN 4 = 0.0046 [0.0018; 0.0118]; L1 FN 61 = 0.0701 [0.0550; 0.0890]; FP luat 11, L1 72
+  A. ban goc: bo MOI o cua 20 bo gen | ngan sach sach: R 870; luat goi 877, mo hinh goi 877; luat FN 4 = 0.0046 [0.0018; 0.0118]; L1 FN 62 = 0.0713 [0.0560; 0.0903]; FP luat 11, L1 69
+  B. bo dung 34 o (khang, trong 20 bo gen, luat bo sot) | ngan sach goc : R 887; luat goi 894, mo hinh goi 894; luat FN 4 = 0.0045 [0.0018; 0.0115]; L1 FN 65 = 0.0733 [0.0579; 0.0923]; FP luat 11, L1 72
+  B. bo dung 34 o (khang, trong 20 bo gen, luat bo sot) | ngan sach sach: R 887; luat goi 894, mo hinh goi 894; luat FN 4 = 0.0045 [0.0018; 0.0115]; L1 FN 65 = 0.0733 [0.0579; 0.0923]; FP luat 11, L1 72
+  C. bo moi o cua 16 bo gen 0 ho gene | ngan sach goc : R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  C. bo moi o cua 16 bo gen 0 ho gene | ngan sach sach: R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  D. bo dung 33 o cua 16 bo gen 0 ho gene | ngan sach goc : R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  D. bo dung 33 o cua 16 bo gen 0 ho gene | ngan sach sach: R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+
+HOA O CHO CAT TOP-K (xac suat bang nhau quanh vi tri thu k)
+   AUG moi: k 41; 2 o hoa o xac suat cat 0.372234 (trong do 2 o khang), 1 cho; FN tot nhat 5, xau nhat 5
+  tong FN cua L1 theo cach pha hoa: tot nhat 99, xau nhat 99 (ban goc bao 99)
+
+HUAN LUYEN LAI KHONG CO 20 BO GEN (neu 34 o la nhan sai thi chung cung lam ban tap huan luyen)
+  bo 20 bo gen khoi ca huan luyen lan kiem | ngan sach goc: R 870; luat FN 4; L1 FN 47 = 0.0540
+  bo 20 bo gen khoi ca huan luyen lan kiem | ngan sach sach: R 870; luat FN 4; L1 FN 48 = 0.0552
+
+(phu, AH6) 27 o khong gene thoi ky cu: phan vi trung vi 0.3678, xac suat lon nhat 0.0794, 16 o o nua duoi   (ban goc 0,3678; 0,0794; 16 tren 27)
+
+KHOANG TIN CAY: Wilson coi o la doc lap; bootstrap theo BO GEN (2.000 lan) cho ti le bo sot sau khi bo 20 bo gen
+  228 bo gen co o khang (ngoai 20 bo gen), 870 o; luat 4 FN o 4 bo gen; L1 61 FN o 39 bo gen
+  luat: 0.0046, bootstrap bo gen [0.0011; 0.0094] (Wilson [0,0018; 0,0118])
+  L1:   0.0701, bootstrap bo gen [0.0452; 0.0975] (Wilson [0,0550; 0,0890])
+
+====================================================================================================
+THU TU DONG: source_samples.csv
+lap lai ban goc (tung thuoc va thoi ky): R | luat_FN | mh_FN  va sau khi bo MOI o cua 20 bo gen
+thuoc thoi_ky   R  luat_goi  luat_FN  mh_FN  R_sach  luat_FN_sach  mh_FN_sach
+  AMP      cu  97        86       11     14      83             0           3
+  AMP     moi 102       103        1     14     101             0          13
+  AUG      cu  27        25        2      2      26             2           2
+  AUG     moi  44        41        3      5      43             2           4
+  AXO      cu  26        26        0      1      24             0           0
+  AXO     moi  45        44        1      5      44             0           4
+  CHL      cu  49        47        2      6      45             0           3
+  CHL     moi  66        65        1     12      65             0          11
+  FIS      cu 100        96        6      9      91             0           3
+  FIS     moi 107       109        1     11     105             0          10
+  FOX      cu  21        21        0      0      20             0           0
+  FOX     moi  42        41        1      2      41             0           1
+  TET      cu  93        87        8     10      82             0           1
+  TET     moi 102       103        1      8     100             0           6
+  luat, tinh ca: 38 tren 921 = 0.0413 [0.0302; 0.0561]   (ban goc 38/921 = 0,0413 [0,0302; 0,0561])
+  L1,   tinh ca: 99 tren 921 = 0.1075 [0.0891; 0.1292]   (ban goc 99/921 = 0,1075 [0,0891; 0,1292])
+  luat, bo 20 bo gen: 4 tren 870 = 0.0046 [0.0018; 0.0118]   (ban goc 4/870 = 0,0046 [0,0018; 0,0118])
+  L1,   bo 20 bo gen: 61 tren 870 = 0.0701 [0.0550; 0.0890]   (ban goc 61/870 = 0,0701 [0,0550; 0,0890])
+
+CAI GI BI BO KHOI MAU SO (921 -> 870)
+  o khang cua 20 bo gen: 51 = 34 o luat bo sot + 17 o luat BAT DUNG
+  => 'dat 34 o sang mot ben' thuc ra bo 51 o khang (ca 17 o luat bat dung), va bo ca 86 o nhay cua 20 bo gen khoi phan bao nham
+  cac o luat bat dung ma van bi bo, theo bo gen:
+     GCA_006124515.1_PDT000227189.2 2015AM-0648 so ho 8 FNset [Cot]: AMP CHL FIS TET | mo hinh bo sot 0 trong 4 o nay
+     GCA_010791675.1_PDT000651276.1 2016AM-3908 so ho 3 FNset [C]: AMP AUG AXO FIS FOX TET | mo hinh bo sot 0 trong 6 o nay
+     GCA_010841865.1_PDT000663431.1 2016AM-2327 so ho 12 FNset [Gen]: AMP AXO CHL FIS TET | mo hinh bo sot 3 trong 5 o nay
+     GCA_016262905.1_PDT000521384.1 2019AM-1167 so ho 4 FNset [Su T Gen]: FIS TET | mo hinh bo sot 1 trong 2 o nay
+  mo hinh tren 51 o ay: bo sot 38; trong 34 o luat bo sot mo hinh bo sot 34, bat duoc 0; trong 17 o luat bat dung mo hinh bo sot 4
+
+CAC CACH DAT SANG MOT BEN, CUNG MOT QUY TAC CHO LUAT VA MO HINH
+  A. ban goc: bo MOI o cua 20 bo gen | ngan sach goc : R 870; luat goi 877, mo hinh goi 881; luat FN 4 = 0.0046 [0.0018; 0.0118]; L1 FN 61 = 0.0701 [0.0550; 0.0890]; FP luat 11, L1 72
+  A. ban goc: bo MOI o cua 20 bo gen | ngan sach sach: R 870; luat goi 877, mo hinh goi 877; luat FN 4 = 0.0046 [0.0018; 0.0118]; L1 FN 62 = 0.0713 [0.0560; 0.0903]; FP luat 11, L1 69
+  B. bo dung 34 o (khang, trong 20 bo gen, luat bo sot) | ngan sach goc : R 887; luat goi 894, mo hinh goi 894; luat FN 4 = 0.0045 [0.0018; 0.0115]; L1 FN 65 = 0.0733 [0.0579; 0.0923]; FP luat 11, L1 72
+  B. bo dung 34 o (khang, trong 20 bo gen, luat bo sot) | ngan sach sach: R 887; luat goi 894, mo hinh goi 894; luat FN 4 = 0.0045 [0.0018; 0.0115]; L1 FN 65 = 0.0733 [0.0579; 0.0923]; FP luat 11, L1 72
+  C. bo moi o cua 16 bo gen 0 ho gene | ngan sach goc : R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  C. bo moi o cua 16 bo gen 0 ho gene | ngan sach sach: R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  D. bo dung 33 o cua 16 bo gen 0 ho gene | ngan sach goc : R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+  D. bo dung 33 o cua 16 bo gen 0 ho gene | ngan sach sach: R 888; luat goi 894, mo hinh goi 894; luat FN 5 = 0.0056 [0.0024; 0.0131]; L1 FN 66 = 0.0743 [0.0588; 0.0935]; FP luat 11, L1 72
+
+HOA O CHO CAT TOP-K (xac suat bang nhau quanh vi tri thu k)
+   AUG moi: k 41; 2 o hoa o xac suat cat 0.372234 (trong do 2 o khang), 1 cho; FN tot nhat 5, xau nhat 5
+  tong FN cua L1 theo cach pha hoa: tot nhat 99, xau nhat 99 (ban goc bao 99)

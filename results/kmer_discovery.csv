@@ -1,0 +1,10 @@
+drug,n_R,top_kmers_mapped,frac_to_causal_family,top_families,causal_families
+AMP,56,100,0.95,blaTEM:61;blaCMY:34;floR:3;tet:2,blaACC;blaCARB;blaCMY;blaCTX-M;blaDHA;blaHERA;blaKPC;blaNDM;blaOXA;blaSHV;blaTEM;blaVIM
+AUG,18,100,1.0,blaCMY:100,blaACC;blaCMY;blaDHA;blaKPC;blaNDM;blaVIM
+AXO,25,100,0.96,blaCMY:96;floR:4,blaACC;blaCMY;blaCTX-M;blaDHA;blaFOX;blaHERA;blaKPC;blaNDM;blaSHV;blaVIM
+CHL,44,83,1.0,floR:83,cat;cmlA;floR
+FIS,46,100,0.0,qac:59;floR:41,sul
+FOX,18,100,1.0,blaCMY:100,blaACC;blaCMY;blaDHA;blaFOX;blaKPC;blaNDM;blaVIM
+TET,107,100,1.0,tet:100,tet
+NAL,41,0,0.0,,gyrA;oqx;parC;qnr
+GEN,55,93,0.742,aac:69;qac:24,aac;aph

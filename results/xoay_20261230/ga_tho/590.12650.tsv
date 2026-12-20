@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR1631197	PRJNA264949	SAMN03144633				Lepidium meyenii	Sample_MK-250	590.12650	lech	SRR1631189
+SRR1631181	PRJNA183847	SAMN02894000	Anatum		AZ-TG74568	Salmonella enterica subsp. enterica serovar Anatum	Salmonella enterica str. AZ-TG74568 shotgun	590.12650	lech	SRR1631189
+SRR1631191	PRJNA183847	SAMN02894149	Saintpaul		AZ-TG74512	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. AZ-TG74512 shotgun	590.12650	lech	SRR1631189
+SRR1631187	PRJNA183847	SAMN02894105	Kentucky		AZ-TG74496	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. AZ-TG74496 shotgun	590.12650	lech	SRR1631189
+SRR1631177	PRJNA170938	SAMN03142749				marine sediment metagenome	H3034: OMSA34	590.12650	lech	SRR1631189
+SRR1631201	PRJNA252010	SAMN02872744			RU1 MA4	Escherichia coli		590.12650	lech	SRR1631189
+SRR1631192	PRJNA183847	SAMN02894150	Saintpaul		AZ-TG74596	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. AZ-TG74596 shotgun	590.12650	lech	SRR1631189
+SRR1631193	PRJNA183847	SAMN02894186	Typhimurium var. 5-		AZ-TG74472	Salmonella enterica subsp. enterica	Salmonella enterica str. AZ-TG74472 shotgun	590.12650	lech	SRR1631189
+SRR1631194	PRJNA183847	SAMN02894187	Typhimurium var. 5-		AZ-TG74492	Salmonella enterica subsp. enterica	Salmonella enterica str. AZ-TG74492 shotgun	590.12650	lech	SRR1631189
+SRR1631195	PRJNA183847	SAMN02894190	Typhimurium var. 5-		AZ-TG74528	Salmonella enterica subsp. enterica	Salmonella enterica str. AZ-TG74528 shotgun	590.12650	lech	SRR1631189
+SRR1631185	PRJNA183847	SAMN02894053	Heidelberg		AZ-TG74548	Salmonella enterica subsp. enterica serovar Heidelberg	Salmonella enterica str. AZ-TG74548 shotgun	590.12650	lech	SRR1631189
+SRR1631190	PRJNA183847	SAMN02894134	Muenchen		AZ-TG74460	Salmonella enterica subsp. enterica serovar Muenchen	Salmonella enterica str. AZ-TG74460 shotgun	590.12650	lech	SRR1631189
+SRR1631179	PRJNA170938	SAMN03142751				marine sediment metagenome	H5036: OMSA36	590.12650	lech	SRR1631189
+SRR1631180	PRJNA264955	SAMN03144674			C57/BL6J	Mus musculus	PurinIMM	590.12650	lech	SRR1631189
+SRR1631198	PRJNA252010	SAMN02872741			RU1 MA1	Escherichia coli		590.12650	lech	SRR1631189
+SRR1631200	PRJNA252010	SAMN02872743			RU1 MA3	Escherichia coli		590.12650	lech	SRR1631189
+SRR1631182	PRJNA183847	SAMN02894017	Enteritidis		AZ-TG74448	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. AZ-TG74448 shotgun	590.12650	lech	SRR1631189
+SRR1631184	PRJNA183847	SAMN02894019	Enteritidis		AZ-TG74480	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. AZ-TG74480 shotgun	590.12650	lech	SRR1631189
+SRR1631189	PRJNA183847	SAMN02894109	Kentucky		AZ-TG74560	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. AZ-TG74560 shotgun	590.12650	lech	SRR1631189
+SRR1631183	PRJNA183847	SAMN02894096	Johannesburg		AZ-TG74516	Salmonella enterica subsp. enterica	Salmonella enterica str. AZ-TG74516 shotgun	590.12650	lech	SRR1631189
+SRR1631186	PRJNA183847	SAMN02894083	I 4,12:d:-	I 4,12:d:-	AZ-TG74552	Salmonella enterica subsp. enterica serovar 4,12:d:-	Salmonella enterica str. AZ-TG74552 shotgun	590.12650	lech	SRR1631189
+SRR1631188	PRJNA183847	SAMN02894106	Kentucky		AZ-TG74524	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica str. AZ-TG74524 shotgun	590.12650	lech	SRR1631189
+SRR1631196	PRJNA183847	SAMN02894169	Thompson		AZ-TG74592	Salmonella enterica subsp. enterica serovar Thompson	Salmonella enterica str. AZ-TG74592 shotgun	590.12650	lech	SRR1631189
+SRR1631178	PRJNA170938	SAMN03142750				marine sediment metagenome	H3035: OMSA35	590.12650	lech	SRR1631189
+SRR1631199	PRJNA252010	SAMN02872742			RU1 MA2	Escherichia coli		590.12650	lech	SRR1631189

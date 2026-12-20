@@ -1,0 +1,68 @@
+1167 bo gen | 4073 cot trong dai | 20 bo gen co o khang ma trong gene
+
+so o khang theo loai va thoi ky:
+thoi_ky      cu  moi
+loai                
+co_gene     384  499
+khac          2    2
+khong_gene   27    7
+
+============================== AH1 AH2 AH3 nong do so voi nguong
+thuoc  nguong_R  thap_nhat_con_khang  tran  bi_chan  n_khong_gene  n_co_gene  o_thap_khong_gene  o_thap_co_gene  o_tran_khang  p_mwu
+  AMP        32                 32.0  32.0     True            12        187                1.0          1.0000        1.0000 1.0000
+  AUG        32                 32.0  32.0     True             1         66                1.0          1.0000        1.0000 1.0000
+  AXO         4                  4.0  64.0    False             1         70                0.0          0.0286        0.0423 0.4791
+  CHL        32                 32.0  32.0     True             3        112                1.0          1.0000        1.0000 1.0000
+  FIS       512                256.0 256.0     True             7        200                1.0          1.0000        1.0000 1.0000
+  FOX        32                 32.0  32.0     True             1         62                1.0          1.0000        1.0000 1.0000
+  TET        16                 16.0  32.0    False             9        186                0.0          0.0215        0.9795 0.6757
+AH1 du doan: TET o khong gene nam o nong do thap nhat con khang tu 60% -> 0.0% (o co gene 2.1%, n 9 so voi 186) -> TRUOT
+AH2 du doan: AXO o khong gene nam o nong do thap nhat con khang tu 60% -> 0.0% (o co gene 2.9%, n 1 so voi 70) -> TRUOT
+AH3 du doan: nam thuoc bi chan co tu 95% o khang nam o tran -> {'AMP': 1.0, 'AUG': 1.0, 'CHL': 1.0, 'FIS': 1.0, 'FOX': 1.0} -> dat
+
+============================== AH4 AH7 27 o ay thuoc ve bao nhieu bo gen
+                                o_khong_gene  nFN  nR      FNset  year  nodet            thuoc
+genome                                                                                        
+GCA_010176895.1_PDT000280956.2             4    4   4  BL C Su T  2015   True  AMP CHL FIS TET
+GCA_010178175.1_PDT000281685.2             3    3   3    BL Su T  2015   True      AMP FIS TET
+GCA_006132935.1_PDT000232672.2             2    2   2       BL T  2015   True          AMP TET
+GCA_006133735.1_PDT000232859.2             2    2   2       BL T  2015   True          AMP TET
+GCA_007480505.1_PDT000283282.2             2    2   2      BL Su  2015   True          AMP FIS
+GCA_010841385.1_PDT000663444.1             2    2   2       Su T  2016   True          FIS TET
+GCA_006258735.1_PDT000280513.2             2    2   2       Su T  2015   True          FIS TET
+GCA_007042725.1_PDT000232683.2             2    2   2       BL T  2015   True          AMP TET
+GCA_010134855.1_PDT000275496.2             1    1   1         BL  2015   True              AMP
+GCA_007046165.1_PDT000234124.2             1    1   1          T  2015   True              TET
+GCA_007046125.1_PDT000234129.2             1    1   1         Su  2015   True              FIS
+GCA_010134955.1_PDT000275520.2             1    2   2     BL Gen  2015   True              AMP
+GCA_010449795.1_PDT000650954.1             1    1   1         BL  2016   True              AMP
+GCA_010729975.1_PDT000658568.1             1    1   1         BL  2016   True              AMP
+GCA_010791675.1_PDT000651276.1             1    1   4          C  2016  False              CHL
+GCA_011203135.1_PDT000671081.1             1    1   1         BL  2016   True              AMP
+
+AH4 du doan: bo gen hut tu 3 lop tro len mang tu mot phan ba so o -> 2 bo gen mang 7 tren 27 o = 25.9% -> TRUOT
+AH7 du doan: tu mot nua trong 20 bo gen co cot determinant trong hoan toan -> 17 tren 20 = 85.0% -> dat
+
+============================== AH5 co cot accessory nao lam giau trong cac o khong gene khong
+muc Bonferroni: 0,05 chia 4073 cot = 1.23e-05
+thuoc  nA   nB  n_qua  p_nho_nhat  p_san_nho_nhat cot
+  AMP  12  968      0    0.000171    6.531118e-28    
+  AUG   1 1028      0         NaN             NaN    
+  AXO   1 1096      0         NaN             NaN    
+  CHL   3 1041      0    0.008485    5.288089e-09    
+  FIS   7  960      0    0.007892    6.514751e-18    
+  FOX   1 1096      0         NaN             NaN    
+  TET   9  968      0    0.009015    4.642600e-22    
+AH5 du doan: khong cot nao qua Bonferroni -> 0 cot -> dat
+  suc phat hien: ngay ca khi mot cot co o TAT CA o nhom A va o KHONG bo gen nao nhom B, p nho nhat dat duoc la 6.53e-28 toi 5.29e-09; muc can la 1.23e-05, nen phep kiem co the thang.
+
+============================== AH6 mo hinh L1 xep 27 o ay vao dau
+        n  phan_vi_tv    p_tv
+thuoc                        
+AMP    11      0.5220  0.0084
+CHL     2      0.4489  0.0343
+FIS     6      0.3183  0.0046
+TET     8      0.2572  0.0029
+
+AH6 du doan: phan vi trung vi cua 27 o duoi 0,50 -> 0.3678 -> dat
+  (de so: 16 tren 27 o nam o nua duoi; xac suat lon nhat trong 27 o la 0.0794)

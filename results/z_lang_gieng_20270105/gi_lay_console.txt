@@ -1,0 +1,27 @@
+ban ghi lang gieng tim thay: 24; theo bo gen Z: {'590.12350': 3, '590.13676': 3, '590.14838': 4, '590.15276': 4, '590.15818': 4, '590.16068': 3, '590.16138': 3}
+dong khang sinh do cua lang gieng: 363
+  xong 590.12346
+  xong 590.12348
+  xong 590.12351
+  xong 590.13667
+  xong 590.13692
+  xong 590.14791
+  xong 590.14816
+  xong 590.14855
+  xong 590.14867
+  xong 590.15254
+  xong 590.15270
+  xong 590.15290
+  xong 590.15326
+  xong 590.15795
+  xong 590.15805
+  xong 590.15833
+  xong 590.15846
+  xong 590.16054
+  xong 590.16085
+  xong 590.16090
+  xong 590.16120
+  xong 590.16133
+  xong 590.16141
+  xong 590.17787
+XONG

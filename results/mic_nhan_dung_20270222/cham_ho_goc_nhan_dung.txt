@@ -1,0 +1,28 @@
+=== Can tren mot phia: do phu, ti le vo dung, va quyet dinh 'chac nhay' ===
+                                phu  vo_dung  phu_chuan    U_tb  phu_khang  ti_chac_nhay  sai_chac_nhay     vme  n_khang  n_chac
+thuoc                                                                                                                           
+azithromycin                 0.9034   0.0000     0.9086  2.0000        NaN           NaN            NaN     NaN        0     0.0
+nalidixic acid               0.8551   0.0000     0.8652  1.9040     0.0000        1.0000         0.0137  1.0000       23  1677.0
+ciprofloxacin                0.9541   0.0024     0.9475 -4.7609        NaN        0.6583         0.0210     NaN        2  1104.0
+chloramphenicol              0.9064   0.0167     0.9016  2.9511     0.3906        0.9815         0.0346  0.5625       66  1646.0
+cefoxitin                    0.9254   0.0686     0.9254  2.0967     0.8571        0.9129         0.0085  0.0214      142  1530.0
+ceftiofur                    0.8203   0.0693     0.9212  0.0949        NaN           NaN            NaN     NaN        0     0.0
+amoxicillin/clavulanic acid  0.9839   0.0892     0.9808  2.0334     0.9792        0.7294         0.0068  0.0139      152  1178.0
+sulfisoxazole                0.9322   0.1477     0.9348  6.2749     0.9864        0.8523         0.0000  0.0136      227  1333.0
+gentamicin                   0.9392   0.1574     0.9398  0.2504     0.9569        0.8104         0.0044  0.0157      256  1359.0
+streptomycin                 0.8086   0.4579     0.7946  5.4238        NaN           NaN            NaN     NaN        0     0.0
+
+=== CHAM DU DOAN (10 thuoc dat) ===
+HO1 do phu can tren trong 0,03 quanh 0,90: 3 / 10 -> TRUOT (can 6)
+     trung binh 0.9029
+HO2 ti le VO DUNG duoi 0,30: 9 / 10 -> DAT (can 6)
+     ti le vo dung trung binh 0.1009, cao nhat 0.4579 (streptomycin)
+HO3 nalidixic acid, do phu tren ca KHANG tu 0,70: 0.0000 -> TRUOT (tap hai phia cua HN: 0,278)
+HO4 trong nhom chac nhay, goi sai khong qua 0,05: 7 / 7 -> DAT (can 5)
+     ti le goi sai: {'nalidixic acid': 0.0137, 'ciprofloxacin': 0.021, 'chloramphenicol': 0.0346, 'cefoxitin': 0.0085, 'amoxicillin/clavulanic acid': 0.0068, 'sulfisoxazole': 0.0, 'gentamicin': 0.0044}
+HO5 ti le duoc xep chac nhay tu 0,60: 7 / 7 -> DAT (can 4)
+     trung binh 0.8493
+
+CON SO LAM SANG (mo ta): ti le ca THAT SU KHANG bi goi la chac nhay
+     {'nalidixic acid': 1.0, 'chloramphenicol': 0.5625, 'cefoxitin': 0.0214, 'amoxicillin/clavulanic acid': 0.0139, 'sulfisoxazole': 0.0136, 'gentamicin': 0.0157}
+HO6 cheo theo dong hon conformal chuan: 4 / 10 -> TRUOT (can 6)

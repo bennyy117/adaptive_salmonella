@@ -1,0 +1,67 @@
+cluster_K300 (lineage_clusters.csv) == cluster_L300 (folds.csv): True
+so cum K300: 300; 5 cum lon nhat: {174: 346, 219: 220, 111: 46, 94: 41, 247: 34}; so cum tu 6 bo gen tro len: 16; so bo gen nam trong hai cum lon nhat: 566 (48.5%)
+
+====================================================================================================
+C4. TINH LAI THEO DUNG GIAO THUC (cum K300, tu 5 bo gen cung cum co nhan, bo chinh no)
+              n  trung_vi     q25     q75
+loai                                     
+co_gene     491    0.8182  0.7111  0.8824
+khac          4    0.2857  0.2154  0.2857
+khong_gene   29    0.0262  0.0145  0.0319
+Mann Whitney mot phia p = 7.58e-16; hai phia p = 1.52e-15   (ban goc: n 29 va 491, trung vi 0,0262 va 0,8182, p 7,58e-16)
+so o bi loai vi cum duoi 5 bo gen co nhan: khong gene 5 tren 34; co gene 392 tren 883 (44.4%)
+theo thuoc (trung vi):
+loai   co_gene    khac  khong_gene
+thuoc                             
+AMP     0.9412     NaN      0.0319
+AUG     0.8182  0.2857      0.0087
+AXO     0.8485     NaN      0.0087
+CHL     0.7045     NaN      0.0029
+FIS     1.0000     NaN      0.0232
+FOX     0.8182     NaN      0.0087
+TET     0.7576     NaN      0.0262
+so voi ah_cum_khang.csv: so dong 524 vs 524; trung vi theo loai cua ban goc {'co_gene': 0.8182, 'khac': 0.2857, 'khong_gene': 0.0262}
+
+====================================================================================================
+C4b. PHEP MANN WHITNEY COI 29 + 491 O LA DOC LAP. CO DUNG KHONG?
+  khong_gene: 29 o | 14 bo gen | 4 cum | 14 cap (cum, thuoc) | 9 gia tri ti le khac nhau
+  co_gene: 491 o | 125 bo gen | 9 cum | 41 cap (cum, thuoc) | 24 gia tri ti le khac nhau
+  o khong gene theo cum: {174: 17, 219: 9, 167: 2, 251: 1}
+  o co gene theo cum (10 cum nhieu nhat): {247: 192, 111: 156, 243: 52, 251: 32, 174: 25, 219: 23, 217: 9, 65: 1, 136: 1}; ba cum nhieu nhat chiem 81.5%
+  kich thuoc cac cum ay: {247: 34, 111: 46, 243: 18, 251: 7, 174: 346, 219: 220, 217: 11, 65: 7, 136: 27}
+  o co gene nam trong chinh cac cum chua o khong gene: 80 o, trung vi ti le 0.0320 (tuc trong cung cum thi hai loai o co cung ti le, khac biet hoan toan la GIUA cac cum)
+
+  (i) gop ve BO GEN: 14 so voi 125 bo gen; trung vi 0.0268 so voi 0.8484; Mann Whitney mot phia p = 5.5e-07
+  (ii) gop ve CUM: 4 so voi 9 cum; trung vi 0.0110 so voi 0.2000; Mann Whitney mot phia p = 0.12
+       san p cua Mann Whitney chinh xac voi 4 va 9 don vi: 0.0014
+  (iii) hoan vi nhan giua 138 bo gen khang (14 bo gen khong gene), thong ke = trung vi ti le cua nhom: quan sat 0.0319; p = 0.00035 (san 5e-05, 20000 lan)
+  (iv) bo gen co o khang (7 thuoc), khong gene hay khong x nam trong hai cum lon nhat (174 va 219):
+trong_2_cum_lon    False  True 
+bo_gen_khong_gene              
+False                211     20
+True                   5     12
+
+====================================================================================================
+C4c. DONG CUA O KHONG GENE GIONG DONG CUA AI? (them nhom doi chieu: o NHAY)
+  o NHAY (tu 5 bo gen cung cum): n 5030, trung vi ti le khang cua dong 0.0116, q25 0.0058, q75 0.0291
+  o khong gene: trung vi 0.0262; o co gene: 0.8182
+  o khong gene so voi o nhay: Mann Whitney hai phia p = 0.0395 (cung bi nhan ban gia nhu tren, chi de mo ta)
+
+====================================================================================================
+C4d. DO NHAY VOI SO BO GEN TOI THIEU VA VOI MUC CAT CUM
+     muc_cat  toi_thieu  n_kg  n_cg  tv_kg  tv_cg      p_o  n_bg_kg  n_bg_cg  p_bo_gen  n_cum_kg  n_cum_cg  p_cum
+ cluster_K50          1    34   848  0.171  0.165    0.871       17      224     0.978         2         8  0.555
+ cluster_K50          5    33   829  0.171  0.165    0.932       16      216     0.994         1         2      1
+ cluster_K50         10    33   829  0.171  0.165    0.932       16      216     0.994         1         2      1
+cluster_K100          1    34   813  0.124  0.125   0.0043       17      213    0.0443         2        16  0.143
+cluster_K100          5    33   726  0.124  0.124   0.0443       16      187     0.208         1         5  0.667
+cluster_K100         10    33   720  0.124  0.124    0.051       16      184     0.236         1         4    0.8
+cluster_K150          1    34   762 0.0369  0.703 3.01e-14       17      197  8.02e-06         4        19  0.183
+cluster_K150          5    33   679 0.0369  0.703 1.92e-13       16      171  4.08e-05         3         7  0.676
+cluster_K150         10    33   652 0.0369  0.703 2.78e-13       16      166  5.22e-05         3         6  0.742
+cluster_K200          1    33   734 0.0337  0.717 2.06e-15       16      189  7.55e-07         3        21  0.269
+cluster_K200          5    33   646 0.0337  0.717 1.37e-15       16      160  7.46e-07         3         8  0.459
+cluster_K200         10    33   618 0.0337  0.717 1.68e-15       16      154  6.51e-07         3         6  0.452
+cluster_K300          1    33   665 0.0262  0.849 2.54e-18       16      170  3.54e-08         6        27  0.008
+cluster_K300          5    29   491 0.0262  0.818 7.58e-16       14      125   5.5e-07         4         9   0.12
+cluster_K300         10    26   458  0.029  0.818 6.61e-14       12      117  6.68e-06         2         7  0.444

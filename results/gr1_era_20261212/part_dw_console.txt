@@ -1,0 +1,30 @@
+      cohort  chi_bo_gen_mang_allele     o  o_bat  o_sai  o_sai_bi_bat  gia_moi_o_sai
+      noi bo                   False  8078   6440     49            42        153.333
+      noi bo                    True  1686     48     16             9          5.333
+ngoai cohort                   False 12071   2618    102            52         50.346
+ngoai cohort                    True  7915    510     77            27         18.889
+
+xep hang theo ti le nhan thieu so trong nhom, do lai dan:
+      cohort  chi_bo_gen_mang_allele  phan_tram_do_lai  so_o_do_lai  o_sai_lay_lai  ti_le_lay_lai
+      noi bo                   False              0.10          644              1          0.024
+      noi bo                   False              0.25         1610              2          0.048
+      noi bo                   False              0.50         3220              4          0.095
+      noi bo                   False              1.00         6440             42          1.000
+      noi bo                    True              0.10            5              1          0.111
+      noi bo                    True              0.25           12              1          0.111
+      noi bo                    True              0.50           24              3          0.333
+      noi bo                    True              1.00           48              9          1.000
+ngoai cohort                   False              0.10          262              1          0.019
+ngoai cohort                   False              0.25          654              3          0.058
+ngoai cohort                   False              0.50         1309              9          0.173
+ngoai cohort                   False              1.00         2618             52          1.000
+ngoai cohort                    True              0.10           51              1          0.037
+ngoai cohort                    True              0.25          128              1          0.037
+ngoai cohort                    True              0.50          255              3          0.111
+ngoai cohort                    True              1.00          510             27          1.000
+
+============================== cham du doan
+DW1 du doan: gia ngoai cohort tren 30 -> 50.3 -> dat
+DW2 du doan: ban han che re hon o ca hai cohort -> ngoai 18.9 so 50.3, noi bo 5.3 so 153.3 -> dat
+DW3 du doan: do lai 25 phan tram lay lai it nhat 50 phan tram -> 0.0577 -> TRUOT
+DW4 du doan: noi bo dat hon ngoai cohort -> 153.3 so 50.3 -> dat

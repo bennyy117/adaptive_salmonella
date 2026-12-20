@@ -1,0 +1,19 @@
+thuoc    o  o_mang_allele  o_sai sat_vach  co_mic_bat  co_mic_bat_sai  co_sd_bat  co_sd_bat_sai  chi_mic  chi_sd  hop_bat  hop_bat_sai
+  AMP 1167            252     14     4/32         204              12          0              0       12       0      204           12
+  AUG 1099            185      5     8/32         122               5          7              2        3       0      122            5
+  AXO 1167            252      1   0.25/4        1098               0          0              0        0       0     1098            0
+  CHL 1156            248      3     8/32         710               3          9              1        2       0      713            3
+  FIS 1167            252     12  128/256         210               8         16              3        7       2      212           10
+  FOX 1159            245      1     8/32          88               1          0              0        1       0       88            1
+  TET 1163            252     13     4/16         972               4         16              3        1       0      985            4
+
+gop bay thuoc: 8078 o, 49 o sai
+  co MIC sat vach : bat 3404 o (0.4214), trong do 33 o sai, gia 103.2
+  co sinh doi     : bat 48 o (0.0059), trong do 9 o sai, gia 5.3
+  hop hai co      : bat 3422 o (0.4236), trong do 35 o sai, gia 97.8
+  o sai chi co MIC bat duoc: 26 | chi co sinh doi bat duoc: 2
+============================== cham du doan
+EJ1 (tin 72): TRUOT | co MIC bat 33 o sai voi ngan sach 3404; co sinh doi bat 9 voi ngan sach 48
+EJ2 (tin 70): DAT | co MIC danh dau 0.4214 so o, can tren 0,10
+EJ3 (tin 60): DAT | 26 o sai chi co MIC bat duoc
+EJ4 (tin 30): DAT | hop bat hon rieng co sinh doi 26 o sai, can tu 3

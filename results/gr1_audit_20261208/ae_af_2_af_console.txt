@@ -1,0 +1,210 @@
+====================================================================================================
+PHAN 0. Cohort noi bo: nap tho, kiem hinh dang
+====================================================================================================
+1167 bo gen | accessory 18125 cot, trong dai 1-99 phan tram: 4073 cot (ban goc 4073) | cu (2015-2016) 454 | moi (2017-2022) 713
+nam: {np.int64(2015): np.int64(217), np.int64(2016): np.int64(237), np.int64(2017): np.int64(118), np.int64(2018): np.int64(165), np.int64(2019): np.int64(135), np.int64(2020): np.int64(144), np.int64(2021): np.int64(102), np.int64(2022): np.int64(49)}
+so I bi bo theo thuoc: {'AMP': 0, 'AUG': 68, 'AXO': 0, 'CHL': 11, 'FIS': 0, 'FOX': 8, 'TET': 4}
+khang theo thuoc, cu: {'AMP': 97, 'AUG': 27, 'AXO': 26, 'CHL': 49, 'FIS': 100, 'FOX': 21, 'TET': 93} tong 413 | moi: {'AMP': 102, 'AUG': 44, 'AXO': 45, 'CHL': 66, 'FIS': 107, 'FOX': 42, 'TET': 102} tong 508
+
+====================================================================================================
+PHAN 1 (C3). L1 khop ngan sach cua luat so voi luat, chia theo thoi ky
+====================================================================================================
+canh bao hoi tu: L1 0/14 lan fit, L2 0/14 | 6s
+L1, tung thuoc:
+thuoc thoi_ky   n   R  goi_luat  FN_luat  FP_luat  FN_05  FP_05  FN_khop  FP_khop  FN_khop_goc  FN_min  FN_kyvong  FN_max  hoa_o_bien  can_lay
+  AMP      cu 454  97        86       11        0     14      2       14        3           14      14       14.0      14           1        1
+  AMP     moi 713 102       103        1        2     18     10       14       15           14      14       14.0      14           1        1
+  AUG      cu 414  27        25        2        0      2      0        2        0            2       2        2.0       2           1        1
+  AUG     moi 685  44        41        3        0      8      0        5        2            5       5        5.0       5           2        1
+  AXO      cu 454  26        26        0        0      1      0        1        1            1       1        1.0       1           1        1
+  AXO     moi 713  45        44        1        0     10      0        5        4            5       5        5.0       5           1        1
+  CHL      cu 450  49        47        2        0      9      1        6        4            6       6        6.0       6           1        1
+  CHL     moi 706  66        65        1        0     16      4       12       11           12      12       12.0      12           1        1
+  FIS      cu 454 100        96        6        2     16      3        9        5            9       9        9.0       9           1        1
+  FIS     moi 713 107       109        1        3     17      8       11       13           11      11       11.0      11           1        1
+  FOX      cu 449  21        21        0        0      0      0        0        0            0       0        0.0       0           1        1
+  FOX     moi 710  42        41        1        0      4      0        2        1            2       2        2.0       2           1        1
+  TET      cu 451  93        87        8        2     10      2       10        4           10      10       10.0      10           1        1
+  TET     moi 712 102       103        1        2     10      9        8        9            8       8        8.0       8           1        1
+so sanh voi af_internal.csv (L1): so o lech = 0 tren 126
+so sanh voi af_internal.csv (L2): so o lech = 0 tren 126
+
+L1 gop bay thuoc:
+           R  FN_luat  FP_luat  FN_05  FP_05  FN_khop  FP_khop  FN_khop_goc  FN_min  FN_kyvong  FN_max
+thoi_ky                                                                                               
+cu       413       29        4     52      8       42       17           42      42       42.0      42
+moi      508        9        7     83     31       57       55           57      57       57.0      57
+
+L2 gop bay thuoc:
+           R  FN_luat  FP_luat  FN_05  FP_05  FN_khop  FP_khop  FN_khop_goc  FN_min  FN_kyvong  FN_max
+thoi_ky                                                                                               
+cu       413       29        4    109     19       67       42           67      67       67.0      67
+moi      508        9        7     84     87       81       79           81      81       81.0      81
+BAN GOC: L1 khop ngan sach bo sot 42 (cu) va 57 (moi); luat 29 va 9; L2 67 va 81
+
+--- chenh lech co vuot nhieu khong: dem theo O va theo BO GEN
+cu: o chi mo hinh bo sot 13 | o chi luat bo sot 0 | McNemar chinh xac theo o p=0.00024 || bo gen chi mo hinh sot 8, chi luat sot 0, ca hai 0 | dau theo bo gen p=0.0078
+moi: o chi mo hinh bo sot 48 | o chi luat bo sot 0 | McNemar chinh xac theo o p=7.1e-15 || bo gen chi mo hinh sot 30, chi luat sot 0, ca hai 0 | dau theo bo gen p=1.9e-09
+
+--- do nhay cua 42 va 57
+10 hat liblinear (hat, cu, moi): [(0, 42, 57), (1, 42, 57), (2, 42, 57), (3, 43, 58), (4, 43, 58), (5, 43, 60), (6, 43, 58), (7, 42, 59), (8, 43, 56), (9, 41, 60)]
+liblinear tol=1e-8 max_iter=20000 (canh bao hoi tu them: 0): cu 42 [42;42] | moi 56 [56;56]
+so cot L1 giu lai (he so khac 0), tung o: {'AMP/cu': 77, 'AMP/moi': 76, 'AUG/cu': 47, 'AUG/moi': 35, 'AXO/cu': 43, 'AXO/moi': 16, 'CHL/cu': 60, 'CHL/moi': 43, 'FIS/cu': 85, 'FIS/moi': 77, 'FOX/cu': 54, 'FOX/moi': 37, 'TET/cu': 51, 'TET/moi': 75}
+dai tan suat tinh CHI tren thoi ky huan luyen: {'cu': {'cot': 4052, 'FN_khop': 42}, 'moi': {'cot': 3721, 'FN_khop': 58}}
+I tinh la NHAY (khong bo):
+           R  FN_luat  FP_luat  FN_khop  FP_khop
+thoi_ky                                         
+cu       413       29        8       42       21
+moi      508        9        8       56       55
+I tinh la KHANG:
+           R  FN_luat  FP_luat  FN_khop  FP_khop
+thoi_ky                                         
+cu       465       77        4       91       18
+moi      547       47        7       98       58
+45s
+
+====================================================================================================
+PHAN 2 (C5). Luat cong mo hinh: giu moi o luat goi khang, them k o diem cao nhat trong nhom luat goi nhay
+====================================================================================================
+
+cach ban goc, he so 1 (L1):
+         k  luat_bo_sot  vot  them_bao_nham
+thoi_ky                                    
+cu       4           29    0              4
+moi      7            9    0              7
+phan bo k theo thuoc (he so 1):
+         k     luat_bo_sot    
+thoi_ky cu moi          cu moi
+thuoc                         
+AMP      0   2          11   1
+AUG      0   0           2   3
+AXO      0   0           0   1
+CHL      0   0           2   1
+FIS      2   3           6   1
+FOX      0   0           0   1
+TET      2   2           8   1
+
+cach ban goc, he so 5 (L1):
+          k  luat_bo_sot  vot  them_bao_nham
+thoi_ky                                     
+cu       20           29    0             20
+moi      35            9    0             35
+BAN GOC: vot 0 o voi k = 4 va k = 20 (thoi ky cu), k = 7 va 35 (thoi ky moi)
+cu: so o luat bo sot nam o thuoc co k = 0: 15 tren 29 | thuoc co k > 0: ['FIS', 'TET']
+moi: so o luat bo sot nam o thuoc co k = 0: 6 tren 9 | thuoc co k > 0: ['AMP', 'FIS', 'TET']
+
+--- hang cua tung o luat bo sot trong nhom luat goi nhay (1 = diem cao nhat), L1
+
+thoi ky kiem = cu: 29 o luat bo sot
+  AMP: n nhom luat goi nhay 368 | hang (tot nhat-xau nhat): 34, 78, 81, 83, 118, 132, 163, 177, 279-280, 279-280, 307 | diem cao nhat 0.0275
+  AUG: n nhom luat goi nhay 389 | hang (tot nhat-xau nhat): 29, 58 | diem cao nhat 0.0316
+  CHL: n nhom luat goi nhay 403 | hang (tot nhat-xau nhat): 13, 395 | diem cao nhat 0.0676
+  FIS: n nhom luat goi nhay 358 | hang (tot nhat-xau nhat): 38, 192, 193, 236, 237, 283-286 | diem cao nhat 0.0216
+  TET: n nhom luat goi nhay 364 | hang (tot nhat-xau nhat): 12, 121, 133, 247-249, 250, 306, 318, 322 | diem cao nhat 0.0794
+
+thoi ky kiem = moi: 9 o luat bo sot
+  AMP: n nhom luat goi nhay 610 | hang (tot nhat-xau nhat): 152 | diem cao nhat 0.0444
+  AUG: n nhom luat goi nhay 644 | hang (tot nhat-xau nhat): 6, 368-401, 484-514 | diem cao nhat 0.1482
+  AXO: n nhom luat goi nhay 669 | hang (tot nhat-xau nhat): 580-669 | diem cao nhat 0.0032
+  CHL: n nhom luat goi nhay 641 | hang (tot nhat-xau nhat): 592-595 | diem cao nhat 0.0016
+  FIS: n nhom luat goi nhay 604 | hang (tot nhat-xau nhat): 566 | diem cao nhat 0.0092
+  FOX: n nhom luat goi nhay 669 | hang (tot nhat-xau nhat): 191-195 | diem cao nhat 0.0042
+  TET: n nhom luat goi nhay 609 | hang (tot nhat-xau nhat): 607 | diem cao nhat 0.0015
+
+--- cac cach phan bo ngan sach KHAC (kiem toan them), so o vot duoc [it nhat; nhieu nhat theo cach pha hoa]
+L1 cu: GOP bay thuoc (2738 o luat goi nhay, 29 o luat bo sot) -> k=4: 0-0 | k=20: 0-0 | k=29: 0-0 | k=50: 0-0 | k=100: 2-2
+L1 moi: GOP bay thuoc (4446 o luat goi nhay, 9 o luat bo sot) -> k=7: 0-0 | k=35: 0-0 | k=50: 0-0 | k=100: 0-0
+L1 cu: BANG NHAU moi thuoc -> k=4 moi thuoc (tong 28): 0-0 | k=20 moi thuoc (tong 140): 2-2
+L1 moi: BANG NHAU moi thuoc -> k=7 moi thuoc (tong 49): 1-1 | k=35 moi thuoc (tong 245): 1-1
+L2 cu: GOP bay thuoc (2738 o luat goi nhay, 29 o luat bo sot) -> k=4: 0-0 | k=20: 0-0 | k=29: 1-1 | k=50: 1-1 | k=100: 2-2
+L2 moi: GOP bay thuoc (4446 o luat goi nhay, 9 o luat bo sot) -> k=7: 0-0 | k=35: 0-0 | k=50: 0-0 | k=100: 0-0
+L2 cu: BANG NHAU moi thuoc -> k=4 moi thuoc (tong 28): 1-1 | k=20 moi thuoc (tong 140): 2-2
+L2 moi: BANG NHAU moi thuoc -> k=7 moi thuoc (tong 49): 0-0 | k=35 moi thuoc (tong 245): 2-2
+
+--- AUC cua mo hinh trong nhom luat goi nhay (o luat bo sot so voi o nhay that), tung thuoc
+L1 cu: AMP 0.576 (R=11) | AUG 0.891 (R=2) | CHL 0.495 (R=2) | FIS 0.451 (R=6) | TET 0.412 (R=8) || phan tang theo thuoc 0.523
+L1 moi: AMP 0.752 (R=1) | AUG 0.541 (R=3) | AXO 0.067 (R=1) | CHL 0.074 (R=1) | FIS 0.063 (R=1) | FOX 0.713 (R=1) | TET 0.003 (R=1) || phan tang theo thuoc 0.368
+L2 cu: AMP 0.420 (R=11) | AUG 0.839 (R=2) | CHL 0.483 (R=2) | FIS 0.374 (R=6) | TET 0.394 (R=8) || phan tang theo thuoc 0.439
+L2 moi: AMP 0.857 (R=1) | AUG 0.955 (R=3) | AXO 0.930 (R=1) | CHL 0.287 (R=1) | FIS 0.040 (R=1) | FOX 0.898 (R=1) | TET 0.109 (R=1) || phan tang theo thuoc 0.674
+thoi ky cu: 29 o luat bo sot thuoc 18 bo gen; 15 bo gen trong so do khong mang ho gene nao; so o moi bo gen: [4, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+thoi ky moi: 9 o luat bo sot thuoc 3 bo gen; 1 bo gen trong so do khong mang ho gene nao; so o moi bo gen: [7, 1, 1]
+45s
+
+====================================================================================================
+PHAN 3 (C4). Cohort ngoai, 30 cot ho gene, giu lai tung serovar: L1 so voi L2 khi khop ngan sach
+====================================================================================================
+canh bao hoi tu them: L1 0, L2 0 | so o: 41 (ban goc 41)
+         R  FN_luat  FP_luat  FN_khop  FP_khop  FN_khop_stable  FN_min  FN_kyvong  FN_max  FN_05  FP_05
+L1  2350.0     50.0     73.0     79.0    102.0            79.0    78.0       79.3    80.0   95.0   72.0
+L2  2350.0     50.0     73.0     60.0     83.0            60.0    59.0       59.7    60.0  126.0   70.0
+BAN GOC: L1 FN_khop 79, FP_khop 102, FN_05 95 | L2 FN_khop 60, FP_khop 83, FN_05 126 | luat 50 | R 2350
+so sanh voi af_external.csv (L1): so o lech = 0 tren 246
+so sanh voi af_external.csv (L2): so o lech = 0 tren 246
+
+cac o ma L1 va L2 khac nhau khi khop ngan sach (FN_khop L1 tru L2):
+                  L1  L2  hieu  L1_min  L1_max  L2_min  L2_max  L1_hoa  L2_hoa
+thuoc serovar                                                                 
+AMP   Infantis    24   5    19      23      24       5       5     133       1
+AXO   Infantis     4   3     1       4       5       2       3       6       6
+GEN   Heidelberg   1   2    -1       1       1       2       2       1       1
+tong hieu = 19 | o L1 te hon 2, tot hon 1, bang 38 | bo o AMP/Infantis: hieu = 0
+kiem dau tren cac o khac nhau: p hai phia = 1.000 | Wilcoxon tren 41 o: p = 0.414
+do pha hoa o bien top-k: L1 tong FN trong [78; 80], L2 trong [59; 60] -> hieu L1 tru L2 trong [18; 21], ky vong +19.6
+o nguong 0,5: L1 bo sot 95 bao nham 72 | L2 bo sot 126 bao nham 70 -> o nguong 0,5 L1 bo sot IT hon L2 31 o
+
+--- mo o AMP / Infantis
+he so cac ho bla cua AMP (giu lai Infantis):
+             L1     L2  n_huan_luyen  n_Infantis_kiem  R_Infantis_kiem
+blaTEM    7.953  6.599           321               19               19
+blaCARB   0.000  0.582             3                0                0
+blaOXA    0.000  0.886             1                0                0
+blaSHV    0.000  0.079             2                0                0
+blaCMY    8.080  6.284           150               16               16
+blaCTX-M  0.000  0.785             1               23               23
+blaHERA   6.562  3.806            23                0                0
+so cot L1 dat ve 0: 22/30 | L2: 2/30
+to hop ho gene trong o AMP/Infantis (xep theo diem L1):
+                                                n  R  luat     pL1     pL2
+ho                                                                        
+aac,aadA,aph,blaCMY,blaTEM,floR,sul,tet         9  9     1  1.0000  1.0000
+ant,aph,blaCMY,blaTEM,floR,sul,tet              4  4     1  1.0000  1.0000
+aac,aadA,aph,blaCMY,sul,tet                     1  1     1  0.9875  0.9796
+aac,aadA,aph,blaCMY,floR,sul,tet                1  1     1  0.9875  0.9889
+aph,blaCTX-M,blaTEM,sul,tet                     1  1     1  0.9787  0.9858
+aph,blaTEM,tet                                  4  4     1  0.9787  0.9593
+blaCMY                                          1  1     1  0.9706  0.8810
+aac,blaTEM                                      1  1     1  0.9668  0.8848
+aac,aadA,sul,tet                                2  0     0  0.0238  0.0751
+aac,aph,tet                                     4  0     0  0.0159  0.0237
+tet                                             2  0     0  0.0159  0.0282
+dfrA,sul,tet                                    1  0     0  0.0159  0.0548
+aac,aadA,sul                                    2  0     0  0.0153  0.0371
+                                              131  1     0  0.0101  0.0136
+aph,dfrA,sul                                    1  0     0  0.0101  0.0295
+dfrA                                            1  0     0  0.0101  0.0201
+aadA,dfrA,floR,gyrA,sul,tet                     1  0     0  0.0086  0.1250
+aac,aadA,aph,dfrA,floR,gyrA,sul,tet             1  0     0  0.0086  0.1067
+aac,aadA,aph,blaCTX-M,gyrA,sul,tet              1  1     1  0.0086  0.0866
+aac,aadA,aph,blaCTX-M,floR,gyrA,sul,tet         3  3     1  0.0086  0.1501
+aac,aadA,aph,blaCTX-M,dfrA,floR,gyrA,sul,tet    4  4     1  0.0086  0.2075
+aac,aadA,aph,floR,gyrA,sul,tet                  1  1     0  0.0086  0.0745
+aadA,dfrA,gyrA,sul,tet                          1  0     0  0.0086  0.0713
+aadA,gyrA,sul,tet                              22  0     0  0.0086  0.0492
+aadA,aph,dfrA,gyrA,sul,tet                      2  0     0  0.0086  0.0781
+goi_luat k = 44 | R = 46
+  L1: diem thu k = 0.0101 | so bo gen diem > nguong 33, = nguong 133 | khang trong nhom tren nguong 22
+  L2: diem thu k = 0.0872 | so bo gen diem > nguong 43, = nguong 1 | khang trong nhom tren nguong 40
+o L1 bo sot ma L2 bat duoc: 19 dong = 19 BioSample | to hop ho: {'aac,aadA,aph,blaCTX-M,dfrA,floR,fosA,gyrA,sul,tet': 11, 'aac,aadA,aph,blaCTX-M,dfrA,floR,gyrA,sul,tet': 4, 'aac,aadA,aph,blaCTX-M,floR,gyrA,sul,tet': 3, 'aac,aph,blaCTX-M,dfrA,floR,gyrA,sul,tet': 1} | nam: {'2018': 7, '2015': 4, '2013': 3, '2014': 1, '2016': 1, '2017': 1}
+
+--- SAU khu trung BioSample (giu mot dong moi BioSample, uu tien dong 590.* co nhan MIC)
+giu 2387 tren 2518 dong
+so o sau khu trung (loc 10/10): 38
+       R  FN_luat  FP_luat  FN_khop  FP_khop  FN_min  FN_max  FN_05  FP_05
+L1  2150       50       65       79       94      77      79     90     64
+L2  2150       50       65       59       74      58      59    114     62
+o khac nhau: {'AMP/Infantis': 18, 'AXO/Infantis': 2} | tong hieu 20
+
+--- do nhay hat liblinear (L1, cohort ngoai): tong FN_khop
+[(0, 79), (1, 79), (2, 79), (3, 79), (4, 79)]
+
+tong thoi gian 52s | canh bao hoi tu tong: {'L1': 0, 'L2': 0}

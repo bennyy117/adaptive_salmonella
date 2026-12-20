@@ -1,0 +1,3 @@
+tep nguon: 1256 | gia tri so trong nguon (ke ca dang lam tron): 159309
+
+BAN_THAO_GON_EN.md: 481 con so trong chinh van | khong truy duoc: 0 (0.0 phan tram) | truy duoc 100.0 phan tram

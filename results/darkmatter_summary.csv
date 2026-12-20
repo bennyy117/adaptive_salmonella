@@ -1,0 +1,8 @@
+drug,n_R,catalog_sens,catalog_ppv,n_unexplained_R,n_detneg,detneg_R,residual_AUC,residual_perm_p
+AMP,103,0.971,0.98,3,494,3,,
+AUG,34,1.0,1.0,0,311,0,,
+AXO,49,0.959,0.94,2,307,2,,
+CHL,41,0.976,0.952,1,551,1,,
+FIS,55,0.0,0.0,55,356,55,0.876,0.0
+FOX,33,1.0,0.943,0,312,0,,
+TET,159,0.981,0.994,3,436,3,,

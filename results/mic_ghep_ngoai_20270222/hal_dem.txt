@@ -1,0 +1,65 @@
+bay thuoc: ['amoxicillin/clavulanic acid', 'chloramphenicol', 'sulfisoxazole', 'cefoxitin', 'ciprofloxacin', 'nalidixic acid', 'gentamicin']
+bo gen test thieu sp_gene (mang_allele = -1): 0
+
+=== theo tap va thuoc (nhan dung) ===
+      tap                       thuoc    n  n_cx  khang_dung  khang_cu  them_do_sua  mang  khang_mang  khang_khong_mang  quy_tac_chac
+doi_chung amoxicillin/clavulanic acid  868   132         130       130            0   125         123                 7           743
+doi_chung                   cefoxitin  869   818         122       114            8   126         119                 3           743
+doi_chung             chloramphenicol  867   836          12        12            0    11          11                 1           856
+doi_chung               ciprofloxacin  865   112           0         0            0     2           0                 0           863
+doi_chung                  gentamicin  867   496         125       125            0   129         120                 5           738
+doi_chung              nalidixic acid  867   865           3         3            0     2           2                 1           865
+doi_chung               sulfisoxazole  798   585         110         0          110   104         100                10           694
+      moi amoxicillin/clavulanic acid 2116   504         435       435            0   427         421                14          1689
+      moi                   cefoxitin 2114  1879         370       351           19   425         360                10          1689
+      moi             chloramphenicol 2117  2041          69        69            0    68          67                 2          2049
+      moi               ciprofloxacin 2098   378           1         1            0    29           1                 0          2069
+      moi                  gentamicin 2115  1260         199       199            0   208         193                 6          1907
+      moi              nalidixic acid 2116  2109          10        10            0    29          10                 0          2087
+      moi               sulfisoxazole 2007   796        1088         0         1088  1081        1071                17           926
+
+[moi] quan sat 14683, khang dung 2172 (cu 1065), khang khong mang allele 49; QUY TAC MOT MINH: bo sot 49/2172 = 0.0226, dam quyet 12416/14683 = 0.8456  (da biet, KHONG phai phep thu)
+
+[doi_chung] quan sat 6001, khang dung 502 (cu 384), khang khong mang allele 27; QUY TAC MOT MINH: bo sot 27/502 = 0.0538, dam quyet 5502/6001 = 0.9168  (da biet, KHONG phai phep thu)
+
+=== serovar moi x thuoc: khang dung / khang khong mang allele ===
+antibiotic       amoxicillin/clavulanic acid cefoxitin chloramphenicol ciprofloxacin gentamicin nalidixic acid sulfisoxazole
+nhom                                                                                                                        
+Agona                                   15/2      14/1             5/0           0/0       17/0            1/0          55/0
+Derby                                   12/0      12/0             2/0           1/0       14/0            2/0          62/0
+Hadar                                    4/2       3/1             0/0           0/0       39/3            2/0          52/4
+I 4,[5],12:i:-                           5/0       5/0             1/0           0/0       12/0            1/0          59/0
+IIIa 18:z4,z23:-                         0/0       0/0             0/0           0/0       19/0            0/0          19/0
+Muenchen                                 0/0       0/0             0/0           0/0        4/0            2/0          36/0
+Reading                                  6/0       6/0             3/0           0/0       15/1            0/0          32/1
+Schwarzengrund                           4/1       4/1             0/0           0/0        9/1            0/0          16/5
+Senftenberg                             11/0      11/0             8/0           0/0       34/0            0/0          30/0
+Typhimurium                            378/9     315/7            50/2           0/0       36/1            2/0         727/7
+
+=== serovar moi: tong khang dung, khang khong mang ===
+                     n  khang  khong_mang
+nhom                                     
+Agona              756    107           3
+Derby              958    105           0
+Hadar             2207    100          10
+I 4,[5],12:i:-     824     83           0
+IIIa 18:z4,z23:-   642     38           0
+Muenchen           580     42           0
+Reading           1042     62           2
+Schwarzengrund     981     33           8
+Senftenberg        665     94           0
+Typhimurium       6028   1508          26
+
+=== o do phu kha thi (>= 20 quan sat do chinh xac), bay thuoc ===
+o hop le 62, quan sat do chinh xac trong o hop le 8897
+
+=== tap huan luyen cohort (8 serovar), nhan dung va cu ===
+  amoxicillin/clavulanic acid  n  1615  khang dung  152  cu  152
+  chloramphenicol              n  1677  khang dung   66  cu   66
+  sulfisoxazole                n  1564  khang dung  227  cu    0
+  cefoxitin                    n  1676  khang dung  142  cu  132
+  ciprofloxacin                n  1677  khang dung    2  cu    2
+  nalidixic acid               n  1677  khang dung   23  cu   23
+  gentamicin                   n  1677  khang dung  256  cu  256
+
+da ghi hal_kha_thi.csv va hal_test_nhan.csv (20684 dong)

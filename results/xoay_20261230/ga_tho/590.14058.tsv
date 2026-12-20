@@ -1,0 +1,25 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR1822287	PRJNA267856	SAMN03317425				Homo sapiens		590.14058	doi_chung	SRR1822299
+SRR1822304	PRJNA186035	SAMN02918542	Havana		FDA491922-1	Salmonella enterica subsp. enterica serovar Havana	Salmonella enterica str. FDA00004488 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822305	PRJNA186035	SAMN02918782	Senftenberg		FDA663411 1-20	Salmonella enterica subsp. enterica serovar Senftenberg	Salmonella enterica str. FDA00004735 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822301	PRJNA186035	SAMN02918521	Mbandaka		FDA470208	Salmonella enterica subsp. enterica serovar Mbandaka	Salmonella enterica str. FDA00004467 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822293	PRJNA183851	SAMN03291527	Montevideo		WAPHL_SAL-A00698	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica str. WAPHL_SAL-A00698 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822310	PRJNA183851	SAMN03291535	Montevideo		WAPHL_SAL-A00706	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica str. WAPHL_SAL-A00706 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822295	PRJNA186035	SAMN02918520	Derby		FDA470207	Salmonella enterica subsp. enterica serovar Derby	Salmonella enterica str. FDA00004466 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822296	PRJNA186035	SAMN02918532	Orion		FDA480889	Salmonella enterica subsp. enterica serovar Orion	Salmonella enterica str. FDA00004478 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822297	PRJNA186035	SAMN02918790	Agona		FDA671705 1-1	Salmonella enterica subsp. enterica serovar Agona	Salmonella enterica str. FDA00004743 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822311	PRJNA186035	SAMN02918781	Senftenberg		FDA663411 1-2	Salmonella enterica subsp. enterica serovar Senftenberg	Salmonella enterica str. FDA00004734 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822307	PRJNA183851	SAMN03291522	Saintpaul		WAPHL_SAL-A00693	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica str. WAPHL_SAL-A00693 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822309	PRJNA183851	SAMN03291528	Montevideo		WAPHL_SAL-A00699	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica str. WAPHL_SAL-A00699 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822289	PRJNA186035	SAMN02918784	Muenchen		FDA665815	Salmonella enterica subsp. enterica serovar Muenchen	Salmonella enterica str. FDA00004737 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822306	PRJNA186035	SAMN02918783	Johannesburg		FDA663411 1-21	Salmonella enterica subsp. enterica	Salmonella enterica str. FDA00004736 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822299	PRJNA183851	SAMN03291529	Enteritidis		WAPHL_SAL-A00700	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. WAPHL_SAL-A00700 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822300	PRJNA183851	SAMN03291534	Tennessee		WAPHL_SAL-A00705	Salmonella enterica subsp. enterica serovar Tennessee	Salmonella enterica str. WAPHL_SAL-A00705 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822294	PRJNA183851	SAMN03291536	Schwarzengrund		WAPHL_SAL-A00707	Salmonella enterica subsp. enterica serovar Schwarzengrund	Salmonella enterica str. WAPHL_SAL-A00707 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822308	PRJNA183851	SAMN03291525	Infantis		WAPHL_SAL-A00696	Salmonella enterica subsp. enterica serovar Infantis	Salmonella enterica str. WAPHL_SAL-A00696 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822290	PRJNA186035	SAMN02918793	Agona		FDA671706 2-13	Salmonella enterica subsp. enterica serovar Agona	Salmonella enterica str. FDA00004746 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822291	PRJNA186035	SAMN02918499	Johannesburg		FDA425133 71-1	Salmonella enterica subsp. enterica	Salmonella enterica str. FDA00004427 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822292	PRJNA186035	SAMN02918791	Agona		FDA671705 2-31	Salmonella enterica subsp. enterica serovar Agona	Salmonella enterica str. FDA00004744 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822298	PRJNA186035	SAMN02918792	Agona		FDA671706 1-25	Salmonella enterica subsp. enterica serovar Agona	Salmonella enterica str. FDA00004745 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822302	PRJNA186035	SAMN02918522	Montevideo		FDA470209	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica str. FDA00004468 shotgun	590.14058	doi_chung	SRR1822299
+SRR1822303	PRJNA186035	SAMN02918530	Enteritidis		FDA480174	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica str. FDA00004476 shotgun	590.14058	doi_chung	SRR1822299

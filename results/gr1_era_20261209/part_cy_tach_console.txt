@@ -1,0 +1,16 @@
+mo_hinh thuoc  mang  khong_mang  diem_nho_nhat_nhom_mang  diem_lon_nhat_nhom_khong  tach
+     CL   AMP    38         196                   0.8193                    0.2484  True
+     CL   AUG    14         207                   0.9854                    0.9426  True
+     CL   AXO    14         220                   0.8318                    0.2552  True
+     CL   CHL    20         211                   0.9999                    0.5780  True
+     CL   FOX    12         220                   0.9911                    0.2175  True
+     CX   AMP    38         196                   0.9174                    0.8533  True
+     CX   AUG    14         207                   0.9848                    0.9336  True
+     CX   AXO    14         220                   0.9998                    0.0113  True
+     CX   CHL    20         211                   0.9770                    0.0974  True
+     CX   FOX    12         220                   0.9998                    0.0756  True
+
+so o tach hoan toan: 10 tren 10
+khoang cach hep nhat: 0.0428
+
+=> cho trung khit cua dot CY la mot phep tach that, khong phai hieu ung pha dong diem.

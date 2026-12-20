@@ -1,0 +1,71 @@
+FIS: 1709 nhan, 255 khang | mang sul 256
+khang ma khong mang sul (bo sot cua luat): 11
+mang sul ma khong khang (bao nham): 12
+serovar cua cac ca bo sot: {'Enteritidis': 4, 'Heidelberg': 2, 'Anatum': 2, 'Newport': 2, 'Saintpaul': 1}
+ho gene khac mang theo o cac ca bo sot (so bo gen tren 11 ):
+aph         3
+blaTEM      2
+tet         2
+aadA        1
+dfrA        1
+aac         1
+fosA        1
+arr         0
+blaCTX-M    0
+blaCMY      0
+blaFOX      0
+blaCARB     0
+so sanh voi nen (khong sul, khong khang):
+tet       41.1
+fosA      21.4
+aph       18.4
+blaTEM    15.2
+aac        7.1
+aadA       6.9
+blaCMY     5.5
+dfrA       0.6
+qnr        0.5
+gyrA       0.1
+lnu        0.1
+cat        0.1
+============================== trong so cua LR cho FIS, huan luyen tren toan bo cohort ngoai
+10 ho co trong so am nhat:
+gyrA       -0.987
+arr        -0.971
+ere        -0.971
+blaCARB    -0.666
+tet        -0.613
+blaCTX-M   -0.535
+fosA       -0.486
+blaSHV     -0.452
+aac        -0.353
+cat        -0.216
+10 ho co trong so duong nhat:
+blaOXA     0.209
+cmlA       0.227
+blaCMY     0.428
+dfrA       0.853
+blaHERA    0.909
+ant        0.957
+floR       0.977
+aph        1.002
+aadA       2.133
+sul        5.638
+============================== luat sul cong mot ho lien ket, do ngoai mau theo serovar
+     them  FN  FP  TP   TN    f1
+(chi sul)  11  12 244 1442 0.955
+aac6Ib-cr  11  12 244 1442 0.955
+      ant  11  12 244 1442 0.955
+      arr  11  12 244 1442 0.955
+   blaFOX  11  12 244 1442 0.955
+ blaCTX-M  11  12 244 1442 0.955
+  blaCARB  11  12 244 1442 0.955
+   blaSHV  11  12 244 1442 0.955
+(luat 'sul cong mot ho' khong phai co che; day la do xem phan hon co phai chi la dong kem gene.)
+============================== phan hon cua LR o FIS nam o dau: xep hang trong nhom mang sul
+trong nhom MANG sul (256 bo gen, 244 khang): AUC cua LR 0.5586
+trong nhom KHONG mang sul (1453 bo gen, 11 khang): AUC cua LR 0.6157
+thu hang phan tram cua LR: 11 ca khang khong mang sul [0.353, 0.353, 0.353, 0.438, 0.438, 0.493, 0.553, 0.682, 0.683, 0.694, 0.714]
+                           12 ca mang sul ma khong khang [0.851, 0.858, 0.868, 0.896, 0.896, 0.901, 0.933, 0.947, 0.955, 0.955, 0.966, 0.978]
+Doc: neu AUC trong nhom mang sul cao va 11 ca kia van xep thap, thi phan hon cua mo hinh la
+ha diem cac ca mang sul ma khong khang, chu khong phai tim ra co che moi.

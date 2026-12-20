@@ -1,0 +1,11 @@
+       ban    o  o_bat  ti_le_bat  o_sai  o_sai_bat     gia
+co serovar 7742    265     0.0342    100         21 12.6190
+bo serovar 7742    348     0.0449    100         21 16.5714
+
+bo dieu kien serovar: so o danh dau 265 len 348 (tang 0.3132), bat them 0 o sai, gia 12.6 len 16.6
+so o chi ban bo serovar danh dau: it nhat 83 (ban rong hon luon bao ban hep)
+============================== cham du doan
+ES1 (tin 70): TRUOT | so o danh dau tang 0.3132, can tren 0,50
+ES2 (tin 60): DAT | bat them 0 o sai, can nhieu nhat 2
+ES3 (tin 62): DAT | gia 12.6 len 16.6
+ES4 (tin 55): TRUOT | 83 o chi ban bo serovar danh dau, can tu 100

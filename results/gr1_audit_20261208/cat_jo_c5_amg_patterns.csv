@@ -1,0 +1,53 @@
+to_hop,n,R
+(khong mang gi),1417,7
+aph(3'')-Ib + aph(6)-Id,229,0
+aac(3)-VIa + aadA1,80,77
+aac(3)-IId + aadA1,53,52
+aadA1,39,0
+aph(3'')-Ib + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,34,0
+aadA2 + ant(2'')-Ia,24,21
+aac(3)-VIa + aadA1 + aph(3'')-Ib + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,23,22
+aac(3)-IVa + aadA1 + aph(3')-Ia + aph(4)-Ia,14,1
+aac(6')-Ib4 + aadA1,12,4
+aph(3'')-Ib,11,0
+aac(3)-VIa + aadA1 + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,10,10
+aac(3)-VIa + aadA1 + aph(3'')-Ib + aph(6)-Id,10,10
+aac(3)-IId + aadA1 + aph(3'')-Ib,9,9
+aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,8,0
+aac(3)-VIa + aac(6')-Ib4 + aadA1,7,7
+aph(3')-Ia,7,1
+aac(3)-IVa + aadA1 + aph(4)-Ia,5,0
+ant(2'')-Ia + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,5,5
+aac(3)-IId + aadA1 + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,5,5
+aadA2 + ant(2'')-Ia + aph(3')-Ia,4,4
+aadA2 + aph(3'')-Ib + aph(6)-Id,4,0
+aac(3)-IVa + aac(3)-VIa + aadA1 + aadA2 + aph(3'')-Ib + aph(3')-Ia + aph(4)-Ia + aph(6)-Id,3,3
+ant(2'')-Ia + aph(3'')-Ib + aph(6)-Id,3,3
+aadA2 + ant(2'')-Ia + aph(3'')-Ib + aph(6)-Id,3,3
+aac(3)-VIa + aadA1 + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,3,3
+aph(3')-IIa + aph(6)-Ic + aph(6)-Id,3,0
+aac(6')-Ib4 + aadA1 + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,2,0
+aadA1 + aph(3')-Ia,2,0
+aac(3)-IId + aph(3'')-Ib + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,2,2
+aac(3)-IVa + aph(3'')-Ib + aph(4)-Ia + aph(6)-Id,2,2
+aac(3)-VIa + aadA1 + aph(3')-Ia,2,2
+aac(3)-IIg + aac(6')-IIc + aadA2 + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,2,2
+aadA5 + aph(3'')-Ib + aph(6)-Id,1,0
+aac(3)-IVa + aph(4)-Ia,1,1
+aac(3)-VIa + aadA1 + aadA2,1,0
+aac(3)-IVa + aph(3'')-Ib + aph(3')-Ia + aph(4)-Ia + aph(6)-Id,1,1
+aac(3)-VIa + aadA1 + aph(3'')-Ib,1,1
+aac(3)-IId + aadA1 + aph(3'')-Ib + aph(3')-IIa + aph(6)-Ic + aph(6)-Id,1,1
+aph(3'')-Ib + aph(3')-Ia,1,0
+aac(6')-Ib4 + aadA1 + aph(3'')-Ib + aph(6)-Id,1,0
+aadA2,1,0
+aph(3'')-Ib + aph(3')-IIa + aph(3')-Ia + aph(6)-Ic + aph(6)-Id,1,0
+aac(3)-VIa + aadA1 + aph(3'')-Ib + aph(3')-IIa + aph(3')-Ia + aph(6)-Ic + aph(6)-Id,1,1
+aadA2 + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,1,0
+aac(3)-IId + aadA1 + aph(3')-Ia,1,1
+aac(3)-IIg + aac(6')-IIc + aph(3')-Ia,1,0
+aac(3)-Id + aadA7,1,1
+aac(3)-IId + aadA2 + aph(3'')-Ib + aph(6)-Id,1,1
+aac(3)-IId + aadA2 + aph(3'')-Ib + aph(3')-Ia + aph(6)-Id,1,1
+aac(3)-IId + aph(3'')-Ib + aph(6)-Id,1,1
+aac(3)-IId,1,1

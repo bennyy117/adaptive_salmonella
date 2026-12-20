@@ -1,0 +1,43 @@
+   ... AMP xong, 5s
+   ... AUG xong, 10s
+   ... AXO xong, 16s
+   ... CHL xong, 23s
+   ... FOX xong, 28s
+thuoc    nhan    n   R  goi_luat  FN_luat  FP_luat  C accessory  FN05 accessory  FP05 accessory  FNns accessory  C 30 ho  FN05 30 ho  FP05 30 ho  FNns 30 ho
+  AMP bai bao 1167 199       189       12        2          0.3              27               7            20.0      0.3          14           1       14.00
+  AMP   du an 1167 199       189       12        2          0.3              27               7            20.0      0.3          14           1       14.00
+  AUG bai bao 1167 139        66       73        0          0.3               7              11            73.0      0.3           5           5       76.67
+  AUG   du an 1099  71        66        5        0          0.3               6               0             6.0      0.1           5           0        5.00
+  AXO bai bao 1167  71        70        1        0          1.0               4               1             3.0     10.0           4           0        2.00
+  AXO   du an 1167  71        70        1        0          1.0               4               1             3.0     10.0           4           0        2.00
+  CHL bai bao 1167 126       112       14        0          3.0              25               6            22.0     10.0          15           0       15.00
+  CHL   du an 1156 115       112        3        0          3.0              12               3            10.0      3.0           5           0        4.00
+  FOX bai bao 1167  71        67        4        0          0.3               6               0             6.0      0.1           5           0        5.00
+  FOX   du an 1159  63        62        1        0          0.3               4               0             2.0      0.1           2           0        2.00
+
+============================== gop nam thuoc
+  nhan du an: R 519 | luat bo sot 22 bao nham 2 (goi 499) | accessory 0,5: 53/11, ngan sach luat bo sot 41.0 | 30 ho 0,5: 30/1, ngan sach luat bo sot 27.0
+  nhan bai bao: R 606 | luat bo sot 104 bao nham 2 (goi 504) | accessory 0,5: 69/25, ngan sach luat bo sot 124.0 | 30 ho 0,5: 43/6, ngan sach luat bo sot 112.7
+
+============================== cham du doan
+CC1 du doan: nhan bai bao, luat bo sot it nhat gap ba -> 104 so voi 22 -> dat
+CC2 du doan: AUG nhan bai bao, accessory bo sot it hon luat o ngan sach luat -> 73.0 so voi 73 -> TRUOT
+CC3 du doan: nhan bai bao, luat it tong loi hon accessory o 0,5 -> 106 so voi 94 -> TRUOT
+CC4 du doan: nhan bai bao, 30 ho bo sot it hon luat o ngan sach luat -> 112.7 so voi 104 -> TRUOT
+
+xong, 28s
+
+============================== HAU NGHIEM (sau khi cham): ca duong AUG theo nhan bai bao ma luat bo sot
+bo sot 73 | ket luan NARMS cua cac ca ay: {'I': 68, 'R': 5} | mang blaTEM: 2 | trong ca trung gian AUG noi chung, mang blaTEM: 2 tren 68
+du doan blaTEM cua em sai; xem tung ho beta lactamase trong 68 ca trung gian AUG:
+   blaCARB    trung gian AUG mang  64 tren 68 | bo sot cua luat mang  68 tren 73 | ca kháng R AUG mang   4 | ca nhay S mang   5
+   blaCMY     trung gian AUG mang   0 tren 68 | bo sot cua luat mang   0 tren 73 | ca kháng R AUG mang  66 | ca nhay S mang   0
+   blaCTX-M   trung gian AUG mang   0 tren 68 | bo sot cua luat mang   0 tren 73 | ca kháng R AUG mang   0 | ca nhay S mang   2
+   blaFOX     trung gian AUG mang   0 tren 68 | bo sot cua luat mang   1 tren 73 | ca kháng R AUG mang   1 | ca nhay S mang   0
+   blaHERA    trung gian AUG mang   0 tren 68 | bo sot cua luat mang   0 tren 73 | ca kháng R AUG mang   0 | ca nhay S mang   1
+   blaOXA     trung gian AUG mang   1 tren 68 | bo sot cua luat mang   1 tren 73 | ca kháng R AUG mang   0 | ca nhay S mang   0
+   blaSHV     trung gian AUG mang   0 tren 68 | bo sot cua luat mang   0 tren 73 | ca kháng R AUG mang   0 | ca nhay S mang   1
+   blaTEM     trung gian AUG mang   2 tren 68 | bo sot cua luat mang   2 tren 73 | ca kháng R AUG mang   1 | ca nhay S mang  45
+
+Luat AUG them blaCARB (HAU NGHIEM, cung du lieu, chua kiem ngoai mau), nhan bai bao, gop nam thuoc:
+   bo sot 36, bao nham 7, tong loi 43 (luat cu 106; L1 accessory 94; L1 30 ho 49)

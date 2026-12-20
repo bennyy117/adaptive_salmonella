@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3098282	PRJNA308540	SAMN04396925			K-12 MG1655	Escherichia coli	TruSeq DNA PCR-Free Library	590.12562	doi_chung	SRR3098275
+SRR3098265	PRJNA292666	SAMN04396274	Cerro		FSIS1504957	Salmonella enterica subsp. enterica serovar Cerro	FSIS1504957 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098271	PRJNA292666	SAMN04396272	Anatum		FSIS1504954	Salmonella enterica subsp. enterica serovar Anatum	FSIS1504954 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098283	PRJNA292666	SAMN04396264	Derby		FSIS1504759	Salmonella enterica subsp. enterica serovar Derby	FSIS1504759 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098273	PRJNA308408	SAMN04395667				Zea mays	RNAseq_maizeroot_fg_2_0h_rep2	590.12562	doi_chung	SRR3098275
+SRR3098275	PRJNA292666	SAMN04396279	Anatum		FSIS1505008	Salmonella enterica subsp. enterica serovar Anatum	FSIS1505008 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098280	PRJNA292666	SAMN04396276	Derby		FSIS1504961	Salmonella enterica subsp. enterica serovar Derby	FSIS1504961 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098281	PRJNA308408	SAMN04395669				Zea mays	RNAseq_maizeroot_fg_2_6h_rep1	590.12562	doi_chung	SRR3098275
+SRR3098264	PRJNA292666	SAMN04396277	Anatum		FSIS1504965	Salmonella enterica subsp. enterica serovar Anatum	FSIS1504965 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098267	PRJNA292666	SAMN04396270	Anatum		FSIS1504947	Salmonella enterica subsp. enterica serovar Anatum	FSIS1504947 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098272	PRJNA292666	SAMN04396280	Typhimurium		FSIS1505011	Salmonella enterica subsp. enterica serovar Typhimurium	FSIS1505011 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098269	PRJNA292666	SAMN04396251	Derby		FSIS1504827	Salmonella enterica subsp. enterica serovar Derby	FSIS1504827 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098277	PRJNA292666	SAMN04396275	Reading		FSIS1504958	Salmonella enterica subsp. enterica serovar Reading	FSIS1504958 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098266	PRJNA292666	SAMN04396273	Anatum		FSIS1504956	Salmonella enterica subsp. enterica serovar Anatum	FSIS1504956 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098270	PRJNA292666	SAMN04396254	Johannesburg		FSIS1504937	Salmonella enterica subsp. enterica serovar Johannesburg	FSIS1504937 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098274	PRJNA292666	SAMN04396278	Anatum		FSIS1505006	Salmonella enterica subsp. enterica serovar Anatum	FSIS1505006 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098278	PRJNA292666	SAMN04396271	Reading		FSIS1504951	Salmonella enterica subsp. enterica serovar Reading	FSIS1504951 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098279	PRJNA292666	SAMN04396267	Anatum		FSIS1504768	Salmonella enterica subsp. enterica serovar Anatum	FSIS1504768 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098268	PRJNA308408	SAMN04395667				Zea mays	RNAseq_maizeroot_fg_2_0h_rep1	590.12562	doi_chung	SRR3098275
+SRR3098284	PRJNA308408	SAMN04395669				Zea mays	RNAseq_maizeroot_fg_2_6h_rep2	590.12562	doi_chung	SRR3098275
+SRR3098285	PRJNA308540	SAMN04396926			K-12 MG1655	Escherichia coli	TruSeq DNA PCR-Free Library	590.12562	doi_chung	SRR3098275
+SRR3098286	PRJNA308408	SAMN04395671				Zea mays	RNAseq_maizeroot_fg_2_18h_rep1	590.12562	doi_chung	SRR3098275
+SRR3098287	PRJNA308540	SAMN04396927			K-12 MG1655	Escherichia coli	SAMN04396927	590.12562	doi_chung	SRR3098275
+SRR3098263	PRJNA292666	SAMN04396256	4,[5],12:i:-		FSIS1504940	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	FSIS1504940 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275
+SRR3098276	PRJNA292666	SAMN04396281	Muenster		FSIS1505014	Salmonella enterica subsp. enterica serovar Muenster	FSIS1505014 Nextera XT shotgun library	590.12562	doi_chung	SRR3098275

@@ -1,0 +1,65 @@
+dinh danh nut dung lai: 864114 nut, 810 protein, khop do dai protein: co
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_gcn\train.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\SparseCsrTensorImpl.cpp:51.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+AMP 1 val 0.47671 best 1 9s
+AMP 20 val 0.37038 best 20 182s
+AMP 40 val 0.21578 best 37 380s
+AMP 60 val 0.1755 best 59 570s
+AMP 80 val 0.16032 best 77 753s
+AMP 100 val 0.1492 best 100 945s
+AMP 120 val 0.15621 best 114 46689s
+AMP 140 val 0.15427 best 114 46894s
+AMP 160 val 0.16404 best 114 47093s
+AMP 180 val 0.16273 best 114 47292s
+AMP 200 val 0.18804 best 114 47492s
+XONG AMP {"auroc": 0.9010309278350516, "f1": 0.7142857142857143, "best_epoch": 114}
+AUG 1 val 0.40163 best 1 10s
+AUG 20 val 0.30422 best 20 198s
+AUG 40 val 0.13826 best 40 396s
+AUG 60 val 0.12159 best 60 578s
+AUG 80 val 0.11803 best 73 762s
+AUG 100 val 0.12214 best 92 946s
+AUG 120 val 0.152 best 92 1129s
+AUG 140 val 0.11756 best 92 1315s
+AUG 160 val 0.1395 best 92 1499s
+AUG 180 val 0.13805 best 92 1682s
+AUG 200 val 0.15192 best 92 1864s
+XONG AUG {"auroc": 0.8616504854368932, "f1": 0.7307692307692307, "best_epoch": 92}
+AXO 1 val 0.32127 best 1 9s
+AXO 20 val 0.22506 best 20 182s
+AXO 40 val 0.21075 best 40 351s
+AXO 60 val 0.23055 best 40 521s
+AXO 80 val 0.22567 best 40 690s
+AXO 100 val 0.22972 best 40 860s
+AXO 120 val 0.2184 best 118 1029s
+AXO 140 val 0.24508 best 118 1199s
+AXO 160 val 0.20577 best 155 1367s
+AXO 180 val 0.22238 best 171 1537s
+AXO 200 val 0.22824 best 171 1706s
+XONG AXO {"auroc": 0.9678571428571429, "f1": 0.6666666666666666, "best_epoch": 171}
+CHL 1 val 0.39123 best 1 8s
+CHL 20 val 0.31476 best 20 169s
+CHL 40 val 0.24884 best 36 338s
+CHL 60 val 0.24309 best 58 507s
+CHL 80 val 0.22251 best 80 676s
+CHL 100 val 0.21563 best 99 846s
+CHL 120 val 0.21364 best 119 1014s
+CHL 140 val 0.21138 best 139 1183s
+CHL 160 val 0.21393 best 139 1352s
+CHL 180 val 0.2313 best 139 1521s
+CHL 200 val 0.23764 best 139 1691s
+XONG CHL {"auroc": 0.8908133971291866, "f1": 0.7727272727272727, "best_epoch": 139}
+FOX 1 val 0.32055 best 1 8s
+FOX 20 val 0.2203 best 20 169s
+FOX 40 val 0.15015 best 40 338s
+FOX 60 val 0.11743 best 59 507s
+FOX 80 val 0.11113 best 78 675s
+FOX 100 val 0.11803 best 99 844s
+FOX 120 val 0.10907 best 119 1008s
+FOX 140 val 0.1203 best 119 1164s
+FOX 160 val 0.11979 best 119 1321s
+FOX 180 val 0.11972 best 119 1474s
+FOX 200 val 0.14778 best 119 1613s
+XONG FOX {"auroc": 0.8214285714285714, "f1": 0.6086956521739131, "best_epoch": 119}

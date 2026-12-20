@@ -1,0 +1,16 @@
+drug,split,n,n_S,n_I,n_R,label1
+AMP,train,816,677,0,139,139
+AMP,val,117,97,0,20,20
+AMP,test,234,194,0,40,40
+AUG,train,816,719,48,49,97
+AUG,val,117,103,7,7,14
+AUG,test,234,206,13,15,28
+AXO,train,816,766,0,50,50
+AXO,val,117,110,0,7,7
+AXO,test,234,220,0,14,14
+CHL,train,816,728,5,83,88
+CHL,val,117,104,3,10,13
+CHL,test,234,209,3,22,25
+FOX,train,816,766,6,44,50
+FOX,val,117,110,0,7,7
+FOX,test,234,220,2,12,14

@@ -1,0 +1,45 @@
+drug,serovar,method,n,R_rate,years
+NAL,Anatum,(unknown),650,0.192,2002
+NAL,Anatum,Broth dilution,253,0.016,2002
+NAL,Enteritidis,(unknown),628,0.113,1949
+NAL,Enteritidis,Broth dilution,299,0.0,2002
+NAL,Heidelberg,(unknown),626,0.0,2002
+NAL,Heidelberg,Broth dilution,402,0.0,2002
+NAL,Infantis,(unknown),656,0.197,2003
+NAL,Infantis,Broth dilution,185,0.07,2003
+NAL,Infantis,Disk diffusion,29,0.862,2010
+NAL,Infantis,disk diffusion,8,1.0,2020
+NAL,Kentucky,(unknown),630,0.124,1937
+NAL,Kentucky,Broth dilution,327,0.0,2002
+NAL,Kentucky,Disk diffusion,85,0.882,1937
+NAL,Montevideo,(unknown),406,0.002,2003
+NAL,Montevideo,Broth dilution,133,0.0,2003
+NAL,Newport,(unknown),644,0.033,2003
+NAL,Newport,Broth dilution,144,0.014,2003
+NAL,Newport,Disk diffusion,12,0.0,2008
+NAL,Saintpaul,(unknown),634,0.008,2002
+NAL,Saintpaul,Broth dilution,356,0.0,2002
+CIP,Anatum,(unknown),650,0.0,2002
+CIP,Anatum,Agar dilution,116,0.0,2016
+CIP,Anatum,Broth dilution,258,0.0,2002
+CIP,Enteritidis,(unknown),628,0.0,1949
+CIP,Enteritidis,Agar dilution,70,0.0,2015
+CIP,Enteritidis,Broth dilution,299,0.0,2002
+CIP,Heidelberg,(unknown),626,0.0,2002
+CIP,Heidelberg,Broth dilution,402,0.0,2002
+CIP,Infantis,(unknown),656,0.0,2003
+CIP,Infantis,Agar dilution,35,0.0,2013
+CIP,Infantis,Broth dilution,175,0.0,2003
+CIP,Infantis,Disk diffusion,29,0.0,2010
+CIP,Infantis,disk diffusion,8,0.875,2020
+CIP,Kentucky,(unknown),632,0.127,1937
+CIP,Kentucky,Broth dilution,327,0.0,2002
+CIP,Kentucky,Disk diffusion,85,0.812,1937
+CIP,Montevideo,(unknown),406,0.0,2003
+CIP,Montevideo,Broth dilution,132,0.0,2003
+CIP,Newport,(unknown),644,0.0,2003
+CIP,Newport,Agar dilution,15,0.0,2012
+CIP,Newport,Broth dilution,144,0.0,2003
+CIP,Newport,Disk diffusion,12,0.0,2008
+CIP,Saintpaul,(unknown),634,0.0,2002
+CIP,Saintpaul,Broth dilution,356,0.0,2002

@@ -1,0 +1,552 @@
+KIEM TOAN DOC LAP, HO ai_aj (dot AI va AJ). Tep gop cac console, theo thu tu chay.
+
+################################################################ ai_aj_ai_fit_0_10_console.txt
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 0 toi 9
+  xong L2 sau 73 giay
+  xong L1 sau 106 giay
+ghi ai_aj_ai_rows_0_10.csv: 140 dong | tong thoi gian 106 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                239.1
+AUG        685.0                223.4
+AXO        713.0                239.1
+CHL        706.0                239.0
+FIS        713.0                239.1
+FOX        710.0                237.4
+TET        712.0                238.8
+
+################################################################ ai_aj_ai_fit_10_20_console.txt
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 10 toi 19
+  xong L2 sau 262 giay
+  xong L1 sau 383 giay
+ghi ai_aj_ai_rows_10_20.csv: 140 dong | tong thoi gian 383 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                240.1
+AUG        685.0                221.8
+AXO        713.0                240.1
+CHL        706.0                237.6
+FIS        713.0                240.1
+FOX        710.0                238.8
+TET        712.0                240.3
+
+################################################################ ai_aj_ai_fit_20_30_console.txt
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 20 toi 29
+  xong L2 sau 185 giay
+  xong L1 sau 253 giay
+ghi ai_aj_ai_rows_20_30.csv: 140 dong | tong thoi gian 253 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                241.9
+AUG        685.0                222.0
+AXO        713.0                241.9
+CHL        706.0                239.3
+FIS        713.0                241.9
+FOX        710.0                238.0
+TET        712.0                241.1
+
+################################################################ ai_aj_ai_fit_30_40_console.txt
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 30 toi 39
+  xong L2 sau 97 giay
+  xong L1 sau 203 giay
+ghi ai_aj_ai_rows_30_40.csv: 140 dong | tong thoi gian 203 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                238.4
+AUG        685.0                223.5
+AXO        713.0                238.4
+CHL        706.0                237.6
+FIS        713.0                238.4
+FOX        710.0                237.8
+TET        712.0                237.9
+
+################################################################ ai_aj_ai_fit_40_50_console.txt
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 40 toi 49
+  xong L2 sau 133 giay
+  xong L1 sau 187 giay
+ghi ai_aj_ai_rows_40_50.csv: 140 dong | tong thoi gian 187 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                240.5
+AUG        685.0                221.4
+AXO        713.0                240.5
+CHL        706.0                237.5
+FIS        713.0                240.5
+FOX        710.0                238.9
+TET        712.0                238.9
+
+################################################################ ai_aj_ai_score_console.txt
+dong tinh lai: 140 | dong ban goc: 140 | hat phu: 40
+
+====================================================================================================
+0. SO TUNG DONG voi ai_branches.csv (140 dong, 31 cot so)
+lech tuyet doi lon nhat tren moi cot, sau khi lam tron 4 chu so: 0.000000
+so cap diem trung nhau trong mot o (n - so gia tri khac nhau), lon nhat theo nhanh: {'du_co': 176, 'cat_co': 271, 'vuot': 225}
+
+====================================================================================================
+C1. AUC tut 0,0132, AP tut 0,0239, ti so 55 phan tram (L2, cat co tru vuot)
+[L2] trung binh 10 hat: {'ap_du_co': 0.933, 'ap_cat_co': 0.9149, 'ap_vuot': 0.891, 'auc_du_co': 0.975, 'auc_cat_co': 0.9698, 'auc_vuot': 0.9566}
+   khoang cach AP : tb +0.0239 | sd giua hat 0.0107 | se cua tb 0.0034 | p10 +0.0114 p90 +0.0335 | min +0.0022 max +0.0370 | so hat duong 10/10
+   khoang cach AUC: tb +0.0132 | sd giua hat 0.0032 | se cua tb 0.0010 | p10 +0.0097 p90 +0.0161 | min +0.0078 max +0.0178 | so hat duong 10/10
+   ti so AUC/AP cua hai trung binh: 0.5500
+   ti so AUC/AP TUNG HAT: [0.63, 0.65, 0.46, 0.57, 0.41, 0.81, 0.52, 4.97, 0.42, 0.34]  (min 0.34, max 4.97)
+   so hat co ti so duoi 0,5 (tuc AI2 'dat' neu chi co hat ay): 4/10
+   bootstrap tren 10 hat cho ti so: khoang 95% [0.456; 0.714] | xac suat ti so duoi 0,5: 0.178
+[L1] trung binh 10 hat: {'ap_du_co': 0.964, 'ap_cat_co': 0.9563, 'ap_vuot': 0.9537, 'auc_du_co': 0.979, 'auc_cat_co': 0.9744, 'auc_vuot': 0.9742}
+   khoang cach AP : tb +0.0026 | sd giua hat 0.0046 | se cua tb 0.0015 | p10 -0.0020 p90 +0.0078 | min -0.0070 max +0.0083 | so hat duong 8/10
+   khoang cach AUC: tb +0.0001 | sd giua hat 0.0049 | se cua tb 0.0016 | p10 -0.0065 p90 +0.0048 | min -0.0080 max +0.0050 | so hat duong 6/10
+   ti so AUC/AP cua hai trung binh: 0.0542
+   kiem tra: ba nhanh doc CUNG tap kiem (cung n, cung R moi thuoc), nen ti le khang cua tap kiem
+   giong het nhau giua cac nhanh:
+            n         R     
+          min  max  min  max
+   thuoc                    
+   AMP    454  454   97   97
+   AUG    414  414   27   27
+   AXO    454  454   26   26
+   CHL    450  450   49   49
+   FIS    454  454  100  100
+   FOX    449  449   21   21
+   TET    451  451   93   93
+   [L2, 50 hat = 10 chot truoc + 40 phu] AP tb +0.0262 | sd giua hat 0.0072 | se cua tb 0.0010 | p10 +0.0178 p90 +0.0339 | min +0.0022 max +0.0387 | so hat duong 50/50
+   [L2, 50 hat] AUC tb +0.0136 | sd giua hat 0.0031 | se cua tb 0.0004 | p10 +0.0097 p90 +0.0174 | min +0.0052 max +0.0195 | so hat duong 50/50 | ti so 0.5217
+   [L2, 50 hat] bootstrap tren hat cho ti so: 95% [0.482; 0.568] | P(ti so < 0,5) = 0.144
+   [L2, chi 40 hat phu] AP +0.0267 | AUC +0.0138 | ti so 0.5154
+   [L1, 50 hat = 10 chot truoc + 40 phu] AP tb +0.0034 | sd giua hat 0.0037 | se cua tb 0.0005 | p10 -0.0009 p90 +0.0078 | min -0.0070 max +0.0109 | so hat duong 38/50
+   [L1, 50 hat] AUC tb +0.0003 | sd giua hat 0.0034 | se cua tb 0.0005 | p10 -0.0045 p90 +0.0043 | min -0.0080 max +0.0070 | so hat duong 27/50 | ti so 0.0781
+   [L1, 50 hat] bootstrap tren hat cho ti so: 95% [-0.264; 0.305] | P(ti so < 0,5) = 1.000
+   [L1, chi 40 hat phu] AP +0.0036 | AUC +0.0003 | ti so 0.0825
+
+====================================================================================================
+C2. 'Toan bo khoang cach nam o recall tu 0,9 tro len' (L2)
+[L2] precision cao nhat tai recall >= r, trung binh 7 thuoc roi 10 hat:
+   recall | du co  | cat co | vuot   | kc     | ban goc kc | kc tung hat: p10; p90 | so hat kc>0 | se cua tb
+   0.50   | 0.9903 | 0.9822 | 0.9818 | +0.0004 | +0.0004    | -0.0085; +0.0082      | 7/10        | 0.0028
+   0.70   | 0.9773 | 0.9605 | 0.9343 | +0.0262 | +0.0262    | +0.0120; +0.0358      | 10/10        | 0.0038
+   0.80   | 0.9548 | 0.9253 | 0.8836 | +0.0417 | +0.0417    | +0.0188; +0.0601      | 9/10        | 0.0069
+   0.90   | 0.8161 | 0.7424 | 0.6399 | +0.1025 | +0.1025    | +0.0642; +0.1393      | 10/10        | 0.0112
+   0.95   | 0.6085 | 0.5251 | 0.4498 | +0.0753 | +0.0753    | +0.0137; +0.1247      | 9/10        | 0.0148
+   0.99   | 0.3010 | 0.2858 | 0.2477 | +0.0381 | +0.0381    | +0.0142; +0.0590      | 10/10        | 0.0060
+   kc tai 0,50 khong lam tron: 0.000370 | tai 0,95: 0.075315 | ti so khong lam tron: 203.4 lan (ban goc chia hai so da lam tron: 188,2)
+   kc tai 0,50 tung hat: [-0.0068, 0.0096, 0.0013, 0.0081, 0.0081, -0.0074, 0.0005, -0.0181, 0.0028, 0.0057]
+[L1] precision cao nhat tai recall >= r, trung binh 7 thuoc roi 10 hat:
+   recall | du co  | cat co | vuot   | kc     | ban goc kc | kc tung hat: p10; p90 | so hat kc>0 | se cua tb
+   0.50   | 0.9979 | 0.9954 | 0.9948 | +0.0006 | +0.0006    | -0.0018; +0.0029      | 6/10        | 0.0008
+   0.70   | 0.9928 | 0.9924 | 0.9914 | +0.0010 | +0.0010    | -0.0015; +0.0036      | 4/10        | 0.0008
+   0.80   | 0.9897 | 0.9892 | 0.9898 | -0.0006 | -0.0006    | -0.0019; +0.0018      | 3/10        | 0.0006
+   0.90   | 0.9144 | 0.9080 | 0.8676 | +0.0404 | +0.0404    | +0.0235; +0.0564      | 10/10        | 0.0047
+   0.95   | 0.6868 | 0.6401 | 0.6203 | +0.0199 | +0.0199    | -0.0334; +0.0840      | 6/10        | 0.0178
+   0.99   | 0.4976 | 0.4297 | 0.4480 | -0.0183 | -0.0183    | -0.0946; +0.0658      | 5/10        | 0.0244
+
+   TACH AP THEO DAI RECALL (tong cac dai = AP; phep tach chinh xac, khong xap xi):
+[L2] khoang cach AP (cat co tru vuot) = +0.0239, chia theo dai recall:
+   recall (0.00; 0.50]: -0.00062 =  -2.6% cua khoang cach | p10 -0.00458 p90 +0.00203 | hat duong 5/10 | kc precision trung binh trong dai -0.0012
+   recall (0.50; 0.70]: +0.00433 =  18.1% cua khoang cach | p10 +0.00124 p90 +0.00658 | hat duong 10/10 | kc precision trung binh trong dai +0.0217
+   recall (0.70; 0.80]: +0.00336 =  14.0% cua khoang cach | p10 +0.00091 p90 +0.00516 | hat duong 9/10 | kc precision trung binh trong dai +0.0336
+   recall (0.80; 0.90]: +0.00796 =  33.3% cua khoang cach | p10 +0.00649 p90 +0.00965 | hat duong 10/10 | kc precision trung binh trong dai +0.0796
+   recall (0.90; 1.00]: +0.00891 =  37.2% cua khoang cach | p10 +0.00552 p90 +0.01148 | hat duong 10/10 | kc precision trung binh trong dai +0.0891
+   => phan nam o recall TREN 0,9: 37.2% | phan nam o recall TU 0,9 TRO XUONG: 62.8% (+0.01503; tung hat p10 +0.00691, p90 +0.02253, hat duong 9/10)
+   [50 hat] khoang cach AP +0.0262; chia theo dai: (0.0;0.5] -0.7% | (0.5;0.7] 17.3% | (0.7;0.8] 13.7% | (0.8;0.9] 31.4% | (0.9;1.0] 38.2%
+   [50 hat] kc precision tai recall 0.50: +0.0014 (se 0.0011, hat duong 32/50)
+   [50 hat] kc precision tai recall 0.70: +0.0251 (se 0.0016, hat duong 49/50)
+   [50 hat] kc precision tai recall 0.80: +0.0437 (se 0.0023, hat duong 49/50)
+   [50 hat] kc precision tai recall 0.90: +0.1153 (se 0.0050, hat duong 50/50)
+   [50 hat] kc precision tai recall 0.95: +0.0948 (se 0.0056, hat duong 49/50)
+   [50 hat] kc precision tai recall 0.99: +0.0403 (se 0.0039, hat duong 46/50)
+[L1] khoang cach AP (cat co tru vuot) = +0.0026, chia theo dai recall:
+   recall (0.00; 0.50]: -0.00011 =  -4.1% cua khoang cach | p10 -0.00240 p90 +0.00165 | hat duong 5/10 | kc precision trung binh trong dai -0.0002
+   recall (0.50; 0.70]: +0.00057 =  21.9% cua khoang cach | p10 -0.00016 p90 +0.00124 | hat duong 7/10 | kc precision trung binh trong dai +0.0029
+   recall (0.70; 0.80]: -0.00003 =  -1.2% cua khoang cach | p10 -0.00033 p90 +0.00042 | hat duong 4/10 | kc precision trung binh trong dai -0.0003
+   recall (0.80; 0.90]: +0.00065 =  24.8% cua khoang cach | p10 +0.00036 p90 +0.00096 | hat duong 9/10 | kc precision trung binh trong dai +0.0065
+   recall (0.90; 1.00]: +0.00152 =  58.6% cua khoang cach | p10 -0.00403 p90 +0.00563 | hat duong 6/10 | kc precision trung binh trong dai +0.0152
+   => phan nam o recall TREN 0,9: 58.6% | phan nam o recall TU 0,9 TRO XUONG: 41.4% (+0.00108; tung hat p10 -0.00212, p90 +0.00386, hat duong 7/10)
+   [50 hat] khoang cach AP +0.0034; chia theo dai: (0.0;0.5] 10.4% | (0.5;0.7] 20.4% | (0.7;0.8] 1.1% | (0.8;0.9] 19.9% | (0.9;1.0] 48.2%
+   [50 hat] kc precision tai recall 0.50: +0.0011 (se 0.0004, hat duong 32/50)
+   [50 hat] kc precision tai recall 0.70: +0.0013 (se 0.0004, hat duong 30/50)
+   [50 hat] kc precision tai recall 0.80: -0.0002 (se 0.0003, hat duong 25/50)
+   [50 hat] kc precision tai recall 0.90: +0.0346 (se 0.0034, hat duong 45/50)
+   [50 hat] kc precision tai recall 0.95: +0.0240 (se 0.0058, hat duong 36/50)
+   [50 hat] kc precision tai recall 0.99: -0.0187 (se 0.0089, hat duong 20/50)
+
+   recall ma luat va mo hinh thuc su van hanh o thoi ky cu (gop 7 thuoc, 413 o khang):
+   [L2] luat: recall 0.9298 | o ngan sach bang luat: du co 0.8625, cat co 0.8470, vuot 0.8378
+   [L1] luat: recall 0.9298 | o ngan sach bang luat: du co 0.8981, cat co 0.8947, vuot 0.8983
+
+====================================================================================================
+C3. O ngan sach bang luat, voi L1, vuot thoi ky bo sot IT hon cat co 1,5 o
+[L2] luat 29 o | du co 56.8 | cat co 63.2 | vuot 67.0 (tren 413 o khang)
+   vuot tru cat co, tung hat: [4, 2, 6, 5, 6, 4, 6, -4, 3, 6]
+   tb +3.8000 | sd giua hat 3.0840 | se cua tb 0.9752 | p10 +1.4000 p90 +6.0000 | min -4.0000 max +6.0000 | so hat duong 9/10
+   khoang t 95% cho trung binh tren 10 hat: [+1.59; +6.01] o
+   pha hoa o bien ngan sach: chenh (xau nhat tru tot nhat) lon nhat tren moi hat va nhanh = 0 o
+   do nhay, ngan sach chia theo TUNG LOP cho nhanh cat co (bo chenh hieu chinh giua 5 mo hinh): cat co 61.3 | du co 54.6 | vuot tru cat co +5.7 (p10 +1.0; p90 +8.5)
+   theo thuoc (trung binh 10 hat): AMP -1.1 | AUG +0.7 | AXO +1.5 | CHL +1.1 | FIS -0.1 | FOX +0.9 | TET +0.8
+   [50 hat] du co 55.8 | cat co 62.0 | vuot 67.0 | vuot tru cat co +4.96 (se 0.36; khoang 95% [+4.25; +5.67]; hat co kc am 1, bang khong 1, duong 48)
+   [chi 40 hat phu] vuot tru cat co +5.25
+[L1] luat 29 o | du co 42.1 | cat co 43.5 | vuot 42.0 (tren 413 o khang)
+   vuot tru cat co, tung hat: [-2, 0, -3, -2, -2, -1, -2, 0, -1, -2]
+   tb -1.5000 | sd giua hat 0.9718 | se cua tb 0.3073 | p10 -2.1000 p90 +0.0000 | min -3.0000 max +0.0000 | so hat duong 0/10
+   khoang t 95% cho trung binh tren 10 hat: [-2.20; -0.80] o
+   pha hoa o bien ngan sach: chenh (xau nhat tru tot nhat) lon nhat tren moi hat va nhanh = 0 o
+   do nhay, ngan sach chia theo TUNG LOP cho nhanh cat co (bo chenh hieu chinh giua 5 mo hinh): cat co 43.5 | du co 43.2 | vuot tru cat co -1.5 (p10 -3.1; p90 +1.0)
+   theo thuoc (trung binh 10 hat): AMP -0.5 | AUG -0.1 | AXO +0.0 | CHL +0.6 | FIS -1.3 | FOX -0.1 | TET -0.1
+   [50 hat] du co 42.5 | cat co 43.6 | vuot 42.0 | vuot tru cat co -1.60 (se 0.18; khoang 95% [-1.95; -1.25]; hat co kc am 39, bang khong 11, duong 0)
+   [chi 40 hat phu] vuot tru cat co -1.62
+
+====================================================================================================
+C4. AI1: khoang bootstrap cua khoang cach AP voi L1 la [+0,0002; +0,0049], cham TRUOT
+   L2 AP: +0.0239 [+0.0209; +0.0272] (95%: [+0.0190; +0.0287])
+   L2 AUC: +0.0132 [+0.0105; +0.0158] (95%: [+0.0090; +0.0171])
+   L1 AP: +0.0026 [+0.0002; +0.0049] (95%: [-0.0012; +0.0060])
+   L1 AUC: +0.0001 [-0.0020; +0.0023] (95%: [-0.0033; +0.0033])
+   => L1 AP, dung thong ke da chot (bootstrap tren cap, phan vi 10 va 90, hat 20261208): [+0.000182; +0.004870] -> KHONG chua so khong -> AI1 TRUOT
+   ban goc in: [+0.0002; +0.0049] -> TRUOT
+   (a) doi hat bootstrap, 1.000 hat khac, moi hat 2.000 lan: can duoi tb +0.000259, sd 0.000070, min +0.000019, max +0.000477 | so hat cho can duoi <= 0: 0/1000
+   (a') bootstrap 1.000.000 lan (gan nhu khong con nhieu): [+0.000260; +0.004931] | xap xi chuan: tb +0.002601 -/+ 1,2816 x 0.001822 = [+0.000265; +0.004936]
+   (b) cung phep tinh tren ai_branches.csv (da lam tron 4 chu so): tb +0.002596
+   (c1) khoang phan vi 10 va 90 GIUA 10 hat (cach dot AC that su dung): [-0.0020; +0.0078]  <- do rai cua MOT hat, khong phai sai so cua trung binh
+   (c2) bootstrap theo CUM HAT (10 cum, moi cum 7 thuoc), phan vi 10 va 90 cua trung binh: [+0.0008; +0.0044] | 95%: [-0.0003; +0.0052]
+        khoang t cho trung binh tren hat: 80% [+0.0006; +0.0046] | 95% [-0.0007; +0.0059]
+   (c3) bootstrap theo CUM THUOC (7 cum, moi cum 10 hat), phan vi 10 va 90: [-0.0023; +0.0075] | 95%: [-0.0050; +0.0097]
+        khoang cach AP theo thuoc (tb 10 hat): AMP +0.0102 | AUG +0.0152 | AXO -0.0135 | CHL +0.0125 | FIS -0.0086 | FOX -0.0004 | TET +0.0029
+        so thuoc co khoang cach duong: 4/7
+   (c4) phan ra phuong sai cua 70 gia tri: sd tong 0.0152 | sd giua thuoc 0.0100 | sd giua hat (cua tb theo thuoc) 0.0044 | sd du trong thuoc (tb) 0.0115
+   (d) them hat: L1 khoang cach AP tren 50 hat = +0.00337 (se 0.00053; khoang 80% [+0.00269; +0.00404]; 95% [+0.00234; +0.00439])
+       chi 40 hat phu (doc lap voi 10 hat chot truoc): +0.00356 (se 0.00055; 95% [+0.00248; +0.00464])
+       bootstrap tren cap (hat, thuoc) voi 50 hat: [+0.00229; +0.00442] | 95% [+0.00173; +0.00495]
+
+################################################################ ai_aj_ai_boot_console.txt
+huan luyen lai xong sau 381 giay
+
+uoc luong diem (tap kiem that, trung binh 10 hat), de doi chieu voi buoc 2:
+  [L2] AP du co 0.9330 cat co 0.9149 vuot 0.8910 | AUC 0.9750 0.9698 0.9566 | FN o ngan sach luat 56.8 63.2 67.0
+  [L1] AP du co 0.9640 cat co 0.9563 vuot 0.9537 | AUC 0.9790 0.9744 0.9742 | FN o ngan sach luat 42.1 43.5 42.0
+
+bootstrap tren bo gen: 2000/2000 lan dung duoc | 587 giay
+
+====================================================================================================
+[L2] bootstrap tren 454 bo gen thoi ky cu, 2000 lan, khoang phan vi 95%
+   khoang cach AP  (cat co tru vuot): diem +0.0239 [+0.0042; +0.0497] | khoang 80% [+0.0100; +0.0389] | P(<=0) = 0.009
+   khoang cach AUC (cat co tru vuot): diem +0.0132 [+0.0043; +0.0230] | P(<=0) = 0.001
+   ti so AUC/AP: diem 0.550 | 95% [0.224; 1.739] | P(ti so < 0,5) = 0.380
+   phan khoang cach AP o recall (0.00; 0.50]: diem -0.00062 [-0.0034; +0.0085]
+   phan khoang cach AP o recall (0.50; 0.70]: diem +0.00433 [-0.0026; +0.0141]
+   phan khoang cach AP o recall (0.70; 0.80]: diem +0.00336 [-0.0011; +0.0108]
+   phan khoang cach AP o recall (0.80; 0.90]: diem +0.00796 [-0.0005; +0.0159]
+   phan khoang cach AP o recall (0.90; 1.00]: diem +0.00891 [+0.0025; +0.0154]
+   phan nam TREN recall 0,9: diem 37.2% | 95% [12.9%; 105.5%] | P(phan tren 0,9 >= 90%) = 0.045
+   phan nam TU 0,9 TRO XUONG (tuyet doi): diem +0.01503 [-0.0010; +0.0395] | P(<=0) = 0.041
+   khoang cach precision tai recall 0.50: diem +0.0004 [-0.0165; +0.0578] | P(<=0) = 0.523
+   khoang cach precision tai recall 0.70: diem +0.0262 [-0.0128; +0.0956] | P(<=0) = 0.126
+   khoang cach precision tai recall 0.80: diem +0.0417 [-0.0167; +0.1320] | P(<=0) = 0.082
+   khoang cach precision tai recall 0.90: diem +0.1025 [-0.0191; +0.2261] | P(<=0) = 0.052
+   khoang cach precision tai recall 0.95: diem +0.0753 [+0.0107; +0.1938] | P(<=0) = 0.016
+   khoang cach precision tai recall 0.99: diem +0.0381 [-0.0008; +0.0922] | P(<=0) = 0.027
+   FN o ngan sach bang luat, vuot tru cat co: diem +3.80 o | 95% [-3.50; +15.10] | 80% [-0.71; +11.20] | P(vuot bo sot IT hon, <0) = 0.134 | P(>=0) = 0.867
+   FN o ngan sach bang luat, vuot tru du co: diem +10.20 o | 95% [+2.10; +23.50]
+
+====================================================================================================
+[L1] bootstrap tren 454 bo gen thoi ky cu, 2000 lan, khoang phan vi 95%
+   khoang cach AP  (cat co tru vuot): diem +0.0026 [-0.0039; +0.0098] | khoang 80% [-0.0017; +0.0071] | P(<=0) = 0.218
+   khoang cach AUC (cat co tru vuot): diem +0.0001 [-0.0059; +0.0053] | P(<=0) = 0.463
+   phan khoang cach AP o recall (0.00; 0.50]: diem -0.00011 [-0.0020; +0.0028]
+   phan khoang cach AP o recall (0.50; 0.70]: diem +0.00057 [-0.0004; +0.0016]
+   phan khoang cach AP o recall (0.70; 0.80]: diem -0.00003 [-0.0004; +0.0007]
+   phan khoang cach AP o recall (0.80; 0.90]: diem +0.00065 [-0.0011; +0.0041]
+   phan khoang cach AP o recall (0.90; 1.00]: diem +0.00152 [-0.0038; +0.0062]
+   phan nam TREN recall 0,9: diem 58.6% | 95% [-330.9%; 430.9%] | P(phan tren 0,9 >= 90%) = 0.290
+   phan nam TU 0,9 TRO XUONG (tuyet doi): diem +0.00108 [-0.0022; +0.0064] | P(<=0) = 0.250
+   khoang cach precision tai recall 0.50: diem +0.0006 [-0.0046; +0.0069] | P(<=0) = 0.395
+   khoang cach precision tai recall 0.70: diem +0.0010 [-0.0026; +0.0051] | P(<=0) = 0.345
+   khoang cach precision tai recall 0.80: diem -0.0006 [-0.0085; +0.0273] | P(<=0) = 0.578
+   khoang cach precision tai recall 0.90: diem +0.0404 [-0.0442; +0.0855] | P(<=0) = 0.255
+   khoang cach precision tai recall 0.95: diem +0.0199 [-0.0715; +0.0920] | P(<=0) = 0.332
+   khoang cach precision tai recall 0.99: diem -0.0183 [-0.0584; +0.0539] | P(<=0) = 0.570
+   FN o ngan sach bang luat, vuot tru cat co: diem -1.50 o | 95% [-4.30; +0.90] | 80% [-3.50; -0.10] | P(vuot bo sot IT hon, <0) = 0.910 | P(>=0) = 0.089
+   FN o ngan sach bang luat, vuot tru du co: diem -0.10 o | 95% [-2.70; +3.10]
+
+tong thoi gian 587 giay
+
+################################################################ ai_aj_aj_console.txt
+2518 bo gen ngoai | 30 cot ho | co nam 2463 | khoa trung: 0
+
+serovar | n co nam | trung vi | nua som | nua muon | du dieu kien
+  Anatum        347  2015.0   215   132  co
+  Enteritidis   326  2013.0   197   129  co
+  Heidelberg    337  2009.0   174   163  co
+  Infantis      324  2015.0   173   151  co
+  Kentucky      241  2013.0   175    66  khong
+  Montevideo    217  2015.0   127    90  co
+  Newport       343  2019.0   186   157  co
+  Saintpaul     328  2009.0   195   133  co
+7 serovar du dieu kien: ['Anatum', 'Enteritidis', 'Heidelberg', 'Infantis', 'Montevideo', 'Newport', 'Saintpaul']
+
+24 o moi hinh phat (ban goc: 24)
+
+====================================================================================================
+0. SO TUNG O voi aj_dau_hieu.csv va ag_external_era.csv
+ghep: {'both': 48, 'left_only': 0, 'right_only': 0}
+   n_tr     so o lech: 0
+   n_te     so o lech: 0
+   R        so o lech: 0
+   n_duong  so o lech: 0
+   so_nam   so o lech: 0
+   FN_mh    so o lech: 0
+   FN_luat  so o lech: 0
+   FP_mh    so o lech: 0
+   FP_luat  so o lech: 0
+   ti_le_huan   lech lon nhat sau lam tron: 0.000100
+   phan_nam_lon lech lon nhat sau lam tron: 0.000000
+   ti_le_kiem   lech lon nhat sau lam tron: 0.000100
+   bo_sot_mh    lech lon nhat sau lam tron: 0.000000
+   bo_sot_luat  lech lon nhat sau lam tron: 0.000000
+ghep voi ag_external_era.csv: {'both': 48, 'left_only': 0, 'right_only': 0} | FN_vuot khac FN_mh: 0 | FN_luat khac: 0
+    serovar              chieu thuoc  n_tr  n_duong   R  FN_mh  FN_luat  bo_sot_mh  R_MIC  n_te_MIC  n_te  n_tr_MIC
+     Anatum huan muon kiem som   AMP   130        1  17     17        2     1.0000     10       164   215         0
+     Anatum huan muon kiem som   TET   130        1 146    146        4     1.0000    133       164   215         0
+Enteritidis huan muon kiem som   AMP   129       11  23     20        2     0.8696     12       151   196        50
+Enteritidis huan muon kiem som   TET   125       21  18      5        5     0.2778      8       150   195        49
+Enteritidis huan som kiem muon   AMP   196       23  11      1        0     0.0909      1        50   129       151
+Enteritidis huan som kiem muon   TET   195       18  21     16        0     0.7619      0        49   125       150
+ Heidelberg huan muon kiem som   AMP   163       58  56     17        0     0.3036     56       174   174        96
+ Heidelberg huan muon kiem som   AXO   163       16  18      9        0     0.5000     18       174   174        96
+ Heidelberg huan muon kiem som   FIS   163       39  37      0        0     0.0000     37       142   142        96
+ Heidelberg huan muon kiem som   FOX   163       16  18      9        0     0.5000     18       174   174        96
+ Heidelberg huan muon kiem som   TET   160       69  87      3        3     0.0345     87       174   174        93
+ Heidelberg huan som kiem muon   AMP   174       56  58      0        0     0.0000     32        96   163       174
+ Heidelberg huan som kiem muon   AXO   174       18  16      4        0     0.2500      9        96   163       174
+ Heidelberg huan som kiem muon   FIS   142       37  39      8        2     0.2051     24        96   163       142
+ Heidelberg huan som kiem muon   FOX   174       18  16      4        0     0.2500      9        96   163       174
+ Heidelberg huan som kiem muon   TET   174       87  69      1        1     0.0145     33        93   160       174
+   Infantis huan som kiem muon   AMP   172       28  14      1        0     0.0714      0         3    40        71
+   Infantis huan som kiem muon   TET   170       62  15      0        0     0.0000      0         3    40        69
+  Saintpaul huan muon kiem som   AMP   133       79 114     12        2     0.1053    114       195   195       133
+  Saintpaul huan muon kiem som   FIS   133       15  45      7        1     0.1556     45       161   161       133
+  Saintpaul huan muon kiem som   TET   133       92 128      3        3     0.0234    128       195   195       133
+  Saintpaul huan som kiem muon   AMP   195      114  79      4        2     0.0506     79       133   133       195
+  Saintpaul huan som kiem muon   FIS   161       45  15      0        0     0.0000     15       133   133       161
+  Saintpaul huan som kiem muon   TET   195      128  92      1        1     0.0109     92       133   133       195
+
+====================================================================================================
+C5. Spearman(n_duong, ti le bo sot cua mo hinh L2) tren 24 o = -0,7645 [-0,9085; -0,4891]
+   Spearman viet tay, ti le chinh xac: -0.7645 | ti le lam tron 4 chu so nhu ban goc: -0.7645
+   bootstrap tren 24 o nhu ban goc (hat 20261208, 2.000 lan, 0 lan khong xac dinh): [-0.9085; -0.4891]
+   so cap hoa: n_duong co 4 gia tri lap, ti le bo sot co 6 gia tri lap (4 o co ti le bang 0)
+
+   (a) cac o KHONG doc lap: 24 o den tu 5 serovar va 8 cap (serovar, chieu); so o moi serovar: {'Heidelberg': 10, 'Saintpaul': 6, 'Enteritidis': 4, 'Anatum': 2, 'Infantis': 2}
+       o trung nhau hoan toan ve (n_tr, n_duong, R, FN_mh) trong cung (serovar, chieu):
+          serovar              chieu thuoc  n_tr  n_duong  R  FN_mh
+       Heidelberg huan muon kiem som   AXO   163       16 18      9
+       Heidelberg huan muon kiem som   FOX   163       16 18      9
+       Heidelberg huan som kiem muon   AXO   174       18 16      4
+       Heidelberg huan som kiem muon   FOX   174       18 16      4
+       Heidelberg: nhan AXO va FOX giong nhau o 343/343 bo gen co ca hai nhan
+       bo o trung (con 22 o): Spearman -0.7294
+   (b) bo tung serovar:
+       bo Anatum       (con 22 o): Spearman -0.6939
+       bo Enteritidis  (con 20 o): Spearman -0.6763
+       bo Heidelberg   (con 14 o): Spearman -0.8445
+       bo Infantis     (con 22 o): Spearman -0.7679
+       bo Saintpaul    (con 18 o): Spearman -0.8530
+       chi trong tung serovar:
+       chi Enteritidis  (4 o): Spearman -1.0000
+       chi Heidelberg   (10 o): Spearman -0.6646
+       chi Saintpaul    (6 o): Spearman -0.3714
+   (c) bootstrap theo cum serovar (5 cum): 95% [-1.0000; -0.5016] | lan khong xac dinh 0.0% | ti le lan co rho > -0,5: 0.018 | rho >= 0: 0.000
+   (c) bootstrap theo cum serovar x chieu (8 cum): 95% [-0.9450; -0.5466] | lan khong xac dinh 0.0% | ti le lan co rho > -0,5: 0.012 | rho >= 0: 0.000
+   (d) hoan vi 20.000 lan (coi 24 o la doi cho duoc): p hai phia = 0.00000
+   (e) gop ve 8 cap (serovar, chieu): n_duong trung vi so voi ti le bo sot gop: Spearman -0.9524 (8 diem)
+                                       n_duong   FN    R      bs
+       serovar     chieu                                        
+       Anatum      huan muon kiem som      1.0  163  163  1.0000
+       Enteritidis huan muon kiem som     16.0   25   41  0.6098
+                   huan som kiem muon     20.5   17   32  0.5312
+       Heidelberg  huan muon kiem som     39.0   38  216  0.1759
+                   huan som kiem muon     37.0   17  198  0.0859
+       Infantis    huan som kiem muon     45.0    1   29  0.0345
+       Saintpaul   huan muon kiem som     79.0   22  287  0.0767
+                   huan som kiem muon    114.0    5  186  0.0269
+       gop ve 5 serovar: Spearman -0.9000 (5 diem)
+   (f) cac dau hieu va bien gay nhieu (Spearman voi ti le bo sot L2):
+       n_duong        -0.7645   | voi n_duong: +1.0000
+       ti_le_huan     -0.7648   | voi n_duong: +0.9723
+       n_tr           -0.3664   | voi n_duong: +0.3671
+       so_nam         -0.4016   | voi n_duong: +0.3719
+       phan_nam_lon   +0.3504   | voi n_duong: -0.2842
+       lech_ti_le     +0.2116   | voi n_duong: -0.3584
+       ti_so_ti_le    +0.3119   | voi n_duong: -0.4451
+       R              -0.0703   | voi n_duong: +0.4019
+       ti_le_kiem     -0.4288   | voi n_duong: +0.6389
+       Spearman rieng (n_duong, bo sot | ti_so_ti_le) = -0.7353 ; (ti_so_ti_le, bo sot | n_duong) = -0.0492
+       Spearman rieng (n_duong, bo sot | ti_le_huan) = -0.1381
+       khong co Anatum (22 o): n_duong -0.6939 | ti_so_ti_le +0.1060 | ti_le_huan -0.6944
+   (g) cung phep tinh voi L1 (nhanh phu): Spearman -0.1436 | khong co Anatum: +0.1212 | so o L1 co ti le bo sot bang 0: 9/24
+       L1 bootstrap tren o: [-0.5523; +0.3414]
+   (h) nguon nhan cua tap kiem trong 24 o (L2):
+       o khang kiem: 1152 | trong do nhan do MIC: 960 (83.3%) | bo gen kiem co nhan MIC: 2999/3755
+       theo serovar: Anatum R 163 MIC 143 | Enteritidis R 73 MIC 21 | Heidelberg R 414 MIC 323 | Infantis R 29 MIC 0 | Saintpaul R 473 MIC 473
+       chi cham tren o kiem co nhan MIC (van loc 10 khang, 10 nhay): 17 o | Spearman -0.6749
+       [L2, chi nhan MIC] R 933 | luon mo hinh 226 | canh bao k=10 85 | luon luat 17 | o no 2/17
+       [L1, chi nhan MIC] R 933 | luon mo hinh 178 | canh bao k=10 37 | luon luat 17 | o no 2/17
+           serovar              chieu thuoc  n_tr  n_duong  n_te   R  FN_mh  FN_luat
+            Anatum huan muon kiem som   AMP   130        1   164  10     10        0
+            Anatum huan muon kiem som   TET   130        1   164 133    133        2
+       Enteritidis huan muon kiem som   AMP   129       11   151  12     12        1
+        Heidelberg huan muon kiem som   AMP   163       58   174  56     17        0
+        Heidelberg huan muon kiem som   AXO   163       16   174  18      9        0
+        Heidelberg huan muon kiem som   FIS   163       39   142  37      0        0
+        Heidelberg huan muon kiem som   FOX   163       16   174  18      9        0
+        Heidelberg huan muon kiem som   TET   160       69   174  87      3        3
+        Heidelberg huan som kiem muon   AMP   174       56    96  32      0        0
+        Heidelberg huan som kiem muon   FIS   142       37    96  24      5        1
+        Heidelberg huan som kiem muon   TET   174       87    93  33      1        1
+         Saintpaul huan muon kiem som   AMP   133       79   195 114     12        2
+         Saintpaul huan muon kiem som   FIS   133       15   161  45      7        1
+         Saintpaul huan muon kiem som   TET   133       92   195 128      3        3
+         Saintpaul huan som kiem muon   AMP   195      114   133  79      4        2
+         Saintpaul huan som kiem muon   FIS   161       45   133  15      0        0
+         Saintpaul huan som kiem muon   TET   195      128   133  92      1        1
+
+====================================================================================================
+C6. Luat canh bao 'duoi 10 ca khang huan luyen thi dung luat': 288 -> 131, luon luat 28; no 2/24 o
+   [L2] R 1152 | luon mo hinh 288 (0.2500) | luon luat 28 (0.0243) | k=5: 131 (no 2 o) | k=10: 131 (no 2 o) | k=20: 65 (no 9 o) | k=50: 57 (no 15 o)
+        ban goc: R 1152 | luon mo hinh 288 | luon luat 28 | k=5 131 | k=10 131 (no 2) | k=20 65 | k=50 57
+        bao nham (FP): luon mo hinh 21 | canh bao k=10 23 | luon luat 23 (tren 2603 o nhay)
+        luat voi danh muc GOC (chua sua): bo sot 28 o
+   [L1] R 1152 | luon mo hinh 209 (0.1814) | luon luat 28 (0.0243) | k=5: 52 (no 2 o) | k=10: 52 (no 2 o) | k=20: 49 (no 9 o) | k=50: 47 (no 15 o)
+        ban goc: R 1152 | luon mo hinh 209 | luon luat 28 | k=5 52 | k=10 52 (no 2) | k=20 49 | k=50 47
+        bao nham (FP): luon mo hinh 20 | canh bao k=10 22 | luon luat 23 (tren 2603 o nhay)
+        luat voi danh muc GOC (chua sua): bo sot 28 o
+   cac o no o k=10:
+   serovar              chieu thuoc  n_tr  n_duong   R  FN_mh  FN_luat  R_MIC  n_te_MIC  n_tr_MIC
+    Anatum huan muon kiem som   AMP   130        1  17     17        2     10       164         0
+    Anatum huan muon kiem som   TET   130        1 146    146        4    133       164         0
+   Anatum mang 163/288 o mo hinh bo sot = 56.6%; 288 - 163 + 6 = 131
+   n_duong nho nhat tiep theo sau hai o Anatum: 11 (nen moi k tu 2 toi 11 cho cung mot ket qua)
+   khong co Anatum: luon mo hinh 125 | luon luat 22 (tren 989 o khang) -> canh bao k=10 khong doi gi
+   CHI tu ag_external_era.csv (co tu dot AG, truoc ban chot truoc AJ): n_duong = p_khang_huan x n_tr; luon mo hinh 288 | canh bao k=10 131 | luon luat 28 | o no 2 | Spearman(n_duong, FN_vuot/R) = -0.7645
+       (p_khang_huan trong tep ay da lam tron 4 chu so; n_duong dung lai khop voi n_duong that o 24/24 o)
+
+   MAU SO MO RONG: moi o (serovar du dieu kien, chieu, thuoc) co tap kiem khac rong, KHONG loc theo nhan kiem
+   [L2] 62 o | o khang kiem 1405 | luon mo hinh 451 | canh bao k=10 164 | luon luat 45 | o no 31/62 (trong do 14 o khong co ca khang huan luyen nao) | o khang kiem nam trong cac o no: 315
+        bao nham: luon mo hinh 26 | canh bao 40 | luon luat 38
+   [L1] 62 o | o khang kiem 1405 | luon mo hinh 351 | canh bao k=10 78 | luon luat 45 | o no 31/62 (trong do 14 o khong co ca khang huan luyen nao) | o khang kiem nam trong cac o no: 315
+        bao nham: luon mo hinh 36 | canh bao 47 | luon luat 38
+   o no (n_duong < 10) theo serovar, L2: {'Anatum': 4, 'Enteritidis': 10, 'Heidelberg': 2, 'Infantis': 4, 'Montevideo': 5, 'Saintpaul': 6}
+   o no co tu 1 o khang kiem tro len:
+       serovar              chieu thuoc  n_tr  n_duong  n_te   R  FN_mh  FN_luat
+        Anatum huan muon kiem som   AMP   130        1   215  17     17        2
+        Anatum huan muon kiem som   CHL   130        1   212   3      3        2
+        Anatum huan muon kiem som   TET   130        1   215 146    146        4
+        Anatum huan som kiem muon   CHL   212        3   130   1      1        0
+   Enteritidis huan muon kiem som   AXO    51        0   182   3      3        2
+   Enteritidis huan muon kiem som   CHL   127        0   196   2      2        0
+   Enteritidis huan muon kiem som   FIS    50        0   179   7      7        4
+   Enteritidis huan muon kiem som   FOX    50        0   182   2      2        1
+    Heidelberg huan muon kiem som   CHL   160        6   172   1      1        0
+    Heidelberg huan som kiem muon   CHL   172        1   160   6      6        0
+      Infantis huan muon kiem som   AXO     3        0   139  19     19        1
+      Infantis huan muon kiem som   CHL    40        9   165  20     12        0
+      Infantis huan muon kiem som   FIS     3        0   138  26     26        0
+      Infantis huan muon kiem som   FOX     4        0   134  14     14        0
+    Montevideo huan muon kiem som   AMP     2        0   126   8      8        0
+    Montevideo huan muon kiem som   CHL     2        0   126   2      2        0
+    Montevideo huan muon kiem som   TET     2        0   126  21     21        1
+     Saintpaul huan muon kiem som   AXO   132        7   195   3      3        2
+     Saintpaul huan muon kiem som   FOX   132        6   193   1      1        0
+     Saintpaul huan som kiem muon   AXO   195        3   132   7      7        1
+     Saintpaul huan som kiem muon   FOX   193        1   132   6      6        0
+   Spearman(n_duong, bo sot L2) tren 48 o co it nhat 1 o khang kiem: -0.8897; tren o co tu 5 o khang kiem (37 o): -0.8703
+
+   CAC TANG MAU SO (L2 va L1), k = 10:
+   tang | dieu kien | so o | o khang kiem | luon mo hinh | canh bao | luon luat | o no | o khang kiem trong o no
+   [L2] A ban goc: loc ca phia kiem (10 khang, 10 nhay) va phia huan (2 lop, n_tr>=50): 24 o | R 1152 | 288 | 131 | 28 | no 2 | R trong o no 163 (mo hinh bo sot 163, luat bo sot 6)
+   [L2] B bo loc phia kiem, giu phia huan (2 lop, n_tr>=50): mo hinh huan luyen duoc: 45 o | R 1191 | 317 | 137 | 33 | no 16 | R trong o no 191 (mo hinh bo sot 191, luat bo sot 11)
+   [L2] C bo loc phia kiem, n_tr>=50, cho phep huan luyen mot lop (du doan hang so): 51 o | R 1205 | 331 | 144 | 40 | no 22 | R trong o no 205 (mo hinh bo sot 205, luat bo sot 18)
+   [L2] D moi o co tap huan va tap kiem khac rong: 62 o | R 1405 | 451 | 164 | 45 | no 31 | R trong o no 315 (mo hinh bo sot 307, luat bo sot 20)
+   [L1] A ban goc: loc ca phia kiem (10 khang, 10 nhay) va phia huan (2 lop, n_tr>=50): 24 o | R 1152 | 209 | 52 | 28 | no 2 | R trong o no 163 (mo hinh bo sot 163, luat bo sot 6)
+   [L1] B bo loc phia kiem, giu phia huan (2 lop, n_tr>=50): mo hinh huan luyen duoc: 45 o | R 1191 | 236 | 58 | 33 | no 16 | R trong o no 191 (mo hinh bo sot 189, luat bo sot 11)
+   [L1] C bo loc phia kiem, n_tr>=50, cho phep huan luyen mot lop (du doan hang so): 51 o | R 1205 | 250 | 65 | 40 | no 22 | R trong o no 205 (mo hinh bo sot 203, luat bo sot 18)
+   [L1] D moi o co tap huan va tap kiem khac rong: 62 o | R 1405 | 351 | 78 | 45 | no 31 | R trong o no 315 (mo hinh bo sot 293, luat bo sot 20)
+   [L2] tang B: o no theo serovar {'Anatum': 4, 'Enteritidis': 4, 'Heidelberg': 2, 'Montevideo': 2, 'Saintpaul': 4} | trong do co o khang kiem: 10 o | Spearman(n_duong, bo sot) tren 35 o co it nhat 1 o khang kiem: -0.8598
+        k=5: canh bao 140 o | no 11/45 o | trong o no: mo hinh bo sot 186/186, luat 9
+        k=10: canh bao 137 o | no 16/45 o | trong o no: mo hinh bo sot 191/191, luat 11
+        k=20: canh bao 70 o | no 26/45 o | trong o no: mo hinh bo sot 261/349, luat 14
+        k=50: canh bao 62 o | no 35/45 o | trong o no: mo hinh bo sot 276/492, luat 21
+        o KHONG no (n_duong >= 10): 29 o | mo hinh bo sot 126/1000 | luat 22 | Spearman trong cac o nay (R>=1): -0.6731
+   [L1] tang B: o no theo serovar {'Anatum': 4, 'Enteritidis': 4, 'Heidelberg': 2, 'Montevideo': 2, 'Saintpaul': 4} | trong do co o khang kiem: 10 o | Spearman(n_duong, bo sot) tren 35 o co it nhat 1 o khang kiem: -0.5441
+        k=5: canh bao 59 o | no 11/45 o | trong o no: mo hinh bo sot 186/186, luat 9
+        k=10: canh bao 58 o | no 16/45 o | trong o no: mo hinh bo sot 189/191, luat 11
+        k=20: canh bao 54 o | no 26/45 o | trong o no: mo hinh bo sot 196/349, luat 14
+        k=50: canh bao 52 o | no 35/45 o | trong o no: mo hinh bo sot 205/492, luat 21
+        o KHONG no (n_duong >= 10): 29 o | mo hinh bo sot 47/1000 | luat 22 | Spearman trong cac o nay (R>=1): +0.0024
+
+   DO NHAY VOI C CUA L2 (24 o cua ban goc, nguong 0,5):
+   C = 0.1: luon mo hinh 444 o (FP 16) | canh bao k=10 287 | Spearman(n_duong, bo sot) -0.8677 | khong co Anatum -0.8588 | bo sot ngoai Anatum 281/989
+   C = 1: luon mo hinh 288 o (FP 21) | canh bao k=10 131 | Spearman(n_duong, bo sot) -0.7645 | khong co Anatum -0.6939 | bo sot ngoai Anatum 125/989
+   C = 10: luon mo hinh 214 o (FP 22) | canh bao k=10 57 | Spearman(n_duong, bo sot) -0.2250 | khong co Anatum +0.0146 | bo sot ngoai Anatum 51/989
+   C = 100: luon mo hinh 212 o (FP 47) | canh bao k=10 57 | Spearman(n_duong, bo sot) -0.1360 | khong co Anatum +0.1396 | bo sot ngoai Anatum 51/989
+   C = 10000: luon mo hinh 225 o (FP 56) | canh bao k=10 70 | Spearman(n_duong, bo sot) -0.1048 | khong co Anatum +0.1807 | bo sot ngoai Anatum 64/989
+   L1 C = 1 (nhanh phu cua ban goc): luon mo hinh 209 | bo sot ngoai Anatum 46/989 | luat ngoai Anatum 22
+
+   NUA MUON CUA ANATUM (tap huan luyen cua ca hai o no):
+   nua som: 215 bo gen | nam: 2002: 2, 2003: 1, 2005: 1, 2006: 6, 2007: 5, 2008: 15, 2009: 8, 2010: 1, 2011: 4, 2012: 13, 2013: 7, 2014: 64, 2015: 88
+      AMP: co nhan 215 | khang 17 (0.0791) | nguon nhan {'MIC': 164, 'kieu_hinh': 51} | luat goi khang 16 (0.0744) | khang ma luat goi 15
+      TET: co nhan 215 | khang 146 (0.6791) | nguon nhan {'MIC': 164, 'kieu_hinh': 51} | luat goi khang 143 (0.6651) | khang ma luat goi 142
+   nua muon: 132 bo gen | nam: 2016: 128, 2017: 1, 2018: 1, 2022: 2
+      AMP: co nhan 130 | khang 1 (0.0077) | nguon nhan {'kieu_hinh': 130} | luat goi khang 1 (0.0077) | khang ma luat goi 1
+      TET: co nhan 130 | khang 1 (0.0077) | nguon nhan {'kieu_hinh': 130} | luat goi khang 1 (0.0077) | khang ma luat goi 1
+   bo gen khang AMP va bo gen khang TET trong nua muon co phai cung mot bo gen: 1 bo gen khang ca hai
+
+====================================================================================================
+C6 (phan noi bo). 14 o noi bo: so ca khang trong tap huan luyen (thoi ky kia), nho nhat = 21
+thuoc thoi_ky_kiem  n_tr  n_duong  n_trung_gian_bi_bo
+  AMP           cu   713      102                   0
+  AMP          moi   454       97                   0
+  AUG           cu   685       44                  28
+  AUG          moi   414       27                  40
+  AXO           cu   713       45                   0
+  AXO          moi   454       26                   0
+  CHL           cu   706       66                   7
+  CHL          moi   450       49                   4
+  FIS           cu   713      107                   0
+  FIS          moi   454      100                   0
+  FOX           cu   710       42                   3
+  FOX          moi   449       21                   5
+  TET           cu   712      102                   1
+  TET          moi   451       93                   3
+nho nhat: 21 (FOX, kiem thoi ky moi) | so o duoi 10: 0 | duoi 20: 0 | duoi 50: 7
+
+################################################################ ai_aj_extras_console.txt
+AI4. hai thuoc nang nhat ganh bao nhieu khoang cach AP cua L2 (ban goc: AXO va FOX, 42,3%)
+  [L2] lech lon nhat so voi ai_by_drug.csv: kc 0.00000 | AP 0.00000
+  [L2] ['AXO', 'FOX'] ganh 0.0709 tren 0.1676 = 42.3%
+  theo thuoc: AMP +0.0088 | AUG +0.0149 | AXO +0.0372 | CHL +0.0316 | FIS +0.0153 | FOX +0.0337 | TET +0.0260
+  [L1] lech lon nhat so voi ai_by_drug.csv: kc 0.00000 | AP 0.00000
+
+AI5. L1 o ngan sach bang luat: vuot tru cat co khong qua 3 o
+  -1.5 o -> dat
+
+AJ4. hoi quy ti le bo sot (L2) theo n_duong va phan_nam_lon da chuan hoa (ban goc: +0,1807 [+0,0426; +0,2471])
+  he so: hang so +0.2698 | n_duong -0.1408 | phan_nam_lon +0.1807
+  bootstrap nhu ban goc: phan_nam_lon [+0.0426; +0.2471] | n_duong [-0.2382; -0.0832]
+  KHONG co hai o Anatum (22 o, chuan hoa lai): phan_nam_lon +0.0768 [-0.0232; +0.1686] | n_duong -0.1332
+  bootstrap theo 8 cum (serovar, chieu): phan_nam_lon [+0.0063; +0.2408]
+  phan_nam_lon cua hai o Anatum: [0.9846, 0.9846] ; lon nhat trong 22 o con lai: 0.6000
+
+C5 phu. Spearman tinh thang tu aj_dau_hieu.csv CUA BAN GOC (khong qua ban tinh lai cua toi):
+  [L2] viet tay -0.7645 | scipy -0.7645 (p = 1.4e-05)
+  [L1] viet tay -0.1436 | scipy -0.1436 (p = 0.5)
+
+C2 phu. Phan khoang cach AP cua L2 nam TREN tung moc recall (10 hat chot truoc):
+  tren 0,5: 102.6% | tren 0,7: 84.5% | tren 0,8: 70.5% | tren 0,9: 37.2%
+
+Ghi chu ve chot truoc. 70 gia tri AP cua L1 ma AI1 dung da nam san trong ac_branches.csv (dot AC, truoc ban chot truoc AI):
+  70 dong ghep | lech lon nhat ap_cat_co 0.0000 | ap_vuot 0.0000 | tb khoang cach tu ac_branches.csv +0.0026
+  (tac gia van doan sai AI1 va AI4, nen khong co dau hieu la da xem truoc; ghi chu nay chi noi rang cac du doan
+   ay, cung nhu AJ1, AJ2, AJ3, AJ6 dung lai duoc tu ag_external_era.csv, khong phai phep kiem tren du lieu moi.)

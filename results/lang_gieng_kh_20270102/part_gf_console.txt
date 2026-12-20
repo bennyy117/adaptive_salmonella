@@ -1,0 +1,14 @@
+NHOM CO O SAI (ngoai bo xoay):
+   bo_gen      vai   du       luot  khop_lang_gieng  khop_chinh     f        p kieu_gene kieu_hinh
+590.15385 co_o_sai True SRR2567095             True       False 0.417 0.659722   .......   .?....T
+590.15704 co_o_sai True SRR2567114            False       False 0.000 0.000000   ....F..   .?.....
+590.13157 co_o_sai True SRR3664783            False       False 0.000 0.000000   AAA..F.   A?A....
+590.14216 co_o_sai True SRR3664865            False       False 0.000 0.000000   ....F..   .?.....
+590.13026 co_o_sai True SRR3665087            False       False 0.000 0.000000   A.A.F.T   A?..F.T
+590.13780 co_o_sai True SRR3665149            False       False 0.000 0.000000   A.A.F.T   A?..F.T
+590.13986 co_o_sai True SRR3665164            False       False 0.167 0.305556   ......T   A?....T
+du dieu kien 7, khop lang gieng 1, ky vong 0.97, p 0.7637
+
+DOI CHUNG du dieu kien 100, khop lang gieng 55, ky vong 43.45, ti so 1.27; khop chinh no 100
+
+TONG KET: {'GF1': 'KHONG PHAI PHEP THU', 'GF2': 'DAT'}

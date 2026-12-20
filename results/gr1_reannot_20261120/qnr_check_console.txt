@@ -1,0 +1,13 @@
+<stdin>:16: RuntimeWarning: Mean of empty slice
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+bo gen chung proteome x NCBI: 2512
+drug labels features  n_R   sens   spec  qnr_moi  qnr_moi_la_R
+ CIP    all   qnr_cu   84 0.0119 0.9602      NaN           NaN
+ CIP    all   qnr_va   84 0.0119 0.9439     42.0           0.0
+ CIP  broth   qnr_cu    0    NaN 0.9289      NaN           NaN
+ CIP  broth   qnr_va    0    NaN 0.9255      2.0           0.0
+ NAL    all   qnr_cu  472 0.1992 0.9954      NaN           NaN
+ NAL    all   qnr_va  472 0.2034 0.9772     42.0           2.0
+ NAL  broth   qnr_cu   20 0.0500 0.9939      NaN           NaN
+ NAL  broth   qnr_va   20 0.0500 0.9939      0.0           0.0

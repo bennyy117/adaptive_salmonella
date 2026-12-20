@@ -1,0 +1,13 @@
+[
+ {
+  "genome_id": "192955.369",
+  "genome_name": "Salmonella enterica subsp. enterica serovar Kentucky strain 201001922",
+  "collection_year": 2010,
+  "sra_accession": "SRR6898583",
+  "biosample_accession": "SAMN08784247",
+  "genome_length": 4840955,
+  "mlst": "MLST.senterica_achtman_2.198",
+  "contigs": 48,
+  "host_name": "Human, Homo sapiens"
+ }
+]

@@ -1,0 +1,15 @@
+so o tap kiem: 1170, so bat dong: 15
+nhan cua GCN: 15 bat dong, CL dung 13, bang tra dung 2
+       bat_dong  cl_dung
+thuoc                   
+AUG          14       13
+CHL           1        0
+nhan du an: 3 bat dong, CL dung 1, bang tra dung 2
+       bat_dong  cl_dung
+thuoc                   
+AUG           2        1
+CHL           1        0
+
+============================== cham du doan
+CW1 du doan: nhan cua GCN, CL dung it nhat mot nua -> 13/15 -> dat
+CW2 du doan: nhan du an, bang tra dung it nhat 70 phan tram -> 2/3 -> TRUOT

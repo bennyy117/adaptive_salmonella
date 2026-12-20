@@ -1,0 +1,143 @@
+noi bo: 1167 bo gen | cu 454 | moi 713 | ma tran ho (1167, 30) | accessory (1167, 18125)
+
+============================== A. noi bo: o khang, luat bo sot, tung thuoc (danh muc sua)
+thuoc  co_nhan   R  I_hoac_trong  R_cu  R_moi  FN  FN_cu  FN_moi  FP
+  AMP     1167 199             0    97    102  12     11       1   2
+  AUG     1099  71            68    27     44   5      2       3   0
+  AXO     1167  71             0    26     45   1      0       1   0
+  CHL     1156 115            11    49     66   3      2       1   0
+  FIS     1167 207             0   100    107   7      6       1   5
+  FOX     1159  63             8    21     42   1      0       1   0
+  TET     1163 195             4    93    102   9      8       1   4
+gop: R 921 (cu 413, moi 508) | luat bo sot 38 (cu 29, moi 9) | bao nham 11
+
+bo gen co it nhat mot lop khang ma determinant khong giai thich: 20 (cu 18, moi 2) | nam: {2015: np.int64(12), 2016: np.int64(6), 2019: np.int64(2)}
+  trong so ay cot determinant trong hoan toan: 17
+
+============================== B. ba cach dinh nghia 'bo gen co khang', va so bo gen mang 0 ho gene
+  khang it nhat mot LOP (BL, C, Su, T, Gen, Cot): 248 bo gen | mang 0 ho gene: 16 | cu 120 / trong 15 | moi 128 / trong 1
+  khang it nhat mot trong 7 thuoc chinh: 248 bo gen | mang 0 ho gene: 16 | cu 120 / trong 15 | moi 128 / trong 1
+  khang it nhat mot trong 6 thuoc chung voi cohort ngoai (khong AUG): 248 bo gen | mang 0 ho gene: 16 | cu 120 / trong 15 | moi 128 / trong 1
+  ca cohort mang 0 ho gene: 916 tren 1167 = 0.7849
+  trong 20 bo gen: mang 0 ho gene 16; bo gen co khang NGOAI 20 bo gen ay: 228, mang 0 ho gene 0
+  Fisher mot phia (20 bo gen so voi bo gen khang khac): p = 8.12e-22
+
+============================== C. 38 o luat bo sot: thuoc ve bo gen nao, va 'dat sang mot ben' thuc ra bo di bao nhieu o
+o khang 921 | luat bo sot 38
+  (i)  o bo sot thuoc 20 bo gen 'determinant khong giai thich': 34 o, 17 bo gen (cu 16, moi 1)
+  (ii) o bo sot thuoc bo gen mang 0 ho gene:                    33 o, 16 bo gen
+  o thuoc (i) ma KHONG thuoc (ii):
+     GCA_010791675.1_PDT000651276.1 | CHL | nam 2016 | mang 3 ho gene ['blaCMY', 'sul', 'tet'] | determinant: blaCMY-2 sul2 tet(A) 
+  tong o KHANG cua 20 bo gen ay: 51 (luat bo sot 34, luat goi DUNG 17)
+  921 tru 51 = 870  <-- mau so 870 cua deck 62 la bo ca 51 o, khong phai 34 o
+  deck 62: bo ca 51 o khang cua 20 bo gen: 4 tren 870 = 0.0046 [0.0018; 0.0118]
+  dung nhu nhan cua bang: chi bo 34 o luat bo sot: 4 tren 887 = 0.0045 [0.0018; 0.0115]
+  cung dinh nghia voi cot ngoai cohort: bo o cua bo gen mang 0 ho gene: 5 tren 888 = 0.0056 [0.0024; 0.0131]
+  ti le o bo sot nam trong nhom: dinh nghia (i) 0.8947 (34/38) | dinh nghia (ii) 0.8684 (33/38)
+  o bo sot theo thoi ky va loai:
+col_0            cu  moi
+row_0                   
+bo gen khac       2    2
+thuoc 20 bo gen  27    7
+  bon o con lai:
+     GCA_006502515.1_PDT000247424.2 | AUG | MIC 32.0 | blaCARB 1 | moi
+     GCA_008433925.1_PDT000220838.2 | AUG | MIC 32.0 | blaCARB 1 | cu
+     GCA_009280255.1_PDT000195197.2 | AUG | MIC 32.0 | blaCARB 1 | cu
+     GCA_016301685.1_PDT000382072.1 | AUG | MIC 32.0 | blaCARB 1 | moi
+
+============================== D. bang nong do: nguong, gia tri cao nhat tung thu, ti le o khang nam o tran
+  AMP: thap nhat con khang 32 | cao nhat tung thu 32 | o khang o tran 1.0000 | o khong gene 12, trong do o tran 12, gia tri [32.0]
+  AUG: thap nhat con khang 32 | cao nhat tung thu 32 | o khang o tran 1.0000 | o khong gene 1, trong do o tran 1, gia tri [32.0]
+  AXO: thap nhat con khang 4 | cao nhat tung thu 64 | o khang o tran 0.0423 | o khong gene 1, trong do o tran 0, gia tri [16.0]
+  CHL: thap nhat con khang 32 | cao nhat tung thu 32 | o khang o tran 1.0000 | o khong gene 3, trong do o tran 3, gia tri [32.0]
+  FIS: thap nhat con khang 256 | cao nhat tung thu 256 | o khang o tran 1.0000 | o khong gene 7, trong do o tran 7, gia tri [256.0]
+  FOX: thap nhat con khang 32 | cao nhat tung thu 32 | o khang o tran 1.0000 | o khong gene 1, trong do o tran 1, gia tri [32.0]
+  TET: thap nhat con khang 16 | cao nhat tung thu 32 | o khang o tran 0.9795 | o khong gene 9, trong do o tran 9, gia tri [32.0]
+  tong: 34 o khong gene, o tran 33
+
+============================== E. blaCARB va AUG
+  mang blaCARB: 73 | AMP: {'R': np.int64(73)} | AUG: {'I': np.int64(64), 'S': np.int64(5), 'R': np.int64(4)}
+  AUG truoc khi them: bo sot 5, bao nham 0 | sau: bo sot 1, bao nham 5
+
+============================== F. read tho 29/11 (results/gr1_reads_20261129/per_genome.csv) tren 20 bo gen
+  20 bo gen: co mat trong mau doc read 17 | nhom: {'case': np.int64(17)} | status: {'ok': np.int64(16), 'khong co du lieu': np.int64(1)}
+  co du lieu read: 16 | reads: [600000.0] | do sau nhiem sac the: nho nhat 17.1, trung vi 30.8, lon nhat 34.3
+  n_expected_full = 0 va n_expected_low = 0: 15 tren 16
+  ngoai le:    specimen  year   expected  n_expected_full  n_expected_low acquired_full
+2019AM-1167  2019 S,Su,T,Gen              1.0             3.0        tet(A)
+  bo gen trong 20 ma khong co trong mau doc read: ['2015AM-0648', '2016AM-2327', '2016AM-3908'] | nodet cua chung: [False, False, False]
+
+============================== G. CIP noi bo: giu hay bo qnr
+  1167 o co nhan, 6 khang | giu qnr: bo sot 0, bao nham 29 | bo qnr: bo sot 2, bao nham 1
+
+ngoai: 2518 bo gen | ma tran ho (2518, 30) | co nam 2463 | nam 1949 toi 2024
+
+============================== H. nhan ngoai theo nguon: MIC do that so voi kieu hinh cua nguon (deck 63 slide 2)
+thuoc  co_nhan  MIC  khac  R_MIC  R_khac  nguon_khac
+  AMP     2121 1409   712    394     132 [kieu_hinh]
+  AUG      428    0   428      0      53 [kieu_hinh]
+  AXO     1807 1408   399    117      60 [kieu_hinh]
+  CHL     2099 1390   709     47      52 [kieu_hinh]
+  FIS     1709 1298   411    187      68 [kieu_hinh]
+  FOX     1797 1398   399    106      53 [kieu_hinh]
+  TET     2110 1401   709    659     215 [kieu_hinh]
+  CIP      694    0   694      0       1 [kieu_hinh]
+  NAL     1839 1409   430     15      39 [kieu_hinh]
+  GEN     2056 1379   677    208      58 [kieu_hinh]
+  sau thuoc co MIC (bay thuoc chinh tru AUG): o MIC moi thuoc tu 1298 toi 1409 (trung binh 1384) | o KHAC moi thuoc tu 399 toi 712 (trung binh 556) | o khang MIC tong 1510
+
+============================== I. phep lap AK: luat tren o MIC, bo gen trong ho gene
+  o khang MIC 1510 | luat bo sot 33 = 0.0219 | trong do thuoc bo gen mang 0 ho gene 17 = 0.5152
+  dat sang mot ben: 16 tren 1493 = 0.0107 | giam 0.5096
+  bo gen co nhan MIC 1409 | co khang 805 | trong so ay mang 0 ho gene 9 = 0.0112
+  chin bo gen ay: nam {2005: np.int64(1), 2008: np.int64(2), 2009: np.int64(1), 2010: np.int64(2), 2012: np.int64(1), 2014: np.int64(1), 2015: np.int64(1)} | serovar {'Enteritidis': np.int64(4), 'Saintpaul': np.int64(2), 'Infantis': np.int64(1), 'Heidelberg': np.int64(1), 'Anatum': np.int64(1)}
+  ca cohort ngoai mang 0 ho gene: 989 tren 2518
+  ti le khang cua serovar (bo chinh no): o khong gene n 17 trung vi 0.0332 | o co gene n 1477 trung vi 0.4746 | Mann Whitney mot phia p = 0.00027
+  o khong gene theo thuoc: {'AMP': (3, 0.2078), 'AXO': (2, 0.0094), 'FIS': (4, 0.0102), 'FOX': (1, 0.0047), 'TET': (7, 0.4502)}
+  so o khong gene nam trong serovar co ti le khang tu 0,20: 7 tren 17
+
+============================== J. muc nen: phep tinh cua deck 63 slide 4 va cua ban chi muc
+  noi bo, ca hai thoi ky: 16 tren 248 = 0.0645 [0.0401; 0.1022] | ky vong o muc nen 2.77 | quan sat/ky vong 5.8 lan | nhi thuc mot phia (coi muc nen la DA BIET) p = 3.09e-08 | Fisher voi cohort ngoai (muc nen la UOC LUONG) p = 1.49e-05
+  noi bo, 2015 toi 2016: 15 tren 120 = 0.1250 [0.0772; 0.1960] | ky vong o muc nen 1.34 | quan sat/ky vong 11.2 lan | nhi thuc mot phia (coi muc nen la DA BIET) p = 8.36e-12 | Fisher voi cohort ngoai (muc nen la UOC LUONG) p = 1.04e-08
+  noi bo, 2017 toi 2022: 1 tren 128 = 0.0078 [0.0014; 0.0429] | ky vong o muc nen 1.43 | quan sat/ky vong 0.7 lan | nhi thuc mot phia (coi muc nen la DA BIET) p = 0.763 | Fisher voi cohort ngoai (muc nen la UOC LUONG) p = 0.773
+  muc nen ngoai cohort: 9 tren 805 = 0.0112 [0.0059; 0.0211]
+  ti so 2015-2016 so voi MUC NEN NGOAI COHORT: 11.2 lan
+  ti so 2015-2016 so voi NUA 2017-2022 CUA CHINH NOI BO: 16.0 lan   <-- 'muoi sau lan' la con so nay
+  ti so noi bo ca cohort so voi ngoai cohort: 5.77 lan ('thap hon sau lan')
+
+============================== K. Anatum, tetracycline (deck 61 slide 4; ban chi muc muc AG va 'Con treo' so 2)
+  Anatum co nam: 347 | trung vi nam 2015
+  nua som (nam <= trung vi): 215 bo gen, co nhan TET 215 | nam 2002 toi 2015 | khang 146 = 0.6791 | mang gene tet (moi bo gen co nhan) 143 | mang gene tet TRONG SO KHANG 142 | luat bo sot 4 | luat bao nham 1
+      phan bo nam (co nhan TET): {2002: np.int64(2), 2003: np.int64(1), 2005: np.int64(1), 2006: np.int64(6), 2007: np.int64(5), 2008: np.int64(15), 2009: np.int64(8), 2010: np.int64(1), 2011: np.int64(4), 2012: np.int64(13), 2013: np.int64(7), 2014: np.int64(64), 2015: np.int64(88)}
+  nua muon (nam > trung vi): 132 bo gen, co nhan TET 130 | nam 2016 toi 2018 | khang 1 = 0.0077 | mang gene tet (moi bo gen co nhan) 1 | mang gene tet TRONG SO KHANG 1 | luat bo sot 0 | luat bao nham 0
+      phan bo nam (co nhan TET): {2016: np.int64(128), 2017: np.int64(1), 2018: np.int64(1)}
+  rieng nam 2016, co nhan TET: 128 bo gen, khang 0 = 0.0000
+  rieng nam 2016, moi bo gen Anatum: 128
+  nguon nhan TET cua Anatum nua muon: {'kieu_hinh': np.int64(130)} | nua som: {'MIC': np.int64(164), 'kieu_hinh': np.int64(51)}
+
+============================== L. CIP ngoai cohort va dong `ant` (deck 63 slide 6 va 7)
+  CIP ngoai: 694 o co nhan, 1 khang | giu qnr: bo sot 0, bao nham 4 | bo qnr: bo sot 0, bao nham 0
+  bo gen ngoai mang mot minh qnr (co nhan CIP): 4, khang 0
+  bao nham hai cohort: giu qnr 4 + 29 = 33 | bo qnr 0 + 1 = 1 | so bao nham BOT DI = 32 | so o bo sot THEM = 2
+  mang mot minh `ant` (khong aac, khong aph), co nhan GEN: 24, khang 21
+            size  sum
+serovar              
+Heidelberg     5    4
+Saintpaul     19   17
+
+============================== M. Montevideo, sulfisoxazole: diem cua mo hinh (deck 61 slide 9; khong co trong console nao)
+  Montevideo co nhan FIS 121 | khang 12 | mang sul 16 | luat bo sot 0 | luat bao nham 4
+  diem cua 4 bo gen mang sul ma nhay: [0.776, 0.776, 0.956, 0.956]
+  diem cua 12 bo gen khang: nho nhat 0.897, lon nhat 0.996 | tat ca: [0.897, 0.9, 0.951, 0.962, 0.962, 0.962, 0.962, 0.962, 0.962, 0.962, 0.962, 0.996]
+  so ho gene KHAC: nhom nhay mang sul [1, 1, 3, 3] | nhom khang [2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 5, 8] (12 gia tri)
+  so bo gen nhay mang sul co diem CAO HON bo gen khang thap nhat: 2 tren 4
+
+============================== N. AE3: AUC trong nhom KHONG mang sul, tung o va gop (du doan chot truoc: duoi 0,70)
+  Heidelberg: khong mang sul n 234, khang 2, AUC 0.931
+  Infantis: khong mang sul n 116, khang 0, AUC nan
+  Kentucky: khong mang sul n 231, khang 0, AUC nan
+  Montevideo: khong mang sul n 105, khang 0, AUC nan
+  Newport: khong mang sul n 80, khang 2, AUC 0.5321
+  Saintpaul: khong mang sul n 243, khang 1, AUC 0.8182
+  gop diem cua sau mo hinh khac nhau roi tinh mot AUC (cach cua part_ae): 0.5572 (n 1009, khang 5)
+  trung binh AUC cua cac o tinh duoc: 0.7604 (so o tinh duoc 3)

@@ -1,0 +1,13 @@
+[nap] 1167 bo gen | accessory (1167, 18125) dtype uint8 | dai 1..99%: 4073 cot | ho gene (1167, 30)
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+============================== doi chung cat co cho L1, C=1 (10 hat 8000..8009)
+  L1, C=1, kiem tren cu: khac thoi ky FN 52/413 = 0.1259 (FP 8) | cat co tb 0.1169 (0.1090 toi 0.1404) FN [58, 48, 46, 47, 46, 46, 51, 47, 45, 49] | khoang cach so voi CAT CO +0.0090 (-0.0145 toi +0.0169), so hat <= 0: 1 | ngau nhien du co (tu audit 03) 0.1123 -> phan do co tap huan luyen +0.0046
+  L1, C=1, kiem tren moi: khac thoi ky FN 83/508 = 0.1634 (FP 31) | cat co tb 0.1378 (0.1280 toi 0.1555) FN [66, 65, 66, 73, 68, 67, 68, 73, 79, 75] | khoang cach so voi CAT CO +0.0256 (+0.0079 toi +0.0354), so hat <= 0: 0 | ngau nhien du co (tu audit 03) 0.1030 -> phan do co tap huan luyen +0.0348
+   [44 giay]
+============================== boi canh: quet C cua L2, chi nhanh khac thoi ky (lbfgs, max_iter 3000)
+  L2, C=0.001 | cu: FN 232/413 = 0.5617, FP 7, F1 0.6023 | moi: FN 268/508 = 0.5276, FP 16, F1 0.6283
+  L2, C=0.01 | cu: FN 144/413 = 0.3487, FP 20, F1 0.7664 | moi: FN 112/508 = 0.2205, FP 34, F1 0.8443
+  L2, C=0.1 | cu: FN 119/413 = 0.2881, FP 21, F1 0.8077 | moi: FN 87/508 = 0.1713, FP 63, F1 0.8488
+  L2, C=1 | cu: FN 109/413 = 0.2639, FP 19, F1 0.8261 | moi: FN 84/508 = 0.1654, FP 87, F1 0.8322
+  L2, C=10 | cu: FN 107/413 = 0.2591, FP 21, F1 0.8270 | moi: FN 85/508 = 0.1673, FP 108, F1 0.8142
+   [52 giay]

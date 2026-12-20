@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checkpoint_split_replays": 4,
+  "prediction_instances_checked": 1866,
+  "epochs_checked": 200,
+  "checkpoint_selection_verified": true,
+  "training_only_pos_weight_verified": true,
+  "last_optimizer_and_rng_present": true,
+  "source_files_unchanged": true,
+  "test_prediction_instances": 0,
+  "verifier_sha256": "5f49ee03ef8c63b6047d093c2dfeb4a734240983770faebbbe3377d63126d13c"
+}

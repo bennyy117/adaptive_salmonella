@@ -1,0 +1,33 @@
+bo_gen,so_ho,xac_suat
+floR,1,1.0
+floR aph,2,1.0
+floR sul,2,1.0
+floR tet,2,1.0
+floR aac,2,1.0
+floR aadA,2,1.0
+floR aph sul,3,1.0
+floR aph tet,3,1.0
+floR aph aac,3,1.0
+floR aph aadA,3,1.0
+floR sul tet,3,1.0
+floR sul aac,3,1.0
+floR sul aadA,3,1.0
+floR tet aac,3,1e-04
+floR tet aadA,3,1.0
+floR aac aadA,3,1.0
+floR aph sul tet,4,1.0
+floR aph sul aac,4,0.9999
+floR aph sul aadA,4,0.9998
+floR aph tet aac,4,0.003
+floR aph tet aadA,4,0.9999
+floR aph aac aadA,4,0.9998
+floR sul tet aac,4,0.0019
+floR sul tet aadA,4,0.9999
+floR sul aac aadA,4,0.9997
+floR tet aac aadA,4,0.0003
+floR aph sul tet aac,5,0.0143
+floR aph sul tet aadA,5,0.9996
+floR aph sul aac aadA,5,0.9991
+floR aph tet aac aadA,5,0.0038
+floR sul tet aac aadA,5,0.0025
+floR aph sul tet aac aadA,6,0.0131

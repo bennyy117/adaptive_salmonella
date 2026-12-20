@@ -1,0 +1,73 @@
+===== A7.1 chieu nguoc, nhan broth, chu giai thong nhat =====
+vme
+kind  causal    full  masked    rule
+drug                                
+AMP   0.1978  0.2637  0.0659  0.0220
+AUG   0.0294  0.0294  0.0000  0.0294
+AXO   0.1282  0.1282  0.0513  0.0256
+CHL   0.0968  0.0323  0.0323  0.0323
+FIS   0.0930  0.0930  0.0930  0.0930
+FOX   0.0303  0.0303  0.0000  0.0000
+TET   0.0068  0.0068  0.0068  0.0068
+me
+kind  causal    full  masked    rule
+drug                                
+AMP   0.0041  0.0041  0.0041  0.0041
+AUG   0.0000  0.0000  0.0000  0.0000
+AXO   0.0000  0.0000  0.0033  0.0066
+CHL   0.0018  0.0037  0.0037  0.0037
+FIS   0.0168  0.0168  0.0168  0.0168
+FOX   0.0065  0.0065  0.0065  0.0065
+TET   0.0023  0.0023  0.0023  0.0023
+ap
+kind  causal    full  masked    rule
+drug                                
+AMP   0.9585  0.9586  0.9587  0.9600
+AUG   0.9735  1.0000  1.0000  0.9735
+AXO   0.9760  0.9780  0.9852  0.9286
+CHL   0.9353  0.9701  0.9707  0.9090
+FIS   0.8157  0.8973  0.8779  0.8157
+FOX   0.9412  0.9826  0.9655  0.9429
+TET   0.9881  0.9868  0.9889  0.9881
+            ap     vme      me
+kind                          
+causal  0.9412  0.0832  0.0045
+full    0.9676  0.0834  0.0048
+masked  0.9638  0.0356  0.0052
+rule    0.9311  0.0299  0.0057
+
+===== A7.2 Typhimurium lam serovar thu chin, 38 o =====
+               ap     vme      me
+train                            
+ngoai      0.9365  0.1082  0.0136
+them_Typh  0.9403  0.1066  0.0153
+chenh AP theo thuoc:
+ drug
+AMP   -0.0012
+AUG    0.0002
+AXO    0.0141
+CHL    0.0177
+FIS    0.0013
+FOX    0.0012
+TET    0.0014
+chenh VME theo thuoc:
+ drug
+AMP   -0.0006
+AUG    0.0000
+AXO    0.0000
+CHL   -0.0142
+FIS    0.0000
+FOX    0.0000
+TET    0.0000
+chenh AP +0.0038, dao dau p 0.0837, am o 8/38 o
+chenh VME -0.0016, dao dau p 0.1253, am o 4/38 o
+
+===== phan xu A7 =====
+     code   value  passed          rule
+A7.1a_AMP  0.0659    True       <= 0.10
+ A7.1a_tb  0.0356    True       <= 0.06
+    A7.1b  0.1978   False       <= 0.08
+    A7.1c  0.0513   False ca hai > 0.10
+    A7.2a  0.0038    True    |x| < 0.01
+    A7.2b  0.0013    True     >= -0.005
+    A7.2c -0.0016    True          <= 0

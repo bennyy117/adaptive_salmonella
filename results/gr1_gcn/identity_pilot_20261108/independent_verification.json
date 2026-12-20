@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checkpoint_split_replays": 4,
+  "prediction_instances_checked": 1866,
+  "epochs_checked": 200,
+  "checkpoint_selection_verified": true,
+  "train_only_vocabulary_verified": true,
+  "initial_native_equivalence_verified": true,
+  "unknown_embedding_zero_verified": true,
+  "last_optimizer_and_rng_present": true,
+  "source_files_unchanged": true,
+  "test_prediction_instances": 0,
+  "bce_independently_recomputed_from_logits": true,
+  "verifier_sha256": "a863bf61616a33249bd178304cb3b033c9a71b241987488d2427d77319d888b9"
+}

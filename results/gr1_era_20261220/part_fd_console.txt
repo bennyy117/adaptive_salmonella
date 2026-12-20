@@ -1,0 +1,19 @@
+kho soat A: 1259 bo gen | tap cham B: 1259 bo gen, 3663 o
+danh muc chuan tren B: 54 o sai (16 bo sot, 38 bao nham)
+
+ co_mau  trung_vi  p10  p90  tot_nhat  xau_nhat  so_lan_cai_thien  so_lan_xau_di  so_lan_bo_blaHERA  so_lan_co_cap_khac
+    100      54.0 54.0 54.0        54        54                 0              0                  0                   0
+    200      54.0 54.0 54.0        54        54                 0              0                  0                   0
+    400      54.0 54.0 54.0        54        54                 0              0                  0                   0
+    600      54.0 54.0 54.0        54        54                 0              0                  0                   0
+    800      54.0 54.0 54.0        54        54                 0              0                  0                   0
+   1000      54.0 54.0 54.0        54        54                 0              0                  0                   0
+   1259      54.0 54.0 54.0        54        54                 0              0                  0                   0
+
+moi lan cai thien deu trung voi lan bo blaHERA: True
+so lan co cap khac ngoai (AXO, blaHERA): 0 tren 140
+============================== cham du doan
+FD1 (tin 72): DAT | trung vi o cac co den 400: [54.0, 54.0, 54.0]
+FD2 (tin 60): DAT | co lon nhat: 0/20 lan cai thien
+FD3 (tin 65): DAT | moi lan cai thien deu la lan bo (AXO, blaHERA) va chi the
+FD4 (tin 50): DAT | so lan xau di: 0

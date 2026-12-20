@@ -1,0 +1,80 @@
+chia chinh: nua A AMP AUG AXO CHL | nua B FIS FOX TET
+chia phu: nua A AMP AUG AXO CHL FIS FOX TET | nua B CIP NAL GEN
+
+cohort noi bo 1167 bo gen | trong allele 915 | mang allele 252
+
+o bo sot va bao nham theo thuoc (danh muc may, cohort noi bo):
+     o_nhan  khang  bo_sot  bao_nham
+AMP    1167    199      12         2
+AUG    1099     71       4         0
+AXO    1167     71       1         1
+CHL    1156    115       3         0
+FIS    1167    207       7         5
+FOX    1159     63       1         0
+TET    1163    195       9         4
+CIP    1167      6       0        34
+NAL    1167     28       7        19
+GEN    1167     13       1         6
+
+============================== phep thu chinh, bo gen MANG allele, chia chinh
+
+bo sot nua A doan bo sot nua B
+                co bo sot B  khong bo sot B
+co bo sot A               0               4
+khong bo sot A            0             179
+  ti so chenh nan | p Fisher 1.00000 | n = 183 | ti le co bo sot B: 0.0000 so voi 0.0000
+
+bao nham nua A doan bao nham nua B
+                  co bao nham B  khong bao nham B
+co bao nham A                 1                 2
+khong bao nham A              5               191
+  ti so chenh 19.100 | p Fisher 0.08818 | n = 199 | ti le co bao nham B: 0.3333 so voi 0.0255
+
+chieu nguoc: bo sot nua B doan bo sot nua A
+                co bo sot A  khong bo sot A
+co bo sot B               0               0
+khong bo sot B            4             179
+  ti so chenh nan | p Fisher 1.00000 | n = 183 | ti le co bo sot A: 0.0000 so voi 0.0219
+
+============================== chia phu: bay thuoc MIC doan ba thuoc chu
+
+bo sot bay thuoc MIC doan bo sot CIP NAL GEN
+                  co bo sot chu  khong bo sot chu
+co bo sot MIC                 0                 0
+khong bo sot MIC              2                23
+  ti so chenh nan | p Fisher 1.00000 | n = 25 | ti le co bo sot chu: 0.0000 so voi 0.0800
+
+============================== nhom TRONG allele (khong vao phep thu chinh)
+
+bo sot nua A doan bo sot nua B, bo gen trong allele
+                co bo sot B  khong bo sot B
+co bo sot A               7               0
+khong bo sot A            0               0
+  ti so chenh nan | p Fisher 1.00000 | n = 7 | ti le co bo sot B: 1.0000 so voi 0.0000
+
+============================== hoi quy logistic co chinh so o khang va so allele (bo gen mang allele)
+khong chay duoc: trong 183 bo gen xet, so bo co bo sot o nua B la 0, nen bien phu thuoc chi co mot lop.
+
+============================== cham du doan
+BE1 du doan: noi bo, bo gen mang allele co bo sot o nua A thi ti le bo sot o nua B cao hon, p duoi 0,05 -> 0.0000 so voi 0.0000, p 1.00000 -> TRUOT
+BE2 du doan: ti so chenh tu 3 -> nan -> TRUOT
+BE3 du doan: dieu tuong tu dung cho bao nham, p duoi 0,05 -> ti so chenh 19.100, p 0.08818 -> TRUOT
+BE4 du doan: trong hoi quy co chinh, he so cua bo sot A duong voi p duoi 0,05 -> khong chay duoc (bien phu thuoc mot lop) -> TRUOT
+BE5 du doan: ti so chenh noi bo nho hon 33 cua cohort ngoai -> nan -> khong cham duoc (bang suy bien)
+BE6 du doan: chia phu KHONG dat p duoi 0,05 -> p 1.00000 -> dat
+BE7 du doan (duoc thong tin tu dot AM): tu 40 phan tram o bo sot noi bo nam o bo gen trong allele -> 0.8444 (38/45) -> dat
+
+============================== bo gen noi bo MANG allele sai o ca hai nua (chia chinh)
+
+bo gen noi bo MANG allele bao nham o ca hai nua: 1
+  GCA_007078245.1_PDT000250431.2 | nam 2017 | bao nham A: AMP | bao nham B: FIS TET | allele: aac(3)-VIa aadA1 blaTEM blaTEM-116 sul1 tet(A)
+
+============================== HAU NGHIEM, khong cham
+(a) so bo gen trong tung tap xet: bo sot mang allele 183, bao nham mang allele 199, bo sot trong allele 7
+(b) tong o bo sot noi bo 45 (nua A 20, nua B 17), tong o bao nham 71
+(c) bo gen noi bo co tu 3 o bo sot: 3 | tu 3 o bao nham: 6
+(d) phan bo so o bo sot moi bo gen: 1 o: 17 bo, 2 o: 7 bo, 3 o: 1 bo, 4 o: 1 bo, 7 o: 1 bo
+(e) SUC DO cua phep thu chinh: trong 183 bo gen mang allele co o khang o ca hai nua, so bo co bo sot o nua B la 0. Khi cot ay bang khong thi khong bang 2 nhan 2 nao co the co y nghia, bat ke lien he that su manh den dau.
+   neu chi 1 trong 4 bo gen co bo sot o nua A cung bo sot o nua B thi p Fisher se la 0.02186; voi 2 trong 4 thi 0.00036.
+   nghia la phep thu co the dat neu hien tuong co that o cohort nay; no khong dat vi luat gan nhu khong sai o cac bo gen mang allele cua cohort noi bo.
+(f) o bo sot cua nua B (17 o) nam o dau: 17 o o bo gen trong allele, 0 o o bo gen mang allele.

@@ -1,0 +1,10 @@
+  nalidixic acid               R can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0)] (48s)
+  azithromycin                 R can_bang=False cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0)] (11s)
+  amoxicillin/clavulanic acid  R can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (11s)
+  chloramphenicol              R can_bang=True cheo_dong=True luoi=[np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (16s)
+  ciprofloxacin                R can_bang=True cheo_dong=True luoi=[np.float64(-7.0), np.float64(-6.0), np.float64(-5.0), np.float64(-4.0), np.float64(-3.0), np.float64(-2.0), np.float64(-1.0), np.float64(0.0)] (7s)
+  gentamicin                   R can_bang=True cheo_dong=True luoi=[np.float64(-2.0), np.float64(-1.0), np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0)] (14s)
+  ceftiofur                    R can_bang=False cheo_dong=True luoi=[np.float64(-2.0), np.float64(-1.0), np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)] (18s)
+  cefoxitin                    R can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (15s)
+  sulfisoxazole                R can_bang=True cheo_dong=True luoi=[np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0)] (8s)
+da ghi hag_theo_o.csv (234 dong) va hag_theo_bo_gen.csv

@@ -1,0 +1,197 @@
+1167 bo gen | 4073 cot | cu 454 | moi 713
+so bo gen co ho so accessory (4.073 cot) trung nhau hoan toan: 0 tren 1167 | rieng thoi ky cu: 0
+
+##############################################################################################################
+# L2, C=1 | hat toi da tinh lai: 0..99 (100 hat) | co huan luyen nhanh vuot theo thuoc: {'AMP': 713, 'AUG': 685, 'AXO': 713, 'CHL': 706, 'FIS': 713, 'FOX': 710, 'TET': 712}
+##############################################################################################################
+
+A. SO TUNG DONG voi ac_branches.csv (so cua toi so voi so da luu)
+  [chot truoc] 70 dong (thuoc, hat) chung tren 70 dong goc | so o dem lech: 0 tren 840 | AP lech lon nhat: 0.00011 (tep goc lam tron 4 chu so)
+  [phu, khong chot truoc] 700 dong (thuoc, hat) chung tren 700 dong goc | so o dem lech: 0 tren 5600 | AP lech lon nhat: 0.00047 (tep goc lam tron 4 chu so)
+  nguong than THEO VI TRI (cach cua part_ac.py) khac nguong than CO XU LY HOA o 0 tren 2100 lan cham | F1 hoa (lay nguong thap nhat thay vi cao nhat) doi FN o 3 lan
+
+B. SO GOP bay thuoc, thoi ky cu (R gop = 413 o khang)
+  10 hat chot truoc, tung hat (bo sot o nguong than):
+     b05_du_co  b05_cat_co  b05_vuot  than_du_co  than_cat_co  than_vuot  kc_cat
+hat                                                                             
+0       0.1525      0.1937    0.2639      0.1211       0.1308      0.155  0.0242
+1       0.1453      0.1768    0.2639      0.1283       0.1525      0.155  0.0024
+2       0.1550      0.1719    0.2639      0.1211       0.1380      0.155  0.0169
+3       0.1501      0.1768    0.2639      0.1090       0.1380      0.155  0.0169
+4       0.1501      0.1646    0.2639      0.1211       0.1380      0.155  0.0169
+5       0.1380      0.1889    0.2639      0.1332       0.1404      0.155  0.0145
+6       0.1646      0.1646    0.2639      0.1186       0.1308      0.155  0.0242
+7       0.1380      0.1985    0.2639      0.1259       0.1671      0.155 -0.0121
+8       0.1525      0.1792    0.2639      0.1429       0.1574      0.155 -0.0024
+9       0.1477      0.1719    0.2639      0.1380       0.1574      0.155 -0.0024
+  TB 10 hat: 0,5 -> du co 0.1494 | cat co 0.1787 | vuot 0.2639 || than -> du co 0.1259 | cat co 0.1450 | vuot 0.1550
+  gia cua co tap huan luyen (cat co - du co): +0.0191 | phan vi 10..90 giua 10 hat [+0.0094; +0.0303] | min..max [+0.0073; +0.0412] | do lech chuan giua hat 0.0101 | sai so chuan cua TRUNG BINH 0.0032 | so hat co gia tri <= 0: 0/10
+  khoang cach voi nhanh DU CO (vuot - du co): +0.0291 | phan vi 10..90 giua 10 hat [+0.0165; +0.0373] | min..max [+0.0121; +0.0460] | do lech chuan giua hat 0.0100 | sai so chuan cua TRUNG BINH 0.0032 | so hat co gia tri <= 0: 0/10
+  khoang cach voi nhanh CAT CO (vuot - cat co): +0.0099 | phan vi 10..90 giua 10 hat [-0.0034; +0.0242] | min..max [-0.0121; +0.0242] | do lech chuan giua hat 0.0126 | sai so chuan cua TRUNG BINH 0.0040 | so hat co gia tri <= 0: 3/10
+  ti phan cua 'mot phan tu cuoi' do co tap huan luyen: 65.8% (10 hat)
+  FP gop o nguong than (TB 10 hat): du co 23.7 | cat co 28.9 | vuot 36.0 || F1 gop o nguong than: du co 0.9051 | cat co 0.8883 | vuot 0.8747
+  chenh F1 o nguong than (10 hat): cat co - vuot +0.0136 [10..90: +0.0085; +0.0199], so hat <= 0: 1/10 | du co - cat co +0.0168
+  AP trung binh theo thuoc (10 hat): du co 0.9330 | cat co 0.9149 | vuot 0.8910 | tut do vuot thoi ky 0.0421 | tut do cat co 0.0181
+
+  100 hat (0..99), toi tu tinh lai:
+    than -> du co 0.1261 | cat co 0.1399 | vuot 0.1550
+    gia cua co (cat co - du co): +0.0138 | 2,5..97,5 [-0.0098; +0.0400] | 10..90 [-0.0048; +0.0315] | sai so chuan cua trung binh 0.0013 | so hat <= 0: 14/100
+    vuot - du co: +0.0289 | 2,5..97,5 [+0.0121; +0.0449] | 10..90 [+0.0169; +0.0387] | sai so chuan cua trung binh 0.0009 | so hat <= 0: 0/100
+    vuot - cat co: +0.0151 | 2,5..97,5 [-0.0061; +0.0327] | 10..90 [+0.0000; +0.0269] | sai so chuan cua trung binh 0.0011 | so hat <= 0: 13/100
+    ti phan cua 'mot phan tu cuoi' do co tap huan luyen: 47.7% (100 hat)
+    rieng cac hat KHONG chot truoc (90 hat): vuot - cat co +0.0157 | cat co - du co +0.0132
+    o nguong than, 100 hat: FP gop du co 23.1 | cat co 29.4 | vuot 36.0 || F1 gop du co 0.9057 | cat co 0.8907 | vuot 0.8747
+    chenh F1 o nguong than: cat co - vuot +0.0160 (sai so chuan 0.0005, so hat <= 0: 1/100) | du co - cat co +0.0150 | ti phan do co 48.4%
+    o nguong 0,5, 100 hat: du co 0.1486 | cat co 0.1748 | vuot 0.2639 | vuot - cat co +0.0892 | cat co - du co +0.0262
+    AC2 (khoang cach voi cat co < 0,015): 10 hat chot truoc +0.0099 -> dat | 100 hat +0.0151 -> TRUOT | so o tuong ung: 4.1 va 6.2 tren 413
+    AC1 (gia cua co >= 0,015): 10 hat +0.0191 | 100 hat +0.0138 -> TRUOT
+    trung binh cua 10 hat rut ngau nhien tu 100 hat: 2,5..97,5 [+0.0085; +0.0215] | ti le lan < 0,015: 0.471 | ti le lan <= 0.0099: 0.060
+
+C. BOOTSTRAP 2000 lan theo BO GEN cua tap kiem (454 bo gen thoi ky cu; mo hinh giu nguyen; nguong than chon lai tren tung mau)
+  [10 hat chot truoc] bo sot nguong than: vuot - cat co (phan 'thoi ky'): trung vi +0.0098 | 95% [-0.0204; +0.0428] | 80% [-0.0093; +0.0308] | ti le lan <= 0: 0.261
+  [10 hat chot truoc] bo sot nguong than: cat co - du co (gia cua co): trung vi +0.0146 | 95% [+0.0018; +0.0282] | 80% [+0.0063; +0.0225] | ti le lan <= 0: 0.016
+  [10 hat chot truoc] bo sot nguong than: vuot - du co (cach dot Y so): trung vi +0.0246 | 95% [-0.0107; +0.0610] | 80% [+0.0020; +0.0485] | ti le lan <= 0: 0.079
+  [10 hat chot truoc] F1 nguong than: cat co - vuot: trung vi +0.0128 | 95% [-0.0036; +0.0313] | 80% [+0.0018; +0.0248] | ti le lan <= 0: 0.067
+  [10 hat chot truoc] F1 nguong than: du co - cat co: trung vi +0.0154 | 95% [+0.0085; +0.0227] | 80% [+0.0107; +0.0201] | ti le lan <= 0: 0.000
+  [10 hat chot truoc] bo sot 0,5: vuot - cat co: trung vi +0.0842 | 95% [+0.0476; +0.1271] | 80% [+0.0611; +0.1101] | ti le lan <= 0: 0.000
+  [10 hat chot truoc] bo sot 0,5: cat co - du co: trung vi +0.0293 | 95% [+0.0157; +0.0443] | 80% [+0.0202; +0.0389] | ti le lan <= 0: 0.000
+  [10 hat chot truoc] ti le lan (vuot - cat co) > (cat co - du co) o nguong than: 0.374
+  [ca 100 hat] bo sot nguong than: vuot - cat co (phan 'thoi ky'): trung vi +0.0121 | 95% [-0.0184; +0.0456] | 80% [-0.0072; +0.0336] | ti le lan <= 0: 0.209
+  [ca 100 hat] bo sot nguong than: cat co - du co (gia cua co): trung vi +0.0127 | 95% [+0.0049; +0.0211] | 80% [+0.0074; +0.0182] | ti le lan <= 0: 0.001
+  [ca 100 hat] bo sot nguong than: vuot - du co (cach dot Y so): trung vi +0.0250 | 95% [-0.0100; +0.0615] | 80% [+0.0032; +0.0489] | ti le lan <= 0: 0.073
+  [ca 100 hat] F1 nguong than: cat co - vuot: trung vi +0.0148 | 95% [-0.0016; +0.0339] | 80% [+0.0034; +0.0272] | ti le lan <= 0: 0.042
+  [ca 100 hat] F1 nguong than: du co - cat co: trung vi +0.0144 | 95% [+0.0092; +0.0201] | 80% [+0.0108; +0.0180] | ti le lan <= 0: 0.000
+  [ca 100 hat] bo sot 0,5: vuot - cat co: trung vi +0.0880 | 95% [+0.0514; +0.1302] | 80% [+0.0646; +0.1138] | ti le lan <= 0: 0.000
+  [ca 100 hat] bo sot 0,5: cat co - du co: trung vi +0.0261 | 95% [+0.0164; +0.0369] | 80% [+0.0195; +0.0335] | ti le lan <= 0: 0.000
+  [ca 100 hat] ti le lan (vuot - cat co) > (cat co - du co) o nguong than: 0.487
+
+D. NGUONG THAT THA (AC6): chon tren mot nua tap kiem, doc tren nua kia, 20 lan moi hat, 10 hat
+  bo sot o nguong that tha: vuot 0.1895 | cat co 0.1742 | du co 0.1587
+  bo sot o nguong 0,5      : vuot 0.2639 | cat co 0.1787 | du co 0.1494
+  bao nham o nguong that tha: vuot 0.0168 | cat co 0.0143 | du co 0.0118
+  bao nham o nguong 0,5      : vuot 0.0070 | cat co 0.0097 | du co 0.0089
+  khoang cach vuot - cat co o nguong that tha: +0.0153 | tung hat [0.0322, -0.0005, 0.0249, 0.0215, 0.0257, 0.0078, 0.0226, -0.0012, 0.01, 0.01] | 10..90 [-0.0006; +0.0264] | sai so chuan cua trung binh 0.0037 | so hat <= 0: 2/10
+  so nhan dung de chon nguong moi lan: khoang mot nua tap kiem, tuc {'AMP': 227, 'AUG': 207, 'AXO': 227, 'CHL': 225, 'FIS': 227, 'FOX': 224, 'TET': 225} bo gen moi thuoc, trong do khang khoang {'AMP': np.float64(48.5), 'AUG': np.float64(13.5), 'AXO': np.float64(13.0), 'CHL': np.float64(24.5), 'FIS': np.float64(50.0), 'FOX': np.float64(10.5), 'TET': np.float64(46.5)}
+
+E. PHEP THU THEM: chon nguong tren m bo gen co nhan cua thoi ky kiem (cung m bo gen cho bay thuoc),
+   doc tren phan con lai; nhanh VUOT thoi ky; 300 lan rut. Hai cach dat nguong tu diem F1 cao nhat:
+   'goc' = diem cua o cuoi cung duoc goi khang (cach cua part_ac.py); 'giua' = trung diem (thang logit)
+   giua o do va o ke duoi. Thuoc nao co duoi 2 o khang trong m bo gen thi giu 0,5 (ban goc bo qua).
+   Cot 'chi thuoc chon duoc' bo cac thuoc phai lui ve 0,5, so voi 0,5 tren CUNG cac o.
+   m =  20 | nguong 0,5: bo sot 0.2639, bao nham 0.0070 | thuoc phai lui ve 0,5: 37.9%
+       cach 'goc': bo sot 0.3196, bao nham 0.0129 | lan rut ma bo sot TE HON 0,5: 0.683, tot hon: 0.290 || chi thuoc chon duoc: bo sot 0.3081 so voi 0.2369 o 0,5; bao nham 0.0188 so voi 0.0091
+       cach 'giua': bo sot 0.2248, bao nham 0.0199 | lan rut ma bo sot TE HON 0,5: 0.147, tot hon: 0.827 || chi thuoc chon duoc: bo sot 0.1868 so voi 0.2369 o 0,5; bao nham 0.0305 so voi 0.0091
+   m =  30 | nguong 0,5: bo sot 0.2639, bao nham 0.0070 | thuoc phai lui ve 0,5: 25.1%
+       cach 'goc': bo sot 0.2987, bao nham 0.0119 | lan rut ma bo sot TE HON 0,5: 0.643, tot hon: 0.340 || chi thuoc chon duoc: bo sot 0.2818 so voi 0.2424 o 0,5; bao nham 0.0152 so voi 0.0085
+       cach 'giua': bo sot 0.2199, bao nham 0.0182 | lan rut ma bo sot TE HON 0,5: 0.140, tot hon: 0.857 || chi thuoc chon duoc: bo sot 0.1925 so voi 0.2424 o 0,5; bao nham 0.0237 so voi 0.0085
+   m =  50 | nguong 0,5: bo sot 0.2644, bao nham 0.0070 | thuoc phai lui ve 0,5: 11.0%
+       cach 'goc': bo sot 0.2544, bao nham 0.0134 | lan rut ma bo sot TE HON 0,5: 0.373, tot hon: 0.607 || chi thuoc chon duoc: bo sot 0.2442 so voi 0.2547 o 0,5; bao nham 0.0148 so voi 0.0076
+       cach 'giua': bo sot 0.2030, bao nham 0.0188 | lan rut ma bo sot TE HON 0,5: 0.060, tot hon: 0.937 || chi thuoc chon duoc: bo sot 0.1901 so voi 0.2547 o 0,5; bao nham 0.0210 so voi 0.0076
+   m = 100 | nguong 0,5: bo sot 0.2646, bao nham 0.0071 | thuoc phai lui ve 0,5: 0.7%
+       cach 'goc': bo sot 0.2095, bao nham 0.0164 | lan rut ma bo sot TE HON 0,5: 0.087, tot hon: 0.907 || chi thuoc chon duoc: bo sot 0.2086 so voi 0.2639 o 0,5; bao nham 0.0165 so voi 0.0072
+       cach 'giua': bo sot 0.1842, bao nham 0.0200 | lan rut ma bo sot TE HON 0,5: 0.010, tot hon: 0.987 || chi thuoc chon duoc: bo sot 0.1832 so voi 0.2639 o 0,5; bao nham 0.0202 so voi 0.0072
+   m = 227 | nguong 0,5: bo sot 0.2605, bao nham 0.0069 | thuoc phai lui ve 0,5: 0.0%
+       cach 'goc': bo sot 0.1825, bao nham 0.0170 | lan rut ma bo sot TE HON 0,5: 0.003, tot hon: 0.997 || chi thuoc chon duoc: bo sot 0.1825 so voi 0.2605 o 0,5; bao nham 0.0170 so voi 0.0069
+       cach 'giua': bo sot 0.1732, bao nham 0.0189 | lan rut ma bo sot TE HON 0,5: 0.000, tot hon: 1.000 || chi thuoc chon duoc: bo sot 0.1732 so voi 0.2605 o 0,5; bao nham 0.0189 so voi 0.0069
+
+##############################################################################################################
+# L1, C=1 | hat toi da tinh lai: 0..99 (100 hat) | co huan luyen nhanh vuot theo thuoc: {'AMP': 713, 'AUG': 685, 'AXO': 713, 'CHL': 706, 'FIS': 713, 'FOX': 710, 'TET': 712}
+##############################################################################################################
+
+A. SO TUNG DONG voi ac_branches.csv (so cua toi so voi so da luu)
+  [chot truoc] 70 dong (thuoc, hat) chung tren 70 dong goc | so o dem lech: 0 tren 840 | AP lech lon nhat: 0.00005 (tep goc lam tron 4 chu so)
+  [phu, khong chot truoc] 700 dong (thuoc, hat) chung tren 700 dong goc | so o dem lech: 1 tren 5600 | AP lech lon nhat: 0.00009 (tep goc lam tron 4 chu so)
+             n    R  FN_than_vuot  FN_than_du_co  FN_than_cat_co  FN05_vuot  FN05_du_co  FN05_cat_co
+thuoc hat                                                                                           
+AUG   70   0.0  0.0           0.0            0.0            -1.0        0.0         0.0          0.0
+  nguong than THEO VI TRI (cach cua part_ac.py) khac nguong than CO XU LY HOA o 1 tren 2100 lan cham | F1 hoa (lay nguong thap nhat thay vi cao nhat) doi FN o 0 lan
+
+B. SO GOP bay thuoc, thoi ky cu (R gop = 413 o khang)
+  10 hat chot truoc, tung hat (bo sot o nguong than):
+     b05_du_co  b05_cat_co  b05_vuot  than_du_co  than_cat_co  than_vuot  kc_cat
+hat                                                                             
+0       0.1162      0.1186    0.1259      0.0944       0.1017     0.1017  0.0000
+1       0.1065      0.1065    0.1259      0.0944       0.1017     0.1017  0.0000
+2       0.1065      0.1283    0.1259      0.0993       0.1090     0.1017 -0.0073
+3       0.1065      0.1332    0.1259      0.0944       0.1065     0.1017 -0.0048
+4       0.1162      0.1114    0.1259      0.1017       0.1041     0.1017 -0.0024
+5       0.1090      0.1211    0.1259      0.0969       0.1017     0.1017  0.0000
+6       0.1162      0.1162    0.1259      0.1041       0.1090     0.1017 -0.0073
+7       0.1138      0.1114    0.1259      0.0944       0.0969     0.1017  0.0048
+8       0.1114      0.1186    0.1259      0.0993       0.0969     0.1017  0.0048
+9       0.1090      0.1186    0.1259      0.0993       0.0993     0.1017  0.0024
+  TB 10 hat: 0,5 -> du co 0.1111 | cat co 0.1184 | vuot 0.1259 || than -> du co 0.0978 | cat co 0.1027 | vuot 0.1017
+  gia cua co tap huan luyen (cat co - du co): +0.0048 | phan vi 10..90 giua 10 hat [-0.0002; +0.0099] | min..max [-0.0024; +0.0121] | do lech chuan giua hat 0.0044 | sai so chuan cua TRUNG BINH 0.0014 | so hat co gia tri <= 0: 2/10
+  khoang cach voi nhanh DU CO (vuot - du co): +0.0039 | phan vi 10..90 giua 10 hat [-0.0002; +0.0073] | min..max [-0.0024; +0.0073] | do lech chuan giua hat 0.0035 | sai so chuan cua TRUNG BINH 0.0011 | so hat co gia tri <= 0: 2/10
+  khoang cach voi nhanh CAT CO (vuot - cat co): -0.0010 | phan vi 10..90 giua 10 hat [-0.0073; +0.0048] | min..max [-0.0073; +0.0048] | do lech chuan giua hat 0.0045 | sai so chuan cua TRUNG BINH 0.0014 | so hat co gia tri <= 0: 7/10
+  ti phan cua 'mot phan tu cuoi' do co tap huan luyen: 125.0% (10 hat)
+  FP gop o nguong than (TB 10 hat): du co 11.0 | cat co 13.1 | vuot 10.0 || F1 gop o nguong than: du co 0.9355 | cat co 0.9303 | vuot 0.9345
+  chenh F1 o nguong than (10 hat): cat co - vuot -0.0042 [10..90: -0.0065; -0.0011], so hat <= 0: 10/10 | du co - cat co +0.0051
+  AP trung binh theo thuoc (10 hat): du co 0.9640 | cat co 0.9563 | vuot 0.9537 | tut do vuot thoi ky 0.0103 | tut do cat co 0.0077
+
+  100 hat (0..99), toi tu tinh lai:
+    than -> du co 0.1013 | cat co 0.1033 | vuot 0.1017
+    gia cua co (cat co - du co): +0.0020 | 2,5..97,5 [-0.0097; +0.0158] | 10..90 [-0.0075; +0.0099] | sai so chuan cua trung binh 0.0007 | so hat <= 0: 47/100
+    vuot - du co: +0.0004 | 2,5..97,5 [-0.0085; +0.0073] | 10..90 [-0.0048; +0.0073] | sai so chuan cua trung binh 0.0004 | so hat <= 0: 55/100
+    vuot - cat co: -0.0016 | 2,5..97,5 [-0.0134; +0.0097] | 10..90 [-0.0097; +0.0048] | sai so chuan cua trung binh 0.0006 | so hat <= 0: 67/100
+    ti phan cua 'mot phan tu cuoi' do co tap huan luyen: 506.2% (100 hat)
+    rieng cac hat KHONG chot truoc (90 hat): vuot - cat co -0.0016 | cat co - du co +0.0016
+    o nguong than, 100 hat: FP gop du co 10.1 | cat co 11.9 | vuot 10.0 || F1 gop du co 0.9347 | cat co 0.9313 | vuot 0.9345
+    chenh F1 o nguong than: cat co - vuot -0.0032 (sai so chuan 0.0003, so hat <= 0: 87/100) | du co - cat co +0.0033 | ti phan do co 2295.1%
+    o nguong 0,5, 100 hat: du co 0.1112 | cat co 0.1175 | vuot 0.1259 | vuot - cat co +0.0084 | cat co - du co +0.0063
+    trung binh cua 10 hat rut ngau nhien tu 100 hat: 2,5..97,5 [-0.0051; +0.0017] | ti le lan < 0,015: 1.000 | ti le lan <= -0.0010: 0.637
+
+C. BOOTSTRAP 2000 lan theo BO GEN cua tap kiem (454 bo gen thoi ky cu; mo hinh giu nguyen; nguong than chon lai tren tung mau)
+  [10 hat chot truoc] bo sot nguong than: vuot - cat co (phan 'thoi ky'): trung vi -0.0035 | 95% [-0.0135; +0.0072] | 80% [-0.0096; +0.0030] | ti le lan <= 0: 0.777
+  [10 hat chot truoc] bo sot nguong than: cat co - du co (gia cua co): trung vi +0.0048 | 95% [-0.0008; +0.0111] | 80% [+0.0010; +0.0087] | ti le lan <= 0: 0.056
+  [10 hat chot truoc] bo sot nguong than: vuot - du co (cach dot Y so): trung vi +0.0013 | 95% [-0.0098; +0.0133] | 80% [-0.0060; +0.0089] | ti le lan <= 0: 0.406
+  [10 hat chot truoc] F1 nguong than: cat co - vuot: trung vi -0.0034 | 95% [-0.0078; +0.0011] | 80% [-0.0063; -0.0005] | ti le lan <= 0: 0.934
+  [10 hat chot truoc] F1 nguong than: du co - cat co: trung vi +0.0047 | 95% [+0.0020; +0.0078] | 80% [+0.0028; +0.0067] | ti le lan <= 0: 0.001
+  [10 hat chot truoc] bo sot 0,5: vuot - cat co: trung vi +0.0071 | 95% [-0.0087; +0.0258] | 80% [-0.0034; +0.0190] | ti le lan <= 0: 0.204
+  [10 hat chot truoc] bo sot 0,5: cat co - du co: trung vi +0.0071 | 95% [+0.0017; +0.0138] | 80% [+0.0034; +0.0113] | ti le lan <= 0: 0.009
+  [10 hat chot truoc] ti le lan (vuot - cat co) > (cat co - du co) o nguong than: 0.087
+  [ca 100 hat] bo sot nguong than: vuot - cat co (phan 'thoi ky'): trung vi -0.0021 | 95% [-0.0118; +0.0090] | 80% [-0.0084; +0.0043] | ti le lan <= 0: 0.673
+  [ca 100 hat] bo sot nguong than: cat co - du co (gia cua co): trung vi +0.0021 | 95% [-0.0015; +0.0056] | 80% [-0.0001; +0.0043] | ti le lan <= 0: 0.114
+  [ca 100 hat] bo sot nguong than: vuot - du co (cach dot Y so): trung vi +0.0002 | 95% [-0.0111; +0.0116] | 80% [-0.0072; +0.0073] | ti le lan <= 0: 0.488
+  [ca 100 hat] F1 nguong than: cat co - vuot: trung vi -0.0024 | 95% [-0.0068; +0.0023] | 80% [-0.0052; +0.0006] | ti le lan <= 0: 0.848
+  [ca 100 hat] F1 nguong than: du co - cat co: trung vi +0.0031 | 95% [+0.0012; +0.0050] | 80% [+0.0019; +0.0044] | ti le lan <= 0: 0.001
+  [ca 100 hat] bo sot 0,5: vuot - cat co: trung vi +0.0080 | 95% [-0.0071; +0.0261] | 80% [-0.0020; +0.0201] | ti le lan <= 0: 0.162
+  [ca 100 hat] bo sot 0,5: cat co - du co: trung vi +0.0062 | 95% [+0.0029; +0.0105] | 80% [+0.0038; +0.0090] | ti le lan <= 0: 0.000
+  [ca 100 hat] ti le lan (vuot - cat co) > (cat co - du co) o nguong than: 0.193
+
+D. NGUONG THAT THA (AC6): chon tren mot nua tap kiem, doc tren nua kia, 20 lan moi hat, 10 hat
+  bo sot o nguong that tha: vuot 0.1323 | cat co 0.1357 | du co 0.1297
+  bo sot o nguong 0,5      : vuot 0.1259 | cat co 0.1184 | du co 0.1111
+  bao nham o nguong that tha: vuot 0.0047 | cat co 0.0058 | du co 0.0051
+  bao nham o nguong 0,5      : vuot 0.0029 | cat co 0.0045 | du co 0.0039
+  khoang cach vuot - cat co o nguong that tha: -0.0034 | tung hat [-0.0012, 0.0, -0.0048, -0.0085, -0.0045, -0.0054, -0.0019, 0.0075, -0.0103, -0.0046] | 10..90 [-0.0087; +0.0008] | sai so chuan cua trung binh 0.0016 | so hat <= 0: 9/10
+  so nhan dung de chon nguong moi lan: khoang mot nua tap kiem, tuc {'AMP': 227, 'AUG': 207, 'AXO': 227, 'CHL': 225, 'FIS': 227, 'FOX': 224, 'TET': 225} bo gen moi thuoc, trong do khang khoang {'AMP': np.float64(48.5), 'AUG': np.float64(13.5), 'AXO': np.float64(13.0), 'CHL': np.float64(24.5), 'FIS': np.float64(50.0), 'FOX': np.float64(10.5), 'TET': np.float64(46.5)}
+
+E. PHEP THU THEM: chon nguong tren m bo gen co nhan cua thoi ky kiem (cung m bo gen cho bay thuoc),
+   doc tren phan con lai; nhanh VUOT thoi ky; 300 lan rut. Hai cach dat nguong tu diem F1 cao nhat:
+   'goc' = diem cua o cuoi cung duoc goi khang (cach cua part_ac.py); 'giua' = trung diem (thang logit)
+   giua o do va o ke duoi. Thuoc nao co duoi 2 o khang trong m bo gen thi giu 0,5 (ban goc bo qua).
+   Cot 'chi thuoc chon duoc' bo cac thuoc phai lui ve 0,5, so voi 0,5 tren CUNG cac o.
+   m =  20 | nguong 0,5: bo sot 0.1260, bao nham 0.0029 | thuoc phai lui ve 0,5: 37.9%
+       cach 'goc': bo sot 0.2489, bao nham 0.0072 | lan rut ma bo sot TE HON 0,5: 0.900, tot hon: 0.073 || chi thuoc chon duoc: bo sot 0.2938 so voi 0.1363 o 0,5; bao nham 0.0115 so voi 0.0044
+       cach 'giua': bo sot 0.1214, bao nham 0.0111 | lan rut ma bo sot TE HON 0,5: 0.240, tot hon: 0.693 || chi thuoc chon duoc: bo sot 0.1305 so voi 0.1363 o 0,5; bao nham 0.0180 so voi 0.0044
+   m =  30 | nguong 0,5: bo sot 0.1254, bao nham 0.0030 | thuoc phai lui ve 0,5: 25.1%
+       cach 'goc': bo sot 0.2331, bao nham 0.0067 | lan rut ma bo sot TE HON 0,5: 0.930, tot hon: 0.063 || chi thuoc chon duoc: bo sot 0.2563 so voi 0.1342 o 0,5; bao nham 0.0091 so voi 0.0040
+       cach 'giua': bo sot 0.1212, bao nham 0.0100 | lan rut ma bo sot TE HON 0,5: 0.263, tot hon: 0.687 || chi thuoc chon duoc: bo sot 0.1295 so voi 0.1342 o 0,5; bao nham 0.0136 so voi 0.0040
+   m =  50 | nguong 0,5: bo sot 0.1261, bao nham 0.0029 | thuoc phai lui ve 0,5: 11.0%
+       cach 'goc': bo sot 0.2027, bao nham 0.0057 | lan rut ma bo sot TE HON 0,5: 0.917, tot hon: 0.080 || chi thuoc chon duoc: bo sot 0.2112 so voi 0.1306 o 0,5; bao nham 0.0065 so voi 0.0033
+       cach 'giua': bo sot 0.1185, bao nham 0.0082 | lan rut ma bo sot TE HON 0,5: 0.210, tot hon: 0.720 || chi thuoc chon duoc: bo sot 0.1227 so voi 0.1306 o 0,5; bao nham 0.0093 so voi 0.0033
+   m = 100 | nguong 0,5: bo sot 0.1269, bao nham 0.0030 | thuoc phai lui ve 0,5: 0.7%
+       cach 'goc': bo sot 0.1629, bao nham 0.0051 | lan rut ma bo sot TE HON 0,5: 0.793, tot hon: 0.183 || chi thuoc chon duoc: bo sot 0.1634 so voi 0.1272 o 0,5; bao nham 0.0051 so voi 0.0030
+       cach 'giua': bo sot 0.1139, bao nham 0.0068 | lan rut ma bo sot TE HON 0,5: 0.117, tot hon: 0.830 || chi thuoc chon duoc: bo sot 0.1142 so voi 0.1272 o 0,5; bao nham 0.0068 so voi 0.0030
+   m = 227 | nguong 0,5: bo sot 0.1238, bao nham 0.0029 | thuoc phai lui ve 0,5: 0.0%
+       cach 'goc': bo sot 0.1286, bao nham 0.0047 | lan rut ma bo sot TE HON 0,5: 0.427, tot hon: 0.473 || chi thuoc chon duoc: bo sot 0.1286 so voi 0.1238 o 0,5; bao nham 0.0047 so voi 0.0029
+       cach 'giua': bo sot 0.1071, bao nham 0.0059 | lan rut ma bo sot TE HON 0,5: 0.060, tot hon: 0.870 || chi thuoc chon duoc: bo sot 0.1071 so voi 0.1238 o 0,5; bao nham 0.0059 so voi 0.0029
+
+##############################################################################################################
+# TOM TAT so voi cong bo
+##############################################################################################################
+  L2, C=1 10 hat: vuot - cat co +0.0099 [-0.0034; +0.0242] | cat co - du co +0.0191 | vuot - du co +0.0291
+  L1, C=1 10 hat: vuot - cat co -0.0010 [-0.0073; +0.0048] | cat co - du co +0.0048 | vuot - du co +0.0039
+  CONG BO: L2 +0,0099 [-0,0034; +0,0242]; L1 -0,0010; gia cua co +0,0191; phan song qua nguong than 0,0291;
+           nguong that tha: L2 +0,0153, L1 am; ban phu 100 hat L2 +0,0151 [-0,0061; +0,0327], L1 -0,0015.

@@ -1,0 +1,26 @@
+============================== I1 luat AXO bo blaHERA
+LR tru luat cu, moi o (32): +0.0175 [-0.0042; +0.0440] | chua 0: True
+LR tru luat sua, moi o (32): +0.0008 [-0.0125; +0.0169] | chua 0: True
+  AXO, luat cu: LR tru luat +0.1009 [+0.0057; +0.2119] | FP 25
+  AXO, luat sua: LR tru luat -0.0039 [-0.0259; +0.0137] | FP 2
+  AMP, luat cu: LR tru luat -0.0206 [-0.0483; -0.0003] | FP 8
+  AMP, luat sua: LR tru luat -0.0225 [-0.0526; -0.0001] | FP 8
+thuoc    serovar  LR_ap  luat_nn_cu  luat_nn_moi  FP_cu  FP_moi  FN_cu  FN_moi
+  AXO Heidelberg 0.9910      0.7890       0.9720     11       1      0       0
+  AXO   Infantis 0.9760      0.9750       0.9702      0       0      1       1
+  AXO   Kentucky 0.9969      0.9842       0.9838      0       0      1       1
+  AXO    Newport 0.9883      0.9837       1.0000      1       0      0       0
+  AXO  Saintpaul 0.6072      0.3229       0.6528     13       1      3       3
+============================== I2 cot du doan chinh thuc cua NARMS la gi
+thuoc  NARMS_duong  luat_duong  trung  lech
+  AMP          188         188 1.0000     0
+  AUG           67         139 0.9383    72
+  AXO           70          70 1.0000     0
+  CHL          112         112 1.0000     0
+  FIS          202         202 1.0000     0
+  FOX           67          67 1.0000     0
+  TET          186         186 1.0000     0
+  STR          162         162 1.0000     0
+  Gen           18          16 0.9983     2
+  Cot           22          24 0.9983     2
+tong o lech tren 10 thuoc: 76 tren 11670

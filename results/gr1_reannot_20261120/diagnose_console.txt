@@ -1,0 +1,96 @@
+
+===== FIS: he so chan -6.921 =====
+         drug      w  mang_ngoai_tat_ca  mang_noi_bo_tat_ca  mang_ngoai_ca_R  mang_noi_bo_ca_R  dong_gop_ngoai_R  dong_gop_noi_bo_R
+sul       FIS  6.186              0.198               0.173            0.990             0.961             6.125              5.947
+qac       FIS  3.560              0.162               0.001            0.833             0.005             2.965              0.017
+ant       FIS  1.664              0.716               0.010            0.880             0.048             1.465              0.080
+aph       FIS  0.644              0.216               0.085            0.486             0.459             0.313              0.295
+blaCMY    FIS  1.224              0.068               0.057            0.191             0.266             0.234              0.325
+floR      FIS  0.426              0.070               0.092            0.333             0.512             0.142              0.218
+mph       FIS  0.849              0.025               0.001            0.131             0.005             0.112              0.004
+blaHERA   FIS  0.309              0.009               0.001            0.048             0.000             0.015              0.000
+qnr       FIS  0.524              0.009               0.027            0.014             0.101             0.007              0.053
+blaSHV    FIS -0.558              0.001               0.001            0.002             0.005            -0.001             -0.003
+ere       FIS -0.433              0.001               0.001            0.004             0.005            -0.002             -0.002
+blaCTX-M  FIS -1.537              0.023               0.002            0.088             0.010            -0.135             -0.015
+aadA      FIS -0.725              0.291               0.072            0.213             0.406            -0.155             -0.294
+aac       FIS -0.799              0.138               0.012            0.480             0.058            -0.384             -0.046
+logit trung vi ca R: ngoai 4.05, noi bo -0.39
+so ho duong moi ca R: ngoai 6.02, noi bo 4.41
+logit cua mot bo gen CHI mang ho nhan qua manh nhat: -0.73
+ca R noi bo bi bo sot: 130/207; ho so pho bien:
+aadA+blaCARB+floR+sul+tet        49
+aph+blaTEM+sul+tet               15
+blaCARB+sul                      13
+                                  8
+sul+tet                           8
+aadA+sul                          4
+aadA+aph+blaCARB+floR+sul+tet     4
+aadA+aph+blaTEM+sul+tet           2
+ca R noi bo bat duoc, ho so pho bien:
+aph+blaCMY+floR+sul+tet    33
+blaCMY+sul+tet              9
+aph+sul+tet                 5
+ant+aph+blaTEM+sul+tet      3
+aac+ant+blaCMY+sul          2
+ca R ngoai, ho so pho bien:
+ant+aph+blaCMY+floR+sul+tet              44
+aac+ant+qac+sul                          41
+aadA+ant+blaCARB+floR+mph+qac+sul+tet    35
+ant+qac+sul+tet                          32
+aac+ant+aph+blaTEM+qac+sul+tet           30
+ant+blaTEM+qac+sul                       28
+aac+ant+blaTEM+qac+sul+tet               22
+aac+ant+aph+qac+sul+tet                  17
+
+===== AMP: he so chan -5.633 =====
+         drug      w  mang_ngoai_tat_ca  mang_noi_bo_tat_ca  mang_ngoai_ca_R  mang_noi_bo_ca_R  dong_gop_ngoai_R  dong_gop_noi_bo_R
+blaTEM    AMP  6.974              0.160               0.040            0.633             0.236             4.417              1.647
+blaCMY    AMP  6.842              0.068               0.057            0.277             0.332             1.898              2.269
+floR      AMP  3.782              0.070               0.092            0.243             0.518             0.921              1.957
+ant       AMP  0.950              0.716               0.010            0.934             0.040             0.887              0.038
+qac       AMP  1.829              0.162               0.001            0.388             0.005             0.710              0.009
+tet       AMP  0.851              0.401               0.159            0.780             0.744             0.664              0.633
+aac       AMP  0.595              0.138               0.012            0.362             0.055             0.215              0.033
+blaCARB   AMP  2.696              0.018               0.063            0.057             0.367             0.154              0.989
+blaCTX-M  AMP  1.811              0.023               0.002            0.054             0.010             0.098              0.018
+blaHERA   AMP  1.338              0.009               0.001            0.022             0.000             0.029              0.000
+cat       AMP  0.370              0.004               0.004            0.014             0.020             0.005              0.007
+blaOXA    AMP  0.900              0.001               0.001            0.005             0.005             0.004              0.005
+van       AMP  0.944              0.000               0.000            0.002             0.000             0.001              0.000
+msr       AMP -0.658              0.001               0.001            0.002             0.005            -0.001             -0.003
+qnr       AMP -0.522              0.009               0.027            0.014             0.085            -0.007             -0.045
+gyrA      AMP -0.667              0.032               0.007            0.026             0.020            -0.017             -0.013
+mph       AMP -0.466              0.025               0.001            0.062             0.005            -0.029             -0.002
+aadA      AMP -1.641              0.291               0.072            0.100             0.382            -0.164             -0.627
+sul       AMP -0.694              0.198               0.173            0.492             0.859            -0.341             -0.596
+logit trung vi ca R: ngoai 3.14, noi bo 0.75
+so ho duong moi ca R: ngoai 4.97, noi bo 4.27
+logit cua mot bo gen CHI mang ho nhan qua manh nhat: 1.34
+ca R noi bo bi bo sot: 91/199; ho so pho bien:
+aadA+blaCARB+floR+sul+tet                   49
+blaCARB+sul                                 13
+                                            12
+aadA+aph+blaCARB+floR+sul+tet                4
+aadA+aph+blaTEM+sul+tet                      2
+aadA+blaCARB+floR+qnr+sul+tet                2
+aac+aadA+aph+blaTEM+dfrA+gyrA+sul+tet        1
+aadA+blaCARB+floR+gyrA+gyrB+parC+sul+tet     1
+ca R noi bo bat duoc, ho so pho bien:
+aph+blaCMY+floR+sul+tet    33
+aph+blaTEM+sul+tet         15
+blaCMY                     10
+blaCMY+sul+tet              9
+blaTEM                      5
+ca R ngoai, ho so pho bien:
+ant+blaTEM+tet                           102
+aac+ant+blaTEM+tet                        52
+ant+aph+blaCMY+floR+sul+tet               44
+aadA+ant+blaCARB+floR+mph+qac+sul+tet     32
+aac+ant+aph+blaTEM+qac+sul+tet            30
+ant+blaCMY                                29
+ant+blaTEM+qac+sul                        28
+ant+aph+blaCMY+tet                        27
+
+ho co o ngoai nhung KHONG BAO GIO xuat hien noi bo: ['blaNDM', 'blaVIM', 'erm', 'mef', 'van']
+{'blaNDM': 0.0004, 'blaVIM': 0.0004, 'erm': 0.0004, 'mef': 0.0019, 'van': 0.0004}

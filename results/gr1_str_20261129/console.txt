@@ -1,0 +1,47 @@
+ban ghi lab: 1582 {'Broth dilution': 1138, 'Agar dilution': 263, 'Disk diffusion': 149, nan: 31, 'MIC': 1}
+n 381 | R 116 | TP 111 FN 5 FP 20 TN 245 | VME 0.0431 bao nham 0.0755
+MIC cua ca bao nham: {32.0: 18} | MIC ca bo sot: {64.0: 1}
+MIC theo kieu gen (moi ban ghi broth co MIC):
+mic          2.0   4.0   8.0   16.0  32.0  64.0
+rule                                           
+co gene STR     0     0     0     0    18   107
+khong gene      1     4    18     4   113     1
+y       R    S
+mic           
+2.0     0    1
+4.0     0    4
+8.0     0   18
+16.0    0    4
+32.0    0  131
+64.0  108    0
+                                         n   R  ti_le_R
+prof                                                   
+none                                   250   5    0.020
+aph(3'')-Ib+aph(6)-Id                   64  61    0.953
+aadA1                                   30  17    0.567
+aph(3'')-Ib+aph(6)-Ic+aph(6)-Id          8   8    1.000
+aadA1+aph(3'')-Ib+aph(6)-Id              7   7    1.000
+aadA1+aph(3'')-Ib+aph(6)-Ic+aph(6)-Id    6   6    1.000
+aadA2+aph(3'')-Ib+aph(6)-Id              5   4    0.800
+   serovar  n  R  luat_TP  luat_FP  LR_TP  LR_FP  LR_hon
+    Anatum 51  7        4        1      2      1   False
+Heidelberg 67 31       31       10     25      7   False
+  Infantis 69 10       10        5     10      2   False
+  Kentucky 73 55       54        2     52      2   False
+   Newport 66 11       10        0     10      0   False
+                                                                quy_tac                               gia_tri   dat
+                                         S1 VME>=0,10 va bao nham>=0,03           VME 0.0431, bao nham 0.0755 False
+                      S2 bao nham MIC=16 >=0,60 va bo sot MIC=32 >=0,60           0.0000 (n 18), 0.0000 (n 1) False
+                                  S4 chi-aadA thap hon cap strAB >=0,10 aadA 0.5152 (n 33), cap 0.9531 (n 64)  True
+S3 LR khong hon luat o >=6/8 serovar (hoac >=75% serovar danh gia duoc)                          LR hon o 0/5  True
+theo serovar:
+              n   R  FN  FP
+serovar                    
+Anatum       51   7   3   1
+Enteritidis  31   1   0   0
+Heidelberg   67  31   0  10
+Infantis     69  10   0   5
+Kentucky     73  55   1   2
+Montevideo   24   1   0   2
+Newport      66  11   1   0
+tieu chuan/nam: {nan: 815, '2015.0': 323}

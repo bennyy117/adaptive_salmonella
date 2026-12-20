@@ -1,0 +1,51 @@
+== 1. ca R bo sot ma phep ghep bat (SAU KHI CHAM) ==
+tap        thuoc            allele
+doi_chung  chloramphenicol  catA1      1
+moi        chloramphenicol  catA2      2
+                            cmlA1      4
+           gentamicin       armA       1
+                            grdA      17
+           nalidixic acid   qnrB       1
+           sulfisoxazole    sul3       4
+
+  gentamicin, serovar moi: 18 ca; mang grdA 17, armA 1; co ho aac, ant hay aph trong dac trung P1a: 5
+  grdA va armA co trong 30 ho dac trung cua duong ong khong: KHONG
+
+== 2. ca phep ghep van bo sot (SAU KHI CHAM) ==
+tap        thuoc                        doc 
+doi_chung  amoxicillin/clavulanic acid  32       1
+                                        >32      3
+           cefoxitin                    32       2
+                                        >32      1
+           chloramphenicol              32       1
+           gentamicin                   16       1
+                                        >16      4
+           nalidixic acid               32       1
+           sulfisoxazole                >256    10
+moi        amoxicillin/clavulanic acid  >32      7
+           cefoxitin                    32       5
+                                        >32      5
+           chloramphenicol              32       1
+                                        >32      1
+           gentamicin                   16       3
+                                        >16      2
+           sulfisoxazole                >256    17
+  [moi] 41 ca; doc dung o diem gay R hoac '> R/2' (sat diem gay): 26
+  [doi_chung] 24 ca; doc dung o diem gay R hoac '> R/2' (sat diem gay): 16
+
+== 3. ca khang khong mang allele: duong ong bat duoc bao nhieu (SAU KHI CHAM) ==
+  [moi] 49 ca; R bat 8, R bo sot 41
+thuoc
+amoxicillin/clavulanic acid    7/14
+cefoxitin                      0/10
+chloramphenicol                 0/2
+gentamicin                      1/6
+sulfisoxazole                  0/17
+  [doi_chung] 27 ca; R bat 3, R bo sot 24
+thuoc
+amoxicillin/clavulanic acid     3/7
+cefoxitin                       0/3
+chloramphenicol                 0/1
+gentamicin                      0/5
+nalidixic acid                  0/1
+sulfisoxazole                  0/10

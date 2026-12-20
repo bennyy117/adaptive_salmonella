@@ -1,0 +1,35 @@
+12:30:44 tong bo gen can chay: 92 (tho 3/4)
+12:34:36 GCA_010134855.1_PDT000275496.2 (bo_sot) luot SRR6437616: xong, 599344 doc dung, neo 539
+12:35:28 loi GCA_007480505.1_PDT000283282.2 IndexError: list index out of range
+12:40:12 GCA_007480505.1_PDT000283282.2 (bo_sot) luot SRR6656942: xong, 599164 doc dung, neo 626
+21:42:27 tong bo gen can chay: 92 (tho 3/4)
+21:44:22 GCA_011203135.1_PDT000671081.1 (bo_sot) luot SRR10969175: xong, 598898 doc dung, neo 581
+22:13:01 loi GCA_010841385.1_PDT000663444.1 zlib.error: Error -3 while decompressing data: incorrect data check
+22:27:47 GCA_010841385.1_PDT000663444.1 (bo_sot) luot SRR10897343: xong, 599004 doc dung, neo 580
+22:32:14 GCA_006309445.1_PDT000275484.2 (dung_khang) luot SRR6437604: xong, 599674 doc dung, neo 537
+22:35:37 GCA_006064955.1_PDT000223297.2 (dung_khang) luot SRR5812347: xong, 562839 doc dung, neo 530
+23:08:35 tong bo gen can chay: 92 (tho 3/4)
+23:17:19 GCA_007560345.1_PDT000289751.2 (sinh_doi_khong_khang) luot SRR6786507: xong, 581473 doc dung, neo 554
+23:51:33 tong bo gen can chay: 92 (tho 3/4)
+23:52:38 loi GCA_019726055.1_PDT001115226.1 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+23:56:34 GCA_019726055.1_PDT001115226.1 (sinh_doi_khong_khang) luot SRR15567221: xong, 589412 doc dung, neo 593
+00:12:42 GCA_013733785.1_PDT000762770.1 (sinh_doi_khong_khang) luot SRR11977737: xong, 592196 doc dung, neo 632
+00:16:28 GCA_014996745.1_PDT000863970.1 (sinh_doi_khong_khang) luot SRR12850804: xong, 583943 doc dung, neo 538
+00:41:14 GCA_006710985.1_PDT000330187.1 (sinh_doi_khong_khang) luot SRR7348219: xong, 587925 doc dung, neo 523
+00:41:56 tong bo gen can chay: 92 (tho 3/4)
+00:46:17 590.14838 (bo_sot) luot SRR3182552: xong, 551724 doc dung, neo 596
+01:18:06 590.16068 (bo_sot) luot SRR3194564: xong, 182323 doc dung, neo 214
+15:34:27 590.13676 (bo_sot) luot SRR3224091: xong, 458283 doc dung, neo 460
+15:36:32 loi 590.15512 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+15:42:56 590.15512 (dung_khang) luot SRR1257301: xong, 589706 doc dung, neo 582
+15:46:00 590.16060 (dung_khang) luot SRR2533584: xong, 461146 doc dung, neo 431
+15:48:05 loi 108619.149 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+15:52:44 108619.149 (sinh_doi_khong_khang) luot SRR11496130: xong, 435893 doc dung, neo 513
+15:58:31 590.14165 (sinh_doi_khong_khang) luot SRR3664861: xong, 557584 doc dung, neo 557
+16:01:47 590.13188 (sinh_doi_khong_khang) luot SRR3665100: xong, 487145 doc dung, neo 464
+16:17:18 590.14913 (ngoai) luot SRR1544391: xong, 578855 doc dung, neo 635
+16:19:41 58712.82 (ngoai) luot SRR11496340: xong, 81303 doc dung, neo 83
+16:20:45 loi 590.14592 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+16:25:22 590.14592 (ngoai) luot SRR1544238: xong, 575317 doc dung, neo 633
+16:29:20 595.150 (ngoai) luot SRR11496284: xong, 113043 doc dung, neo 108
+16:29:20 XONG tho 3, chay moi 12 bo gen

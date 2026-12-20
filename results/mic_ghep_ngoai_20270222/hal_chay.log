@@ -1,0 +1,8 @@
+  amoxicillin/clavulanic acid  khang huan luyen 152 can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (16s)
+  chloramphenicol              khang huan luyen 66 can_bang=True cheo_dong=True luoi=[np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (29s)
+  sulfisoxazole                khang huan luyen 227 can_bang=True cheo_dong=True luoi=[np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0), np.float64(8.0), np.float64(9.0)] (15s)
+  cefoxitin                    khang huan luyen 142 can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0)] (29s)
+  ciprofloxacin                khang huan luyen 2 can_bang=True cheo_dong=True luoi=[np.float64(-7.0), np.float64(-6.0), np.float64(-5.0), np.float64(-4.0), np.float64(-3.0), np.float64(-2.0), np.float64(-1.0), np.float64(0.0)] (12s)
+  nalidixic acid               khang huan luyen 23 can_bang=True cheo_dong=True luoi=[np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0), np.float64(6.0), np.float64(7.0)] (64s)
+  gentamicin                   khang huan luyen 256 can_bang=True cheo_dong=True luoi=[np.float64(-2.0), np.float64(-1.0), np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0), np.float64(5.0)] (24s)
+da ghi hal_theo_bo_gen.csv (20684 dong) va hal_co_khop.csv

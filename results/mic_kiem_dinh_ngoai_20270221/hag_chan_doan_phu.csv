@@ -1,0 +1,247 @@
+thuoc,nhom,bien_the,n_te,phu,rong
+nalidixic acid,Agona,R_day_du,108,0.9351851851851852,2.064814814814815
+nalidixic acid,Derby,R_day_du,135,0.9407407407407408,2.3555555555555556
+nalidixic acid,Hadar,R_day_du,317,0.9558359621451105,2.0
+nalidixic acid,"I 4,[5],12:i:-",R_day_du,119,0.957983193277311,2.8739495798319328
+nalidixic acid,"IIIa 18:z4,z23:-",R_day_du,92,0.967391304347826,2.9565217391304346
+nalidixic acid,Muenchen,R_day_du,83,0.963855421686747,2.9879518072289155
+nalidixic acid,Reading,R_day_du,152,0.9407894736842105,2.6842105263157894
+nalidixic acid,Schwarzengrund,R_day_du,142,0.9929577464788732,2.492957746478873
+nalidixic acid,Senftenberg,R_day_du,96,0.96875,2.6979166666666665
+nalidixic acid,Typhimurium,R_day_du,865,0.945664739884393,2.0601156069364164
+nalidixic acid,Agona,R_tat_trong_so,108,0.9351851851851852,2.0277777777777777
+nalidixic acid,Derby,R_tat_trong_so,135,0.9407407407407408,2.0444444444444443
+nalidixic acid,Hadar,R_tat_trong_so,317,0.9558359621451105,2.0094637223974763
+nalidixic acid,"I 4,[5],12:i:-",R_tat_trong_so,119,0.9411764705882353,2.0504201680672267
+nalidixic acid,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0.8043478260869565,2.0
+nalidixic acid,Muenchen,R_tat_trong_so,83,0.9518072289156626,2.0240963855421685
+nalidixic acid,Reading,R_tat_trong_so,152,0.9342105263157895,2.0065789473684212
+nalidixic acid,Schwarzengrund,R_tat_trong_so,142,0.9859154929577465,2.0211267605633805
+nalidixic acid,Senftenberg,R_tat_trong_so,96,0.9583333333333334,2.1458333333333335
+nalidixic acid,Typhimurium,R_tat_trong_so,865,0.953757225433526,2.0554913294797688
+nalidixic acid,Agona,R_tat_can_bang,108,0.9351851851851852,1.962962962962963
+nalidixic acid,Derby,R_tat_can_bang,135,0.9481481481481482,2.0074074074074075
+nalidixic acid,Hadar,R_tat_can_bang,317,0.9621451104100947,1.996845425867508
+nalidixic acid,"I 4,[5],12:i:-",R_tat_can_bang,119,0.9495798319327731,2.008403361344538
+nalidixic acid,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0.9565217391304348,1.9891304347826086
+nalidixic acid,Muenchen,R_tat_can_bang,83,0.9397590361445783,2.0240963855421685
+nalidixic acid,Reading,R_tat_can_bang,152,0.9407894736842105,2.0
+nalidixic acid,Schwarzengrund,R_tat_can_bang,142,0.9929577464788732,2.0
+nalidixic acid,Senftenberg,R_tat_can_bang,96,0.96875,1.9895833333333333
+nalidixic acid,Typhimurium,R_tat_can_bang,865,0.9734104046242774,2.2
+azithromycin,Agona,R_day_du,53,0.8490566037735849,1.679245283018868
+azithromycin,Derby,R_day_du,108,0.9259259259259259,1.8796296296296295
+azithromycin,Hadar,R_day_du,86,1.0,2.0
+azithromycin,"I 4,[5],12:i:-",R_day_du,73,1.0,3.0547945205479454
+azithromycin,"IIIa 18:z4,z23:-",R_day_du,28,0.6428571428571429,2.0
+azithromycin,Muenchen,R_day_du,72,1.0,2.013888888888889
+azithromycin,Reading,R_day_du,86,0.7906976744186046,2.011627906976744
+azithromycin,Schwarzengrund,R_day_du,72,0.8888888888888888,2.0833333333333335
+azithromycin,Senftenberg,R_day_du,34,0.9705882352941176,2.3823529411764706
+azithromycin,Typhimurium,R_day_du,445,0.9955056179775281,3.5910112359550563
+azithromycin,Agona,R_tat_trong_so,53,0.9056603773584906,2.0377358490566038
+azithromycin,Derby,R_tat_trong_so,108,0.9537037037037037,2.037037037037037
+azithromycin,Hadar,R_tat_trong_so,86,1.0,2.0
+azithromycin,"I 4,[5],12:i:-",R_tat_trong_so,73,0.958904109589041,2.1232876712328768
+azithromycin,"IIIa 18:z4,z23:-",R_tat_trong_so,28,0.6428571428571429,2.0
+azithromycin,Muenchen,R_tat_trong_so,72,1.0,2.013888888888889
+azithromycin,Reading,R_tat_trong_so,86,0.7906976744186046,2.011627906976744
+azithromycin,Schwarzengrund,R_tat_trong_so,72,0.8888888888888888,2.0277777777777777
+azithromycin,Senftenberg,R_tat_trong_so,34,0.9705882352941176,2.1176470588235294
+azithromycin,Typhimurium,R_tat_trong_so,445,0.9078651685393259,2.350561797752809
+azithromycin,Agona,R_tat_can_bang,53,0.8490566037735849,1.679245283018868
+azithromycin,Derby,R_tat_can_bang,108,0.9259259259259259,1.8796296296296295
+azithromycin,Hadar,R_tat_can_bang,86,1.0,2.0
+azithromycin,"I 4,[5],12:i:-",R_tat_can_bang,73,1.0,3.0547945205479454
+azithromycin,"IIIa 18:z4,z23:-",R_tat_can_bang,28,0.6428571428571429,2.0
+azithromycin,Muenchen,R_tat_can_bang,72,1.0,2.013888888888889
+azithromycin,Reading,R_tat_can_bang,86,0.7906976744186046,2.011627906976744
+azithromycin,Schwarzengrund,R_tat_can_bang,72,0.8888888888888888,2.0833333333333335
+azithromycin,Senftenberg,R_tat_can_bang,34,0.9705882352941176,2.3823529411764706
+azithromycin,Typhimurium,R_tat_can_bang,445,0.9955056179775281,3.5910112359550563
+amoxicillin/clavulanic acid,Agona,R_day_du,20,1.0,3.95
+amoxicillin/clavulanic acid,Hadar,R_day_du,131,0.9541984732824428,5.633587786259542
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_day_du,48,1.0,6.895833333333333
+amoxicillin/clavulanic acid,Reading,R_day_du,43,0.7906976744186046,3.7906976744186047
+amoxicillin/clavulanic acid,Schwarzengrund,R_day_du,28,0.9642857142857143,3.7857142857142856
+amoxicillin/clavulanic acid,Senftenberg,R_day_du,38,0.9473684210526315,4.342105263157895
+amoxicillin/clavulanic acid,Typhimurium,R_day_du,177,0.9661016949152542,4.937853107344632
+amoxicillin/clavulanic acid,Agona,R_tat_trong_so,20,1.0,3.95
+amoxicillin/clavulanic acid,Hadar,R_tat_trong_so,131,0.9541984732824428,4.66412213740458
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_tat_trong_so,48,0.8541666666666666,4.958333333333333
+amoxicillin/clavulanic acid,Reading,R_tat_trong_so,43,0.7906976744186046,3.5813953488372094
+amoxicillin/clavulanic acid,Schwarzengrund,R_tat_trong_so,28,0.7142857142857143,3.2857142857142856
+amoxicillin/clavulanic acid,Senftenberg,R_tat_trong_so,38,0.9473684210526315,4.342105263157895
+amoxicillin/clavulanic acid,Typhimurium,R_tat_trong_so,177,0.7401129943502824,3.209039548022599
+amoxicillin/clavulanic acid,Agona,R_tat_can_bang,20,1.0,3.7
+amoxicillin/clavulanic acid,Hadar,R_tat_can_bang,131,0.9541984732824428,5.541984732824427
+amoxicillin/clavulanic acid,"I 4,[5],12:i:-",R_tat_can_bang,48,1.0,6.791666666666667
+amoxicillin/clavulanic acid,Reading,R_tat_can_bang,43,0.7906976744186046,3.2325581395348837
+amoxicillin/clavulanic acid,Schwarzengrund,R_tat_can_bang,28,0.9285714285714286,3.2142857142857144
+amoxicillin/clavulanic acid,Senftenberg,R_tat_can_bang,38,0.9473684210526315,3.6842105263157894
+amoxicillin/clavulanic acid,Typhimurium,R_tat_can_bang,177,1.0,5.389830508474576
+chloramphenicol,Agona,R_day_du,104,0.9326923076923077,1.7884615384615385
+chloramphenicol,Derby,R_day_du,135,0.8666666666666667,1.2814814814814814
+chloramphenicol,Hadar,R_day_du,315,0.9777777777777777,1.9873015873015873
+chloramphenicol,"I 4,[5],12:i:-",R_day_du,118,0.9661016949152542,1.9322033898305084
+chloramphenicol,"IIIa 18:z4,z23:-",R_day_du,89,0.7415730337078652,1.7303370786516854
+chloramphenicol,Muenchen,R_day_du,82,1.0,2.0
+chloramphenicol,Reading,R_day_du,147,0.9319727891156463,1.9591836734693877
+chloramphenicol,Schwarzengrund,R_day_du,142,0.9859154929577465,1.9859154929577465
+chloramphenicol,Senftenberg,R_day_du,90,0.9555555555555556,1.8666666666666667
+chloramphenicol,Typhimurium,R_day_du,819,0.9499389499389499,2.9401709401709404
+chloramphenicol,Agona,R_tat_trong_so,104,0.9326923076923077,1.4038461538461537
+chloramphenicol,Derby,R_tat_trong_so,135,0.8666666666666667,1.2222222222222223
+chloramphenicol,Hadar,R_tat_trong_so,315,0.9777777777777777,1.9873015873015873
+chloramphenicol,"I 4,[5],12:i:-",R_tat_trong_so,118,0.9661016949152542,1.9152542372881356
+chloramphenicol,"IIIa 18:z4,z23:-",R_tat_trong_so,89,0.9775280898876404,1.9775280898876404
+chloramphenicol,Muenchen,R_tat_trong_so,82,1.0,2.0
+chloramphenicol,Reading,R_tat_trong_so,147,0.9319727891156463,1.9591836734693877
+chloramphenicol,Schwarzengrund,R_tat_trong_so,142,0.9859154929577465,1.9859154929577465
+chloramphenicol,Senftenberg,R_tat_trong_so,90,0.9555555555555556,1.8666666666666667
+chloramphenicol,Typhimurium,R_tat_trong_so,819,0.6752136752136753,1.3028083028083028
+chloramphenicol,Agona,R_tat_can_bang,104,0.9230769230769231,1.1730769230769231
+chloramphenicol,Derby,R_tat_can_bang,135,0.8666666666666667,1.1333333333333333
+chloramphenicol,Hadar,R_tat_can_bang,315,0.9809523809523809,1.9904761904761905
+chloramphenicol,"I 4,[5],12:i:-",R_tat_can_bang,118,0.9745762711864406,1.9491525423728813
+chloramphenicol,"IIIa 18:z4,z23:-",R_tat_can_bang,89,0.7528089887640449,1.7415730337078652
+chloramphenicol,Muenchen,R_tat_can_bang,82,1.0,2.0
+chloramphenicol,Reading,R_tat_can_bang,147,0.9251700680272109,1.9047619047619047
+chloramphenicol,Schwarzengrund,R_tat_can_bang,142,0.9859154929577465,1.971830985915493
+chloramphenicol,Senftenberg,R_tat_can_bang,90,0.9555555555555556,1.8777777777777778
+chloramphenicol,Typhimurium,R_tat_can_bang,819,0.8192918192918193,2.492063492063492
+ciprofloxacin,Hadar,R_day_du,82,0.9878048780487805,5.5
+ciprofloxacin,"I 4,[5],12:i:-",R_day_du,33,1.0,6.696969696969697
+ciprofloxacin,Reading,R_day_du,80,0.95,2.2625
+ciprofloxacin,Senftenberg,R_day_du,26,1.0,3.269230769230769
+ciprofloxacin,Typhimurium,R_day_du,106,0.9528301886792453,6.169811320754717
+ciprofloxacin,Hadar,R_tat_trong_so,82,0.9878048780487805,2.2804878048780486
+ciprofloxacin,"I 4,[5],12:i:-",R_tat_trong_so,33,0.9696969696969697,3.272727272727273
+ciprofloxacin,Reading,R_tat_trong_so,80,0.95,2.825
+ciprofloxacin,Senftenberg,R_tat_trong_so,26,1.0,2.9615384615384617
+ciprofloxacin,Typhimurium,R_tat_trong_so,106,0.9433962264150944,4.735849056603773
+ciprofloxacin,Hadar,R_tat_can_bang,82,0.9878048780487805,5.024390243902439
+ciprofloxacin,"I 4,[5],12:i:-",R_tat_can_bang,33,1.0,6.121212121212121
+ciprofloxacin,Reading,R_tat_can_bang,80,0.95,1.9875
+ciprofloxacin,Senftenberg,R_tat_can_bang,26,0.9615384615384616,2.0
+ciprofloxacin,Typhimurium,R_tat_can_bang,106,0.9905660377358491,6.632075471698113
+gentamicin,Agona,R_day_du,68,0.9411764705882353,3.323529411764706
+gentamicin,Derby,R_day_du,119,0.9327731092436975,3.3445378151260505
+gentamicin,Hadar,R_day_du,233,0.9871244635193133,3.3991416309012874
+gentamicin,"I 4,[5],12:i:-",R_day_du,88,0.875,2.840909090909091
+gentamicin,"IIIa 18:z4,z23:-",R_day_du,34,0.9705882352941176,2.5588235294117645
+gentamicin,Muenchen,R_day_du,64,0.921875,2.0
+gentamicin,Reading,R_day_du,108,0.9074074074074074,2.1018518518518516
+gentamicin,Schwarzengrund,R_day_du,110,0.7636363636363637,2.036363636363636
+gentamicin,Senftenberg,R_day_du,59,0.864406779661017,2.3220338983050848
+gentamicin,Typhimurium,R_day_du,377,0.8779840848806366,1.8541114058355437
+gentamicin,Agona,R_tat_trong_so,68,0.9411764705882353,3.2794117647058822
+gentamicin,Derby,R_tat_trong_so,119,0.9327731092436975,3.302521008403361
+gentamicin,Hadar,R_tat_trong_so,233,0.8969957081545065,2.721030042918455
+gentamicin,"I 4,[5],12:i:-",R_tat_trong_so,88,0.875,2.875
+gentamicin,"IIIa 18:z4,z23:-",R_tat_trong_so,34,0.9411764705882353,2.0
+gentamicin,Muenchen,R_tat_trong_so,64,0.921875,2.375
+gentamicin,Reading,R_tat_trong_so,108,0.9166666666666666,2.3055555555555554
+gentamicin,Schwarzengrund,R_tat_trong_so,110,0.7727272727272727,2.118181818181818
+gentamicin,Senftenberg,R_tat_trong_so,59,0.864406779661017,2.3389830508474576
+gentamicin,Typhimurium,R_tat_trong_so,377,0.9336870026525199,2.7082228116710874
+gentamicin,Agona,R_tat_can_bang,68,0.9558823529411765,2.911764705882353
+gentamicin,Derby,R_tat_can_bang,119,0.9495798319327731,2.966386554621849
+gentamicin,Hadar,R_tat_can_bang,233,0.9828326180257511,3.0901287553648067
+gentamicin,"I 4,[5],12:i:-",R_tat_can_bang,88,0.875,2.102272727272727
+gentamicin,"IIIa 18:z4,z23:-",R_tat_can_bang,34,0.9705882352941176,2.4411764705882355
+gentamicin,Muenchen,R_tat_can_bang,64,0.921875,2.0
+gentamicin,Reading,R_tat_can_bang,108,0.9074074074074074,2.009259259259259
+gentamicin,Schwarzengrund,R_tat_can_bang,110,0.7727272727272727,2.0272727272727273
+gentamicin,Senftenberg,R_tat_can_bang,59,0.8305084745762712,2.0508474576271185
+gentamicin,Typhimurium,R_tat_can_bang,377,0.8806366047745358,2.018567639257294
+ceftiofur,Agona,R_day_du,95,0.9263157894736842,1.936842105263158
+ceftiofur,Derby,R_day_du,125,0.944,2.008
+ceftiofur,Hadar,R_day_du,316,0.9715189873417721,1.990506329113924
+ceftiofur,"I 4,[5],12:i:-",R_day_du,115,0.9391304347826087,1.991304347826087
+ceftiofur,"IIIa 18:z4,z23:-",R_day_du,92,0.8043478260869565,1.7717391304347827
+ceftiofur,Muenchen,R_day_du,83,0.9759036144578314,2.0
+ceftiofur,Reading,R_day_du,146,0.7876712328767124,1.9383561643835616
+ceftiofur,Schwarzengrund,R_day_du,139,0.9640287769784173,1.9784172661870503
+ceftiofur,Senftenberg,R_day_du,86,0.9186046511627907,1.7325581395348837
+ceftiofur,Typhimurium,R_day_du,613,0.8270799347471451,5.680261011419249
+ceftiofur,Agona,R_tat_trong_so,95,0.9263157894736842,1.936842105263158
+ceftiofur,Derby,R_tat_trong_so,125,0.952,1.976
+ceftiofur,Hadar,R_tat_trong_so,316,0.9715189873417721,1.9746835443037976
+ceftiofur,"I 4,[5],12:i:-",R_tat_trong_so,115,0.9304347826086956,1.9043478260869566
+ceftiofur,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0.8043478260869565,1.7717391304347827
+ceftiofur,Muenchen,R_tat_trong_so,83,0.9759036144578314,1.9759036144578312
+ceftiofur,Reading,R_tat_trong_so,146,0.7876712328767124,1.917808219178082
+ceftiofur,Schwarzengrund,R_tat_trong_so,139,0.9568345323741008,1.9640287769784173
+ceftiofur,Senftenberg,R_tat_trong_so,86,0.9186046511627907,1.7093023255813953
+ceftiofur,Typhimurium,R_tat_trong_so,613,0.7455138662316476,1.7732463295269167
+ceftiofur,Agona,R_tat_can_bang,95,0.9263157894736842,1.936842105263158
+ceftiofur,Derby,R_tat_can_bang,125,0.944,2.008
+ceftiofur,Hadar,R_tat_can_bang,316,0.9715189873417721,1.990506329113924
+ceftiofur,"I 4,[5],12:i:-",R_tat_can_bang,115,0.9391304347826087,1.991304347826087
+ceftiofur,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0.8043478260869565,1.7717391304347827
+ceftiofur,Muenchen,R_tat_can_bang,83,0.9759036144578314,2.0
+ceftiofur,Reading,R_tat_can_bang,146,0.7876712328767124,1.9383561643835616
+ceftiofur,Schwarzengrund,R_tat_can_bang,139,0.9640287769784173,1.9784172661870503
+ceftiofur,Senftenberg,R_tat_can_bang,86,0.9186046511627907,1.7325581395348837
+ceftiofur,Typhimurium,R_tat_can_bang,613,0.8270799347471451,5.680261011419249
+cefoxitin,Agona,R_day_du,96,0.8645833333333334,2.4270833333333335
+cefoxitin,Derby,R_day_du,125,0.896,2.216
+cefoxitin,Hadar,R_day_du,316,0.9683544303797469,2.037974683544304
+cefoxitin,"I 4,[5],12:i:-",R_day_du,114,0.9298245614035088,2.5
+cefoxitin,"IIIa 18:z4,z23:-",R_day_du,92,0.9565217391304348,1.9782608695652173
+cefoxitin,Muenchen,R_day_du,83,1.0,3.9879518072289155
+cefoxitin,Reading,R_day_du,145,0.8,2.027586206896552
+cefoxitin,Schwarzengrund,R_day_du,141,0.900709219858156,1.7659574468085106
+cefoxitin,Senftenberg,R_day_du,88,0.8522727272727273,1.9772727272727273
+cefoxitin,Typhimurium,R_day_du,679,1.0,6.677466863033874
+cefoxitin,Agona,R_tat_trong_so,96,0.8645833333333334,2.0
+cefoxitin,Derby,R_tat_trong_so,125,0.896,2.016
+cefoxitin,Hadar,R_tat_trong_so,316,0.9651898734177216,2.0
+cefoxitin,"I 4,[5],12:i:-",R_tat_trong_so,114,0.9298245614035088,2.0
+cefoxitin,"IIIa 18:z4,z23:-",R_tat_trong_so,92,0.9565217391304348,2.0
+cefoxitin,Muenchen,R_tat_trong_so,83,0.8433734939759037,2.0
+cefoxitin,Reading,R_tat_trong_so,145,0.8,2.027586206896552
+cefoxitin,Schwarzengrund,R_tat_trong_so,141,0.9290780141843972,2.0141843971631204
+cefoxitin,Senftenberg,R_tat_trong_so,88,0.8863636363636364,2.022727272727273
+cefoxitin,Typhimurium,R_tat_trong_so,679,0.8600883652430045,2.1119293078055965
+cefoxitin,Agona,R_tat_can_bang,96,0.8645833333333334,2.8125
+cefoxitin,Derby,R_tat_can_bang,125,0.88,2.512
+cefoxitin,Hadar,R_tat_can_bang,316,0.9651898734177216,2.0031645569620253
+cefoxitin,"I 4,[5],12:i:-",R_tat_can_bang,114,0.956140350877193,2.991228070175439
+cefoxitin,"IIIa 18:z4,z23:-",R_tat_can_bang,92,0.9565217391304348,1.9673913043478262
+cefoxitin,Muenchen,R_tat_can_bang,83,0.9879518072289156,3.4096385542168677
+cefoxitin,Reading,R_tat_can_bang,145,0.8,1.993103448275862
+cefoxitin,Schwarzengrund,R_tat_can_bang,141,0.9290780141843972,1.9716312056737588
+cefoxitin,Senftenberg,R_tat_can_bang,88,0.8636363636363636,1.9886363636363635
+cefoxitin,Typhimurium,R_tat_can_bang,679,1.0,6.6539027982326955
+sulfisoxazole,Agona,R_day_du,44,0.9545454545454546,2.840909090909091
+sulfisoxazole,Derby,R_day_du,73,0.821917808219178,2.0136986301369864
+sulfisoxazole,Hadar,R_day_du,222,0.9324324324324325,1.9774774774774775
+sulfisoxazole,"I 4,[5],12:i:-",R_day_du,45,0.9555555555555556,1.9777777777777779
+sulfisoxazole,"IIIa 18:z4,z23:-",R_day_du,45,0.9111111111111111,1.9333333333333333
+sulfisoxazole,Muenchen,R_day_du,35,0.9714285714285714,1.9714285714285715
+sulfisoxazole,Reading,R_day_du,95,0.9473684210526315,1.8842105263157896
+sulfisoxazole,Schwarzengrund,R_day_du,102,0.9705882352941176,1.9803921568627452
+sulfisoxazole,Senftenberg,R_day_du,59,0.8813559322033898,1.88135593220339
+sulfisoxazole,Typhimurium,R_day_du,76,0.8947368421052632,1.881578947368421
+sulfisoxazole,Agona,R_tat_trong_so,44,0.6363636363636364,1.9772727272727273
+sulfisoxazole,Derby,R_tat_trong_so,73,0.821917808219178,2.0
+sulfisoxazole,Hadar,R_tat_trong_so,222,0.9324324324324325,1.9774774774774775
+sulfisoxazole,"I 4,[5],12:i:-",R_tat_trong_so,45,0.9555555555555556,1.9777777777777779
+sulfisoxazole,"IIIa 18:z4,z23:-",R_tat_trong_so,45,0.9111111111111111,1.9333333333333333
+sulfisoxazole,Muenchen,R_tat_trong_so,35,0.9714285714285714,2.0
+sulfisoxazole,Reading,R_tat_trong_so,95,0.9578947368421052,1.9578947368421054
+sulfisoxazole,Schwarzengrund,R_tat_trong_so,102,0.9705882352941176,1.9803921568627452
+sulfisoxazole,Senftenberg,R_tat_trong_so,59,0.9661016949152542,2.0
+sulfisoxazole,Typhimurium,R_tat_trong_so,76,0.9210526315789473,1.9210526315789473
+sulfisoxazole,Agona,R_tat_can_bang,44,0.9545454545454546,2.840909090909091
+sulfisoxazole,Derby,R_tat_can_bang,73,0.821917808219178,2.041095890410959
+sulfisoxazole,Hadar,R_tat_can_bang,222,0.7612612612612613,1.6801801801801801
+sulfisoxazole,"I 4,[5],12:i:-",R_tat_can_bang,45,0.9555555555555556,1.9777777777777779
+sulfisoxazole,"IIIa 18:z4,z23:-",R_tat_can_bang,45,0.9111111111111111,1.9333333333333333
+sulfisoxazole,Muenchen,R_tat_can_bang,35,0.9714285714285714,1.9714285714285715
+sulfisoxazole,Reading,R_tat_can_bang,95,0.9473684210526315,1.8842105263157896
+sulfisoxazole,Schwarzengrund,R_tat_can_bang,102,0.9509803921568627,1.7254901960784315
+sulfisoxazole,Senftenberg,R_tat_can_bang,59,0.8813559322033898,1.88135593220339
+sulfisoxazole,Typhimurium,R_tat_can_bang,76,0.8947368421052632,1.881578947368421

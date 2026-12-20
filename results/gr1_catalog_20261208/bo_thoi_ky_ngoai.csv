@@ -1,0 +1,127 @@
+moc,thuoc,thoi_ky,nhanh,R,n,FN,FP,C,sai
+danh muc may,AMP,cu,khong huan luyen,406,1325,8,6,,14
+mo hinh L2 C=1,AMP,cu,khac thoi ky,406,1325,29,7,1.0,36
+mo hinh L2 C=1,AMP,cu,ngau nhien,406,1325,13,6,1.0,19
+mo hinh L1 chon C,AMP,cu,khac thoi ky,406,1325,29,6,1.0,35
+mo hinh L1 chon C,AMP,cu,ngau nhien,406,1325,12,6,1.0,18
+mo hinh L2 chon C,AMP,cu,khac thoi ky,406,1325,29,6,10.0,35
+mo hinh L2 chon C,AMP,cu,ngau nhien,406,1325,12,6,10.0,18
+danh muc may,AMP,moi,khong huan luyen,103,749,2,2,,4
+mo hinh L2 C=1,AMP,moi,khac thoi ky,103,749,10,2,1.0,12
+mo hinh L2 C=1,AMP,moi,ngau nhien,103,749,2,2,1.0,4
+mo hinh L1 chon C,AMP,moi,khac thoi ky,103,749,9,2,3.0,11
+mo hinh L1 chon C,AMP,moi,ngau nhien,103,749,2,2,3.0,4
+mo hinh L2 chon C,AMP,moi,khac thoi ky,103,749,9,2,3.0,11
+mo hinh L2 chon C,AMP,moi,ngau nhien,103,749,2,2,3.0,4
+danh muc may,AUG,cu,khong huan luyen,46,360,0,0,,0
+mo hinh L2 C=1,AUG,cu,khac thoi ky,46,360,17,0,1.0,17
+mo hinh L2 C=1,AUG,cu,ngau nhien,46,360,1,0,1.0,1
+mo hinh L1 chon C,AUG,cu,khac thoi ky,46,360,1,0,1.0,1
+mo hinh L1 chon C,AUG,cu,ngau nhien,46,360,1,0,1.0,1
+mo hinh L2 chon C,AUG,cu,khac thoi ky,46,360,17,0,1.0,17
+mo hinh L2 chon C,AUG,cu,ngau nhien,46,360,1,0,1.0,1
+danh muc may,AUG,moi,khong huan luyen,7,67,0,0,,0
+mo hinh L2 C=1,AUG,moi,khac thoi ky,7,67,0,0,1.0,0
+mo hinh L2 C=1,AUG,moi,ngau nhien,7,67,0,0,1.0,0
+mo hinh L1 chon C,AUG,moi,khac thoi ky,7,67,0,0,0.1,0
+mo hinh L1 chon C,AUG,moi,ngau nhien,7,67,0,0,0.1,0
+mo hinh L2 chon C,AUG,moi,khac thoi ky,7,67,0,0,1.0,0
+mo hinh L2 chon C,AUG,moi,ngau nhien,7,67,0,0,1.0,0
+danh muc may,AXO,cu,khong huan luyen,123,1288,7,4,,11
+mo hinh L2 C=1,AXO,cu,khac thoi ky,123,1288,8,6,1.0,14
+mo hinh L2 C=1,AXO,cu,ngau nhien,123,1288,8,4,1.0,12
+mo hinh L1 chon C,AXO,cu,khac thoi ky,123,1288,8,4,1.0,12
+mo hinh L1 chon C,AXO,cu,ngau nhien,123,1288,8,4,1.0,12
+mo hinh L2 chon C,AXO,cu,khac thoi ky,123,1288,8,6,10.0,14
+mo hinh L2 chon C,AXO,cu,ngau nhien,123,1288,8,5,10.0,13
+danh muc may,AXO,moi,khong huan luyen,47,472,1,0,,1
+mo hinh L2 C=1,AXO,moi,khac thoi ky,47,472,6,0,1.0,6
+mo hinh L2 C=1,AXO,moi,ngau nhien,47,472,3,0,1.0,3
+mo hinh L1 chon C,AXO,moi,khac thoi ky,47,472,6,0,0.03,6
+mo hinh L1 chon C,AXO,moi,ngau nhien,47,472,6,0,0.03,6
+mo hinh L2 chon C,AXO,moi,khac thoi ky,47,472,6,0,0.3,6
+mo hinh L2 chon C,AXO,moi,ngau nhien,47,472,6,0,0.3,6
+danh muc may,CHL,cu,khong huan luyen,48,1311,2,6,,8
+mo hinh L2 C=1,CHL,cu,khac thoi ky,48,1311,8,5,1.0,13
+mo hinh L2 C=1,CHL,cu,ngau nhien,48,1311,8,4,1.0,12
+mo hinh L1 chon C,CHL,cu,khac thoi ky,48,1311,8,5,0.1,13
+mo hinh L1 chon C,CHL,cu,ngau nhien,48,1311,8,5,0.1,13
+mo hinh L2 chon C,CHL,cu,khac thoi ky,48,1311,8,3,0.3,11
+mo hinh L2 chon C,CHL,cu,ngau nhien,48,1311,8,3,0.3,11
+danh muc may,CHL,moi,khong huan luyen,47,741,0,2,,2
+mo hinh L2 C=1,CHL,moi,khac thoi ky,47,741,11,1,1.0,12
+mo hinh L2 C=1,CHL,moi,ngau nhien,47,741,1,2,1.0,3
+mo hinh L1 chon C,CHL,moi,khac thoi ky,47,741,10,1,10.0,11
+mo hinh L1 chon C,CHL,moi,ngau nhien,47,741,1,2,10.0,3
+mo hinh L2 chon C,CHL,moi,khac thoi ky,47,741,10,1,10.0,11
+mo hinh L2 chon C,CHL,moi,ngau nhien,47,741,1,2,10.0,3
+danh muc may,FIS,cu,khong huan luyen,188,1191,10,11,,21
+mo hinh L2 C=1,FIS,cu,khac thoi ky,188,1191,10,11,1.0,21
+mo hinh L2 C=1,FIS,cu,ngau nhien,188,1191,10,11,1.0,21
+mo hinh L1 chon C,FIS,cu,khac thoi ky,188,1191,10,11,0.1,21
+mo hinh L1 chon C,FIS,cu,ngau nhien,188,1191,10,11,0.1,21
+mo hinh L2 chon C,FIS,cu,khac thoi ky,188,1191,10,11,10.0,21
+mo hinh L2 chon C,FIS,cu,ngau nhien,188,1191,12,11,10.0,23
+danh muc may,FIS,moi,khong huan luyen,61,471,1,1,,2
+mo hinh L2 C=1,FIS,moi,khac thoi ky,61,471,1,1,1.0,2
+mo hinh L2 C=1,FIS,moi,ngau nhien,61,471,1,1,1.0,2
+mo hinh L1 chon C,FIS,moi,khac thoi ky,61,471,1,1,0.03,2
+mo hinh L1 chon C,FIS,moi,ngau nhien,61,471,1,1,0.03,2
+mo hinh L2 chon C,FIS,moi,khac thoi ky,61,471,1,1,0.3,2
+mo hinh L2 chon C,FIS,moi,ngau nhien,61,471,2,1,0.3,3
+danh muc may,FOX,cu,khong huan luyen,114,1280,2,6,,8
+mo hinh L2 C=1,FOX,cu,khac thoi ky,114,1280,3,6,1.0,9
+mo hinh L2 C=1,FOX,cu,ngau nhien,114,1280,3,6,1.0,9
+mo hinh L1 chon C,FOX,cu,khac thoi ky,114,1280,3,6,0.1,9
+mo hinh L1 chon C,FOX,cu,ngau nhien,114,1280,3,6,0.1,9
+mo hinh L2 chon C,FOX,cu,khac thoi ky,114,1280,3,6,1.0,9
+mo hinh L2 chon C,FOX,cu,ngau nhien,114,1280,3,6,1.0,9
+danh muc may,FOX,moi,khong huan luyen,40,470,0,0,,0
+mo hinh L2 C=1,FOX,moi,khac thoi ky,40,470,0,0,1.0,0
+mo hinh L2 C=1,FOX,moi,ngau nhien,40,470,0,0,1.0,0
+mo hinh L1 chon C,FOX,moi,khac thoi ky,40,470,0,0,0.03,0
+mo hinh L1 chon C,FOX,moi,ngau nhien,40,470,0,0,0.03,0
+mo hinh L2 chon C,FOX,moi,khac thoi ky,40,470,0,0,0.3,0
+mo hinh L2 chon C,FOX,moi,ngau nhien,40,470,0,0,0.3,0
+danh muc may,TET,cu,khong huan luyen,537,1320,17,10,,27
+mo hinh L2 C=1,TET,cu,khac thoi ky,537,1320,17,10,1.0,27
+mo hinh L2 C=1,TET,cu,ngau nhien,537,1320,17,10,1.0,27
+mo hinh L1 chon C,TET,cu,khac thoi ky,537,1320,17,10,0.03,27
+mo hinh L1 chon C,TET,cu,ngau nhien,537,1320,17,10,0.03,27
+mo hinh L2 chon C,TET,cu,khac thoi ky,537,1320,17,10,0.03,27
+mo hinh L2 chon C,TET,cu,ngau nhien,537,1320,17,10,0.03,27
+danh muc may,TET,moi,khong huan luyen,318,743,2,0,,2
+mo hinh L2 C=1,TET,moi,khac thoi ky,318,743,2,0,1.0,2
+mo hinh L2 C=1,TET,moi,ngau nhien,318,743,2,0,1.0,2
+mo hinh L1 chon C,TET,moi,khac thoi ky,318,743,2,0,0.01,2
+mo hinh L1 chon C,TET,moi,ngau nhien,318,743,2,0,0.01,2
+mo hinh L2 chon C,TET,moi,khac thoi ky,318,743,2,0,0.03,2
+mo hinh L2 chon C,TET,moi,ngau nhien,318,743,2,0,0.03,2
+danh muc may,NAL,cu,khong huan luyen,32,1309,3,0,,3
+mo hinh L2 C=1,NAL,cu,khac thoi ky,32,1309,6,0,1.0,6
+mo hinh L2 C=1,NAL,cu,ngau nhien,32,1309,4,0,1.0,4
+mo hinh L1 chon C,NAL,cu,khac thoi ky,32,1309,4,0,0.3,4
+mo hinh L1 chon C,NAL,cu,ngau nhien,32,1309,4,0,0.3,4
+mo hinh L2 chon C,NAL,cu,khac thoi ky,32,1309,6,0,1.0,6
+mo hinh L2 chon C,NAL,cu,ngau nhien,32,1309,4,0,1.0,4
+danh muc may,NAL,moi,khong huan luyen,21,485,2,6,,8
+mo hinh L2 C=1,NAL,moi,khac thoi ky,21,485,4,0,1.0,4
+mo hinh L2 C=1,NAL,moi,ngau nhien,21,485,4,0,1.0,4
+mo hinh L1 chon C,NAL,moi,khac thoi ky,21,485,4,0,0.3,4
+mo hinh L1 chon C,NAL,moi,ngau nhien,21,485,4,0,0.3,4
+mo hinh L2 chon C,NAL,moi,khac thoi ky,21,485,4,0,3.0,4
+mo hinh L2 chon C,NAL,moi,ngau nhien,21,485,4,1,3.0,5
+danh muc may,GEN,cu,khong huan luyen,221,1277,7,23,,30
+mo hinh L2 C=1,GEN,cu,khac thoi ky,221,1277,20,17,1.0,37
+mo hinh L2 C=1,GEN,cu,ngau nhien,221,1277,12,19,1.0,31
+mo hinh L1 chon C,GEN,cu,khac thoi ky,221,1277,43,16,0.3,59
+mo hinh L1 chon C,GEN,cu,ngau nhien,221,1277,10,19,0.3,29
+mo hinh L2 chon C,GEN,cu,khac thoi ky,221,1277,20,17,1.0,37
+mo hinh L2 chon C,GEN,cu,ngau nhien,221,1277,12,19,1.0,31
+danh muc may,GEN,moi,khong huan luyen,41,735,0,15,,15
+mo hinh L2 C=1,GEN,moi,khac thoi ky,41,735,2,3,1.0,5
+mo hinh L2 C=1,GEN,moi,ngau nhien,41,735,2,1,1.0,3
+mo hinh L1 chon C,GEN,moi,khac thoi ky,41,735,1,4,1.0,5
+mo hinh L1 chon C,GEN,moi,ngau nhien,41,735,2,1,1.0,3
+mo hinh L2 chon C,GEN,moi,khac thoi ky,41,735,2,1,3.0,3
+mo hinh L2 chon C,GEN,moi,ngau nhien,41,735,2,1,3.0,3

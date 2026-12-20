@@ -1,0 +1,74 @@
+cohort ngoai 2518 bo gen | 30 cot ho gene | 8 serovar: Anatum, Enteritidis, Heidelberg, Infantis, Kentucky, Montevideo, Newport, Saintpaul
+so bo gen moi serovar: Anatum 349, Enteritidis 341, Heidelberg 343, Infantis 331, Kentucky 250, Montevideo 219, Newport 347, Saintpaul 338
+
+============================== gop tam vong giu serovar va chin thuoc
+                     n     R   FN   FP  sai  bo_sot  bao_nham
+moc                                                          
+danh muc may     15966  2463   64   93  157  0.0260    0.0069
+sua cong blaFOX  15966  2463   65   93  158  0.0264    0.0069
+mo hinh L2       15966  2463  173   84  257  0.0702    0.0062
+mo hinh L1       15966  2463  183   85  268  0.0743    0.0063
+danh muc goc     15966  2463   87  414  501  0.0353    0.0307
+
+============================== o sai theo serovar
+moc          danh muc goc  danh muc may  mo hinh L1  mo hinh L2  sua cong blaFOX  o_co_nhan
+serovar                                                                                    
+Anatum                 31            30          27          28               30       2300
+Enteritidis            43            32          34          36               32       2340
+Heidelberg             81            16          87          73               16       2764
+Infantis               36            28          60          59               28       1573
+Kentucky              177             5           5           7                5       2054
+Montevideo             25            19          20          20               20       1039
+Newport                45             3           9           8                3       1251
+Saintpaul              63            24          26          26               24       2645
+
+============================== o sai theo thuoc
+moc    danh muc goc  danh muc may  mo hinh L1  mo hinh L2  sua cong blaFOX
+thuoc                                                                     
+AMP              19            18          44          44               18
+AUG               1             0           1           1                0
+AXO              35            12          19          19               12
+CHL              10            10          18          19               10
+FIS              23            23          35          25               23
+FOX               8             8          12           9                8
+GEN             365            46         102         103               47
+NAL              11            11           8           8               11
+TET              29            29          29          29               29
+
+============================== C duoc chon
+phat  C    
+l1    0.01      8
+      0.03     13
+      0.10     14
+      0.30      9
+      1.00     11
+      3.00     10
+      10.00     6
+l2    0.01      8
+      0.10      2
+      0.30      9
+      1.00     21
+      3.00     18
+      10.00    13
+
+============================== cham du doan
+BL1 du doan: danh muc may it o sai hon mo hinh tot nhat -> may 157, mo hinh L2 257 -> dat
+BL2 du doan: mo hinh bo sot thap hon nhung bao nham cao hon -> bo sot 0.0702 so voi 0.0260, bao nham 0.0062 so voi 0.0069 -> TRUOT
+BL3 du doan: co it nhat mot serovar mo hinh it o sai hon danh muc may -> ['Anatum'] -> dat
+BL4 du doan: mo hinh it o sai hon danh muc goc -> 257 so voi 501 -> dat
+BL5 du doan (duoc thong tin tu dot AG): Anatum la serovar mo hinh sai nhieu nhat theo ti le -> Infantis 0.0375 (Anatum 0.0122) -> TRUOT
+BL6 du doan: L1 va L2 chenh khong qua 20 phan tram so o sai -> L1 268, L2 257, chenh 0.0428 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) bo sot va bao nham gop, moi moc:
+                    R   FN   FP  bo_sot  bao_nham
+moc                                              
+danh muc goc     2463   87  414  0.0353    0.0307
+danh muc may     2463   64   93  0.0260    0.0069
+mo hinh L1       2463  183   85  0.0743    0.0063
+mo hinh L2       2463  173   84  0.0702    0.0062
+sua cong blaFOX  2463   65   93  0.0264    0.0069
+(b) serovar ma danh muc may sai nhieu nhat theo ti le:
+   Montevideo 0.0183, Infantis 0.0178, Enteritidis 0.0137, Anatum 0.0130, Saintpaul 0.0091, Heidelberg 0.0058, Kentucky 0.0024, Newport 0.0024
+(c) thuoc ma mo hinh hon danh muc may:
+   NAL (8 so voi 11)

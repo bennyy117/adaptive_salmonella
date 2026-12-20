@@ -1,0 +1,28 @@
+o bo sot ngoai o bo gen khong allele: 25 tren 13 bo gen
+thuoc
+AMP    5
+AXO    2
+CHL    1
+FIS    7
+FOX    1
+TET    9
+doi chung duong 10, doi chung am 13 | tong bo gen 36 | thieu SRA: 11
+nhom                  serovar    
+bo_sot                Anatum         2
+                      Enteritidis    5
+                      Heidelberg     1
+                      Infantis       1
+                      Newport        2
+                      Saintpaul      2
+dung_khang            Anatum         1
+                      Heidelberg     2
+                      Infantis       1
+                      Kentucky       1
+                      Newport        1
+                      Saintpaul      4
+sinh_doi_khong_khang  Anatum         2
+                      Enteritidis    5
+                      Heidelberg     1
+                      Infantis       1
+                      Newport        2
+                      Saintpaul      2

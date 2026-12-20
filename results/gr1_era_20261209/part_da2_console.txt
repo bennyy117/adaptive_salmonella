@@ -1,0 +1,17 @@
+khac nhau giua hai danh muc:
+  AXO: bo khong | them ['blaHERA']
+  CIP: bo ['qnr'] | them ['gyrA']
+  GEN: bo ['ant'] | them khong
+
+thuoc    n   R  k ngoai (trong mau)  FN luat ngoai (trong mau)  FP luat ngoai (trong mau)  FN mo ngoai (trong mau)  k noi bo (ngoai mau)  FN luat noi bo (ngoai mau)  FP luat noi bo (ngoai mau)  FN mo noi bo (ngoai mau)
+  AMP 2121 526                  523                         11                          8                    60.00                   523                          11                           8                      60.0
+  AUG  428  53                   52                          1                          0                     1.00                    52                           1                           0                       1.0
+  AXO 1807 177                  173                          8                          4                    18.96                   196                           8                          27                      16.0
+  CHL 2099  99                  105                          2                          8                     6.00                   105                           2                           8                       6.0
+  FOX 1797 159                  163                          2                          6                     2.00                   163                           2                           6                       2.0
+
+gop, danh muc sua tren ngoai (trong mau): ngan sach 1016, luat bo sot 24, luat bao nham 26, mo hinh bo sot ky vong 87.96, tren 1014 ca khang
+
+gop, danh muc sua tren noi bo (ngoai mau): ngan sach 1039, luat bo sot 24, luat bao nham 49, mo hinh bo sot ky vong 85.00, tren 1014 ca khang
+
+=> ket luan cua DA2 doc theo con so ngoai mau; DA2 khong co du doan chot truoc, day la dinh chinh cach do.

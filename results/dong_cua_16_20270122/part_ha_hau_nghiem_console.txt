@@ -1,0 +1,123 @@
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+Khai: nhan cum k150/k300 cua tung bo gen da duoc in o part_ah2_console.txt (dem 8) va em da doc truoc khi viet tep nay.
+
+bo gen noi bo: 1167 | co nhan cum: 1167
+Z16 (khang it nhat mot thuoc chinh va 0 ho gene): 16 bo gen
+trong do thuoc 2015 hoac 2016: 15
+
+--- cluster_L150 | Z16 (16 bo gen co nhan) | nen: ca cohort (1167 bo gen)
+  so cum rieng biet: 4 | cum lon nhat chua: 11 bo gen (cum 90)
+  phan bo: {90: np.int64(11), 98: np.int64(3), 105: np.int64(1), 9: np.int64(1)}
+  cum 90 trong nen: 411 tren 1167 (35.2 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 11 tro len) = 0.00662 | p(so cum tu 4 tro xuong) = 0.02549
+
+--- cluster_L150 | Z16 (16 bo gen co nhan) | nen: chi bo gen 2015 va 2016 (454 bo gen)
+  so cum rieng biet: 4 | cum lon nhat chua: 11 bo gen (cum 90)
+  phan bo: {90: np.int64(11), 98: np.int64(3), 105: np.int64(1), 9: np.int64(1)}
+  cum 90 trong nen: 184 tren 454 (40.5 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 11 tro len) = 0.01939 | p(so cum tu 4 tro xuong) = 0.07151
+
+--- cluster_L150 | Z16 (16 bo gen co nhan) | nen: bo gen 2015 va 2016 co nhan khang (120 bo gen)
+  so cum rieng biet: 4 | cum lon nhat chua: 11 bo gen (cum 90)
+  phan bo: {90: np.int64(11), 98: np.int64(3), 105: np.int64(1), 9: np.int64(1)}
+  cum 90 trong nen: 23 tren 120 (19.2 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 11 tro len) = 0.00099 | p(so cum tu 4 tro xuong) = 0.05745
+
+--- cluster_L300 | Z16 (16 bo gen co nhan) | nen: ca cohort (1167 bo gen)
+  so cum rieng biet: 6 | cum lon nhat chua: 9 bo gen (cum 174)
+  phan bo: {174: np.int64(9), 219: np.int64(3), 167: np.int64(1), 249: np.int64(1), 13: np.int64(1), 164: np.int64(1)}
+  cum 174 trong nen: 346 tren 1167 (29.6 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 9 tro len) = 0.02391 | p(so cum tu 6 tro xuong) = 0.04127
+
+--- cluster_L300 | Z16 (16 bo gen co nhan) | nen: chi bo gen 2015 va 2016 (454 bo gen)
+  so cum rieng biet: 6 | cum lon nhat chua: 9 bo gen (cum 174)
+  phan bo: {174: np.int64(9), 219: np.int64(3), 167: np.int64(1), 249: np.int64(1), 13: np.int64(1), 164: np.int64(1)}
+  cum 174 trong nen: 153 tren 454 (33.7 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 9 tro len) = 0.05195 | p(so cum tu 6 tro xuong) = 0.11754
+
+--- cluster_L300 | Z16 (16 bo gen co nhan) | nen: bo gen 2015 va 2016 co nhan khang (120 bo gen)
+  so cum rieng biet: 6 | cum lon nhat chua: 9 bo gen (cum 174)
+  phan bo: {174: np.int64(9), 219: np.int64(3), 167: np.int64(1), 249: np.int64(1), 13: np.int64(1), 164: np.int64(1)}
+  cum 174 trong nen: 15 tren 120 (12.5 phan tram)
+  hoan vi 200000 lan tu nen: p(cum lon nhat tu 9 tro len) = 0.00534 | p(so cum tu 6 tro xuong) = 0.00928
+
+bang Z16:
+                        bo_gen  nam  k150  k300
+GCA_006132935.1_PDT000232672.2 2015    90   167
+GCA_007042725.1_PDT000232683.2 2015    90   174
+GCA_006133735.1_PDT000232859.2 2015   105   249
+GCA_007046165.1_PDT000234124.2 2015    90   174
+GCA_007046125.1_PDT000234129.2 2015    90   174
+GCA_010134855.1_PDT000275496.2 2015    90   174
+GCA_010134955.1_PDT000275520.2 2015     9    13
+GCA_006258735.1_PDT000280513.2 2015    98   219
+GCA_010176895.1_PDT000280956.2 2015    98   219
+GCA_010178175.1_PDT000281685.2 2015    98   219
+GCA_007480505.1_PDT000283282.2 2015    90   174
+GCA_010449795.1_PDT000650954.1 2016    90   174
+GCA_010462165.1_PDT000657028.1 2019    90   174
+GCA_010729975.1_PDT000658568.1 2016    90   174
+GCA_010841385.1_PDT000663444.1 2016    90   164
+GCA_011203135.1_PDT000671081.1 2016    90   174
+
+xong
+
+=== Ti le 'co nhan khang ma 0 ho gene' theo cum va theo thoi ky (hau nghiem)
+         muc     nhom   thoi_ky  khang  trong_gene  ti_le
+cluster_L150  cum lon 2015-2016     23          10 0.4348
+cluster_L150  cum lon 2017-2022     10           1 0.1000
+cluster_L150 cum khac 2015-2016     97           5 0.0515
+cluster_L150 cum khac 2017-2022    118           0 0.0000
+cluster_L300  cum lon 2015-2016     15           8 0.5333
+cluster_L300  cum lon 2017-2022      7           1 0.1429
+cluster_L300 cum khac 2015-2016    105           7 0.0667
+cluster_L300 cum khac 2017-2022    121           0 0.0000
+
+cluster_L150: trong cum lon, thoi ky som 10/23 so voi thoi ky muon 1/10
+cluster_L150: ngoai cum lon, thoi ky som 5/97 so voi thoi ky muon 0/118
+
+cluster_L300: trong cum lon, thoi ky som 8/15 so voi thoi ky muon 1/7
+cluster_L300: ngoai cum lon, thoi ky som 7/105 so voi thoi ky muon 0/121
+
+xong phan thoi ky
+
+=== Hai hieu ung, moi cai mot phep Fisher mot phia (hau nghiem)
+
+cluster_L150, cum 90:
+  hieu ung DONG (chi trong 2015-2016): 10/23 so voi 5/97 ngoai cum | p mot phia 0.000017
+  hieu ung THOI KY (chi trong cum 90): 10/23 so voi 1/10 o thoi ky muon | p mot phia 0.066100
+
+cluster_L300, cum 174:
+  hieu ung DONG (chi trong 2015-2016): 8/15 so voi 7/105 ngoai cum | p mot phia 0.000033
+  hieu ung THOI KY (chi trong cum 174): 8/15 so voi 1/7 o thoi ky muon | p mot phia 0.100619
+
+xong phan Fisher
+
+=== Cum 90 giau hay ngheo nhan khang (hau nghiem)
+  cluster_L150 cum 90 | ca cohort: trong cum nhan khang 33/411 (8.0%) | ngoai 215/756 (28.4%) | mang gene trong cum 24/411 (5.8%) ngoai 227/756 (30.0%)
+  cluster_L150 cum 90 | 2015-2016: trong cum nhan khang 23/184 (12.5%) | ngoai 97/270 (35.9%) | mang gene trong cum 14/184 (7.6%) ngoai 96/270 (35.6%)
+  cluster_L300 cum 174 | ca cohort: trong cum nhan khang 22/346 (6.4%) | ngoai 226/821 (27.5%) | mang gene trong cum 15/346 (4.3%) ngoai 236/821 (28.7%)
+  cluster_L300 cum 174 | 2015-2016: trong cum nhan khang 15/153 (9.8%) | ngoai 105/301 (34.9%) | mang gene trong cum 8/153 (5.2%) ngoai 102/301 (33.9%)
+
+xong phan dong
+
+=== Doi chieu cohort ngoai: ST cua bo gen khang ma trong gene (hau nghiem)
+bo gen ngoai khang ma 0 ho gene: 13 | co ST: 12 | so serovar: 6 | so ST rieng: 7
+    bo_gen     serovar   st  cung_st_va_khang  khang_cung_serovar  ti_le
+ 590.12900   Saintpaul 1973                 1                 282 0.0035
+ 590.13676   Saintpaul   65                 1                 282 0.0035
+ 590.12643  Heidelberg  869                 1                 210 0.0048
+108619.181     Newport  118                 5                  72 0.0694
+108619.182     Newport  118                 5                  72 0.0694
+ 590.15276 Enteritidis   11                44                  54 0.8148
+ 590.16068 Enteritidis   11                44                  54 0.8148
+ 590.14838 Enteritidis   11                44                  54 0.8148
+149539.886 Enteritidis   11                44                  54 0.8148
+ 590.15818      Anatum   64               137                 149 0.9195
+  58712.80      Anatum   64               137                 149 0.9195
+ 590.12350    Infantis   32                83                  86 0.9651
+
+  trung vi ti le: 0.8148 | so bo gen o ST chiem duoi 10 phan tram so khang cung serovar: 5/12
+  hoan vi 200000 lan (rut bo gen khang cung serovar): p(trung vi ti le thap bang hoac hon) = 0.01117
+
+xong phan ngoai

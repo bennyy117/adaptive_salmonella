@@ -1,0 +1,85 @@
+===== LOFO nhanh cm =====
+drug   family  n_test  exclusive   miss
+ AMP  blaCARB     108      False 0.0000
+ AMP   blaCMY     209      False 0.0048
+ AMP blaCTX-M      27      False 0.0000
+ AMP   blaTEM     335      False 0.0119
+ AUG   blaCMY     236       True 1.0000
+ AXO   blaCMY     235       True 0.5191
+ AXO blaCTX-M      38      False 0.0000
+ CHL     floR     267      False 0.0037
+ FIS      sul     613       True 1.0000
+ FOX   blaCMY     231       True 0.9957
+ TET      tet    1127       True 1.0000
+o bi bo vi thieu ca khang sach: []
+so o moi nhanh: {'cm': 45, 'collapsed_sach': 45, 'full_sach': 45}
+
+===== LOSO moi nhan (chi nhanh moi) =====
+                    ap     vme      me
+arm                                   
+cm              0.9359  0.0820  0.0152
+collapsed_sach  0.9088  0.0913  0.0130
+full_sach       0.9275  0.1150  0.0091
+
+===== nhan sach, gom theo thuoc =====
+                    ap     vme      me
+arm                                   
+cm              0.9678  0.0357  0.0032
+collapsed       0.9698  0.0446  0.0035
+collapsed_sach  0.9664  0.1027  0.0023
+full            0.9668  0.0634  0.0049
+full_sach       0.9622  0.1582  0.0021
+masked          0.9692  0.0504  0.0030
+rf              0.9708  0.0568  0.0031
+rule            0.9561  0.0320  0.0025
+vme
+arm       cm  collapsed  collapsed_sach    full  full_sach  masked      rf    rule
+drug                                                                              
+AMP   0.0655     0.0621          0.0483  0.1586     0.3310  0.1448  0.1586  0.0483
+AUG   0.0485     0.0583          0.0583  0.0583     0.0583  0.0583  0.0583  0.0583
+AXO   0.0189     0.0755          0.0094  0.0755     0.0660  0.0283  0.0472  0.0094
+CHL   0.0278     0.0278          0.3889  0.0417     0.4167  0.0278  0.0278  0.0278
+FIS   0.0405     0.0486          0.1741  0.0486     0.1741  0.0445  0.0445  0.0405
+FOX   0.0106     0.0106          0.0106  0.0319     0.0319  0.0106  0.0319  0.0106
+TET   0.0381     0.0293          0.0293  0.0293     0.0293  0.0381  0.0293  0.0293
+me
+arm       cm  collapsed  collapsed_sach    full  full_sach  masked      rf    rule
+drug                                                                              
+AMP   0.0027     0.0027          0.0027  0.0041     0.0021  0.0027  0.0021  0.0027
+AUG   0.0000     0.0000          0.0000  0.0000     0.0000  0.0000  0.0000  0.0000
+AXO   0.0031     0.0015          0.0015  0.0008     0.0008  0.0008  0.0008  0.0015
+CHL   0.0056     0.0083          0.0014  0.0173     0.0014  0.0056  0.0069  0.0014
+FIS   0.0059     0.0067          0.0051  0.0067     0.0051  0.0067  0.0067  0.0067
+FOX   0.0015     0.0015          0.0015  0.0015     0.0015  0.0015  0.0015  0.0015
+TET   0.0036     0.0036          0.0036  0.0036     0.0036  0.0036  0.0036  0.0036
+ap
+arm       cm  collapsed  collapsed_sach    full  full_sach  masked      rf    rule
+drug                                                                              
+AMP   0.9489     0.9452          0.9376  0.9283     0.9057  0.9389  0.9455  0.9461
+AUG   0.9868     0.9851          0.9794  0.9851     0.9794  0.9866  0.9837  0.9462
+AXO   0.9822     0.9825          0.9847  0.9762     0.9812  0.9909  0.9902  0.9728
+CHL   0.9470     0.9553          0.9595  0.9599     0.9671  0.9551  0.9570  0.9611
+FIS   0.9535     0.9619          0.9555  0.9619     0.9555  0.9566  0.9612  0.9352
+FOX   0.9870     0.9871          0.9844  0.9846     0.9828  0.9872  0.9874  0.9692
+TET   0.9691     0.9716          0.9635  0.9716     0.9635  0.9691  0.9706  0.9620
+arm     cm  full_sach
+drug                 
+AMP   1747       1747
+AUG   1341       1341
+AXO   1412       1412
+CHL   1585       1585
+FIS   1433       1433
+FOX   1405       1405
+TET   1740       1740
+
+Heidelberg AXO, so ca bo sot: {'cm': 1, 'full_sach': 0, 'collapsed_sach': 0}
+
+===== phan xu A12 =====
+           code  value  passed                                  rule
+      A12.1_vme 0.0357    True                              <= 0.040
+       A12.1_ap 0.9678    True                             >= 0.9661
+          A12.2 0.0034    True           <= 0.10 (sau o con ho khac)
+A12.2_doc_quyen 0.9030    True >= 0.9 (du doan, khong phai tieu chi)
+          A12.3 0.1582   False                              <= 0.050
+     A12.4_sach 0.0000    True                               <= 3/36
+       A12.4_cm 1.0000    True                               <= 3/36

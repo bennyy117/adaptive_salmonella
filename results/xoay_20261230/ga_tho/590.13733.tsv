@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3090005	PRJNA273284	SAMN04316455	5		ATCC 8704	Shigella boydii	Shigella boydii Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090009	PRJNA308187	SAMN04387974				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3090011	PRJNA308187	SAMN04387974				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3090012	PRJNA308187	SAMN04387975				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3089992	PRJNA183851	SAMN04217195	Typhimurium var. 5-		WAPHL-SAL-A00971	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089996	PRJNA183851	SAMN04217200	Enteritidis		WAPHL-SAL-A00976	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica subsp. enterica serovar Enteritidis Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089998	PRJNA183851	SAMN04217202	Typhimurium var. 5-		WAPHL-SAL-A00978	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090000	PRJNA183851	SAMN04217204	Typhimurium var. 5-		WAPHL-SAL-A00980	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090006	PRJNA307989	SAMN04386757				Triticum aestivum		590.13733	doi_chung	SRR3090002
+SRR3090010	PRJNA308187	SAMN04387974				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3090014	PRJNA308187	SAMN04387975				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3089995	PRJNA183851	SAMN04217199	Saintpaul		WAPHL-SAL-A00975	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089997	PRJNA183851	SAMN04217201	Kentucky		WAPHL-SAL-A00977	Salmonella enterica subsp. enterica serovar Kentucky	Salmonella enterica subsp. enterica serovar Kentucky Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090003	PRJNA183851	SAMN04217218	Saintpaul		WAPHL-SAL-A00994	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089993	PRJNA183851	SAMN04217197	Typhimurium var. 5-		WAPHL-SAL-A00973	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089999	PRJNA183851	SAMN04217203	Enteritidis		WAPHL-SAL-A00979	Salmonella enterica subsp. enterica serovar Enteritidis	Salmonella enterica subsp. enterica serovar Enteritidis Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090007	PRJNA307989	SAMN04386757				Triticum aestivum		590.13733	doi_chung	SRR3090002
+SRR3090008	PRJNA307976	SAMN04385829			daphnia	Daphnia pulex		590.13733	doi_chung	SRR3090002
+SRR3090013	PRJNA308187	SAMN04387975				Homo sapiens		590.13733	doi_chung	SRR3090002
+SRR3089990	PRJNA183851	SAMN04217193	Montevideo		WAPHL-SAL-A00969	Salmonella enterica subsp. enterica serovar Montevideo	Salmonella enterica subsp. enterica serovar Montevideo Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090002	PRJNA183851	SAMN04217217	Saintpaul		WAPHL-SAL-A00993	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089991	PRJNA183851	SAMN04217194	Typhimurium var. 5-		WAPHL-SAL-A00970	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	Salmonella enterica subsp. enterica serovar Typhimurium var. O:5- Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3089994	PRJNA183851	SAMN04217198	Berta		WAPHL-SAL-A00974	Salmonella enterica subsp. enterica serovar Berta	Salmonella enterica subsp. enterica serovar Berta Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090001	PRJNA183851	SAMN04217216	Senftenberg		WAPHL-SAL-A00992	Salmonella enterica subsp. enterica serovar Senftenberg	Salmonella enterica subsp. enterica serovar Senftenberg Nextera XT shotgun	590.13733	doi_chung	SRR3090002
+SRR3090004	PRJNA183851	SAMN04217219	Saintpaul		WAPHL-SAL-A00995	Salmonella enterica subsp. enterica serovar Saintpaul	Salmonella enterica subsp. enterica serovar Saintpaul Nextera XT shotgun	590.13733	doi_chung	SRR3090002

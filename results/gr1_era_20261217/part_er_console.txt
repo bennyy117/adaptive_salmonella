@@ -1,0 +1,46 @@
+quy trinh day du, tung nam:
+         o  khang  o_bat  o_sai  o_sai_bat  o_sai_con
+nam                                                  
+1974     4      2      0      0          0          0
+1979     4      1      0      0          0          0
+1981    12     10      2      2          2          0
+1992     4      3      0      1          0          1
+1995     4      2      0      0          0          0
+2002   120     24      0      0          0          0
+2003   226     70      1      2          1          1
+2004   209     45     12      5          2          3
+2005   270     47     10     12          2         10
+2006   360     81     23      2          0          2
+2007   470    109     11      6          0          6
+2008   413    137     22     14          2         12
+2009   671    204     18     13          6          7
+2010   307    102     12      4          1          3
+2011   551    178     19     12          1         11
+2012   680    197     23     13          3         10
+2013  1072    226     38      6          1          5
+2014   782    245     10      1          0          1
+2015  1279    290     42      5          0          5
+2016    52     17      3      0          0          0
+2017   210     40     17      2          0          2
+2018    39     28      2      0          0          0
+2021     3      0      0      0          0          0
+
+gop: 7742 o, 100 o sai truoc, 265 lan do lai (0.0342 so o), 79 o sai con lai, cat 0.2100, gia 12.6
+so nam ket thuc sach: 8 tren 23
+
+theo serovar:
+    serovar    o  o_bat  o_sai  o_sai_bat  o_sai_con    cat
+ Heidelberg 2025    126     21          4         17 0.1905
+  Saintpaul 1618     76     28          7         21 0.2500
+   Kentucky 1239      2      5          2          3 0.4000
+     Anatum  921     15     13          5          8 0.3846
+ Montevideo  732     24      5          1          4 0.2000
+    Newport  444      0      3          0          3 0.0000
+   Infantis  411      5      8          0          8 0.0000
+Enteritidis  352     17     17          2         15 0.1176
+  serovar du nguong: ['Heidelberg', 'Saintpaul', 'Kentucky', 'Anatum', 'Montevideo', 'Infantis', 'Enteritidis']; so serovar ket thuc khong con o sai: 0
+============================== cham du doan
+ER1 (tin 70): TRUOT | quy trinh cat 0.2100 so o sai, can tu 0,30
+ER2 (tin 60): DAT | so lan do lai 0.0342 so o, can duoi 0,10
+ER3 (tin 55): DAT | muc cat 0.2100 so voi 0,4000 cua noi bo
+ER4 (tin 50): TRUOT | 0 serovar du nguong ket thuc khong con o sai

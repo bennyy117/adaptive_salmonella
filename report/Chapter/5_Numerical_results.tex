@@ -160,6 +160,33 @@ True QRDR mutation calling shows a strong association with resistance: when a mu
 \label{fig:rq6}
 \end{figure}
 
+\section{RQ7: Graph neural networks and attention --- a tested negative result}
+\label{sec:rq7}
+
+A recurring question is whether a modern graph model --- especially an \emph{attention}-based graph neural network (GNN) --- can push performance above the expert-marker baseline by exploiting the genome-similarity structure. This research answers the question empirically and honestly: it is not the case on this dataset, and Section~\ref{sec:graphsignal} explains why from graph-signal-processing theory. Three distinct families of spectral filter on the genome-similarity graph --- low-pass, attention, and high-pass --- together with a fourth model built on a gene-level graph, were implemented and evaluated under the same repeated $5\times5$ cross-validation and leave-lineage-out protocol as the rest of the chapter (Table~\ref{tab:rq7}).
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Graph models versus their matched baselines (mean F1 over the five drugs). ``$\Delta$'' is the paired change against the baseline of that experiment; none of the random-CV gains is significant (ordinary paired t-test, all $p\ge0.19$). Attention (GAT) actively \emph{underperforms} through over-smoothing.}
+\label{tab:rq7}
+\begin{tabular}{lccc c}
+\hline
+Graph filter family & Method & Random F1 & Lineage F1 & Random $\Delta$ \\ \hline
+--- (reference) & Expert markers + accessory & 0.93 & 0.79--0.82 & --- \\
+Low-pass & Label spreading (GMRF) + stacking & 0.927 & 0.785 & $-0.005$ \\
+Attention & GATv2 (alone) & 0.835 & 0.462 & $-0.091$ \\
+Attention & GATv2 refine + stacking & 0.913 & 0.785 & $-0.013$ \\
+High-pass & Laplacian residual (HGT deviation) & 0.892 & 0.780 & $-0.009$ \\
+Gene graph & GATv2 autoencoder embedding & 0.906 & 0.752 & $-0.013$ \\ \hline
+\end{tabular}
+\end{table}
+
+Three findings stand out. (i) The probabilistic \emph{low-pass} model (label spreading, equivalent to a Gaussian-random-field posterior; Section~\ref{sec:graphsignal}) reaches \emph{parity} with the baseline --- a small negative $\Delta$ whose confidence interval includes zero on every drug. (ii) The \emph{attention} network is clearly worse: used alone its F1 falls to $0.835$ (random) and $0.462$ (lineage-aware), the signature of over-smoothing on a graph whose leading eigenvector is the dominant lineage; even when it is given the baseline log-odds as an input feature and stacked, the meta-learner learns to almost ignore it and recovers only baseline parity. (iii) The \emph{high-pass} residual, designed to capture acquired-resistance deviations from the lineage, adds noise rather than signal and mildly hurts F1 (AMP $-0.019$, $p=0.001$). A label-shuffling negative control gives balanced accuracy $\approx0.50$ for all graph models, confirming the absence of leakage.
+
+This negative result is a genuine contribution rather than a failed experiment: it shows, with theory (Section~\ref{sec:graphsignal}) and with four independent graph models, that on a near-clonal population where expert markers are already near-ceiling, graph structure encodes the lineage confounder rather than orthogonal mechanism, so no spectral graph filter --- including attention --- can raise predictive accuracy. It delineates precisely when the popular ``add a GNN'' recipe is expected to fail, information the original study \cite{baseline2025} does not provide.
+
 \section{Comparison with the original study}
 
 Table~\ref{tab:cmp} summarizes how this research relates to the original study that introduced the expert-marker dataset \cite{baseline2025}. The two share the same data and task, but this research extends the original along several axes: an adaptive per-drug feature-fusion method instead of one fixed feature set; five additional external drugs from BV-BRC; repeated cross-validation with a paired significance test; lineage-aware evaluation using core SNPs and MLST; probability calibration and a decision-curve analysis for deployability; and real QRDR mutation calling for the quinolone group. The contribution is therefore not only a competitive predictor but also a more complete and better-validated study.

@@ -1,0 +1,94 @@
+=== Do pho bien theo hai nhan, MOI bo gen co thuoc (co so cua Hinh 1) ===
+                             nghien_cuu     n  khang_cu  khang_moi  pho_bien_cu  pho_bien_moi  lat_len  lat_xuong  lat_len_kiem_duyet_phai
+thuoc                                                                                                                                     
+amoxicillin/clavulanic acid        True  1615       152        152       0.0941        0.0941        0          0                        0
+ampicillin                        False  1677       463        463       0.2761        0.2761        0          0                        0
+cefoxitin                          True  1676       132        142       0.0788        0.0847       10          0                       10
+ceftriaxone                       False  1675       157        157       0.0937        0.0937        0          0                        0
+chloramphenicol                    True  1677        66         66       0.0394        0.0394        0          0                        0
+ciprofloxacin                      True  1677         2          2       0.0012        0.0012        0          0                        0
+gentamicin                         True  1677       256        256       0.1527        0.1527        0          0                        0
+nalidixic acid                     True  1677        23         23       0.0137        0.0137        0          0                        0
+sulfisoxazole                      True  1564         0        227       0.0000        0.1451      227          0                      227
+tetracycline                      False  1677       775        775       0.4621        0.4621        0          0                        0
+
+=== Nhan cu dem lai co khop cot n_khang cua tep cu khong (tung o) ===
+     sum  size
+dot           
+HO    80    80
+HS    80    80
+HY    51    51
+
+=== Theo dot va thuoc: so o, ca khang cu -> moi, so o du 5 ca khang cu -> moi ===
+                                 o  khang_cu  khang_moi  o5_cu  o5_moi  doi
+dot thuoc                                                                  
+HO  amoxicillin/clavulanic acid  8       152        152      6       6    0
+    azithromycin                 8         0          0      0       0    0
+    cefoxitin                    8       132        142      7       7   10
+    ceftiofur                    8         0          0      0       0    0
+    chloramphenicol              8        66         66      3       3    0
+    ciprofloxacin                8         2          2      0       0    0
+    gentamicin                   8       256        256      7       7    0
+    nalidixic acid               8        23         23      2       2    0
+    streptomycin                 8         0          0      0       0    0
+    sulfisoxazole                8         0        227      0       6  227
+HS  amoxicillin/clavulanic acid  8       152        152      6       6    0
+    azithromycin                 8         0          0      0       0    0
+    cefoxitin                    8       132        142      7       7   10
+    ceftiofur                    8         0          0      0       0    0
+    chloramphenicol              8        66         66      3       3    0
+    ciprofloxacin                8         2          2      0       0    0
+    gentamicin                   8       256        256      7       7    0
+    nalidixic acid               8        23         23      2       2    0
+    streptomycin                 8         0          0      0       0    0
+    sulfisoxazole                8         0        227      0       6  227
+HY  amoxicillin/clavulanic acid  5       110        110      4       4    0
+    cefoxitin                    8       132        142      7       7   10
+    chloramphenicol              8        66         66      3       3    0
+    ciprofloxacin                6         2          2      0       0    0
+    gentamicin                   8       256        256      7       7    0
+    nalidixic acid               8        23         23      2       2    0
+    sulfisoxazole                8         0        227      0       6  227
+
+=== Tong ca khang tren tap o cua tung dot ===
+     khang_cu  khang_moi
+dot                     
+HO        631        868
+HS        631        868
+HY        589        826
+
+=== Thuoc doi nhan: o nao doi va doi bao nhieu ===
+dot         thuoc        cham  n_te  khang_cu  khang_moi
+ HO     cefoxitin Enteritidis   245         1          2
+ HO     cefoxitin  Heidelberg   342        33         35
+ HO     cefoxitin     Newport    79        30         37
+ HO sulfisoxazole      Anatum   175         0          3
+ HO sulfisoxazole Enteritidis   228         0          3
+ HO sulfisoxazole  Heidelberg   310         0         77
+ HO sulfisoxazole    Infantis   126         0         28
+ HO sulfisoxazole    Kentucky   238         0         10
+ HO sulfisoxazole  Montevideo   115         0         12
+ HO sulfisoxazole     Newport    68         0         33
+ HO sulfisoxazole   Saintpaul   304         0         61
+ HS     cefoxitin Enteritidis   245         1          2
+ HS     cefoxitin  Heidelberg   342        33         35
+ HS     cefoxitin     Newport    79        30         37
+ HS sulfisoxazole      Anatum   175         0          3
+ HS sulfisoxazole Enteritidis   228         0          3
+ HS sulfisoxazole  Heidelberg   310         0         77
+ HS sulfisoxazole    Infantis   126         0         28
+ HS sulfisoxazole    Kentucky   238         0         10
+ HS sulfisoxazole  Montevideo   115         0         12
+ HS sulfisoxazole     Newport    68         0         33
+ HS sulfisoxazole   Saintpaul   304         0         61
+ HY     cefoxitin Enteritidis   245         1          2
+ HY     cefoxitin  Heidelberg   342        33         35
+ HY     cefoxitin     Newport    79        30         37
+ HY sulfisoxazole      Anatum   175         0          3
+ HY sulfisoxazole Enteritidis   228         0          3
+ HY sulfisoxazole  Heidelberg   310         0         77
+ HY sulfisoxazole    Infantis   126         0         28
+ HY sulfisoxazole    Kentucky   238         0         10
+ HY sulfisoxazole  Montevideo   115         0         12
+ HY sulfisoxazole     Newport    68         0         33
+ HY sulfisoxazole   Saintpaul   304         0         61

@@ -1,0 +1,84 @@
+2518 bo gen ngoai, 30 ho, 8 serovar
+nhan theo thuoc: {'AMP': 2121, 'AUG': 428, 'AXO': 1807, 'CHL': 2099, 'FIS': 1709, 'FOX': 1797, 'TET': 2110, 'CIP': 694, 'NAL': 1839, 'GEN': 2056}
+ca khang theo thuoc: {'AMP': 526, 'AUG': 53, 'AXO': 177, 'CHL': 99, 'FIS': 255, 'FOX': 159, 'TET': 874, 'CIP': 1, 'NAL': 54, 'GEN': 266}
+danh muc goc: {'AMP': 12, 'AUG': 6, 'AXO': 10, 'FOX': 7, 'CHL': 3, 'FIS': 1, 'TET': 1, 'CIP': 5, 'NAL': 4, 'GEN': 2} | tong cap 51
+============================== J0 luat goc tren 10 thuoc
+thuoc    n   R  TP  FN  FP   TN  bo_sot  bao_nham     f1
+  AMP 2121 526 515  11   8 1587  0.0209    0.0050 0.9819
+  AUG  428  53  52   1   0  375  0.0189    0.0000 0.9905
+  AXO 1807 177 169   8  27 1603  0.0452    0.0166 0.9062
+  CHL 2099  99  97   2   8 1992  0.0202    0.0040 0.9510
+  FIS 1709 255 244  11  12 1442  0.0431    0.0083 0.9550
+  FOX 1797 159 157   2   6 1632  0.0126    0.0037 0.9752
+  TET 2110 874 855  19  10 1226  0.0217    0.0081 0.9833
+  CIP  694   1   1   0  97  596  0.0000    0.1400 0.0202
+  NAL 1839  54  49   5   6 1779  0.0926    0.0034 0.8991
+  GEN 2056 266 238  28 337 1453  0.1053    0.1883 0.5660
+gop: {'R': 2464, 'S': 14196, 'FN': 87, 'FP': 511, 'bo_sot': np.float64(0.0353), 'bao_nham': np.float64(0.036), 'f1': np.float64(0.8883)}
+============================== J quet moi cap (ho, thuoc)
+217 cap co tap don khong rong | tap don tu 10 bo gen: 114
+ti le khang cua nen theo thuoc: {'AMP': 0.0069, 'AUG': 0.0027, 'AXO': 0.005, 'CHL': 0.001, 'FIS': 0.0076, 'FOX': 0.0012, 'TET': 0.0153, 'CIP': 0.0, 'NAL': 0.0028, 'GEN': 0.0189}
+-------------------- cac cap DANG trong danh muc, tap don tu 10, xep theo p_don
+thuoc       ho  n_don  R_don  p_don     lo     hi  p_nen  liet_sai
+  AXO  blaHERA     23      0 0.0000 0.0000 0.1431 0.0050      True
+  CIP     gyrA     93      0 0.0000 0.0000 0.0397 0.0000      True
+  GEN      aph    317     16 0.0505 0.0313 0.0804 0.0189      True
+  GEN      aac    155    142 0.9161 0.8618 0.9503 0.0189     False
+  CHL     floR     94     87 0.9255 0.8542 0.9635 0.0010     False
+  FIS      sul    256    244 0.9531 0.9199 0.9730 0.0076     False
+  FOX   blaCMY    162    156 0.9630 0.9216 0.9829 0.0012     False
+  AXO   blaCMY    164    161 0.9817 0.9476 0.9938 0.0050     False
+  AMP   blaTEM    304    299 0.9836 0.9621 0.9930 0.0069     False
+  AMP   blaCMY    140    138 0.9857 0.9494 0.9961 0.0069     False
+  TET      tet    865    855 0.9884 0.9789 0.9937 0.0153     False
+  AMP blaCTX-M     23     23 1.0000 0.8569 1.0000 0.0069     False
+  AUG   blaCMY     52     52 1.0000 0.9312 1.0000 0.0027     False
+  AMP  blaHERA     17     17 1.0000 0.8157 1.0000 0.0069     False
+  NAL     gyrA     45     45 1.0000 0.9213 1.0000 0.0028     False
+-------------------- cac cap NGOAI danh muc, tap don tu 10, p_don tu 0,5
+thuoc  ho  n_don  R_don  p_don   lo     hi  p_nen  thieu
+  GEN ant     24     21  0.875 0.69 0.9566 0.0189   True
+============================== J1 va J2
+liet sai: 3 cap
+thuoc      ho  n_don  R_don  p_don     lo     hi
+  AXO blaHERA     23      0 0.0000 0.0000 0.1431
+  CIP    gyrA     93      0 0.0000 0.0000 0.0397
+  GEN     aph    317     16 0.0505 0.0313 0.0804
+J1 du doan: ngoai (blaHERA, AXO) con tu 2 cap -> tim duoc 2 -> dat
+thieu: 1 cap
+thuoc  ho  n_don  R_don  p_don   lo     hi  p_nen
+  GEN ant     24     21  0.875 0.69 0.9566 0.0189
+J2 du doan: tu 1 cap thieu -> tim duoc 1 -> dat
+============================== J3 thuoc nao bao nham nhieu nhat duoi danh muc goc
+thuoc    n   R  FP  bao_nham  bo_sot     f1
+  GEN 2056 266 337    0.1883  0.1053 0.5660
+  CIP  694   1  97    0.1400  0.0000 0.0202
+  AXO 1807 177  27    0.0166  0.0452 0.9062
+  FIS 1709 255  12    0.0083  0.0431 0.9550
+  TET 2110 874  10    0.0081  0.0217 0.9833
+  AMP 2121 526   8    0.0050  0.0209 0.9819
+  CHL 2099  99   8    0.0040  0.0202 0.9510
+  FOX 1797 159   6    0.0037  0.0126 0.9752
+  NAL 1839  54   6    0.0034  0.0926 0.8991
+  AUG  428  53   0    0.0000  0.0189 0.9905
+J3 du doan GEN dung dau -> dung dau la GEN -> dat
+============================== J4 co cap liet sai nao voi tap don tu 100 trong 7 thuoc chinh
+0 cap 
+J4 du doan: khong co -> dat
+============================== danh muc sua tu toan bo du lieu (chi de xem, K moi la phep do)
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+thuoc    n   R  TP  FN  FP   TN  bo_sot  bao_nham     f1
+  AMP 2121 526 515  11   8 1587  0.0209    0.0050 0.9819
+  AUG  428  53  52   1   0  375  0.0189    0.0000 0.9905
+  AXO 1807 177 169   8   4 1626  0.0452    0.0025 0.9657
+  CHL 2099  99  97   2   8 1992  0.0202    0.0040 0.9510
+  FIS 1709 255 244  11  12 1442  0.0431    0.0083 0.9550
+  FOX 1797 159 157   2   6 1632  0.0126    0.0037 0.9752
+  TET 2110 874 855  19  10 1226  0.0217    0.0081 0.9833
+  CIP  694   1   1   0   4  689  0.0000    0.0058 0.3333
+  NAL 1839  54  49   5   6 1779  0.0926    0.0034 0.8991
+  GEN 2056 266 258   8  39 1751  0.0301    0.0218 0.9165
+gop luat goc: {'R': 2464, 'S': 14196, 'FN': 87, 'FP': 511, 'bo_sot': np.float64(0.0353), 'bao_nham': np.float64(0.036), 'f1': np.float64(0.8883)}
+gop luat sua (trong mau, KHONG dung lam bang chung): {'R': 2464, 'S': 14196, 'FN': 67, 'FP': 97, 'bo_sot': np.float64(0.0272), 'bao_nham': np.float64(0.0068), 'f1': np.float64(0.9669)}

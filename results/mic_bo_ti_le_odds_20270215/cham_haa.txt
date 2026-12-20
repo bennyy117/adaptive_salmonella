@@ -1,0 +1,45 @@
+=== 74 o, 10 thuoc, 8 serovar ===
+    so nguong phai lui ve ti le nen, nhanh B: trung binh 0.66, lon nhat 3
+
+NHAT QUAN nhanh A voi phep kiem suc khoe, KHONG loc, tren 10 thuoc: lech lon nhat 0.0000  -> KHOP
+  do dong thuan gop theo ca, KHONG loc: A 0.9428  B 0.7935
+
+CHAN NGHIEM SUY BIEN: bo 21 / 74 o, con 53
+
+=== Do dong thuan, do dung het, va do phu hai phia ===
+                               EA_A    EA_B  dung_A  dung_B   phu_A   phu_B
+thuoc                                                                      
+amoxicillin/clavulanic acid  0.9710  0.9275  0.4493  0.4275  0.8696  0.8043
+azithromycin                 0.9936  1.0000  0.5897  0.4744  0.6538  0.9744
+cefoxitin                    0.9429  0.5726  0.4060  0.0991  0.9009  0.8795
+ceftiofur                    0.9935  0.9522  0.7217  0.3739  0.9037  0.8978
+chloramphenicol              0.9975  0.7749  0.6660  0.4365  0.8261  0.9393
+ciprofloxacin                0.0000  0.4609  0.0000  0.3130  0.8435  0.8348
+gentamicin                   0.9410  0.8781  0.7048  0.0638  0.8819  0.8143
+nalidixic acid               0.9913  0.8495  0.5671  0.2475  0.7568  0.7186
+streptomycin                 0.8858  0.4206  0.6072  0.1755  0.8496  0.7855
+sulfisoxazole                0.9811  0.6981  0.4752  0.1733  0.9057  0.8078
+
+=== So muc, ti le dam quyet, ti le bo sot ===
+                             rong_A  rong_B  chac_A  chac_B  bo_sot_A  bo_sot_B  n_khang
+thuoc                                                                                   
+amoxicillin/clavulanic acid  3.9420  5.0652  0.7504  0.7460    0.0112    0.0112       89
+azithromycin                 1.2692  2.9744     NaN     NaN       NaN       NaN        0
+cefoxitin                    2.0103  3.9603  0.9160  0.9130    0.0102    0.0102       99
+ceftiofur                    1.6811  2.3170     NaN     NaN       NaN       NaN        0
+chloramphenicol              1.4284  2.3877  0.9815  0.7937    0.5625    0.0469       66
+ciprofloxacin                2.5391  4.7304  0.6593  0.4412       NaN       NaN        1
+gentamicin                   2.3819  2.7657  0.8104  0.7967    0.0157    0.0157      256
+nalidixic acid               1.5954  2.9618  1.0000  0.9881    1.0000    0.1250        8
+streptomycin                 4.4457  5.0195     NaN     NaN       NaN       NaN        0
+sulfisoxazole                2.3750  4.1592  0.8651  0.8643       NaN       NaN        0
+
+CHAN KHOP QUA: so thuoc nhanh B co EA huan luyen cao hon test qua 0,15: 2 / 10  -> khong co dau hieu
+
+=== CHAM DU DOAN ===
+HAA1 B nang do dong thuan tren tu 6 thuoc: 2 / 10 -> TRUOT  (trung binh A 0.8698 -> B 0.7534)
+HAA4 do phu hai phia cua B duoi 0,90 tren tu 6 thuoc: 8 / 10 -> DAT  (trung binh 0.8456)
+HAA6 B lam tap rong ra tren tu 6 thuoc: 10 / 10 -> DAT  (trung binh A 2.3668 -> B 3.6341)
+HAA2 B ha bo sot it nhat 0,05: A 0.1499 -> B 0.0210, giam +0.1289 -> DAT
+HAA5 B VAN cao hon nhanh trong so cua HS (0.0390): 0.0210 -> TRUOT
+HAA3 bac thang con: nalidixic 0.1250 tru gentamicin 0.0157 = +0.1093 -> TRUOT

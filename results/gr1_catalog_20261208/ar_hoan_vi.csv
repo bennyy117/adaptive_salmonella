@@ -1,0 +1,19 @@
+bo_thuoc,cua_so,kieu,rong,T,tb_rong,p95_rong,p
+bay thuoc,1,dung,cung tien to,3,0.186,1.0,0.0008
+bay thuoc,1,dung,cung tien to va vung,3,0.316,1.0,0.0024
+bay thuoc,1,phu,cung tien to,3,1.599,4.0,0.2057
+bay thuoc,1,phu,cung tien to va vung,3,1.5,3.0,0.1756
+bay thuoc,2,dung,cung tien to,4,0.26,1.0,0.0002
+bay thuoc,2,dung,cung tien to va vung,4,0.459,2.0,0.0004
+bay thuoc,2,phu,cung tien to,5,2.18,5.0,0.0523
+bay thuoc,2,phu,cung tien to va vung,5,1.927,4.0,0.0229
+bay thuoc,5,dung,cung tien to,5,0.41,2.0,0.0001
+bay thuoc,5,dung,cung tien to va vung,5,0.792,2.0,0.0005
+bay thuoc,5,phu,cung tien to,5,2.77,5.0,0.1197
+bay thuoc,5,phu,cung tien to va vung,5,2.484,5.0,0.066
+chin thuoc,1,dung,cung tien to,3,0.156,1.0,0.0006
+chin thuoc,1,dung,cung tien to va vung,3,0.257,1.0,0.0014
+chin thuoc,2,dung,cung tien to,4,0.219,1.0,0.0002
+chin thuoc,2,dung,cung tien to va vung,4,0.392,2.0,0.0002
+chin thuoc,5,dung,cung tien to,5,0.344,1.0,0.0001
+chin thuoc,5,dung,cung tien to va vung,5,0.694,2.0,0.0003

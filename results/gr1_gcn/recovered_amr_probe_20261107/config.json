@@ -1,0 +1,27 @@
+{
+  "plan_sha256": "26e1d0c586b6a7f981d5834cf3c589eb56dfb1398bffa7c8c65ffce0fce77005",
+  "script_sha256": "8e7bad233fe81c50f3ca8b0f37c4664aa1d6bd7b401d63cd55b544cb12fdf6fb",
+  "genes": [
+    "B6M27_24515",
+    "B7S82_24940",
+    "GXP82_004878"
+  ],
+  "annotation_sha256": "68ca5e8453d8c9b8bd2fb7422ac918ea084a1b12135f6a3f2d8fd790c842fb49",
+  "baseline_prediction_sha256": "daebd96df7039b3b53ad2c9bc270e47f3122014deb55ab6f83dab7912fa03b73",
+  "fold_assignment_sha256": "45416b0290ed9de4a46e5692eb91d51d083b52ff69a2d9ca1c500f4df094f7a7",
+  "phenotype_used_for_annotation": false,
+  "probe_training_labels_used": true,
+  "original_validation_used": false,
+  "original_test_used": false,
+  "settings": {
+    "type": "LogisticRegression",
+    "penalty": "L2",
+    "C": 1,
+    "solver": "liblinear",
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "tol": 0.0001
+  },
+  "threshold": 0.5,
+  "permutation_seed_base": 20261107
+}

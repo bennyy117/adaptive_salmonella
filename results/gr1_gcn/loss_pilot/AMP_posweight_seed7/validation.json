@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_files_unchanged": true,
+  "epochs_checked": 200,
+  "test_evaluated": false,
+  "output_sha256": {
+    "metrics.json": "b5a8ab6420be45df183e2c906cb6a0380bd3ce48e6cb2f12e4a8389f1b81513e",
+    "last.pt": "cd3c5814261259086aba063c0fff18857e204edc044a106f533bdfa7896cf08e",
+    "config.json": "3862533c3a333199fd91b6a4ec97d61a3a4010aed0d179975eda23a43fb1da7c",
+    "history.csv": "f1b127dea581082596a05819a0150155d1c24d2f5f53048a9b2afe6f7eb8b994",
+    "best.pt": "b3d063c60db4d0ac6d2c3caa595c1caddd56254c87481c3ddbc5877458d3f419",
+    "activation_trace.csv": "aa42a32b4020d191a39d9d07e411d0204460b82990f71a43f7f32710648bb4d4",
+    "comparison.csv": "122541b77b3e6e8a5cb0b0ac8a1c8c8d22245ad539bc85e8dd6c898df1da55aa",
+    "PLAN.md": "4a9ca90de6fd5a8df964dd5a09bfc10992a416856dc56ef89a2d5e0ca663af94",
+    "predictions_train_val.csv": "cd404600260ca28c910d0cee2131994408fb8e828cf5eface230429dcd7ec7bc"
+  }
+}

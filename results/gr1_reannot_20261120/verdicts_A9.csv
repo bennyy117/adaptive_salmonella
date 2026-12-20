@@ -1,0 +1,8 @@
+code,value,passed,rule
+A9.1,0.007627330055779827,False,>= 0.02
+A9.2,0.018737941769404007,False,|x| <= 0.015
+A9.3_hon_luat,0.04859172978338855,True,>= 0.02
+A9.3_kem_du_ho,0.0019934250568262035,True,<= 0.01
+A9.4_luat,0.03202709576052797,True,<= 0.05
+A9.4_che,0.05035079370640349,True,<= 0.06
+A9.5,0.0,True,khong thuoc nao che cot thap hon luat qua 0.02

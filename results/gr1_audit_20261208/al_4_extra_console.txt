@@ -1,0 +1,87 @@
+
+====================================================================================================
+(1) 93 BO GEN MANG MOT MINH gyrA, NHAN CIP = 0
+====================================================================================================
+so bo gen: 93 | nhan CIP: {0: 93}
+nhan NAL cua chung: {'khong nhan': 62, 1: 31} | nguon nhan NAL: {'-': 62, 'kieu_hinh': 31}
+allele gyrA (AMRFinderPlus): {'gyrA_D87Y=POINT': 40, 'gyrA_D87N=POINT': 20, 'gyrA_S83F=POINT': 3, 'gyrA_D87G=POINT': 7, 'gyrA_S83Y=POINT': 23}
+mo hinh MIC cua co so du lieu (Computational Method) doan cho 93 bo gen ay: {0.03125: 2, 0.0625: 4, 0.125: 3, 0.25: 22, 0.5: 62}
+   trong do MIC doan >= 0,12 (tuc muc I tro len theo CLSI Salmonella): 87 tren 93
+   va mo hinh SIR cua co so du lieu goi chung la: {'Susceptible': 93}
+ban ghi lab mang kieu hinh cua 93 bo gen ay:
+laboratory_typing_method  testing_standard  testing_standard_year  measurement_value  resistant_phenotype
+Agar dilution             CLSI              2018.0                 khong co gia tri   Susceptible            62
+Broth dilution            CLSI              -                      0.06               Susceptible             1
+                                            2015.0                 0.12               Susceptible             2
+                          CLSI, NARMS       2015.0                 khong co gia tri   Susceptible             1
+Disk diffusion            CLSI              2016.0                 khong co gia tri   Susceptible            27
+theo serovar va nam: {('Enteritidis', '2017'): 45, ('Infantis', '2013'): 11, ('Infantis', '2018'): 10, ('Infantis', '2015'): 10, ('Infantis', '2010'): 7, ('Infantis', '2017'): 3, ('Newport', '2017'): 2, ('Infantis', '2012'): 2, ('Infantis', '2016'): 1, ('Anatum', '2014'): 1, ('Anatum', '2008'): 1}
+moi bo gen mang gyrA: 155; nhan NAL: {'khong nhan': 109, 1: 46}
+
+====================================================================================================
+(2) 24 BO GEN MANG MOT MINH ant (ant(2'')-Ia), TUNG BO GEN
+====================================================================================================
+  590.13926    Heidelberg SAMN03894182 nam 2013  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  611.33       Heidelberg SAMN03894182 nam 2013  nhan 1 nguon kieu_hinh | Broth dilution|=16|Resistant; Broth dilution|=16|nan
+  590.14035    Heidelberg SAMN03894187 nam       nhan 1 nguon MIC       | Broth dilution|=16|nan
+  611.36       Heidelberg SAMN03894187 nam 2013  nhan 1 nguon kieu_hinh | Broth dilution|=16|nan; Broth dilution|=16|Resistant
+  611.49       Heidelberg SAMN03894330 nam 2013  nhan 0 nguon kieu_hinh | Broth dilution|=8|Susceptible; Broth dilution|=8|nan
+  590.13768    Saintpaul  SAMN02640795 nam 2002  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14915    Saintpaul  SAMN02640872 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.15512    Saintpaul  SAMN02640930 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16773    Saintpaul  SAMN02766978 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan; Broth dilution|=16|nan
+  590.13337    Saintpaul  SAMN02777650 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14817    Saintpaul  SAMN02777733 nam 2004  nhan 0 nguon MIC       | Broth dilution|<=0.25|nan
+  590.15184    Saintpaul  SAMN02777744 nam 2003  nhan 0 nguon MIC       | Broth dilution|=2|nan; Broth dilution|=2|nan
+  590.15518    Saintpaul  SAMN02777749 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16060    Saintpaul  SAMN02777783 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14405    Saintpaul  SAMN02782474 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14592    Saintpaul  SAMN02782483 nam 2005  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14622    Saintpaul  SAMN02782485 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan; Broth dilution|=16|nan
+  590.13747    Saintpaul  SAMN02782538 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.15193    Saintpaul  SAMN02782542 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.13783    Saintpaul  SAMN02894146 nam 2005  nhan 1 nguon MIC       | Broth dilution|>16|nan
+  590.16118    Saintpaul  SAMN03291560 nam 2006  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14916    Saintpaul  SAMN03291672 nam 2006  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.13464    Saintpaul  SAMN03842366 nam 2008  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16281    Saintpaul  SAMN03938805 nam 2008  nhan 1 nguon MIC       | Broth dilution|=16|nan
+theo chung (BioSample): 22 | chung xuat hien 2 lan: {'SAMN03894182': ['590.13926', '611.33'], 'SAMN03894187': ['590.14035', '611.36']}
+  CLSI gentamicin: S <= 4, I = 8, R >= 16. Trong 21 o khang cua tap don, MIC dung bang 16 (gia tri R thap nhat): 20 tren 21 o (theo khoa)
+
+====================================================================================================
+(3) BO HAN THUOC CIP RA KHOI PHEP CHAM: AL2 / AL5 CO CON DUNG KHONG
+====================================================================================================
+  o sai KHONG tinh CIP: goc 501 | bo serovar 180 | trong mau 160 | lay lai 321/341 = 94.1 phan tram
+  o sai rieng CIP: goc 97 | bo serovar 4 | trong mau 4 -> CIP chiem 93 tren 414 o cai thien ngoai mau = 22.5 phan tram
+  serovar te hon goc khi khong tinh CIP: []
+     Anatum       khong CIP: goc  31 | bo serovar  30 | trong mau  30 || rieng CIP:  4 |  2 |  2
+     Enteritidis  khong CIP: goc  43 | bo serovar  32 | trong mau  32 || rieng CIP: 46 |  1 |  1
+     Heidelberg   khong CIP: goc  81 | bo serovar  16 | trong mau  16 || rieng CIP:  0 |  0 |  0
+     Infantis     khong CIP: goc  36 | bo serovar  28 | trong mau  28 || rieng CIP: 44 |  0 |  0
+     Kentucky     khong CIP: goc 177 | bo serovar   5 | trong mau   5 || rieng CIP:  0 |  0 |  0
+     Montevideo   khong CIP: goc  25 | bo serovar  20 | trong mau  20 || rieng CIP:  0 |  0 |  0
+     Newport      khong CIP: goc  45 | bo serovar   5 | trong mau   5 || rieng CIP:  3 |  1 |  1
+     Saintpaul    khong CIP: goc  63 | bo serovar  44 | trong mau  24 || rieng CIP:  0 |  0 |  0
+
+====================================================================================================
+(4) HAI O CIP MA NHAN DUNG LAI TU BAN GHI 'Laboratory Method' LECH VOI BANG NHAN
+====================================================================================================
+  149539.3095 (Enteritidis): bang nhan 0 | tu ban ghi lab None | ho CIP []
+            evidence laboratory_typing_method testing_standard measurement_sign measurement_value resistant_phenotype
+Computational Method                      NaN              NaN              NaN           0.03125                 NaN
+Computational Method                      NaN              NaN              NaN               NaN         Susceptible
+                 NaN                      MIC             CLSI               <=             0.016         Susceptible
+  611.422 (Heidelberg): bang nhan 0 | tu ban ghi lab None | ho CIP []
+            evidence laboratory_typing_method testing_standard measurement_sign measurement_value resistant_phenotype
+                 NaN           Broth dilution             CLSI               <=             0.015         Susceptible
+Computational Method                      NaN              NaN              NaN          0.015625                 NaN
+Computational Method                      NaN              NaN              NaN               NaN         Susceptible
+
+====================================================================================================
+(5) GIA CUA DONG qnr, VIET LAI THEO TY LE
+====================================================================================================
+  ngoai: o khang 1; giu qnr bat 1/1; bo qnr bat 1/1 | bao nham 4 -> 0
+  noi bo: o khang 6; giu qnr bat 6/6; bo qnr bat 4/6 | bao nham 29 -> 1
+  hai cohort gop: bao nham 33 -> 1 (bot 32, tai lieu viet 'doi 33 lan bao nham'); bo sot 0 -> 2 tren 7 o khang (do nhay 7/7 -> 5/7)
+
+XONG PHAN 4

@@ -1,0 +1,15 @@
+bien_the,ma,thuoc,n,mang_bvbrc,mang_amrfinder,ca_hai,chi_bvbrc,chi_amrfinder,kappa
+A,AUG,amoxicillin/clavulanic acid,1677,149,149,149,0,0,1.0
+A,FOX,cefoxitin,1677,149,149,149,0,0,1.0
+A,CHL,chloramphenicol,1677,67,68,67,0,1,0.9922819548699167
+A,CIP,ciprofloxacin,1677,13,25,8,5,17,0.4150865622423732
+A,NAL,nalidixic acid,1677,13,25,8,5,17,0.4150865622423732
+A,GEN,gentamicin,1677,308,308,308,0,0,1.0
+A,FIS,sulfisoxazole,1677,271,268,268,3,0,0.9933684572666865
+B,AUG,amoxicillin/clavulanic acid,1677,149,149,149,0,0,1.0
+B,FOX,cefoxitin,1677,149,149,149,0,0,1.0
+B,CHL,chloramphenicol,1677,68,68,68,0,0,1.0
+B,CIP,ciprofloxacin,1677,29,25,24,5,1,0.8870808457153113
+B,NAL,nalidixic acid,1677,29,25,24,5,1,0.8870808457153113
+B,GEN,gentamicin,1677,308,308,308,0,0,1.0
+B,FIS,sulfisoxazole,1677,272,268,268,4,0,0.9911712214459824

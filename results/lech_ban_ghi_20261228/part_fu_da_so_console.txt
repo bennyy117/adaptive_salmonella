@@ -1,0 +1,20 @@
+quy tac da so: 36 ban ghi lech tren 2518 | trung quy tac da chot: 23 | chi quy tac da so: 13 | chi quy tac da chot: 3
+moi bo gen: lech o bo gen co o sai 11/83, khong co 25/2435 | OR 14.73 | p 0.00000
+bo Z: lech o bo gen co o sai 8/70, khong co 25/2435 | OR 12.44 | p 0.00000
+
+bo gen co o sai ma lech theo quy tac da so:
+    bo_gen     serovar       da_so  so_kmer  d_cung_serovar     Z
+ 590.14913   Saintpaul     Newport   149590        0.184865 False
+ 590.13820 Enteritidis   Saintpaul   194356        0.002245 False
+ 590.12643  Heidelberg  Montevideo    36586        0.000190  True
+ 590.13676   Saintpaul  Montevideo   125668        0.236680  True
+ 590.14659 Enteritidis   Saintpaul   193180        0.022255 False
+ 590.12893  Heidelberg   Saintpaul   193352        0.199295 False
+ 590.12899 Enteritidis   Saintpaul   165818        0.143890 False
+ 590.12900   Saintpaul Enteritidis   145422        0.001215  True
+ 590.14216  Montevideo    Kentucky   136448        0.000810 False
+28901.8897  Montevideo    Kentucky   136606        0.000810 False
+149539.890 Enteritidis   Saintpaul   194735        0.002245 False
+
+o sai ngoai: 125 | nam o bo gen lech theo quy tac da chot: 13 | theo quy tac da so: 27
+theo chieu, quy tac da so: {'bao nham': 20, 'bo sot': 7}

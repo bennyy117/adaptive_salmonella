@@ -1,0 +1,407 @@
+DOT AM: sua mot loi cua dot AK, roi lap lai tren nua nhan da bi loai oan
+dinh chinh: nhom `kieu_hinh` KHONG chua du doan cua mo hinh nao. `kieu_hinh` = kieu hinh do
+phong thi nghiem ghi san; `MIC` = nong do do duoc, du an xep lop theo CLSI. Ca hai nua deu la
+du lieu phong thi nghiem. Con so cua dot AK dung tren nua no chay; cai sai la ly do loai nua
+kia va cau mo ta.
+
+2518 bo gen ngoai | 30 cot ho gene | 989 bo gen mang 0 ho (39.3% ca cohort) | 8 serovar, 0 bo gen thieu serovar
+
+danh muc sua 08/12 = K.revise(K.audit(X, Y, FAM_DRUG), FAM_DRUG) tren ca cohort ngoai:
+  AXO: bo ['blaHERA'] | them khong
+  CIP: bo ['gyrA'] | them khong
+  GEN: bo ['aph'] | them ['ant']
+  khop voi bon dong ghi trong ban chot truoc (bo blaHERA khoi AXO, bo gyrA khoi CIP, bo aph khoi GEN, them ant vao GEN): co
+
+============================== nguon nhan tung thuoc, trong 2.518 bo gen
+gia tri co trong bang nguon: ['MIC', 'kieu_hinh'] (ngoai ra la o rong)
+thuoc  co_nhan  nguon_kieu_hinh  nguon_MIC  kieu_hinh_ma_nhan_rong  MIC_ma_nhan_rong  co_nhan_ma_khong_nguon  trong_sau_thuoc_gop
+  AMP     2121              712       1409                       0                 0                       0                 True
+  AUG      428              428          0                       0                 0                       0                False
+  AXO     1807              399       1408                       0                 0                       0                 True
+  CHL     2099              709       1390                       0                 0                       0                 True
+  FIS     1709              411       1298                       0                 0                       0                 True
+  FOX     1797              399       1398                       0                 0                       0                 True
+  TET     2110              709       1401                       0                 0                       0                 True
+  CIP      694              694          0                       0                 0                       0                False
+  NAL     1839              430       1409                       0                 0                       0                False
+  GEN     2056              677       1379                       0                 0                       0                False
+o co nguon ma nhan rong, hoac co nhan ma khong co nguon: 0 (bang 0 thi hai nua phu het va khong chong len nhau)
+so o `kieu_hinh` co nhan: toan bang nhan 2675 bo gen x 10 thuoc = 6446; trong 2518 bo gen cua tap phan tich: 10 thuoc 5568, bay thuoc chinh 3767, sau thuoc chung 3339
+MO HO: ban chot truoc viet nua `kieu_hinh` co 6.446 o. Do la so o cua CA bang nhan (ke ca bo gen
+  ngoai tap 2.518 va ca muoi thuoc). Dinh nghia da chot dung tap 2.518 bo gen va sau thuoc chung,
+  nen moi con so gop duoi day tinh tren so o `sau thuoc chung` o dong tren.
+
+doi chieu voi nhung gi da biet truoc khi chay (dem 06/12, muc D2: danh muc GOC, bay thuoc chinh):
+  nua kieu_hinh: 633 o khang, luat bo sot 21, bao nham 20 | ban chot truoc ghi 633, 21, 20 -> khop
+  nua MIC: 1510 o khang, luat bo sot 33, bao nham 51 | ban chot truoc ghi 1510, 33, 51 -> khop
+
+============================== theo thuoc, danh muc sua, tung nua va gop
+
+nua kieu_hinh (lab tu ghi S hay R):
+thuoc   o   R   S  R_trong  FN  FN_trong  FP
+  AMP 712 132 580        2   4         2   3
+  AXO 399  60 339        0   2         0   1
+  CHL 709  52 657        1   2         1   7
+  FIS 411  68 343        3   6         3   5
+  FOX 399  53 346        0   1         0   2
+  TET 709 215 494        2   5         2   1
+
+nua MIC (lab do nong do, du an xep lop theo CLSI):
+thuoc    o   R    S  R_trong  FN  FN_trong  FP
+  AMP 1409 394 1015        3   7         3   5
+  AXO 1408 117 1291        2   6         2   3
+  CHL 1390  47 1343        0   0         0   1
+  FIS 1298 187 1111        4   5         4   7
+  FOX 1398 106 1292        1   1         1   4
+  TET 1401 659  742        7  14         7   9
+
+gop ca hai nua (moi nhan lab):
+thuoc    o   R    S  R_trong  FN  FN_trong  FP
+  AMP 2121 526 1595        5  11         5   8
+  AXO 1807 177 1630        2   8         2   4
+  CHL 2099  99 2000        1   2         1   8
+  FIS 1709 255 1454        7  11         7  12
+  FOX 1797 159 1638        1   2         1   6
+  TET 2110 874 1236        9  19         9  10
+
+AUG (chi co o nua kieu_hinh, bao rieng, KHONG gop vao con so nao):
+thuoc   o  R   S  R_trong  FN  FN_trong  FP
+  AUG 428 53 375        0   1         0   0
+
+nua MIC o tren so voi bang ak_by_drug.csv cua dot AK: khop tung o
+
+============================== BANG PHAI BAO: hai nua canh nhau va bang gop (sau thuoc, danh muc sua)
+                                                     nua kieu_hinh                  nua MIC           GOP ca hai nua
+o co nhan                                                     3339                     8304                    11643
+o khang                                                        580                     1510                     2090
+o luat bo sot                                                   20                       33                       53
+o bo sot thuoc bo gen trong ho gene                              8                       17                       25
+phan o bo sot thuoc bo gen trong ho gene                     40.0%                    51.5%                    47.2%
+ti le bo sot TRUOC khi dat sang mot ben    0.0345 [0.0224; 0.0527]  0.0219 [0.0156; 0.0305]  0.0254 [0.0194; 0.0330]
+o khang con lai sau khi dat sang mot ben                       572                     1493                     2065
+o bo sot con lai sau khi dat sang mot ben                       12                       16                       28
+ti le bo sot SAU khi dat sang mot ben      0.0210 [0.0120; 0.0363]  0.0107 [0.0066; 0.0173]  0.0136 [0.0094; 0.0195]
+ti le bo sot giam (tuong doi)                                39.2%                    51.0%                    46.5%
+o luat bao nham (tren o nhay)                         19 tren 2759             29 tren 6794             48 tren 9553
+bo gen co nhan                                                 712                     1409                     2121
+bo gen co khang                                                244                      805                     1049
+bo gen co khang ma trong ho gene                                 4                        9                       13
+ti le bo gen co khang ma trong ho gene     0.0164 [0.0064; 0.0414]  0.0112 [0.0059; 0.0211]  0.0124 [0.0073; 0.0211]
+
+ghi chu doc bang: 0 bo gen co o o CA hai nua (thuoc nay lab ghi S hay R, thuoc kia chi co nong do); 0 bo gen co khang o ca hai nua.
+  hai nua roi nhau theo bo gen, nen cot gop la tong cua hai cot kia, ca ve o lan ve bo gen.
+cot `GOP ca hai nua` la con so dung cua cohort ngoai: no dung moi nhan phong thi nghiem.
+
+============================== AM1 o ma luat bo sot tren nua kieu_hinh thuoc ve dau
+luat bo sot 20 tren 580 o khang = 0.0345 [0.0224; 0.0527]
+trong so ay 8 o (40.0%) thuoc bo gen trong ho gene; khoang Wilson cua phan ay [0.2188; 0.6134]
+AM1 du doan: tu mot nua so o luat bo sot tren nua kieu_hinh thuoc bo gen trong ho gene -> 8 tren 20 = 40.0% -> TRUOT
+
+============================== AM2 dat cac o ay sang mot ben thi ti le bo sot giam bao nhieu
+truoc: 20 tren 580 o = 0.0345 [0.0224; 0.0527]
+dat sang mot ben: 12 tren 572 o = 0.0210 [0.0120; 0.0363]
+AM2 du doan: ti le bo sot tren nua kieu_hinh giam it nhat mot phan ba -> giam 39.2% -> dat
+
+============================== AM3 bao nhieu bo gen co khang cua nua kieu_hinh ma trong ho gene
+bo gen co nhan o nua kieu_hinh: 712; co khang it nhat mot trong sau thuoc: 244
+trong 244 bo gen co khang, mang 0 ho gene: 4 = 0.0164 [0.0064; 0.0414]
+MO HO: `nam giua 0,5 va 4 phan tram` doc la khoang ho, dung 0,5 hay dung 4 phan tram thi khong dat.
+AM3 du doan: ti le bo gen co khang cua nua kieu_hinh mang 0 ho gene nam giua 0,5 va 4 phan tram -> 4 tren 244 = 1.64% -> dat
+
+============================== AM4 ti le ay co cao hon nua MIC khong
+nua kieu_hinh: 4 tren 244 = 0.01639 [0.0064; 0.0414]
+nua MIC, tinh lai: 9 tren 805 = 0.01118 [0.0059; 0.0211] (dot AK ghi 9 tren 805 -> khop)
+MO HO: moc so sanh la con so `1,12 phan tram` ghi trong ban chot truoc, hay ti le nua MIC tinh lai (0.01118)? Cham theo con so da ghi; cach doc kia cho cung ket qua (cao hon ti le tinh lai).
+AM4 du doan: ti le ay cao hon 1,12 phan tram cua nua MIC -> 1.64% so voi 1,12% (nua MIC tinh lai 1.12%) -> dat
+
+============================== AM5 bang muc nen cua dot AK co con dung khi gop hai nua khong
+noi bo, tinh lai tu dau: 1167 bo gen Typhimurium, 0 bo gen thieu trong ma tran ho; nam 2015 toi 2022, 0 bo gen nam ngoai hai khoang nam
+  lo 2015 va 2016: 15 tren 120 (ban chot truoc ghi 15 tren 120 -> khop)
+  2017 toi 2022:   1 tren 128 (ban chot truoc ghi 1 tren 128 -> khop)
+
+bang muc nen: ti le bo gen CO KHANG ma mang 0 ho gene AMR, sau thuoc chung
+                 nhom  trong_ho_gene  bo_gen_co_khang  ti_le     lo     hi
+ ngoai, nua kieu_hinh              4              244 0.0164 0.0064 0.0414
+       ngoai, nua MIC              9              805 0.0112 0.0059 0.0211
+ngoai, GOP ca hai nua             13             1049 0.0124 0.0073 0.0211
+       noi bo, tat ca             16              248 0.0645 0.0401 0.1022
+ noi bo, 2015 va 2016             15              120 0.1250 0.0772 0.1960
+noi bo, 2017 toi 2022              1              128 0.0078 0.0014 0.0429
+
+so lo noi bo voi tung muc nen cua cohort ngoai (dong GOP la dong cua du doan AM5):
+              muc_nen   ti_le  lo_cu_gap_may_lan  gap_tu_5_lan  ti_le_moi_trong_khoang  ky_vong_lo_cu  quan_sat_lo_cu  ky_vong_moi  quan_sat_moi  p_fisher_noi_bo_cao_hon  p_nhi_thuc_noi_bo
+ ngoai, nua kieu_hinh 0.01639              7.625          True                    True          1.967              15        2.098             1                 0.005674          4.521e-06
+       ngoai, nua MIC 0.01118              11.18          True                    True          1.342              15        1.431             1                1.493e-05          3.092e-08
+ngoai, GOP ca hai nua 0.01239              10.09          True                    True          1.487              15        1.586             1                1.279e-05          1.232e-07
+MO HO: `muc nen gop cua cohort ngoai` doc la ti le theo BO GEN (bo gen co khang ma trong ho gene tren bo gen co khang) khi gop o cua hai nua, cung don vi voi bang muc nen cua dot AK.
+muc nen gop: 13 tren 1049 = 0.01239 [0.00726; 0.02109]
+  ve mot: lo 2015 va 2016 la 0.1250, gap 10.1 lan muc nen gop (can tu 5 lan) -> dat
+  ve hai: 2017 toi 2022 la 0.00781, nam trong khoang Wilson [0.00726; 0.02109] -> dat
+AM5 du doan: lo noi bo 2015 va 2016 gap it nhat nam lan muc nen gop cua cohort ngoai, va noi bo 2017 toi 2022 nam trong khoang Wilson 95 phan tram cua muc nen gop -> gap 10.1 lan; 0.0078 trong [0.0073; 0.0211] -> dat
+
+============================== AM6 serovar cua cac o khong gene khang nhieu hay it (nua kieu_hinh)
+o khang cua nua kieu_hinh: 580; o khong con o nao khac cung serovar cung nua de tinh ti le: 0; so o cung serovar it nhat 23, trung vi 79
+              n  trung_vi     q25     q75
+loai                                     
+co_gene     560    0.2755  0.1781  0.3881
+khac         12    0.1115  0.0547  0.2192
+khong_gene    8    0.1174  0.0547  0.2698
+
+theo thuoc, trung vi ti le khang cua serovar (nua kieu_hinh):
+loai   co_gene    khac  khong_gene
+thuoc                             
+AMP     0.2055  0.1623      0.1007
+AXO     0.1781  0.0990         NaN
+CHL     0.1449  0.0167      0.0167
+FIS     0.2090  0.0682      0.3291
+FOX     0.1507  0.1507         NaN
+TET     0.4245  0.2500      0.1611
+
+Mann Whitney mot phia (o khong gene thap hon o co gene): p = 0.0127 (n 8 so voi 560)
+MO HO: ma cua dot AK chi giu o co tu 10 o khac cung serovar; ban chot truoc AM khong ghi nguong ay. Cham theo dinh nghia da ghi (khong nguong); o day co 0 o duoi 10 o cung serovar. Cach doc co nguong 10 in o phan HAU NGHIEM.
+MO HO: ban chot truoc AM khong dinh nghia `o khong gene`. Doc nhu ma dot AK (ma dot AM lap lai): o khang cua bo gen trong ho gene; `o co gene` = o khang ma luat goi khang. Nhom `khac` (luat bo sot nhung bo gen co mang ho gene khac) khong vao phep thu. Cach doc kia, `o khong gene` = MOI o ma luat bo sot (n 20 so voi 560), cho p = 8.19e-05, tuc ket qua KHAC: ket qua AM6 phu thuoc cach doc nay.
+AM6 du doan: o khong gene nam trong serovar co ti le khang thuoc ay thap hon o co gene, Mann Whitney mot phia p duoi 0,01 -> p = 0.0127 (n 8 so voi 560) -> TRUOT
+
+============================== AM7 nhom agar dilution co phai noi don cac o bo sot khong (nua kieu_hinh)
+gia tri cot laboratory_typing_method (muoi thuoc cua du an): {'khong ghi': 53370, 'Broth dilution': 23130, 'Agar dilution': 1321, 'Disk diffusion': 1156, 'MIC': 12}
+so ban ghi Agar dilution theo thuoc: {'AMP': 265, 'CIP': 265, 'TET': 263, 'GEN': 263, 'CHL': 263, 'AUG': 2}
+thuoc  FN  FN_co_agar  FN_co_agar_kem_kieu_hinh  FN_khong_tim_thay_ban_ghi_lab
+  AMP   4           0                         0                              0
+  AXO   2           0                         0                              0
+  CHL   2           0                         0                              0
+  FIS   6           0                         0                              0
+  FOX   1           0                         0                              0
+  TET   5           0                         0                              0
+trong 20 o luat bo sot o nua kieu_hinh, 0 o (0.0%) thuoc bo gen co ban ghi Agar dilution cho dung thuoc ay
+MO HO: `ban ghi Agar dilution cho thuoc ay` doc la bat ky ban ghi nao cua bo gen ay, dung thuoc ay, co laboratory_typing_method = Agar dilution; chi tinh ban ghi lab co kem kieu hinh thi duoc 0 o. Dem tren sau thuoc chung nhu moi con so gop.
+AM7 du doan: duoi mot nua so o luat bo sot o nua kieu_hinh thuoc bo gen co ban ghi Agar dilution cho thuoc ay -> 0 tren 20 = 0.0% -> dat
+
+============================== BANG PHAI BAO: bang AL (bo tung serovar) voi ten cot dung
+dinh chinh ten cot: cot ma dot AL goi la `chi o MIC do that` thuc ra la `chi o suy tu MIC`; cot kia
+la `moi nhan lab`. Them cot `chi o kieu hinh lab ghi` la nua ma dot AK da loai oan.
+cham nhu dot AL: dem o bo sot cong o bao nham tren MUOI thuoc, gop (dung nhu cat.score).
+
+moi nhan lab:
+    serovar  n_bo_gen  n_o   R  n_dong  sai_goc  sai_boS  sai_trong_mau  FN_goc  FN_boS  FN_trong_mau  FP_goc  FP_boS  FP_trong_mau
+     Anatum       349 2481 208       4       35       32             32      16      16            16      19      16            16
+Enteritidis       341 2450  88       4       89       33             33      15      15            15      74      18            18
+ Heidelberg       343 2832 561       4       81       16             16      11       7             7      70       9             9
+   Infantis       331 1710 295       4       80       28             28       5       5             5      75      23            23
+   Kentucky       250 2128 290       4      177        5              5       2       2             2     175       3             3
+ Montevideo       219 1065  69       4       25       20             20       2       2             2      23      18            18
+    Newport       347 1349 360       4       48        6              6       5       5             5      43       1             1
+  Saintpaul       338 2645 593       3       63       44             24      31      37            15      32       7             9
+
+chi o kieu hinh lab ghi:
+    serovar  n_bo_gen  n_o   R  n_dong  sai_goc  sai_boS  sai_trong_mau  FN_goc  FN_boS  FN_trong_mau  FP_goc  FP_boS  FP_trong_mau
+     Anatum       349 1160  45       4       27       25             25      14      14            14      13      11            11
+Enteritidis       341  757  58       4       62        8              8       4       4             4      58       4             4
+ Heidelberg       343  678 134       4       12        2              2       3       1             1       9       1             1
+   Infantis       331 1105 193       4       72       24             24       2       2             2      70      22            22
+   Kentucky       250  738 110       4       54        4              4       2       2             2      52       2             2
+ Montevideo       219  250  11       4        5        5              5       0       0             0       5       5             5
+    Newport       347  880 180       4       18        6              6       5       5             5      13       1             1
+  Saintpaul       338    0   0       3        0        0              0       0       0             0       0       0             0
+
+chi o suy tu MIC:
+    serovar  n_bo_gen  n_o   R  n_dong  sai_goc  sai_boS  sai_trong_mau  FN_goc  FN_boS  FN_trong_mau  FP_goc  FP_boS  FP_trong_mau
+     Anatum       349 1321 163       4        8        7              7       2       2             2       6       5             5
+Enteritidis       341 1693  30       4       27       25             25      11      11            11      16      14            14
+ Heidelberg       343 2154 427       4       69       14             14       8       6             6      61       8             8
+   Infantis       331  605 102       4        8        4              4       3       3             3       5       1             1
+   Kentucky       250 1390 180       4      123        1              1       0       0             0     123       1             1
+ Montevideo       219  815  58       4       20       15             15       2       2             2      18      13            13
+    Newport       347  469 180       4       30        0              0       0       0             0      30       0             0
+  Saintpaul       338 2645 593       3       63       44             24      31      37            15      32       7             9
+
+gop tam serovar, moi nhan lab: goc 598 o sai | bo serovar 184 | trong mau 164 (tren 16660 o, 2464 o khang)
+gop tam serovar, chi o kieu hinh lab ghi: goc 250 o sai | bo serovar 74 | trong mau 74 (tren 5568 o, 731 o khang)
+gop tam serovar, chi o suy tu MIC: goc 348 o sai | bo serovar 110 | trong mau 90 (tren 11092 o, 1733 o khang)
+ghi chu doc bang: serovar khong co o nao thuoc `chi o kieu hinh lab ghi`: ['Saintpaul']
+so voi al_loso.csv cua dot AL (cot cu -> cot ten dung): khop tung o
+
+============================== TONG KET cac du doan chot truoc cua dot AM
+  AM1: TRUOT               | 8 tren 20 = 40.0%
+  AM2: dat                 | giam 39.2%
+  AM3: dat                 | 4 tren 244 = 1.64%
+  AM4: dat                 | 1.64% so voi 1,12% (nua MIC tinh lai 1.12%)
+  AM5: dat                 | gap 10.1 lan; 0.0078 trong [0.0073; 0.0211]
+  AM6: TRUOT               | p = 0.0127 (n 8 so voi 560)
+  AM7: dat                 | 0 tren 20 = 0.0%
+dat 5 | truot 2 | khong danh gia duoc 0 tren 7 du doan
+cac cach doc khac da neu o cac dong MO HO, va chung co lam doi ket qua khong:
+  AM3, khoang dong thay vi khoang ho: khong doi
+  AM4, so voi ti le nua MIC tinh lai thay vi con so 1,12 phan tram: khong doi
+  AM6, chi giu o co tu 10 o cung serovar (nhu ma dot AK): khong doi
+  AM6, `o khong gene` = moi o ma luat bo sot: DOI KET QUA
+  AM7, chi tinh ban ghi lab co kem kieu hinh: khong doi
+
+HAI NUA KHAC NHAU RO (AM1 truot). Phai noi ra: phep lap cua dot AK chi dung cho nua
+nhan thuan hon (nua MIC, mot cach xep lop duy nhat theo CLSI); no KHONG lap lai tren nua kieu_hinh
+theo tieu chi da chot. Khong duoc chon nua nao dep hon: con so cua cohort ngoai la cot GOP.
+khong duoc noi dot AK `sai`: tren nua no chay, cot nua MIC o tren cho 17 tren 33 o bo sot va 9 tren 805 bo gen, dung bang con so dot AK da ghi (17 tren 33 va 9 tren 805). Cai sai la ly do loai nua kia va cau mo ta.
+
+####################################################################################################
+HAU NGHIEM (post hoc): moi so duoi dong nay KHONG co du doan chot truoc, chi de doc cac so o tren.
+####################################################################################################
+
+============================== HN1 AM6 theo cac cach doc khac (nguong 10 o cung serovar la cua ma dot AK)
+      nua  nguong_o_cung_serovar  n_khong_gene  n_co_gene  trung_vi_khong_gene  trung_vi_co_gene  p_mot_phia
+kieu_hinh                      1             8        560               0.1174            0.2755     0.01273
+kieu_hinh                     10             8        560               0.1174            0.2755     0.01273
+      MIC                      1            17       1477              0.03318            0.4746   0.0002697
+      MIC                     10            17       1477              0.03318            0.4746   0.0002697
+      gop                      1            25       2037                 0.06            0.4245   9.749e-06
+      gop                     10            25       2037                 0.06            0.4245   9.749e-06
+(dot AK ghi nua MIC, nguong 10: n 17 so voi 1477, p = 0.00027)
+nua kieu_hinh, cung phep thu, cach tinh p khac: tiem can co hieu chinh lien tuc (da cham) 0.01273; khong hieu chinh 0.0127; hoan vi 200000 lan 0.01225
+cac o khong doc lap: 8 o khong gene thuoc 4 bo gen. Moi bo gen mot gia tri (trung vi cac o cua no): n 4 so voi 239, p mot phia = 0.2251
+
+cach doc khac cua `o khong gene`: MOI o ma luat bo sot, ke ca nhom `khac` (bo gen co mang ho gene khac):
+      nua  n_o_bo_sot  n_co_gene  trung_vi_o_bo_sot  trung_vi_co_gene  p_mot_phia
+kieu_hinh          20        560             0.1115            0.2755   8.185e-05
+      MIC          33       1477             0.2078            0.4746   0.0005717
+      gop          53       2037             0.1667            0.4245   2.805e-07
+
+============================== HN2 phan con lai cua giao thuc AK: bo gen khong khang gi, nam va serovar
+      nua  co_khang  co_khang_trong  khong_khang  khong_khang_trong  ti_le_khong_khang_trong  p_fisher_khang_it_trong_hon
+kieu_hinh       244               4          468                363                   0.7756                    2.231e-98
+      MIC       805               9          604                391                   0.6474                   8.495e-175
+      gop      1049              13         1072                754                   0.7034                   8.545e-291
+
+nua kieu_hinh (lab tu ghi S hay R): 4 bo gen co khang ma trong ho gene
+    genome     serovar   year  n_ho thuoc_khang_trong_nua  co_o_o_nua_kia  AUG_khang
+149539.886 Enteritidis 1977.0     0               AMP TET           False      False
+  58712.80      Anatum 2012.0     0       AMP CHL FIS TET           False      False
+108619.182     Newport 2014.0     0                   FIS           False      False
+108619.181     Newport 2013.0     0                   FIS           False      False
+  phan bo nam: {1977: 1, 2012: 1, 2013: 1, 2014: 1}; nam dong nhat chiem 25.0% (dot AK chot truoc cho nua MIC: khong nam nao qua mot nua)
+  serovar: {'Newport': 2, 'Enteritidis': 1, 'Anatum': 1}
+
+nua MIC (lab do nong do, du an xep lop theo CLSI): 9 bo gen co khang ma trong ho gene
+   genome     serovar   year  n_ho thuoc_khang_trong_nua  co_o_o_nua_kia  AUG_khang
+590.12350    Infantis 2015.0     0                   AMP           False      False
+590.12643  Heidelberg 2010.0     0               FIS TET           False      False
+590.14838 Enteritidis 2009.0     0   AMP AXO FIS FOX TET           False      False
+590.15276 Enteritidis 2010.0     0                   AXO           False      False
+590.16068 Enteritidis 2008.0     0               FIS TET           False      False
+590.16138 Enteritidis 2008.0     0               FIS TET           False      False
+590.13676   Saintpaul 2005.0     0                   TET           False      False
+590.15818      Anatum 2014.0     0                   TET           False      False
+590.12900   Saintpaul 2012.0     0               AMP TET           False      False
+  phan bo nam: {2005: 1, 2008: 2, 2009: 1, 2010: 2, 2012: 1, 2014: 1, 2015: 1}; nam dong nhat chiem 22.2% (dot AK chot truoc cho nua MIC: khong nam nao qua mot nua)
+  serovar: {'Enteritidis': 4, 'Saintpaul': 2, 'Infantis': 1, 'Heidelberg': 1, 'Anatum': 1}
+
+============================== HN3 hai nua co khac nhau ve thong ke khong (hai nua roi nhau theo bo gen)
+ti le bo gen co khang ma trong ho gene: kieu_hinh 4/244 = 0.0164 so voi MIC 9/805 = 0.0112; Fisher hai phia p = 0.514
+phan o bo sot thuoc bo gen trong ho gene: kieu_hinh 8/20 so voi MIC 17/33; Fisher hai phia p = 0.571
+ti le bo sot cua luat: kieu_hinh 20/580 = 0.0345 so voi MIC 33/1510 = 0.0219; Fisher hai phia p = 0.119
+
+============================== HN4 boi canh cho AM7: agar dilution chiem bao nhieu o cua nua kieu_hinh
+thuoc   o  o_agar   R  R_agar  FN  FN_agar  FN_trong  FN_trong_agar
+  AMP 712     265 132      27   4        0         2              0
+  AXO 399       0  60       0   2        0         0              0
+  CHL 709     263  52      11   2        0         1              0
+  FIS 411       0  68       0   6        0         3              0
+  FOX 399       0  53       0   1        0         0              0
+  TET 709     263 215      38   5        0         2              0
+gop sau thuoc: agar dilution chiem 23.7% so o co nhan, 13.1% so o khang, 0.0% so o bo sot
+ti le bo sot trong nhom agar dilution: 0 tren 76 = 0.0000; ngoai nhom ay: 20 tren 504 = 0.0397; Fisher hai phia p = 0.0928
+chi cac thuoc co ban ghi agar dilution (AMP CHL TET): agar chiem 37.1% so o, 19.0% so o khang, 0.0% so o bo sot
+
+o khang cua nua kieu_hinh theo phuong phap ghi trong ban ghi lab co kem kieu hinh:
+   phuong_phap  o_khang  bo_sot  bo_sot_trong_ho_gene  ti_le_bo_sot
+ Agar dilution       76       0                     0        0.0000
+Broth dilution      363      14                     6        0.0386
+Disk diffusion      117       2                     0        0.0171
+           MIC        2       0                     0        0.0000
+     khong ghi       22       4                     2        0.1818
+
+============================== HN5 danh sach o ma luat bo sot, ca hai nua (AUG ghi rieng)
+nua kieu_hinh:
+thuoc     genome     serovar   year  n_ho  trong_ho_gene                                ho  agar_dilution    phuong_phap
+  AMP  28901.823     Newport 2011.0     4          False                blaFOX mph msr sul          False Broth dilution
+  AMP 149539.886 Enteritidis 1977.0     0           True                                            False      khong ghi
+  AMP   58712.82      Anatum 2009.0     1          False                              dfrA          False Broth dilution
+  AMP   58712.80      Anatum 2012.0     0           True                                            False Broth dilution
+  AXO 192955.369    Kentucky 2010.0     7          False aac aadA blaTEM gyrA parC sul tet          False Disk diffusion
+  AXO   58712.82      Anatum 2009.0     1          False                              dfrA          False Broth dilution
+  CHL   58712.82      Anatum 2009.0     1          False                              dfrA          False Broth dilution
+  CHL   58712.80      Anatum 2012.0     0           True                                            False Broth dilution
+  FIS     611.83  Heidelberg 2012.0     6          False      aac aadA aph blaTEM fosA tet          False Broth dilution
+  FIS 149539.895 Enteritidis 1981.0     2          False                        aph blaTEM          False      khong ghi
+  FIS   58712.82      Anatum 2009.0     1          False                              dfrA          False Broth dilution
+  FIS   58712.80      Anatum 2012.0     0           True                                            False Broth dilution
+  FIS 108619.182     Newport 2014.0     0           True                                            False Broth dilution
+  FIS 108619.181     Newport 2013.0     0           True                                            False Broth dilution
+  FOX 192955.369    Kentucky 2010.0     7          False aac aadA blaTEM gyrA parC sul tet          False Disk diffusion
+  TET 149539.886 Enteritidis 1977.0     0           True                                            False      khong ghi
+  TET 149539.895 Enteritidis 1981.0     2          False                        aph blaTEM          False      khong ghi
+  TET   58712.82      Anatum 2009.0     1          False                              dfrA          False Broth dilution
+  TET   58712.80      Anatum 2012.0     0           True                                            False Broth dilution
+  TET    595.150    Infantis 2011.0     3          False                      aph dfrA sul          False Broth dilution
+  AUG  28901.823     Newport 2011.0     4          False                blaFOX mph msr sul          False Broth dilution
+
+nua kieu_hinh, sau thuoc: 20 o bo sot thuoc 10 bo gen; 8 o thuoc 4 bo gen trong ho gene; 12 o thuoc 6 bo gen co mang ho gene
+  theo serovar: {'Anatum': 9, 'Enteritidis': 4, 'Newport': 3, 'Kentucky': 2, 'Heidelberg': 1, 'Infantis': 1}
+  theo thuoc: {'FIS': 6, 'TET': 5, 'AMP': 4, 'AXO': 2, 'CHL': 2, 'FOX': 1}
+nua MIC, sau thuoc: 33 o bo sot thuoc 23 bo gen; theo serovar: {'Saintpaul': 12, 'Enteritidis': 10, 'Heidelberg': 5, 'Infantis': 3, 'Anatum': 2, 'Montevideo': 1}
+
+============================== HN6 do nhay: neu tinh ca AUG vao nua kieu_hinh (ban chot truoc noi KHONG gop)
+                 tap   R  FN  FN_trong  phan_FN_trong   giam  bo_gen_co_khang  trong_ho_gene  ti_le
+ sau thuoc (da chot) 580  20         8         0.4000 0.3916              244              4 0.0164
+bay thuoc (them AUG) 633  21         8         0.3810 0.3730              244              4 0.0164
+
+============================== HN7 bang AL: bo serovar lay lai bao nhieu phan cai thien, va ban sau thuoc
+              tap_thuoc                    nhan  sai_goc  sai_boS  sai_trong_mau  lay_lai
+muoi thuoc (nhu dot AL)            moi nhan lab      598      184            164    0.954
+muoi thuoc (nhu dot AL) chi o kieu hinh lab ghi      250       74             74    1.000
+muoi thuoc (nhu dot AL)        chi o suy tu MIC      348      110             90    0.922
+        sau thuoc chung            moi nhan lab      124      101            101    1.000
+        sau thuoc chung chi o kieu hinh lab ghi       40       39             39    1.000
+        sau thuoc chung        chi o suy tu MIC       84       62             62    1.000
+
+============================== HN8 cung phep so muc nen nhung tren TUNG O (nhu phan hai cua part_ak2)
+              cohort    R  R_trong  ti_le
+ngoai, nua kieu_hinh  580        8 0.0138
+      ngoai, nua MIC 1510       17 0.0113
+          ngoai, gop 2090       25 0.0120
+              noi bo  850       32 0.0376
+
+============================== HN9 thanh phan serovar cua hai nua (bo gen va o, sau thuoc)
+    serovar  bg_co_nhan_kieu_hinh  bg_co_khang_kieu_hinh  bg_khang_trong_kieu_hinh  o_bo_sot_kieu_hinh  o_bo_sot_trong_kieu_hinh  bg_co_nhan_MIC  bg_co_khang_MIC  bg_khang_trong_MIC  o_bo_sot_MIC  o_bo_sot_trong_MIC
+     Anatum                   181                     14                         1                   9                         4             166              135                   1             2                   1
+Enteritidis                   124                     38                         1                   4                         2             214               17                   4            10                  10
+ Heidelberg                    68                     41                         0                   1                         0             275              169                   1             5                   2
+   Infantis                   140                     63                         0                   1                         0              78               23                   1             3                   1
+   Kentucky                    74                     49                         0                   2                         0             175              112                   0             0                   0
+ Montevideo                    26                      5                         0                   0                         0             103               28                   0             1                   0
+    Newport                    99                     34                         2                   3                         2              60               39                   0             0                   0
+  Saintpaul                     0                      0                         0                   0                         0             338              282                   2            12                   3
+
+============================== HN10 vi sao AM1 truot: o bo sot cua nua kieu_hinh don vao bo gen nao
+dinh nghia noi rong duoi day duoc dat ra SAU KHI da xem so. No KHONG doi ket qua AM1.
+nua kieu_hinh, moi bo gen co o bo sot:
+    genome     serovar   year  n_ho                                ho  o_bo_sot               thuoc
+  58712.82      Anatum 2009.0     1                              dfrA         5 AMP AXO CHL FIS TET
+  58712.80      Anatum 2012.0     0                                           4     AMP CHL FIS TET
+149539.886 Enteritidis 1977.0     0                                           2             AMP TET
+149539.895 Enteritidis 1981.0     2                        aph blaTEM         2             FIS TET
+192955.369    Kentucky 2010.0     7 aac aadA blaTEM gyrA parC sul tet         2             AXO FOX
+108619.181     Newport 2013.0     0                                           1                 FIS
+108619.182     Newport 2014.0     0                                           1                 FIS
+ 28901.823     Newport 2011.0     4                blaFOX mph msr sul         1                 AMP
+   595.150    Infantis 2011.0     3                      aph dfrA sul         1                 TET
+    611.83  Heidelberg 2012.0     6      aac aadA aph blaTEM fosA tet         1                 FIS
+
+o bo sot thuoc bo gen trong ca 30 ho (da chot) so voi bo gen khong mang ho nao trong danh muc sua cua sau thuoc (noi rong, hau nghiem):
+      nua  o_bo_sot  thuoc_bg_trong_30_ho  phan_trong_30_ho  thuoc_bg_khong_ho_nao_cua_sau_thuoc  phan_khong_ho_nao_cua_sau_thuoc
+kieu_hinh        20                     8             0.400                                   13                            0.650
+      MIC        33                    17             0.515                                   20                            0.606
+      gop        53                    25             0.472                                   33                            0.623
+
+============================== HN11 AM5 dat sat mep den dau
+quan sat 13 bo gen trong ho gene tren 1049 bo gen co khang; can duoi Wilson 0.00726, ti le noi bo 2017 toi 2022 la 0.00781 (cach can duoi 0.00056)
+voi mau so 1049, AM5 dat khi so bo gen trong ho gene nam tu 3 toi 13; quan sat 13. Them mot bo gen (14) thi can duoi la 0.00797.
+  cung phep thu voi rieng nua kieu_hinh: 4 tren 244, khoang [0.00639; 0.04139], 0.00781 nam trong
+  cung phep thu voi rieng nua MIC: 9 tren 805, khoang [0.00589; 0.02111], 0.00781 nam trong

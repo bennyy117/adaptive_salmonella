@@ -1,0 +1,40 @@
+tung thuoc va thoi ky:
+thuoc thoi_ky   R  R_sach  luat_FN  luat_FN_kt  luat_FN_sach  mh_FN  mh_FN_kt  mh_FN_sach
+  AMP      cu  97      83       11          11             0     14        11           3
+  AMP     moi 102     101        1           1             0     14         1          13
+  AUG      cu  27      26        2           0             2      2         0           2
+  AUG     moi  44      43        3           1             2      5         1           4
+  AXO      cu  26      24        0           0             0      1         1           0
+  AXO     moi  45      44        1           1             0      5         1           4
+  CHL      cu  49      45        2           2             0      6         3           3
+  CHL     moi  66      65        1           1             0     12         1          11
+  FIS      cu 100      91        6           6             0      9         6           3
+  FIS     moi 107     105        1           1             0     11         1          10
+  FOX      cu  21      20        0           0             0      0         0           0
+  FOX     moi  42      41        1           1             0      2         1           1
+  TET      cu  93      82        8           8             0     10         9           1
+  TET     moi 102     100        1           1             0      8         2           6
+
+============================== gop ca hai thoi ky
+           R  R_sach  luat_FN  luat_FN_kt  luat_FN_sach  luat_bo_sot  luat_bo_sot_sach  mh_FN  mh_FN_kt  mh_FN_sach  mh_bo_sot  mh_bo_sot_sach
+thoi_ky                                                                                                                                       
+cu       413     371       29          27             2       0.0702            0.0054     42        30          12     0.1017          0.0323
+moi      508     499        9           7             2       0.0177            0.0040     57         8          49     0.1122          0.0982
+gop      921     870       38          34             4       0.0413            0.0046     99        38          61     0.1075          0.0701
+luat tra gene, tinh ca 34 o: 38 tren 921 o = 0.0413 [0.0302; 0.0561]
+luat tra gene, dat 34 o sang mot ben: 4 tren 870 o = 0.0046 [0.0018; 0.0118]
+L1 o ngan sach bang luat, tinh ca 34 o: 99 tren 921 o = 0.1075 [0.0891; 0.1292]
+L1 o ngan sach bang luat, dat 34 o sang mot ben: 61 tren 870 o = 0.0701 [0.0550; 0.0890]
+
+34 tren 38 o ma luat bo sot (89.5%) thuoc cac bo gen ma bon duong doc lap deu khong thay gene nao.
+con lai 4 o. Day la cac o duy nhat noi duoc gi ve danh muc:
+thuoc thoi_ky                         genome                                                    ho  mic  p_mo_hinh
+  AUG      cu GCA_008433925.1_PDT000220838.2                             aadA blaCARB floR sul tet 32.0     0.0219
+  AUG      cu GCA_009280255.1_PDT000195197.2                                           blaCARB sul 32.0     0.0316
+  AUG     moi GCA_006502515.1_PDT000247424.2 aadA ant blaCARB blaFOX cat cmlA dfrA mph msr qnr sul 32.0     0.0031
+  AUG     moi GCA_016301685.1_PDT000382072.1                             aadA blaCARB floR sul tet 32.0     0.1482
+
+============================== mo hinh co doi ngoi khong
+cu: tinh ca 34 o thi luat 29 so voi mo hinh 42; dat sang mot ben thi luat 2 so voi mo hinh 12
+moi: tinh ca 34 o thi luat 9 so voi mo hinh 57; dat sang mot ben thi luat 2 so voi mo hinh 49
+gop: tinh ca 34 o thi luat 38 so voi mo hinh 99; dat sang mot ben thi luat 4 so voi mo hinh 61

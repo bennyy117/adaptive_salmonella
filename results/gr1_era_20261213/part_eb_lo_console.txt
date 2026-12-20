@@ -1,0 +1,24 @@
+nhom khong mang allele nao trong luat goi am: 915 bo gen, 16 bi bo sot
+
+so contig trung vi theo nam:
+        n  contig_trung_vi  bo_sot
+nam                               
+2015  170             40.0      11
+2016  174             43.0       4
+2017   92             52.0       0
+2018  129             66.0       0
+2019  107             81.0       1
+2020  121             51.0       0
+2021   85             51.0       0
+2022   37             50.0       0
+
+dien tich ROC cua so contig, tinh RIENG trong tung nam co it nhat 2 ca bo sot:
+ nam   n  bo_sot    auc
+2015 170      11 0.7736
+2016 174       4 0.7846
+
+hai thoi ky: lo 2015 toi 2016 co 344 bo gen, 15 bi bo sot, trung vi contig 41
+           lo 2017 tro di co 571 bo gen, 1 bi bo sot, trung vi contig 56
+  dien tich ROC trong lo cu 2015 toi 2016: 0.7836 (15 ca bo sot tren 344)
+
+=> doc: neu dien tich ROC trong tung nam van cao thi so contig khong phai dau hieu lo; neu tut han thi no la.

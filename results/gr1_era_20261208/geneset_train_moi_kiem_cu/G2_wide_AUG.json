@@ -1,0 +1,90 @@
+{
+  "rung": "G2_wide",
+  "drug": "AUG",
+  "seed": 42,
+  "epochs": 200,
+  "best_epoch": 110,
+  "tau_prior": 0.09813084453344345,
+  "parameters": 4064,
+  "elapsed_seconds": 6.236174821853638,
+  "torch_version": "2.12.1+cpu",
+  "n_vocabulary": 4063,
+  "embedding_dim": 64,
+  "set_size_median": 927.0,
+  "set_size_max": 1347,
+  "accessory_sha256": "795435f0208aca44057c20d1aac3760c3045f0963f820bc020c1148da8fc2165",
+  "use_set": false,
+  "attention": {
+    "attention": false
+  },
+  "wide": true,
+  "shuffle": false,
+  "train": {
+    "bce": 0.004385124775943727,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "n": 642,
+    "n_pos": 63,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 63,
+      "fp": 0,
+      "fn": 0,
+      "tn": 579,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "vme": 0.0,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.09813084453344345,
+      "tp": 63,
+      "fp": 6,
+      "fn": 0,
+      "tn": 573,
+      "precision": 0.9130434782608695,
+      "recall": 1.0,
+      "f1": 0.9545454545454546,
+      "accuracy": 0.9906542056074766,
+      "vme": 0.0,
+      "me": 0.010362694300518135
+    },
+    "max_probability": 0.9999980926513672
+  },
+  "validation": {
+    "bce": 0.03998986432496065,
+    "auroc": 1.0,
+    "average_precision": 1.0,
+    "n": 71,
+    "n_pos": 9,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 7,
+      "fp": 0,
+      "fn": 2,
+      "tn": 62,
+      "precision": 1.0,
+      "recall": 0.7777777777777778,
+      "f1": 0.875,
+      "accuracy": 0.971830985915493,
+      "vme": 0.2222222222222222,
+      "me": 0.0
+    },
+    "at_prior": {
+      "threshold": 0.09813084453344345,
+      "tp": 9,
+      "fp": 1,
+      "fn": 0,
+      "tn": 61,
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9473684210526315,
+      "accuracy": 0.9859154929577465,
+      "vme": 0.0,
+      "me": 0.016129032258064516
+    },
+    "max_probability": 0.9996339082717896
+  }
+}

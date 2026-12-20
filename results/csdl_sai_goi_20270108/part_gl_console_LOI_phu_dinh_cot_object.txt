@@ -1,0 +1,22 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_era\part_gl.py:98: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  D2 = D[~D.du_an_su_co.fillna(False).astype(bool)]
+du du lieu: trai 180 tren 407 | doi chung 756 tren 2400
+GL1, moi ban ghi: trai co o sai 40/220 (0.182) | doi chung 98/854 (0.115) | OR 1.71 | p mot phia 6.88e-03
+GL2, bo ba du an co su co: trai co o sai 34/170 (0.200) | doi chung 78/566 (0.138) | OR 1.56 | p mot phia 3.39e-02
+GL3: o sai o nhom trai: bao nham 30, bo sot 72 (0.294) | doi chung: bao nham 11, bo sot 113 (0.089) | OR 4.28 | p 0.0001
+
+mo ta: theo du an (nhom trai, 10 du an nhieu nhat):
+             so co_o_sai
+bp                      
+(trong)      39        5
+PRJNA292661  30        2
+PRJNA183848  26       13
+PRJNA183847  18        7
+PRJNA183851  18        1
+PRJNA292666  13        2
+PRJNA183850  10        3
+PRJNA287785   9        0
+PRJNA203445   6        2
+PRJNA284276   6        4
+
+TONG KET: {'GL1': 'TRUOT', 'GL2': 'DAT', 'GL3': 'DAT'}

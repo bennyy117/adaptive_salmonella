@@ -1,0 +1,27 @@
+=== 6 thuoc, 9999 ca cham, 631 ca that su khang ===
+
+=== BANG DAY DU: bon o moi thuoc, nhanh co trong so lop ===
+                                         n_khang  n_bo_sot  ti_le_bo_sot
+thuoc                       mang_co_che                                 
+amoxicillin/clavulanic acid 0                 17         2        0.1176
+                            1                135         0        0.0000
+cefoxitin                   0                  1         1        1.0000
+                            1                131         1        0.0076
+chloramphenicol             1                 66         0        0.0000
+ciprofloxacin               1                  2         1        0.5000
+gentamicin                  0                 25         4        0.1600
+                            1                231         1        0.0043
+nalidixic acid              0                  3         2        0.6667
+                            1                 20         2        0.1000
+
+tong ca bo sot: 14, trong do mang co che 5, thieu co che 9
+
+NHAT QUAN: ti le ca khang MANG co che, gop bay thuoc: 0.9271; phai trong 0,85 toi 0,97  -> HOP LY
+
+=== CHAM DU DOAN ===
+HAE1 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)
+HAE2 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)
+HAE3 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)
+HAE4 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)
+HAE5 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)
+HAE6 KHONG PHAI PHEP THU (can 20 ca bo sot, co 14)

@@ -1,0 +1,48 @@
+  nalidixic acid
+  azithromycin
+  amoxicillin/clavulanic acid
+  chloramphenicol
+  ciprofloxacin
+  gentamicin
+  ceftiofur
+  cefoxitin
+  sulfisoxazole
+
+=== do phu hai phia, trung binh theo o (o moi du dk, chin thuoc) ===
+                 o     phu    rong
+bien_the                          
+R_day_du        82  0.9264  2.6991
+R_tat_can_bang  82  0.9230  2.5511
+R_tat_trong_so  82  0.9078  2.2883
+
+=== moi nhom moi, bay thuoc co nguong ===
+                    n  so_chac  bo_sot_so  n_khang  dam_quyet  bo_sot
+bien_the                                                             
+R_day_du        14683    10022         49     1065     0.6826  0.0460
+R_tat_can_bang  14683    10218         54     1065     0.6959  0.0507
+R_tat_trong_so  14683    11627         50     1065     0.7919  0.0469
+
+=== Typhimurium: so loi goi chac nhay theo bien the ===
+bien_the                     R_day_du  R_tat_can_bang  R_tat_trong_so    n
+thuoc                                                                     
+amoxicillin/clavulanic acid       161               2             434  868
+cefoxitin                         490             495             491  866
+chloramphenicol                   616             738             819  867
+ciprofloxacin                      14              77             352  864
+gentamicin                        821             821             824  866
+nalidixic acid                    856             864             858  867
+sulfisoxazole                     106             106             106  830
+
+=== ciprofloxacin: so loi goi chac nhay theo nhom ===
+bien_the          R_day_du  R_tat_can_bang  R_tat_trong_so
+nhom                                                      
+Agona                   13              35             106
+Derby                    8              11             129
+Hadar                  155             208             313
+I 4,[5],12:i:-          11              44             113
+IIIa 18:z4,z23:-        70               9              90
+Muenchen                48              74              81
+Reading                150             151             150
+Schwarzengrund         132             133             133
+Senftenberg             47              37              91
+Typhimurium             14              77             352

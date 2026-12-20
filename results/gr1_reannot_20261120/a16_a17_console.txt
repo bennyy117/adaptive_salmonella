@@ -1,0 +1,51 @@
+             vme      me      ap
+arm                             
+bal_sach  0.0733  0.0058  0.9605
+cm        0.0357  0.0032  0.9678
+cm_sach   0.0330  0.0029  0.9634
+luat_dem  0.0320  0.0025  0.9655
+rule      0.0320  0.0025  0.9561
+vme
+arm   bal_sach      cm  cm_sach  luat_dem    rule
+drug                                             
+AMP     0.3034  0.0655   0.0483    0.0483  0.0483
+AUG     0.0485  0.0485   0.0485    0.0583  0.0583
+AXO     0.0283  0.0189   0.0094    0.0094  0.0094
+CHL     0.0417  0.0278   0.0278    0.0278  0.0278
+FIS     0.0405  0.0405   0.0567    0.0405  0.0405
+FOX     0.0213  0.0106   0.0106    0.0106  0.0106
+TET     0.0293  0.0381   0.0293    0.0293  0.0293
+ap
+arm   bal_sach      cm  cm_sach  luat_dem    rule
+drug                                             
+AMP     0.8966  0.9489   0.9407    0.9504  0.9461
+AUG     0.9807  0.9868   0.9849    0.9738  0.9462
+AXO     0.9821  0.9822   0.9815    0.9863  0.9728
+CHL     0.9670  0.9470   0.9589    0.9452  0.9611
+FIS     0.9497  0.9535   0.9393    0.9507  0.9352
+FOX     0.9809  0.9870   0.9810    0.9873  0.9692
+TET     0.9663  0.9691   0.9576    0.9651  0.9620
+drug    stratum    n  n_R    auc
+ AMP    luat_am 1467   14 0.4508
+ AMP luat_duong  280  276    NaN
+ AUG    luat_am 1244    6 0.8893
+ AUG luat_duong   97   97    NaN
+ AXO    luat_am 1305    1    NaN
+ AXO luat_duong  107  105    NaN
+ CHL    luat_am 1443    4    NaN
+ CHL luat_duong  142  140    NaN
+ FIS    luat_am 1188   10 0.4879
+ FIS luat_duong  245  237 0.6226
+ FOX    luat_am 1310    1    NaN
+ FOX luat_duong   95   93    NaN
+ TET    luat_am 1404   10 0.3485
+ TET luat_duong  336  331 0.6042
+
+===== phan xu A16, A17 =====
+            code   value  passed                                              rule
+           A16.1  0.0330    True                                          <= 0.060
+           A16.2  0.0733    True                                          <= 0.090
+A16.2_me_du_doan  0.0058    True                               >= 0.0042 (du doan)
+           A17.1  0.5441   False                                           >= 0.65
+           A17.2  0.6134    True                                           >= 0.60
+           A17.3 -0.0022    True luat_dem - cm >= -0.003 (<-0.006: hoc co gia tri)

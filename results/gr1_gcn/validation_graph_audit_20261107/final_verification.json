@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "metric_cases_recomputed": 36,
+  "prediction_instances_checked": 1404,
+  "train_only_lookup_and_subgroups_verified": true,
+  "test_prediction_instances": 0,
+  "unit_tests_passed": 2,
+  "previous_protected_files_checked": 79,
+  "stdout_snapshot_exceptions": [
+    {
+      "file": "run.log",
+      "initial_snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "completed_sha256": "4abeaeb74a3121d72d03fcb24fdd295038784dd2bc21c415ce54398e8f3cc488"
+    }
+  ],
+  "scientific_output_hashes_matched_original_receipt": true,
+  "verifier_sha256": "7ada4518e0e823fa65b2ccdb6ab4030a80d00a94507aee4bd32f08137f613d95"
+}

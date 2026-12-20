@@ -1,0 +1,86 @@
+    nalidixic acid       Anatum       hep 0.949 rong 0.949  auc 0.897 nghi 0.387
+    nalidixic acid       Enteritidis  hep 0.922 rong 0.922  auc 0.881 nghi 0.300
+    nalidixic acid       Heidelberg   hep 0.904 rong 0.939  auc 0.972 nghi 0.326
+    nalidixic acid       Infantis     hep 0.712 rong 0.958  auc 0.808 nghi 0.274
+    nalidixic acid       Kentucky     hep 0.482 rong 0.918  auc 0.927 nghi 0.208
+    nalidixic acid       Montevideo   hep 0.719 rong 0.727  auc 0.842 nghi 0.224
+    nalidixic acid       Newport      hep 0.863 rong 0.925  auc 0.837 nghi 0.344
+    nalidixic acid       Saintpaul    hep 0.809 rong 0.915  auc 0.907 nghi 0.241
+  nalidixic acid               (89s)
+    azithromycin         Anatum       hep 0.654 rong 0.987  auc 0.922 nghi 0.201
+    azithromycin         Enteritidis  hep 0.972 rong 0.979  auc 0.875 nghi 0.301
+    azithromycin         Heidelberg   hep 0.899 rong 1.000  auc 0.964 nghi 0.291
+    azithromycin         Infantis     hep 0.748 rong 0.766  auc 0.831 nghi 0.296
+    azithromycin         Kentucky     hep 0.846 rong 0.846  auc 0.929 nghi 0.255
+    azithromycin         Montevideo   hep 0.968 rong 0.968  auc 0.897 nghi 0.254
+    azithromycin         Newport      hep 0.865 rong 0.923  auc 0.822 nghi 0.260
+    azithromycin         Saintpaul    hep 0.961 rong 0.971  auc 0.876 nghi 0.247
+  azithromycin                 (39s)
+    streptomycin         Anatum       hep 0.987 rong 0.987  auc 0.947 nghi 0.564
+    streptomycin         Enteritidis  hep 0.037 rong 0.037  auc 0.904 nghi 0.468
+    streptomycin         Heidelberg   hep 0.928 rong 0.928  auc 0.974 nghi 0.453
+    streptomycin         Infantis     hep 0.825 rong 0.825  auc 0.827 nghi 0.417
+    streptomycin         Kentucky     hep 0.991 rong 1.000  auc 0.934 nghi 0.518
+    streptomycin         Montevideo   hep 0.930 rong 1.000  auc 0.889 nghi 0.521
+    streptomycin         Saintpaul    hep 0.838 rong 0.939  auc 0.918 nghi 0.541
+  streptomycin                 (33s)
+    amoxicillin/clavulan Enteritidis  hep 0.969 rong 0.969  auc 0.886 nghi 0.231
+    amoxicillin/clavulan Heidelberg   hep 0.887 rong 0.979  auc 0.996 nghi 0.497
+    amoxicillin/clavulan Infantis     hep 0.700 rong 0.700  auc 0.822 nghi 0.201
+    amoxicillin/clavulan Kentucky     hep 0.952 rong 0.905  auc 0.917 nghi 0.408
+    amoxicillin/clavulan Saintpaul    hep 0.981 rong 0.971  auc 0.972 nghi 0.557
+  amoxicillin/clavulanic acid  (15s)
+    chloramphenicol      Anatum       hep 0.848 rong 0.949  auc 0.889 nghi 0.297
+    chloramphenicol      Enteritidis  hep 0.980 rong 0.988  auc 0.881 nghi 0.364
+    chloramphenicol      Heidelberg   hep 0.846 rong 0.947  auc 0.972 nghi 0.278
+    chloramphenicol      Infantis     hep 0.877 rong 0.925  auc 0.792 nghi 0.421
+    chloramphenicol      Kentucky     hep 0.472 rong 0.831  auc 0.929 nghi 0.241
+    chloramphenicol      Montevideo   hep 0.899 rong 0.908  auc 0.846 nghi 0.258
+    chloramphenicol      Newport      hep 0.889 rong 0.978  auc 0.726 nghi 0.343
+    chloramphenicol      Saintpaul    hep 0.876 rong 0.923  auc 0.908 nghi 0.284
+  chloramphenicol              (60s)
+    ciprofloxacin        Anatum       hep 0.609 rong 0.652  auc 0.832 nghi 0.251
+    ciprofloxacin        Enteritidis  hep 0.993 rong 1.000  auc 0.891 nghi 0.181
+    ciprofloxacin        Heidelberg   hep 0.906 rong 0.781  auc 0.978 nghi 0.150
+    ciprofloxacin        Infantis     hep 0.622 rong 0.644  auc 0.827 nghi 0.306
+    ciprofloxacin        Montevideo   hep 1.000 rong 1.000  auc 0.853 nghi 0.224
+    ciprofloxacin        Saintpaul    hep 0.980 rong 0.960  auc 0.895 nghi 0.288
+  ciprofloxacin                (15s)
+    gentamicin           Anatum       hep 0.926 rong 0.947  auc 0.880 nghi 0.410
+    gentamicin           Enteritidis  hep 0.960 rong 0.960  auc 0.859 nghi 0.403
+    gentamicin           Heidelberg   hep 0.894 rong 0.968  auc 0.957 nghi 0.381
+    gentamicin           Infantis     hep 0.929 rong 0.940  auc 0.799 nghi 0.483
+    gentamicin           Kentucky     hep 0.874 rong 0.874  auc 0.921 nghi 0.488
+    gentamicin           Montevideo   hep 0.587 rong 0.596  auc 0.841 nghi 0.381
+    gentamicin           Newport      hep 0.934 rong 0.934  auc 0.838 nghi 0.416
+    gentamicin           Saintpaul    hep 0.924 rong 0.962  auc 0.915 nghi 0.476
+  gentamicin                   (36s)
+    ceftiofur            Anatum       hep 0.936 rong 0.942  auc 0.899 nghi 0.255
+    ceftiofur            Enteritidis  hep 0.951 rong 0.955  auc 0.875 nghi 0.271
+    ceftiofur            Heidelberg   hep 0.968 rong 0.981  auc 0.969 nghi 0.323
+    ceftiofur            Infantis     hep 0.924 rong 0.924  auc 0.816 nghi 0.254
+    ceftiofur            Kentucky     hep 0.786 rong 0.338  auc 0.917 nghi 0.172
+    ceftiofur            Montevideo   hep 0.931 rong 0.957  auc 0.846 nghi 0.288
+    ceftiofur            Newport      hep 0.738 rong 0.952  auc 0.741 nghi 0.235
+    ceftiofur            Saintpaul    hep 0.873 rong 0.936  auc 0.913 nghi 0.247
+  ceftiofur                    (65s)
+    cefoxitin            Anatum       hep 0.884 rong 0.884  auc 0.906 nghi 0.372
+    cefoxitin            Enteritidis  hep 0.967 rong 0.967  auc 0.882 nghi 0.502
+    cefoxitin            Heidelberg   hep 0.838 rong 0.829  auc 0.969 nghi 0.284
+    cefoxitin            Infantis     hep 0.910 rong 0.910  auc 0.821 nghi 0.380
+    cefoxitin            Kentucky     hep 0.831 rong 0.907  auc 0.929 nghi 0.459
+    cefoxitin            Montevideo   hep 0.879 rong 0.914  auc 0.845 nghi 0.309
+    cefoxitin            Newport      hep 0.833 rong 0.958  auc 0.778 nghi 0.437
+    cefoxitin            Saintpaul    hep 0.925 rong 0.946  auc 0.909 nghi 0.451
+  cefoxitin                    (34s)
+    sulfisoxazole        Anatum       hep 0.948 rong 0.948  auc 0.918 nghi 0.506
+    sulfisoxazole        Enteritidis  hep 0.967 rong 0.957  auc 0.883 nghi 0.561
+    sulfisoxazole        Heidelberg   hep 0.777 rong 0.866  auc 0.985 nghi 0.532
+    sulfisoxazole        Infantis     hep 0.970 rong 0.970  auc 0.807 nghi 0.566
+    sulfisoxazole        Kentucky     hep 0.984 rong 0.984  auc 0.945 nghi 0.503
+    sulfisoxazole        Montevideo   hep 0.667 rong 0.667  auc 0.854 nghi 0.545
+    sulfisoxazole        Newport      hep 0.935 rong 0.903  auc 0.785 nghi 0.552
+    sulfisoxazole        Saintpaul    hep 0.942 rong 0.942  auc 0.904 nghi 0.551
+  sulfisoxazole                (23s)
+
+da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_bao_truoc_20270206\hr_theo_o.csv  (74 o)

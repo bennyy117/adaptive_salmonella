@@ -1,0 +1,47 @@
+12:30:43 tong bo gen can chay: 92 (tho 0/4)
+12:33:38 GCA_006132935.1_PDT000232672.2 (bo_sot) luot SRR5924436: xong, 599127 doc dung, neo 531
+12:36:53 GCA_010134955.1_PDT000275520.2 (bo_sot) luot SRR6437640: xong, 599361 doc dung, neo 552
+12:41:13 GCA_010449795.1_PDT000650954.1 (bo_sot) luot SRR10776715: xong, 599087 doc dung, neo 591
+21:42:27 tong bo gen can chay: 92 (tho 0/4)
+21:49:33 GCA_010791675.1_PDT000651276.1 (bo_sot) luot SRR10777207: xong, 599273 doc dung, neo 593
+21:49:36 loi GCA_007046165.1_PDT000234124.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:49:39 loi GCA_007046165.1_PDT000234124.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:49:42 loi GCA_007046165.1_PDT000234124.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:49:43 loi GCA_011357145.1_PDT000671082.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:45 loi GCA_011357145.1_PDT000671082.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:46 loi GCA_011357145.1_PDT000671082.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:47 loi GCA_010477245.1_PDT000639765.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:48 loi GCA_010477245.1_PDT000639765.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:49 loi GCA_010477245.1_PDT000639765.1 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 145)
+21:49:50 loi GCA_007044985.1_PDT000233598.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:49:52 loi GCA_007044985.1_PDT000233598.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:53:06 GCA_007044985.1_PDT000233598.2 (sinh_doi_khong_khang) luot SRR5934110: xong, 598420 doc dung, neo 527
+21:53:08 loi GCA_007480445.1_PDT000283293.2 json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 1 (char 144)
+21:57:30 GCA_007480445.1_PDT000283293.2 (sinh_doi_khong_khang) luot SRR6656953: xong, 599115 doc dung, neo 514
+22:15:54 GCA_008553195.1_PDT000227227.2 (sinh_doi_khong_khang) luot SRR5868307: xong, 599538 doc dung, neo 578
+23:08:35 tong bo gen can chay: 92 (tho 0/4)
+23:51:33 tong bo gen can chay: 92 (tho 0/4)
+23:53:58 GCA_007046165.1_PDT000234124.2 (bo_sot) luot SRR5944115: xong, 599710 doc dung, neo 532
+00:41:56 tong bo gen can chay: 92 (tho 0/4)
+00:47:51 loi GCA_011357145.1_PDT000671082.1 zlib.error: Error -3 while decompressing data: incorrect data check
+01:09:36 GCA_011357145.1_PDT000671082.1 (dung_khang) luot SRR10969176: xong, 599554 doc dung, neo 545
+01:11:53 loi GCA_010477245.1_PDT000639765.1 zlib.error: Error -3 while decompressing data: invalid code lengths set
+01:20:16 loi GCA_010477245.1_PDT000639765.1 zlib.error: Error -3 while decompressing data: incorrect data check
+01:25:01 GCA_010477245.1_PDT000639765.1 (dung_khang) luot SRR10584125: xong, 599697 doc dung, neo 571
+01:31:48 GCA_010525875.1_PDT000660793.1 (sinh_doi_khong_khang) luot SRR10881909: xong, 597813 doc dung, neo 658
+15:34:55 GCA_008488745.1_PDT000232847.2 (sinh_doi_khong_khang) luot SRR5927338: xong, 597493 doc dung, neo 521
+15:40:25 590.12900 (bo_sot) luot SRR3664711: xong, 556069 doc dung, neo 541
+15:45:09 590.16138 (bo_sot) luot SRR3194571: xong, 428263 doc dung, neo 432
+15:48:11 590.15818 (bo_sot) luot SRR3295878: xong, 559909 doc dung, neo 527
+15:52:06 590.12873 (dung_khang) luot SRR3664683: xong, 431641 doc dung, neo 458
+15:58:41 590.14331 (dung_khang) luot SRR2085784: xong, 577748 doc dung, neo 569
+16:07:55 590.13217 (sinh_doi_khong_khang) luot SRR1181525: xong, 583160 doc dung, neo 617
+16:07:56 loi 590.12780 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+16:12:02 590.12780 (sinh_doi_khong_khang) luot SRR3606700: xong, 188756 doc dung, neo 180
+16:13:28 28901.22499 (sinh_doi_khong_khang) luot SRR14143506: xong, 592936 doc dung, neo 553
+16:15:36 loi 590.12278 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+16:18:43 590.12278 (ngoai) luot SRR2939561: xong, 386443 doc dung, neo 367
+16:19:41 611.83 (ngoai) luot SRR3664904: xong, 102841 doc dung, neo 95
+16:20:44 loi 590.13721 urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+16:25:24 590.13721 (ngoai) luot SRR1646540: xong, 230676 doc dung, neo 180
+16:25:24 XONG tho 0, chay moi 15 bo gen

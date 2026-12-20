@@ -1,0 +1,13 @@
+C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_era\part_gt_hau_nghiem.py:21: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  D["su_co"] = D.genome_id.map(su).fillna(False).astype(str).str.lower().eq("true")
+MO TA HAU NGHIEM, KHONG PHAI PHEP THU
+
+GT1 day du: n 936 (trai 180) | ti so chenh hieu chinh 2.17 (1.41 toi 3.34) | p 0.0004
+GT1 bo ba du an su co: n 624 (trai 136) | ti so chenh hieu chinh 1.96 (1.21 toi 3.17) | p 0.0059
+GT1 bo them PRJNA183848: n 538 (trai 110) | ti so chenh hieu chinh 1.33 (0.75 toi 2.35) | p 0.3252
+
+GT4 day du: bo gen trong gene, ban ghi co it nhat mot thuoc khang: trai 17/76 | doi chung 13/253 | ti so chenh 5.32 | p 2.981e-05
+GT4 bo ba du an su co: bo gen trong gene, ban ghi co it nhat mot thuoc khang: trai 13/51 | doi chung 9/156 | ti so chenh 5.59 | p 0.0002699
+GT4 bo them PRJNA183848: bo gen trong gene, ban ghi co it nhat mot thuoc khang: trai 6/37 | doi chung 9/133 | ti so chenh 2.67 | p 0.07698
+
+Ghi chu: o bo gen trong gene, 'co it nhat mot o bo sot' trung voi 'ban ghi co it nhat mot thuoc khang', vi luat gene noi nhay o moi thuoc.

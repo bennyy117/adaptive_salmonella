@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3295674	PRJNA292666	SAMN04577221	Brandenburg		CVM N57060F	Salmonella enterica subsp. enterica serovar Brandenburg	CVM N57060F	590.12051	lech	SRR3295686
+SRR3295679	PRJNA292666	SAMN04577226	Anatum		CVM N57072F	Salmonella enterica subsp. enterica serovar Anatum	CVM N57072F	590.12051	lech	SRR3295686
+SRR3295680	PRJNA292666	SAMN04577227	Johannesburg		CVM N57074F	Salmonella enterica subsp. enterica serovar Johannesburg	CVM N57074F	590.12051	lech	SRR3295686
+SRR3295681	PRJNA292666	SAMN04577228	Muenchen		CVM N57076F	Salmonella enterica subsp. enterica serovar Muenchen	CVM N57076F	590.12051	lech	SRR3295686
+SRR3295684	PRJNA292666	SAMN04577231	4,[5],12:i:-		CVM N57090F	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	CVM N57090F	590.12051	lech	SRR3295686
+SRR3295685	PRJNA292666	SAMN04577232	4,[5],12:i:-		CVM N57098F	Salmonella enterica subsp. enterica serovar 4,[5],12:i:-	CVM N57098F	590.12051	lech	SRR3295686
+SRR3295687	PRJNA292666	SAMN04577234	Johannesburg		CVM N57105F	Salmonella enterica subsp. enterica serovar Johannesburg	CVM N57105F	590.12051	lech	SRR3295686
+SRR3295690	PRJNA292666	SAMN04577237	Derby		CVM N57117F	Salmonella enterica subsp. enterica serovar Derby	CVM N57117F	590.12051	lech	SRR3295686
+SRR3295695	PRJNA292666	SAMN04577242	Typhimurium		CVM N57129F	Salmonella enterica subsp. enterica serovar Typhimurium	CVM N57129F	590.12051	lech	SRR3295686
+SRR3295678	PRJNA292666	SAMN04577225	Derby		CVM N57069F	Salmonella enterica subsp. enterica serovar Derby	CVM N57069F	590.12051	lech	SRR3295686
+SRR3295682	PRJNA292666	SAMN04577229	Anatum		CVM N57080F	Salmonella enterica subsp. enterica serovar Anatum	CVM N57080F	590.12051	lech	SRR3295686
+SRR3295683	PRJNA292666	SAMN04577230	Meleagridis		CVM N57084F	Salmonella enterica subsp. enterica serovar Meleagridis	CVM N57084F	590.12051	lech	SRR3295686
+SRR3295691	PRJNA292666	SAMN04577238	Anatum		CVM N57118F	Salmonella enterica subsp. enterica serovar Anatum	CVM N57118F	590.12051	lech	SRR3295686
+SRR3295693	PRJNA292666	SAMN04577240	Anatum		CVM N57127F	Salmonella enterica subsp. enterica serovar Anatum	CVM N57127F	590.12051	lech	SRR3295686
+SRR3295696	PRJNA292666	SAMN04577243	Meleagridis		CVM N57135F	Salmonella enterica subsp. enterica serovar Meleagridis	CVM N57135F	590.12051	lech	SRR3295686
+SRR3295686	PRJNA292666	SAMN04577233	Montevideo		CVM N57100F	Salmonella enterica subsp. enterica serovar Montevideo	CVM N57100F	590.12051	lech	SRR3295686
+SRR3295688	PRJNA292666	SAMN04577235	Derby		CVM N57108F	Salmonella enterica subsp. enterica serovar Derby	CVM N57108F	590.12051	lech	SRR3295686
+SRR3295677	PRJNA292666	SAMN04577224	Worthington		CVM N57068F	Salmonella enterica subsp. enterica serovar Worthington	CVM N57068F	590.12051	lech	SRR3295686
+SRR3295689	PRJNA292666	SAMN04577236	Altona		CVM N57113F	Salmonella enterica subsp. enterica serovar Altona	CVM N57113F	590.12051	lech	SRR3295686
+SRR3295692	PRJNA292666	SAMN04577239	Derby		CVM N57125F	Salmonella enterica subsp. enterica serovar Derby	CVM N57125F	590.12051	lech	SRR3295686
+SRR3295694	PRJNA292666	SAMN04577241	Newport		CVM N57128F	Salmonella enterica subsp. enterica serovar Newport	CVM N57128F	590.12051	lech	SRR3295686
+SRR3295697	PRJNA292666	SAMN04577244	Saintpaul		CVM N57137F	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N57137F	590.12051	lech	SRR3295686
+SRR3295698	PRJNA292666	SAMN04577245	Idikan		CVM N57147F	Salmonella enterica subsp. enterica serovar Idikan	CVM N57147F	590.12051	lech	SRR3295686
+SRR3295675	PRJNA292666	SAMN04577222	Johannesburg		CVM N57061F	Salmonella enterica subsp. enterica serovar Johannesburg	CVM N57061F	590.12051	lech	SRR3295686
+SRR3295676	PRJNA292666	SAMN04577223	Agona		CVM N57063F	Salmonella enterica subsp. enterica serovar Agona	CVM N57063F	590.12051	lech	SRR3295686

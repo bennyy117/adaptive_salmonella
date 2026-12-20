@@ -1,0 +1,238 @@
+MOC: khoang cach gop L2 o 0,5 = (288 - 45) / 1152 = +0.2109 tren 24 o
+
+====================================================================================================
+(a) dia ly va nguon nhan cua tung nua, 7 serovar du dieu kien
+  Anatum (moc 2015)
+    nua som  n 215 | nam 2002 toi 2015, nam dong nhat 2015 (88 bo gen) | dia ly {'khong ghi': 165, 'North America': 50}
+         TET: co nhan 215, khang 146 | nguon nhan {'MIC': 164, 'kieu_hinh': 51} | phuong phap lab {'Broth dilution': 215}
+    nua muon n 132 | nam 2016 toi 2022, nam dong nhat 2016 (128 bo gen) | dia ly {'Oceania': 130, 'North America': 2}
+         TET: co nhan 130, khang 1 | nguon nhan {'kieu_hinh': 130} | phuong phap lab {'Agar dilution': 130}
+  Enteritidis (moc 2013)
+    nua som  n 197 | nam 1949 toi 2013, nam dong nhat 2013 (43 bo gen) | dia ly {'khong ghi': 165, 'North America': 32}
+         TET: co nhan 195, khang 18 | nguon nhan {'MIC': 150, 'kieu_hinh': 45} | phuong phap lab {'Broth dilution': 181, 'khong ghi': 14}
+    nua muon n 129 | nam 2014 toi 2021, nam dong nhat 2017 (77 bo gen) | dia ly {'khong ghi': 50, 'Oceania': 78, 'Europe': 1}
+         TET: co nhan 125, khang 21 | nguon nhan {'MIC': 49, 'kieu_hinh': 76} | phuong phap lab {'Broth dilution': 49, 'Agar dilution': 76}
+  Heidelberg (moc 2009)
+    nua som  n 174 | nam 2002 toi 2009, nam dong nhat 2008 (30 bo gen) | dia ly {'khong ghi': 174}
+         TET: co nhan 174, khang 87 | nguon nhan {'MIC': 174} | phuong phap lab {'Broth dilution': 174}
+    nua muon n 163 | nam 2010 toi 2016, nam dong nhat 2013 (64 bo gen) | dia ly {'North America': 67, 'khong ghi': 96}
+         TET: co nhan 160, khang 69 | nguon nhan {'kieu_hinh': 67, 'MIC': 93} | phuong phap lab {'Broth dilution': 160}
+  Infantis (moc 2015)
+    nua som  n 173 | nam 2003 toi 2015, nam dong nhat 2013 (38 bo gen) | dia ly {'khong ghi': 77, 'North America': 63, 'Europe': 31, 'Asia': 1, 'Oceania': 1}
+         TET: co nhan 170, khang 62 | nguon nhan {'MIC': 69, 'kieu_hinh': 101} | phuong phap lab {'Broth dilution': 137, 'Disk diffusion': 32, 'Agar dilution': 1}
+    nua muon n 151 | nam 2016 toi 2024, nam dong nhat 2023 (36 bo gen) | dia ly {'khong ghi': 3, 'North America': 111, 'Oceania': 36, 'Asia': 1}
+         TET: co nhan 40, khang 15 | nguon nhan {'MIC': 3, 'kieu_hinh': 37} | phuong phap lab {'Broth dilution': 3, 'Agar dilution': 36, 'MIC': 1}
+  Montevideo (moc 2015)
+    nua som  n 127 | nam 2003 toi 2015, nam dong nhat 2015 (20 bo gen) | dia ly {'khong ghi': 103, 'North America': 24}
+         TET: co nhan 126, khang 21 | nguon nhan {'MIC': 102, 'kieu_hinh': 24} | phuong phap lab {'Broth dilution': 126}
+    nua muon n  90 | nam 2017 toi 2024, nam dong nhat 2021 (24 bo gen) | dia ly {'North America': 50, 'khong ghi': 38, 'Oceania': 2}
+         TET: co nhan 2, khang 0 | nguon nhan {'kieu_hinh': 2} | phuong phap lab {'Agar dilution': 2}
+  Newport (moc 2019)
+    nua som  n 186 | nam 2003 toi 2019, nam dong nhat 2019 (27 bo gen) | dia ly {'khong ghi': 71, 'North America': 97, 'Oceania': 18}
+         TET: co nhan 158, khang 65 | nguon nhan {'MIC': 60, 'kieu_hinh': 98} | phuong phap lab {'Broth dilution': 126, 'Disk diffusion': 14, 'Agar dilution': 18}
+    nua muon n 157 | nam 2021 toi 2023, nam dong nhat 2023 (89 bo gen) | dia ly {'North America': 157}
+         TET: co nhan 0, khang 0 | nguon nhan {} | phuong phap lab {}
+  Saintpaul (moc 2009)
+    nua som  n 195 | nam 2002 toi 2009, nam dong nhat 2009 (67 bo gen) | dia ly {'khong ghi': 195}
+         TET: co nhan 195, khang 128 | nguon nhan {'MIC': 195} | phuong phap lab {'Broth dilution': 195}
+    nua muon n 133 | nam 2010 toi 2016, nam dong nhat 2011 (30 bo gen) | dia ly {'khong ghi': 133}
+         TET: co nhan 133, khang 92 | nguon nhan {'MIC': 133} | phuong phap lab {'Broth dilution': 133}
+  chau Dai Duong trong ca cohort ngoai, theo serovar va nam:
+    265 bo gen | serovar {'Enteritidis': 78, 'Anatum': 130, 'Infantis': 37, 'Newport': 18, 'Montevideo': 2}
+    nam {2012: 1, 2013: 1, 2015: 1, 2016: 130, 2017: 90, 2018: 42}
+    AMP: co nhan 265, khang 27, nguon {'kieu_hinh': 265}
+    AUG: co nhan 2, khang 0, nguon {'kieu_hinh': 2}
+    AXO: co nhan 0, khang 0, nguon {}
+    CHL: co nhan 263, khang 11, nguon {'kieu_hinh': 263}
+    FIS: co nhan 0, khang 0, nguon {}
+    FOX: co nhan 0, khang 0, nguon {}
+    TET: co nhan 263, khang 38, nguon {'kieu_hinh': 263}
+    tong so ho gene khang mang boi 265 bo gen nay: 236
+  lo Anatum 2016 (128 bo gen): 1664 ban ghi 'Laboratory Method' | phuong phap {'Agar dilution': 1664} | kieu hinh {'Susceptible': 1664} | so thuoc khac nhau 13 | ban ghi co gia tri MIC 0
+  nua som Anatum, ban ghi lab tetracycline: phuong phap {'Broth dilution': 277} | tieu chuan {'CLSI': 74, 'CLSI, NARMS': 39, '': 164}
+
+====================================================================================================
+(b) hat cua nhanh ngau nhien (ban goc dung MOT hat 20261208 cho moi o)
+  20 hat: FN nhanh ngau nhien tu 42 toi 52 (ban goc 45) | khoang cach 0,5 tu +0.2049 toi +0.2135, trung binh +0.2104
+          khoang cach o nguong than (cach goc) tu +0.0026 toi +0.0052, trung binh +0.0042 | de y hoa tu +0.0043 toi +0.0069, trung binh +0.0054
+          phan nguong than xoa (cach goc): tu 97.5% toi 98.8% | de y hoa: tu 96.7% toi 97.9%
+
+====================================================================================================
+(c) nhanh ngau nhien CAT CO: moi lop chi duoc huan luyen tren so bo gen bang tap huan cua nhanh vuot thoi ky
+  20 hat: FN nhanh ngau nhien cat co tu 57 toi 76, trung binh 66.2 (du co: 45)
+  khoang cach 0,5 so voi nhanh cat co: trung binh (288 - 66.2) / 1152 = +0.1925 (tu +0.1840 toi +0.2005); so voi nhanh du co la +0.2109
+  => phan cua co tap huan trong 0,2109: +0.0184
+  co tap huan cua hai nhanh, tung o (vuot thoi ky / ngau nhien du co ~ 0,8 x ca serovar):
+    Anatum      huan muon kiem som  AMP:  130 /  276
+    Anatum      huan muon kiem som  TET:  130 /  276
+    Enteritidis huan muon kiem som  AMP:  129 /  260
+    Enteritidis huan muon kiem som  TET:  125 /  256
+    Enteritidis huan som kiem muon  AMP:  196 /  260
+    Enteritidis huan som kiem muon  TET:  195 /  256
+    Heidelberg  huan muon kiem som  AMP:  163 /  270
+    Heidelberg  huan muon kiem som  AXO:  163 /  270
+    Heidelberg  huan muon kiem som  FIS:  163 /  244
+    Heidelberg  huan muon kiem som  FOX:  163 /  270
+    Heidelberg  huan muon kiem som  TET:  160 /  267
+    Heidelberg  huan som kiem muon  AMP:  174 /  270
+    Heidelberg  huan som kiem muon  AXO:  174 /  270
+    Heidelberg  huan som kiem muon  FIS:  142 /  244
+    Heidelberg  huan som kiem muon  FOX:  174 /  270
+    Heidelberg  huan som kiem muon  TET:  174 /  267
+    Infantis    huan som kiem muon  AMP:  172 /  170
+    Infantis    huan som kiem muon  TET:  170 /  168
+    Saintpaul   huan muon kiem som  AMP:  133 /  262
+    Saintpaul   huan muon kiem som  FIS:  133 /  235
+    Saintpaul   huan muon kiem som  TET:  133 /  262
+    Saintpaul   huan som kiem muon  AMP:  195 /  262
+    Saintpaul   huan som kiem muon  FIS:  161 /  235
+    Saintpaul   huan som kiem muon  TET:  195 /  262
+
+====================================================================================================
+(d) dieu kien 'tap huan tu 50 bo gen' (co trong ma, KHONG co trong ban chot truoc)
+  o them vao: Infantis huan muon kiem som AMP: tap huan 40 (14 khang), tap kiem 172 (28 khang), FN vuot 6, FN nn 2, nguong than (de y hoa) vuot 6 nn 2
+  o them vao: Infantis huan muon kiem som CHL: tap huan 40 (9 khang), tap kiem 165 (20 khang), FN vuot 12, FN nn 0, nguong than (de y hoa) vuot 0 nn 0
+  o them vao: Infantis huan muon kiem som TET: tap huan 40 (15 khang), tap kiem 170 (62 khang), FN vuot 12, FN nn 3, nguong than (de y hoa) vuot 0 nn 1
+  bo dieu kien 50: 27 o, khoang cach 0,5 = (318 - 50) / 1262 = +0.2124 | nguong than de y hoa (47 - 38) / 1262 = +0.0071 -> xoa 96.6%
+
+====================================================================================================
+(e) nam trung vi thuoc nua nao: ban chot truoc chi viet 'o trung vi nam', ma dung som = nam <= trung vi
+  cach kia (som = nam < trung vi, muon = nam >= trung vi):
+    Anatum       moc 2015 som 127 muon 220
+    Enteritidis  moc 2013 som 154 muon 172
+    Heidelberg   moc 2009 som 153 muon 184
+    Infantis     moc 2015 som 142 muon 182
+    Kentucky     moc 2013 som 119 muon 122
+    Montevideo   moc 2015 som 107 muon 110
+    Newport      moc 2019 som 159 muon 184
+    Saintpaul    moc 2009 som 128 muon 200
+    serovar roi khoi danh sach: [] | serovar moi vao: ['Kentucky']
+  khoang cach gop L2 o 0,5: (142 - 53) / 1519 = +0.0586 tren 37 o | nguong than de y hoa +0.0039
+    huan muon kiem som: (81 - 38) / 700 = +0.0614 (19 o)
+    huan som kiem muon: (61 - 15) / 819 = +0.0562 (18 o)
+    Anatum      : 3 o, R 161, FN vuot 16, FN nn 9, khoang cach +0.0435
+    Enteritidis : 4 o, R 73, FN vuot 35, FN nn 14, khoang cach +0.2877
+    Heidelberg  : 10 o, R 414, FN vuot 30, FN nn 7, khoang cach +0.0556
+    Infantis    : 6 o, R 148, FN vuot 30, FN nn 6, khoang cach +0.1622
+    Kentucky    : 8 o, R 250, FN vuot 5, FN nn 5, khoang cach +0.0000
+    Saintpaul   : 6 o, R 473, FN vuot 26, FN nn 12, khoang cach +0.0296
+    Anatum huan muon kiem som AMP: tap huan 218 (4 khang) | tap kiem 127 (14 khang) | goi khang 3 | FN vuot 12 | FN nn 5 | luat FN 2
+    Anatum huan muon kiem som TET: tap huan 218 (69 khang) | tap kiem 127 (78 khang) | goi khang 76 | FN vuot 3 | FN nn 3 | luat FN 3
+    Anatum huan som kiem muon TET: tap huan 127 (78 khang) | tap kiem 218 (69 khang) | goi khang 68 | FN vuot 1 | FN nn 1 | luat FN 1
+  cach thu ba, cat CAN NHAT (|som - muon| nho nhat), dung voi chu 'de hai nua can nhau' cua ban chot truoc:
+    Anatum       som = nam <= 2015: 215 / 132
+    Enteritidis  som = nam <= 2012: 154 / 172
+    Heidelberg   som = nam <= 2009: 174 / 163
+    Infantis     som = nam <= 2015: 173 / 151
+    Kentucky     som = nam <= 2012: 119 / 122
+    Montevideo   som = nam <= 2014: 107 / 110
+    Newport      som = nam <= 2018: 159 / 184
+    Saintpaul    som = nam <= 2009: 195 / 133
+  khoang cach gop L2 o 0,5: (286 - 50) / 1402 = +0.1683 tren 32 o | nguong than de y hoa +0.0071
+    Anatum      : 2 o, R 163, FN vuot 163, FN nn 11, khoang cach +0.9325
+    Enteritidis : 4 o, R 73, FN vuot 35, FN nn 14, khoang cach +0.2877
+    Heidelberg  : 10 o, R 414, FN vuot 55, FN nn 7, khoang cach +0.1159
+    Infantis    : 2 o, R 29, FN vuot 1, FN nn 1, khoang cach +0.0000
+    Kentucky    : 8 o, R 250, FN vuot 5, FN nn 5, khoang cach +0.0000
+    Saintpaul   : 6 o, R 473, FN vuot 27, FN nn 12, khoang cach +0.0317
+
+====================================================================================================
+(f) do manh hinh phat C (ban chot truoc co dinh C = 1): o Anatum TET va khoang cach gop
+  Anatum TET, L2 C = 0.1: he so tet +0.099, chan -4.859 | p lon nhat 0.0125 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 1: he so tet +0.658, chan -5.270 | p lon nhat 0.1214 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 2: he so tet +0.853, chan -5.681 | p lon nhat 0.1955 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 5: he so tet +1.090, chan -6.353 | p lon nhat 0.2887 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 10: he so tet +1.262, chan -6.910 | p lon nhat 0.3539 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 20: he so tet +1.427, chan -7.409 | p lon nhat 0.4323 | goi khang 0 | FN 146 tren 146 | FP 0
+  Anatum TET, L2 C = 50: he so tet +1.651, chan -8.160 | p lon nhat 0.5232 | goi khang 2 | FN 145 tren 146 | FP 1
+  Anatum TET, L2 C = 100: he so tet +1.792, chan -8.555 | p lon nhat 0.6002 | goi khang 2 | FN 145 tren 146 | FP 1
+  Anatum TET, L2 C = 1000: he so tet +2.146, chan -9.113 | p lon nhat 0.8341 | goi khang 2 | FN 145 tren 146 | FP 1
+  Anatum TET, L2 C = 1e+06: he so tet +2.233, chan -9.215 | p lon nhat 0.8756 | goi khang 2 | FN 145 tren 146 | FP 1
+  nhan ban tap huan nua muon k lan (ti le khang GIU NGUYEN 0,77 phan tram, so ca khang = k), C = 1:
+    k =  1: tap huan 130 bo gen, 1 ca khang, ti le 0.0077 | goi khang 0 | FN 146 tren 146 | FP 0
+    k =  2: tap huan 260 bo gen, 2 ca khang, ti le 0.0077 | goi khang 0 | FN 146 tren 146 | FP 0
+    k =  5: tap huan 650 bo gen, 5 ca khang, ti le 0.0077 | goi khang 0 | FN 146 tren 146 | FP 0
+    k = 10: tap huan 1300 bo gen, 10 ca khang, ti le 0.0077 | goi khang 0 | FN 146 tren 146 | FP 0
+    k = 20: tap huan 2600 bo gen, 20 ca khang, ti le 0.0077 | goi khang 0 | FN 146 tren 146 | FP 0
+    k = 50: tap huan 6500 bo gen, 50 ca khang, ti le 0.0077 | goi khang 2 | FN 145 tren 146 | FP 1
+  khoang cach gop L2 theo C (ca hai nhanh cung C):
+    C = 0.1: (444 - 204) / 1152 = +0.2083 | bo Anatum +0.0991 | o nguong than de y hoa +0.0095 | AG1 gan huan hon 11 tren 24
+    C = 1: (288 - 45) / 1152 = +0.2109 | bo Anatum +0.0920 | o nguong than de y hoa +0.0052 | AG1 gan huan hon 7 tren 24
+    C = 10: (214 - 39) / 1152 = +0.1519 | bo Anatum +0.0192 | o nguong than de y hoa +0.0095 | AG1 gan huan hon 5 tren 24
+    C = 100: (212 - 36) / 1152 = +0.1528 | bo Anatum +0.0222 | o nguong than de y hoa +0.0191 | AG1 gan huan hon 4 tren 24
+    C = 1000: (211 - 36) / 1152 = +0.1519 | bo Anatum +0.0212 | o nguong than de y hoa +0.0226 | AG1 gan huan hon 4 tren 24
+
+====================================================================================================
+(g) chi dung nhan co nguon MIC do that; va bo chau Dai Duong
+  chi nhan MIC (cung cach chia nua): 15 o | (83 - 24) / 790 = +0.0747 | nguong than de y hoa +0.0089
+    Enteritidis huan muon kiem som  AMP: tap huan 50 (1 khang) kiem 151 (12 khang) FN vuot 12 FN nn 6 luat 1
+    Heidelberg  huan muon kiem som  AMP: tap huan 96 (32 khang) kiem 174 (56 khang) FN vuot 17 FN nn 1 luat 0
+    Heidelberg  huan muon kiem som  AXO: tap huan 96 (9 khang) kiem 174 (18 khang) FN vuot 9 FN nn 0 luat 0
+    Heidelberg  huan muon kiem som  FIS: tap huan 96 (24 khang) kiem 142 (37 khang) FN vuot 0 FN nn 0 luat 0
+    Heidelberg  huan muon kiem som  FOX: tap huan 96 (9 khang) kiem 174 (18 khang) FN vuot 9 FN nn 0 luat 0
+    Heidelberg  huan muon kiem som  TET: tap huan 93 (33 khang) kiem 174 (87 khang) FN vuot 3 FN nn 3 luat 3
+    Heidelberg  huan som kiem muon  AMP: tap huan 174 (56 khang) kiem 96 (32 khang) FN vuot 0 FN nn 0 luat 0
+    Heidelberg  huan som kiem muon  FIS: tap huan 142 (37 khang) kiem 96 (24 khang) FN vuot 5 FN nn 1 luat 1
+    Heidelberg  huan som kiem muon  TET: tap huan 174 (87 khang) kiem 93 (33 khang) FN vuot 1 FN nn 1 luat 1
+    Saintpaul   huan muon kiem som  AMP: tap huan 133 (79 khang) kiem 195 (114 khang) FN vuot 12 FN nn 3 luat 2
+    Saintpaul   huan muon kiem som  FIS: tap huan 133 (15 khang) kiem 161 (45 khang) FN vuot 7 FN nn 2 luat 1
+    Saintpaul   huan muon kiem som  TET: tap huan 133 (92 khang) kiem 195 (128 khang) FN vuot 3 FN nn 3 luat 3
+    Saintpaul   huan som kiem muon  AMP: tap huan 195 (114 khang) kiem 133 (79 khang) FN vuot 4 FN nn 3 luat 2
+    Saintpaul   huan som kiem muon  FIS: tap huan 161 (45 khang) kiem 133 (15 khang) FN vuot 0 FN nn 0 luat 0
+    Saintpaul   huan som kiem muon  TET: tap huan 195 (128 khang) kiem 133 (92 khang) FN vuot 1 FN nn 1 luat 1
+    o bi loai vi tap huan: [('Anatum', 'huan muon kiem som', 'AMP', 0, 0), ('Anatum', 'huan muon kiem som', 'TET', 0, 0), ('Infantis', 'huan muon kiem som', 'AMP', 3, 0), ('Infantis', 'huan muon kiem som', 'AXO', 3, 0), ('Infantis', 'huan muon kiem som', 'CHL', 3, 0), ('Infantis', 'huan muon kiem som', 'FIS', 3, 0), ('Infantis', 'huan muon kiem som', 'TET', 3, 0), ('Montevideo', 'huan muon kiem som', 'FIS', 0, 0), ('Montevideo', 'huan muon kiem som', 'TET', 0, 0), ('Newport', 'huan muon kiem som', 'AMP', 0, 0), ('Newport', 'huan muon kiem som', 'AXO', 0, 0), ('Newport', 'huan muon kiem som', 'CHL', 0, 0), ('Newport', 'huan muon kiem som', 'FIS', 0, 0), ('Newport', 'huan muon kiem som', 'FOX', 0, 0), ('Newport', 'huan muon kiem som', 'TET', 0, 0)]
+  chi nhan 'kieu_hinh' (cung cach chia nua): 5 o | (28 - 14) / 63 = +0.2222
+    Anatum      huan muon kiem som  TET: tap huan 130 (1 khang) kiem 51 (13 khang) FN vuot 13 FN nn 8 luat 2
+    Enteritidis huan muon kiem som  AMP: tap huan 79 (10 khang) kiem 45 (11 khang) FN vuot 8 FN nn 3 luat 1
+    Enteritidis huan muon kiem som  TET: tap huan 76 (21 khang) kiem 45 (10 khang) FN vuot 2 FN nn 2 luat 2
+    Infantis    huan som kiem muon  AMP: tap huan 101 (13 khang) kiem 37 (14 khang) FN vuot 5 FN nn 1 luat 0
+    Infantis    huan som kiem muon  TET: tap huan 101 (43 khang) kiem 37 (15 khang) FN vuot 0 FN nn 0 luat 0
+  bo 265 bo gen chau Dai Duong, chia lai o trung vi cua tung serovar:
+    Anatum       moc 2014 som 127 muon 90
+    Enteritidis  moc 2011 som 127 muon 121
+    Heidelberg   moc 2009 som 174 muon 163
+    Infantis     moc 2015 som 172 muon 115
+    Montevideo   moc 2015 som 127 muon 88
+    Newport      moc 2019 som 168 muon 157
+    Saintpaul    moc 2009 som 195 muon 133
+  khoang cach gop L2 o 0,5: (131 - 39) / 1082 = +0.0850 tren 21 o | nguong than de y hoa +0.0046
+    Anatum      : 3 o, R 160, FN vuot 17, FN nn 9, khoang cach +0.0500
+    Enteritidis : 2 o, R 35, FN vuot 32, FN nn 11, khoang cach +0.6000
+    Heidelberg  : 10 o, R 414, FN vuot 55, FN nn 7, khoang cach +0.1159
+    Saintpaul   : 6 o, R 473, FN vuot 27, FN nn 12, khoang cach +0.0317
+    Anatum huan muon kiem som AMP: tap huan 88 (3 khang) | tap kiem 127 (14 khang) | goi khang 1 | FN vuot 13 | FN nn 5 | luat FN 2
+    Anatum huan muon kiem som TET: tap huan 88 (68 khang) | tap kiem 127 (78 khang) | goi khang 76 | FN vuot 3 | FN nn 3 | luat FN 3
+    Anatum huan som kiem muon TET: tap huan 127 (78 khang) | tap kiem 88 (68 khang) | goi khang 67 | FN vuot 1 | FN nn 1 | luat FN 1
+
+====================================================================================================
+(h) nguong THAT THA: chon nguong F1 cao nhat tren mot nua tap kiem, doc FN tren nua kia (200 lan chia)
+  FN nhanh vuot voi nguong that tha: trung binh 63.6 (tu 51 toi 81); nguong than cach goc 39, de y hoa 41; o 0,5 la 288
+  FN nhanh ngau nhien voi nguong that tha: trung binh 69.9 (tu 57 toi 91); o 0,5 la 45
+  khoang cach voi nguong that tha o CA hai nhanh: trung binh -0.0055 (phan vi 2,5 va 97,5: -0.0191; +0.0104) -> xoa 102.6%
+  khoang cach neu chi nhanh vuot duoc sua nguong (so voi nhanh ngau nhien o 0,5): trung binh +0.0161 -> xoa 92.3%
+
+====================================================================================================
+(i) bo gen khang duy nhat cua nua muon Anatum
+  bo gen: ['28901.22971'] | nhan AMP [np.float64(1.0)] TET [np.float64(1.0)] | ho gene mang: ['aac', 'aph', 'blaCTX-M', 'floR', 'qnr', 'sul', 'tet']
+  bo no di (tap huan nua muon Anatum con mot lop -> hai o Anatum bi loai theo chinh quy tac cua ma): 22 o | (125 - 34) / 989 = +0.0920
+    o bi loai: [('Anatum', 'huan muon kiem som', 'AMP', 129, 0), ('Anatum', 'huan muon kiem som', 'TET', 129, 0)]
+  => 0,2109 hay 0,0920 la do MOT bo gen (nam 2017) quyet dinh
+
+====================================================================================================
+(j) AXO va FOX cua Heidelberg la cung mot o (nhan trung nhau 343 tren 343): dem mot lan
+  bo o FOX cua Heidelberg: 22 o | (275 - 45) / 1118 = +0.2057
+
+====================================================================================================
+Cac cap khoa sap vao nhau neu doc bang float: co phai cung mot bo gen khong
+  ['108619.17', '108619.170'] serovar ['Newport', 'Newport'] nam [np.float64(2013.0), np.float64(2012.0)] cung ho gene: True
+  ['149539.350', '149539.3500'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: True
+  ['149539.349', '149539.3490'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: True
+  ['149539.351', '149539.3510'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['149539.352', '149539.3520'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['149539.353', '149539.3530'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['149539.354', '149539.3540'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['149539.355', '149539.3550'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['149539.356', '149539.3560'] serovar ['Enteritidis', 'Enteritidis'] nam [np.float64(2013.0), np.float64(2017.0)] cung ho gene: False
+  ['108619.18', '108619.180'] serovar ['Newport', 'Newport'] nam [np.float64(2013.0), np.float64(2013.0)] cung ho gene: True
+  ['58712.8', '58712.80'] serovar ['Anatum', 'Anatum'] nam [np.float64(2012.0), np.float64(2012.0)] cung ho gene: False
+  ['58712.9', '58712.90'] serovar ['Anatum', 'Anatum'] nam [np.float64(2011.0), np.float64(2013.0)] cung ho gene: True

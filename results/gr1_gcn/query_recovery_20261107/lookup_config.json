@@ -1,0 +1,61 @@
+{
+  "plan_sha256": "874bee7690bc50920cdaa43fdb4da6072d44fb7c224a83afedfcda607b33fc62",
+  "script_sha256": "6427e3bf7264867ed6aecb5c845a80acd2bb2b97bce8ff6099cc2cdc56bbc6e4",
+  "gff_parser_sha256": "2f814a935f656c6cefc32f13a3690e37d56180461378b83333f2ceb6859720cd",
+  "targets": [
+    {
+      "role": "preflight_control",
+      "feature": "GXP82_000609"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "A6S74_07215"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5A31_05305"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5A32_06140"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5A40_19760"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5A41_12850"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5N99_04515"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B5O13_12070"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B6M27_02115"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B7797_19290"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B7J18_04470"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B7S82_03865"
+    },
+    {
+      "role": "fixed_pilot",
+      "feature": "B8136_12075"
+    }
+  ],
+  "selection_uses_phenotype": false,
+  "source_cohort_genomes": 1167
+}

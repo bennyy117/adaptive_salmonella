@@ -1,0 +1,38 @@
+cohort ngoai: 2518 bo gen | thuoc: ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET']
+
+GS1: bo gen co it nhat mot dong khang thuoc: 2518/2518 = 1.0000
+dong CARD: 279071 | yeu to khac nhau: 164 | bo gen co dong CARD: 2518
+
+so cap (thuoc, yeu to) duoc kiem: 289 | so thuoc co tu 5 bo gen khang khong mang gene danh muc: 4
+nguong Bonferroni: 1.730e-04 | so cap vuot: 0
+
+muoi cap co p nho nhat:
+thuoc                                                                                                                            yeu_to  khang_co  khang  nhay_co  nhay  ti_le_khang  ti_le_nhay        p  vuot
+  TET                                                    Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein         5     19      105  1226     0.263158    0.085644 0.020898 False
+  AMP                                                              Transcriptional regulator of catabolic arginine decarboxylase (adiA)         7     11      822  1587     0.636364    0.517958 0.317674 False
+  AXO                                                              Transcriptional regulator of catabolic arginine decarboxylase (adiA)         6      8      981  1603     0.750000    0.611978 0.341928 False
+  TET Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK        19     19     1168  1226     1.000000    0.952692 0.401237 False
+  TET                                                                                          Multidrug efflux pump EmrD (of MFS type)        14     19      845  1226     0.736842    0.689233 0.434917 False
+  TET                                                                                                    Spermidine export protein MdtI        19     19     1174  1226     1.000000    0.957586 0.441900 False
+  TET                                                                                                    Spermidine export protein MdtJ        19     19     1174  1226     1.000000    0.957586 0.441900 False
+  TET                                                                                          D-alanine--D-alanine ligase (EC 6.3.2.4)        19     19     1174  1226     1.000000    0.957586 0.441900 False
+  TET                                                              Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129)        19     19     1175  1226     1.000000    0.958401 0.449046 False
+  TET                                                                                                          Carbon storage regulator        19     19     1175  1226     1.000000    0.958401 0.449046 False
+
+muoi yeu to co chenh ti le lon nhat:
+thuoc                                                                                                                            yeu_to  ti_le_khang  ti_le_nhay    chenh        p
+  TET                                                    Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein     0.263158    0.085644 0.177514 0.020898
+  AXO                                                              Transcriptional regulator of catabolic arginine decarboxylase (adiA)     0.750000    0.611978 0.138022 0.341928
+  AMP                                                              Transcriptional regulator of catabolic arginine decarboxylase (adiA)     0.636364    0.517958 0.118405 0.317674
+  TET                                                                                          Multidrug efflux pump EmrD (of MFS type)     0.736842    0.689233 0.047609 0.434917
+  TET Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK     1.000000    0.952692 0.047308 0.401237
+  TET                                                                                                    Spermidine export protein MdtI     1.000000    0.957586 0.042414 0.441900
+  TET                                                                                                    Spermidine export protein MdtJ     1.000000    0.957586 0.042414 0.441900
+  TET                                                                                          D-alanine--D-alanine ligase (EC 6.3.2.4)     1.000000    0.957586 0.042414 0.441900
+  AMP Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK     1.000000    0.957782 0.042218 0.623341
+  TET                                                              Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129)     1.000000    0.958401 0.041599 0.449046
+
+GS4: trong muoi yeu to ay, so yeu to la gene mac phai cua lop thuoc: 1
+   TET | Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+
+TONG KET: {'GS1': 'DAT', 'GS2': 'DAT', 'GS3': 'DAT', 'GS4': 'TRUOT'}

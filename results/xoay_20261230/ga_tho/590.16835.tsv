@@ -1,0 +1,26 @@
+run_accession	study_accession	sample_accession	serovar	serotype	strain	scientific_name	library_name	bo_gen	vai_tro	luot_goc
+SRR3932878	PRJNA321349	SAMN04992724				human metagenome	9	590.16835	lech	SRR3932887
+SRR3932883	PRJNA292661	SAMN05416377	Typhimurium var. 5-		CVM N55848	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N55848	590.16835	lech	SRR3932887
+SRR3932887	PRJNA292661	SAMN05416381	Saintpaul		CVM N55863	Salmonella enterica subsp. enterica serovar Saintpaul	CVM N55863	590.16835	lech	SRR3932887
+SRR3932890	PRJNA292661	SAMN05416384	Typhimurium var. 5-		CVM N55868	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N55868	590.16835	lech	SRR3932887
+SRR3932898	PRJNA292661	SAMN05416392	Typhimurium var. 5-		CVM N56238	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56238	590.16835	lech	SRR3932887
+SRR3932899	PRJNA292661	SAMN05416393	Typhimurium var. 5-		CVM N56239	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56239	590.16835	lech	SRR3932887
+SRR3932875	PRJNA321349	SAMN04992776				human metagenome	61	590.16835	lech	SRR3932887
+SRR3932884	PRJNA292661	SAMN05416378	Hadar		CVM N55850	Salmonella enterica subsp. enterica serovar Hadar	CVM N55850	590.16835	lech	SRR3932887
+SRR3932885	PRJNA292661	SAMN05416379	Typhimurium var. 5-		CVM N55859	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N55859	590.16835	lech	SRR3932887
+SRR3932886	PRJNA292661	SAMN05416380	Heidelberg		CVM N55860	Salmonella enterica subsp. enterica serovar Heidelberg	CVM N55860	590.16835	lech	SRR3932887
+SRR3932893	PRJNA292661	SAMN05416387	Enteritidis		CVM N56229	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N56229	590.16835	lech	SRR3932887
+SRR3932896	PRJNA292661	SAMN05416390	Typhimurium var. 5-		CVM N56235	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56235	590.16835	lech	SRR3932887
+SRR3932897	PRJNA292661	SAMN05416391	Typhimurium var. 5-		CVM N56236	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56236	590.16835	lech	SRR3932887
+SRR3932876	PRJNA321349	SAMN04992777				human metagenome	62	590.16835	lech	SRR3932887
+SRR3932880	PRJNA292661	SAMN05416374	Muenchen		CVM N55844	Salmonella enterica subsp. enterica serovar Muenchen	CVM N55844	590.16835	lech	SRR3932887
+SRR3932889	PRJNA292661	SAMN05416383	Enteritidis		CVM N55867	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55867	590.16835	lech	SRR3932887
+SRR3932879	PRJNA321349	SAMN04992725				human metagenome	10	590.16835	lech	SRR3932887
+SRR3932882	PRJNA292661	SAMN05416376	Enteritidis		CVM N55847	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55847	590.16835	lech	SRR3932887
+SRR3932891	PRJNA292661	SAMN05416385	Typhimurium var. 5-		CVM N56227	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56227	590.16835	lech	SRR3932887
+SRR3932892	PRJNA292661	SAMN05416386	Typhimurium var. 5-		CVM N56228	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56228	590.16835	lech	SRR3932887
+SRR3932894	PRJNA292661	SAMN05416388	Typhimurium var. 5-		CVM N56230	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56230	590.16835	lech	SRR3932887
+SRR3932895	PRJNA292661	SAMN05416389	Typhimurium var. 5-		CVM N56231	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N56231	590.16835	lech	SRR3932887
+SRR3932881	PRJNA292661	SAMN05416375	Typhimurium var. 5-		CVM N55846	Salmonella enterica subsp. enterica serovar Typhimurium var. 5-	CVM N55846	590.16835	lech	SRR3932887
+SRR3932877	PRJNA321349	SAMN04992723				human metagenome	8	590.16835	lech	SRR3932887
+SRR3932888	PRJNA292661	SAMN05416382	Enteritidis		CVM N55864	Salmonella enterica subsp. enterica serovar Enteritidis	CVM N55864	590.16835	lech	SRR3932887

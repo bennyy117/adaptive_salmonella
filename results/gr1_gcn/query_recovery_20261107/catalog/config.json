@@ -1,0 +1,21 @@
+{
+  "plan_sha256": "b0aaadbce749d8e33a3b31cec32c62a487a46c7cf9819f75f504154727d29900",
+  "script_sha256": "f2bb8de07d3430b725c276d26d4454b24a4309240f43f09350b7efb8c91f1f43",
+  "database_version": "2026-10-29.1",
+  "diamond_version": "diamond version 2.2.8",
+  "diamond_sha256": "36b7b88ddcc8c1318a77283b4e95e2dad4ff9fe1d6966b3c9f8b29512eb1aff4",
+  "input_query_sha256": "21d08eb72f1957ae2a251c6460f0f956941698d21a1cd5895a88d7869d1c2a72",
+  "query_catalog_sha256": "2a4acb8a02a08af84047bf0348f39b4deacacce0241dac19ad9b23e0b4f98489",
+  "database_download_sha256": "94c4294afa1276fe9ea83cc9becd86faf5604637629844916de23e0730bc0a5a",
+  "search_fasta_sha256": "0a8221459fcdf3f6688c897bae3cd7eef58bf70a7a7d3b849bbcd0fbf6e81c76",
+  "identity": 95,
+  "query_coverage": 90,
+  "subject_coverage": 90,
+  "evalue": 1e-10,
+  "seed": 20261107,
+  "positive_reference_id": "ref000059",
+  "positive_reference_accession": "AAA74436.1",
+  "negative_sequences_unchanged": [],
+  "labels_used": false,
+  "executable_amrfinder_run": false
+}

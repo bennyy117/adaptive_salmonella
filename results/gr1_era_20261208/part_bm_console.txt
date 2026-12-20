@@ -1,0 +1,73 @@
+1167 bo gen | cot 4073 | luat goi duong: AMP 189, AUG 67, AXO 71, CHL 112, FIS 205, FOX 67, TET 190
+
+============================== o sai gop bay thuoc
+                                         R  FN  FP  sai  bo_sot
+nhanh        thoi_ky cach                                      
+khac thoi ky cu      1 luat mot minh   413  29   5   34  0.0702
+                     2 cong diem       413  29   5   34  0.0702
+                     3 chi lat o nhay  413  29   9   38  0.0702
+             moi     1 luat mot minh   508   8   7   15  0.0157
+                     2 cong diem       508  14  11   25  0.0276
+                     3 chi lat o nhay  508   8  15   23  0.0157
+ngau nhien   cu      1 luat mot minh   413  29   5   34  0.0702
+                     2 cong diem       413  30   6   36  0.0726
+             moi     1 luat mot minh   508   8   7   15  0.0157
+                     2 cong diem       508  12   7   19  0.0236
+
+============================== he so cua cot luat khi them vao
+thuoc thoi_ky  he_so_luat  he_so_duong_lon_nhat  luat_lon_nhat  cot_khac_0
+  AMP      cu      9.3145                0.9974           True          63
+  AMP     moi      7.7483                0.9673           True          54
+  AUG      cu      9.0538                1.3621           True          41
+  AUG     moi      3.1171                2.8053           True          38
+  AXO      cu      9.5142                0.6470           True          48
+  AXO     moi      4.7461                1.7931           True          33
+  CHL      cu      8.5721                0.2511           True          28
+  CHL     moi      9.1371                0.6191           True          45
+  FIS      cu      7.7074                0.8504           True          49
+  FIS     moi      7.3113                1.0952           True          44
+  FOX      cu      8.2015                0.1472           True          26
+  FOX     moi      1.9563                2.9307          False          40
+  TET      cu      8.7303                1.0790           True          69
+  TET     moi      8.3370                1.9738           True          78
+
+============================== AP trung binh bay thuoc
+cach     1 luat mot minh  2 cong diem
+thoi_ky                              
+cu                0.9446       0.9657
+moi               0.9729       0.9819
+
+============================== cham du doan
+BM1 du doan (duoc thong tin tu dot AF): cach cong diem KHONG it o sai hon luat mot minh, vuot thoi ky, thoi ky cu -> 34 so voi 34 -> dat
+BM2 du doan: cung the o nhanh chia ngau nhien -> 36 so voi 34 -> dat
+BM3 du doan: cach chi lat o nhay khong bot qua 5 o sai so voi luat mot minh -> 61 so voi 49 (-12 o) -> dat
+BM4 du doan: phan them AP duoi 0,02 o it nhat mot thoi ky -> cu +0.0211, moi +0.0090 -> dat
+BM5 du doan: voi it nhat mot thuoc, cong diem bot it nhat 3 o sai -> khong thuoc nao -> TRUOT
+BM6 du doan: he so cot luat la he so duong lon nhat o it nhat 5 tren 7 thuoc -> 7 tren 7 (thoi ky cu), 13 tren 14 gop ca hai -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) o sai theo thuoc, vuot thoi ky, thoi ky cu:
+cach   1 luat mot minh  2 cong diem  3 chi lat o nhay
+thuoc                                                
+AMP                 11           11                11
+AUG                  2            2                 2
+AXO                  1            1                 1
+CHL                  2            2                 3
+FIS                  8            8                 8
+FOX                  0            0                 3
+TET                 10           10                10
+
+(b) so o ma cach cong diem doi so voi luat: 12; trong do dung hon 1
+thuoc thoi_ky                           khoa  nhan  luat  cong_diem  dung_hon                                                                                                 allele
+  AMP     moi GCA_018573905.1_PDT001048815.1     0     0          1         0                                                                               aph(3')-Ia qnrS13 tet(A)
+  AUG     moi GCA_006502515.1_PDT000247424.2     1     1          0         0 aadA2 ant(2'')-Ia aph(3')-II blaCARB-2 blaFOX-5 ble catB11 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1
+  AUG     moi GCA_021064445.1_PDT001195228.1     1     1          0         0                                                        aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  AXO     moi GCA_006502515.1_PDT000247424.2     1     1          0         0 aadA2 ant(2'')-Ia aph(3')-II blaCARB-2 blaFOX-5 ble catB11 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1
+  FOX     moi GCA_006502515.1_PDT000247424.2     1     1          0         0 aadA2 ant(2'')-Ia aph(3')-II blaCARB-2 blaFOX-5 ble catB11 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1
+  FOX     moi GCA_021064445.1_PDT001195228.1     1     1          0         0                                                        aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  TET     moi GCA_005809645.1_PDT000412355.1     0     0          1         0                                                                                                 qnrB19
+  TET     moi GCA_006557305.1_PDT000324268.1     0     0          1         0                                                                                                       
+  TET     moi GCA_006575705.1_PDT000316353.1     1     1          0         0                                                        aph(3'')-Ib aph(6)-Id blaCMY-2 floR sul2 tet(A)
+  TET     moi GCA_007078245.1_PDT000250431.2     0     1          0         1                                                         aac(3)-VIa aadA1 blaTEM blaTEM-116 sul1 tet(A)
+  TET     moi GCA_007852445.1_PDT000549859.1     0     0          1         0                                                                                                       
+  TET     moi GCA_008169465.1_PDT000569953.1     0     0          1         0                                                                                                       

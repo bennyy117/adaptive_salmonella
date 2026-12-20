@@ -1,0 +1,10 @@
+FK, phan kham pha ngoai:
+  khong allele True: n 13, trung vi -56096 bp, ngan hon 11, p mot phia 0.0052
+  khong allele False: n 13, trung vi 24544 bp, ngan hon 3, p mot phia 0.9969
+  Mann Whitney hai phia p 0.0018
+FK, phan kham pha noi bo (du lieu dem 26): khong allele n 16, trung vi -11516 bp, ngan hon 13, p mot phia 0.0193
+nhieu lop, noi bo: 17 bo gen, tu 2 lop 9, tu 3 lop 3, lon nhat 7 thuoc 4 lop
+nhieu lop, ngoai: 11 bo gen, tu 2 lop 5, tu 3 lop 2, lon nhat 5 thuoc 3 lop
+dem 34: 20 du doan, 20 phep thu that, 7 truot, tin tb 62.6, truot ky vong 7.5
+dem 2 toi 34: 552 phep thu that, 175 truot
+do phu ho trong luat o doi chung duong noi bo: thap nhat 0.83, cao nhat 2.61 (xem part_fg_fh_fj_console.txt)

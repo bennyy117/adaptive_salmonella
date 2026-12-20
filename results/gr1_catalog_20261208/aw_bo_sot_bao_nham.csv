@@ -1,0 +1,141 @@
+thuoc,loai,key,serovar,nguon,allele
+TIO,bao nham,590.14940,Saintpaul,MIC,blaCMY-2
+TIO,bao nham,590.14659,Enteritidis,MIC,blaCMY-2
+TIO,bao nham,590.12893,Heidelberg,MIC,blaCMY-2
+TIO,bao nham,58712.65,Anatum,chu,blaSHV-12
+TIO,bo sot,590.12278,Infantis,MIC,aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+TIO,bo sot,590.14838,Enteritidis,MIC,khong allele
+CTX,bao nham,28901.24543,Infantis,chu,blaCTX-M-55
+SXT,bao nham,590.14245,Infantis,MIC,dfrA51
+SXT,bao nham,590.12193,Anatum,MIC,dfrA51
+SXT,bao nham,590.13761,Heidelberg,MIC,dfrA1
+SXT,bao nham,590.12459,Anatum,MIC,dfrA51
+SXT,bao nham,590.12408,Anatum,MIC,dfrA51
+SXT,bao nham,590.12579,Anatum,MIC,dfrA14
+SXT,bao nham,590.13541,Montevideo,MIC,dfrA51
+SXT,bao nham,590.14465,Infantis,MIC,dfrB3
+SXT,bao nham,595.68,Infantis,chu,dfrA14
+SXT,bao nham,58712.83,Anatum,chu,dfrA51
+SXT,bo sot,590.12278,Infantis,MIC,aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+TMP,bao nham,595.102,Infantis,chu,dfrA14
+TMP,bao nham,595.104,Infantis,chu,dfrA14
+TMP,bao nham,595.105,Infantis,chu,dfrA14
+TMP,bao nham,595.111,Infantis,chu,dfrA14
+TMP,bao nham,28901.2717,Infantis,chu,dfrA14
+AZM,bao nham,28901.823,Newport,chu,mph(E) msr(E)
+AZM,bao nham,611.75,Heidelberg,chu,estX-3
+AZM,bao nham,590.13103,Heidelberg,MIC,estX-3
+AZM,bao nham,590.13088,Heidelberg,MIC,estX-3
+AZM,bao nham,28901.8295,Newport,chu,acrB_R717L
+AZM,bao nham,58712.78,Anatum,chu,ere(A)
+AZM,bao nham,58712.97,Anatum,chu,ere(A)
+KAN,bao nham,595.102,Infantis,chu,aph(3')-Ia
+KAN,bao nham,595.105,Infantis,chu,aph(3')-Ia
+KAN,bao nham,595.111,Infantis,chu,aph(3')-Ia
+KAN,bo sot,590.16884,Montevideo,MIC,aac(6')-Ib4 aadA1
+KAN,bo sot,192955.369,Kentucky,chu,aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+STR,bao nham,611.16,Heidelberg,chu,aadA1
+STR,bao nham,611.31,Heidelberg,chu,aadA1
+STR,bao nham,611.32,Heidelberg,chu,aadA1
+STR,bao nham,611.33,Heidelberg,chu,aadA2
+STR,bao nham,611.36,Heidelberg,chu,aadA2
+STR,bao nham,611.49,Heidelberg,chu,aadA2
+STR,bao nham,192955.93,Kentucky,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,595.40,Infantis,chu,aadA1
+STR,bao nham,28901.8380,Infantis,chu,aadA1
+STR,bao nham,28901.9101,Montevideo,chu,aadA1
+STR,bao nham,590.13761,Heidelberg,MIC,aadA1
+STR,bao nham,590.12278,Infantis,MIC,aadA1
+STR,bao nham,590.12303,Kentucky,MIC,aph(3'')-Ib aph(6)-Id
+STR,bao nham,590.12450,Montevideo,MIC,aadA1
+STR,bao nham,28901.766,Infantis,chu,aadA1
+STR,bao nham,28901.814,Infantis,chu,aadA1
+STR,bao nham,611.70,Heidelberg,chu,aadA1
+STR,bao nham,611.71,Heidelberg,chu,aadA1
+STR,bao nham,611.72,Heidelberg,chu,aadA1
+STR,bao nham,611.77,Heidelberg,chu,aadA1
+STR,bao nham,192955.119,Kentucky,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,590.12487,Kentucky,MIC,aph(3'')-Ib aph(6)-Id
+STR,bao nham,590.13649,Kentucky,MIC,aph(3'')-Ib aph(6)-Id
+STR,bao nham,28901.8897,Montevideo,chu,aadA1
+STR,bao nham,595.99,Infantis,chu,aadA1
+STR,bao nham,595.100,Infantis,chu,aadA1
+STR,bao nham,595.101,Infantis,chu,aadA1
+STR,bao nham,595.103,Infantis,chu,aadA1
+STR,bao nham,595.104,Infantis,chu,aadA1
+STR,bao nham,595.106,Infantis,chu,aadA1
+STR,bao nham,595.107,Infantis,chu,aadA1
+STR,bao nham,595.112,Infantis,chu,aadA1
+STR,bao nham,595.114,Infantis,chu,aadA1
+STR,bao nham,595.115,Infantis,chu,aadA1
+STR,bao nham,595.118,Infantis,chu,aadA1
+STR,bao nham,595.122,Infantis,chu,aadA1
+STR,bao nham,28901.2717,Infantis,chu,aadA1
+STR,bao nham,149539.3518,Enteritidis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,149539.3525,Enteritidis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,149539.3553,Enteritidis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,149539.3548,Enteritidis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,149539.3502,Enteritidis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,595.150,Infantis,chu,aph(3'')-Ib aph(6)-Id
+STR,bao nham,58712.65,Anatum,chu,aadA2 aph(3'')-Ib aph(6)-Id
+STR,bao nham,28901.22133,Infantis,chu,aadA1
+STR,bao nham,28901.23254,Infantis,chu,aadA1
+STR,bao nham,28901.21726,Infantis,chu,aadA1
+STR,bao nham,28901.23069,Infantis,chu,aadA1
+STR,bao nham,28901.23478,Infantis,chu,aadA1
+STR,bao nham,28901.23704,Infantis,chu,aadA1
+STR,bao nham,28901.23640,Infantis,chu,aadA1
+STR,bao nham,28901.22449,Infantis,chu,aadA1
+STR,bao nham,28901.24282,Infantis,chu,aadA1
+STR,bao nham,28901.22761,Infantis,chu,aadA1
+STR,bao nham,28901.22471,Infantis,chu,aadA1
+STR,bao nham,28901.22512,Infantis,chu,aadA1
+STR,bo sot,590.14228,Heidelberg,MIC,fosA7
+STR,bo sot,590.12650,Kentucky,MIC,mcr-9.1 tet(B)
+STR,bo sot,590.12504,Montevideo,MIC,fosA7
+STR,bo sot,590.12540,Anatum,MIC,khong allele
+STR,bo sot,590.12315,Anatum,MIC,tet(C)
+STR,bo sot,590.12333,Montevideo,MIC,fosA7
+STR,bo sot,590.12459,Anatum,MIC,dfrA51
+STR,bo sot,590.12239,Anatum,MIC,khong allele
+STR,bo sot,590.12581,Kentucky,MIC,khong allele
+STR,bo sot,590.12579,Anatum,MIC,dfrA14
+STR,bo sot,590.12437,Anatum,MIC,khong allele
+STR,bo sot,58712.9,Anatum,chu,khong allele
+STR,bo sot,590.13727,Anatum,MIC,khong allele
+STR,bo sot,590.12340,Anatum,MIC,khong allele
+STR,bo sot,590.12341,Anatum,MIC,tet(C)
+STR,bo sot,590.12572,Montevideo,MIC,fosA7
+STR,bo sot,590.13551,Kentucky,MIC,blaCMY-2
+STR,bo sot,590.12553,Anatum,MIC,khong allele
+STR,bo sot,590.12516,Anatum,MIC,tet(C)
+STR,bo sot,590.12643,Heidelberg,MIC,khong allele
+STR,bo sot,590.16068,Enteritidis,MIC,khong allele
+STR,bo sot,590.13639,Montevideo,MIC,khong allele
+STR,bo sot,590.16726,Anatum,MIC,tet(C)
+STR,bo sot,590.12900,Saintpaul,MIC,khong allele
+STR,bo sot,590.12902,Kentucky,MIC,fosA7
+STR,bo sot,590.14011,Saintpaul,MIC,blaCMY-2
+STR,bo sot,149539.883,Enteritidis,chu,khong allele
+STR,bo sot,149539.884,Enteritidis,chu,khong allele
+STR,bo sot,149539.886,Enteritidis,chu,khong allele
+STR,bo sot,58712.82,Anatum,chu,dfrA51
+STR,bo sot,58712.71,Anatum,chu,khong allele
+STR,bo sot,192955.203,Kentucky,chu,khong allele
+STR,bo sot,108619.181,Newport,chu,khong allele
+SPT,bo sot,192955.369,Kentucky,chu,aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+SPT,bo sot,28901.22133,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.21952,Infantis,chu,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23313,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23676,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23254,Infantis,chu,aadA1 aph(3')-Ia dfrA14 gyrA_D87G sul1 tet(A)
+SPT,bo sot,28901.21726,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23069,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23478,Infantis,chu,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23704,Infantis,chu,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.23640,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.22449,Infantis,chu,aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 fosA3 gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.24282,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.22761,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)
+SPT,bo sot,28901.22471,Infantis,chu,aadA1 gyrA_S83Y sul1 tet(A)
+SPT,bo sot,28901.22512,Infantis,chu,aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 floR gyrA_D87Y sul1 tet(A)

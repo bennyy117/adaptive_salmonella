@@ -1,0 +1,26 @@
+mean validation BCE per rung:
+  M1_norm        0.1568
+  M2_moments     0.1618
+  A1_M2_noedge   0.1685
+  M3_weighted    0.1697
+  A2_M3_noedge   0.1879
+  M0_native      0.2501
+selected by the frozen rule: M1_norm
+
+/Users/nloan/Downloads/salmonella/code/gr1_readout/readout_model.py:103: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
+  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
+     rung drug   n  n_pos    bce  auroc  average_precision  f1_050  recall_050  precision_050  vme_050  me_050  f1_prior  recall_prior  max_probability
+M0_native  AMP 234     40 0.3600 0.7891             0.5429  0.3462      0.2250         0.7500   0.7750  0.0155    0.6250        0.6250           0.5234
+M0_native  AUG 234     28 0.2633 0.8346             0.5355  0.1250      0.0714         0.5000   0.9286  0.0097    0.5169        0.8214           0.5010
+M0_native  AXO 234     14 0.2257 0.6692             0.0937  0.0000      0.0000         0.0000   1.0000  0.0000    0.1967        0.8571           0.0675
+M0_native  CHL 234     25 0.2865 0.8478             0.5106  0.0000      0.0000         0.0000   1.0000  0.0000    0.5000        0.7600           0.4344
+M0_native  FOX 234     14 0.2191 0.6494             0.1105  0.0000      0.0000         0.0000   1.0000  0.0000    0.1552        0.6429           0.1522
+  M1_norm  AMP 234     40 0.3130 0.8937             0.7350  0.7143      0.6250         0.8333   0.3750  0.0258    0.7013        0.6750           0.9965
+  M1_norm  AUG 234     28 0.2223 0.9003             0.5974  0.6538      0.6071         0.7083   0.3929  0.0340    0.6486        0.8571           0.9763
+  M1_norm  AXO 234     14 0.1075 0.9435             0.7999  0.7879      0.9286         0.6842   0.0714  0.0273    0.4262        0.9286           0.8657
+  M1_norm  CHL 234     25 0.2111 0.9163             0.6342  0.7660      0.7200         0.8182   0.2800  0.0191    0.6129        0.7600           0.9998
+  M1_norm  FOX 234     14 0.1588 0.8305             0.5132  0.4615      0.4286         0.5000   0.5714  0.0273    0.4500        0.6429           0.7561
+
+M0_native: mean test F1 0.0942, mean AP 0.3586, mean recall 0.0593
+
+M1_norm: mean test F1 0.6767, mean AP 0.6559, mean recall 0.6619

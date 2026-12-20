@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Từ đêm 1 tới nay, giải thích dễ hiểu</title>
+<style>
+  @page { size: A4; margin: 16mm 17mm 16mm 17mm; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: Arial, "Segoe UI", sans-serif; color: #191919; background: #ffffff;
+         font-size: 11pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 22pt; line-height: 1.2; margin: 0 0 4pt 0; }
+  h2 { font-size: 15pt; margin: 16pt 0 6pt 0; break-after: avoid; }
+  p { margin: 0 0 7pt 0; }
+  ul, ol { margin: 0 0 7pt 0; padding-left: 17pt; }
+  li { margin-bottom: 3pt; }
+  .phu { color: #666666; font-size: 10pt; }
+  .hop { border: 1.2pt solid #191919; padding: 9pt 13pt; margin: 9pt 0 11pt 0; break-inside: avoid; }
+  .hop h3 { font-size: 12.5pt; margin: 0 0 5pt 0; }
+  .hop ol, .hop ul { margin: 0; }
+  .chang { border-left: 3.5pt solid #191919; padding: 2pt 0 2pt 11pt; margin: 10pt 0 12pt 0; }
+  .chang h3 { break-after: avoid; }
+  li { break-inside: avoid; }
+  .chang h3 { font-size: 12.5pt; margin: 0 0 3pt 0; }
+  .chang .hoi { margin: 0 0 3pt 0; }
+  .chang ul { margin: 2pt 0 0 0; }
+  .moc { border: 1.2pt dashed #191919; padding: 8pt 12pt; margin: 10pt 0 12pt 0; break-inside: avoid; }
+  .moc h3 { font-size: 12.5pt; margin: 0 0 4pt 0; }
+  table { border-collapse: collapse; width: 100%; margin: 6pt 0 11pt 0; font-size: 10.5pt; }
+  tr { break-inside: avoid; }
+  th, td { text-align: left; vertical-align: top; padding: 5pt 7pt; border-bottom: 0.8pt solid #cccccc; }
+  th { border-bottom: 1.2pt solid #191919; }
+  figure { margin: 8pt 0 11pt 0; break-inside: avoid; }
+  figure img { width: 84%; display: block; margin: 0 auto; }
+  figcaption { color: #666666; font-size: 9.5pt; margin-top: 4pt; }
+</style>
+</head>
+<body>
+
+<h1>Từ đêm 1 tới nay: dự án đã làm gì</h1>
+<p class="phu">Giải thích dễ hiểu, không cần biết thống kê. Tình trạng lúc 23:45 ngày 12/12/2026. Mỗi "đêm" là một vòng nghiên cứu có
+dự đoán viết trước, không phải một đêm thật; dự án đã đi qua 63 vòng như thế.</p>
+
+<div class="hop">
+  <h3>Đọc trong một phút</h3>
+  <ol>
+    <li>Dự án bắt đầu từ <b>đồ án GR1</b>: một mô hình mạng đồ thị (GCN) đoán vi khuẩn Salmonella có kháng thuốc hay không, chỉ từ bộ gen.</li>
+    <li>Hai mươi lăm đêm đầu cho thấy: mô hình ấy <b>không hơn một bảng tra gen đơn giản</b>. Bảng tra đã đúng khoảng 99%.</li>
+    <li>Nên câu hỏi đổi thành: <b>1% sai còn lại là gì?</b> Không phải nhiễu đo, cũng không phải phần mềm đánh rơi gen.</li>
+    <li>Đọc thẳng ADN gốc: ở <b>74 trên 86</b> ca "bỏ sót", gen kháng vắng hẳn trong chính ADN đã đọc. Nhiều khả năng ống đem đọc ADN và
+        ống đem thử thuốc không phải cùng một con vi khuẩn.</li>
+    <li>Bắt được tận tay một lần: <b>13 lượt giải trình tự</b> của một lô năm 2012 bị lệch đi một vị trí, và em đoán trước trúng hai bộ gen
+        chưa mở.</li>
+    <li>Ra ngoài, trong <b>24.002 bộ gen công khai</b>: hiện tượng có thật nhưng nhỏ, khoảng 2% số ca sai, và khoảng sai số chạm tới không.</li>
+    <li>Mỗi vòng đều viết dự đoán trước khi xem dữ liệu: <b>724 lần thử, sai 227 lần</b>, và lần sai nào cũng được giữ lại.</li>
+    <li>Kết quả: <b>một bản thảo bài báo</b> nhắm tạp chí Q1 đã gần xong.</li>
+  </ol>
+</div>
+
+<h2>1. Dữ liệu dùng trong dự án</h2>
+<ul>
+  <li><b>Cohort nội bộ:</b> 1.167 bộ gen Salmonella Typhimurium của chương trình giám sát NARMS (Mỹ), các năm 2015 tới 2022. Bộ gen nào
+      cũng có kết quả thử thuốc thật của phòng thí nghiệm.</li>
+  <li><b>Cohort ngoài:</b> 2.518 bộ gen của tám serovar (tám "loại" Salmonella) từ cơ sở dữ liệu công khai BV-BRC.</li>
+  <li><b>Bảy thuốc chính:</b> ampicillin, amoxicillin clavulanate, ceftriaxone, chloramphenicol, sulfisoxazole, cefoxitin, tetracycline.</li>
+  <li><b>Về sau thêm:</b> ADN gốc (đọc thô) đọc trực tiếp từ kho công khai ENA, và 24.002 bộ gen công khai có kết quả thử thuốc.</li>
+</ul>
+
+<h2>2. Dự án đi qua bảy chặng</h2>
+
+<div class="chang">
+  <h3>Chặng 0. Trước đêm 1: đồ án GR1</h3>
+  <p class="hoi">Một mô hình học sâu trên đồ thị gen (GCN) đoán kháng thuốc từ bộ gen, cùng vài thử nghiệm đầu tiên. Lúc ấy chưa biết mô
+  hình có hơn cách làm đơn giản hay không.</p>
+</div>
+
+<div class="chang">
+  <h3>Chặng 1. Đêm 1 tới 25: mô hình hay bảng tra?</h3>
+  <p class="hoi"><b>Câu hỏi:</b> mô hình học có hơn một bảng tra kiểu "có gen X thì kháng thuốc Y" không?</p>
+  <ul>
+    <li><b>Ngay đêm 1:</b> bảng tra có 4 dòng sai. Ví dụ gen kháng streptomycin bị tính là gen kháng gentamicin, nên 229 bộ gen bị gọi oan là
+        kháng. Sửa 4 dòng ấy thì <b>84%</b> phần "hơn" của mô hình biến mất.</li>
+    <li><b>Đêm 17:</b> mô hình GCN mà em tưởng là của bài báo gốc thật ra là GCN của đồ án GR1. Em đính chính.</li>
+    <li><b>Đêm 20:</b> bản GCN đã công bố có đầu ra bị "sụp"; sửa lại thì nó xếp hạng tốt hơn, nhưng vẫn không hơn bảng tra.</li>
+    <li><b>Đêm 23:</b> em cố tấn công bảng tra mà nó vẫn đứng. Kết luận: không mô hình học nào em thử hơn được bảng tra.</li>
+  </ul>
+</div>
+
+<div class="chang">
+  <h3>Chặng 2. Đêm 26 tới 33: phần sai còn lại trông ra sao?</h3>
+  <ul>
+    <li><b>Không phải nhiễu đo.</b> Hai con vi khuẩn có gen kháng y hệt nhau mà kết quả thử khác nhau thì cách nhau từ hai bậc nồng độ thuốc
+        trở lên ở <b>99,93%</b> số cặp, trong khi lặp lại phép thử bình thường chỉ lệch một bậc.</li>
+    <li>Nhiễu đo thật nằm ở <b>dải trung gian</b>, đúng phần mà chương trình giám sát vốn bỏ đi.</li>
+    <li>Ca báo nhầm thường rơi vào bộ gen có <b>tổ hợp gen chưa từng gặp</b>.</li>
+    <li>Có lúc thấy ca bỏ sót có bộ gen ngắn hơn bản sinh đôi của nó, nhưng ở cohort ngoài không lặp lại, nên bài chỉ coi là quan sát phụ.</li>
+  </ul>
+</div>
+
+<div class="moc">
+  <h3>Chỗ sai lớn nhất của cả dự án, phát hiện sau đêm 33</h3>
+  <p>Em dựng một "phép kiểm tra lại" suốt mười đêm mà <b>không một lần</b> so với cách chuẩn: chương trình NARMS vốn đã thử lại <b>mọi</b>
+  ca lệch giữa gen và kết quả thử thuốc. So vào thì cách chuẩn bắt được hết, còn phép của em chỉ bắt được 6 trên 15 ca ở cohort nội bộ. Một buổi đọc tài liệu
+  là đủ thấy điều ấy, và lẽ ra phải đọc sớm hơn. Từ đó dự án <b>đổi hướng</b>: phần mới không phải một công cụ, mà là việc mổ xẻ phần sai
+  còn lại.</p>
+</div>
+
+<div class="chang">
+  <h3>Chặng 3. Đêm 34 tới 39: nhìn thẳng vào ADN gốc</h3>
+  <p class="hoi"><b>Câu hỏi:</b> khi máy "bỏ sót", gen kháng có thật sự vắng, hay phần mềm đánh rơi?</p>
+  <ul>
+    <li><b>74 trên 86</b> ca bỏ sót: gen kháng của nhóm thuốc ấy vắng hẳn trong ADN gốc, không còn cả vết.</li>
+    <li><b>66 trên 77</b> ca báo nhầm: gen có mặt đầy đủ trong ADN, tức là phần mềm không gọi nhầm.</li>
+    <li>Không thấy dấu hiệu ADN loài khác lẫn vào.</li>
+    <li>Không thấy mẫu lưu trữ lâu rơi gen dần. Nhưng phép này không bắt được trường hợp rơi hẳn, và bài nay nói rõ điều đó.</li>
+  </ul>
+</div>
+
+<div class="chang">
+  <h3>Chặng 4. Đêm 40 tới 45: bắt tận tay</h3>
+  <ul>
+    <li>Bản ghi mà bộ gen "trái" với tên loại ghi trên hồ sơ có ca sai <b>dày gấp bảy</b>.</li>
+    <li>Trong một lô năm 2012, <b>13 lượt giải trình tự liên tiếp bị lệch đi một vị trí</b>: bộ gen của lượt này khớp hồ sơ của lượt kế
+        tiếp. Em đoán trước trúng hai bộ gen chưa mở, và kết quả thử thuốc cũng đi theo đúng phép lệch ấy.</li>
+    <li>Có <b>hai kiểu lỗi hồ sơ</b>: chỉ tráo tên loại (vô hại), và lệch bộ gen (gây ca sai).</li>
+  </ul>
+</div>
+
+<div class="chang">
+  <h3>Chặng 5. Đêm 46 tới 57: ra cả dữ liệu công khai</h3>
+  <ul>
+    <li>Quét <b>24.002</b> bộ gen: tìm thêm vài chỗ lệch ở những dự án khác.</li>
+    <li>Ngoài hai cohort, bản ghi lệch tên loại có ca sai <b>22,2%</b>, so với 13,0% ở bản ghi bình thường.</li>
+    <li>Nhưng <b>phần lớn bản ghi lệch chỉ là nhãn sai vô hại</b>: bộ gen khớp kết quả thử của chính nó 478 lần, khớp của hàng xóm 97 lần.</li>
+    <li>Phép tìm gen của bài khớp một chú giải độc lập ở <b>3.666 trên 3.668</b> ô.</li>
+    <li>Chặng này em đoán sai nhiều nhất (47%): dữ liệu công khai khó hơn em nghĩ.</li>
+  </ul>
+</div>
+
+<div class="chang">
+  <h3>Chặng 6. Đêm 58 tới 63: trả lời trước câu hỏi của người phản biện</h3>
+  <ul>
+    <li>Không thấy cơ chế ẩn nào trong một chú giải rộng hơn nhiều (CARD).</li>
+    <li>Dấu hiệu "lệch tên loại" không phải chỉ là cách đếm gen gián tiếp.</li>
+    <li>So trong cùng một dự án: liên hệ vẫn còn, nhưng là vài sự cố, không phải một tỉ lệ chung.</li>
+    <li>So trong cùng vùng gửi mẫu: không phải một phòng thí nghiệm gây ra tất cả.</li>
+    <li>Con số 2% nay có khoảng sai số, và khoảng ấy chạm tới không.</li>
+    <li>Đang chạy: đọc ADN ở mức protein, để tìm gen kháng "họ hàng xa" nếu có.</li>
+  </ul>
+</div>
+
+<h2>3. Cách em làm việc, và vì sao tin được</h2>
+<ul>
+  <li><b>Viết dự đoán trước.</b> Mỗi vòng, trước khi chạm dữ liệu, em ghi ra dự đoán, độ tin, và cách chấm. Xong mới chạy.</li>
+  <li><b>Chấm cả cái sai.</b> Lần nào sai cũng ghi lại, không xóa, không đổi ngưỡng cho đẹp.</li>
+</ul>
+
+<figure>
+  <img src="hinh_du_doan.png" alt="Số dự đoán đã chấm ở mỗi chặng, đúng và sai">
+  <figcaption>Mỗi thanh là một chặng: phần xanh là dự đoán đúng, phần cam là dự đoán sai. Nguồn: results/du_doan_tat_ca.csv.</figcaption>
+</figure>
+
+<ul>
+  <li><b>Độ tin vừa phải.</b> Trung bình em ghi độ tin khoảng 61%, và tỉ lệ đúng thật là khoảng 69%. Tức là em biết mình chắc tới đâu, chỉ
+      hơi dè dặt một chút.</li>
+  <li><b>Tính lại độc lập.</b> Một chương trình khác tính lại mọi con số chính, theo đường khác: nay <b>1.277</b> phép kiểm, khớp hết.</li>
+  <li><b>Soát độc lập.</b> Bản thảo đã qua <b>mười một</b> lần soát; lần gần nhất tìm ra 16 lỗi, đã sửa hết.</li>
+  <li><b>Sửa mà không xóa.</b> Tệp cũ có chỗ sai thì em thêm ghi chú đính chính, không âm thầm sửa lại.</li>
+</ul>
+
+<h2>4. Những điều em đã rút lại hoặc nói nhẹ đi</h2>
+<table>
+  <tr><th>Từng nói</th><th>Nay nói</th></tr>
+  <tr><td>Mô hình GCN là của bài báo gốc</td><td>Là GCN của đồ án GR1 (đêm 17)</td></tr>
+  <tr><td>Phép kiểm tra lại của em là cái mới</td><td>Cách chuẩn đã có từ năm 2016 và tốt hơn (sau đêm 33)</td></tr>
+  <tr><td>Bộ gen bị bỏ sót ngắn hơn bản sinh đôi</td><td>Không lặp lại ở cohort ngoài, chỉ còn là quan sát phụ</td></tr>
+  <tr><td>Mẫu lưu trữ không rơi gen</td><td>Không rơi <b>dần</b>; rơi <b>hẳn</b> thì phép thử không bắt được</td></tr>
+  <tr><td>Hai ca được tìm ra mà không ai mách</td><td>Sai: một trong hai ca em đã thấy từ trước (soát lần 11)</td></tr>
+  <tr><td>Khoảng 2 tới 3% số ca sai</td><td>Như vậy, nhưng khoảng sai số chạm tới không (đêm 63)</td></tr>
+</table>
+
+<h2>5. Bài báo đang ở đâu</h2>
+<ul>
+  <li><b>Bản thảo tiếng Anh</b>, nhắm Microbial Genomics hoặc mSystems.</li>
+  <li>Chính văn khoảng <b>7.500 chữ</b>, tóm tắt 246 chữ, <b>45 khẳng định</b> có tệp nguồn, 6 hình.</li>
+  <li><b>Hơn năm mươi bộ slide</b> đã gửi, từ deck 57 tới deck 108.</li>
+  <li><b>Câu chính của bài, nói đơn giản:</b> một phần ca "bỏ sót" là do ống đem đọc ADN và ống đem thử thuốc không phải cùng một con vi
+      khuẩn, chứ không phải sinh học bí ẩn; phần còn lại thì dữ liệu chưa chia được, và bài nói thẳng như vậy.</li>
+</ul>
+
+<div class="hop">
+  <h3>Việc chỉ bạn làm được</h3>
+  <ul>
+    <li><b>Xác nhận từ phòng thí nghiệm.</b> Bạn đã nói không muốn gửi thư hỏi, nên bài tự nói rõ là chưa có xác nhận. Có xác nhận thì bài
+        mạnh hơn nhiều.</li>
+    <li><b>Tên tác giả, đơn vị, nguồn tài trợ</b>, và chọn tạp chí.</li>
+    <li><b>Đưa mã và dữ liệu</b> lên một kho công khai.</li>
+    <li>Nếu muốn: tải cột "mất kháng khi thử lại" của NARMS (cần đăng nhập Dryad).</li>
+    <li>Bật <b>"Keep awake"</b> khi để máy chạy qua đêm; hôm nay máy tắt đột ngột hai lần.</li>
+  </ul>
+</div>
+
+<p class="phu">Chưa commit gì. Tệp chi tiết: results/BAT_DAU_O_DAY_VI.md (đọc theo thứ tự), results/DEM_20261208_VI.md (từng đêm),
+results/SO_CAI_KET_LUAN_VI.md (kết luận nào đang đứng), results/ban_thao_q1/BAN_THAO_GON_EN.md (bản thảo).</p>
+
+</body>
+</html>

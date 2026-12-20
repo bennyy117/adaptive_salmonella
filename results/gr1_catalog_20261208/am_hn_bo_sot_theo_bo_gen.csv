@@ -1,0 +1,34 @@
+nua,genome,serovar,year,n_ho,ho,o_bo_sot,thuoc
+kieu_hinh,58712.82,Anatum,2009.0,1,dfrA,5,AMP AXO CHL FIS TET
+kieu_hinh,58712.80,Anatum,2012.0,0,,4,AMP CHL FIS TET
+kieu_hinh,149539.886,Enteritidis,1977.0,0,,2,AMP TET
+kieu_hinh,149539.895,Enteritidis,1981.0,2,aph blaTEM,2,FIS TET
+kieu_hinh,192955.369,Kentucky,2010.0,7,aac aadA blaTEM gyrA parC sul tet,2,AXO FOX
+kieu_hinh,108619.181,Newport,2013.0,0,,1,FIS
+kieu_hinh,108619.182,Newport,2014.0,0,,1,FIS
+kieu_hinh,28901.823,Newport,2011.0,4,blaFOX mph msr sul,1,AMP
+kieu_hinh,595.150,Infantis,2011.0,3,aph dfrA sul,1,TET
+kieu_hinh,611.83,Heidelberg,2012.0,6,aac aadA aph blaTEM fosA tet,1,FIS
+MIC,590.14838,Enteritidis,2009.0,0,,5,AMP AXO FIS FOX TET
+MIC,590.12278,Infantis,2015.0,7,aac aadA aph floR gyrA sul tet,2,AMP AXO
+MIC,590.12643,Heidelberg,2010.0,0,,2,FIS TET
+MIC,590.12900,Saintpaul,2012.0,0,,2,AMP TET
+MIC,590.14913,Saintpaul,2004.0,2,aph tet,2,AMP FIS
+MIC,590.16068,Enteritidis,2008.0,0,,2,FIS TET
+MIC,590.16138,Enteritidis,2008.0,0,,2,FIS TET
+MIC,590.12350,Infantis,2015.0,0,,1,AMP
+MIC,590.12579,Anatum,2015.0,1,dfrA,1,TET
+MIC,590.12649,Heidelberg,2005.0,1,fosA,1,TET
+MIC,590.12694,Saintpaul,2009.0,1,tet,1,AMP
+MIC,590.13318,Saintpaul,2010.0,2,blaTEM tet,1,AXO
+MIC,590.13337,Saintpaul,2003.0,4,aadA ant blaTEM sul,1,TET
+MIC,590.13676,Saintpaul,2005.0,0,,1,TET
+MIC,590.13721,Heidelberg,2005.0,2,blaCMY fosA,1,TET
+MIC,590.13986,Saintpaul,2011.0,1,tet,1,AMP
+MIC,590.14538,Heidelberg,2003.0,4,aac aadA fosA sul,1,TET
+MIC,590.14592,Saintpaul,2005.0,4,aadA ant blaTEM sul,1,TET
+MIC,590.14845,Saintpaul,2008.0,4,aadA ant blaTEM sul,1,AXO
+MIC,590.15276,Enteritidis,2010.0,0,,1,AXO
+MIC,590.15385,Montevideo,2013.0,1,fosA,1,TET
+MIC,590.15812,Saintpaul,2004.0,4,aadA ant blaTEM sul,1,AXO
+MIC,590.15818,Anatum,2014.0,0,,1,TET

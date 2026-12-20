@@ -1,0 +1,20 @@
+o bo sot: 38 o tren 21 bo gen
+thuoc
+AMP    12
+AUG     5
+AXO     1
+CHL     3
+FIS     7
+FOX     1
+TET     9
+
+chon: 21 bo gen bo sot (38 o), 10 doi chung duong, 19 doi chung am | tong bo gen khac nhau: 50
+bo gen thieu SAMN: 0
+
+tap allele cua cac bo gen bi bo sot (de thay chung mang gi):
+tap_allele
+                                                                                                          16
+aadA2 blaCARB-2 floR sul1 tet(G)                                                                           2
+aadA2 ant(2'')-Ia aph(3')-II blaCARB-2 blaFOX-5 ble catB11 catB3 cmlA1 dfrA19 mph(E) msr(E) qnrA1 sul1     1
+blaCARB-2 sul1                                                                                             1
+blaCMY-2 sul2 tet(A)                                                                                       1

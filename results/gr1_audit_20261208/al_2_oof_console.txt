@@ -1,0 +1,134 @@
+
+====================================================================================================
+(a) THU RO RI CUA CHINH HAM GOC cat.audit(rows_keep=...)
+====================================================================================================
+cat.load_external: (2518, 30) (2518, 10) | khoa trung: 0 | serovar rong: 0
+du lieu cua ham goc so voi du lieu tu doc: 0 dong ma tran lech, 0 o nhan lech
+  bo Anatum      : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Enteritidis : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Heidelberg  : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Infantis    : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Kentucky    : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Montevideo  : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Newport     : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Saintpaul   : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+KET LUAN (a): ham goc KHONG dung mot dong nao cua serovar bi cham
+  cac thu KHONG doi theo lan bo serovar (chung cho ca 8 lan): danh muc goc, bon nguong N_MIN / P_SAI /
+  P_THIEU / P_NEN (chot truoc o PREREGISTRATION.md, truoc dot J), tu vung 30 ho, bang nhan. Khong co buoc
+  nao chon tham so tren serovar bi cham.
+
+====================================================================================================
+(b) BO GEN TRUNG: MOT BioSample DUOI HAI KHOA
+====================================================================================================
+cohort ngoai: 2518 khoa, 2387 BioSample khac nhau; 131 BioSample xuat hien 2 lan (262 khoa), co nhom tren 2: 0
+  cung ma lap rap (asm) trong moi cap: 131
+  cung dong ma tran ho trong moi cap: 131
+  cap nam o HAI serovar khac nhau: 1
+     SAMN02699288 192955.121   serovar Kentucky   mlst MLST.senterica_achtman_2.64 nam 2012 allele ['aac(3)-IId', 'aadA1', 'blaTEM-1', 'mdsA', 'mdsB', 'tet(A)']
+     SAMN02699288 590.12818    serovar Anatum     mlst MLST.senterica_achtman_2.64 nam 2012 allele ['aac(3)-IId', 'aadA1', 'blaTEM-1', 'mdsA', 'mdsB', 'tet(A)']
+  cap trung theo serovar: {'Newport': 8, 'Montevideo': 17, 'Enteritidis': 17, 'Kentucky': 15, 'Infantis': 36, 'Anatum': 11, 'Heidelberg': 27}
+  o (bo gen x thuoc) bi dem hai lan: 1036 tren 16660; trong do hai ban cung nhan: 1035
+  theo thuoc: {'AMP': 130, 'AXO': 130, 'CHL': 129, 'FIS': 130, 'FOX': 129, 'TET': 130, 'NAL': 130, 'GEN': 128}
+  nguon nhan cua hai ban trong mot cap: {'MIC | kieu_hinh': 130, ' | kieu_hinh': 1}
+  tap don cua bon dong tinh theo CHUNG (BioSample) thay vi theo khoa:
+     blaHERA/AXO: 23 khoa = 23 chung; khang 0 khoa = 0 chung
+     gyrA/CIP: 93 khoa = 93 chung; khang 0 khoa = 0 chung
+     ant/GEN: 24 khoa = 22 chung; khang 21 khoa = 19 chung
+     aph/GEN: 317 khoa = 300 chung; khang 16 khoa = 13 chung
+
+====================================================================================================
+(c) TINH LAI C1 TOI C5 SAU KHI GOP BAN TRUNG THANH MOT CHUNG
+====================================================================================================
+  chung SAMN02699288: hai ban ghi ['Anatum', 'Kentucky']; MLST MLST.senterica_achtman_2.64 co {'Kentucky': 1, 'Anatum': 320} -> xep vao Anatum
+  2387 chung; o hai ban cai nhau (bo): [('SAMN03894293', 'TET', [(0, 'kieu_hinh'), (1, 'MIC')])]
+  dong trong mau: [('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'ant', 'them'), ('GEN', 'aph', 'bo')] | == bon dong: True
+  so lan moi dong xuat hien: {('AXO', 'blaHERA', 'bo'): 8, ('CIP', 'gyrA', 'bo'): 8, ('GEN', 'ant', 'them'): 7, ('GEN', 'aph', 'bo'): 8}
+  dong moi: []
+  theo CHUNG: 15623 o, 2291 khang | goc 575 | bo serovar 177 | trong mau 157 | lay lai 398/418 = 95.2 phan tram
+     (theo KHOA nhu tai lieu: 16660 o, 2464 khang | 598 | 184 | 164 | 95,4)
+  theo CHUNG, FN/FP: goc 84/491 | bo serovar 88/89 | trong mau 66/91
+  theo CHUNG, chi o MIC: 11091 o | goc 347 | bo serovar 109 | trong mau 89   (theo khoa: 11092 o | 348 | 110 | 90)
+  serovar te hon goc (tong o sai): [] | te hon ve bo sot: [('Saintpaul', 31, 37)]
+  ant mot minh, theo chung: {'Heidelberg': (3, 2), 'Saintpaul': (19, 17)}
+
+====================================================================================================
+(d) DO DANH MUC BANG MOT NGUON NHAN: CHI MIC DO THAT, HOAC CHI kieu_hinh
+====================================================================================================
+-- phep do chi o MIC: 11092 o; de nghi bo [('AXO', 'blaHERA'), ('GEN', 'aph')] | them [('GEN', 'ant')]
+     bo   blaHERA  AXO: n_don  22, R_don   0, p_don 0.000
+     bo   gyrA     CIP: khong co bo gen nao trong tap don co nhan nguon nay
+     them ant      GEN: n_don  21, R_don  19, p_don 0.905
+     bo   aph      GEN: n_don 233, R_don  13, p_don 0.056
+     bo serovar, DO bang chi o MIC, CHAM tren o MIC: goc 348 | bo serovar 110 | trong mau 90 | so lan: {('AXO', 'blaHERA', 'bo'): 8, ('GEN', 'ant', 'them'): 7, ('GEN', 'aph', 'bo'): 8} | dong moi: []
+-- phep do chi o kieu_hinh: 5568 o; de nghi bo [('CIP', 'gyrA'), ('GEN', 'aph')] | them []
+     bo   blaHERA  AXO: n_don   1, R_don   0, p_don 0.000
+     bo   gyrA     CIP: n_don  93, R_don   0, p_don 0.000
+     them ant      GEN: n_don   3, R_don   2, p_don 0.667
+     bo   aph      GEN: n_don  84, R_don   3, p_don 0.036
+     bo serovar, DO bang chi o kieu_hinh, CHAM tren o MIC: goc 348 | bo serovar 141 | trong mau 141 | so lan: {('CIP', 'gyrA', 'bo'): 8, ('GEN', 'aph', 'bo'): 8} | dong moi: []
+  (CIP va AUG khong co o MIC nao, nen dong gyrA/CIP chi dua tren nhan kieu_hinh)
+  o CIP theo nguon: {'kieu_hinh': 694} | o AUG: {'kieu_hinh': 428}
+
+====================================================================================================
+(e1) LUOI NGUONG: KET LUAN AL1 / AL4 / AL2 CO PHU THUOC NGUONG KHONG (nguong chot truoc: 10; 0,25; 0,75)
+====================================================================================================
+  N_MIN P_SAI P_THIEU | so dong trong mau | so lan cua bon dong goc (blaHERA,gyrA,ant,aph) | dong moi o lan nao do | goc/boS/tm | lay lai
+      5  0.10    0.60 | 4                                          | [8, 8, 8, 7] | [] | 598/336/164 | 60.4
+      5  0.10    0.75 | 4                                          | [8, 8, 8, 7] | [] | 598/336/164 | 60.4
+      5  0.10    0.90 | 3                                          | [8, 8, 0, 7] | [] | 598/369/197 | 57.1
+      5  0.25    0.60 | 4                                          | [8, 8, 8, 8] | [('NAL', 'qnr', 'bo')] | 598/165/164 | 99.8
+      5  0.25    0.75 | 4                                          | [8, 8, 8, 8] | [('NAL', 'qnr', 'bo')] | 598/165/164 | 99.8
+      5  0.25    0.90 | 3                                          | [8, 8, 0, 8] | [('NAL', 'qnr', 'bo')] | 598/198/197 | 99.8
+      5  0.40    0.60 | 5 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 8, 8] | [] | 598/165/161 | 99.1
+      5  0.40    0.75 | 5 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 8, 8] | [] | 598/165/161 | 99.1
+      5  0.40    0.90 | 4 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 0, 8] | [] | 598/198/194 | 99.0
+     10  0.10    0.60 | 4                                          | [8, 8, 7, 7] | [] | 598/356/164 | 55.8
+     10  0.10    0.75 | 4                                          | [8, 8, 7, 7] | [] | 598/356/164 | 55.8
+     10  0.10    0.90 | 3                                          | [8, 8, 0, 7] | [] | 598/369/197 | 57.1
+     10  0.25    0.60 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.25    0.75 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4  <- chot truoc
+     10  0.25    0.90 | 3                                          | [8, 8, 0, 8] | [] | 598/197/197 | 100.0
+     10  0.40    0.60 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.40    0.75 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.40    0.90 | 3                                          | [8, 8, 0, 8] | [] | 598/197/197 | 100.0
+     15  0.10    0.60 | 4                                          | [6, 8, 7, 7] | [] | 598/378/164 | 50.7
+     15  0.10    0.75 | 4                                          | [6, 8, 7, 7] | [] | 598/378/164 | 50.7
+     15  0.10    0.90 | 3                                          | [6, 8, 0, 7] | [] | 598/391/197 | 51.6
+     15  0.25    0.60 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.25    0.75 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.25    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     15  0.40    0.60 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.40    0.75 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.40    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     20  0.10    0.60 | 4                                          | [6, 8, 6, 7] | [] | 598/387/164 | 48.6
+     20  0.10    0.75 | 4                                          | [6, 8, 6, 7] | [] | 598/387/164 | 48.6
+     20  0.10    0.90 | 3                                          | [6, 8, 0, 7] | [] | 598/391/197 | 51.6
+     20  0.25    0.60 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.25    0.75 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.25    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     20  0.40    0.60 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.40    0.75 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.40    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+
+====================================================================================================
+(e2) BOOTSTRAP THEO CHUNG (BioSample), TRONG TUNG SEROVAR, 2000 LAN, HAT 20261208
+====================================================================================================
+ban numpy khop ban tap hop tren du lieu that: 598 / 184 / 164, so lan [8, 8, 7, 8], khong dong moi
+phan lay lai (diem: 95,4): trung vi 94.3, khoang 95 phan tram [89.5; 100.0] | ti le lan lay lai >= 70 phan tram (AL2): 100.0
+o sai, khoang 95 phan tram: goc [550; 654] | bo serovar [147; 236] | trong mau [126; 208]
+bo sot ngoai mau tru bo sot goc: trung vi +2, khoang 95 phan tram [-28; +11] | ti le lan bo sot ngoai mau > goc: 68.0
+ti le lan phep do trong mau ra DUNG bon dong: 83.4
+   bo   blaHERA  AXO: so lan trung binh 7.49 tren 8 | ti le lan >= 6: 99.9 | phan bo {0: 2, 6: 132, 7: 731, 8: 1135}
+   bo   gyrA     CIP: so lan trung binh 8.00 tren 8 | ti le lan >= 6: 100.0 | phan bo {8: 2000}
+   them ant      GEN: so lan trung binh 6.81 tren 8 | ti le lan >= 6: 96.1 | phan bo {0: 28, 1: 50, 6: 24, 7: 1752, 8: 146}
+   bo   aph      GEN: so lan trung binh 8.00 tren 8 | ti le lan >= 6: 100.0 | phan bo {8: 2000}
+AL1 (moi dong >= 6 tren 8) dat o 96.0 phan tram so lan bootstrap
+AL4 (khong dong moi so voi phep do trong mau cua chinh lan ay) dat o 91.7 phan tram
+AL5 (khong serovar nao te hon goc) dat o 98.6 phan tram
+cac dong ngoai bon dong tung xuat hien (trong mau hoac o mot lan bo serovar):
+   NAL/qnr/bo: 360 lan tren 2000 (18.0 phan tram)
+   GEN/aadA/them: 16 lan tren 2000 (0.8 phan tram)
+   CIP/qnr/bo: 13 lan tren 2000 (0.7 phan tram)
+   GEN/sul/them: 11 lan tren 2000 (0.6 phan tram)
+
+XONG PHAN 2

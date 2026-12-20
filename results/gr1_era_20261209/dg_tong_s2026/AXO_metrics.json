@@ -1,0 +1,20 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "auroc": 1.0,
+  "tp": 14,
+  "fp": 0,
+  "fn": 0,
+  "tn": 220,
+  "threshold": 0.5,
+  "n": 234,
+  "n_R": 14,
+  "drug": "AXO",
+  "best_epoch": 138,
+  "best_val_loss": 0.0009202464064782183,
+  "seconds": 18.30517864227295,
+  "n_train": 816,
+  "seed": 2026
+}

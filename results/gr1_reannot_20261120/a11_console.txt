@@ -1,0 +1,46 @@
+1167 bo gen noi bo co dong NCBI; thieu do dai: 0
+drug group    n  len_median  contig_median  n50_median  ncbi_R  ncbi_S  ncbi_I  ncbi_none
+ AMP     D   12   4844877.0           35.0    341898.0       0       0       0         12
+ AMP     C  187   5005276.0           54.0    225554.0       0       0       0        187
+ AMP     S  968   4873894.0           49.0    257839.0       0       0       0        968
+ AUG     D    5   4935440.0           52.0    225554.0       0       0       0          5
+ AUG     C   66   5009820.0           52.0    276400.0       0       0       0         66
+ AUG     S 1028   4879130.0           49.0    257855.0       0       0       0       1028
+ AXO     D    1   4878881.0           51.0    225554.0       0       0       0          1
+ AXO     C   70   5011910.0           54.0    276362.0       0       0       0         70
+ AXO     S 1096   4884796.0           50.0    254024.0       0       0       0       1096
+ CHL     D    3   4878881.0           50.0    266637.0       0       0       0          3
+ CHL     C  112   4999511.0           58.0    222566.0       0       0       0        112
+ CHL     S 1041   4881527.0           49.0    257843.0       0       0       0       1041
+ FIS     D    7   4839440.0           37.0    299931.0       0       0       0          7
+ FIS     C  200   5001557.0           54.0    225554.0       0       0       0        200
+ FIS     S  960   4871954.0           49.0    257840.0       0       0       0        960
+ FOX     D    1   4878881.0           51.0    225554.0       0       0       0          1
+ FOX     C   62   5009820.0           54.0    276400.0       0       0       0         62
+ FOX     S 1096   4884844.0           50.0    254024.0       0       0       0       1096
+ TET     D    9   4861009.0           35.0    299931.0       0       0       0          9
+ TET     C  186   4999263.0           54.0    225554.0       0       0       0        186
+ TET     S  968   4873894.0           49.0    257839.0       0       0       0        968
+
+===== phan xu A11 =====
+         code         value         passed                         rule
+        A11.1           NaN khong ket luan >= 0.8 trong 0 bo gen co ghi
+A11.2_C_tru_S  1.313815e+05           True                     >= 30 kb
+A11.2_D_gan_S -1.313815e+05           True                |D-S| < |D-C|
+   A11.2_MW_p  1.120384e-08           True            < 0.05 thi 'manh'
+
+12 bo gen D cua AMP:
+                                asm_stats_length_bp  asm_stats_n_contig  asm_stats_contig_n50 ncbi_AMP grp_AMP grp_AUG grp_AXO grp_CHL grp_FIS grp_FOX grp_TET
+key                                                                                                                                                           
+GCA_006132935.1_PDT000232672.2              4861881                  35                341898     None       D       S       S       S       S       S       D
+GCA_007042725.1_PDT000232683.2              4861009                  33                376532     None       D       S       S       S       S       S       D
+GCA_006133735.1_PDT000232859.2              4740626                  27                291858     None       D       S       S       S       S       S       D
+GCA_010134855.1_PDT000275496.2              4861726                  35                341891     None       D       S       S       S       S       S       S
+GCA_010134955.1_PDT000275520.2              4717016                  31                361984     None       D       S       S       S       S       S        
+GCA_010176895.1_PDT000280956.2              4839440                  37                266637     None       D               S       D       D       S       D
+GCA_010178175.1_PDT000281685.2              4766804                  39                275216     None       D       S       S       S       D       S       D
+GCA_007480505.1_PDT000283282.2              4835471                  48                377051     None       D       S       S       S       D       S       S
+GCA_010449795.1_PDT000650954.1              4862675                  33                341898     None       D       S       S       S       S       S       S
+GCA_010462165.1_PDT000657028.1              4878881                  51                225554     None       D       D       D       D       D       D       D
+GCA_010729975.1_PDT000658568.1              4840184                  34                376533     None       D       S       S       S       S       S       S
+GCA_011203135.1_PDT000671081.1              4849570                  43                377051     None       D       S       S       S       S       S       S

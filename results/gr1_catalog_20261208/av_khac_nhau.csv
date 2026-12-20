@@ -1,0 +1,11 @@
+allele,ho,thuoc,sua,may,so_bo_gen
+grdA,,GEN,False,True,13
+blaPSE,,AMP,False,True,3
+oqxA,oqx,NAL,True,False,2
+catB3,cat,CHL,True,False,2
+oqxB,oqx,NAL,True,False,2
+gyrB_E466D,gyrB,NAL,False,True,1
+gyrB_S464F,gyrB,NAL,False,True,1
+catB11,cat,CHL,True,False,1
+blaOXA-1,blaOXA,AXO,False,True,1
+bla,,AMP,False,True,1

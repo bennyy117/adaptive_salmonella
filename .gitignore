@@ -1,0 +1,18 @@
+# Reproducible STRING pilot downloads and local environment
+.venv-string/
+data/string_pilot/
+tmp/pdfs/gr1_review/
+__pycache__/
+*.pyc
+.DS_Store
+.venv-gr1/
+data/gr1_gcn/
+
+# Files exceeding GitHub 100 MB limit
+structural/results/md/wt/prod.dcd
+results/gr1_reannot_20261120/cache_full/
+
+# Temporary slide render caches
+slides/_r*/
+slides/_render*/
+

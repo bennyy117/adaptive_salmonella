@@ -1,0 +1,51 @@
+cohort ngoai 2518 khoa | 2387 BioSample | cap trung 131 (262 khoa)
+
+cap giong het bo allele: 131 tren 131 | cap lech tu 1 allele: 0
+o so duoc (ca hai khoa co nhan): 1505 | o lech nhan: 5 | ti le 0.0033
+cap co hang ma tran ho khac nhau: 0 | khoa khong co trong ma tran ho: 0
+cap ma luat may doan khac nhau o it nhat mot thuoc: 0 | tong o luat lech: 0
+
+============================== phan bo so allele chenh
+allele_chenh
+0    131
+
+============================== cac cap lech allele
+Empty DataFrame
+Columns: [biosample, khoa_1, khoa_2, serovar_1, serovar_2, allele_1, allele_2, allele_chenh, chenh, cot_ho_chenh, o_lech]
+Index: []
+
+============================== cac o lech nhan
+   biosample thuoc     khoa_1  nhan_1 nguon_1    khoa_2  nhan_2 nguon_2  allele_giong allele_chenh
+SAMN02699250   STR  590.14173       1     MIC    611.70       0     chu          True             
+SAMN02699256   STR  590.14418       1     MIC    611.77       0     chu          True             
+SAMN03894293   TET  115981.17       0      cu 590.15385       1      cu          True             
+SAMN03988349   STR 28901.9101       0     chu 590.16940       1     MIC          True             
+SAMN05201950   STR 28901.8897       0     chu 590.14216       1     MIC          True             
+
+theo thuoc:
+thuoc
+STR    4
+TET    1
+theo cap nguon nhan:
+ng
+MIC voi chu    2
+chu voi MIC    2
+cu voi cu      1
+
+============================== cham du doan
+AZ1 du doan: tu 100 tren 131 cap giong het bo allele -> 131 -> dat
+AZ2 du doan: ti le o lech nhan khong qua 0,02 -> 0.0033 (5/1505) -> dat
+AZ3 du doan: co it nhat mot cap lech nhan ma bo allele giong het -> 5 o -> dat
+AZ4 du doan: duoi 10 cap lech qua 3 allele -> 0 -> dat
+AZ5 du doan: ti le o lech nhan lon hon ti le o sai cua luat may tren 262 khoa nay -> 0.0033 so voi 0.0090 (31 o sai tren 3438 o) -> TRUOT
+AZ6: khong cap nao lech allele, khong cham duoc
+
+============================== HAU NGHIEM, khong cham
+(a) o so duoc theo thuoc (ca hai khoa co nhan):
+   AMP 130, AXO 130, CHL 129, FIS 130, FOX 129, TET 130, NAL 130, GEN 128, TIO 130, SXT 130, AZM 130, KAN 21, STR 58
+(b) cap chi mot khoa co nhan (nen khong so duoc): AMP 1, AUG 131, AXO 1, CHL 2, FIS 1, FOX 2, TET 1, CIP 130, NAL 1, TIO 1, SXT 1, AZM 1, KAN 82, STR 73
+(c) hai khoa cua mot cap co cung ban AMRFinder khong: 0 cap khac ban | 0 cap khac asm_acc
+(d) cap khac serovar hay mlst (da biet truoc khi chot): 1 cap khac serovar
+(e) khoa trong allele (ngoai mdsA, mdsB) trong 262 khoa: 102; so cap ma ca hai khoa deu trong: 51
+(f) o nhan chi co o mot khoa: 428; neu bo ban trung bang cach giu khoa dau thi mat 258 o nhan, giu khoa sau thi mat 170 o. Gop hai ban ghi lai thi giu duoc ca 428 o.
+(g) CANH BAO VE CHINH PHEP THU NAY: ca 131 cap co cung `asm_acc`, tuc hai khoa tro ve CUNG MOT ban lap rap, chi khac ma taxon cua BV-BRC. Vi the AZ1, AZ4 va AZ6 khong phai phep thu that: bo allele giong nhau la do cach dung du lieu, khong phai do chu giai lap lai duoc. Chi phan NHAN con y nghia, vi hai khoa mang hai bo ban ghi phong thi nghiem khac nhau.

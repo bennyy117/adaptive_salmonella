@@ -1,0 +1,10 @@
+bo sot ky vong gop o ngan sach cua luat (103 ca khang), theo co tap huan luyen:
+hat      7    42   2026  trung binh ba hat
+co                                        
+50   19.97  18.0  51.99              29.99
+100   9.00  10.0  14.00              11.00
+200  17.00  11.0  11.00              13.00
+400   9.00   6.0   8.00               7.67
+816   6.00   5.0   6.00               5.67
+
+luat bo sot 5 tren 103 va khong can nhan nao.

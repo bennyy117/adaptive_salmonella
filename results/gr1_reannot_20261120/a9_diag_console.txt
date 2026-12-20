@@ -1,0 +1,21 @@
+===== Infantis, moi nhan: luat va LR du ho, theo thuoc =====
+AMP: 26 ca chi mo hinh bo sot; ho so: {'aac+aadA+aph+blaCTX-M+floR+gyrA+sul+tet': 12, 'aac+aadA+aph+blaCTX-M+dfrA+floR+fosA+gyrA+sul+tet': 8, 'aac+aadA+aph+blaCTX-M+dfrA+floR+gyrA+sul+tet': 2}
+   chan -4.52 {'ant': 1.12, 'blaCARB': 4.62, 'blaCMY': 6.83, 'blaHERA': 1.59, 'blaTEM': 6.77, 'floR': 1.84, 'gyrA': -2.95, 'mph': -1.59}
+AXO: 36 ca chi mo hinh bo sot; ho so: {'aac+aadA+aph+blaCTX-M+floR+gyrA+sul+tet': 11, 'aac+aadA+aph+blaCTX-M+dfrA+floR+fosA+gyrA+sul+tet': 8, 'aac+aadA+aph+blaCTX-M+dfrA+gyrA+sul+tet': 5}
+   chan -5.85 {'blaCMY': 7.89, 'blaCTX-M': 1.21, 'blaFOX': 1.24, 'cat': 1.5, 'msr': 1.24}
+AXO: 31 ca luat bo sot; ho so: {'aadA+gyrA+sul+tet': 22, 'aadA+aph+dfrA+gyrA+sul+tet': 2, 'aac+aadA+aph+floR+gyrA+sul+tet': 1}
+CHL: 21 ca luat bo sot; ho so: {'(rong)': 15, 'aac+aadA+aph+blaCTX-M+fosA+gyrA+sul+tet': 2, 'aac+aadA+aph+blaCTX-M+gyrA+sul+tet': 1}
+drug  n_R  miss_rule  miss_model  model_only  n_R_broth  miss_rule_broth  miss_rule_not_broth
+ AMP   54          4          30          26         13                0                    3
+ AUG   18          0           0           0          8                0                    0
+ AXO   85         31          67          36         10                0                   30
+ CHL   73         21          19           0         19                0                    1
+ FIS   92          0           0           0         11                0                    0
+ FOX   18          0           0           0          8                0                    0
+ TET  112          1           1           0         17                0                    1
+
+===== AMP nhan sach: ca khang ma luat bo sot =====
+14/290; theo serovar {'Typhimurium': 12, 'Newport': 1, 'Anatum': 1}
+{'(rong)': 12, 'blaFOX+mph+msr+sul': 1, 'dfrA': 1}
+kieu gen tho cua NCBI: {'"mdsA,mdsB"': 12, '"aph(3\')-II=HMM,blaFOX-5,ble=HMM,mdsA,mdsB,mph(E),msr(E),sul1"': 1, '"dfrA51,mdsA,mdsB"': 1}
+ho nhan qua AMP dung mot minh -> (n nhan sach, ti le khang): {'blaCARB': (73, 1.0), 'blaCMY': (92, 1.0), 'blaCTX-M': (16, 1.0), 'blaTEM': (81, 0.963)}

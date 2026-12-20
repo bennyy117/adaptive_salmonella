@@ -1,0 +1,73 @@
+kiem lai: khang 248 | D1 20 | con lai 228 | 0 ho trong D1 16 | 0 ho trong con lai 0
+
+====================================================================================================
+A. TRONG 228 BO GEN 'CON LAI': moi lop khang deu co determinant NARMS. NCBI co ho tuong ung khong (tung lop)
+====================================================================================================
+  lop AMP : o khang co determinant NARMS = 184 | NCBI cung co ho tuong ung = 184
+  lop AXO : o khang co determinant NARMS =  68 | NCBI cung co ho tuong ung =  68
+  lop C   : o khang co determinant NARMS = 110 | NCBI cung co ho tuong ung = 110
+  lop Su  : o khang co determinant NARMS = 196 | NCBI cung co ho tuong ung = 196
+  lop T   : o khang co determinant NARMS = 182 | NCBI cung co ho tuong ung = 182
+  lop Gen : o khang co determinant NARMS =  10 | NCBI cung co ho tuong ung =  10
+  lop Cot : o khang co determinant NARMS =  21 | NCBI cung co ho tuong ung =  21
+  tong: 771 / 771 o trung nhau
+  o lech: []
+  so ho NCBI it nhat trong 228 bo gen: 1 ; so determinant NARMS it nhat: 1
+  => trong 228 bo gen nay, 'mang 0 ho NCBI' doi hoi NCBI bo sot MOI gene ma NARMS da thay. Khong xay ra lan nao.
+
+====================================================================================================
+B. p CUA FISHER LA HAM CUA k (so bo gen khang ma 0 ho), KHONG PHU THUOC VI SAO CHUNG TRONG
+====================================================================================================
+  bo gen D1 con mang ho gene: 4 | bo gen khang co it nhat mot ho: 232
+  bang luon co dang [[k, 4], [0, 228]] vi bo gen khang ma 0 ho thi lop khang nao cung khong co gene:
+     k =  1 -> Fisher mot phia p = 2.146e-02
+     k =  2 -> Fisher mot phia p = 5.502e-04
+     k =  3 -> Fisher mot phia p = 1.639e-05
+     k =  5 -> Fisher mot phia p = 2.110e-08
+     k =  8 -> Fisher mot phia p = 2.040e-12
+     k = 16 -> Fisher mot phia p = 8.116e-22
+  => chi can 2 bo gen khang ma trong gene la p da duoi 0,001; con so 8,12e-22 chi phan anh k = 16.
+
+====================================================================================================
+C. DOI CHUNG GIA: lat nhan cua 16 bo gen NHAY va TRONG GENE (sai so AST thuan tuy), bo 16 bo gen that ra
+====================================================================================================
+  bo gen nhay hoan toan, 0 ho NCBI, cot NARMS trong: 881
+  200 lan lap, bang 2x2 thu duoc: {(16, 4, 0, 228): 200}
+  p nho nhat 8.116e-22 | p lon nhat 8.116e-22
+  => mot cohort ma 16 o khang-trong-gene la SAI SO DO NGAU NHIEN (khong co ghep nham mau nao) cho dung bang
+     [[16, 4], [0, 228]] va dung p = 8,12e-22. Phep Fisher nay khong phan biet duoc cac loi giai thich.
+
+====================================================================================================
+D. PHEP SO KHONG VONG TRON TREN CUNG DU LIEU: bo gen khang ma 0 ho, theo thoi ky (nhom khong dinh nghia bang gene)
+====================================================================================================
+  2015-2016: 15 / 120 bo gen khang mang 0 ho = 0.1250
+  2017-2022: 1 / 128 bo gen khang mang 0 ho = 0.0078
+  Fisher mot phia (cu > moi): p = 1.066e-04
+  ca hai thoi ky: 16 / 248 = 0.0645
+  theo nam: {2015: '11/56', 2016: '4/64', 2017: '0/23', 2018: '0/31', 2019: '1/27', 2020: '0/21', 2021: '0/15', 2022: '0/11'}
+
+====================================================================================================
+E. DUONG CHU GIAI THU BA: cot accessory co TEN gene khang (ten do pipeline lap pan-genome dat)
+====================================================================================================
+  cot accessory co ten gene khang: 27
+   [('aadA', 1165), ('tetR(A)', 97), ('tet(A)', 94), ('sul2', 78), ('aadA1', 49), ('aph(6)-I', 48), ('floR', 44), ('sul1', 41), ('tet(G)', 36), ('tetR(G)', 32), ('tet(B)', 31), ('tetR(B)', 30), ('dfrA12', 7), ("aph(3')-I", 7), ('aac(3)-VIa', 5), ('sul3', 5), ('dfrA19', 2), ('aac(3)', 2), ('aph(4)-Ia', 2), ('tet(D)', 2), ('tetR(D)', 2), ('aadB', 2), ('cmlA', 1), ('mph(E)', 1), ("aph(3')-II", 1), ('blaTEM', 1), ('aac(3)-IId', 1)]
+  bo cot co tan suat tren 50% (gene nhiem sac the): ['aadA'] -> con 26 cot
+  16 bo gen 0 ho NCBI: so cot accessory ten gene khang = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  4 bo gen D1 con mang ho : [('2015AM-0648', 3), ('2016AM-2327', 4), ('2016AM-3908', 3), ('2019AM-1167', 2)]
+  228 bo gen con lai      : nho nhat 0 | trung vi 2 | lon nhat 6 | so bo gen bang 0: 24
+  919 bo gen khong khang  : so bo gen co it nhat mot cot nhu vay: 6 / 919
+  bo gen con lai ma 0 cot ten gene khang: 24 ; determinant NARMS cua chung (dem):
+     {'blaCMY-2': 10, 'blaTEM-1B': 5, 'sul2': 2, 'blaTEM-1B dfrA1 sul2': 2, "aph(3'')-Ib aph(3')-Ia aph(6)-Id blaTEM-1B sul2": 1, 'aadA2 blaCARB-2 floR sul1 tet(G)': 1, "aph(3'')-Ib aph(6)-Id blaTEM-1B sul2": 1, "aph(3'')-Ib aph(6)-Id blaTEM-1B dfrA5 sul2": 1, 'catA1': 1}
+  (duong nay CHI thay gene co ten trong pan-genome: tet, sul, floR, aph, aadA1, dfrA, blaTEM...; blaCMY va blaCARB
+   khong co cot mang ten, nen no la doi chieu mot chieu: 16 bo gen 0 ho NCBI cung khong co cot ten gene khang nao.)
+
+====================================================================================================
+F. HAI TAP '17 BO GEN' KHONG TRUNG NHAU
+====================================================================================================
+  tong o bo sot (luat sua, 7 thuoc): 38 | so bo gen co o bo sot: 21
+  17 bo gen D1 co cot NARMS trong      : 17
+  17 bo gen D1 mang o bo sot (34 o)    : 17 | so o: 34
+  giao: 16 | chi 'cot trong': ['2019AM-1167'] | chi 'mang o bo sot': ['2016AM-3908']
+     2016AM-3908 nam 2016 | kieu hinh ACSSuTAuCxFox | NARMS: blaCMY-2 sul2 tet(A) | NCBI: blaCMY,sul,tet | o bo sot: ['CHL']
+     2019AM-1167 nam 2019 | kieu hinh SSuTGen | NARMS: No determinants detected | NCBI: aac,aadA,sul,tet | o bo sot: []
+  trong 17 bo gen mang 34 o: mang 0 ho NCBI 16 | cot NARMS trong 16 | thuoc 2015-2016 16 | so o cua 16 bo gen 0 ho: 33

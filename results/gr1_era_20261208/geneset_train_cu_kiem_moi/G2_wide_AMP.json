@@ -1,0 +1,90 @@
+{
+  "rung": "G2_wide",
+  "drug": "AMP",
+  "seed": 42,
+  "epochs": 200,
+  "best_epoch": 2,
+  "tau_prior": 0.2176039069890976,
+  "parameters": 3590,
+  "elapsed_seconds": 4.186650276184082,
+  "torch_version": "2.12.1+cpu",
+  "n_vocabulary": 3589,
+  "embedding_dim": 64,
+  "set_size_median": 795.0,
+  "set_size_max": 1217,
+  "accessory_sha256": "795435f0208aca44057c20d1aac3760c3045f0963f820bc020c1148da8fc2165",
+  "use_set": false,
+  "attention": {
+    "attention": false
+  },
+  "wide": true,
+  "shuffle": false,
+  "train": {
+    "bce": 0.2049705188329762,
+    "auroc": 0.9563553370786517,
+    "average_precision": 0.922891281678602,
+    "n": 409,
+    "n_pos": 89,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 62,
+      "fp": 5,
+      "fn": 27,
+      "tn": 315,
+      "precision": 0.9253731343283582,
+      "recall": 0.6966292134831461,
+      "f1": 0.7948717948717948,
+      "accuracy": 0.921760391198044,
+      "vme": 0.30337078651685395,
+      "me": 0.015625
+    },
+    "at_prior": {
+      "threshold": 0.2176039069890976,
+      "tp": 73,
+      "fp": 10,
+      "fn": 16,
+      "tn": 310,
+      "precision": 0.8795180722891566,
+      "recall": 0.8202247191011236,
+      "f1": 0.8488372093023255,
+      "accuracy": 0.9364303178484108,
+      "vme": 0.1797752808988764,
+      "me": 0.03125
+    },
+    "max_probability": 0.95318204164505
+  },
+  "validation": {
+    "bce": 0.3017885930008358,
+    "auroc": 0.8648648648648649,
+    "average_precision": 0.6765625,
+    "n": 45,
+    "n_pos": 8,
+    "at_050": {
+      "threshold": 0.5,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2,
+      "tn": 34,
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1": 0.7058823529411765,
+      "accuracy": 0.8888888888888888,
+      "vme": 0.25,
+      "me": 0.08108108108108109
+    },
+    "at_prior": {
+      "threshold": 0.2176039069890976,
+      "tp": 6,
+      "fp": 3,
+      "fn": 2,
+      "tn": 34,
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1": 0.7058823529411765,
+      "accuracy": 0.8888888888888888,
+      "vme": 0.25,
+      "me": 0.08108108108108109
+    },
+    "max_probability": 0.9211740493774414
+  }
+}

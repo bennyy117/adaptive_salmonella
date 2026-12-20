@@ -1,0 +1,35 @@
+============================== AH8 mang 0 ho gene AMR, mau nen la cac bo gen CO khang
+bo gen co khang it nhat mot lop: 248; trong so ay mang 0 ho gene: 16 (6.5%)
+bo gen khong khang gi: 919; mang 0 ho gene: 900 (97.9%)
+20 bo gen hut gene: 16 mang 0 ho (80.0%); 228 bo gen co khang khac: 0 mang 0 ho (0.0%); Fisher mot phia p = 8.12e-22
+AH8 du doan: trong bo gen co khang, mang 0 ho gene duoi 15% -> 6.5% -> dat
+
+============================== AH9 dong cua o khong gene so voi dong cua o co gene
+              n  trung_vi     q25     q75
+loai                                     
+co_gene     491    0.8182  0.7111  0.8824
+khac          4    0.2857  0.2154  0.2857
+khong_gene   29    0.0262  0.0145  0.0319
+
+Mann Whitney mot phia (khong gene < co gene): p = 7.58e-16
+AH9 du doan: p duoi 0,001 -> 7.58e-16 -> dat
+
+theo thuoc, trung vi ti le khang cua dong:
+loai   co_gene    khac  khong_gene
+thuoc                             
+AMP     0.9412     NaN      0.0319
+AUG     0.8182  0.2857      0.0087
+AXO     0.8485     NaN      0.0087
+CHL     0.7045     NaN      0.0029
+FIS     1.0000     NaN      0.0232
+FOX     0.8182     NaN      0.0087
+TET     0.7576     NaN      0.0262
+
+============================== AH10 dau vet doi mau tren khay, theo so hieu mau
+so hieu mau doc duoc: 1167 tren 1167; vi du ['2018AM-1665', '2018AM-3869', '2018AM-3800']
+10 bo gen THUA gene (co determinant cho lop khong khang), 20 bo gen HUT gene
+khoang cach so hieu mau tu bo gen hut gene toi bo gen thua gene gan nhat, cung nam: n 8, trung vi 546.0, nho nhat 161
+nen boc ngau nhien 2.000 lan: trung vi cua trung vi 653.0, phan vi 5 va 95 la 401.9 va 1070.1
+p mot phia (quan sat khong xa hon nen) = 0.2220
+AH10 du doan: khong gan hon muc tinh co, p tren 0,05 -> p = 0.2220 -> dat
+  (de so: 0 tren 8 bo gen hut gene co mot bo gen thua gene trong vong 2 so hieu)

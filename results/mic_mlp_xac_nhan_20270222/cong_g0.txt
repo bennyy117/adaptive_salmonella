@@ -1,0 +1,2 @@
+G0a can tren trung: 867 tren 867; tap trung: True
+G0b muc tieu fit_hoc 1075.0018187701, fit_mlp_w 1075.0018187701, lech 0.00e+00; mot lan khop 21.9s, 793 buoc

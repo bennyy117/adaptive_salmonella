@@ -1,0 +1,11 @@
+      cohort  chi_bo_gen_mang_allele     o  o_bat_co  ti_le_bat  bo_sot  bo_sot_bat  bat_duoc_bo_sot  bao_nham  bao_nham_bat  bat_duoc_bao_nham  do_chinh_xac_co
+      noi bo                   False  8078      6440     0.7972      38          36           0.9474        11             6             0.5455           0.0065
+      noi bo                    True  1686        48     0.0285       5           3           0.6000        11             6             0.5455           0.1875
+ngoai cohort                   False 12071      2618     0.2169      54          44           0.8148        48             8             0.1667           0.0199
+ngoai cohort                    True  7915       510     0.0644      29          19           0.6552        48             8             0.1667           0.0529
+
+============================== cham du doan
+DS1 du doan: co bat o duoi 25 phan tram tong so o -> 0.2169 -> dat
+DS2 du doan: bat it nhat 70 phan tram ca bo sot -> 0.8148 -> dat
+DS3 du doan: bat it nhat 50 phan tram ca bao nham -> 0.1667 -> TRUOT
+DS4 du doan: do chinh xac cua co duoi 0,10 -> 0.0199 -> dat

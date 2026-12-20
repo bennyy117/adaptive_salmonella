@@ -1,0 +1,12 @@
+doi chung noi: n 40 | phan vi 10, 25, 50, 75, 90: [0.0375, 0.051, 0.0761, 0.1121, 0.1927]
+   dich GCA_007078245.1_PDT000250431.2 (Typhimurium): 0.0406 | ti le doi chung thap hon hoac bang: 0.125
+   dich GCA_011209365.1_PDT000672878.1 (Typhimurium): 0.0244 | ti le doi chung thap hon hoac bang: 0.000
+   dich GCA_011219865.1_PDT000669545.1 (Typhimurium): 0.0267 | ti le doi chung thap hon hoac bang: 0.000
+doi chung ngoai: n 20 | phan vi 10, 25, 50, 75, 90: [0.0831, 0.1022, 0.1184, 0.1901, 0.2364]
+   dich 192955.369 (Kentucky): 0.1500 | ti le doi chung thap hon hoac bang: 0.650
+
+bon doi chung noi bo cao nhat:
+  GCA_009219285.1_PDT000209586.2: doc la 0.4268 | ho khang (do phu): {'sul1': 5.69, 'tet(A)': 3.69}
+  GCA_006706125.1_PDT000322279.1: doc la 0.2523 | ho khang (do phu): {'blaTEM': 1.37, 'tet(B)': 1.25, 'sul2': 1.24}
+  GCA_023786055.1_PDT001325951.1: doc la 0.2095 | ho khang (do phu): {'sul2': 1.08, 'blaTEM': 0.67}
+  GCA_008485865.1_PDT000210808.2: doc la 0.1933 | ho khang (do phu): {'sul2': 0.48, 'tet(A)': 0.47}

@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAI,HAI1,91,90,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"gcn nang log hop ly giu lai tren 4 / 10 thuoc (can 6 de la manh hon); trung binh -1,0003 -> -1,0786"
+HAI,HAI2,91,75,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"mlp nang log hop ly giu lai tren 6 / 10 thuoc; trung binh -1,0003 -> -1,0040"
+HAI,HAI3,91,80,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"gcn hon do thi xao giu bac tren 5 / 10 thuoc, chenh trung binh -0,0258"
+HAI,HAI4,91,75,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do thi rong hon gcn tren 7 / 10 thuoc, chenh gcn tru don -0,0942"
+HAI,HAI5,91,60,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do dong thuan gop gcn 0,9359 so voi tuyen tinh 0,9428"
+HAI,HAI6,91,55,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"ti so be rong P1 cua gcn 0,948"
+HAI,HAI7,91,55,dat,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"do phu P2 cua gcn cach tuyen tinh khong qua 0,03 tren 8 / 10 thuoc"
+HAI,HAI8,91,45,khong_phai_phep_thu,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"bo sot gop P1 doi 0,0261; gia moi don vi khong xac dinh, duong Hinh 5 du bao -0,011"
+HAI,HAI9,91,35,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"bo sot gop P1 0,1080 -> 0,1341"
+HAI,HAI10,91,50,truot,results/mic_gcn_thu_tu_20270221/PREREGISTRATION_HAI.md,results/mic_gcn_thu_tu_20270221/cham_hai.txt,"tuong quan hang loi theo o gcn voi tang cuong 0,161"

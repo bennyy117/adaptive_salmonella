@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "output_sha256": {
+    "AMP/SUMMARY_VI.md": "99eaba6aad9f2e727ad6b057d10d1da4aa24c218e7e4932db6381b0bd31e3353",
+    "AMP/config.json": "41bd96b93fb05c28076f4c7eba4f888283d950a4e66dc9732cb6ebe9d012432c",
+    "AMP/decision_changes.csv": "bbe8a66074085f7fd2c232587f4195afe658b47f903a708c0225c59c6c66cc11",
+    "AMP/disagreements.csv": "954a63a64f806ff140fe0fbb56f869e00bf5ca8f2d10c2ca99c17d7f84e4d6be",
+    "AMP/independent_verification.json": "36c4e0644017b8e06d2c092d8763e2750f5dec942373cae74924151981ff9c91",
+    "AMP/metrics.csv": "3132897f049df700a8792a53cce202918594e4a0753300c70b9ea5e9301fedd8",
+    "AMP/predictions.csv.gz": "d5c81728c22bd65db7050983fc5e7dea03f8b96932f7ca6dce92e31a9be4682c",
+    "AMP/validation.json": "a7238fcb321278b6f2e1a095ec2f76154e8f87dbed4907c8c55120ecb13b39ba",
+    "AUG/config.json": "3738a6cb86c17021a9eb097b872667dc769a9d411fcb4f6fcdcb729b3a669078",
+    "AUG/decision_changes.csv": "7038589c78d45783e494a8471bd3e8a1232e4e39e0952fb17c02c50f071ddb88",
+    "AUG/disagreements.csv": "f40314d4a7e88d30329e4011dc6790414978c7f7bb985668b7c2d54fd92422a6",
+    "AUG/independent_verification.json": "066d224e10eb47d1aa3b0e6169cd8edaa85d252aaeec3bb9f6391a1ac10e7afc",
+    "AUG/metrics.csv": "c1e723e3e202a7da6208eee3519c4d4875bb04da7c3a7e19e125716f8aee1b1e",
+    "AUG/predictions.csv.gz": "904c5dc385d09cff07dd5d08d2d13fd056fadbc262bddb89077d4d214ce7035d",
+    "AUG/validation.json": "bad11bad5ccb2f766eddb5deffb91520c9a073aae7f7400d04c1cda496a770c1",
+    "PLAN.md": "4b8c1b418aa368664d1087abdb00d940396f4b38eb89e38b31abf89446920fed",
+    "SUMMARY_VI.md": "e7319a8a61367be8eb368fdb696bc8f30453c354761c7d580df46b068c890e41",
+    "decision_changes.csv": "e29b377aa2f92ed3a946bf6a696b5055b1533cf261ba210a053faf0dc9f634b1",
+    "final_verification.json": "b3182854d79143a336cdc116ff951ce20c53fba5faf3cfcdf8a8c1f2f9f28e23",
+    "metrics.csv": "c60eb37b9a725edb560621f0c6550f5dde74c8e762a4ba40a8a4d6c630eadec2",
+    "threshold_control.pdf": "3b8b4437a584a076584b98ac5fee4aef45427eb225cb77d5719857a9bd9088cd",
+    "threshold_control.png": "91ed3d0792de6dfa1701ff2d3403abc2b98553cf9617c38cae9f8f60f69afe63"
+  }
+}

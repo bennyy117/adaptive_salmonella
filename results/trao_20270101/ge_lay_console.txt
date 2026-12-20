@@ -1,0 +1,28 @@
+ cap vai       luot     bo_gen
+   0   A SRR3665015  590.16087
+   0   B SRR3665020 28901.8479
+   1   A SRR3665216  590.14503
+   1   B SRR3665218  590.14515
+   2   A SRR3665272  590.15123
+   2   B SRR3665273  590.15129
+   3   A SRR3932886  590.16830
+   3   B SRR3932889  590.16860
+   4   A SRR3932887  590.16835
+   4   B SRR3932888  590.16842
+   5   A SRR3932945  590.13403
+   5   B SRR3932946  590.13421
+
+dong khang sinh do phong thi nghiem: 249; theo bo gen: {'28901.8479': 14, '590.13403': 27, '590.13421': 27, '590.14503': 14, '590.14515': 16, '590.15123': 14, '590.15129': 14, '590.16087': 15, '590.16830': 27, '590.16835': 27, '590.16842': 27, '590.16860': 27}
+  tim gene xong 590.16087
+  tim gene xong 28901.8479
+  tim gene xong 590.14503
+  tim gene xong 590.14515
+  tim gene xong 590.15123
+  tim gene xong 590.15129
+  tim gene xong 590.16830
+  tim gene xong 590.16860
+  tim gene xong 590.16835
+  tim gene xong 590.16842
+  tim gene xong 590.13403
+  tim gene xong 590.13421
+XONG

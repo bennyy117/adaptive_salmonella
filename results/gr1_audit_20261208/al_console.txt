@@ -1,0 +1,731 @@
+
+################################################################################################
+## al_1_core_console.txt   (script: code/gr1_audit/audit_al_1_core.py)
+################################################################################################
+
+====================================================================================================
+0. NAP DU LIEU THO VA KIEM HINH DANG
+====================================================================================================
+danh muc goc chep tay == canon.FAM_DRUG: True | so cap: 51
+ma tran ho: 30 ho | ngoai 2518 | noi bo 1167 | gia tri trong ma tran: {'0': 105098, '1': 5452}
+ho co trong danh muc ma khong co cot trong ma tran (luat bo qua): ['blaACC', 'blaDHA', 'blaKPC', 'blaNDM', 'blaVIM']
+bang nhan ngoai: 2675 dong | bang nguon: 2675 | meta: 2675
+gia tri trong bang nhan: {'1.0': 2970, '': 8888, '0.0': 14892}
+gia tri trong bang nguon: {'MIC': 11416, '': 8888, 'kieu_hinh': 6446}
+cohort ngoai = giao ba bang: 2518 bo gen (tai lieu: 2518)
+o co nhan ma khong co nguon, hoac co nguon ma khong co nhan: 0
+serovar: {'Anatum': 349, 'Enteritidis': 341, 'Heidelberg': 343, 'Infantis': 331, 'Kentucky': 250, 'Montevideo': 219, 'Newport': 347, 'Saintpaul': 338}
+nhan theo thuoc: {'AMP': 2121, 'AUG': 428, 'AXO': 1807, 'CHL': 2099, 'FIS': 1709, 'FOX': 1797, 'TET': 2110, 'CIP': 694, 'NAL': 1839, 'GEN': 2056}
+khang theo thuoc: {'AMP': 526, 'AUG': 53, 'AXO': 177, 'CHL': 99, 'FIS': 255, 'FOX': 159, 'TET': 874, 'CIP': 1, 'NAL': 54, 'GEN': 266}
+o nguon MIC theo thuoc: {'AMP': 1409, 'AUG': 0, 'AXO': 1408, 'CHL': 1390, 'FIS': 1298, 'FOX': 1398, 'TET': 1401, 'CIP': 0, 'NAL': 1409, 'GEN': 1379}
+tong o 16660, tong o khang 2464
+
+====================================================================================================
+C1. BON DONG CUA DANH MUC SUA VA DO ON DINH QUA 8 LAN BO SEROVAR
+====================================================================================================
+phep do tren toan bo cohort ngoai de nghi: [('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'ant', 'them'), ('GEN', 'aph', 'bo')]
+  [KHOP] so dong cua danh muc sua trong mau: tai lieu 4 | tu tinh 4
+  [KHOP] bon dong: tai lieu {('GEN', 'ant', 'them'), ('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'aph', 'bo')} | tu tinh {('GEN', 'ant', 'them'), ('AXO', 'blaHERA', 'bo'), ('GEN', 'aph', 'bo'), ('CIP', 'gyrA', 'bo')}
+so cap co tap don khong rong: 217 | tap don tu 10: 114 (tai lieu J: 217 va 114)
+bon dong, so lieu tren toan bo:
+   bo   blaHERA  AXO: n_don 23, R_don 0, p_don 0.0000, p_nen 0.0050
+   bo   gyrA     CIP: n_don 93, R_don 0, p_don 0.0000, p_nen 0.0000
+   them ant      GEN: n_don 24, R_don 21, p_don 0.8750, p_nen 0.0189
+   bo   aph      GEN: n_don 317, R_don 16, p_don 0.0505, p_nen 0.0189
+
+so lan (tren 8) moi dong duoc de nghi lai:
+  [KHOP] bo blaHERA AXO: tai lieu 8 | tu tinh 8
+  [KHOP] bo gyrA CIP: tai lieu 8 | tu tinh 8
+  [KHOP] them ant GEN: tai lieu 7 | tu tinh 7
+  [KHOP] bo aph GEN: tai lieu 8 | tu tinh 8
+  [KHOP] so dong moi ma phep do toan bo khong de nghi (AL4): tai lieu 0 | tu tinh 0
+
+bien an toan cua tung dong o tung lan bo serovar (n_don can >= 10; bo: p_don <= 0,25; them: p_don >= 0,75):
+   bo serovar              blaHERA/AXO |               gyrA/CIP |                ant/GEN |                aph/GEN
+   Anatum          n  23 R   0 p 0.000 |    n  91 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 316 R  16 p 0.051
+   Enteritidis     n  23 R   0 p 0.000 |    n  48 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 306 R  16 p 0.052
+   Heidelberg      n  13 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  19 R  17 p 0.895 |    n 259 R  10 p 0.039
+   Infantis        n  23 R   0 p 0.000 |    n  49 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 305 R  12 p 0.039
+   Kentucky        n  23 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 145 R  16 p 0.110
+   Montevideo      n  23 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 312 R  16 p 0.051
+   Newport         n  22 R   0 p 0.000 |    n  91 R   0 p 0.000 |    n  24 R  21 p 0.875 |    n 278 R  16 p 0.058
+   Saintpaul       n  11 R   0 p 0.000 |    n  93 R   0 p 0.000 |    n   5 R   4 p 0.800 |    n 298 R  10 p 0.034
+
+phan bo tap don cua bon dong theo serovar (toan bo cohort):
+   blaHERA/AXO: Heidelberg 10 (0 khang), Newport 1 (0 khang), Saintpaul 12 (0 khang)
+   gyrA/CIP: Anatum 2 (0 khang), Enteritidis 45 (0 khang), Infantis 44 (0 khang), Newport 2 (0 khang)
+   ant/GEN: Heidelberg 5 (4 khang), Saintpaul 19 (17 khang)
+   aph/GEN: Anatum 1 (0 khang), Enteritidis 11 (0 khang), Heidelberg 58 (6 khang), Infantis 12 (4 khang), Kentucky 172 (0 khang), Montevideo 5 (0 khang), Newport 39 (0 khang), Saintpaul 19 (6 khang)
+
+====================================================================================================
+C2 C3 C4. CHAM TUNG SEROVAR BANG BA DANH MUC
+====================================================================================================
+      serovar      n_bo_gen           n_o             R       sai_goc       sai_boS sai_trong_mau        FN_goc        FN_boS  FN_trong_mau        FP_goc        FP_boS  FP_trong_mau
+       Anatum           349          2481           208            35            32            32            16            16            16            19            16            16
+  Enteritidis           341          2450            88            89            33            33            15            15            15            74            18            18
+   Heidelberg           343          2832           561            81            16            16            11             7             7            70             9             9
+     Infantis           331          1710           295            80            28            28             5             5             5            75            23            23
+     Kentucky           250          2128           290           177             5             5             2             2             2           175             3             3
+   Montevideo           219          1065            69            25            20            20             2             2             2            23            18            18
+      Newport           347          1349           360            48             6             6             5             5             5            43             1             1
+    Saintpaul           338          2645           593            63            44            24            31            37            15            32             7             9
+
+gop tam serovar:
+  [KHOP] tong o: tai lieu 16660 | tu tinh 16660
+  [KHOP] o khang: tai lieu 2464 | tu tinh 2464
+  [KHOP] o sai, danh muc goc: tai lieu 598 | tu tinh 598
+  [KHOP] o sai, danh muc do khong co serovar bi cham: tai lieu 184 | tu tinh 184
+  [KHOP] o sai, danh muc do trong mau: tai lieu 164 | tu tinh 164
+  [KHOP] chi o MIC: goc: tai lieu 348 | tu tinh 348
+  [KHOP] chi o MIC: bo serovar: tai lieu 110 | tu tinh 110
+  [KHOP] chi o MIC: trong mau: tai lieu 90 | tu tinh 90
+  (o MIC: 11092 o, 1733 khang)
+  doi chieu tung o voi al_loso.csv (8 serovar x 18 cot): 0 o lech
+
+C3. phan cai thien lay lai duoc:
+  [KHOP] cai thien trong mau (o): tai lieu 434 | tu tinh 434
+  [KHOP] cai thien bo serovar (o): tai lieu 414 | tu tinh 414
+  ti le lay lai: 414/434 = 0.953917 -> 95.4 phan tram (tai lieu 95,4)
+  chi o MIC: 238/258 = 92.2 phan tram (tai lieu khong neu con so nay)
+  [KHOP] so serovar co tong o sai te hon danh muc goc (AL5): tai lieu 0 | tu tinh 0
+  serovar co O BO SOT te hon danh muc goc: [('Saintpaul', 31, 37)]
+  serovar co o bao nham te hon danh muc goc: []
+  serovar co tong o sai te hon, chi o MIC: []
+
+C4. bao nham va bo sot:
+  [KHOP] bao nham, goc: tai lieu 511 | tu tinh 511
+  [KHOP] bao nham, trong mau: tai lieu 97 | tu tinh 97
+  [KHOP] bo sot, goc: tai lieu 87 | tu tinh 87
+  [KHOP] bo sot, trong mau: tai lieu 67 | tu tinh 67
+  NGOAI MAU (danh muc bo serovar): bao nham 95, bo sot 89  -> bo sot ngoai mau TANG 2 o so voi goc
+  chi o MIC: bo sot goc 57 | bo serovar 61 | trong mau 39 ; bao nham goc 291 | bo serovar 49 | trong mau 51
+
+phan dong gop cua tung dong (sua MOT dong tren danh muc goc, cham tren toan bo 2518 bo gen):
+   bo   blaHERA  AXO: FN 87 -> 87 (+0), FP 511 -> 488 (-23), o sai -23
+   bo   gyrA     CIP: FN 87 -> 87 (+0), FP 511 -> 418 (-93), o sai -93
+   them ant      GEN: FN 87 -> 66 (-21), FP 511 -> 514 (+3), o sai -18
+   bo   aph      GEN: FN 87 -> 103 (+16), FP 511 -> 210 (-301), o sai -285
+   theo thuoc, goc -> sua trong mau (FN, FP):
+     AXO: n 1807, R 177: (8, 27) -> (8, 4)
+     CIP: n 694, R 1: (0, 97) -> (0, 4)
+     GEN: n 2056, R 266: (28, 337) -> (8, 39)
+
+====================================================================================================
+C5. DONG ant VAO GEN
+====================================================================================================
+lan bo serovar co danh muc khac danh muc trong mau: {'Saintpaul': [('GEN', 'ant', 'them')]}
+  [KHOP] dong ant chi mat khi bo Saintpaul: tai lieu {'Saintpaul': [('GEN', 'ant', 'them')]} | tu tinh {'Saintpaul': [('GEN', 'ant', 'them')]}
+  [KHOP] bo gen mang mot minh ant va co nhan GEN: tai lieu 24 | tu tinh 24
+  [KHOP] trong so ay khang: tai lieu 21 | tu tinh 21
+  [KHOP] theo serovar (n, khang): tai lieu {'Saintpaul': (19, 17), 'Heidelberg': (5, 4)} | tu tinh {'Saintpaul': (19, 17), 'Heidelberg': (5, 4)}
+  [KHOP] Saintpaul, bo sot voi danh muc trong mau: tai lieu 15 | tu tinh 15
+  [KHOP] Saintpaul, bo sot voi danh muc bo Saintpaul (khong co dong ant): tai lieu 37 | tu tinh 37
+  [KHOP] Saintpaul, bo sot voi danh muc GOC (de so): tai lieu 31 | tu tinh 31
+   Saintpaul GEN, goc          : n 322, R 78, FN 18, FP 13
+   Saintpaul GEN, bo Saintpaul : n 322, R 78, FN 24, FP 0
+   Saintpaul GEN, trong mau    : n 322, R 78, FN 2, FP 2
+   nguon nhan GEN cua 24 bo gen ay: {'MIC': 21, 'kieu_hinh': 3}
+   mlst / nam cua 24 bo gen ay:
+      Heidelberg ST15    nam       nhan GEN 1 : 1 bo gen
+      Heidelberg ST15    nam 2013  nhan GEN 0 : 1 bo gen
+      Heidelberg ST15    nam 2013  nhan GEN 1 : 3 bo gen
+      Saintpaul  ST      nam 2004  nhan GEN 1 : 1 bo gen
+      Saintpaul  ST27    nam 2002  nhan GEN 1 : 1 bo gen
+      Saintpaul  ST27    nam 2003  nhan GEN 0 : 1 bo gen
+      Saintpaul  ST27    nam 2003  nhan GEN 1 : 3 bo gen
+      Saintpaul  ST27    nam 2004  nhan GEN 0 : 1 bo gen
+      Saintpaul  ST27    nam 2004  nhan GEN 1 : 6 bo gen
+      Saintpaul  ST27    nam 2005  nhan GEN 1 : 2 bo gen
+      Saintpaul  ST27    nam 2006  nhan GEN 1 : 2 bo gen
+      Saintpaul  ST27    nam 2008  nhan GEN 1 : 2 bo gen
+   moi bo gen mang ant co nhan GEN: 39, khang 36
+      aac 0 aph 0 nhan 0: 3
+      aac 0 aph 0 nhan 1: 21
+      aac 0 aph 1 nhan 1: 15
+
+====================================================================================================
+C6. PHEP DO DOC LAP TREN COHORT NOI BO (nhan dung lai tu source_samples.csv)
+====================================================================================================
+bang noi bo 1167 dong | khop khoa voi ma tran ho: 1167 (can 1167)
+o I bi bo o 7 thuoc co MIC: {'CHL': 11, 'AUG': 68, 'FOX': 8, 'TET': 4}
+nhan noi bo theo thuoc: {'AMP': 1167, 'AUG': 1099, 'AXO': 1167, 'CHL': 1156, 'FIS': 1167, 'FOX': 1159, 'TET': 1163, 'CIP': 1167, 'NAL': 1167, 'GEN': 1167}
+khang noi bo theo thuoc: {'AMP': 199, 'AUG': 71, 'AXO': 71, 'CHL': 115, 'FIS': 207, 'FOX': 63, 'TET': 195, 'CIP': 6, 'NAL': 28, 'GEN': 13}
+phep do noi bo de nghi bo: [('CIP', 'qnr'), ('GEN', 'aph')] | them: []
+  [KHOP] so dong phep do noi bo de nghi: tai lieu 2 | tu tinh 2
+  [KHOP] qnr/CIP noi bo (n_don, R_don, p_don): tai lieu (29, 1, '0.034') | tu tinh (29, 1, '0.034')
+  [KHOP] aph/GEN noi bo (n_don, R_don, p_don): tai lieu (92, 0, '0.000') | tu tinh (92, 0, '0.000')
+  [KHOP] blaHERA/AXO noi bo n_don: tai lieu 1 | tu tinh 1
+        R_don 0, p_don 0.000, p_nen 0.0009
+  [KHOP] gyrA/CIP noi bo n_don: tai lieu 6 | tu tinh 6
+        R_don 0, p_don 0.000, p_nen 0.0000
+  [KHOP] ant/GEN noi bo n_don: tai lieu 3 | tu tinh 3
+        R_don 0, p_don 0.000, p_nen 0.0009
+  [KHOP] so dong trung voi bon dong cua cohort ngoai (AL3 can >= 2): tai lieu 1 | tu tinh 1
+
+====================================================================================================
+C7. GIA CUA VIEC BO qnr KHOI CIP, VA DOI CHIEU 97 VOI 4
+====================================================================================================
+danh muc CIP: goc ['qnr', 'gyrA', 'parC', 'aac6Ib-cr', 'oqx'] | sua ['qnr', 'parC', 'aac6Ib-cr', 'oqx'] | sua bo qnr ['parC', 'aac6Ib-cr', 'oqx']
+  [KHOP] cohort ngoai: (o, khang, giu qnr FN, FP, bo qnr FN, FP): tai lieu (694, 1, 0, 4, 0, 0) | tu tinh (694, 1, 0, 4, 0, 0)
+        danh muc GOC tren cung o: FN 0, FP 97
+  [KHOP] cohort noi bo: (o, khang, giu qnr FN, FP, bo qnr FN, FP): tai lieu (1167, 6, 0, 29, 2, 1) | tu tinh (1167, 6, 0, 29, 2, 1)
+        danh muc GOC tren cung o: FN 0, FP 35
+  [KHOP] bao nham CIP cohort ngoai duoi danh muc GOC (dot J): tai lieu 97 | tu tinh 97
+  97 o bao nham cua danh muc goc, theo to hop ho duoc liet cho CIP: {'gyrA': 93, 'qnr': 4}
+  -> 97 = 93 (chi mang gyrA; dong gyrA bi bo trong danh muc sua) + 4 (chi mang qnr). Bang 'giu qnr' cua AL
+     dung danh muc SUA lam moc, nen 4 chu khong phai 97.
+  bo qnr: bao nham bot di (4-0) + (29-1) = 32 o o hai cohort (tai lieu viet 33), doi lay 2 o bo sot
+  o khang CIP noi bo:
+     2015AM-0648  ACSSuTCipNalCot              ho CIP trong ma tran: ['gyrA', 'parC'] | giu qnr: bat | bo qnr: bat
+     2015AM-0285  ACSSuTCipNalGenCot           ho CIP trong ma tran: ['qnr'] | giu qnr: bat | bo qnr: SOT
+     2019AM-2814  ACSSuTAuCxFoxCipNalGenCot    ho CIP trong ma tran: ['gyrA', 'qnr'] | giu qnr: bat | bo qnr: SOT
+     2017AM-1110  SuTCipNalCot                 ho CIP trong ma tran: ['aac6Ib-cr', 'qnr'] | giu qnr: bat | bo qnr: bat
+     2016AM-2154  ACSSuTCipNalGenCot           ho CIP trong ma tran: ['oqx', 'qnr'] | giu qnr: bat | bo qnr: bat
+     2016AM-2166  ACSuTCipCot                  ho CIP trong ma tran: ['aac6Ib-cr', 'qnr'] | giu qnr: bat | bo qnr: bat
+  29 o bao nham noi bo (giu qnr), theo to hop ho: {'qnr': 28, 'oqx': 1}
+  o bao nham con lai sau khi bo qnr: [('2015AM-3719', ['oqx'])]
+
+XONG PHAN 1
+
+################################################################################################
+## al_2_oof_console.txt   (script: code/gr1_audit/audit_al_2_oof.py)
+################################################################################################
+
+====================================================================================================
+(a) THU RO RI CUA CHINH HAM GOC cat.audit(rows_keep=...)
+====================================================================================================
+cat.load_external: (2518, 30) (2518, 10) | khoa trung: 0 | serovar rong: 0
+du lieu cua ham goc so voi du lieu tu doc: 0 dong ma tran lech, 0 o nhan lech
+  bo Anatum      : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Enteritidis : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Heidelberg  : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Infantis    : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Kentucky    : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Montevideo  : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Newport     : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+  bo Saintpaul   : bang do khong doi khi xoa nhan / dao nhan / xao ma tran cua serovar bi cham: [True, True, True] | dong cua ham goc == dong toi tu tinh: True
+KET LUAN (a): ham goc KHONG dung mot dong nao cua serovar bi cham
+  cac thu KHONG doi theo lan bo serovar (chung cho ca 8 lan): danh muc goc, bon nguong N_MIN / P_SAI /
+  P_THIEU / P_NEN (chot truoc o PREREGISTRATION.md, truoc dot J), tu vung 30 ho, bang nhan. Khong co buoc
+  nao chon tham so tren serovar bi cham.
+
+====================================================================================================
+(b) BO GEN TRUNG: MOT BioSample DUOI HAI KHOA
+====================================================================================================
+cohort ngoai: 2518 khoa, 2387 BioSample khac nhau; 131 BioSample xuat hien 2 lan (262 khoa), co nhom tren 2: 0
+  cung ma lap rap (asm) trong moi cap: 131
+  cung dong ma tran ho trong moi cap: 131
+  cap nam o HAI serovar khac nhau: 1
+     SAMN02699288 192955.121   serovar Kentucky   mlst MLST.senterica_achtman_2.64 nam 2012 allele ['aac(3)-IId', 'aadA1', 'blaTEM-1', 'mdsA', 'mdsB', 'tet(A)']
+     SAMN02699288 590.12818    serovar Anatum     mlst MLST.senterica_achtman_2.64 nam 2012 allele ['aac(3)-IId', 'aadA1', 'blaTEM-1', 'mdsA', 'mdsB', 'tet(A)']
+  cap trung theo serovar: {'Newport': 8, 'Montevideo': 17, 'Enteritidis': 17, 'Kentucky': 15, 'Infantis': 36, 'Anatum': 11, 'Heidelberg': 27}
+  o (bo gen x thuoc) bi dem hai lan: 1036 tren 16660; trong do hai ban cung nhan: 1035
+  theo thuoc: {'AMP': 130, 'AXO': 130, 'CHL': 129, 'FIS': 130, 'FOX': 129, 'TET': 130, 'NAL': 130, 'GEN': 128}
+  nguon nhan cua hai ban trong mot cap: {'MIC | kieu_hinh': 130, ' | kieu_hinh': 1}
+  tap don cua bon dong tinh theo CHUNG (BioSample) thay vi theo khoa:
+     blaHERA/AXO: 23 khoa = 23 chung; khang 0 khoa = 0 chung
+     gyrA/CIP: 93 khoa = 93 chung; khang 0 khoa = 0 chung
+     ant/GEN: 24 khoa = 22 chung; khang 21 khoa = 19 chung
+     aph/GEN: 317 khoa = 300 chung; khang 16 khoa = 13 chung
+
+====================================================================================================
+(c) TINH LAI C1 TOI C5 SAU KHI GOP BAN TRUNG THANH MOT CHUNG
+====================================================================================================
+  chung SAMN02699288: hai ban ghi ['Anatum', 'Kentucky']; MLST MLST.senterica_achtman_2.64 co {'Kentucky': 1, 'Anatum': 320} -> xep vao Anatum
+  2387 chung; o hai ban cai nhau (bo): [('SAMN03894293', 'TET', [(0, 'kieu_hinh'), (1, 'MIC')])]
+  dong trong mau: [('AXO', 'blaHERA', 'bo'), ('CIP', 'gyrA', 'bo'), ('GEN', 'ant', 'them'), ('GEN', 'aph', 'bo')] | == bon dong: True
+  so lan moi dong xuat hien: {('AXO', 'blaHERA', 'bo'): 8, ('CIP', 'gyrA', 'bo'): 8, ('GEN', 'ant', 'them'): 7, ('GEN', 'aph', 'bo'): 8}
+  dong moi: []
+  theo CHUNG: 15623 o, 2291 khang | goc 575 | bo serovar 177 | trong mau 157 | lay lai 398/418 = 95.2 phan tram
+     (theo KHOA nhu tai lieu: 16660 o, 2464 khang | 598 | 184 | 164 | 95,4)
+  theo CHUNG, FN/FP: goc 84/491 | bo serovar 88/89 | trong mau 66/91
+  theo CHUNG, chi o MIC: 11091 o | goc 347 | bo serovar 109 | trong mau 89   (theo khoa: 11092 o | 348 | 110 | 90)
+  serovar te hon goc (tong o sai): [] | te hon ve bo sot: [('Saintpaul', 31, 37)]
+  ant mot minh, theo chung: {'Heidelberg': (3, 2), 'Saintpaul': (19, 17)}
+
+====================================================================================================
+(d) DO DANH MUC BANG MOT NGUON NHAN: CHI MIC DO THAT, HOAC CHI kieu_hinh
+====================================================================================================
+-- phep do chi o MIC: 11092 o; de nghi bo [('AXO', 'blaHERA'), ('GEN', 'aph')] | them [('GEN', 'ant')]
+     bo   blaHERA  AXO: n_don  22, R_don   0, p_don 0.000
+     bo   gyrA     CIP: khong co bo gen nao trong tap don co nhan nguon nay
+     them ant      GEN: n_don  21, R_don  19, p_don 0.905
+     bo   aph      GEN: n_don 233, R_don  13, p_don 0.056
+     bo serovar, DO bang chi o MIC, CHAM tren o MIC: goc 348 | bo serovar 110 | trong mau 90 | so lan: {('AXO', 'blaHERA', 'bo'): 8, ('GEN', 'ant', 'them'): 7, ('GEN', 'aph', 'bo'): 8} | dong moi: []
+-- phep do chi o kieu_hinh: 5568 o; de nghi bo [('CIP', 'gyrA'), ('GEN', 'aph')] | them []
+     bo   blaHERA  AXO: n_don   1, R_don   0, p_don 0.000
+     bo   gyrA     CIP: n_don  93, R_don   0, p_don 0.000
+     them ant      GEN: n_don   3, R_don   2, p_don 0.667
+     bo   aph      GEN: n_don  84, R_don   3, p_don 0.036
+     bo serovar, DO bang chi o kieu_hinh, CHAM tren o MIC: goc 348 | bo serovar 141 | trong mau 141 | so lan: {('CIP', 'gyrA', 'bo'): 8, ('GEN', 'aph', 'bo'): 8} | dong moi: []
+  (CIP va AUG khong co o MIC nao, nen dong gyrA/CIP chi dua tren nhan kieu_hinh)
+  o CIP theo nguon: {'kieu_hinh': 694} | o AUG: {'kieu_hinh': 428}
+
+====================================================================================================
+(e1) LUOI NGUONG: KET LUAN AL1 / AL4 / AL2 CO PHU THUOC NGUONG KHONG (nguong chot truoc: 10; 0,25; 0,75)
+====================================================================================================
+  N_MIN P_SAI P_THIEU | so dong trong mau | so lan cua bon dong goc (blaHERA,gyrA,ant,aph) | dong moi o lan nao do | goc/boS/tm | lay lai
+      5  0.10    0.60 | 4                                          | [8, 8, 8, 7] | [] | 598/336/164 | 60.4
+      5  0.10    0.75 | 4                                          | [8, 8, 8, 7] | [] | 598/336/164 | 60.4
+      5  0.10    0.90 | 3                                          | [8, 8, 0, 7] | [] | 598/369/197 | 57.1
+      5  0.25    0.60 | 4                                          | [8, 8, 8, 8] | [('NAL', 'qnr', 'bo')] | 598/165/164 | 99.8
+      5  0.25    0.75 | 4                                          | [8, 8, 8, 8] | [('NAL', 'qnr', 'bo')] | 598/165/164 | 99.8
+      5  0.25    0.90 | 3                                          | [8, 8, 0, 8] | [('NAL', 'qnr', 'bo')] | 598/198/197 | 99.8
+      5  0.40    0.60 | 5 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 8, 8] | [] | 598/165/161 | 99.1
+      5  0.40    0.75 | 5 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 8, 8] | [] | 598/165/161 | 99.1
+      5  0.40    0.90 | 4 +[('NAL', 'qnr', 'bo')]                  | [8, 8, 0, 8] | [] | 598/198/194 | 99.0
+     10  0.10    0.60 | 4                                          | [8, 8, 7, 7] | [] | 598/356/164 | 55.8
+     10  0.10    0.75 | 4                                          | [8, 8, 7, 7] | [] | 598/356/164 | 55.8
+     10  0.10    0.90 | 3                                          | [8, 8, 0, 7] | [] | 598/369/197 | 57.1
+     10  0.25    0.60 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.25    0.75 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4  <- chot truoc
+     10  0.25    0.90 | 3                                          | [8, 8, 0, 8] | [] | 598/197/197 | 100.0
+     10  0.40    0.60 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.40    0.75 | 4                                          | [8, 8, 7, 8] | [] | 598/184/164 | 95.4
+     10  0.40    0.90 | 3                                          | [8, 8, 0, 8] | [] | 598/197/197 | 100.0
+     15  0.10    0.60 | 4                                          | [6, 8, 7, 7] | [] | 598/378/164 | 50.7
+     15  0.10    0.75 | 4                                          | [6, 8, 7, 7] | [] | 598/378/164 | 50.7
+     15  0.10    0.90 | 3                                          | [6, 8, 0, 7] | [] | 598/391/197 | 51.6
+     15  0.25    0.60 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.25    0.75 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.25    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     15  0.40    0.60 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.40    0.75 | 4                                          | [6, 8, 7, 8] | [] | 598/206/164 | 90.3
+     15  0.40    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     20  0.10    0.60 | 4                                          | [6, 8, 6, 7] | [] | 598/387/164 | 48.6
+     20  0.10    0.75 | 4                                          | [6, 8, 6, 7] | [] | 598/387/164 | 48.6
+     20  0.10    0.90 | 3                                          | [6, 8, 0, 7] | [] | 598/391/197 | 51.6
+     20  0.25    0.60 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.25    0.75 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.25    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+     20  0.40    0.60 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.40    0.75 | 4                                          | [6, 8, 6, 8] | [] | 598/215/164 | 88.2
+     20  0.40    0.90 | 3                                          | [6, 8, 0, 8] | [] | 598/219/197 | 94.5
+
+====================================================================================================
+(e2) BOOTSTRAP THEO CHUNG (BioSample), TRONG TUNG SEROVAR, 2000 LAN, HAT 20261208
+====================================================================================================
+ban numpy khop ban tap hop tren du lieu that: 598 / 184 / 164, so lan [8, 8, 7, 8], khong dong moi
+phan lay lai (diem: 95,4): trung vi 94.3, khoang 95 phan tram [89.5; 100.0] | ti le lan lay lai >= 70 phan tram (AL2): 100.0
+o sai, khoang 95 phan tram: goc [550; 654] | bo serovar [147; 236] | trong mau [126; 208]
+bo sot ngoai mau tru bo sot goc: trung vi +2, khoang 95 phan tram [-28; +11] | ti le lan bo sot ngoai mau > goc: 68.0
+ti le lan phep do trong mau ra DUNG bon dong: 83.4
+   bo   blaHERA  AXO: so lan trung binh 7.49 tren 8 | ti le lan >= 6: 99.9 | phan bo {0: 2, 6: 132, 7: 731, 8: 1135}
+   bo   gyrA     CIP: so lan trung binh 8.00 tren 8 | ti le lan >= 6: 100.0 | phan bo {8: 2000}
+   them ant      GEN: so lan trung binh 6.81 tren 8 | ti le lan >= 6: 96.1 | phan bo {0: 28, 1: 50, 6: 24, 7: 1752, 8: 146}
+   bo   aph      GEN: so lan trung binh 8.00 tren 8 | ti le lan >= 6: 100.0 | phan bo {8: 2000}
+AL1 (moi dong >= 6 tren 8) dat o 96.0 phan tram so lan bootstrap
+AL4 (khong dong moi so voi phep do trong mau cua chinh lan ay) dat o 91.7 phan tram
+AL5 (khong serovar nao te hon goc) dat o 98.6 phan tram
+cac dong ngoai bon dong tung xuat hien (trong mau hoac o mot lan bo serovar):
+   NAL/qnr/bo: 360 lan tren 2000 (18.0 phan tram)
+   GEN/aadA/them: 16 lan tren 2000 (0.8 phan tram)
+   CIP/qnr/bo: 13 lan tren 2000 (0.7 phan tram)
+   GEN/sul/them: 11 lan tren 2000 (0.6 phan tram)
+
+XONG PHAN 2
+
+################################################################################################
+## al_3_cip_console.txt   (script: code/gr1_audit/audit_al_3_cip.py)
+################################################################################################
+
+====================================================================================================
+(I) NOI BO: TOKEN KIEU HINH LA 'R' HAY LA 'I/R'
+====================================================================================================
+  AMP (token A  ): R co token  199, R khong token 0, I co token 0, I khong token   0, S co token 0, S khong token 968
+  AUG (token Au ): R co token   71, R khong token 0, I co token 0, I khong token  68, S co token 0, S khong token 1028
+  AXO (token Cx ): R co token   71, R khong token 0, I co token 0, I khong token   0, S co token 0, S khong token 1096
+  CHL (token C  ): R co token  115, R khong token 0, I co token 0, I khong token  11, S co token 0, S khong token 1041
+  FIS (token Su ): R co token  207, R khong token 0, I co token 0, I khong token   0, S co token 0, S khong token 960
+  FOX (token Fox): R co token   63, R khong token 0, I co token 0, I khong token   8, S co token 0, S khong token 1096
+  TET (token T  ): R co token  195, R khong token 0, I co token 0, I khong token   4, S co token 0, S khong token 968
+  gop 7 thuoc: R co token 921, R khong token 0, I co token 0, I khong token 91, S co token 0
+  -> token xuat hien DUNG khi Concl = R. 91 o I khong o nao co token. Vay token 'Cip' = R (MIC >= 1), va moi
+     bo gen CIP muc I (0,12 toi 0,5) roi vao nhan 0. Nhan CIP / NAL / GEN noi bo khong co o trong nao:
+     so o co nhan: {'CIP': 1167, 'NAL': 1167, 'GEN': 1167} tren 1167; trong khi 7 thuoc co MIC bo 91 o I.
+     (cat.load_internal dong 72 ghi 'I bo, nhu cohort ngoai' cho 7 thuoc; dong 73-74 gan 0 cho moi bo gen khong co token.)
+
+  cot 'Predictive Resistance Pattern' cua NARMS ghi Cip(I/R) o 40 bo gen; token kieu hinh 'Cip' o 6 bo gen
+  bang cheo (NARMS du doan Cip(I/R)) x (token Cip) x (token Nal): {(False, False, False): 1120, (True, False, True): 16, (True, False, False): 18, (True, True, True): 5, (False, False, True): 7, (True, True, False): 1}
+
+  29 bo gen noi bo mang mot minh qnr (tap don cua qnr/CIP):
+     token Cip (R): 1 | NARMS du doan Cip(I/R): 28 | token Nal (R): 11
+     allele qnr: {'qnrB19': 22, 'qnrA1': 3, 'qnrS1': 2, 'qnrB2': 1, 'qnrS13': 1}
+       2018AM-1040  2018  kieu hinh No resistance detected   du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2018AM-2243  2018  kieu hinh ACSSuTCx                 du doan NARMS ACSSuTCxTioCip(I/R)Gen             qnr: ['qnrA1']
+       2018AM-3757  2018  kieu hinh Nal                      du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2015AM-0285  2015  kieu hinh ACSSuTCipNalGenCot       du doan NARMS ACSSuTCip(I/R)GenKanCotTmp         qnr: ['qnrB19']
+       2017AM-2318  2017  kieu hinh ACSSuAuCxFoxCot          du doan NARMS ACSSuAuCxTioFoxCip(I/R)GenEryAzm   qnr: ['qnrA1']
+       2018AM-0767  2018  kieu hinh ASSuTCxCot               du doan NARMS ASSuTCxTioCip(I/R)GenCotTmp        qnr: ['qnrA1']
+       2018AM-0620  2018  kieu hinh ACSSuTAuCxFoxCot         du doan NARMS ACSSuTAuCxTioFoxCip(I/R)CotTmp     qnr: ['qnrB19']
+       2018AM-1474  2018  kieu hinh Nal                      du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2015AM-0986  2015  kieu hinh ACSSuTNalCot             du doan NARMS ACSSuTCip(I/R)CotTmp               qnr: ['qnrB19']
+       2015AM-0880  2015  kieu hinh No resistance detected   du doan NARMS Cip(I/R)                           qnr: ['qnrS1']
+       2019AM-2232  2019* kieu hinh SuT                      du doan NARMS SuTCip(I/R)                        qnr: ['qnrB19']
+       2016AM-3155  2016  kieu hinh ASSuTNal                 du doan NARMS ASSuTCip(I/R)                      qnr: ['qnrB19']
+       2016AM-2972  2016  kieu hinh TNal                     du doan NARMS TCip(I/R)                          qnr: ['qnrB19']
+       2016AM-1006  2016  kieu hinh SSuT                     du doan NARMS SSuTCip(I/R)                       qnr: ['qnrB19']
+       2016AM-2296  2016  kieu hinh ACSSuT                   du doan NARMS ACSSuTCip(I/R)                     qnr: ['qnrB19']
+       2016AM-2327  2016  kieu hinh ACSSuTCxGenCot           du doan NARMS ACSSuTCxTioCip(I/R)GenKanEry       qnr: ['qnrB2']
+       2016AM-3206  2016  kieu hinh No resistance detected   du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2016AM-2776  2016  kieu hinh ASSuTNal                 du doan NARMS ASSuTCip(I/R)                      qnr: ['qnrB19']
+       2016AM-2363  2016  kieu hinh No resistance detected   du doan NARMS No determinants detected           qnr: ['qnrB19']
+       2016AM-2527  2016  kieu hinh ASSuTAuCxFoxNal          du doan NARMS ASSuTAuCxTioFoxCip(I/R)            qnr: ['qnrB19']
+       2020AM-1132  2020* kieu hinh No resistance detected   du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2018AM-3787  2018  kieu hinh CT                       du doan NARMS CSTCip(I/R)                        qnr: ['qnrS1']
+       2021AM-0034  2021* kieu hinh Nal                      du doan NARMS Cip(I/R)Fos                        qnr: ['qnrB19']
+       2021AM-0283  2021* kieu hinh CSuTNalGen               du doan NARMS CSSuTCip(I/R)Gen                   qnr: ['qnrB19']
+       2021AM-1029  2021* kieu hinh T                        du doan NARMS TCip(I/R)Kan                       qnr: ['qnrS13']
+       2021AM-1858  2021* kieu hinh ACSuT                    du doan NARMS ACSSuTCip(I/R)                     qnr: ['qnrB19']
+       2021AM-2053  2021* kieu hinh ACSuT                    du doan NARMS ACSSuTCip(I/R)Kan                  qnr: ['qnrB19']
+       2021AM-1816  2021* kieu hinh No resistance detected   du doan NARMS Cip(I/R)                           qnr: ['qnrB19']
+       2022AM-1299  2022* kieu hinh ACSuTNal                 du doan NARMS ACSSuTCip(I/R)Kan                  qnr: ['qnrB19']
+  6 bo gen noi bo mang mot minh gyrA: token Cip 0, NARMS du doan Cip(I/R) 6, token Nal 6
+  -> khong co MIC CIP noi bo (source_samples.csv chi co Rslt cho 7 thuoc), nen KHONG tach duoc I voi S o day.
+     Neu coi cac bo gen NARMS du doan Cip(I/R) ma khong co token Cip la I va bo chung nhu 7 thuoc kia:
+     qnr/CIP: n_don 2, R_don 1 -> de nghi bo: False | o CIP con nhan 1133, khang 6
+     giu qnr: bo sot 0, bao nham 1
+     bo qnr: bo sot 2, bao nham 0
+
+====================================================================================================
+(II) NGOAI: 694 NHAN CIP DEN TU DAU, VA MIC DO THAT NOI GI
+====================================================================================================
+ban ghi lab cua ciprofloxacin: 2728 | co kieu hinh ghi san: 790 | co MIC mg/L: 2206
+nhan CIP dung lai tu cot resistant_phenotype cua ban ghi lab: 692 bo gen trong cohort; lech voi bang nhan: 2 o  (=> 694 nhan CIP deu la kieu hinh nguoi nop ghi, khong o nao la MIC xep theo CLSI)
+phuong phap dang sau 694 o co nhan (ban ghi co kieu hinh):
+laboratory_typing_method  testing_standard  testing_standard_year  mic               resistant_phenotype
+Agar dilution             -                 -                      khong co gia tri  Susceptible              2
+                          CLSI              2018.0                 khong co gia tri  Susceptible            263
+Broth dilution            CLSI              -                      co gia tri MIC    Susceptible             57
+                                            2015.0                 co gia tri MIC    Susceptible            206
+                          CLSI, NARMS       2015.0                 khong co gia tri  Susceptible            115
+                          EUCAST            -                      co gia tri MIC    Susceptible              1
+Disk diffusion            CLSI              2013.0                 khong co gia tri  Susceptible             14
+                                            2016.0                 khong co gia tri  Susceptible             32
+                          EUCAST            2014.0                 khong co gia tri  Resistant                1
+MIC                       CLSI              2021.0                 co gia tri MIC    Susceptible              1
+
+bo gen trong cohort co MIC CIP do that: 1677 | lop CLSI: {'S': 1651, 'I': 24, 'R': 2}
+lop CLSI cua MIC do that, theo to hop ho duoc liet cho CIP (toan bo bo gen co MIC, co nhan hay khong):
+   khong ho nao  : n  1652 | S  1650 | I   2 | R   0 | khac 0
+   gyrA          : n    17 | S     1 | I  15 | R   1 | khac 0
+   qnr           : n     8 | S     0 | I   7 | R   1 | khac 0
+gia tri MIC cua bo gen mang gyrA / qnr / parC (moi ban ghi lab co MIC):
+   gyrA: 17 bo gen | MIC (trung vi theo bo gen): {0.06: 1, 0.12: 4, 0.125: 4, 0.25: 4, 0.5: 3, 1.0: 1}
+   qnr: 8 bo gen | MIC (trung vi theo bo gen): {0.5: 7, 1.0: 1}
+   parC: 0 bo gen | MIC (trung vi theo bo gen): {}
+
+o CIP co nhan VA co MIC do that: kieu hinh ghi san x lop CLSI x to hop ho
+   nhan 0 | CLSI I | gyrA          : 2
+   nhan 0 | CLSI I | qnr           : 1
+   nhan 0 | CLSI S | gyrA          : 1
+   nhan 0 | CLSI S | khong ho nao  : 261
+97 o bao nham cua danh muc goc: co MIC do that 4; lop CLSI cua chung: {'I': 3, 'S': 1}; khong co gia tri MIC nao: 93
+   o bao nham qnr 149539.3562  Enteritidis: Agar dilution/CLSI/2018.0/MIC nan/Susceptible
+   o bao nham qnr 28901.22971  Anatum     : Agar dilution/CLSI/2018.0/MIC nan/Susceptible
+   o bao nham qnr 28901.825    Newport    : Broth dilution/CLSI/2015.0/MIC 0.5/Susceptible; Broth dilution/CLSI/2015.0/MIC 0.5/nan
+   o bao nham qnr 58712.97     Anatum     : Broth dilution/CLSI, NARMS/2015.0/MIC nan/Susceptible
+
+phep do va gia cua dong qnr cho CIP, duoi cac cach dung nhan (chi thuoc CIP, cohort ngoai 2518 bo gen):
+-- V0 nhu tai lieu: chi kieu hinh ghi san: 694 o, 1 khang
+     tap don gyrA: n_don  93, R_don  0, p_don 0.000 -> phep do de nghi bo: True
+     tap don qnr: n_don   4, R_don  0, p_don 0.000 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  0 tren  1 o khang, bao nham  97
+     danh muc sua (bo gyrA) : bo sot  0 tren  1 o khang, bao nham   4
+     danh muc sua va bo qnr : bo sot  0 tren  1 o khang, bao nham   0
+-- V1 quy tac cua du an cho 8 thuoc kia: kieu hinh truoc, thieu thi MIC theo CLSI, I bo: 2085 o, 3 khang
+     tap don gyrA: n_don  94, R_don  1, p_don 0.011 -> phep do de nghi bo: True
+     tap don qnr: n_don   5, R_don  1, p_don 0.200 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  0 tren  3 o khang, bao nham  97
+     danh muc sua (bo gyrA) : bo sot  1 tren  3 o khang, bao nham   4
+     danh muc sua va bo qnr : bo sot  2 tren  3 o khang, bao nham   0
+-- V2 chi MIC theo CLSI, I bo: 1653 o, 2 khang
+     tap don gyrA: n_don   2, R_don  1, p_don 0.500 -> phep do de nghi bo: False
+     tap don qnr: n_don   1, R_don  1, p_don 1.000 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  0 tren  2 o khang, bao nham   1
+     danh muc sua (bo gyrA) : bo sot  1 tren  2 o khang, bao nham   0
+     danh muc sua va bo qnr : bo sot  2 tren  2 o khang, bao nham   0
+-- V3 MIC theo CLSI truoc (I bo), thieu MIC thi kieu hinh ghi san: 2082 o, 3 khang
+     tap don gyrA: n_don  92, R_don  1, p_don 0.011 -> phep do de nghi bo: True
+     tap don qnr: n_don   4, R_don  1, p_don 0.250 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  0 tren  3 o khang, bao nham  94
+     danh muc sua (bo gyrA) : bo sot  1 tren  3 o khang, bao nham   3
+     danh muc sua va bo qnr : bo sot  2 tren  3 o khang, bao nham   0
+-- V4 chi MIC, I tinh la NHAY (cach nhan ghi san dang lam): 1677 o, 2 khang
+     tap don gyrA: n_don  17, R_don  1, p_don 0.059 -> phep do de nghi bo: True
+     tap don qnr: n_don   8, R_don  1, p_don 0.125 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  0 tren  2 o khang, bao nham  23
+     danh muc sua (bo gyrA) : bo sot  1 tren  2 o khang, bao nham   7
+     danh muc sua va bo qnr : bo sot  2 tren  2 o khang, bao nham   0
+-- V5 chi MIC, I tinh la KHANG (khong nhay, DSC): 1677 o, 26 khang
+     tap don gyrA: n_don  17, R_don 16, p_don 0.941 -> phep do de nghi bo: False
+     tap don qnr: n_don   8, R_don  8, p_don 1.000 -> phep do de nghi bo: False
+     danh muc goc           : bo sot  2 tren 26 o khang, bao nham   1
+     danh muc sua (bo gyrA) : bo sot 18 tren 26 o khang, bao nham   0
+     danh muc sua va bo qnr : bo sot 26 tren 26 o khang, bao nham   0
+
+====================================================================================================
+(III) 157 BO GEN CO NHAN NHUNG KHONG CO TRONG MA TRAN HO THONG NHAT
+====================================================================================================
+bang nhan co 2675 bo gen; ma tran ho thong nhat co 2518; roi 157
+  theo serovar: {'Kentucky': 100, 'Anatum': 1, 'Infantis': 19, 'Newport': 3, 'Heidelberg': 7, 'Enteritidis': 9, 'Saintpaul': 12, 'Montevideo': 6}
+  MLST nhieu nhat: [('198', 92), ('32', 18), ('11', 8), ('27', 8)]
+  AMP: bang nhan day du 2275 o, 627 khang | trong 157 bo gen roi: 154 o, 101 khang | con lai trong cohort: 2121 o, 526 khang
+  AUG: bang nhan day du  430 o,  53 khang | trong 157 bo gen roi:   2 o,   0 khang | con lai trong cohort:  428 o,  53 khang
+  AXO: bang nhan day du 1954 o, 202 khang | trong 157 bo gen roi: 147 o,  25 khang | con lai trong cohort: 1807 o, 177 khang
+  CHL: bang nhan day du 2253 o, 126 khang | trong 157 bo gen roi: 154 o,  27 khang | con lai trong cohort: 2099 o,  99 khang
+  FIS: bang nhan day du 1761 o, 269 khang | trong 157 bo gen roi:  52 o,  14 khang | con lai trong cohort: 1709 o, 255 khang
+  FOX: bang nhan day du 1933 o, 169 khang | trong 157 bo gen roi: 136 o,  10 khang | con lai trong cohort: 1797 o, 159 khang
+  TET: bang nhan day du 2264 o, 965 khang | trong 157 bo gen roi: 154 o,  91 khang | con lai trong cohort: 2110 o, 874 khang
+  CIP: bang nhan day du  798 o,  87 khang | trong 157 bo gen roi: 104 o,  86 khang | con lai trong cohort:  694 o,   1 khang
+  NAL: bang nhan day du 1992 o, 156 khang | trong 157 bo gen roi: 153 o, 102 khang | con lai trong cohort: 1839 o,  54 khang
+  GEN: bang nhan day du 2202 o, 316 khang | trong 157 bo gen roi: 146 o,  50 khang | con lai trong cohort: 2056 o, 266 khang
+  -> CIP: 87 o khang trong bang nhan, 86 nam trong 157 bo gen roi; cohort phan tich chi con 1.
+  chu giai NDARO cu (external_determ.csv) cho 157 bo gen roi, nhan CIP x dau quinolone:
+     nhan CIP 0 | gyrA                  : 1
+     nhan CIP 0 | khong                 : 17
+     nhan CIP 1 | gyrA                  : 3
+     nhan CIP 1 | gyrA+qnrS             : 3
+     nhan CIP 1 | khong                 : 79
+     nhan CIP 1 | qnrS                  : 1
+  luat CIP tren 104 o CIP cua 157 bo gen roi, theo chu giai NDARO cu (Quinolone va qnrS -> qnr nhu canon.canon):
+     goc: qnr, gyrA, parC  : 104 o, 86 khang, bo sot 79, bao nham 1
+     sua: qnr, parC        : 104 o, 86 khang, bo sot 82, bao nham 0
+     sua va bo qnr: parC   : 104 o, 86 khang, bo sot 86, bao nham 0
+  (do tin cua chu giai cu: tren 2518 bo gen noi duoc, gyrA trung ma tran thong nhat 2441/2518, parC 2517/2518; NDARO cu co gyrA 78 va parC 1, thong nhat co 155 va 2)
+
+====================================================================================================
+(IV) DONG ant VAO GEN O MUC ALLELE
+====================================================================================================
+  allele ho ant o cohort ngoai: {"ant(2'')-Ia": 58} | bo gen co cot ant = 1: 57
+  allele ho ant o cohort noi bo: {"ant(2'')-Ia": 3} | bo gen co cot ant = 1: 3
+  24 bo gen ngoai mang mot minh ant: allele {"ant(2'')-Ia": 24}
+     MIC gentamicin do that cua 24 bo gen ay (dau, gia tri) x nhan: {("[('=', 16.0)]", 1): 20, ("[('>', 16.0)]", 1): 1, ("[('<=', 0.25)]", 0): 1, ("[('=', 2.0)]", 0): 1, ("[('=', 8.0)]", 0): 1}
+     theo BioSample: 22 chung; Heidelberg: [('590.13926', 'SAMN03894182', 1, 'MIC'), ('590.14035', 'SAMN03894187', 1, 'MIC'), ('611.33', 'SAMN03894182', 1, 'kieu_hinh'), ('611.36', 'SAMN03894187', 1, 'kieu_hinh'), ('611.49', 'SAMN03894330', 0, 'kieu_hinh')]
+  3 bo gen noi bo mang mot minh ant:
+     2018AM-2243  2018  kieu hinh ACSSuTCx           (token Gen: False) ant: ["ant(2'')-Ia"] | du doan NARMS: ACSSuTCxTioCip(I/R)Gen
+     2017AM-2318  2017  kieu hinh ACSSuAuCxFoxCot    (token Gen: False) ant: ["ant(2'')-Ia"] | du doan NARMS: ACSSuAuCxTioFoxCip(I/R)GenEryAzm
+     2018AM-0767  2018  kieu hinh ASSuTCxCot         (token Gen: False) ant: ["ant(2'')-Ia"] | du doan NARMS: ASSuTCxTioCip(I/R)GenCotTmp
+  moi bo gen noi bo mang ant: 3, token Gen 0; theo (aac, aph, Gen): {(False, False, 0): 3}
+  ti le khang cua tap don ant: ngoai 19/22 chung (0.864), noi bo 0/3 (0.000); Fisher chinh xac hai phia p = 0.0087
+  (nhan GEN noi bo la token 'Gen' = R; muc I roi vao nhan 0, nen 0/3 nghia la 'khong R', chua chac la nhay)
+
+====================================================================================================
+(V) CAC CAP SAT NGUONG CUA PHEP DO TREN TOAN BO COHORT NGOAI
+====================================================================================================
+  cap DANG trong danh muc, p_don <= 0,40, moi co tap don:
+     blaHERA    AXO: n_don  23, R_don   0, p_don 0.000 <- de nghi bo
+     gyrA       CIP: n_don  93, R_don   0, p_don 0.000 <- de nghi bo
+     qnr        CIP: n_don   4, R_don   0, p_don 0.000 
+     aph        GEN: n_don 317, R_don  16, p_don 0.050 <- de nghi bo
+     qnr        NAL: n_don   9, R_don   3, p_don 0.333 
+  cap NGOAI danh muc, p_don >= 0,60, tap don tu 3:
+     ant        GEN: n_don  24, R_don  21, p_don 0.875, p_nen 0.019 <- de nghi them
+
+XONG PHAN 3
+
+################################################################################################
+## al_4_extra_console.txt   (script: code/gr1_audit/audit_al_4_extra.py)
+################################################################################################
+
+====================================================================================================
+(1) 93 BO GEN MANG MOT MINH gyrA, NHAN CIP = 0
+====================================================================================================
+so bo gen: 93 | nhan CIP: {0: 93}
+nhan NAL cua chung: {'khong nhan': 62, 1: 31} | nguon nhan NAL: {'-': 62, 'kieu_hinh': 31}
+allele gyrA (AMRFinderPlus): {'gyrA_D87Y=POINT': 40, 'gyrA_D87N=POINT': 20, 'gyrA_S83F=POINT': 3, 'gyrA_D87G=POINT': 7, 'gyrA_S83Y=POINT': 23}
+mo hinh MIC cua co so du lieu (Computational Method) doan cho 93 bo gen ay: {0.03125: 2, 0.0625: 4, 0.125: 3, 0.25: 22, 0.5: 62}
+   trong do MIC doan >= 0,12 (tuc muc I tro len theo CLSI Salmonella): 87 tren 93
+   va mo hinh SIR cua co so du lieu goi chung la: {'Susceptible': 93}
+ban ghi lab mang kieu hinh cua 93 bo gen ay:
+laboratory_typing_method  testing_standard  testing_standard_year  measurement_value  resistant_phenotype
+Agar dilution             CLSI              2018.0                 khong co gia tri   Susceptible            62
+Broth dilution            CLSI              -                      0.06               Susceptible             1
+                                            2015.0                 0.12               Susceptible             2
+                          CLSI, NARMS       2015.0                 khong co gia tri   Susceptible             1
+Disk diffusion            CLSI              2016.0                 khong co gia tri   Susceptible            27
+theo serovar va nam: {('Enteritidis', '2017'): 45, ('Infantis', '2013'): 11, ('Infantis', '2018'): 10, ('Infantis', '2015'): 10, ('Infantis', '2010'): 7, ('Infantis', '2017'): 3, ('Newport', '2017'): 2, ('Infantis', '2012'): 2, ('Infantis', '2016'): 1, ('Anatum', '2014'): 1, ('Anatum', '2008'): 1}
+moi bo gen mang gyrA: 155; nhan NAL: {'khong nhan': 109, 1: 46}
+
+====================================================================================================
+(2) 24 BO GEN MANG MOT MINH ant (ant(2'')-Ia), TUNG BO GEN
+====================================================================================================
+  590.13926    Heidelberg SAMN03894182 nam 2013  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  611.33       Heidelberg SAMN03894182 nam 2013  nhan 1 nguon kieu_hinh | Broth dilution|=16|Resistant; Broth dilution|=16|nan
+  590.14035    Heidelberg SAMN03894187 nam       nhan 1 nguon MIC       | Broth dilution|=16|nan
+  611.36       Heidelberg SAMN03894187 nam 2013  nhan 1 nguon kieu_hinh | Broth dilution|=16|nan; Broth dilution|=16|Resistant
+  611.49       Heidelberg SAMN03894330 nam 2013  nhan 0 nguon kieu_hinh | Broth dilution|=8|Susceptible; Broth dilution|=8|nan
+  590.13768    Saintpaul  SAMN02640795 nam 2002  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14915    Saintpaul  SAMN02640872 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.15512    Saintpaul  SAMN02640930 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16773    Saintpaul  SAMN02766978 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan; Broth dilution|=16|nan
+  590.13337    Saintpaul  SAMN02777650 nam 2003  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14817    Saintpaul  SAMN02777733 nam 2004  nhan 0 nguon MIC       | Broth dilution|<=0.25|nan
+  590.15184    Saintpaul  SAMN02777744 nam 2003  nhan 0 nguon MIC       | Broth dilution|=2|nan; Broth dilution|=2|nan
+  590.15518    Saintpaul  SAMN02777749 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16060    Saintpaul  SAMN02777783 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14405    Saintpaul  SAMN02782474 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14592    Saintpaul  SAMN02782483 nam 2005  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14622    Saintpaul  SAMN02782485 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan; Broth dilution|=16|nan
+  590.13747    Saintpaul  SAMN02782538 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.15193    Saintpaul  SAMN02782542 nam 2004  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.13783    Saintpaul  SAMN02894146 nam 2005  nhan 1 nguon MIC       | Broth dilution|>16|nan
+  590.16118    Saintpaul  SAMN03291560 nam 2006  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.14916    Saintpaul  SAMN03291672 nam 2006  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.13464    Saintpaul  SAMN03842366 nam 2008  nhan 1 nguon MIC       | Broth dilution|=16|nan
+  590.16281    Saintpaul  SAMN03938805 nam 2008  nhan 1 nguon MIC       | Broth dilution|=16|nan
+theo chung (BioSample): 22 | chung xuat hien 2 lan: {'SAMN03894182': ['590.13926', '611.33'], 'SAMN03894187': ['590.14035', '611.36']}
+  CLSI gentamicin: S <= 4, I = 8, R >= 16. Trong 21 o khang cua tap don, MIC dung bang 16 (gia tri R thap nhat): 20 tren 21 o (theo khoa)
+
+====================================================================================================
+(3) BO HAN THUOC CIP RA KHOI PHEP CHAM: AL2 / AL5 CO CON DUNG KHONG
+====================================================================================================
+  o sai KHONG tinh CIP: goc 501 | bo serovar 180 | trong mau 160 | lay lai 321/341 = 94.1 phan tram
+  o sai rieng CIP: goc 97 | bo serovar 4 | trong mau 4 -> CIP chiem 93 tren 414 o cai thien ngoai mau = 22.5 phan tram
+  serovar te hon goc khi khong tinh CIP: []
+     Anatum       khong CIP: goc  31 | bo serovar  30 | trong mau  30 || rieng CIP:  4 |  2 |  2
+     Enteritidis  khong CIP: goc  43 | bo serovar  32 | trong mau  32 || rieng CIP: 46 |  1 |  1
+     Heidelberg   khong CIP: goc  81 | bo serovar  16 | trong mau  16 || rieng CIP:  0 |  0 |  0
+     Infantis     khong CIP: goc  36 | bo serovar  28 | trong mau  28 || rieng CIP: 44 |  0 |  0
+     Kentucky     khong CIP: goc 177 | bo serovar   5 | trong mau   5 || rieng CIP:  0 |  0 |  0
+     Montevideo   khong CIP: goc  25 | bo serovar  20 | trong mau  20 || rieng CIP:  0 |  0 |  0
+     Newport      khong CIP: goc  45 | bo serovar   5 | trong mau   5 || rieng CIP:  3 |  1 |  1
+     Saintpaul    khong CIP: goc  63 | bo serovar  44 | trong mau  24 || rieng CIP:  0 |  0 |  0
+
+====================================================================================================
+(4) HAI O CIP MA NHAN DUNG LAI TU BAN GHI 'Laboratory Method' LECH VOI BANG NHAN
+====================================================================================================
+  149539.3095 (Enteritidis): bang nhan 0 | tu ban ghi lab None | ho CIP []
+            evidence laboratory_typing_method testing_standard measurement_sign measurement_value resistant_phenotype
+Computational Method                      NaN              NaN              NaN           0.03125                 NaN
+Computational Method                      NaN              NaN              NaN               NaN         Susceptible
+                 NaN                      MIC             CLSI               <=             0.016         Susceptible
+  611.422 (Heidelberg): bang nhan 0 | tu ban ghi lab None | ho CIP []
+            evidence laboratory_typing_method testing_standard measurement_sign measurement_value resistant_phenotype
+                 NaN           Broth dilution             CLSI               <=             0.015         Susceptible
+Computational Method                      NaN              NaN              NaN          0.015625                 NaN
+Computational Method                      NaN              NaN              NaN               NaN         Susceptible
+
+====================================================================================================
+(5) GIA CUA DONG qnr, VIET LAI THEO TY LE
+====================================================================================================
+  ngoai: o khang 1; giu qnr bat 1/1; bo qnr bat 1/1 | bao nham 4 -> 0
+  noi bo: o khang 6; giu qnr bat 6/6; bo qnr bat 4/6 | bao nham 29 -> 1
+  hai cohort gop: bao nham 33 -> 1 (bot 32, tai lieu viet 'doi 33 lan bao nham'); bo sot 0 -> 2 tren 7 o khang (do nhay 7/7 -> 5/7)
+
+XONG PHAN 4
+
+################################################################################################
+## al_5_prov_console.txt   (script: code/gr1_audit/audit_al_5_prov.py)
+################################################################################################
+====================================================================================================
+1. moc thoi gian (mtime) cua cac tep, chi doc
+====================================================================================================
+  2026-12-07 01:34:46  results\gr1_catalog_20261208\PREREGISTRATION.md
+  2026-12-07 01:36:00  code\gr1_catalog\part_j.py
+  2026-12-07 01:36:04  results\gr1_catalog_20261208\part_j_console.txt
+  2026-12-07 01:43:07  code\gr1_catalog\part_k.py
+  2026-12-07 01:43:47  results\gr1_catalog_20261208\k1_loso_cells.csv
+  2026-12-07 01:43:47  results\gr1_catalog_20261208\k2_flags_per_fold.csv
+  2026-12-07 01:43:55  results\gr1_catalog_20261208\part_k_console.txt
+  2026-12-07 16:06:08  results\gr1_catalog_20261208\PREREGISTRATION_AL.md
+  2026-12-07 16:07:59  code\gr1_catalog\part_al.py
+  2026-12-07 16:08:05  results\gr1_catalog_20261208\al_loso.csv
+  2026-12-07 16:08:06  results\gr1_catalog_20261208\part_al_console.txt
+  2026-12-07 16:09:00  code\gr1_catalog\part_al2.py
+  2026-12-07 16:09:34  results\gr1_catalog_20261208\part_al2_console.txt
+  (mtime co the doi neu tep bi sua sau; nhung thu tu K truoc AL con duoc chinh tai lieu xac nhan: dot K thuoc
+   'dem dau' va PREREGISTRATION_AL.md nhac toi ket qua dot AH va AK cua cac dem sau.)
+
+====================================================================================================
+2. AL1 va AL4 tu k2_flags_per_fold.csv va part_k_console.txt (dot K)
+====================================================================================================
+  ('AXO', 'blaHERA', 'liet_sai'): bi gan co o 8 tren 8 lan giu lai
+  ('CIP', 'gyrA', 'liet_sai'): bi gan co o 8 tren 8 lan giu lai
+  ('GEN', 'ant', 'thieu'): bi gan co o 7 tren 8 lan giu lai
+  ('GEN', 'aph', 'liet_sai'): bi gan co o 8 tren 8 lan giu lai
+  [console K] (blaHERA, AXO) liet_sai: bi gan co o 8 tren 8 lan giu lai
+  [console K] (gyrA, CIP) liet_sai: bi gan co o 8 tren 8 lan giu lai
+  [console K] (ant, GEN) thieu: bi gan co o 7 tren 8 lan giu lai
+  [console K] (aph, GEN) liet_sai: bi gan co o 8 tren 8 lan giu lai
+  [console K] cap chi xuat hien o mot so lan giu lai, khong co tren toan bo du lieu: khong
+  [console K] K2 du doan tu 80% cap on dinh -> 4/4 -> dat
+  -> AL1 (moi dong >= 6 tren 8: 8, 8, 8, 7) va AL4 (khong dong moi) da nam san trong console cua dot K.
+
+====================================================================================================
+3. AL2 va AL5 tu k1_loso_cells.csv (dot K) va part_j_console.txt (dot J)
+====================================================================================================
+  Anatum       dot K: goc FN  16 FP  19 (sai  35) | sua ngoai mau FN  16 FP  16 (sai  32) | al_loso.csv: goc  35, bo serovar  32 | trung | te hon goc: False
+  Enteritidis  dot K: goc FN  15 FP  74 (sai  89) | sua ngoai mau FN  15 FP  18 (sai  33) | al_loso.csv: goc  89, bo serovar  33 | trung | te hon goc: False
+  Heidelberg   dot K: goc FN  11 FP  70 (sai  81) | sua ngoai mau FN   7 FP   9 (sai  16) | al_loso.csv: goc  81, bo serovar  16 | trung | te hon goc: False
+  Infantis     dot K: goc FN   5 FP  75 (sai  80) | sua ngoai mau FN   5 FP  23 (sai  28) | al_loso.csv: goc  80, bo serovar  28 | trung | te hon goc: False
+  Kentucky     dot K: goc FN   2 FP 175 (sai 177) | sua ngoai mau FN   2 FP   3 (sai   5) | al_loso.csv: goc 177, bo serovar   5 | trung | te hon goc: False
+  Montevideo   dot K: goc FN   2 FP  23 (sai  25) | sua ngoai mau FN   2 FP  18 (sai  20) | al_loso.csv: goc  25, bo serovar  20 | trung | te hon goc: False
+  Newport      dot K: goc FN   5 FP  43 (sai  48) | sua ngoai mau FN   5 FP   1 (sai   6) | al_loso.csv: goc  48, bo serovar   6 | trung | te hon goc: False
+  Saintpaul    dot K: goc FN  31 FP  32 (sai  63) | sua ngoai mau FN  37 FP   7 (sai  44) | al_loso.csv: goc  63, bo serovar  44 | trung | te hon goc: False
+  so serovar lech giua k1_loso_cells.csv (dot K) va al_loso.csv (dot AL): 0
+  dot K gop: goc 598 o sai, sua ngoai mau 184 o sai | dot J, sua trong mau: FN 67 + FP 97 = 164
+  -> phan lay lai tinh tu hai console cu: (598 - 184) / (598 - 164) = 95.4 phan tram  (AL2 'du doan' tu 70, 'ket qua' 95,4)
+  -> AL5 (khong serovar nao te hon goc) cung doc duoc tu k1_loso_cells.csv: 0 serovar te hon.
+
+KET LUAN: bon trong nam du doan cua dot AL (AL1, AL2, AL4, AL5) co ket qua da nam san trong tep cua dot J va K
+truoc khi PREREGISTRATION_AL.md duoc viet. Chi AL3 (phep do tren cohort noi bo) la phep do moi, va no truot.
+Phan moi that su cua dot AL: nhanh 'chi o MIC', bang phan bo ant theo serovar, phep do noi bo, gia cua dong qnr.
+
+################################################################################################
+## al_6_cipnal_console.txt   (script: code/gr1_audit/audit_al_6_cipnal.py)
+################################################################################################
+
+====================================================================================================
+LUAT TREN CIP VA NAL, HAI COHORT
+====================================================================================================
+  ngoai  danh muc goc CIP:  694 o,   1 khang | bat   1, bo sot  0 (0.000) | bao nham  97 tren 693 o nhay (0.1400) | trong cac lan luat goi khang, dung 1/98
+  ngoai  danh muc goc NAL: 1839 o,  54 khang | bat  49, bo sot  5 (0.093) | bao nham   6 tren 1785 o nhay (0.0034) | trong cac lan luat goi khang, dung 49/55
+  ngoai  danh muc sua CIP:  694 o,   1 khang | bat   1, bo sot  0 (0.000) | bao nham   4 tren 693 o nhay (0.0058) | trong cac lan luat goi khang, dung 1/5
+  ngoai  danh muc sua NAL: 1839 o,  54 khang | bat  49, bo sot  5 (0.093) | bao nham   6 tren 1785 o nhay (0.0034) | trong cac lan luat goi khang, dung 49/55
+  noi bo danh muc goc CIP: 1167 o,   6 khang | bat   6, bo sot  0 (0.000) | bao nham  35 tren 1161 o nhay (0.0301) | trong cac lan luat goi khang, dung 6/41
+  noi bo danh muc goc NAL: 1167 o,  28 khang | bat  21, bo sot  7 (0.250) | bao nham  20 tren 1139 o nhay (0.0176) | trong cac lan luat goi khang, dung 21/41
+  noi bo danh muc sua CIP: 1167 o,   6 khang | bat   6, bo sot  0 (0.000) | bao nham  29 tren 1161 o nhay (0.0250) | trong cac lan luat goi khang, dung 6/35
+  noi bo danh muc sua NAL: 1167 o,  28 khang | bat  21, bo sot  7 (0.250) | bao nham  20 tren 1139 o nhay (0.0176) | trong cac lan luat goi khang, dung 21/41
+
+====================================================================================================
+O KHANG CIP / NAL MANG GI
+====================================================================================================
+  ngoai  CIP: 1 o khang -> {'chi dot bien (gyrA / parC)': 1}
+  ngoai  NAL: 54 o khang -> {'chi dot bien (gyrA / parC)': 46, 'khong mang gi duoc liet': 5, 'chi gene thu nhan (qnr / aac6Ib-cr / oqx)': 3}
+  noi bo CIP: 6 o khang -> {'chi dot bien (gyrA / parC)': 1, 'chi gene thu nhan (qnr / aac6Ib-cr / oqx)': 4, 'ca dot bien lan gene thu nhan': 1}
+  noi bo NAL: 28 o khang -> {'chi dot bien (gyrA / parC)': 7, 'chi gene thu nhan (qnr / aac6Ib-cr / oqx)': 13, 'khong mang gi duoc liet': 7, 'ca dot bien lan gene thu nhan': 1}
+  o khang CIP noi bo, tung bo gen:
+     2015AM-0648  ['gyrA', 'parC']
+     2015AM-0285  ['qnr']
+     2019AM-2814  ['gyrA', 'qnr']
+     2017AM-1110  ['aac6Ib-cr', 'qnr']
+     2016AM-2154  ['oqx', 'qnr']
+     2016AM-2166  ['aac6Ib-cr', 'qnr']
+
+XONG PHAN 6
+
+################################################################################################
+## al_7_nguon_console.txt   (script: code/gr1_audit/audit_al_7_nguon.py)
+################################################################################################
+
+====================================================================================================
+O 'kieu_hinh' CUA BANG NHAN SO VOI NHAN DUNG LAI TU BAN GHI LAB VA TU BAN GHI MAY
+====================================================================================================
+  AMP:  712 o kieu_hinh | co ban ghi lab  712, trung  712 | co ban ghi may  701, trung  665 (0.949)
+  AUG:  428 o kieu_hinh | co ban ghi lab  428, trung  428 | co ban ghi may  417, trung  417 (1.000)
+  AXO:  399 o kieu_hinh | co ban ghi lab  399, trung  399 | co ban ghi may  388, trung  385 (0.992)
+  CHL:  709 o kieu_hinh | co ban ghi lab  709, trung  709 | co ban ghi may  698, trung  436 (0.625)
+  FIS:  411 o kieu_hinh | co ban ghi lab  411, trung  411 | co ban ghi may  400, trung  391 (0.978)
+  FOX:  399 o kieu_hinh | co ban ghi lab  399, trung  399 | co ban ghi may  388, trung  386 (0.995)
+  TET:  709 o kieu_hinh | co ban ghi lab  709, trung  709 | co ban ghi may  698, trung  652 (0.934)
+  CIP:  694 o kieu_hinh | co ban ghi lab  694, trung  694 | co ban ghi may  683, trung  683 (1.000)
+  NAL:  430 o kieu_hinh | co ban ghi lab  430, trung  430 | co ban ghi may  419, trung  417 (0.995)
+  GEN:  677 o kieu_hinh | co ban ghi lab  677, trung  677 | co ban ghi may  666, trung  398 (0.598)
+  gop: 5568 o kieu_hinh | co ban ghi lab 5568, trung 5568 | co ban ghi may 5458, trung 4830 (0.8849)
+  -> moi o 'kieu_hinh' deu dung lai duoc tu ban ghi KHONG phai 'Computational Method' va trung 100 phan tram;
+     nhom nay la kieu hinh do phong thi nghiem ghi, khong phai du doan cua mo hinh. Con so 75,9 phan tram la
+     ti le o chi co nhan may cua bang nhan CU (seqgraph_data/external_labels.csv), khong phai cua nhom nay.
+  bang nhan dang dung: 5568 o kieu_hinh + 11092 o MIC = 16660 o
+
+XONG PHAN 7

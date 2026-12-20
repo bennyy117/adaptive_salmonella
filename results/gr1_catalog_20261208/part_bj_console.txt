@@ -1,0 +1,75 @@
+bang goi allele: 3685 bo gen | co loi goi PARTIAL 395 | co mdsA 3681 | co mdsB 3681
+ban AMRFinder: {'4.2.5': np.int64(3413), '4.2.7': np.int64(272)}
+co so du lieu refgene: {'2025-12-03.1': np.int64(3413), '2026-08-07.1': np.int64(251), '2026-05-15.1': np.int64(16), '2026-01-21.1': np.int64(4), '2026-03-24.1': np.int64(1)}
+
+============================== BJ1: vun co du doan bo sot khong (bo gen MANG allele)
+
+loi goi PARTIAL nhan o bo sot
+                       co o bo sot  khong o bo sot
+co loi goi PARTIAL               6             306
+khong loi goi PARTIAL           31            1191
+  ti so chenh 0.753 | p Fisher 0.68006 | ti le co o bo sot: 0.0192 so voi 0.0254
+
+============================== BJ2 va BJ3: nhom TRONG allele, chat luong lap rap do bang mdsA va mdsB
+
+nhan khang nhan mdsA hay mdsB bi goi PARTIAL
+                  co mdsA hay mdsB bi goi PARTIAL  khong mdsA hay mdsB bi goi PARTIAL
+co nhan khang                                   0                                  28
+khong nhan khang                               10                                 946
+  ti so chenh 0.000 | p Fisher 1.00000 | ti le co mdsA hay mdsB bi goi PARTIAL: 0.0000 so voi 0.0105
+
+nhan khang nhan thieu mdsA hoac mdsB
+                  co thieu mdsA hoac mdsB  khong thieu mdsA hoac mdsB
+co nhan khang                           1                          27
+khong nhan khang                        2                         954
+  ti so chenh 17.667 | p Fisher 0.08304 | ti le co thieu mdsA hoac mdsB: 0.0357 so voi 0.0021
+
+trong nhom trong allele: 984 bo gen, 28 co nhan khang, 10 co mds PARTIAL, 3 thieu mdsA hoac mdsB
+de so: nhom MANG allele co 266/1534 mds PARTIAL va 0/1534 thieu mds
+
+============================== BJ4 va BJ5: phien ban chu giai
+                   bo_gen  co_o_sai  trong_allele
+amrfinder_version                                
+4.2.5                2246       144           916
+4.2.7                 272        29            68
+
+ban 4.2.5 nhan o sai
+                 co o sai  khong o sai
+co ban 4.2.5          144         2102
+khong ban 4.2.5        29          243
+  ti so chenh 0.574 | p Fisher 0.01505 | ti le co o sai: 0.0641 so voi 0.1066
+
+so allele trung binh moi bo gen: 2025-12-03.1 2.076 (n 2246) | 2026-08-07.1 2.968 (n 251) | chenh 0.892 | Mann Whitney p 0.00000
+
+============================== BJ6: vun co du doan bao nham khong (bo gen MANG allele)
+
+loi goi PARTIAL nhan o bao nham
+                       co o bao nham  khong o bao nham
+co loi goi PARTIAL                32               280
+khong loi goi PARTIAL             85              1137
+  ti so chenh 1.529 | p Fisher 0.05582 | ti le co o bao nham: 0.1026 so voi 0.0696
+
+============================== cham du doan
+BJ1 du doan: vun du doan bo sot, p duoi 0,05 -> ti so chenh 0.753, p 0.68006 -> TRUOT
+BJ2 du doan: trong nhom trong allele, nhan khang KHONG khac ve mds PARTIAL (p tu 0,05) -> p 1.00000 -> dat
+BJ3 du doan: cung the voi thieu mdsA hoac mdsB (p tu 0,05) -> p 0.08304 -> dat
+BJ4 du doan: ti le o sai KHONG khac giua hai ban AMRFinder (p tu 0,05) -> p 0.01505 -> TRUOT
+BJ5 du doan: so allele trung binh khac khong qua 1,0 giua hai ban refgene -> 0.892 -> dat
+BJ6 du doan: vun KHONG du doan bao nham (p tu 0,05) -> p 0.05582 -> dat
+
+============================== HAU NGHIEM, khong cham
+(a) hau to theo cohort:
+                       external  internal
+MISTRANSLATION              222         2
+POINT                       164        12
+PARTIAL_END_OF_CONTIG       158        69
+PARTIAL                     195        16
+HMM                           4         2
+(b) nhom trong allele: 984 bo gen, trong do 28 co nhan khang. Ca nhom co 981 bo co mdsA va 981 bo co mdsB.
+(c) so bo gen khong co MOT loi goi nao (ke ca mdsA, mdsB): 3
+(d) so o bo sot va bao nham theo co vun hay khong (bo gen mang allele):
+       bo_gen  tong_bo_sot  tong_bao_nham
+vun                                      
+False    1222           45            126
+True      312            7             53
+(e) so allele trung binh theo co vun hay khong: False 3.59, True 3.46

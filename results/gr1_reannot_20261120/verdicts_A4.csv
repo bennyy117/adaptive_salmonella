@@ -1,0 +1,13 @@
+code,value,passed,rule
+A4.1_du_doan_vme,0.06498066805007861,True,0.05 <= x <= 0.12
+A4.1_du_doan_me,5.876036932553393,True,ME >= 2x che cot
+A4.1_che_cot_song,0.06498066805007861,True,che cot thua khi can bang dat VME<=0.06 va ME<=1.25x
+A4.2_du_doan_ko,0.09297999043704275,False,0.13 <= x <= 0.22
+A4.2_du_doan_chuyen,0.04667589366053254,True,<= 0.10
+A4.2_prior_can_thiet,0.0,True,prior thua khi hai phep lech < 0.01
+A4.6_muc,0.0671074780900264,True,<= 0.10
+A4.6_chenh,0.08697170232834,True,>= 0.05
+A4.3_max,0.10506376122471649,False,<= 0.08
+A4.3_bien_do,0.05982009113403996,False,<= 0.03
+A4.4,0.043131322451926246,False,>= 0.08
+A4.5,0.10144927536231885,True,<= 0.15

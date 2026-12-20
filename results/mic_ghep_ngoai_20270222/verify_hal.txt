@@ -1,0 +1,164 @@
+== A. thu tu thoi gian ==
+  dung  quy tac gan allele viet truoc khi do dong thuan
+  dung  chot truoc khong sua sau khi co loi goi
+
+== B. gan allele: ban ghi, ky hieu, ma tran, kappa ==
+  dung  bien the duoc chon theo quy tac viet truoc la B
+
+== C. nhan dung va dem kha thi ==
+  dung  nhan dung tinh lai trung cot khang o moi dong
+  dung  nhan cu tinh lai trung cot khang_cu
+  dung  kieu kiem duyet tinh lai tu dau
+  dung  mang allele trung ma tran bien the B
+  dung  mười nhom moi
+  dung  ba nhom doi chung
+
+== D. bon nhanh, tinh lai tu can tren ==
+  dung  loi goi R tinh lai trung cot trong tep
+  dung  loi goi S tinh lai trung cot trong tep
+  dung  loi goi quy_tac tinh lai trung cot trong tep
+  dung  loi goi ghep tinh lai trung cot trong tep
+
+== E. du doan ==
+  dung  cot so cai dung thu tu
+  dung  round HAL, night 91
+  dung  HAL1: dat, tin 80
+  dung  HAL2: dat, tin 75
+  dung  HAL3: dat, tin 70
+  dung  HAL4: truot, tin 65
+  dung  HAL5: dat, tin 80
+  dung  HAL6: dat, tin 70
+  dung  HAL7: dat, tin 70
+  dung  HAL8: dat, tin 65
+  dung  HAL9: dat, tin 85
+  dung  HAL10: truot, tin 60
+  dung  HAL11: dat, tin 70
+  ket luan theo quy tac doc: CHUYEN DUOC MOT PHAN
+
+== F. kiem cai dat so voi HAG ==
+
+== G. do phu hai phia (phu, khong chot truoc) ==
+
+== K. chan doan sau khi cham, tinh lai tu ban ghi sp_gene ==
+  dung  loi goi chac cua duong ong tren serovar moi bang HAG
+
+== H. doi chieu voi so bao cao ==
+  khop  moi_bat_them: bao cao 29, tinh lai 29
+  khop  moi_mat_chac_so: bao cao 32, tinh lai 32
+  khop  moi_n: bao cao 14.683, tinh lai 14683
+  khop  moi_mat_nhay_so: bao cao 3, tinh lai 3
+  khop  moi_sot_so_ghep: bao cao 41, tinh lai 41
+  khop  moi_khang: bao cao 2.172, tinh lai 2172
+  khop  moi_sot_ghep: bao cao 0,0189, tinh lai 0.018876611418047883
+  khop  khong_mang_R_bat: bao cao 8, tinh lai 8
+  khop  moi_khong_mang: bao cao 49, tinh lai 49
+  khop  moi_khang_cu: bao cao 1.065, tinh lai 1065
+  khop  moi_fis_khang: bao cao 1.088, tinh lai 1088
+  khop  moi_fox_them: bao cao 19, tinh lai 19
+  khop  doi_chung_khang_cu: bao cao 384, tinh lai 384
+  khop  doi_chung_khang: bao cao 502, tinh lai 502
+  khop  doi_chung_fis_khang: bao cao 110, tinh lai 110
+  khop  sp_gene_trong: bao cao 36.809, tinh lai 36809
+  khop  sp_ban_ghi: bao cao 39.397, tinh lai 39397
+  khop  sp_ky_hieu_gene: bao cao 27, tinh lai 27
+  khop  sp_ban_ghi_ma_gap: bao cao 30.617, tinh lai 30617
+  khop  sp_ma_gap: bao cao 113, tinh lai 113
+  khop  sp_ma: bao cao 179, tinh lai 179
+  khop  A_khong_gan_ban_ghi: bao cao 7.952, tinh lai 7952
+  khop  A_khong_gan_ky_hieu_ban_ghi: bao cao 81, tinh lai 81
+  khop  A_khong_gan_ky_hieu: bao cao 3, tinh lai 3
+  khop  A_khong_ky_hieu_ban_ghi: bao cao 7.871, tinh lai 7871
+  khop  B_khong_gan_ban_ghi: bao cao 123, tinh lai 123
+  khop  B_khong_gan_ky_hieu: bao cao 0, tinh lai 0
+  khop  B_khong_gan_cham_AUG_FOX: bao cao 4, tinh lai 4
+  khop  kappa_n: bao cao 1.677, tinh lai 1677
+  khop  kappa_B_so_dat: bao cao 7, tinh lai 7
+  khop  kappa_A_so_dat: bao cao 5, tinh lai 5
+  khop  kappa_A_CIP: bao cao 0,4151, tinh lai 0.4150865622423732
+  khop  kappa_A_NAL: bao cao 0,4151, tinh lai 0.4150865622423732
+  khop  kappa_B_CIP: bao cao 0,8871, tinh lai 0.8870808457153113
+  khop  kappa_B_NAL: bao cao 0,8871, tinh lai 0.8870808457153113
+  khop  kappa_B_FIS: bao cao 0,9912, tinh lai 0.9911712214459824
+  khop  bien_the_chon: bao cao B, tinh lai B
+  khop  bo_gen_dong: bao cao 20.684, tinh lai 20684
+  khop  K1_khac: bao cao 0, tinh lai 0
+  khop  K2_dong: bao cao 14.896, tinh lai 14896
+  khop  K2_khac: bao cao 0, tinh lai 0
+  khop  R_doi_FOX: bao cao 44, tinh lai 44
+  khop  R_doi_FIS: bao cao 19, tinh lai 19
+  khop  hag_chac_R_moi: bao cao 10.022, tinh lai 10022
+  khop  moi_sot_so_R: bao cao 70, tinh lai 70
+  khop  moi_sot_R: bao cao 0,0322, tinh lai 0.03222836095764273
+  khop  moi_chac_so_R: bao cao 10.022, tinh lai 10022
+  khop  moi_chac_R: bao cao 0,6826, tinh lai 0.682558060341892
+  khop  moi_sot_so_quy_tac: bao cao 49, tinh lai 49
+  khop  moi_sot_quy_tac: bao cao 0,0226, tinh lai 0.02255985267034991
+  khop  moi_chac_so_quy_tac: bao cao 12.416, tinh lai 12416
+  khop  moi_chac_quy_tac: bao cao 0,8456, tinh lai 0.8456037594497038
+  khop  moi_chac_so_ghep: bao cao 9.990, tinh lai 9990
+  khop  moi_chac_ghep: bao cao 0,6804, tinh lai 0.6803786692092897
+  khop  moi_sot_so_S: bao cao 81, tinh lai 81
+  khop  moi_sot_S: bao cao 0,0373, tinh lai 0.03729281767955801
+  khop  moi_chac_so_S: bao cao 12.197, tinh lai 12197
+  khop  moi_chac_S: bao cao 0,8307, tinh lai 0.8306885513859565
+  khop  doi_chung_sot_so_R: bao cao 25, tinh lai 25
+  khop  doi_chung_sot_R: bao cao 0,0498, tinh lai 0.049800796812749
+  khop  doi_chung_sot_so_quy_tac: bao cao 27, tinh lai 27
+  khop  doi_chung_sot_quy_tac: bao cao 0,0538, tinh lai 0.053784860557768925
+  khop  doi_chung_sot_so_ghep: bao cao 24, tinh lai 24
+  khop  doi_chung_sot_ghep: bao cao 0,0478, tinh lai 0.04780876494023904
+  khop  doi_chung_sot_so_S: bao cao 30, tinh lai 30
+  khop  doi_chung_sot_S: bao cao 0,0598, tinh lai 0.05976095617529881
+  khop  doi_chung_bat_them: bao cao 1, tinh lai 1
+  khop  thuoc_FIS_sot_so_R: bao cao 21, tinh lai 21
+  khop  thuoc_FIS_khang: bao cao 1.088, tinh lai 1088
+  khop  thuoc_FIS_sot_R: bao cao 0,0193, tinh lai 0.019301470588235295
+  khop  moi_mat_chac: bao cao 0,0022, tinh lai 0.0021793911326023294
+  khop  moi_gia: bao cao 1,10, tinh lai 1.103448275862069
+  khop  so_thuoc_troi: bao cao 7, tinh lai 7
+  khop  so_nhom_troi: bao cao 10, tinh lai 10
+  khop  gia_nhay_max_thuoc: bao cao 0,0014, tinh lai 0.0014177693761814746
+  khop  gia_nhay_max_nhom: bao cao 0,0015, tinh lai 0.0015037593984962407
+  khop  nhom_Senftenberg_gia_nhay: bao cao 0,0015, tinh lai 0.0015037593984962407
+  khop  so_dat: bao cao 9, tinh lai 9
+  khop  so_truot: bao cao 2, tinh lai 2
+  khop  du_kien_sai: bao cao 3,10, tinh lai 3.1
+  khop  thuoc_GEN_bat_them: bao cao 18, tinh lai 18
+  khop  ph_gen_bat: bao cao 18, tinh lai 18
+  khop  ph_senft_gen_bat: bao cao 15, tinh lai 15
+  khop  ph_gen_grdA: bao cao 17, tinh lai 17
+  khop  ph_gen_armA: bao cao 1, tinh lai 1
+  khop  thuoc_GEN_sot_so_R: bao cao 23, tinh lai 23
+  khop  ph_bat_khac_gen: bao cao 11, tinh lai 11
+  khop  thuoc_CHL_bat_them: bao cao 6, tinh lai 6
+  khop  ph_chl_cmlA1: bao cao 4, tinh lai 4
+  khop  ph_chl_catA2: bao cao 2, tinh lai 2
+  khop  thuoc_FIS_bat_them: bao cao 4, tinh lai 4
+  khop  ph_fis_sul3: bao cao 4, tinh lai 4
+  khop  ph_fis_senft: bao cao 4, tinh lai 4
+  khop  thuoc_NAL_bat_them: bao cao 1, tinh lai 1
+  khop  ph_nal_qnrB: bao cao 1, tinh lai 1
+  khop  khong_mang_R_bat_AUG: bao cao 7, tinh lai 7
+  khop  dc_khong_mang_R_bat: bao cao 3, tinh lai 3
+  khop  doi_chung_khong_mang: bao cao 27, tinh lai 27
+  khop  ph_con_khong_mang: bao cao 41, tinh lai 41
+  khop  ph_con_sat: bao cao 26, tinh lai 26
+  khop  ph_con_fis: bao cao 17, tinh lai 17
+  khop  ph_con_fis_256: bao cao 17, tinh lai 17
+  khop  ph_dc_con_khong_mang: bao cao 24, tinh lai 24
+  khop  ph_dc_con_fis_256: bao cao 10, tinh lai 10
+  khop  phu_o: bao cao 62, tinh lai 62
+  khop  phu_R_tb: bao cao 0,9344, tinh lai 0.9343700464585482
+  khop  phu_S_tb: bao cao 0,8785, tinh lai 0.8785098929859395
+  khop  ket_luan: bao cao CHUYEN DUOC MOT PHAN, tinh lai CHUYEN DUOC MOT PHAN
+
+== I. loi cai san: checker phai bat duoc ==
+  dung  so cai sai moi_sot_so_ghep = 42 bi bat
+  dung  so cai sai moi_chac_ghep = 0,6805 bi bat
+  dung  so cai sai kappa_B_CIP = 0,8872 bi bat
+
+== J. quet moi con so trong SUMMARY_VI.md ==
+  186 con so trong tep, 0 khong truy duoc: []
+
+108 con so bao cao, tinh lai doc lap tu CSV; 186 con so trong tom tat.
+TAT CA KHOP

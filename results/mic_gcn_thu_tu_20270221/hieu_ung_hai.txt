@@ -1,0 +1,50 @@
+nalidixic acid               co che gyrA    lang gieng ['ant', 'blaCTX-M', 'dfrA', 'floR', 'sul']
+azithromycin                 co che fosA    lang gieng ['aadA', 'cmlA']
+streptomycin                 co che aph     lang gieng ['blaCMY', 'floR', 'tet']
+amoxicillin/clavulanic acid  co che blaCMY  lang gieng ['aph', 'cmlA', 'floR', 'sul']
+chloramphenicol              co che floR    lang gieng ['aph', 'blaCMY', 'blaCTX-M', 'dfrA', 'gyrA', 'sul']
+ciprofloxacin                co che gyrA    lang gieng ['ant', 'blaCTX-M', 'dfrA', 'floR', 'sul']
+gentamicin                   co che aac     lang gieng ['aadA', 'blaHERA', 'blaTEM', 'sul']
+ceftiofur                    co che blaCMY  lang gieng ['aph', 'cmlA', 'floR', 'sul']
+cefoxitin                    co che blaCMY  lang gieng ['aph', 'cmlA', 'floR', 'sul']
+sulfisoxazole                co che sul     lang gieng ['aac', 'aadA', 'ant', 'blaCMY', 'blaCTX-M', 'blaHERA', 'cmlA', 'dfrA', 'floR', 'gyrA']
+
+=== hieu ung don cua ho co che, va trung binh cua cac ho LANG GIENG no tren do thi that ===
+nhanh                          don    gcn   lin    mlp    xao
+thuoc                                                        
+amoxicillin/clavulanic acid  13.46  13.10  8.83  12.34  14.29
+azithromycin                  0.89   0.96  1.22   1.15   1.09
+cefoxitin                     7.58   7.66  6.67   7.13   7.38
+ceftiofur                     7.91   7.63  6.64   7.23   7.56
+chloramphenicol               5.70   0.24  6.27   5.84   2.29
+ciprofloxacin                 6.87   3.50  4.17   5.21   3.71
+gentamicin                    5.88   3.81  5.10   5.60   4.54
+nalidixic acid                9.30   3.45  4.49   6.08   6.91
+streptomycin                  8.73   9.81  4.66   7.56   9.49
+sulfisoxazole                 6.51   1.28  6.17   6.24   1.61
+
+nhanh                         don   gcn   lin   mlp   xao
+thuoc                                                    
+amoxicillin/clavulanic acid -0.26  2.46  0.12 -0.04 -0.98
+azithromycin                -1.01 -2.39 -0.02  0.08 -1.78
+cefoxitin                   -0.62  0.74  0.19 -0.24 -0.25
+ceftiofur                   -0.07 -0.06  0.30  0.08  0.19
+chloramphenicol             -0.15  0.16  0.20 -0.27 -1.56
+ciprofloxacin               -0.84  0.08  0.47  0.25 -0.97
+gentamicin                   0.70  0.43  0.71  0.36  0.95
+nalidixic acid               0.26  1.82  0.52  0.54  1.54
+streptomycin                 2.41  2.29  0.32  0.94  1.45
+sulfisoxazole                0.24  0.06  0.21  0.17  0.24
+
+nhanh                         don   gcn   lin   mlp   xao
+thuoc                                                    
+amoxicillin/clavulanic acid  1.78  1.80  0.87  1.51  2.25
+azithromycin                -1.25 -1.61  0.06 -0.10 -1.91
+cefoxitin                   -0.04 -0.29  0.12  0.05 -0.63
+ceftiofur                    0.76 -0.41  0.47  0.62 -0.95
+chloramphenicol              0.95  1.05  0.51  0.65  0.05
+ciprofloxacin                0.08  0.19  0.10  0.09  0.27
+gentamicin                   0.72  0.63  0.27  0.35  0.43
+nalidixic acid              -0.20  0.36  0.26  0.03  0.79
+streptomycin                 2.20  3.13 -0.01  0.60  2.66
+sulfisoxazole                0.21  0.34  0.18  0.27  0.41

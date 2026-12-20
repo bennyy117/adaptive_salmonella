@@ -1,0 +1,66 @@
+accessory: (1167, 18125); cot trong dai 1%-99%: 4073; cot duoi 1%: 12710; cot tren 99%: 1342
+  mot cot muon vao dai phai co o it nhat 12 bo gen va vang o it nhat 12 bo gen
+  nguong Bonferroni: tren dai 1.23e-05; tren ca 18125 cot 2.76e-06
+
+====================================================================================================
+(1) LAP LAI GIAO THUC CUA part_ah.py: mot phia, B = moi bo gen nhay, cot trong dai
+thuoc  nA   nB  n_qua  p_nho_nhat         cot   a   b   scipy_p  p_tot_nhat
+  AMP  12  968      0   0.0001711 DOQ03_24640   5  45 0.0001711   6.531e-28
+  AUG   1 1028    NaN         NaN         NaN NaN NaN       NaN         NaN
+  AXO   1 1096    NaN         NaN         NaN NaN NaN       NaN         NaN
+  CHL   3 1041      0    0.008485 EXU92_11095   2  55  0.008485   5.288e-09
+  FIS   7  960      0    0.007892 CEQ68_25185   4 126  0.007892   6.515e-18
+  FOX   1 1096    NaN         NaN         NaN NaN NaN       NaN         NaN
+  TET   9  968      0    0.009015   group_873   3  48  0.009015   4.643e-22
+   (ban goc: p nho nhat AMP 0,000171; CHL 0,008485; FIS 0,007892; TET 0,009015; 0 cot qua; p tot nhat 6,53e-28 toi 5,29e-09)
+
+====================================================================================================
+(2) GIAO THUC DA CHOT TRUOC (PREREGISTRATION_AH.md): Fisher HAI PHIA, doi chung la bo gen nhay CUNG NAM
+thuoc                                                 doi_chung  nA   nB  qua_mot_phia    p1_min  qua_hai_phia    p2_min      cot_p2   a   b
+  AMP                                  moi nam (nhu script goc)  12  968             0 0.0001711             0 0.0001711 DOQ03_24640   5  45
+  AMP cung nam [np.int64(2015), np.int64(2016), np.int64(2019)]  12  473             0  0.001201             0 0.0002128        ccmB   5 417
+  AMP                 (A theo nam: {2015: 8, 2016: 3, 2019: 1}) NaN  NaN           NaN       NaN           NaN       NaN         NaN NaN NaN
+  CHL                                  moi nam (nhu script goc)   3 1041             0  0.008485             0  0.008485 EXU92_11095   2  55
+  CHL cung nam [np.int64(2015), np.int64(2016), np.int64(2019)]   3  521             0   0.01178             0   0.01178 EXU92_11095   2  32
+  CHL                 (A theo nam: {2015: 1, 2016: 1, 2019: 1}) NaN  NaN           NaN       NaN           NaN       NaN         NaN NaN NaN
+  FIS                                  moi nam (nhu script goc)   7  960             0  0.007892             0  0.007892 CEQ68_25185   4 126
+  FIS cung nam [np.int64(2015), np.int64(2016), np.int64(2019)]   7  468             0  0.007932             0  0.007932 C2K40_05650   2   8
+  FIS                 (A theo nam: {2015: 5, 2016: 1, 2019: 1}) NaN  NaN           NaN       NaN           NaN       NaN         NaN NaN NaN
+  TET                                  moi nam (nhu script goc)   9  968             0  0.009015             0  0.009015   group_873   3  48
+  TET cung nam [np.int64(2015), np.int64(2016), np.int64(2019)]   9  470             0  0.006287             0  0.006287 CQY04_07960   2   5
+  TET                 (A theo nam: {2015: 7, 2016: 1, 2019: 1}) NaN  NaN           NaN       NaN           NaN       NaN         NaN NaN NaN
+
+====================================================================================================
+(3) MO RA CA 18.125 COT (ban goc bo 12.710 cot hiem duoi 1% va 1.342 cot tren 99%)
+thuoc  nA   nB  qua1_nguong_dai  qua1_nguong_tat_ca    p1_min       cot_p1  a  b  tan_suat  qua2_nguong_dai    p2_min  cot_hiem_A_tu_2  a_max_cot_hiem
+  AMP  12  968                0                   0 0.0001711  DOQ03_24640  5 45    0.0437                0 0.0001711                3               2
+  CHL   3 1041                0                   0  0.002874 GSD29_005051  1  0    0.0009                0  0.002874                0               1
+  FIS   7  960                0                   0  0.007239  GB704_05370  1  0    0.0034                0  0.007239                0               1
+  TET   9  968                0                   0  0.009015    group_873  3 48    0.0463                0  0.009015                0               1
+
+  gop khong chia thuoc: bo gen khang ma 0 ho gene so voi bo gen khong khang gi (6 lop) va 0 ho gene
+    moi nam | dai: nA 16, nB 900; qua mot phia 0 (p min 6.97e-05, cot C2W66_03490 8/16 so voi 88/900); qua hai phia 0 (p min 6.97e-05, cot C2W66_03490 8/16 so voi 88/900)
+    moi nam | tat ca: nA 16, nB 900; qua mot phia 0 (p min 6.97e-05, cot C2W66_03490 8/16 so voi 88/900); qua hai phia 0 (p min 6.97e-05, cot C2W66_03490 8/16 so voi 88/900)
+    cung thoi ky 2015-2016 (A chi lay 2015-2016) | dai: nA 15, nB 329; qua mot phia 0 (p min 0.00157, cot group_873 6/15 so voi 28/329); qua hai phia 0 (p min 0.00157, cot group_873 6/15 so voi 28/329)
+    cung thoi ky 2015-2016 (A chi lay 2015-2016) | tat ca: nA 15, nB 329; qua mot phia 0 (p min 0.00157, cot group_873 6/15 so voi 28/329); qua hai phia 0 (p min 0.00157, cot group_873 6/15 so voi 28/329)
+
+====================================================================================================
+(4) 'PHEP KIEM CO DU SUC': p tot nhat chi la bang cuc doan nhat. Suc phat hien that the nao?
+  (4a) mot cot KHONG co o bo gen nhay nao (b = 0): can bao nhieu bo gen nhom A mang thi qua nguong 1,23e-05?
+     AMP: nA 12, nB 968 | b=0: can a >= 3; b=10: can a >= 4; b=48: can a >= 7 | kich ban 'tat ca A, khong B' nam trong dai
+     CHL: nA 3, nB 1041 | b=0: can a >= 2; b=10: can a >= 3; b=52: can a >= None | kich ban 'tat ca A, khong B' chi nam TRONG dai neu cot con co o >= 9 bo gen khang-co-gene/I khac
+     FIS: nA 7, nB 960 | b=0: can a >= 3; b=10: can a >= 4; b=48: can a >= 5 | kich ban 'tat ca A, khong B' chi nam TRONG dai neu cot con co o >= 5 bo gen khang-co-gene/I khac
+     TET: nA 9, nB 968 | b=0: can a >= 3; b=10: can a >= 4; b=48: can a >= 6 | kich ban 'tat ca A, khong B' chi nam TRONG dai neu cot con co o >= 3 bo gen khang-co-gene/I khac
+  (4b) doi chung duong: lay ngau nhien nA bo gen KHANG CO GENE cua chinh thuoc ay lam nhom A, cung nhom B, cung nguong.
+       Neu phep kiem 'co suc' thi no phai thay co che da biet (cot accessory di cung gene khang).
+     AMP: nA 12; 300/300 lan co it nhat mot cot qua Bonferroni; so cot qua trung vi 144 (nho nhat 8, lon nhat 443)
+     CHL: nA 3; 271/300 lan co it nhat mot cot qua Bonferroni; so cot qua trung vi 5 (nho nhat 0, lon nhat 203)
+     FIS: nA 7; 300/300 lan co it nhat mot cot qua Bonferroni; so cot qua trung vi 73 (nho nhat 1, lon nhat 260)
+     TET: nA 9; 300/300 lan co it nhat mot cot qua Bonferroni; so cot qua trung vi 110 (nho nhat 5, lon nhat 335)
+  (4c) nhung co che KHONG chung nhau: neu moi bo gen nhom A co mot co che rieng (cot rieng), phep kiem khong the thay.
+     AMP: so cot chi xuat hien trong nhom A (khong o bo gen nao khac cua cohort): 11; lon nhat duoc 1 bo gen nhom A cung mang
+     CHL: so cot chi xuat hien trong nhom A (khong o bo gen nao khac cua cohort): 29; lon nhat duoc 1 bo gen nhom A cung mang
+     FIS: so cot chi xuat hien trong nhom A (khong o bo gen nao khac cua cohort): 1; lon nhat duoc 1 bo gen nhom A cung mang
+     TET: so cot chi xuat hien trong nhom A (khong o bo gen nao khac cua cohort): 4; lon nhat duoc 1 bo gen nhom A cung mang
+  16 bo gen khang ma 0 ho: so cot accessory chi xuat hien o chung: 12; cot nhieu nhat co o 1 trong 16 bo gen
+     ten cot: [(np.str_('CJK65_22580'), 1), (np.str_('CJK65_22590'), 1), (np.str_('CJK65_22610'), 1), (np.str_('C2V80_19885'), 1), (np.str_('C0717_03095'), 1), (np.str_('C0717_03100'), 1), (np.str_('C0717_03105'), 1), (np.str_('C0717_03165'), 1), (np.str_('C0717_03170'), 1), (np.str_('C0717_03185'), 1)]

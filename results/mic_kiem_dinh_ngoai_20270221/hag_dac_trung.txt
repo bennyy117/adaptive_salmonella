@@ -1,0 +1,61 @@
+bo gen huan luyen (tam serovar, co MIC do that): 1677; thieu trong sp_gene: 0
+
+=== dong thuan tung ho (tap huan luyen) ===
+          mang_X               mang_sp                kappa              
+cach          P0     P1    P1a      P0     P1    P1a     P0     P1    P1a
+ho                                                                       
+aac        0.149  0.149  0.149   0.149  0.148  0.149  1.000  0.998  1.000
+aac6Ib-cr  0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+aadA       0.185  0.185  0.185   0.001  0.056  1.000 -0.001  0.415  0.000
+ant        0.034  0.034  0.034   0.990  0.005  0.034  0.001  0.240  1.000
+aph        0.238  0.238  0.238   0.249  0.242  0.243  0.971  0.992  0.987
+arr        0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+blaCARB    0.001  0.001  0.001   0.001  0.000  0.001  1.000  0.000  1.000
+blaCMY     0.088  0.088  0.088   0.089  0.088  0.089  0.996  1.000  0.996
+blaCTX-M   0.004  0.004  0.004   0.004  0.004  0.004  1.000  1.000  1.000
+blaFOX     0.001  0.001  0.001   0.000  0.000  0.000  0.000  0.000  0.000
+blaHERA    0.014  0.014  0.014   0.014  0.012  0.014  0.978  0.882  0.978
+blaOXA     0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+blaSHV     0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+blaTEM     0.188  0.188  0.188   0.188  0.188  0.188  1.000  1.000  1.000
+cat        0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+cmlA       0.004  0.004  0.004   0.004  0.004  0.004  1.000  1.000  1.000
+dfrA       0.023  0.023  0.023   0.000  0.019  0.021  0.000  0.825  0.874
+ere        0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+floR       0.038  0.038  0.038   0.038  0.038  0.038  1.000  1.000  1.000
+fosA       0.255  0.255  0.255   0.000  0.208  0.255  0.000  0.868  1.000
+gyrA       0.010  0.010  0.010   0.000  0.010  0.010  0.000  0.969  0.969
+gyrB       0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+lnu        0.001  0.001  0.001   0.001  0.001  0.001  1.000  1.000  1.000
+mph        0.001  0.001  0.001   0.001  0.001  0.001  1.000  1.000  1.000
+msr        0.001  0.001  0.001   0.001  0.001  0.001  1.000  1.000  1.000
+oqx        0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+parC       0.000  0.000  0.000   0.000  0.000  0.000    NaN    NaN    NaN
+qnr        0.005  0.005  0.005   0.008  0.001  0.008  0.760 -0.001  0.760
+sul        0.160  0.160  0.160   0.001  0.157  0.160  0.006  0.987  0.984
+tet        0.460  0.460  0.460   0.462  0.459  0.462  0.996  0.995  0.996
+
+=== chi so cap thuoc ===
+                             mang_X                 mang_sp                   kappa                    qua              
+cach                             P0      P1     P1a      P0      P1     P1a      P0      P1     P1a     P0     P1    P1a
+thuoc                                                                                                                   
+amoxicillin/clavulanic acid  0.0854  0.0854  0.0854  0.0861  0.0854  0.0861  0.9961     1.0  0.9961   True   True   True
+azithromycin                 0.0021  0.0021  0.0021  0.0021  0.0021  0.0021     1.0     1.0     1.0   True   True   True
+cefoxitin                    0.0889  0.0889  0.0889  0.0889  0.0883  0.0889     1.0  0.9963     1.0   True   True   True
+ceftiofur                    0.1057  0.1057  0.1057  0.1063  0.1033  0.1063  0.9968  0.9809  0.9968   True   True   True
+chloramphenicol              0.0405  0.0405  0.0405  0.0405  0.0405  0.0405     1.0     1.0     1.0   True   True   True
+ciprofloxacin                0.0149  0.0149  0.0149  0.0078  0.0101  0.0173  0.4151   0.759  0.8871  False  False   True
+gentamicin                   0.3339  0.3339  0.3339  0.3441  0.3357  0.3381  0.9774  0.9933  0.9906   True   True   True
+nalidixic acid               0.0149  0.0149  0.0149  0.0078  0.0101  0.0173  0.4151   0.759  0.8871  False  False   True
+streptomycin                 0.5551  0.5551  0.5551     1.0  0.4359     1.0     0.0   0.749     0.0  False  False  False
+sulfisoxazole                0.1477  0.1477  0.1477     0.0  0.1451  0.1483     0.0  0.9847  0.9823  False   True   True
+
+=== chon cach ===
+cach  so_thuoc_qua  trung_vi_kappa
+ P1a             9          0.9964
+  P1             7          0.9918
+  P0             6          0.9709
+
+CHON: P1a
+thuoc giu (9): ['nalidixic acid', 'azithromycin', 'amoxicillin/clavulanic acid', 'chloramphenicol', 'ciprofloxacin', 'gentamicin', 'ceftiofur', 'cefoxitin', 'sulfisoxazole']
+thuoc loai (1): ['streptomycin']

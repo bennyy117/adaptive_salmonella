@@ -1,0 +1,102 @@
+muoi sau thuoc: AMP AUG AXO CHL FIS FOX TET NAL GEN TIO CTX SXT TMP AZM KAN STR
+cohort ngoai 2518 bo gen | trong allele (ngoai mdsA, mdsB) 984
+o co nhan 23540 | o khang 3334 | o bo sot 102 | o bao nham 179
+
+o bo sot va bao nham theo thuoc:
+     o_nhan  khang  bo_sot  bao_nham
+AMP    2121    526      10         8
+AUG     428     53       0         0
+AXO    1807    177       8         4
+CHL    2099     99       2         8
+FIS    1709    255      11        12
+FOX    1797    159       2         6
+TET    2110    874      19        10
+NAL    1839     54       5         6
+GEN    2056    266       7        39
+TIO    1803    168       2         4
+CTX     299     19       0         1
+SXT    1809     36       1        10
+TMP     299     10       0         5
+AZM    1342      3       0         7
+KAN     584     27       2         3
+STR    1438    608      33        56
+
+bo sot: bo gen tu 3 o = 9 | rong trung binh 0.18, khoang 95 phan tram [0, 1], p 0.0001
+  cap o cung bo gen = 176 | rong 10.1, p 0.0001 | bo gen tu 5 o = 3 | rong 0.00
+
+bao nham: bo gen tu 3 o = 12 | rong trung binh 0.14, khoang 95 phan tram [0, 1], p 0.0001
+  cap o cung bo gen = 238 | rong 13.6, p 0.0001 | bo gen tu 5 o = 5 | rong 0.00
+
+============================== phan bo so o bo sot moi bo gen
+1    51
+2     5
+3     2
+4     4
+5     1
+6     1
+8     1
+
+============================== 9 bo gen co tu 3 o bo sot
+                serovar  n_nhan  n_sot  n_nham  trong_allele                        thuoc_sot                                                              allele
+58712.82         Anatum      13      8       0         False  AMP AXO CHL FIS TET NAL GEN STR                                                              dfrA51
+590.14838   Enteritidis      10      6       0          True          AMP AXO FIS FOX TET TIO                                                               khong
+58712.80         Anatum      13      5       0          True              AMP CHL FIS TET GEN                                                               khong
+590.12278      Infantis      11      4       1         False                  AMP AXO TIO SXT               aac(3)-IVa aadA1 aph(4)-Ia floR gyrA_D87Y sul1 tet(A)
+590.12643    Heidelberg      11      4       0          True                  FIS TET GEN STR                                                               khong
+590.12900     Saintpaul      13      4       0          True                  AMP TET GEN STR                                                               khong
+590.16068   Enteritidis      11      4       0          True                  FIS TET GEN STR                                                               khong
+192955.369     Kentucky      11      3       0         False                      AXO FOX KAN  aac(3)-Id aadA7 blaTEM-1 gyrA_D87N gyrA_S83F parC_S80I sul1 tet(A)
+149539.886  Enteritidis       5      3       0          True                      AMP TET STR                                                               khong
+
+============================== bo gen co tu 3 o bao nham: 12
+                serovar  n_nhan  n_sot  n_nham  trong_allele thuoc_sot                                                                                                                                       allele
+590.12893    Heidelberg      12      0       6         False                                                                                                                                   blaCMY-2 sul2 tet(A)
+590.14659   Enteritidis      10      0       6         False                                                                                                                                   blaCMY-2 sul2 tet(A)
+58712.78         Anatum      13      0       6         False                                                                            aac(3)-IIg aac(6')-IIc aph(3')-Ia arr blaTEM-1 ere(A) floR sul1 sul2 tet(D)
+590.13820   Enteritidis      10      0       5         False                                                                                             aac(3)-VIa aadA1 aadA2 blaCARB-2 blaTEM-1 floR sul1 tet(G)
+58712.65         Anatum      13      0       5         False            aac(3)-IIg aac(6')-IIc aadA2 aph(3'')-Ib aph(3')-Ia aph(6)-Id arr blaSHV-12 blaTEM-1 catA2 dfrA19 ere(A) gyrA_D87Y mcr-9.1 sul1 sul2 tet(D)
+590.14940     Saintpaul      10      1       4         False       GEN                                                                                                              aph(3')-Ia blaCMY-2 sul2 tet(A)
+595.104        Infantis      10      0       4         False                                                                         aac(3)-IVa aadA1 aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.102        Infantis      10      0       4         False                                                              aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+595.111        Infantis      10      0       4         False                                                              aac(3)-IVa aadA1 aph(3')-Ia aph(4)-Ia blaCTX-M-65 dfrA14 floR fosA3 gyrA_D87Y sul1 tet(A)
+28901.8897   Montevideo      13      0       3         False                                                                                                                          aac(3)-VIa aadA1 fosA7.2 sul1
+590.12899   Enteritidis      12      0       3         False                                                                                                                       aac(3)-IId aadA1 blaTEM-1 tet(A)
+28901.2717     Infantis      10      0       3         False                                                                                                                aadA1 dfrA14 floR gyrA_D87Y sul1 tet(A)
+
+============================== cham du doan
+BA1 du doan: so bo gen tu 3 o bo sot vuot phan vi 97,5 cua phan bo rong -> 9 so voi 1 -> dat
+BA2 du doan (duoc thong tin tu dot AM): tu 40 phan tram o bo sot nam o bo gen trong allele -> 0.4902 (50/102) -> dat
+BA3 du doan: phep thu cho bao nham khong co y nghia -> 12 trong khoang [0, 1] -> TRUOT
+BA4 du doan: it nhat 5 bo gen co tu 5 o bo sot -> 3 -> TRUOT
+BA5 du doan: trong cac bo gen tu 3 o bo sot, tu mot nua trong allele -> 0.6667 (6/9) -> dat
+BA6 du doan: khong tap trung mot serovar (serovar dong nhat duoi 60 phan tram) -> Enteritidis 3/9 = 0.3333 -> dat
+   theo serovar: Enteritidis 3, Anatum 2, Infantis 1, Heidelberg 1, Saintpaul 1, Kentucky 1
+
+============================== HAU NGHIEM, khong cham
+(a) bo gen nhieu o bo sot nam trong cap BioSample trung: 0 tren 9 (ky vong neu ngau nhien 0.94)
+(b) bo gen nhieu o bo sot: nguon nhan cua cac o bo sot
+   cu 32, MIC 6, chu 3
+(c) so o bo sot cua bo gen trong allele so voi bo gen mang allele:
+   trong allele: 50 o bo sot tren 50 o khang (1.0000)
+   mang allele: 52 o bo sot tren 3284 o khang (0.0158)
+(d) o bo sot cua bo gen trong allele, theo thuoc:
+   AMP 5, AXO 2, CHL 1, FIS 7, FOX 1, TET 9, NAL 1, GEN 5, TIO 1, STR 18
+
+============================== PHEP HOAN VI SUA, khong cham (phep chot truoc la sai phep)
+Phep chot truoc rai lai o bo sot giua cac bo gen CO NHAN KHANG. Nhung mot bo gen trong allele thi
+bo sot la chac chan, khong phai ngau nhien, nen phan bo rong ay qua hep va p cua no vo nghia.
+Phep dung: dieu kien theo kieu gene. Voi moi thuoc, chi xet cac bo gen co nhan ma LUAT DOAN AM
+(bo sot chi co the xay ra o do), roi rai lai cac nhan khang trong so ay, giu nguyen so o bo sot
+cua tung thuoc. Tuong tu cho bao nham: chi xet cac bo gen co nhan ma luat doan DUONG.
+
+bo sot: bo gen du dieu kien moi thuoc, trung binh 1258
+  bo gen tu 3 o = 9 | rong trung binh 0.03, khoang 95 phan tram [0, 1], p 0.0001
+  cap o cung bo gen = 176 | rong 4.4, p 0.0001 | tu 5 o = 3 | rong 0.00
+
+bao nham: bo gen du dieu kien moi thuoc, trung binh 213
+  bo gen tu 3 o = 12 | rong trung binh 1.86, khoang 95 phan tram [0, 5], p 0.0001
+  cap o cung bo gen = 238 | rong 43.2, p 0.0001 | tu 5 o = 5 | rong 0.02
+
+Doc lai theo phep dung: con so dang tin la p o tren, khong phai p cua phan chot truoc.
+
+da ghi hoi_lab_ngoai_cohort.csv: 21 bo gen (9 khang ma khong gene, 12 co gene ma nhan nhay)

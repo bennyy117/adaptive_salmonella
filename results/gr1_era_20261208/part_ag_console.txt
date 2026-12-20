@@ -1,0 +1,92 @@
+2518 bo gen ngoai | co nam 2463 | nam 1949 toi 2024
+
+7 serovar du dieu kien, chia o trung vi nam cua chinh no:
+    serovar    moc  n_som  n_muon
+     Anatum 2015.0    215     132
+Enteritidis 2013.0    197     129
+ Heidelberg 2009.0    174     163
+   Infantis 2015.0    173     151
+ Montevideo 2015.0    127      90
+    Newport 2019.0    186     157
+  Saintpaul 2009.0    195     133
+
+============================== trong serovar, trung vi nam
+24 o moi hinh phat
+                           R  bo_sot_nn  bo_sot_vuot  bo_sot_than_nn  bo_sot_than_vuot  bo_sot_luat  bo_sot_khop  bo_sot_pv
+phat chieu                                                                                                                 
+L1   huan muon kiem som  707     0.0396       0.2815          0.0368            0.0693       0.0311       0.1216     0.1188
+     huan som kiem muon  445     0.0225       0.0225          0.0157            0.0135       0.0135       0.0180     0.0292
+L2   huan muon kiem som  707     0.0481       0.3508          0.0382            0.0438       0.0311       0.0552     0.0509
+     huan som kiem muon  445     0.0247       0.0899          0.0180            0.0180       0.0135       0.0247     0.0337
+                          ap_nn  ap_vuot  auc_nn  auc_vuot
+phat chieu                                                
+L1   huan muon kiem som  0.9087   0.8213  0.9495    0.8795
+     huan som kiem muon  0.9273   0.9528  0.9833    0.9878
+L2   huan muon kiem som  0.9254   0.8921  0.9596    0.9546
+     huan som kiem muon  0.9681   0.9735  0.9912    0.9911
+
+============================== moc 2016, moi serovar gop (bi serovar tron vao)
+5 o moi hinh phat
+                            R  bo_sot_nn  bo_sot_vuot  bo_sot_than_nn  bo_sot_than_vuot  bo_sot_luat  bo_sot_khop  bo_sot_pv
+phat chieu                                                                                                                  
+L1   huan muon kiem som  1391     0.0273       0.1208          0.0252            0.1201        0.023       0.1165     0.1165
+     huan som kiem muon    59     0.0000       0.0000          0.0000            0.0000        0.000       0.0000     0.0339
+L2   huan muon kiem som  1391     0.0288       0.2725          0.0280            0.0899        0.023       0.0733     0.0748
+     huan som kiem muon    59     0.0000       0.0678          0.0000            0.0000        0.000       0.0000     0.0339
+                          ap_nn  ap_vuot  auc_nn  auc_vuot
+phat chieu                                                
+L1   huan muon kiem som  0.9674   0.8342  0.9799    0.9315
+     huan som kiem muon  0.9612   0.9507  0.9941    0.9929
+L2   huan muon kiem som  0.9686   0.8992  0.9815    0.9739
+     huan som kiem muon  0.9499   0.9507  0.9931    0.9929
+
+============================== AG1 mo hinh mang theo ti le nao
+    serovar              chieu thuoc   R  p_khang_huan  p_khang_kiem  p_goi_vuot  gan_huan_hon
+     Anatum huan muon kiem som   AMP  17        0.0077        0.0791      0.0000          True
+     Anatum huan muon kiem som   TET 146        0.0077        0.6791      0.0000          True
+Enteritidis huan muon kiem som   AMP  23        0.0853        0.1173      0.0204          True
+Enteritidis huan muon kiem som   TET  18        0.1680        0.0923      0.0872         False
+Enteritidis huan som kiem muon   AMP  11        0.1173        0.0853      0.0930         False
+Enteritidis huan som kiem muon   TET  21        0.0923        0.1680      0.0400          True
+ Heidelberg huan muon kiem som   AMP  56        0.3558        0.3218      0.2241         False
+ Heidelberg huan muon kiem som   AXO  18        0.0982        0.1034      0.0517          True
+ Heidelberg huan muon kiem som   FIS  37        0.2393        0.2606      0.2676         False
+ Heidelberg huan muon kiem som   FOX  18        0.0982        0.1034      0.0517          True
+ Heidelberg huan muon kiem som   TET  87        0.4312        0.5000      0.5000         False
+ Heidelberg huan som kiem muon   AMP  58        0.3218        0.3558      0.3620         False
+ Heidelberg huan som kiem muon   AXO  16        0.1034        0.0982      0.0798         False
+ Heidelberg huan som kiem muon   FIS  39        0.2606        0.2393      0.1902         False
+ Heidelberg huan som kiem muon   FOX  16        0.1034        0.0982      0.0798         False
+ Heidelberg huan som kiem muon   TET  69        0.5000        0.4312      0.4312         False
+   Infantis huan som kiem muon   AMP  14        0.1628        0.3500      0.3250         False
+   Infantis huan som kiem muon   TET  15        0.3647        0.3750      0.3750         False
+  Saintpaul huan muon kiem som   AMP 114        0.5940        0.5846      0.5282         False
+  Saintpaul huan muon kiem som   FIS  45        0.1128        0.2795      0.2360         False
+  Saintpaul huan muon kiem som   TET 128        0.6917        0.6564      0.6513         False
+  Saintpaul huan som kiem muon   AMP  79        0.5846        0.5940      0.5639          True
+  Saintpaul huan som kiem muon   FIS  15        0.2795        0.1128      0.1278         False
+  Saintpaul huan som kiem muon   TET  92        0.6564        0.6917      0.6917         False
+AG1 du doan: hon mot nua so o gan ti le cua thoi ky HUAN LUYEN hon -> 7 tren 24 -> TRUOT
+============================== AG2 va AG3 khoang cach va ngưỡng thần
+  huan muon kiem som: nguong 0,5 +0.3027 | nguong than +0.0056 | xoa duoc 98.1%
+  huan som kiem muon: nguong 0,5 +0.0652 | nguong than +0.0000 | xoa duoc 100.0%
+gop ca hai chieu: nguong 0,5 +0.2109 | nguong than +0.0035
+AG2 du doan: vuot te hon o 0,5 va nguong than xoa tu mot nua -> dat
+AG3 du doan: khoang cach gop o 0,5 duoi 0,05 -> +0.2109 -> TRUOT
+============================== AG4 luat so voi mo hinh khop ngan sach
+                           R  FN_luat  FN_khop  FP_luat  FP_khop
+phat chieu                                                      
+L1   huan muon kiem som  707       22       86       14       78
+     huan som kiem muon  445        6        8        9       11
+L2   huan muon kiem som  707       22       39       14       31
+     huan som kiem muon  445        6       11        9       14
+AG4 du doan: luat bo sot it hon mo hinh khop ngan sach o ca hai chieu -> dat
+============================== AG5 serovar nao lech nhieu nhat
+               R  FN_vuot  FN_nn      kc  chenh_nen_tb
+serovar                                               
+Anatum       163      163     11  0.9325        0.3714
+Enteritidis   73       42     14  0.3836        0.0539
+Heidelberg   414       55      7  0.1159        0.0269
+Saintpaul    473       27     12  0.0317        0.0705
+Infantis      29        1      1  0.0000        0.0988
+AG5 du doan: serovar lech nhieu nhat cung la serovar chenh muc nen nhieu nhat -> Anatum so voi Anatum -> dat

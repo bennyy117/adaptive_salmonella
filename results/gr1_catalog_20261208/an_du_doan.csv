@@ -1,0 +1,11 @@
+du_doan,noi_dung,quan_sat,ket_qua
+AN1,"q_tat duoi 0,10",q_tat = 0.0702 (16 tren 228),dat
+AN2,k bang 0,k = 0 tren 16 bo gen cua Z16,dat
+AN3,khong qua 1 bo gen khang NAL trong gene thuoc S20,0 tren 7,dat
+AN4,tu 2 toi 4 tren 7 thuoc 2015 va 2016,6 tren 7,TRUOT
+AN5,duoi 3 tren 7 mang gyrB,0 tren 7,dat
+AN6,khong qua 1 bo gen nam lien so mau voi mot bo gen cua S20,0 tren 7,dat
+AN7,tu 4 tren 7 co kieu hinh chi mot chu Nal,5 tren 7,dat
+AN8,tu 18 tren 20 o bao nham la bo gen mang qnr ma khong mang gyrA hay parC,19 tren 20,dat
+AN9,"trung vi ti le khang NAL cua dong duoi 0,10",trung vi = 0.0029 (n = 5),dat
+AN10,tu 3 trong 5 o NAL ma luat bo sot o cohort ngoai thuoc bo gen trong ho gene,1 tren 5,TRUOT

@@ -1,0 +1,10 @@
+{
+  "repeats": 2,
+  "folds": 5,
+  "inner_folds": 3,
+  "seed": 20261017,
+  "source_SR_cutoff": "minimum MIC among R in outer training only",
+  "decoder": "EA maximization constrained to probability(R) decision",
+  "experimental": true,
+  "elapsed": 96.42969918251038
+}

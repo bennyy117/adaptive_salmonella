@@ -1,0 +1,298 @@
+=== DOT HAH: kiem soat rui ro conformal cho loi rat nghiem trong ===
+
+o co du lieu: 48; O_tat_ca (ca 14 nhanh deu co): 48
+thuoc trong O_tat_ca: ['amoxicillin/clavulanic acid', 'cefoxitin', 'chloramphenicol', 'ciprofloxacin', 'gentamicin', 'nalidixic acid']
+sulfisoxazole: 0 ca khang theo nhan chinh nen khong co o nao; ciprofloxacin: 2 ca khang nen nhanh theo lop khong bao gio kha thi (can >= 9).
+
+=== D1: khuyen_nghi chay lai so voi hae_theo_ca.csv (nhanh co_trong_so) ===
+quan sat HAE: 9999; khop duoc: 9999; lech loi goi: 0; lech nhan: 0
+chay lai: bo sot 14 tren 631 = 0.0222; dam quyet 0.7504  (HAE: 14 tren 631 = 0,0222; 0,7504)
+D1: QUA
+
+=== D2: rang buoc hieu chuan va dang thuc can tren ===
+vi pham rang buoc (dung tai lambda_hat, sai ngay duoi): 0
+lech giua (U <= s) va (F(s) > lambda): 0 tren 159984 luot bo gen nhan nhanh
+
+=== BANG TONG, O_tat_ca, gop moi thuoc ===
+           nhanh     tap_o  n_o  n_te  n_te_R  n_bo_sot    vme  p_vme     rr   chac   rong  ti_so_rong  giam_vme  mat_chac     gia  ti_so_rong_kn  giam_vme_kn  mat_chac_kn  gia_kn  vme_nen  chac_nen  vme_kn  chac_kn
+             nen  O_tat_ca   48  9999     631        78 0.1236 0.0308 0.0078 0.8712 3.0562      1.0000    0.0000    0.0000     NaN         0.7923      -0.1014      -0.1208     NaN      NaN       NaN     NaN      NaN
+     khuyen_nghi  O_tat_ca   48  9999     631        14 0.0222 1.0000 0.0014 0.7504 3.8574      1.2621    0.1014    0.1208  1.1911         1.0000       0.0000       0.0000     NaN      NaN       NaN     NaN      NaN
+     phu_chia_10  O_tat_ca   48  9999     631        24 0.0380 1.0000 0.0024 0.8539 3.1709      1.0375    0.0856    0.0173  0.2022         0.8220      -0.0158      -0.1035     NaN      NaN       NaN     NaN      NaN
+     phu_chia_05  O_tat_ca   48  9999     631        18 0.0285 0.9971 0.0018 0.7825 3.7089      1.2136    0.0951    0.0887  0.9329         0.9615      -0.0063      -0.0321     NaN      NaN       NaN     NaN      NaN
+      phu_gop_10  O_tat_ca   48  9999     631        17 0.0269 1.0000 0.0017 0.8558 3.1499      1.0307    0.0967    0.0154  0.1593         0.8166      -0.0048      -0.1054     NaN      NaN       NaN     NaN      NaN
+      phu_gop_05  O_tat_ca   48  9999     631        15 0.0238 0.9997 0.0015 0.7615 3.7599      1.2302    0.0998    0.1097  1.0989         0.9747      -0.0016      -0.0111     NaN      NaN       NaN     NaN      NaN
+crc_bien_chia_10  O_tat_ca   48  9999     631       499 0.7908 0.0000 0.0499 0.9865 1.1036      0.3611   -0.6672   -0.1153     NaN         0.2861      -0.7686      -0.2361     NaN      NaN       NaN     NaN      NaN
+crc_bien_chia_05  O_tat_ca   48  9999     631       333 0.5277 0.0000 0.0333 0.9681 1.2841      0.4202   -0.4041   -0.0969     NaN         0.3329      -0.5055      -0.2177     NaN      NaN       NaN     NaN      NaN
+ crc_bien_gop_10  O_tat_ca   48  9999     631       544 0.8621 0.0000 0.0544 0.9909 1.0807      0.3536   -0.7385   -0.1197     NaN         0.2802      -0.8399      -0.2405     NaN      NaN       NaN     NaN      NaN
+ crc_bien_gop_05  O_tat_ca   48  9999     631       288 0.4564 0.0000 0.0288 0.9630 1.2664      0.4144   -0.3328   -0.0918     NaN         0.3283      -0.4342      -0.2126     NaN      NaN       NaN     NaN      NaN
+ crc_lop_chia_10  O_tat_ca   48  9999     631        78 0.1236 0.0308 0.0078 0.6202 3.9409      1.2895    0.0000    0.2510     NaN         1.0216      -0.1014       0.1302     NaN      NaN       NaN     NaN      NaN
+ crc_lop_chia_05  O_tat_ca   48  9999     631        41 0.0650 0.0553 0.0041 0.2618 5.7074      1.8675    0.0586    0.6094 10.3921         1.4796      -0.0428       0.4885     NaN      NaN       NaN     NaN      NaN
+  crc_lop_gop_10  O_tat_ca   48  9999     631        98 0.1553 0.0000 0.0098 0.6681 3.5982      1.1773   -0.0317    0.2031     NaN         0.9328      -0.1331       0.0823     NaN      NaN       NaN     NaN      NaN
+  crc_lop_gop_05  O_tat_ca   48  9999     631        72 0.1141 0.0000 0.0072 0.6006 4.0662      1.3305    0.0095    0.2706 28.4609         1.0541      -0.0919       0.1498     NaN      NaN       NaN     NaN      NaN
+crc_lop_chia_015  O_tat_ca   48  9999     631         1 0.0016 0.9999 0.0001 0.0248 7.1537      2.3407    0.1220    0.8464  6.9360         1.8546       0.0206       0.7256 35.2182      NaN       NaN     NaN      NaN
+ crc_lop_gop_015  O_tat_ca   48  9999     631         7 0.0111 0.8344 0.0007 0.3248 5.9796      1.9565    0.1125    0.5464  4.8556         1.5502       0.0111       0.4255 38.3596      NaN       NaN     NaN      NaN
+ crc_lop_chia_10 O_kha_thi   32  6762     584        78 0.1336 0.0055 0.0115 0.9170 2.0356      0.6767   -0.0411   -0.0481     NaN         0.5469      -0.1182      -0.1247     NaN   0.0925    0.8690  0.0154   0.7924
+ crc_lop_chia_05 O_kha_thi   24  4747     509        41 0.0806 0.0021 0.0086 0.5515 3.8985      1.2671   -0.0530    0.2701     NaN         0.9784      -0.0629       0.1881     NaN   0.0275    0.8216  0.0177   0.7396
+  crc_lop_gop_10 O_kha_thi   40  8322     629        98 0.1558 0.0000 0.0118 0.8027 2.7111      0.9061   -0.0334    0.0882     NaN         0.7529      -0.1351       0.0118     NaN   0.1224    0.8909  0.0207   0.8145
+  crc_lop_gop_05 O_kha_thi   38  7856     611        72 0.1178 0.0000 0.0092 0.7644 2.9931      0.9992   -0.0213    0.1200     NaN         0.8258      -0.0982       0.0426     NaN   0.0966    0.8844  0.0196   0.8070
+crc_lop_chia_015 O_kha_thi    2   423       8         1 0.1250 0.1139 0.0024 0.5863 3.7045      1.7201    0.0000    0.3924     NaN         1.5053       0.0000       0.3901     NaN   0.1250    0.9787  0.1250   0.9764
+ crc_lop_gop_015 O_kha_thi   28  5974     540         7 0.0130 0.7006 0.0012 0.5437 4.8430      1.6039    0.0167    0.3090 18.5403         1.2792       0.0037       0.2347     NaN   0.0296    0.8527  0.0167   0.7784
+
+=== THEO THUOC, O_tat_ca (va o kha thi cho nhanh theo lop) ===
+
+--- vme, O_tat_ca ---
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+nen                                    0.0197     0.0303           0.5758            0.5      0.0352          1.0000
+khuyen_nghi                            0.0132     0.0152           0.0000            0.5      0.0195          0.1739
+phu_chia_10                            0.0197     0.0152           0.0455            0.5      0.0352          0.2609
+phu_chia_05                            0.0197     0.0152           0.0455            0.0      0.0195          0.2174
+phu_gop_10                             0.0197     0.0152           0.0455            0.5      0.0195          0.1304
+phu_gop_05                             0.0197     0.0152           0.0455            0.0      0.0195          0.0870
+crc_bien_chia_10                       0.9276     1.0000           1.0000            1.0      0.5273          1.0000
+crc_bien_chia_05                       0.5066     0.6667           0.9697            1.0      0.3086          1.0000
+crc_bien_gop_10                        1.0000     1.0000           1.0000            1.0      0.6602          1.0000
+crc_bien_gop_05                        0.2895     0.6667           1.0000            1.0      0.2539          1.0000
+crc_lop_chia_10                        0.1118     0.1136           0.0606            0.0      0.1641          0.0000
+crc_lop_chia_05                        0.0263     0.0152           0.0000            0.0      0.1367          0.0000
+crc_lop_gop_10                         0.1053     0.2424           0.0606            0.0      0.1758          0.0435
+crc_lop_gop_05                         0.0329     0.2424           0.0455            0.0      0.1250          0.0000
+crc_lop_chia_015                       0.0000     0.0000           0.0000            0.0      0.0039          0.0000
+crc_lop_gop_015                        0.0132     0.0076           0.0000            0.0      0.0156          0.0000
+
+--- chac, O_tat_ca ---
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+nen                                    0.7331     0.9129           0.9827         0.7734      0.8199          1.0000
+khuyen_nghi                            0.5988     0.8723           0.9207         0.4323      0.7430          0.9296
+phu_chia_10                            0.7641     0.9111           0.9612         0.6816      0.8145          0.9875
+phu_chia_05                            0.6402     0.8705           0.9612         0.4949      0.7531          0.9696
+phu_gop_10                             0.7399     0.9111           0.9612         0.7382      0.7979          0.9821
+phu_gop_05                             0.7375     0.8365           0.9612         0.3804      0.7531          0.8992
+crc_bien_chia_10                       0.9932     1.0000           1.0000         1.0000      0.9261          1.0000
+crc_bien_chia_05                       0.9523     0.9690           0.9988         1.0000      0.8879          1.0000
+crc_bien_gop_10                        1.0000     1.0000           1.0000         1.0000      0.9457          1.0000
+crc_bien_gop_05                        0.9313     0.9690           1.0000         1.0000      0.8766          1.0000
+crc_lop_chia_10                        0.9146     0.9200           0.8992         0.0000      0.8527          0.1455
+crc_lop_chia_05                        0.5430     0.5406           0.0710         0.0000      0.4270          0.0000
+crc_lop_gop_10                         0.9065     0.9308           0.9624         0.0000      0.8521          0.3655
+crc_lop_gop_05                         0.7944     0.9308           0.9553         0.0000      0.8229          0.1073
+crc_lop_chia_015                       0.0000     0.0000           0.0000         0.0000      0.1479          0.0000
+crc_lop_gop_015                        0.2520     0.5901           0.5963         0.0000      0.5081          0.0000
+
+--- rong, O_tat_ca ---
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+nen                                    2.9443     3.0746           2.9529         3.3739      3.0865          2.9010
+khuyen_nghi                            4.6681     3.3634           3.1610         5.1306      3.8217          3.0292
+phu_chia_10                            3.3591     2.9708           3.0656         3.5277      3.1699          2.9392
+phu_chia_05                            4.2365     3.5251           3.0865         4.6285      3.7108          3.0853
+phu_gop_10                             3.3337     3.1617           3.0716         3.1699      3.1884          2.9809
+phu_gop_05                             3.6062     3.3938           3.0716         5.3512      3.8038          3.3268
+crc_bien_chia_10                       1.0297     1.0000           1.0000         1.0000      1.5754          1.0137
+crc_bien_chia_05                       1.2978     1.4362           1.1765         1.0000      1.7812          1.0137
+crc_bien_gop_10                        1.0043     1.0000           1.0000         1.0000      1.4770          1.0000
+crc_bien_gop_05                        1.3851     1.3693           1.0000         1.0000      1.8485          1.0000
+crc_lop_chia_10                        1.5189     2.2870           2.2892         8.0000      2.1884          7.2713
+crc_lop_chia_05                        3.9610     4.0179           5.7698         8.0000      4.4299          8.0000
+crc_lop_gop_10                         1.7046     2.2232           2.1646         8.0000      2.0859          5.3399
+crc_lop_gop_05                         2.2508     2.2661           2.9326         8.0000      2.5015          6.3781
+crc_lop_chia_015                       7.0000     7.0000           6.0000         8.0000      6.9165          8.0000
+crc_lop_gop_015                        5.3845     4.6050           4.2057         8.0000      5.6595          8.0000
+
+--- nhanh theo lop tren o kha thi cua no: vme / chac / so o / ca khang thu ---
+[vme]
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+crc_lop_chia_015                          NaN        NaN              NaN            NaN      0.1250             NaN
+crc_lop_chia_05                        0.0263     0.0202           0.0000            NaN      0.1367             NaN
+crc_lop_chia_10                        0.1118     0.1136           0.0909            NaN      0.1641             NaN
+crc_lop_gop_015                        0.0132     0.0076              NaN            NaN      0.0156             NaN
+crc_lop_gop_05                         0.0329     0.2424           0.0455            NaN      0.1250          0.0000
+crc_lop_gop_10                         0.1053     0.2424           0.0606            NaN      0.1758          0.0435
+[chac]
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+crc_lop_chia_015                          NaN        NaN              NaN            NaN      0.5863             NaN
+crc_lop_chia_05                        0.5430     0.6792           0.9835            NaN      0.4270             NaN
+crc_lop_chia_10                        0.9146     0.9200           0.9735            NaN      0.8527          0.9959
+crc_lop_gop_015                        0.2520     0.5901           0.9940            NaN      0.5081             NaN
+crc_lop_gop_05                         0.7944     0.9308           0.9553            NaN      0.8229          0.1486
+crc_lop_gop_10                         0.9065     0.9308           0.9624            NaN      0.8521          0.3655
+[n_o]
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+crc_lop_chia_015                            0          0                0              0           2               0
+crc_lop_chia_05                             8          7                1              0           8               0
+crc_lop_chia_10                             8          8                7              0           8               1
+crc_lop_gop_015                             8          8                4              0           8               0
+crc_lop_gop_05                              8          8                8              0           8               6
+crc_lop_gop_10                              8          8                8              0           8               8
+[n_te_R]
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+crc_lop_chia_015                            0          0                0              0           8               0
+crc_lop_chia_05                           152         99                2              0         256               0
+crc_lop_chia_10                           152        132               44              0         256               0
+crc_lop_gop_015                           152        132                0              0         256               0
+crc_lop_gop_05                            152        132               66              0         256               5
+crc_lop_gop_10                            152        132               66              0         256              23
+[chac_kn]
+thuoc             amoxicillin/clavulanic acid  cefoxitin  chloramphenicol  ciprofloxacin  gentamicin  nalidixic acid
+nhanh                                                                                                               
+crc_lop_chia_015                          NaN        NaN              NaN            NaN      0.9764             NaN
+crc_lop_chia_05                        0.5988     0.8846           0.9752            NaN      0.7430             NaN
+crc_lop_chia_10                        0.5988     0.8723           0.9283            NaN      0.7430          1.0000
+crc_lop_gop_015                        0.5988     0.8723           0.9692            NaN      0.7430             NaN
+crc_lop_gop_05                         0.5988     0.8723           0.9207            NaN      0.7430          0.9257
+crc_lop_gop_10                         0.5988     0.8723           0.9207            NaN      0.7430          0.9296
+
+=== NGUONG: trung vi lambda_hat (rui ro) va q (do phu) theo thuoc, tren O_tat_ca ===
+nhanh                        crc_lop_chia_05  crc_lop_chia_10  crc_lop_gop_05  crc_lop_gop_10  phu_chia_10  phu_gop_05  phu_gop_10
+thuoc                                                                                                                             
+amoxicillin/clavulanic acid           0.8739           0.2581          0.7139          0.5958       0.8585      0.9089      0.8814
+cefoxitin                             0.0804           0.0726          0.1681          0.1423       0.6184      0.8208      0.6976
+chloramphenicol                       1.0000           0.0159          0.8179          0.0162       0.4047      0.4779      0.4640
+ciprofloxacin                         1.0000           1.0000          1.0000          1.0000       0.9267      0.9725      0.8826
+gentamicin                            0.6475           0.1993          0.3299          0.1706       0.6507      0.9058      0.7079
+nalidixic acid                        1.0000           1.0000          0.9704          0.9424       0.4010      0.7283      0.4942
+
+so o KHONG kha thi theo thuoc (nhanh theo lop):
+nhanh                        crc_lop_chia_015  crc_lop_chia_05  crc_lop_chia_10  crc_lop_gop_015  crc_lop_gop_05  crc_lop_gop_10
+thuoc                                                                                                                           
+amoxicillin/clavulanic acid                 8                0                0                0               0               0
+cefoxitin                                   8                1                0                0               0               0
+chloramphenicol                             8                7                1                4               0               0
+ciprofloxacin                               8                8                8                8               8               8
+gentamicin                                  6                0                0                0               0               0
+nalidixic acid                              8                8                7                8               2               0
+
+=== D3: vme cua nen tren O_tat_ca = 0.1236; phai trong 0,25 toi 0,40 -> NGOAI KHOANG, nghi cai dat
+
+=== CHAM DU DOAN ===
+HAH1 (tin 85) DAT  vme crc_bien_chia_10 0.7908, crc_bien_gop_10 0.8621; can ca hai > 0,30
+HAH2 (tin 65) TRUOT  vme 0.1558 (98 tren 629), 40 o, 5 thuoc; can <= 0.1; p nhi thuc 0.0000
+HAH3 (tin 55) TRUOT  vme 0.1178 (72 tren 611), 38 o, 5 thuoc; can <= 0.05; p nhi thuc 0.0000
+HAH4 (tin 60) TRUOT  O_ca_hai(0.1): 32 o, 584 ca khang; vme chia 0.1336 (78), gop 0.1644 (96); dam quyet chia 0.9170, gop 0.8818
+HAH5 (tin 55) DAT  O_ca_hai(0.05): 24 o, 509 ca khang; vme chia 0.0806 (41), gop 0.0766 (39); dam quyet chia 0.5515, gop 0.8426
+HAH6 (tin 70) DAT  khac o 3 tren 4 thuoc: amoxicillin/clavulanic acid: crc 5 / phu 3 tren 152; cefoxitin: crc 32 / phu 2 tren 132; chloramphenicol: crc 3 / phu 3 tren 66; gentamicin: crc 32 / phu 5 tren 256
+HAH7 (tin 60) DAT  Spearman 0.964 (p 0.0005) tren 7 nhanh: khuyen_nghi 1.262/1.191, phu_chia_10 1.038/0.202, phu_chia_05 1.214/0.933, phu_gop_10 1.031/0.159, phu_gop_05 1.230/1.099, crc_lop_chia_05 1.867/10.392, crc_lop_gop_05 1.330/28.461
+HAH8 (tin 60) DAT  dam quyet crc_lop_gop_05 0.8500 so voi khuyen_nghi 0.7397 tren 24 o, 4968 bo gen; vme 0.1278 so voi 0.0167
+HAH9 (tin 70) DAT  nalidixic: dam quyet crc_lop_gop_10 0.3655 so voi khuyen_nghi 0.9296 tren 8 o, 1677 bo gen; vme 0.0435 so voi 0.1739
+HAH10 (tin 65) DAT  1 tren 4 thuoc vuot 0,05: amoxicillin/clavulanic acid: rr 0.0272; cefoxitin: rr 0.0525; chloramphenicol: rr 0.0394; gentamicin: rr 0.0388
+
+10 phep thu that, sai 3; du bao sai 3.55
+
+=== D4 cho HAH2 (crc_lop_gop_10): ba o bo sot nhieu nhat ===
+  gentamicin / Saintpaul: bo sot 34 tren 78; lambda 0.082847; m lon nhat cua ca khang hieu chuan 0.980878; m cua ca bo sot: [0.980373, 0.952296, 0.536374, 0.459975, 0.276487, 0.276487, 0.276487, 0.276487, 0.276487, 0.276487, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.162522, 0.126394, 0.126394, 0.126394, 0.125014, 0.125014, 0.125014, 0.125014, 0.096265]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+  cefoxitin / Heidelberg: bo sot 30 tren 33; lambda 0.035939; m lon nhat cua ca khang hieu chuan 0.960786; m cua ca bo sot: [0.230498, 0.230498, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.14362, 0.091815, 0.090935, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.067547, 0.064975, 0.064975, 0.064975]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+  amoxicillin/clavulanic acid / Saintpaul: bo sot 10 tren 17; lambda 0.122486; m lon nhat cua ca khang hieu chuan 0.985827; m cua ca bo sot: [0.822253, 0.673169, 0.673169, 0.673169, 0.673169, 0.673169, 0.673169, 0.673169, 0.485287, 0.485287]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+
+=== D4 cho HAH3 (crc_lop_gop_05): ba o bo sot nhieu nhat ===
+  cefoxitin / Heidelberg: bo sot 30 tren 33; lambda 0.040200; m lon nhat cua ca khang hieu chuan 0.960786; m cua ca bo sot: [0.230498, 0.230498, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.176707, 0.14362, 0.091815, 0.090935, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.075564, 0.067547, 0.064975, 0.064975, 0.064975]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+  gentamicin / Saintpaul: bo sot 25 tren 78; lambda 0.210373; m lon nhat cua ca khang hieu chuan 0.980878; m cua ca bo sot: [0.980373, 0.952296, 0.536374, 0.459975, 0.276487, 0.276487, 0.276487, 0.276487, 0.276487, 0.276487, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987, 0.210987]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+  gentamicin / Infantis: bo sot 4 tren 20; lambda 0.342529; m lon nhat cua ca khang hieu chuan 0.979430; m cua ca bo sot: [0.399573, 0.399573, 0.399573, 0.399573]
+     ca bo sot co m vuot moi ca khang hieu chuan: 0
+
+=== MO TA: ca khang bi bo sot, m so voi m lon nhat cua ca khang hieu chuan (nhanh gop) ===
+   phu_gop_10: 17 ca bo sot, 7 co m vuot moi ca khang hieu chuan
+   crc_lop_gop_10: 98 ca bo sot, 6 co m vuot moi ca khang hieu chuan
+   crc_lop_gop_05: 72 ca bo sot, 5 co m vuot moi ca khang hieu chuan
+
+=== THEM SAU KET QUA 1: chan doan D3 ===
+D3 bao vi so sanh hai cach gop khac nhau. 0,3308 (HY) va 0,323 (HS) la TRUNG BINH ti le theo thuoc (cham_hy.py: B.bo_sot_00.mean(); cham_hs.py: du.bo_sot_A.mean()), con D3 cua dot nay gop theo bo gen. Cung cach gop voi HY/HS (trung binh nam thuoc co tu 5 ca khang): nen = 0.3322, trong 0,25 toi 0,40. Gop theo bo gen: 0.1236.
+                             n_te_R  n_bo_sot     vme
+thuoc                                                
+amoxicillin/clavulanic acid     152         3  0.0197
+cefoxitin                       132         4  0.0303
+chloramphenicol                  66        38  0.5758
+ciprofloxacin                     2         1  0.5000
+gentamicin                      256         9  0.0352
+nalidixic acid                   23        23  1.0000
+
+=== THEM SAU KET QUA 2: rui ro tren tap hieu chuan tai lambda_hat so voi tren tap thu ===
+          nhanh                       thuoc  n_o  vme_hieu_chuan  vme_thu  n_te_R
+crc_lop_chia_10 amoxicillin/clavulanic acid    8          0.0473   0.1118     152
+crc_lop_chia_10                   cefoxitin    8          0.0314   0.1136     132
+crc_lop_chia_10             chloramphenicol    7          0.0093   0.0909      44
+crc_lop_chia_10                  gentamicin    8          0.0592   0.1641     256
+crc_lop_chia_10              nalidixic acid    1          0.0000      NaN       0
+crc_lop_chia_05 amoxicillin/clavulanic acid    8          0.0109   0.0263     152
+crc_lop_chia_05                   cefoxitin    7          0.0000   0.0202      99
+crc_lop_chia_05             chloramphenicol    1          0.0000   0.0000       2
+crc_lop_chia_05                  gentamicin    8          0.0110   0.1367     256
+ crc_lop_gop_10 amoxicillin/clavulanic acid    8          0.0667   0.1053     152
+ crc_lop_gop_10                   cefoxitin    8          0.0368   0.2424     132
+ crc_lop_gop_10             chloramphenicol    8          0.0628   0.0606      66
+ crc_lop_gop_10                  gentamicin    8          0.0731   0.1758     256
+ crc_lop_gop_10              nalidixic acid    8          0.0311   0.0435      23
+ crc_lop_gop_05 amoxicillin/clavulanic acid    8          0.0329   0.0329     152
+ crc_lop_gop_05                   cefoxitin    8          0.0271   0.2424     132
+ crc_lop_gop_05             chloramphenicol    8          0.0043   0.0455      66
+ crc_lop_gop_05                  gentamicin    8          0.0379   0.1250     256
+ crc_lop_gop_05              nalidixic acid    6          0.0000   0.0000       5
+
+=== THEM SAU KET QUA 3: theo serovar giu lai, cefoxitin va gentamicin ===
+--- cefoxitin: so ca khang thu, bo sot theo nhanh, lambda ---
+             crc_lop_gop_05  crc_lop_gop_10  khuyen_nghi  phu_gop_10  n_te_R  n_hc_R  lam_05  q_phu_10
+cham                                                                                                  
+Anatum                    0               0            0           0       5   127.0  0.1866    0.7677
+Enteritidis               1               1            1           1       1   131.0  0.2239    0.6871
+Heidelberg               30              30            0           0      33    99.0  0.0402    0.6436
+Infantis                  0               0            0           0      16   116.0  0.1495    0.7443
+Kentucky                  0               0            0           0      35    97.0  0.2028    0.7255
+Montevideo                0               0            0           0       5   127.0  0.0732    0.7036
+Newport                   1               1            1           1      30   102.0  0.1351    0.6915
+Saintpaul                 0               0            0           0       7   125.0  0.2319    0.6634
+--- gentamicin: so ca khang thu, bo sot theo nhanh, lambda ---
+             crc_lop_gop_05  crc_lop_gop_10  khuyen_nghi  phu_gop_10  n_te_R  n_hc_R  lam_05  q_phu_10
+cham                                                                                                  
+Anatum                    0               0            0           0       7   249.0  0.3106    0.7203
+Enteritidis               1               1            1           1       1   255.0  0.3172    0.7662
+Heidelberg                1               5            1           1     123   133.0  0.7733    0.7773
+Infantis                  4               4            0           0      20   236.0  0.3425    0.7013
+Kentucky                  0               0            0           0       9   247.0  0.3623    0.5108
+Montevideo                1               1            1           1      13   243.0  0.3513    0.4862
+Newport                   0               0            0           0       5   251.0  0.2995    0.6716
+Saintpaul                25              34            2           2      78   178.0  0.2104    0.7145
+
+=== PHAN TICH PHU, MO TA: nhan ton trong kiem duyet (cefoxitin, sulfisoxazole) ===
+o co ca 14 nhanh: 16
+        thuoc            nhanh  n_o  n_te  n_te_R  n_bo_sot    vme   chac   rong  n_o_kha_thi  n_te_R_kha_thi  vme_kha_thi  chac_kha_thi
+    cefoxitin              nen    8  1676     142         4 0.0282 0.9129 3.0746            8             142       0.0282        0.9129
+    cefoxitin      khuyen_nghi    8  1676     142         2 0.0141 0.8723 3.3634            8             142       0.0141        0.8723
+    cefoxitin      phu_chia_10    8  1676     142         2 0.0141 0.9111 3.0447            8             142       0.0141        0.9111
+    cefoxitin      phu_chia_05    8  1676     142         2 0.0141 0.8848 3.5089            8             142       0.0141        0.8848
+    cefoxitin       phu_gop_10    8  1676     142         2 0.0141 0.9111 3.1486            8             142       0.0141        0.9111
+    cefoxitin       phu_gop_05    8  1676     142         2 0.0141 0.8896 3.3395            8             142       0.0141        0.8896
+    cefoxitin crc_bien_chia_10    8  1676     142       142 1.0000 1.0000 1.0000            8             142       1.0000        1.0000
+    cefoxitin crc_bien_chia_05    8  1676     142        76 0.5352 0.9588 1.4582            8             142       0.5352        0.9588
+    cefoxitin  crc_bien_gop_10    8  1676     142       142 1.0000 1.0000 1.0095            8             142       1.0000        1.0000
+    cefoxitin  crc_bien_gop_05    8  1676     142        91 0.6408 0.9684 1.3783            8             142       0.6408        0.9684
+    cefoxitin  crc_lop_chia_10    8  1676     142        16 0.1127 0.9200 2.2864            8             142       0.1127        0.9200
+    cefoxitin  crc_lop_chia_05    8  1676     142         2 0.0141 0.5400 4.0185            7             107       0.0187        0.6784
+    cefoxitin   crc_lop_gop_10    8  1676     142        34 0.2394 0.9308 2.1611            8             142       0.2394        0.9308
+    cefoxitin   crc_lop_gop_05    8  1676     142        34 0.2394 0.9308 2.2601            8             142       0.2394        0.9308
+    cefoxitin crc_lop_chia_015    8  1676     142         0 0.0000 0.0000 7.0000            0               0          NaN           NaN
+    cefoxitin  crc_lop_gop_015    8  1676     142         1 0.0070 0.6444 4.1539            8             142       0.0070        0.6444
+sulfisoxazole              nen    8  1564     227         6 0.0264 0.8523 3.2839            8             227       0.0264        0.8523
+sulfisoxazole      khuyen_nghi    8  1564     227         5 0.0220 0.8165 3.3651            8             227       0.0220        0.8165
+sulfisoxazole      phu_chia_10    8  1564     227         6 0.0264 0.8491 3.2960            8             227       0.0264        0.8491
+sulfisoxazole      phu_chia_05    8  1564     227         6 0.0264 0.8485 3.4162            8             227       0.0264        0.8485
+sulfisoxazole       phu_gop_10    8  1564     227         6 0.0264 0.8523 3.2775            8             227       0.0264        0.8523
+sulfisoxazole       phu_gop_05    8  1564     227         6 0.0264 0.8523 3.2941            8             227       0.0264        0.8523
+sulfisoxazole crc_bien_chia_10    8  1564     227       155 0.6828 0.9527 1.4629            8             227       0.6828        0.9527
+sulfisoxazole crc_bien_chia_05    8  1564     227        70 0.3084 0.8977 1.6189            8             227       0.3084        0.8977
+sulfisoxazole  crc_bien_gop_10    8  1564     227       138 0.6079 0.9418 1.4879            8             227       0.6079        0.9418
+sulfisoxazole  crc_bien_gop_05    8  1564     227        58 0.2555 0.8894 1.6605            8             227       0.2555        0.8894
+sulfisoxazole  crc_lop_chia_10    8  1564     227        55 0.2423 0.8868 1.7807            8             227       0.2423        0.8868
+sulfisoxazole  crc_lop_chia_05    8  1564     227         6 0.0264 0.7935 2.4201            8             227       0.0264        0.7935
+sulfisoxazole   crc_lop_gop_10    8  1564     227        43 0.1894 0.8779 1.8229            8             227       0.1894        0.8779
+sulfisoxazole   crc_lop_gop_05    8  1564     227        35 0.1542 0.8728 1.8670            8             227       0.1542        0.8728
+sulfisoxazole crc_lop_chia_015    8  1564     227         0 0.0000 0.0524 5.8497            1              12       0.0000        0.7130
+sulfisoxazole  crc_lop_gop_015    8  1564     227         3 0.0132 0.2820 5.2653            8             227       0.0132        0.2820

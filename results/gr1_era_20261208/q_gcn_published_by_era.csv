@@ -1,0 +1,11 @@
+nhanh,thuoc,thoi_ky,n,R,FN,FP,TP,bo_sot,f1
+"GCN da cong bo, chia ngau nhien",AMP,cu,98,21,17,2,4,0.8095,0.2963
+"GCN da cong bo, chia ngau nhien",AMP,moi,136,19,14,1,5,0.7368,0.4
+"GCN da cong bo, chia ngau nhien",AUG,cu,80,13,13,1,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",AUG,moi,154,15,13,1,2,0.8667,0.2222
+"GCN da cong bo, chia ngau nhien",AXO,cu,95,5,5,0,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",AXO,moi,139,9,9,0,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",CHL,cu,83,8,8,0,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",CHL,moi,151,17,17,0,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",FOX,cu,91,5,5,0,0,1.0,0.0
+"GCN da cong bo, chia ngau nhien",FOX,moi,143,9,9,0,0,1.0,0.0

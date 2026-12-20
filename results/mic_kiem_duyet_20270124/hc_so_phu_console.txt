@@ -1,0 +1,15 @@
+Console phu: cac con so trich trong ban thao ma chua nam trong bang ket qua nao.
+hieu EA chat trung binh giua M1 va B2 tren 14 thuoc: -0.2769
+  tuc M1 kem hon 0.2769, lam tron ba so 0.277
+hieu lon nhat: 0.9430 o trimethoprim/sulfamethoxazole
+so dong do that sau khi bo trung: 22746
+ceftriaxone, hang so khop bang hop ly co kiem duyet: mu = -15.38, sigma = 10.56
+  san panel (gia tri ghi thap nhat tren thang log2): -2.00
+  mu nam duoi san: 13.38 bac
+  log hop ly tai mu: -0.5839; tai mu tru 4 bac: -0.6076; chenh 0.0237
+
+Bo sung sau phep soat doc lap:
+  so ban ghi bo gen khac nhau trong external_amr_raw.csv: 2675
+  trong do, so bo gen co it nhat mot MIC do that: 1718
+  tetracycline, n=1717: kiem duyet trai 53.47 phan tram, phai 41.12, tong 94.58
+    lam tron mot so thap phan: trai 53.5, phai 41.1, tong 94.6

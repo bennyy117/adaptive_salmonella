@@ -1,0 +1,101 @@
+cohort,thuoc,danh_muc,n,R,FN,FP,sai
+ngoai,AMP,goc,2121,526,11,8,19
+ngoai,AMP,sua,2121,526,11,8,19
+ngoai,AMP,sua_fox,2121,526,10,8,18
+ngoai,AMP,may,2121,526,10,8,18
+ngoai,AMP,may_khong_hau_to,2121,526,16,8,24
+ngoai,AUG,goc,428,53,1,0,1
+ngoai,AUG,sua,428,53,1,0,1
+ngoai,AUG,sua_fox,428,53,0,0,0
+ngoai,AUG,may,428,53,0,0,0
+ngoai,AUG,may_khong_hau_to,428,53,3,0,3
+ngoai,AXO,goc,1807,177,8,27,35
+ngoai,AXO,sua,1807,177,8,4,12
+ngoai,AXO,sua_fox,1807,177,8,4,12
+ngoai,AXO,may,1807,177,8,4,12
+ngoai,AXO,may_khong_hau_to,1807,177,15,4,19
+ngoai,CHL,goc,2099,99,2,8,10
+ngoai,CHL,sua,2099,99,2,8,10
+ngoai,CHL,sua_fox,2099,99,2,8,10
+ngoai,CHL,may,2099,99,2,8,10
+ngoai,CHL,may_khong_hau_to,2099,99,3,8,11
+ngoai,FIS,goc,1709,255,11,12,23
+ngoai,FIS,sua,1709,255,11,12,23
+ngoai,FIS,sua_fox,1709,255,11,12,23
+ngoai,FIS,may,1709,255,11,12,23
+ngoai,FIS,may_khong_hau_to,1709,255,12,10,22
+ngoai,FOX,goc,1797,159,2,6,8
+ngoai,FOX,sua,1797,159,2,6,8
+ngoai,FOX,sua_fox,1797,159,2,6,8
+ngoai,FOX,may,1797,159,2,6,8
+ngoai,FOX,may_khong_hau_to,1797,159,6,5,11
+ngoai,TET,goc,2110,874,19,10,29
+ngoai,TET,sua,2110,874,19,10,29
+ngoai,TET,sua_fox,2110,874,19,10,29
+ngoai,TET,may,2110,874,19,10,29
+ngoai,TET,may_khong_hau_to,2110,874,20,8,28
+ngoai,CIP,goc,694,1,0,97,97
+ngoai,CIP,sua,694,1,0,4,4
+ngoai,CIP,sua_fox,694,1,0,4,4
+ngoai,CIP,may,694,1,0,98,98
+ngoai,CIP,may_khong_hau_to,694,1,1,4,5
+ngoai,NAL,goc,1839,54,5,6,11
+ngoai,NAL,sua,1839,54,5,6,11
+ngoai,NAL,sua_fox,1839,54,5,6,11
+ngoai,NAL,may,1839,54,5,6,11
+ngoai,NAL,may_khong_hau_to,1839,54,51,6,57
+ngoai,GEN,goc,2056,266,28,337,365
+ngoai,GEN,sua,2056,266,8,39,47
+ngoai,GEN,sua_fox,2056,266,8,39,47
+ngoai,GEN,may,2056,266,7,39,46
+ngoai,GEN,may_khong_hau_to,2056,266,7,39,46
+noi bo,AMP,goc,1167,199,12,2,14
+noi bo,AMP,sua,1167,199,12,2,14
+noi bo,AMP,sua_fox,1167,199,12,2,14
+noi bo,AMP,may,1167,199,12,2,14
+noi bo,AMP,may_khong_hau_to,1167,199,14,2,16
+noi bo,AUG,goc,1099,71,5,0,5
+noi bo,AUG,sua,1099,71,5,0,5
+noi bo,AUG,sua_fox,1099,71,4,0,4
+noi bo,AUG,may,1099,71,4,0,4
+noi bo,AUG,may_khong_hau_to,1099,71,6,0,6
+noi bo,AXO,goc,1167,71,1,1,2
+noi bo,AXO,sua,1167,71,1,0,1
+noi bo,AXO,sua_fox,1167,71,1,0,1
+noi bo,AXO,may,1167,71,1,1,2
+noi bo,AXO,may_khong_hau_to,1167,71,3,1,4
+noi bo,CHL,goc,1156,115,3,0,3
+noi bo,CHL,sua,1156,115,3,0,3
+noi bo,CHL,sua_fox,1156,115,3,0,3
+noi bo,CHL,may,1156,115,3,0,3
+noi bo,CHL,may_khong_hau_to,1156,115,3,0,3
+noi bo,FIS,goc,1167,207,7,5,12
+noi bo,FIS,sua,1167,207,7,5,12
+noi bo,FIS,sua_fox,1167,207,7,5,12
+noi bo,FIS,may,1167,207,7,5,12
+noi bo,FIS,may_khong_hau_to,1167,207,7,5,12
+noi bo,FOX,goc,1159,63,1,0,1
+noi bo,FOX,sua,1159,63,1,0,1
+noi bo,FOX,sua_fox,1159,63,1,0,1
+noi bo,FOX,may,1159,63,1,0,1
+noi bo,FOX,may_khong_hau_to,1159,63,3,0,3
+noi bo,TET,goc,1163,195,9,4,13
+noi bo,TET,sua,1163,195,9,4,13
+noi bo,TET,sua_fox,1163,195,9,4,13
+noi bo,TET,may,1163,195,9,4,13
+noi bo,TET,may_khong_hau_to,1163,195,9,4,13
+noi bo,CIP,goc,1167,6,0,35,35
+noi bo,CIP,sua,1167,6,0,29,29
+noi bo,CIP,sua_fox,1167,6,0,29,29
+noi bo,CIP,may,1167,6,0,34,34
+noi bo,CIP,may_khong_hau_to,1167,6,1,28,29
+noi bo,NAL,goc,1167,28,7,20,27
+noi bo,NAL,sua,1167,28,7,20,27
+noi bo,NAL,sua_fox,1167,28,7,20,27
+noi bo,NAL,may,1167,28,7,19,26
+noi bo,NAL,may_khong_hau_to,1167,28,14,19,33
+noi bo,GEN,goc,1167,13,1,95,96
+noi bo,GEN,sua,1167,13,1,6,7
+noi bo,GEN,sua_fox,1167,13,1,6,7
+noi bo,GEN,may,1167,13,1,6,7
+noi bo,GEN,may_khong_hau_to,1167,13,1,6,7

@@ -1,0 +1,99 @@
+thuoc,thoi_ky,nhanh,cach,R,n,FN,FP,AP,sai
+AMP,cu,khac thoi ky,1 luat mot minh,97,454,11,0,,11
+AMP,cu,khac thoi ky,2 cong diem,97,454,11,0,,11
+AMP,cu,khac thoi ky,3 chi lat o nhay,97,454,11,0,,11
+AMP,cu,ngau nhien,1 luat mot minh,97,454,11,0,,11
+AMP,cu,ngau nhien,2 cong diem,97,454,11,1,,12
+AMP,cu,AP,1 luat mot minh,97,454,0,0,0.9108270130341977,0
+AMP,cu,AP,2 cong diem,97,454,0,0,0.9296896974082764,0
+AMP,moi,khac thoi ky,1 luat mot minh,102,713,1,2,,3
+AMP,moi,khac thoi ky,2 cong diem,102,713,1,3,,4
+AMP,moi,khac thoi ky,3 chi lat o nhay,102,713,1,2,,3
+AMP,moi,ngau nhien,1 luat mot minh,102,713,1,2,,3
+AMP,moi,ngau nhien,2 cong diem,102,713,2,2,,4
+AMP,moi,AP,1 luat mot minh,102,713,0,0,0.9723714946564964,0
+AMP,moi,AP,2 cong diem,102,713,0,0,0.9915687836821276,0
+AUG,cu,khac thoi ky,1 luat mot minh,27,414,2,0,,2
+AUG,cu,khac thoi ky,2 cong diem,27,414,2,0,,2
+AUG,cu,khac thoi ky,3 chi lat o nhay,27,414,2,0,,2
+AUG,cu,ngau nhien,1 luat mot minh,27,414,2,0,,2
+AUG,cu,ngau nhien,2 cong diem,27,414,2,0,,2
+AUG,cu,AP,1 luat mot minh,27,414,0,0,0.9307568438003221,0
+AUG,cu,AP,2 cong diem,27,414,0,0,0.9613142174432494,0
+AUG,moi,khac thoi ky,1 luat mot minh,44,685,2,0,,2
+AUG,moi,khac thoi ky,2 cong diem,44,685,4,0,,4
+AUG,moi,khac thoi ky,3 chi lat o nhay,44,685,2,0,,2
+AUG,moi,ngau nhien,1 luat mot minh,44,685,2,0,,2
+AUG,moi,ngau nhien,2 cong diem,44,685,3,0,,3
+AUG,moi,AP,1 luat mot minh,44,685,0,0,0.9574651625746516,0
+AUG,moi,AP,2 cong diem,44,685,0,0,0.9719874741475255,0
+AXO,cu,khac thoi ky,1 luat mot minh,26,454,0,1,,1
+AXO,cu,khac thoi ky,2 cong diem,26,454,0,1,,1
+AXO,cu,khac thoi ky,3 chi lat o nhay,26,454,0,1,,1
+AXO,cu,ngau nhien,1 luat mot minh,26,454,0,1,,1
+AXO,cu,ngau nhien,2 cong diem,26,454,1,1,,2
+AXO,cu,AP,1 luat mot minh,26,454,0,0,0.9629629629629629,0
+AXO,cu,AP,2 cong diem,26,454,0,0,0.9985754985754985,0
+AXO,moi,khac thoi ky,1 luat mot minh,45,713,1,0,,1
+AXO,moi,khac thoi ky,2 cong diem,45,713,2,0,,2
+AXO,moi,khac thoi ky,3 chi lat o nhay,45,713,1,1,,2
+AXO,moi,ngau nhien,1 luat mot minh,45,713,1,0,,1
+AXO,moi,ngau nhien,2 cong diem,45,713,2,0,,2
+AXO,moi,AP,1 luat mot minh,45,713,0,0,0.9791803023219573,0
+AXO,moi,AP,2 cong diem,45,713,0,0,0.9791803023219573,0
+CHL,cu,khac thoi ky,1 luat mot minh,49,450,2,0,,2
+CHL,cu,khac thoi ky,2 cong diem,49,450,2,0,,2
+CHL,cu,khac thoi ky,3 chi lat o nhay,49,450,2,1,,3
+CHL,cu,ngau nhien,1 luat mot minh,49,450,2,0,,2
+CHL,cu,ngau nhien,2 cong diem,49,450,2,0,,2
+CHL,cu,AP,1 luat mot minh,49,450,0,0,0.9636281179138322,0
+CHL,cu,AP,2 cong diem,49,450,0,0,0.9764926191950059,0
+CHL,moi,khac thoi ky,1 luat mot minh,66,706,1,0,,1
+CHL,moi,khac thoi ky,2 cong diem,66,706,1,0,,1
+CHL,moi,khac thoi ky,3 chi lat o nhay,66,706,1,4,,5
+CHL,moi,ngau nhien,1 luat mot minh,66,706,1,0,,1
+CHL,moi,ngau nhien,2 cong diem,66,706,1,0,,1
+CHL,moi,AP,1 luat mot minh,66,706,0,0,0.9862649154433857,0
+CHL,moi,AP,2 cong diem,66,706,0,0,0.9862956628513793,0
+FIS,cu,khac thoi ky,1 luat mot minh,100,454,6,2,,8
+FIS,cu,khac thoi ky,2 cong diem,100,454,6,2,,8
+FIS,cu,khac thoi ky,3 chi lat o nhay,100,454,6,2,,8
+FIS,cu,ngau nhien,1 luat mot minh,100,454,6,2,,8
+FIS,cu,ngau nhien,2 cong diem,100,454,6,2,,8
+FIS,cu,AP,1 luat mot minh,100,454,0,0,0.9336325256975035,0
+FIS,cu,AP,2 cong diem,100,454,0,0,0.9530283074895357,0
+FIS,moi,khac thoi ky,1 luat mot minh,107,713,1,3,,4
+FIS,moi,khac thoi ky,2 cong diem,107,713,1,3,,4
+FIS,moi,khac thoi ky,3 chi lat o nhay,107,713,1,3,,4
+FIS,moi,ngau nhien,1 luat mot minh,107,713,1,3,,4
+FIS,moi,ngau nhien,2 cong diem,107,713,1,3,,4
+FIS,moi,AP,1 luat mot minh,107,713,0,0,0.9647910180707165,0
+FIS,moi,AP,2 cong diem,107,713,0,0,0.9801471464011271,0
+FOX,cu,khac thoi ky,1 luat mot minh,21,449,0,0,,0
+FOX,cu,khac thoi ky,2 cong diem,21,449,0,0,,0
+FOX,cu,khac thoi ky,3 chi lat o nhay,21,449,0,3,,3
+FOX,cu,ngau nhien,1 luat mot minh,21,449,0,0,,0
+FOX,cu,ngau nhien,2 cong diem,21,449,0,0,,0
+FOX,cu,AP,1 luat mot minh,21,449,0,0,1.0,0
+FOX,cu,AP,2 cong diem,21,449,0,0,1.0,0
+FOX,moi,khac thoi ky,1 luat mot minh,42,710,1,0,,1
+FOX,moi,khac thoi ky,2 cong diem,42,710,3,0,,3
+FOX,moi,khac thoi ky,3 chi lat o nhay,42,710,1,0,,1
+FOX,moi,ngau nhien,1 luat mot minh,42,710,1,0,,1
+FOX,moi,ngau nhien,2 cong diem,42,710,2,0,,2
+FOX,moi,AP,1 luat mot minh,42,710,0,0,0.9775989268947015,0
+FOX,moi,AP,2 cong diem,42,710,0,0,0.9747503992854493,0
+TET,cu,khac thoi ky,1 luat mot minh,93,451,8,2,,10
+TET,cu,khac thoi ky,2 cong diem,93,451,8,2,,10
+TET,cu,khac thoi ky,3 chi lat o nhay,93,451,8,2,,10
+TET,cu,ngau nhien,1 luat mot minh,93,451,8,2,,10
+TET,cu,ngau nhien,2 cong diem,93,451,8,2,,10
+TET,cu,AP,1 luat mot minh,93,451,0,0,0.9107058539490238,0
+TET,cu,AP,2 cong diem,93,451,0,0,0.9410271375951959,0
+TET,moi,khac thoi ky,1 luat mot minh,102,712,1,2,,3
+TET,moi,khac thoi ky,2 cong diem,102,712,2,5,,7
+TET,moi,khac thoi ky,3 chi lat o nhay,102,712,1,5,,6
+TET,moi,ngau nhien,1 luat mot minh,102,712,1,2,,3
+TET,moi,ngau nhien,2 cong diem,102,712,1,2,,3
+TET,moi,AP,1 luat mot minh,102,712,0,0,0.9723734644943394,0
+TET,moi,AP,2 cong diem,102,712,0,0,0.9891357410136148,0

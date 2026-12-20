@@ -1,0 +1,169 @@
+thuoc,ho,r
+ampicillin,aac,0.2995169669348129
+ampicillin,aadA,0.37939090895749045
+ampicillin,ant,0.24484954840749812
+ampicillin,aph,0.23649759868083356
+ampicillin,blaCARB,0.017306836649361182
+ampicillin,blaCMY,0.4943815008912902
+ampicillin,blaCTX-M,0.09703004842068605
+ampicillin,blaFOX,0.03955321962024793
+ampicillin,blaHERA,0.19094795574797505
+ampicillin,blaTEM,0.7684826373775288
+ampicillin,cmlA,0.10483580450412965
+ampicillin,dfrA,0.049373833019049344
+ampicillin,floR,0.2877366315966994
+ampicillin,fosA,0.009522890702884135
+ampicillin,gyrA,0.08397366313023753
+ampicillin,lnu,0.03955321962024801
+ampicillin,mph,0.0559533946533276
+ampicillin,msr,0.03955321962024793
+ampicillin,qnr,-0.023398108363058653
+ampicillin,sul,0.3385573618402646
+ampicillin,tet,0.35286852597036766
+amoxicillin/clavulanic acid,aac,0.014378266701013068
+amoxicillin/clavulanic acid,aadA,0.05150583757492164
+amoxicillin/clavulanic acid,ant,0.11277116899097676
+amoxicillin/clavulanic acid,aph,0.30738737545480616
+amoxicillin/clavulanic acid,blaCARB,-0.011350041384277122
+amoxicillin/clavulanic acid,blaCMY,0.9255512833269866
+amoxicillin/clavulanic acid,blaCTX-M,-0.013905216002087495
+amoxicillin/clavulanic acid,blaFOX,0.0772233439932312
+amoxicillin/clavulanic acid,blaHERA,-0.038742890331812094
+amoxicillin/clavulanic acid,blaTEM,0.03840374017910257
+amoxicillin/clavulanic acid,cmlA,0.1401341449212616
+amoxicillin/clavulanic acid,dfrA,0.0830976643025873
+amoxicillin/clavulanic acid,floR,0.45244745781133144
+amoxicillin/clavulanic acid,fosA,0.0010873812077046225
+amoxicillin/clavulanic acid,gyrA,0.015609103261361676
+amoxicillin/clavulanic acid,lnu,-0.008023204570725318
+amoxicillin/clavulanic acid,mph,0.1092441483236677
+amoxicillin/clavulanic acid,msr,0.0772233439932312
+amoxicillin/clavulanic acid,qnr,0.007462356740116502
+amoxicillin/clavulanic acid,sul,0.26849002458761095
+amoxicillin/clavulanic acid,tet,0.12080588564865873
+ceftriaxone,aac,0.060744941460248635
+ceftriaxone,aadA,0.04717141769471574
+ceftriaxone,ant,0.030022385406343367
+ceftriaxone,aph,0.3498615450819672
+ceftriaxone,blaCARB,-0.011119390125230905
+ceftriaxone,blaCMY,0.9463970317652249
+ceftriaxone,blaCTX-M,0.17014250639328124
+ceftriaxone,blaFOX,0.07599907960565265
+ceftriaxone,blaHERA,-0.037946597166997706
+ceftriaxone,blaTEM,-0.0017757016434573488
+ceftriaxone,cmlA,0.13793038081060421
+ceftriaxone,dfrA,0.14678432405293185
+ceftriaxone,floR,0.5449688587493868
+ceftriaxone,fosA,-0.0001094353584730059
+ceftriaxone,gyrA,0.09005602415050201
+ceftriaxone,lnu,-0.007860247363693975
+ceftriaxone,mph,0.10751104592420715
+ceftriaxone,msr,0.07599907960565265
+ceftriaxone,qnr,0.007432167991299913
+ceftriaxone,sul,0.2806004526966723
+ceftriaxone,tet,0.1472543939331428
+chloramphenicol,aac,0.09610246149017505
+chloramphenicol,aadA,0.10902247751626515
+chloramphenicol,ant,0.08050538271879579
+chloramphenicol,aph,0.36165098353522146
+chloramphenicol,blaCARB,-0.006994099230988881
+chloramphenicol,blaCMY,0.5208387281868753
+chloramphenicol,blaCTX-M,0.2446858375414269
+chloramphenicol,blaFOX,-0.004944099364177879
+chloramphenicol,blaHERA,-0.023868238178045807
+chloramphenicol,blaTEM,0.05969619029447622
+chloramphenicol,cmlA,0.27229786706164943
+chloramphenicol,dfrA,0.2989055518486866
+chloramphenicol,floR,0.9681143810352004
+chloramphenicol,fosA,-0.019745977193524437
+chloramphenicol,gyrA,0.2244372641517025
+chloramphenicol,lnu,-0.004944099364177869
+chloramphenicol,mph,0.08186275236271144
+chloramphenicol,msr,-0.004944099364177879
+chloramphenicol,qnr,0.03049489405475817
+chloramphenicol,sul,0.46410077869252997
+chloramphenicol,tet,0.21914917345095214
+cefoxitin,aac,0.04545342434597109
+cefoxitin,aadA,0.014745911998273688
+cefoxitin,ant,0.01846257342637747
+cefoxitin,aph,0.31504762524478935
+cefoxitin,blaCARB,-0.01010649553831786
+cefoxitin,blaCMY,0.9238807515761591
+cefoxitin,blaCTX-M,-0.017525915248989356
+cefoxitin,blaFOX,0.08356593498985236
+cefoxitin,blaHERA,-0.0344898105499949
+cefoxitin,blaTEM,0.007207881402297145
+cefoxitin,cmlA,0.15279815046972614
+cefoxitin,dfrA,0.046521912892595524
+cefoxitin,floR,0.45030156683127026
+cefoxitin,fosA,0.0018805544785551913
+cefoxitin,gyrA,-0.029598151259076867
+cefoxitin,lnu,-0.00714423796545369
+cefoxitin,mph,0.11821537205426327
+cefoxitin,msr,0.08356593498985236
+cefoxitin,qnr,0.011888801042341562
+cefoxitin,sul,0.22377816301851103
+cefoxitin,tet,0.13900644106335197
+tetracycline,aac,0.16611408439264105
+tetracycline,aadA,0.1440078063580159
+tetracycline,ant,-0.028657742490226366
+tetracycline,aph,0.38769670408592133
+tetracycline,blaCARB,0.00262438288853368
+tetracycline,blaCMY,0.14168896477636567
+tetracycline,blaCTX-M,0.06464572609326512
+tetracycline,blaFOX,-0.022641780474433985
+tetracycline,blaHERA,0.11693435598089917
+tetracycline,blaTEM,0.29528150162907635
+tetracycline,cmlA,0.0698462673475924
+tetracycline,dfrA,0.05174971090832272
+tetracycline,floR,0.20865177062153342
+tetracycline,fosA,-0.05032792838475727
+tetracycline,gyrA,0.03753554939361099
+tetracycline,lnu,0.026352110952180038
+tetracycline,mph,0.0026243828885336965
+tetracycline,msr,-0.022641780474433985
+tetracycline,qnr,0.07469116659048765
+tetracycline,sul,0.12125233745272342
+tetracycline,tet,0.9700109842375846
+nalidixic acid,aac,0.0658044333036268
+nalidixic acid,aadA,0.12875611207037654
+nalidixic acid,ant,0.1476491931748558
+nalidixic acid,aph,0.054304868275507005
+nalidixic acid,blaCARB,-0.004074776168893267
+nalidixic acid,blaCMY,-0.01861341526456435
+nalidixic acid,blaCTX-M,0.5081491867278868
+nalidixic acid,blaFOX,-0.0028804421556575394
+nalidixic acid,blaHERA,-0.013905683192261226
+nalidixic acid,blaTEM,0.03517690021196579
+nalidixic acid,cmlA,-0.007634611635038253
+nalidixic acid,dfrA,0.25766406300306316
+nalidixic acid,floR,0.21735525851993226
+nalidixic acid,fosA,-0.010077523632392655
+nalidixic acid,gyrA,0.8581718237009639
+nalidixic acid,lnu,-0.00288044215565754
+nalidixic acid,mph,-0.004074776168893268
+nalidixic acid,msr,-0.0028804421556575394
+nalidixic acid,qnr,0.2150642318714314
+nalidixic acid,sul,0.18643429071366907
+nalidixic acid,tet,0.04538459005323198
+gentamicin,aac,0.8232016613775799
+gentamicin,aadA,0.8101520308087053
+gentamicin,ant,0.2497835488332427
+gentamicin,aph,0.11647207320759617
+gentamicin,blaCARB,-0.014666636747776766
+gentamicin,blaCMY,0.0608300910710601
+gentamicin,blaCTX-M,0.002334738478393373
+gentamicin,blaFOX,-0.01036778390246806
+gentamicin,blaHERA,0.20654840017509749
+gentamicin,blaTEM,0.41139529681160614
+gentamicin,cmlA,0.1525344149839344
+gentamicin,dfrA,0.013360225052737044
+gentamicin,floR,0.0712226011644438
+gentamicin,fosA,0.22384607633784814
+gentamicin,gyrA,0.006701534349381531
+gentamicin,lnu,-0.01036778390246807
+gentamicin,mph,-0.014666636747776771
+gentamicin,msr,-0.01036778390246806
+gentamicin,qnr,-0.029385952269199857
+gentamicin,sul,0.5614691567774751
+gentamicin,tet,0.16682713442232688

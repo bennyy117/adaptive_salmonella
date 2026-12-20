@@ -1,0 +1,9 @@
+{
+  "0,0150": "vach HAL4", "0,05": "vach HAL1, HAL2, HAL11", "0,02": "vach HAL5, HAL7, HAL8",
+  "0,03": "vach HAL10", "0,80": "nguong kappa viet truoc", "10": "vach HAL6",
+  "80": "do tin", "75": "do tin", "70": "do tin", "65": "do tin", "85": "do tin", "60": "do tin",
+  "30": "so ho dac trung cua duong ong (X)", "631": "so ca khang cua cohort, dot HAK, nhan cu",
+  "16": "dot HAJ: duong ong bat 16 tren 24 ca thieu co che trong cohort",
+  "256": "muc doc sulfisoxazole '> 256'", "0,06": "diem gay nhay ciprofloxacin luu trong chay_hc.CLSI",
+  "91": "dem", "11": "so du doan", "20": "so quan sat do chinh xac toi thieu moi o", "28": "con so sai trong QUY_TAC_ALLELE_HAL.md, da dinh chinh thanh 27"
+}

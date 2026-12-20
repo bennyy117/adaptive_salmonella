@@ -1,0 +1,15 @@
+23:46:13 bat dau hang doi
+23:46:13 chay cl_fox
+23:46:13 chay cm_chl
+23:46:13 chay cm_fox
+23:46:13 chay cm_axo
+23:46:13 chay cl7
+00:05:53 xong cm_axo, ma thoat 0
+00:05:53 chay ct_a
+00:17:13 xong cl_fox, ma thoat 0
+00:17:13 chay cf7
+00:30:05 bo dieu phoi thu hai bat dau (thay bo dau); chay ct_b ngay
+15:11:44 CL hat 7 xong (theo tep), chay cv
+15:12:44 xong cv, ma thoat 0
+15:22:24 xong ct_b, ma thoat 0
+15:22:44 bo dieu phoi thu hai xong

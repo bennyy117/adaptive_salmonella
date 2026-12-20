@@ -1,0 +1,19 @@
+============================== phan bo khoang cach (lan nhan doi) cua cap lech nhan trong du lieu
+thuoc  cap_lech_co_nhan  ti_le_tu_2_lan  cap_lech_co_trung_gian  ti_le_tu_2_lan_tg
+  AMP             10836          1.0000                       0                NaN
+  AUG               923          1.0000                    1219             0.7449
+  AXO               914          1.0000                       0                NaN
+  CHL              1820          1.0000                    6364             0.4474
+  FIS              6369          0.9967                       0                NaN
+  FOX               913          1.0000                     967             0.9411
+  TET              8131          1.0000                    3644             0.0099
+
+gop: 29906 cap lech nhan co nhan, ti le cach nhau tu 2 lan nhan doi tro len: 0.9993
+============================== mo hinh nhieu +-1 lan nhan doi
+  p = 0.025: trong cac cap lech nhan do nhieu, ti le cach nhau tu 2 lan nhan doi = 0.0256
+  p = 0.050: trong cac cap lech nhan do nhieu, ti le cach nhau tu 2 lan nhan doi = 0.0526
+  p = 0.100: trong cac cap lech nhan do nhieu, ti le cach nhau tu 2 lan nhan doi = 0.1111
+  p = 0.150: trong cac cap lech nhan do nhieu, ti le cach nhau tu 2 lan nhan doi = 0.1765
+
+quan sat: 0.9993. Nhieu do +-1 lan nhan doi, ke ca o muc p = 0,15 (chi 70 phan tram do lap lai dung bac),
+chi tao ra mot phan nho cap lech cach nhau tu hai lan nhan doi.

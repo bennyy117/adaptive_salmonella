@@ -1,0 +1,7 @@
+scheme,config,mean_delta_ap_tie_aware,drugs_clear_of_zero,drugs_with_fewer_true_positives,total_tp,total_tp_baseline,passes_rule_53
+L150v,N1_lr_pairs,-0.001064064963558864,1,5,508,529,False
+L150v,N2_forest,-0.00032161555308798386,0,1,528,529,False
+L150v,N3_boost,-0.008344525518660429,0,2,525,529,False
+R150,N1_lr_pairs,-0.002869961490803008,0,5,532,556,False
+R150,N2_forest,0.001223389610656156,1,1,557,556,False
+R150,N3_boost,0.0002026412928251009,0,0,558,556,False

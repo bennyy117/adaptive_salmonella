@@ -1,0 +1,68 @@
+bo_gen,nhom,thuoc,trang_thai,ho_tim_thay,do_phu,doc,ho_trong_luat,khong_allele
+GCA_006132935.1_PDT000232672.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_007042725.1_PDT000232683.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_006133735.1_PDT000232859.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010134855.1_PDT000275496.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010134955.1_PDT000275520.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010176895.1_PDT000280956.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010178175.1_PDT000281685.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_007480505.1_PDT000283282.2,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010449795.1_PDT000650954.1,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010462165.1_PDT000657028.1,bo_sot,AMP,vang,,0.0,0,,True
+GCA_010729975.1_PDT000658568.1,bo_sot,AMP,vang,,0.0,0,,True
+GCA_011203135.1_PDT000671081.1,bo_sot,AMP,vang,,0.0,0,,True
+GCA_009280255.1_PDT000195197.2,bo_sot,AUG,co mat,blaPSE,1.6022,157,,False
+GCA_008433925.1_PDT000220838.2,bo_sot,AUG,co mat,blaPSE,2.583,321,,False
+GCA_006502515.1_PDT000247424.2,bo_sot,AUG,co mat,blaPSE,1.4868,191,,False
+GCA_016301685.1_PDT000382072.1,bo_sot,AUG,co mat,blaPSE,18.6578,1953,,False
+GCA_010462165.1_PDT000657028.1,bo_sot,AUG,vang,,0.0,0,,True
+GCA_010462165.1_PDT000657028.1,bo_sot,AXO,vang,,0.0,0,,True
+GCA_010176895.1_PDT000280956.2,bo_sot,CHL,vang,,0.0,0,,True
+GCA_010791675.1_PDT000651276.1,bo_sot,CHL,vang,,0.0,0,,False
+GCA_010462165.1_PDT000657028.1,bo_sot,CHL,vang,,0.0,0,,True
+GCA_007046125.1_PDT000234129.2,bo_sot,FIS,vang,,0.0,0,,True
+GCA_006258735.1_PDT000280513.2,bo_sot,FIS,vang,,0.0,0,,True
+GCA_010176895.1_PDT000280956.2,bo_sot,FIS,vang,,0.0,0,,True
+GCA_010178175.1_PDT000281685.2,bo_sot,FIS,vang,,0.0,0,,True
+GCA_007480505.1_PDT000283282.2,bo_sot,FIS,vang,,0.0,0,,True
+GCA_010462165.1_PDT000657028.1,bo_sot,FIS,vang,,0.0,0,,True
+GCA_010841385.1_PDT000663444.1,bo_sot,FIS,vang,,0.0,0,,True
+GCA_010462165.1_PDT000657028.1,bo_sot,FOX,vang,,0.0,0,,True
+GCA_006132935.1_PDT000232672.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_007042725.1_PDT000232683.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_006133735.1_PDT000232859.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_007046165.1_PDT000234124.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_006258735.1_PDT000280513.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_010176895.1_PDT000280956.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_010178175.1_PDT000281685.2,bo_sot,TET,vang,,0.0,0,,True
+GCA_010462165.1_PDT000657028.1,bo_sot,TET,vang,,0.0,0,,True
+GCA_010841385.1_PDT000663444.1,bo_sot,TET,vang,,0.0,0,,True
+GCA_009178985.1_PDT000198293.2,dung_khang,AMP,co mat,blaPSE,1.3849,179,blaCARB,False
+GCA_005416075.1_PDT000388550.1,dung_khang,AMP,co mat,blaCMY,1.0458,134,blaCMY,False
+GCA_006309445.1_PDT000275484.2,dung_khang,AMP,co mat,blaCMY,1.3385,221,blaCMY,False
+GCA_011357145.1_PDT000671082.1,dung_khang,AMP,co mat,blaTEM,2.6074,334,blaTEM/blaCMY,False
+GCA_005915125.1_PDT000504812.1,dung_khang,CHL,co mat,catA1,1.1927,106,cat,False
+GCA_005416575.1_PDT000390384.1,dung_khang,AMP,co mat,blaTEM,1.2717,143,blaTEM,False
+GCA_006064955.1_PDT000223297.2,dung_khang,AMP,co mat,blaCMY,0.8301,101,blaCMY,False
+GCA_010477245.1_PDT000639765.1,dung_khang,AMP,co mat,blaPSE,1.3161,178,blaCARB,False
+GCA_003767445.1_PDT000400730.1,dung_khang,AMP,co mat,blaCMY,2.1908,192,blaCMY,False
+GCA_011235835.1_PDT000672864.1,dung_khang,AMP,co mat,blaCMY,1.0495,177,blaCMY,False
+GCA_007560345.1_PDT000289751.2,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_007044985.1_PDT000233598.2,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_022640595.1_PDT001270906.1,sinh_doi_khong_khang,FIS,vang,,0.0,0,,True
+GCA_011282585.1_PDT000673650.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_019726055.1_PDT001115226.1,sinh_doi_khong_khang,FIS,vang,,0.0,0,,True
+GCA_007480445.1_PDT000283293.2,sinh_doi_khong_khang,TET,vang,,0.0,0,,True
+GCA_010804725.1_PDT000658574.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_011270415.1_PDT000669789.1,sinh_doi_khong_khang,AUG,co mat,blaPSE,1.0071,127,,False
+GCA_013733785.1_PDT000762770.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_008553195.1_PDT000227227.2,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_008181845.1_PDT000573119.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_010730765.1_PDT000658713.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_014996745.1_PDT000863970.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_010525875.1_PDT000660793.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_005583255.1_PDT000465557.1,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_010706755.1_PDT000655963.1,sinh_doi_khong_khang,CHL,vang,,0.0,0,,False
+GCA_006710985.1_PDT000330187.1,sinh_doi_khong_khang,FIS,vang,,0.0,0,,True
+GCA_008488745.1_PDT000232847.2,sinh_doi_khong_khang,AMP,vang,,0.0,0,,True
+GCA_006309185.1_PDT000275165.2,sinh_doi_khong_khang,AUG,co mat,blaPSE,1.2559,71,,False

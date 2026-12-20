@@ -1,0 +1,14 @@
+1167 bo gen | 4073 cot trong dai | cu 454 | moi 713 | hat 40 toi 49
+  xong L2 sau 133 giay
+  xong L1 sau 187 giay
+ghi ai_aj_ai_rows_40_50.csv: 140 dong | tong thoi gian 187 giay
+so bo gen thoi ky cu trung binh trong tap huan luyen cua nhanh cat co, theo thuoc:
+       n_tr_vuot  n_cu_trong_huan_cat
+thuoc                                
+AMP        713.0                240.5
+AUG        685.0                221.4
+AXO        713.0                240.5
+CHL        706.0                237.5
+FIS        713.0                240.5
+FOX        710.0                238.9
+TET        712.0                238.9

@@ -1,0 +1,50 @@
+[nap] 1167 bo gen | accessory (1167, 18125) dtype uint8 | dai 1..99%: 4073 cot | ho gene (1167, 30)
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+150 cum K150 | 300 cum K300 | cum K150 lon nhat 411 bo gen | so cum K150 chi co 1 bo gen: 111
+============================== R1 va R2 (cung dong so voi part_r: accessory, K150, K300, ho gene)
+  accessory 4.073 cot: bo sot tb 7 thuoc | ngau nhien cu 0.1726 moi 0.1674 | khac thoi ky cu 0.3229 moi 0.1681 | gop FN/R: ngau nhien cu 61/413, ngau nhien moi 83/508, khac thoi ky cu 109/413, khac thoi ky moi 84/508
+  chi dong K150: bo sot tb 7 thuoc | ngau nhien cu 0.5220 moi 0.5425 | khac thoi ky cu 0.3893 moi 0.7109 | gop FN/R: ngau nhien cu 183/413, ngau nhien moi 252/508, khac thoi ky cu 160/413, khac thoi ky moi 309/508
+  chi dong K300: bo sot tb 7 thuoc | ngau nhien cu 0.5633 moi 0.5214 | khac thoi ky cu 0.6573 moi 0.6620 | gop FN/R: ngau nhien cu 208/413, ngau nhien moi 264/508, khac thoi ky cu 249/413, khac thoi ky moi 325/508
+  ho gene 30 cot: bo sot tb 7 thuoc | ngau nhien cu 0.0648 moi 0.0469 | khac thoi ky cu 0.0751 moi 0.0855 | gop FN/R: ngau nhien cu 33/413, ngau nhien moi 20/508, khac thoi ky cu 39/413, khac thoi ky moi 32/508
+R1: accessory 0.1700 | chi dong K150 0.5323 | chenh 0.3622 -> TRUOT (ban goc 0.1700, 0.5323, TRUOT)
+R2: khoang cach cu, accessory +0.1503 | chi dong -0.1327 -> TRUOT (ban goc +0.1503, -0.1327, TRUOT)
+   [38 giay]
+============================== R3 dong mang khang co thay giua hai thoi ky khong
+  K150: AMP 0.1237 AUG 0.1111 AXO 0.1154 CHL 0.1429 FIS 0.1700 FOX 0.1429 TET 0.1828 | tb 4 thuoc khong chenh 0.1281 -> TRUOT | tb 7 thuoc 0.1412
+  K300: AMP 0.2784 AUG 0.2963 AXO 0.3077 CHL 0.2449 FIS 0.3500 FOX 0.3333 TET 0.3441 | tb 4 thuoc khong chenh 0.2956 -> dat | tb 7 thuoc 0.3078
+  ban goc: K150 0.1281 TRUOT (phep kiem chot truoc), K300 0.2956
+============================== T1, T2: 'giu lai' cua 20 dau chon o thoi ky moi
+  accessory AMP: phi_moi 0.5714 phi_cu 0.3907 giu_lai 0.6838 doi_chung 0.8887 | so cot hoa voi cot thu 20: 5 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory AUG: phi_moi 0.8579 phi_cu 0.7227 giu_lai 0.8423 doi_chung 0.9557 | so cot hoa voi cot thu 20: 20 | so cot co phi khac 0 o thoi ky moi: 4035
+  accessory AXO: phi_moi 0.8486 phi_cu 0.7318 giu_lai 0.8624 doi_chung 0.9219 | so cot hoa voi cot thu 20: 20 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory CHL: phi_moi 0.6610 phi_cu 0.3519 giu_lai 0.5324 doi_chung 0.9153 | so cot hoa voi cot thu 20: 20 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory FIS: phi_moi 0.6009 phi_cu 0.4832 giu_lai 0.8041 doi_chung 0.9417 | so cot hoa voi cot thu 20: 31 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory FOX: phi_moi 0.8780 phi_cu 0.7789 giu_lai 0.8871 doi_chung 0.9885 | so cot hoa voi cot thu 20: 20 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory TET: phi_moi 0.5959 phi_cu 0.4928 giu_lai 0.8270 doi_chung 0.9806 | so cot hoa voi cot thu 20: 31 | so cot co phi khac 0 o thoi ky moi: 4071
+  accessory: giu lai tb 0.7770 | doi chung 0.9418 | ti so tb 0.8232
+  ho gene AMP: phi_moi 0.3200 phi_cu 0.2800 giu_lai 0.8751 doi_chung 0.9753 | so cot hoa voi cot thu 20: 1 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene AUG: phi_moi 0.2402 phi_cu 0.1625 giu_lai 0.6765 doi_chung 0.9766 | so cot hoa voi cot thu 20: 2 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene AXO: phi_moi 0.2399 phi_cu 0.1447 giu_lai 0.6034 doi_chung 1.0043 | so cot hoa voi cot thu 20: 1 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene CHL: phi_moi 0.3034 phi_cu 0.2931 giu_lai 0.9661 doi_chung 0.9837 | so cot hoa voi cot thu 20: 1 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene FIS: phi_moi 0.3385 phi_cu 0.3127 giu_lai 0.9236 doi_chung 0.9166 | so cot hoa voi cot thu 20: 6 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene FOX: phi_moi 0.2152 phi_cu 0.1316 giu_lai 0.6117 doi_chung 0.9936 | so cot hoa voi cot thu 20: 2 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene TET: phi_moi 0.3092 phi_cu 0.3045 giu_lai 0.9847 doi_chung 0.9936 | so cot hoa voi cot thu 20: 5 | so cot co phi khac 0 o thoi ky moi: 23
+  ho gene: giu lai tb 0.8059 | doi chung 0.9777 | ti so tb 0.8267
+T1: accessory giu lai 0.7770 -> TRUOT (ban goc 0.7770 TRUOT)
+T2: ho gene giu lai 0.8059 -> dat (ban goc 0.8059 dat)
+   [48 giay]
+============================== T1, T2: khoang bootstrap (chot truoc T doi phai bao; lay mau lai bo gen trong tung thoi ky, chon lai 20 cot moi lan)
+  ho gene: giu lai, bootstrap 1000 lan: trung vi 0.8276 | 95% [0.7506; 0.9117] | ti le mau bootstrap >= 0.8: 0.735
+   [50 giay]
+  accessory: giu lai, bootstrap 100 lan: trung vi 0.7596 | 95% [0.6783; 0.8447] | ti le mau bootstrap >= 0.5: 1.000
+   [102 giay]
+============================== T3 tan suat cua 20 dau accessory trong nhom khang
+  AMP: trung vi moi 0.3873 | cu 0.2474 | thap hon o cu: True
+  AUG: trung vi moi 0.7955 | cu 0.6296 | thap hon o cu: True
+  AXO: trung vi moi 0.7778 | cu 0.6538 | thap hon o cu: True
+  CHL: trung vi moi 0.5152 | cu 0.1837 | thap hon o cu: True
+  FIS: trung vi moi 0.3925 | cu 0.2400 | thap hon o cu: True
+  FOX: trung vi moi 0.8333 | cu 0.7143 | thap hon o cu: True
+  TET: trung vi moi 0.4902 | cu 0.3011 | thap hon o cu: True
+T3: 7 tren 7 thuoc -> dat (ban goc 7, dat)
+   [102 giay]

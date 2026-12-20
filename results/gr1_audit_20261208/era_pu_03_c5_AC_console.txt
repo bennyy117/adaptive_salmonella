@@ -1,0 +1,60 @@
+[nap] 1167 bo gen | accessory (1167, 18125) dtype uint8 | dai 1..99%: 4073 cot | ho gene (1167, 30)
+[nap] thoi ky cu (<=2016): 454 | moi: 713 | nam: {2015: 217, 2016: 237, 2017: 118, 2018: 165, 2019: 135, 2020: 144, 2021: 102, 2022: 49}
+cac phan chay lan nay: AC
+============================== A. dung lai trinh tu rut so cua part_u (mot dong so default_rng(20261208) chay xuyen ca luoi)
+  L2, C=1     cu : R 413 | ngau nhien FN 61 FP 24 bo sot 0.1477 F1 0.8923 | khac thoi ky FN 109 FP 19 bo sot 0.2639 F1 0.8261 | khoang cach +0.1162 | cot khac 0 tb 4065.9 [4071, 4035, 4071, 4071, 4071, 4071, 4071] | cot khac 0 trong CV tb 4072.5
+  L2, C=1     moi: R 508 | ngau nhien FN 83 FP 47 bo sot 0.1634 F1 0.8673 | khac thoi ky FN 84 FP 87 bo sot 0.1654 F1 0.8322 | khoang cach +0.0020 | cot khac 0 tb 3905.6 [3911, 3897, 3911, 3899, 3911, 3899, 3911] | cot khac 0 trong CV tb 4072.5
+   [18 giay]
+  L1, C=1     cu : R 413 | ngau nhien FN 43 FP 11 bo sot 0.1041 F1 0.9320 | khac thoi ky FN 52 FP 8 bo sot 0.1259 F1 0.9233 | khoang cach +0.0218 | cot khac 0 tb 59.6 [77, 47, 43, 60, 85, 54, 51] | cot khac 0 trong CV tb 77.2
+  L1, C=1     moi: R 508 | ngau nhien FN 56 FP 17 bo sot 0.1102 F1 0.9253 | khac thoi ky FN 83 FP 31 bo sot 0.1634 F1 0.8817 | khoang cach +0.0531 | cot khac 0 tb 51.3 [76, 35, 16, 43, 77, 37, 75] | cot khac 0 trong CV tb 77.2
+   [24 giay]
+  L1, C=0,1   cu : R 413 | ngau nhien FN 92 FP 19 bo sot 0.2228 F1 0.8526 | khac thoi ky FN 128 FP 16 bo sot 0.3099 F1 0.7983 | khoang cach +0.0872 | cot khac 0 tb 14.4 [17, 6, 9, 25, 19, 5, 20] | cot khac 0 trong CV tb 15.6
+  L1, C=0,1   moi: R 508 | ngau nhien FN 102 FP 24 bo sot 0.2008 F1 0.8657 | khac thoi ky FN 159 FP 46 bo sot 0.3130 F1 0.7730 | khoang cach +0.1122 | cot khac 0 tb 12.0 [12, 11, 11, 14, 11, 13, 12] | cot khac 0 trong CV tb 15.6
+   [30 giay]
+  L1, C=0,03  cu : R 413 | ngau nhien FN 191 FP 40 bo sot 0.4625 F1 0.6578 | khac thoi ky FN 268 FP 18 bo sot 0.6489 F1 0.5035 | khoang cach +0.1864 | cot khac 0 tb 4.0 [3, 3, 6, 7, 2, 3, 4] | cot khac 0 trong CV tb 5.7
+  L1, C=0,03  moi: R 508 | ngau nhien FN 195 FP 59 bo sot 0.3839 F1 0.7114 | khac thoi ky FN 282 FP 68 bo sot 0.5551 F1 0.5636 | khoang cach +0.1713 | cot khac 0 tb 4.3 [2, 6, 6, 8, 2, 4, 2] | cot khac 0 trong CV tb 5.7
+   [36 giay]
+  L1, C=0,01  cu : R 413 | ngau nhien FN 193 FP 54 bo sot 0.4673 F1 0.6405 | khac thoi ky FN 264 FP 28 bo sot 0.6392 F1 0.5051 | khoang cach +0.1719 | cot khac 0 tb 2.3 [2, 1, 3, 6, 1, 1, 2] | cot khac 0 trong CV tb 2.8
+  L1, C=0,01  moi: R 508 | ngau nhien FN 194 FP 113 bo sot 0.3819 F1 0.6717 | khac thoi ky FN 232 FP 141 bo sot 0.4567 F1 0.5968 | khoang cach +0.0748 | cot khac 0 tb 3.0 [1, 4, 4, 6, 1, 4, 1] | cot khac 0 trong CV tb 2.8
+   [44 giay]
+  console ban goc (part_u_console.txt, 02:51): L2 cu 0.1477/0.2639 FP 24/19 cot 4066 | L1 C=1 cu 0.1041/0.1259 FP 11/8 F1 kt 0.9233 cot 60
+     L1 C=1 moi 0.1102/0.1634 FP 17/31 F1 kt 0.8817 cot 51 | L1 C=0,1 cu 0.2228/0.3099 | L1 C=0,03 cu 0.4625/0.6489 | L1 C=0,01 cu 0.4673/0.6392
+  bang trong SUMMARY_VI.md muc 11: L1 C=1 cu 0,1041/0,1259 F1 0,9245 cot 60, 'bao nham 7 o' | moi 0,1102/0,1614 +0,0512 F1 0,8838 cot 47
+     L1 C=0,1 cu 0,2252/0,3075 F1 0,8000 | L1 C=0,03 cu 0,4576/0,5254 F1 0,6144 | L1 C=0,01 cu 0,4770/0,6828 F1 0,4596
+  F1 khac thoi ky cua L1 neu FP = 7: 0.9245 | neu FP = 8: 0.9233
+============================== C. nhanh khac thoi ky cua L1, C=1: phu thuoc random_state va tol cua liblinear
+  tol 0.0001, random_state 0..9 -> (FN cu, FP cu, cot cu, FN moi, FP moi, cot moi):
+     [(52, 8, 59.6, 83, 31, 51.3), (55, 7, 61.3, 85, 32, 49.6), (52, 8, 61.9, 80, 32, 49.6), (53, 7, 62.1, 86, 32, 47.0), (54, 7, 60.9, 82, 32, 52.3), (55, 7, 61.4, 80, 32, 49.0), (55, 7, 60.1, 78, 30, 50.9), (56, 7, 62.4, 83, 32, 49.1), (53, 8, 58.9, 83, 32, 51.3), (57, 8, 62.1, 82, 29, 49.3)]
+     FN cu 52..57 | FP cu 7..8 | cot cu 58.9..62.4 | FN moi 78..86 | FP moi 29..32 | cot moi 47.0..52.3
+   [63 giay]
+  tol 1e-06, random_state 0..4 -> (FN cu, FP cu, cot cu, FN moi, FP moi, cot moi):
+     [(50, 8, 44.7, 84, 32, 38.9), (50, 8, 45.1, 86, 32, 39.0), (50, 8, 44.1, 83, 32, 38.6), (50, 8, 45.1, 87, 32, 38.7), (50, 8, 44.1, 83, 32, 38.9)]
+     FN cu 50..50 | FP cu 8..8 | cot cu 44.1..45.1 | FN moi 83..87 | FP moi 32..32 | cot moi 38.6..39.0
+   [74 giay]
+  tol 1e-08, random_state 0..1 -> (FN cu, FP cu, cot cu, FN moi, FP moi, cot moi):
+     [(50, 8, 46.7, 83, 32, 38.4), (50, 8, 46.0, 85, 32, 38.4)]
+     FN cu 50..50 | FP cu 8..8 | cot cu 46.0..46.7 | FN moi 83..85 | FP moi 32..32 | cot moi 38.4..38.4
+   [80 giay]
+  cac o bao nham cua L1 (random_state=0, tol mac dinh) khi kiem tren thoi ky cu:
+    AMP GCA_006310785.1_PDT000279457.2 nam 2015 diem 0.8938 | Concl goc S MIC 1 | luat goi khang False
+    AMP GCA_010164525.1_PDT000278927.2 nam 2015 diem 0.9278 | Concl goc S MIC 1 | luat goi khang False
+    CHL GCA_011341605.1_PDT000673384.1 nam 2016 diem 0.9831 | Concl goc S MIC 8 | luat goi khang False
+    FIS GCA_006310785.1_PDT000279457.2 nam 2015 diem 0.7496 | Concl goc S MIC 32 | luat goi khang False
+    FIS GCA_010809905.1_PDT000660788.1 nam 2016 diem 0.5702 | Concl goc S MIC 32 | luat goi khang False
+    FIS GCA_011341305.1_PDT000672755.1 nam 2016 diem 0.9670 | Concl goc S MIC 32 | luat goi khang False
+    TET GCA_011209365.1_PDT000672878.1 nam 2016 diem 0.6387 | Concl goc S MIC 4 | luat goi khang True
+    TET GCA_011219865.1_PDT000669545.1 nam 2016 diem 0.6293 | Concl goc S MIC 4 | luat goi khang True
+  cac o cua L1 co diem trong [0,45; 0,55] khi kiem tren thoi ky cu (o de lat):
+    AMP GCA_006722665.1_PDT000353990.1 y 1 diem 0.5479
+    CHL GCA_006722665.1_PDT000353990.1 y 1 diem 0.4628
+    FIS GCA_006137575.1_PDT000234690.2 y 1 diem 0.4600
+    FIS GCA_006188105.1_PDT000278909.2 y 1 diem 0.4600
+    FIS GCA_010490055.1_PDT000652731.1 y 1 diem 0.4726
+    FIS GCA_010571865.1_PDT000641484.1 y 1 diem 0.5479
+    FIS GCA_010823805.1_PDT000641478.1 y 1 diem 0.5479
+    FIS GCA_011269765.1_PDT000669345.1 y 1 diem 0.4973
+    TET GCA_006137575.1_PDT000234690.2 y 1 diem 0.5168
+    TET GCA_006188105.1_PDT000278909.2 y 1 diem 0.5168
+    TET GCA_010450535.1_PDT000650795.1 y 1 diem 0.5262
+    TET GCA_010847565.1_PDT000663434.1 y 1 diem 0.5394
+   [80 giay]

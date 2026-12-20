@@ -1,0 +1,7 @@
+===== why some drugs need 5 columns and some need 500 =====
+drug  n_pos  n_alleles_needed                           alleles  explained  worst_best_single_coverage  ap_k5  ap_k500
+ AMP    199                 4 floR blaTEM-1B blaCMY-2 blaCARB-2     0.9347                      0.4953 0.2391   0.9116
+ AUG    139                 2                blaCARB-2 blaCMY-2     0.9640                      0.9848 0.5317   0.9413
+ AXO     71                 1                          blaCMY-2     0.9296                      0.9848 0.9236   0.9635
+ CHL    126                 1                              floR     0.8492                      0.4953 0.3112   0.8504
+ FOX     71                 1                          blaCMY-2     0.9296                      0.9848 0.9243   0.9523

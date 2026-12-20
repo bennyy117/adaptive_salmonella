@@ -1,0 +1,36 @@
+ nam  kho  du_kho    o  o_sai_co_dinh  o_sai_cap_nhat
+1974    4   False    4              0               0
+1979    6   False    4              0               0
+1981    7   False   12              2               2
+1992   11   False    4              1               1
+1995   13   False    4              0               0
+2002   15   False  120              0               0
+2003   54    True  226              2               2
+2004  116    True  209              5               5
+2005  158    True  270             12              12
+2006  218    True  360              2               2
+2007  295    True  470              6               6
+2008  398    True  413             14              14
+2009  523    True  671             13              11
+2010  687    True  307              4               3
+2011  772    True  551             12              10
+2012  902    True  680             13              12
+2013 1076    True 1072              6               6
+2014 1327    True  782              1               1
+2015 1497    True 1279              5               5
+2016 1793    True   52              0               0
+2017 1944    True  210              2               2
+2018 2034    True   39              0               0
+2021 2155    True    3              0               0
+
+gop: 7742 o | danh muc co dinh 100 o sai | danh muc cap nhat hang nam 94 o sai
+so nam kho du de soat: 17 tren 23
+so cap (thuoc, ho gene) khac nhau: 1, trong do 1 cap hiem (kho mang duoi 20 bo gen)
+ nam thuoc ho_gene                   o_dau  so_bo_gen_kho_mang
+2009   AXO blaHERA chi danh muc co dinh co                  17
+so nam ma danh muc cap nhat cho it o sai hon: 4
+============================== cham du doan
+ET1 (tin 55): DAT | cap nhat 94 o sai so voi co dinh 100
+ET2 (tin 55): DAT | 1 cap khac nhau, can duoi 15
+ET3 (tin 60): DAT | 1 tren 1 cap la cap hiem
+ET4 (tin 50): DAT | 4 nam danh muc cap nhat tot hon

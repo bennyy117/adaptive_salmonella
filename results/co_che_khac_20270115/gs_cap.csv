@@ -1,0 +1,290 @@
+thuoc,yeu_to,khang_co,khang,nhay_co,nhay,ti_le_khang,ti_le_nhay,p,vuot
+TET,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein,5,19,105,1226,0.2631578947368421,0.08564437194127243,0.0208981858171817,False
+AMP,Transcriptional regulator of catabolic arginine decarboxylase (adiA),7,11,822,1587,0.6363636363636364,0.5179584120982986,0.3176738232998269,False
+AXO,Transcriptional regulator of catabolic arginine decarboxylase (adiA),6,8,981,1603,0.75,0.6119775421085465,0.3419279541870896,False
+TET,Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK,19,19,1168,1226,1.0,0.9526916802610114,0.40123739244007817,False
+TET,Multidrug efflux pump EmrD (of MFS type),14,19,845,1226,0.7368421052631579,0.6892332789559543,0.4349165619100384,False
+TET,Spermidine export protein MdtI,19,19,1174,1226,1.0,0.9575856443719413,0.4419001285315831,False
+TET,Spermidine export protein MdtJ,19,19,1174,1226,1.0,0.9575856443719413,0.4419001285315831,False
+TET,D-alanine--D-alanine ligase (EC 6.3.2.4),19,19,1174,1226,1.0,0.9575856443719413,0.4419001285315831,False
+TET,Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129),19,19,1175,1226,1.0,0.9584013050570962,0.44904574763124294,False
+TET,Carbon storage regulator,19,19,1175,1226,1.0,0.9584013050570962,0.44904574763124294,False
+TET,Transcriptional regulator of catabolic arginine decarboxylase (adiA),12,19,730,1226,0.631578947368421,0.5954323001631321,0.47297280913224266,False
+AMP,Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK,11,11,1520,1587,1.0,0.9577819785759294,0.6233407099648605,False
+AMP,D-alanine--D-alanine ligase (EC 6.3.2.4),11,11,1529,1587,1.0,0.9634530560806553,0.6649942948028241,False
+AMP,Spermidine export protein MdtJ,11,11,1530,1587,1.0,0.9640831758034026,0.6697752995367006,False
+AMP,Spermidine export protein MdtI,11,11,1530,1587,1.0,0.9640831758034026,0.6697752995367006,False
+AMP,Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129),11,11,1531,1587,1.0,0.9647132955261499,0.6745875322570818,False
+AMP,Carbon storage regulator,11,11,1531,1587,1.0,0.9647132955261499,0.6745875322570818,False
+FIS,Transcriptional regulator of catabolic arginine decarboxylase (adiA),6,11,819,1442,0.5454545454545454,0.5679611650485437,0.6785905575399243,False
+AMP,Multidrug efflux pump EmrD (of MFS type),8,11,1179,1587,0.7272727272727273,0.7429111531190926,0.6936884863586634,False
+TET,MbtH-like NRPS chaperone => YbdZ,13,19,873,1226,0.6842105263157895,0.7120717781402937,0.7073115377757231,False
+TET,UDP-4-amino-4-deoxy-L-arabinose formyltransferase (EC 2.1.2.13) / UDP-glucuronic acid oxidase (UDP-4-keto-hexauronic acid decarboxylating) (EC 1.1.1.305),16,19,1061,1226,0.8421052631578947,0.865415986949429,0.7523850720172934,False
+AMP,Sensor protein BasS/PmrB (activates BasR/PmrA),11,11,1547,1587,1.0,0.9747952110901071,0.7559829278714929,False
+AMP,Lipid A phosphoethanolamine transferase EptA/PmrC (EC 2.7.8.43),11,11,1549,1587,1.0,0.9760554505356017,0.766761551547212,False
+TET,Lipid A phosphoethanolamine transferase EptA/PmrC (EC 2.7.8.43),19,19,1210,1226,1.0,0.9869494290375204,0.7806991371859924,False
+AMP,"Transcriptional regulator, AcrR family",11,11,1552,1587,1.0,0.9779458097038437,0.7831916078737314,False
+TET,"Transcriptional regulator, AcrR family",19,19,1213,1226,1.0,0.9893964110929854,0.8179937921077648,False
+AMP,Transcription-repair coupling factor,11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,Putrescine aminotransferase (EC 2.6.1.82),11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,PhoP/PhoQ regulator MgrB,11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,Oxygen-insensitive NADPH nitroreductase (EC 1.-.-.-),11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,UDP-N-acetylglucosamine 1-carboxyvinyltransferase (EC 2.5.1.7),11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,"ABC-type siderophore export system, fused ATPase and permease components",11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,Alanyl-tRNA synthetase (EC 6.1.1.7),11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,Cys regulon transcriptional activator CysB,11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+AMP,DNA gyrase subunit B (EC 5.99.1.3),11,11,1560,1587,1.0,0.9829867674858223,0.8285819603917022,False
+FIS,UDP-4-amino-4-deoxy-L-arabinose formyltransferase (EC 2.1.2.13) / UDP-glucuronic acid oxidase (UDP-4-keto-hexauronic acid decarboxylating) (EC 1.1.1.305),8,11,1150,1442,0.7272727272727273,0.79750346740638,0.8328486658681837,False
+AXO,MbtH-like NRPS chaperone => YbdZ,6,8,1337,1603,0.75,0.834061135371179,0.8662219531263036,False
+FIS,Lipid A phosphoethanolamine transferase EptA/PmrC (EC 2.7.8.43),11,11,1427,1442,1.0,0.9895977808599168,0.8917716755042119,False
+TET,DNA topoisomerase IV subunit A (EC 5.99.1.3),19,19,1219,1226,1.0,0.9942903752039152,0.8977055391749083,False
+TET,DNA topoisomerase IV subunit B (EC 5.99.1.3),19,19,1219,1226,1.0,0.9942903752039152,0.8977055391749083,False
+TET,"Multidrug efflux pump MdfA/Cmr (of MFS type), broad spectrum",19,19,1219,1226,1.0,0.9942903752039152,0.8977055391749083,False
+TET,Multidrug efflux pump MdtM (of MFS type),19,19,1219,1226,1.0,0.9942903752039152,0.8977055391749083,False
+TET,N-(3-oxohexanoyl)-L-homoserine lactone-binding transcriptional activator @ N-(3-oxooctanoyl)-L-homoserine lactone-binding transcriptional activator,19,19,1219,1226,1.0,0.9942903752039152,0.8977055391749083,False
+FIS,Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK,11,11,1428,1442,1.0,0.9902912621359223,0.8986410651614573,False
+FIS,Multidrug efflux pump MdtM (of MFS type),11,11,1429,1442,1.0,0.9909847434119279,0.9055585261249114,False
+FIS,DNA topoisomerase IV subunit B (EC 5.99.1.3),11,11,1429,1442,1.0,0.9909847434119279,0.9055585261249114,False
+FIS,N-(3-oxohexanoyl)-L-homoserine lactone-binding transcriptional activator @ N-(3-oxooctanoyl)-L-homoserine lactone-binding transcriptional activator,11,11,1429,1442,1.0,0.9909847434119279,0.9055585261249114,False
+FIS,DNA topoisomerase IV subunit A (EC 5.99.1.3),11,11,1429,1442,1.0,0.9909847434119279,0.9055585261249114,False
+FIS,"Multidrug efflux pump MdfA/Cmr (of MFS type), broad spectrum",11,11,1429,1442,1.0,0.9909847434119279,0.9055585261249114,False
+TET,UDP-N-acetylglucosamine 1-carboxyvinyltransferase (EC 2.5.1.7),19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,Putrescine aminotransferase (EC 2.6.1.82),19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,"ABC-type siderophore export system, fused ATPase and permease components",19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,Transcription-repair coupling factor,19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,Oxygen-insensitive NADPH nitroreductase (EC 1.-.-.-),19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,PhoP/PhoQ regulator MgrB,19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,Alanyl-tRNA synthetase (EC 6.1.1.7),19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,DNA gyrase subunit B (EC 5.99.1.3),19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+TET,Cys regulon transcriptional activator CysB,19,19,1220,1226,1.0,0.9951060358890701,0.9116861992112388,False
+AXO,UDP-4-amino-4-deoxy-L-arabinose formyltransferase (EC 2.1.2.13) / UDP-glucuronic acid oxidase (UDP-4-keto-hexauronic acid decarboxylating) (EC 1.1.1.305),5,8,1237,1603,0.625,0.7716781035558328,0.9136586475420431,False
+AMP,MbtH-like NRPS chaperone => YbdZ,7,11,1227,1587,0.6363636363636364,0.7731568998109641,0.9185750670632258,False
+FIS,"Transcriptional regulator, AcrR family",11,11,1432,1442,1.0,0.9930651872399445,0.9266023707845498,False
+AXO,Sensor protein BasS/PmrB (activates BasR/PmrA),8,8,1589,1603,1.0,0.9912663755458515,0.9324136600950497,False
+AMP,"Multidrug efflux pump MdfA/Cmr (of MFS type), broad spectrum",11,11,1577,1587,1.0,0.9936988027725268,0.9330746925497256,False
+AMP,DNA topoisomerase IV subunit A (EC 5.99.1.3),11,11,1577,1587,1.0,0.9936988027725268,0.9330746925497256,False
+AMP,DNA topoisomerase IV subunit B (EC 5.99.1.3),11,11,1577,1587,1.0,0.9936988027725268,0.9330746925497256,False
+AMP,Multidrug efflux pump MdtM (of MFS type),11,11,1577,1587,1.0,0.9936988027725268,0.9330746925497256,False
+AMP,N-(3-oxohexanoyl)-L-homoserine lactone-binding transcriptional activator @ N-(3-oxooctanoyl)-L-homoserine lactone-binding transcriptional activator,11,11,1577,1587,1.0,0.9936988027725268,0.9330746925497256,False
+AXO,Undecaprenyl phosphate-alpha-4-amino-4-deoxy-L-arabinose arabinosyl transferase (EC 2.4.2.43) @ Polymyxin resistance protein PmrK,8,8,1591,1603,1.0,0.9925140361821585,0.9418170799988106,False
+AXO,Lipid A phosphoethanolamine transferase EptA/PmrC (EC 2.7.8.43),8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,Multidrug efflux pump MdtM (of MFS type),8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,DNA topoisomerase IV subunit A (EC 5.99.1.3),8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,DNA topoisomerase IV subunit B (EC 5.99.1.3),8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,"Multidrug efflux pump MdfA/Cmr (of MFS type), broad spectrum",8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,N-(3-oxohexanoyl)-L-homoserine lactone-binding transcriptional activator @ N-(3-oxooctanoyl)-L-homoserine lactone-binding transcriptional activator,8,8,1592,1603,1.0,0.9931378665003119,0.9465498291445332,False
+AXO,Multidrug efflux pump EmrD (of MFS type),6,8,1426,1603,0.75,0.8895820336868372,0.9504396700354073,False
+AMP,UDP-4-amino-4-deoxy-L-arabinose formyltransferase (EC 2.1.2.13) / UDP-glucuronic acid oxidase (UDP-4-keto-hexauronic acid decarboxylating) (EC 1.1.1.305),8,11,1375,1587,0.7272727272727273,0.8664146187775678,0.9512316739080044,False
+AXO,"Transcriptional regulator, AcrR family",8,8,1594,1603,1.0,0.9943855271366189,0.956077796007453,False
+TET,DNA-binding response regulator KdpE,19,19,1224,1226,1.0,0.99836867862969,0.9696987306137734,False
+TET,Redox-sensitive transcriptional activator SoxR,19,19,1224,1226,1.0,0.99836867862969,0.9696987306137734,False
+TET,DNA-binding transcriptional dual regulator SoxS,19,19,1224,1226,1.0,0.99836867862969,0.9696987306137734,False
+TET,Sensor protein BasS/PmrB (activates BasR/PmrA),18,19,1209,1226,0.9473684210526315,0.9861337683523654,0.9708019004277223,False
+AMP,Uncharacterized transporter MdtD of major facilitator superfamily (MFS),11,11,1583,1587,1.0,0.9974795211090107,0.9727232310222699,False
+AMP,"Multidrug efflux system, inner membrane proton/drug antiporter (RND type) => MexQ of MexPQ-OpmE system",11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AMP,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase (EC 2.4.2.53),11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AMP,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z",11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AMP,"Transcriptional regulator, MerR family",11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AMP,"Multidrug efflux system, membrane fusion component => MexP of MexPQ-OpmE system",11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AMP,"Multidrug efflux system, outer membrane factor lipoprotein of OprM/OprM family",11,11,1584,1587,1.0,0.998109640831758,0.9794782534599246,False
+AXO,Uncharacterized transporter MdtD of major facilitator superfamily (MFS),8,8,1599,1603,1.0,0.9975046787273861,0.9802657835100698,False
+TET,DNA-binding protein H-NS,19,19,1225,1226,1.0,0.9991843393148451,0.9847389558232932,False
+TET,DNA-directed RNA polymerase beta subunit (EC 2.7.7.6),19,19,1225,1226,1.0,0.9991843393148451,0.9847389558232932,False
+TET,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtC (RND type)",19,19,1225,1226,1.0,0.9991843393148451,0.9847389558232932,False
+TET,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtB (RND type)",19,19,1225,1226,1.0,0.9991843393148451,0.9847389558232932,False
+FIS,DNA-binding response regulator KdpE,11,11,1440,1442,1.0,0.9986130374479889,0.9849110513253665,False
+FIS,DNA-binding protein H-NS,11,11,1440,1442,1.0,0.9986130374479889,0.9849110513253665,False
+FIS,DNA-binding transcriptional dual regulator SoxS,11,11,1440,1442,1.0,0.9986130374479889,0.9849110513253665,False
+FIS,Redox-sensitive transcriptional activator SoxR,11,11,1440,1442,1.0,0.9986130374479889,0.9849110513253665,False
+FIS,D-alanine--D-alanine ligase (EC 6.3.2.4),11,11,1440,1442,1.0,0.9986130374479889,0.9849110513253665,False
+AXO,"Multidrug efflux system, inner membrane proton/drug antiporter (RND type) => MexQ of MexPQ-OpmE system",8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AXO,"Multidrug efflux system, outer membrane factor lipoprotein of OprM/OprM family",8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AXO,"Multidrug efflux system, membrane fusion component => MexP of MexPQ-OpmE system",8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AXO,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z",8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AXO,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase (EC 2.4.2.53),8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AXO,"Transcriptional regulator, MerR family",8,8,1600,1603,1.0,0.9981285090455396,0.9851671124276201,False
+AMP,DNA-binding response regulator KdpE,11,11,1585,1587,1.0,0.9987397605545053,0.9862758943356716,False
+AXO,DNA-binding response regulator KdpE,8,8,1601,1603,1.0,0.9987523393636931,0.9900898712654845,False
+AXO,DNA-binding protein H-NS,8,8,1601,1603,1.0,0.9987523393636931,0.9900898712654845,False
+AXO,D-alanine--D-alanine ligase (EC 6.3.2.4),8,8,1601,1603,1.0,0.9987523393636931,0.9900898712654845,False
+FIS,DNA-directed RNA polymerase beta subunit (EC 2.7.7.6),11,11,1441,1442,1.0,0.9993065187239945,0.9924294562973159,False
+FIS,Transcriptional regulatory protein PhoP,11,11,1441,1442,1.0,0.9993065187239945,0.9924294562973159,False
+FIS,Sensor protein BasS/PmrB (activates BasR/PmrA),10,11,1425,1442,0.9090909090909091,0.9882108183079057,0.9925344702077037,False
+AMP,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtB (RND type)",11,11,1586,1587,1.0,0.9993698802772527,0.9931163954943679,False
+AMP,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtC (RND type)",11,11,1586,1587,1.0,0.9993698802772527,0.9931163954943679,False
+AMP,DNA-directed RNA polymerase beta subunit (EC 2.7.7.6),11,11,1586,1587,1.0,0.9993698802772527,0.9931163954943679,False
+AMP,"Transcriptional regulator of acrAB operon, AcrR",11,11,1586,1587,1.0,0.9993698802772527,0.9931163954943679,False
+FIS,MbtH-like NRPS chaperone => YbdZ,6,11,1185,1442,0.5454545454545454,0.8217753120665742,0.9933052812805505,False
+AXO,Transcriptional regulatory protein PhoP,8,8,1602,1603,1.0,0.9993761696818465,0.9950341402855369,False
+AXO,Spermidine export protein MdtJ,8,8,1602,1603,1.0,0.9993761696818465,0.9950341402855369,False
+AXO,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtC (RND type)",8,8,1602,1603,1.0,0.9993761696818465,0.9950341402855369,False
+AXO,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtB (RND type)",8,8,1602,1603,1.0,0.9993761696818465,0.9950341402855369,False
+AXO,Spermidine export protein MdtI,8,8,1602,1603,1.0,0.9993761696818465,0.9950341402855369,False
+TET,Uncharacterized transporter MdtD of major facilitator superfamily (MFS),18,19,1223,1226,0.9473684210526315,0.9975530179445351,0.9986991298818407,False
+FIS,Multidrug efflux pump EmrD (of MFS type),6,11,1263,1442,0.5454545454545454,0.875866851595007,0.9989820801192297,False
+TET,"Multidrug efflux system, membrane fusion component => MexP of MexPQ-OpmE system",18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+TET,"Multidrug efflux system, inner membrane proton/drug antiporter (RND type) => MexQ of MexPQ-OpmE system",18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+TET,"Transcriptional regulator, MerR family",18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+TET,"Multidrug efflux system, outer membrane factor lipoprotein of OprM/OprM family",18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+TET,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z",18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+TET,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase (EC 2.4.2.53),18,19,1224,1226,0.9473684210526315,0.99836867862969,0.9993435831989089,False
+FIS,Uncharacterized transporter MdtD of major facilitator superfamily (MFS),10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z",10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase (EC 2.4.2.53),10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,"Transcriptional regulator, MerR family",10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,"Multidrug efflux system, outer membrane factor lipoprotein of OprM/OprM family",10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,"Multidrug efflux system, membrane fusion component => MexP of MexPQ-OpmE system",10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+FIS,"Multidrug efflux system, inner membrane proton/drug antiporter (RND type) => MexQ of MexPQ-OpmE system",10,11,1440,1442,0.9090909090909091,0.9986130374479889,0.9998442306011475,False
+AMP,Transcriptional activator RamA,11,11,1587,1587,1.0,1.0,1.0,False
+TET,Dihydropteroate synthase (EC 2.5.1.15),19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Sensory histidine kinase BaeS,11,11,1587,1587,1.0,1.0,1.0,False
+TET,Glycerol-3-phosphate transporter,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Hexose phosphate transport protein UhpT,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Lipid A export permease/ATP-binding protein MsbA,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Response regulator BaeR,11,11,1587,1587,1.0,1.0,1.0,False
+TET,LysR family transcriptional activator LeuO,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Redox-sensitive transcriptional activator SoxR,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Multiple antibiotic resistance protein MarR,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Multiple antibiotic resistance protein MarA,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Multidrug resistance regulator EmrR (MprA),11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Transcriptional regulatory protein PhoP,10,11,1587,1587,0.9090909090909091,1.0,1.0,False
+AMP,Translation elongation factor Tu,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Uncharacterized transporter YeeO,11,11,1587,1587,1.0,1.0,1.0,False
+TET,"Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)",19,19,1226,1226,1.0,1.0,1.0,False
+AXO,Cys regulon transcriptional activator CysB,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Undecaprenyl-diphosphatase (EC 3.6.1.27),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Cyclic AMP receptor protein,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Copper-sensing two-component system response regulator CpxR,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Copper sensory histidine kinase CpxA,8,8,1603,1603,1.0,1.0,1.0,False
+TET,"Aminoglycosides efflux system AcrAD-TolC, inner-membrane proton/drug antiporter AcrD (RND type)",19,19,1226,1226,1.0,1.0,1.0,False
+AXO,Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129),8,8,1603,1603,1.0,1.0,1.0,False
+AMP,UDP-glucose 6-dehydrogenase (EC 1.1.1.22),11,11,1587,1587,1.0,1.0,1.0,False
+AXO,Carbon storage regulator,8,8,1603,1603,1.0,1.0,1.0,False
+TET,Copper-sensing two-component system response regulator CpxR,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Cyclic AMP receptor protein,19,19,1226,1226,1.0,1.0,1.0,False
+AXO,"Aminoglycosides efflux system AcrAD-TolC, inner-membrane proton/drug antiporter AcrD (RND type)",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Alanyl-tRNA synthetase (EC 6.1.1.7),8,8,1603,1603,1.0,1.0,1.0,False
+TET,DNA gyrase subunit A (EC 5.99.1.3),19,19,1226,1226,1.0,1.0,1.0,False
+AXO,"ABC-type siderophore export system, fused ATPase and permease components",8,8,1603,1603,1.0,1.0,1.0,False
+AMP,Undecaprenyl-diphosphatase (EC 3.6.1.27),11,11,1587,1587,1.0,1.0,1.0,False
+TET,Copper sensory histidine kinase CpxA,19,19,1226,1226,1.0,1.0,1.0,False
+TET,"Multidrug efflux system AcrAB-TolC, membrane fusion component AcrA",19,19,1226,1226,1.0,1.0,1.0,False
+AXO,Transcriptional activator RamA,8,8,1603,1603,1.0,1.0,1.0,False
+TET,"Multidrug efflux system AcrEF-TolC, membrane fusion component AcrE",19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Hexose phosphate transport protein UhpT,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Glycerol-3-phosphate transporter,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Dihydropteroate synthase (EC 2.5.1.15),11,11,1587,1587,1.0,1.0,1.0,False
+TET,Transcriptional activator RamA,19,19,1226,1226,1.0,1.0,1.0,False
+TET,"Transcriptional regulator of acrAB operon, AcrR",19,19,1226,1226,1.0,1.0,1.0,False
+AMP,DNA-binding transcriptional dual regulator SoxS,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,DNA-binding protein H-NS,11,11,1587,1587,1.0,1.0,1.0,False
+TET,Sensory histidine kinase BaeS,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,DNA gyrase subunit A (EC 5.99.1.3),11,11,1587,1587,1.0,1.0,1.0,False
+TET,Translation elongation factor Tu,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Cyclic AMP receptor protein,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Copper-sensing two-component system response regulator CpxR,11,11,1587,1587,1.0,1.0,1.0,False
+TET,UDP-glucose 6-dehydrogenase (EC 1.1.1.22),19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Copper sensory histidine kinase CpxA,11,11,1587,1587,1.0,1.0,1.0,False
+TET,Uncharacterized transporter YeeO,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,"Aminoglycosides efflux system AcrAD-TolC, inner-membrane proton/drug antiporter AcrD (RND type)",11,11,1587,1587,1.0,1.0,1.0,False
+TET,Transcriptional regulatory protein PhoP,18,19,1226,1226,0.9473684210526315,1.0,1.0,False
+AMP,Lipid A export permease/ATP-binding protein MsbA,11,11,1587,1587,1.0,1.0,1.0,False
+TET,Response regulator BaeR,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,LysR family transcriptional activator LeuO,11,11,1587,1587,1.0,1.0,1.0,False
+TET,"Multidrug efflux system EmrAB-OMF, inner-membrane proton/drug antiporter EmrB (MFS type)",19,19,1226,1226,1.0,1.0,1.0,False
+TET,"Multidrug efflux system EmrAB-OMF, membrane fusion component EmrA",19,19,1226,1226,1.0,1.0,1.0,False
+AMP,Multidrug resistance protein MdtH,11,11,1587,1587,1.0,1.0,1.0,False
+AMP,Multidrug resistance protein MdtG,11,11,1587,1587,1.0,1.0,1.0,False
+TET,"Multidrug efflux system MdtABC-TolC, membrane fusion component MdtA",19,19,1226,1226,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system MdtABC-TolC, membrane fusion component MdtA",11,11,1587,1587,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system EmrAB-OMF, membrane fusion component EmrA",11,11,1587,1587,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system EmrAB-OMF, inner-membrane proton/drug antiporter EmrB (MFS type)",11,11,1587,1587,1.0,1.0,1.0,False
+TET,Multidrug resistance protein MdtG,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Multidrug resistance protein MdtH,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Multidrug resistance regulator EmrR (MprA),19,19,1226,1226,1.0,1.0,1.0,False
+TET,Multiple antibiotic resistance protein MarA,19,19,1226,1226,1.0,1.0,1.0,False
+TET,Multiple antibiotic resistance protein MarR,19,19,1226,1226,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system AcrEF-TolC, membrane fusion component AcrE",11,11,1587,1587,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system AcrEF-TolC, inner-membrane proton/drug antiporter AcrF (RND type)",11,11,1587,1587,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system AcrAB-TolC, membrane fusion component AcrA",11,11,1587,1587,1.0,1.0,1.0,False
+AMP,"Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)",11,11,1587,1587,1.0,1.0,1.0,False
+FIS,Uncharacterized transporter YeeO,11,11,1442,1442,1.0,1.0,1.0,False
+TET,"Multidrug efflux system AcrEF-TolC, inner-membrane proton/drug antiporter AcrF (RND type)",19,19,1226,1226,1.0,1.0,1.0,False
+AXO,DNA gyrase subunit A (EC 5.99.1.3),8,8,1603,1603,1.0,1.0,1.0,False
+FIS,UDP-N-acetylglucosamine 1-carboxyvinyltransferase (EC 2.5.1.7),11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Copper-sensing two-component system response regulator CpxR,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Cyclic AMP receptor protein,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Cys regulon transcriptional activator CysB,11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Multidrug resistance regulator EmrR (MprA),8,8,1603,1603,1.0,1.0,1.0,False
+FIS,DNA gyrase subunit A (EC 5.99.1.3),11,11,1442,1442,1.0,1.0,1.0,False
+FIS,DNA gyrase subunit B (EC 5.99.1.3),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Multidrug resistance protein MdtH,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Multidrug resistance protein MdtG,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system MdtABC-TolC, membrane fusion component MdtA",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system EmrAB-OMF, membrane fusion component EmrA",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system EmrAB-OMF, inner-membrane proton/drug antiporter EmrB (MFS type)",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system AcrEF-TolC, membrane fusion component AcrE",8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Dihydropteroate synthase (EC 2.5.1.15),11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Glycerol-3-phosphate transporter,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Hexose phosphate transport protein UhpT,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Copper sensory histidine kinase CpxA,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129),11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Carbon storage regulator,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Aminoglycosides efflux system AcrAD-TolC, inner-membrane proton/drug antiporter AcrD (RND type)",11,11,1442,1442,1.0,1.0,1.0,False
+AXO,"Transcriptional regulator of acrAB operon, AcrR",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Sensory histidine kinase BaeS,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Response regulator BaeR,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Redox-sensitive transcriptional activator SoxR,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Putrescine aminotransferase (EC 2.6.1.82),8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Translation elongation factor Tu,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,PhoP/PhoQ regulator MgrB,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Lipid A export permease/ATP-binding protein MsbA,11,11,1442,1442,1.0,1.0,1.0,False
+AXO,UDP-N-acetylglucosamine 1-carboxyvinyltransferase (EC 2.5.1.7),8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Oxygen-insensitive NADPH nitroreductase (EC 1.-.-.-),8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Uncharacterized transporter YeeO,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Multiple antibiotic resistance protein MarR,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Undecaprenyl-diphosphatase (EC 3.6.1.27),8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Multiple antibiotic resistance protein MarA,8,8,1603,1603,1.0,1.0,1.0,False
+TET,Undecaprenyl-diphosphatase (EC 3.6.1.27),19,19,1226,1226,1.0,1.0,1.0,False
+FIS,Alanyl-tRNA synthetase (EC 6.1.1.7),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,UDP-glucose 6-dehydrogenase (EC 1.1.1.22),8,8,1603,1603,1.0,1.0,1.0,False
+FIS,UDP-glucose 6-dehydrogenase (EC 1.1.1.22),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system AcrEF-TolC, inner-membrane proton/drug antiporter AcrF (RND type)",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system AcrAB-TolC, membrane fusion component AcrA",8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Putrescine aminotransferase (EC 2.6.1.82),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Glycerol-3-phosphate transporter,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Response regulator BaeR,11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Dihydropteroate synthase (EC 2.5.1.15),8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Sensory histidine kinase BaeS,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Spermidine export protein MdtI,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Spermidine export protein MdtJ,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Transcription-repair coupling factor,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Transcriptional activator RamA,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Transcriptional regulator of acrAB operon, AcrR",11,11,1442,1442,1.0,1.0,1.0,False
+AXO,DNA-directed RNA polymerase beta subunit (EC 2.7.7.6),8,8,1603,1603,1.0,1.0,1.0,False
+AXO,DNA-binding transcriptional dual regulator SoxS,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,DNA gyrase subunit B (EC 5.99.1.3),8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Translation elongation factor Tu,11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Transcription-repair coupling factor,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,PhoP/PhoQ regulator MgrB,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Oxygen-insensitive NADPH nitroreductase (EC 1.-.-.-),11,11,1442,1442,1.0,1.0,1.0,False
+AXO,Hexose phosphate transport protein UhpT,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,Multiple antibiotic resistance protein MarR,11,11,1442,1442,1.0,1.0,1.0,False
+AXO,"Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)",8,8,1603,1603,1.0,1.0,1.0,False
+AXO,LysR family transcriptional activator LeuO,8,8,1603,1603,1.0,1.0,1.0,False
+AXO,Lipid A export permease/ATP-binding protein MsbA,8,8,1603,1603,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system AcrAB-TolC, membrane fusion component AcrA",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system AcrEF-TolC, inner-membrane proton/drug antiporter AcrF (RND type)",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system AcrEF-TolC, membrane fusion component AcrE",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,LysR family transcriptional activator LeuO,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system EmrAB-OMF, inner-membrane proton/drug antiporter EmrB (MFS type)",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtB (RND type)",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system MdtABC-TolC, inner-membrane proton/drug antiporter MdtC (RND type)",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system MdtABC-TolC, membrane fusion component MdtA",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Multidrug resistance protein MdtG,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Multidrug resistance protein MdtH,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Multidrug resistance regulator EmrR (MprA),11,11,1442,1442,1.0,1.0,1.0,False
+FIS,Multiple antibiotic resistance protein MarA,11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"Multidrug efflux system EmrAB-OMF, membrane fusion component EmrA",11,11,1442,1442,1.0,1.0,1.0,False
+FIS,"ABC-type siderophore export system, fused ATPase and permease components",11,11,1442,1442,1.0,1.0,1.0,False

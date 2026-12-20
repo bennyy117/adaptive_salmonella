@@ -1,0 +1,6 @@
+drug,split,n_units,active_units,active_positive_weight_units,active_negative_weight_units,inactive_positive_weight_units,samples_with_all_zero_head,output_bias,probability_at_zero_head
+AMP,train,64,23,0,23,22,27,0.0937468633055687,0.5234195664831757
+AUG,train,64,28,0,28,22,6,0.004178290721029043,0.5010445711605709
+AXO,train,64,25,0,25,22,0,0.0021056844852864742,0.5005264209268132
+CHL,train,64,26,0,26,22,0,-0.13593029975891113,0.46606965336106243
+FOX,train,64,25,0,25,23,0,-0.1539430171251297,0.4615900704326635

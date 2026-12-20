@@ -1,0 +1,78 @@
+noi duoc: noi bo 1167/1167, ngoai 2518/2675
+cohort    amrfinder_version
+external  4.2.5                2246
+          4.2.7                 272
+internal  4.2.5                1167
+cohort    amrfinder_analysis_type
+external  COMBINED                   2508
+          NUCLEOTIDE                   10
+internal  COMBINED                   1167
+
+[amr] 30 ho; ti le mang theo cohort:
+cohort     external  internal
+aac          0.1191    0.0129
+aac6Ib-cr    0.0000    0.0017
+aadA         0.1736    0.0805
+ant          0.0226    0.0026
+aph          0.1950    0.0874
+arr          0.0012    0.0026
+blaCARB      0.0183    0.0626
+blaCMY       0.0683    0.0566
+blaCTX-M     0.0203    0.0017
+blaFOX       0.0004    0.0009
+blaHERA      0.0091    0.0009
+blaOXA       0.0004    0.0009
+blaSHV       0.0008    0.0009
+blaTEM       0.1358    0.0411
+cat          0.0020    0.0043
+cmlA         0.0028    0.0034
+dfrA         0.0524    0.0214
+ere          0.0012    0.0009
+floR         0.0659    0.0917
+fosA         0.2049    0.0017
+gyrA         0.0616    0.0069
+gyrB         0.0004    0.0009
+lnu          0.0004    0.0009
+mph          0.0234    0.0009
+msr          0.0004    0.0009
+oqx          0.0000    0.0017
+parC         0.0008    0.0009
+qnr          0.0226    0.0283
+sul          0.1763    0.1757
+tet          0.3884    0.1628
+ky hieu AMR khong quy ve ho nao (25 pho bien nhat): [('mdsB', 3674), ('mdsA', 3473), ('mcr-9.1', 184), ('ble', 76), ('grdA', 13), ('bleO', 7), ('estX-3', 6), ('mcr-9', 4), ('acrB_R717Q', 2), ('ramR_L74RfsTer9', 1), ('ramR_T57HfsTer89', 1), ('acrB_R717L', 1), ('mrx(A)', 1), ('ramR_T50P', 1), ('mcr-1.1', 1)]
+
+[amr_stress] 31 ho; ti le mang theo cohort:
+cohort     external  internal
+aac          0.1191    0.0129
+aac6Ib-cr    0.0000    0.0017
+aadA         0.1736    0.0805
+ant          0.0226    0.0026
+aph          0.1950    0.0874
+arr          0.0012    0.0026
+blaCARB      0.0183    0.0626
+blaCMY       0.0683    0.0566
+blaCTX-M     0.0203    0.0017
+blaFOX       0.0004    0.0009
+blaHERA      0.0091    0.0009
+blaOXA       0.0004    0.0009
+blaSHV       0.0008    0.0009
+blaTEM       0.1358    0.0411
+cat          0.0020    0.0043
+cmlA         0.0028    0.0034
+dfrA         0.0524    0.0214
+ere          0.0012    0.0009
+floR         0.0659    0.0917
+fosA         0.2049    0.0017
+gyrA         0.0616    0.0069
+gyrB         0.0004    0.0009
+lnu          0.0004    0.0009
+mph          0.0234    0.0009
+msr          0.0004    0.0009
+oqx          0.0000    0.0017
+parC         0.0008    0.0009
+qac          0.1426    0.0900
+qnr          0.0226    0.0283
+sul          0.1763    0.1757
+tet          0.3884    0.1628
+ky hieu AMR khong quy ve ho nao (25 pho bien nhat): [('mdsB', 3674), ('mdsA', 3473), ('mcr-9.1', 184), ('ble', 76), ('grdA', 13), ('bleO', 7), ('estX-3', 6), ('mcr-9', 4), ('acrB_R717Q', 2), ('ramR_L74RfsTer9', 1), ('ramR_T57HfsTer89', 1), ('acrB_R717L', 1), ('mrx(A)', 1), ('ramR_T50P', 1), ('mcr-1.1', 1)]

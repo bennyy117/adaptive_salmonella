@@ -1,0 +1,5 @@
+590.12900		SRR3664711	LOI_LAN_0	FileNotFoundError: [Errno 2] No such file or directory
+590.12900		SRR3664711	682061	633604	175784840	0.122899	389
+590.15276		SRR3184189	LOI_LAN_0	FileNotFoundError: [Errno 2] No such file or directory
+590.15276		SRR3184189	LOI_LAN_1	FileNotFoundError: [Errno 2] No such file or directory
+590.15276		SRR3184189	LOI_LAN_2	FileNotFoundError: [Errno 2] No such file or directory

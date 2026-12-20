@@ -1,0 +1,33 @@
+{'rung': 'G0_mean', 'drug': 'AMP', 'logit_gap': 6.584840956946891e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G0_mean', 'drug': 'AUG', 'logit_gap': 6.546617132840993e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G0_mean', 'drug': 'AXO', 'logit_gap': 2.8952521869740622e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G0_mean', 'drug': 'CHL', 'logit_gap': 8.540479205176865e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G0_mean', 'drug': 'FOX', 'logit_gap': 3.601846771017492e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G1_attn', 'drug': 'AMP', 'logit_gap': 1.1518240143004732e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G1_attn', 'drug': 'AUG', 'logit_gap': 9.777779337305503e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G1_attn', 'drug': 'AXO', 'logit_gap': 2.1627242738020414e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G1_attn', 'drug': 'CHL', 'logit_gap': 7.81499092905591e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G1_attn', 'drug': 'FOX', 'logit_gap': 3.273400390746417e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G2_wide', 'drug': 'AMP', 'logit_gap': 2.20588844968006e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G2_wide', 'drug': 'AUG', 'logit_gap': 1.2325108400546014e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G2_wide', 'drug': 'AXO', 'logit_gap': 2.0051520550623536e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G2_wide', 'drug': 'CHL', 'logit_gap': 7.685666787438095e-07, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G2_wide', 'drug': 'FOX', 'logit_gap': 1.8932623788714409e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G3_wide_attn', 'drug': 'AMP', 'logit_gap': 1.5440384162346277e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G3_wide_attn', 'drug': 'AUG', 'logit_gap': 6.061270578783251e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G3_wide_attn', 'drug': 'AXO', 'logit_gap': 1.973998359972029e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G3_wide_attn', 'drug': 'CHL', 'logit_gap': 2.4424042601722817e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'G3_wide_attn', 'drug': 'FOX', 'logit_gap': 2.123663881370419e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'A1_shuffle', 'drug': 'AMP', 'logit_gap': 1.1342171307049398e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'A1_shuffle', 'drug': 'AUG', 'logit_gap': 1.4915862401210234e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'A1_shuffle', 'drug': 'AXO', 'logit_gap': 5.290696435977793e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'A1_shuffle', 'drug': 'CHL', 'logit_gap': 3.284525559088536e-06, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+{'rung': 'A1_shuffle', 'drug': 'FOX', 'logit_gap': 3.4730515761083325e-05, 'ap_gap': 0.0, 'auroc_gap': np.float64(0.0), 'f1_gap': 0.0, 'torch_vs_stored_bce': 0.0}
+
+runs replayed: 25
+logit_gap              0.000053
+ap_gap                 0.000000
+auroc_gap              0.000000
+f1_gap                 0.000000
+torch_vs_stored_bce    0.000000
+VERIFIED: every stored validation metric reproduced by an independent replay

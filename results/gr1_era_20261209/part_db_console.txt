@@ -1,0 +1,17 @@
+bo gen ngoai co nhan AUG: 428, khang 53 (0.1238)
+serovar co nhan AUG: {'Infantis': 101, 'Newport': 79, 'Kentucky': 73, 'Heidelberg': 67, 'Anatum': 51, 'Enteritidis': 33, 'Montevideo': 24}
+
+                 nhom   n  R  ti_le     lo     hi
+       a mang blaCARB   0  0    NaN    NaN    NaN
+b beta lactamase khac  89 53 0.5955 0.4916 0.6915
+    c khong co ho nao 339  0 0.0000 0.0000 0.0112
+
+Fisher mot phia (a) so (c): bang [[0,0],[0,339]], p = nan
+mang blaCARB mot minh (khong ho beta lactamase nao khac): 0
+
+[doi chieu noi bo] co nhan AUG 1099, mang blaCARB 9, trong do khang 4; nen chung 0.0615
+
+============================== cham du doan
+DB1 du doan: it nhat 5 bo gen ngoai co nhan AUG mang blaCARB -> 0 -> TRUOT
+DB2, DB3: khong phai phep thu (luat rong chot truoc: nhom (a) duoi 5 bo gen)
+DB4 du doan: mang blaCARB mot minh duoi 5 -> 0 -> dat

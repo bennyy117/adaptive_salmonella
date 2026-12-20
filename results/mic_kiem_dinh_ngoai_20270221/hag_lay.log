@@ -1,0 +1,14 @@
+genome_amr numFound = 83241
+  trang 75000: 8241 dong
+  trang 0: 25000 dong
+  trang 25000: 25000 dong
+  trang 50000: 25000 dong
+ghi hag_amr_lab_raw.csv: 83241 dong = numFound 83241 (9s)
+bo gen co MIC do that mg/L: 5276
+  genome lo 0/132: 40 dong, thieu 0
+  genome lo 25/132: 1040 dong, thieu 0
+  genome lo 50/132: 2040 dong, thieu 0
+  genome lo 75/132: 3040 dong, thieu 0
+  genome lo 100/132: 4040 dong, thieu 0
+  genome lo 125/132: 5040 dong, thieu 0
+ghi hag_genome_meta.csv: 5276 bo gen, thieu 0 (58s)

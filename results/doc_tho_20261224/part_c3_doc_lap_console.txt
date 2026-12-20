@@ -1,0 +1,16 @@
+thuoc   cap  bo_gen_khang  bo_gen_nhay  bo_gen_phia_it  ti_le_gan_nhat_tu_2
+  AMP 10836            12          903              12                  1.0
+  AUG   923             3          918               3                  1.0
+  AXO   914             1          914               1                  1.0
+  CHL  1820             3          914               3                  1.0
+  FIS  6369            20          911              10                  0.2
+  FOX   913             1          913               1                  1.0
+  TET  8131            22          905              12                  1.0
+
+gop: 29906 cap; 42 bo gen o phia it hon cua nhom; ti le cach sinh doi gan nhat mang nhan kia tu 2 lan nhan doi: 0.8095
+
+mo hinh nhieu o muc bo gen (ky vong so bo gen phia it hon cach moi sinh doi nhan kia tu 2 lan nhan doi):
+  p = 0.025: ky vong 0.051 bo gen trong 42, quan sat 34
+  p = 0.050: ky vong 0.105 bo gen trong 42, quan sat 34
+  p = 0.100: ky vong 0.222 bo gen trong 42, quan sat 34
+  p = 0.150: ky vong 0.354 bo gen trong 42, quan sat 34

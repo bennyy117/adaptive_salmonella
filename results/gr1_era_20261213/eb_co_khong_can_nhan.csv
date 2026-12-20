@@ -1,0 +1,7 @@
+ban,dac_trung,n_dung_duoc,auc,chieu
+tho,asm_stats_length_bp,1129,0.5839,thap hon thi de bo sot
+tho,asm_stats_n_contig,1129,0.7606,thap hon thi de bo sot
+tho,asm_stats_contig_n50,1129,0.712,cao hon thi de bo sot
+chuan hoa trong cum k150,asm_stats_length_bp,1022,0.651,thap hon thi de bo sot
+chuan hoa trong cum k150,asm_stats_n_contig,1019,0.7525,thap hon thi de bo sot
+chuan hoa trong cum k150,asm_stats_contig_n50,1010,0.7271,cao hon thi de bo sot

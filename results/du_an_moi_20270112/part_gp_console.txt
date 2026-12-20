@@ -1,0 +1,15 @@
+ban ghi: 442 | quet duoc gene: 442 | co kieu hinh it nhat mot thuoc: 442
+
+cap co it nhat hai o phan biet: 436
+ban ghi co it nhat hai o phan biet voi mot hang xom: 242
+ung vien (hop hang xom moi o phan biet): 6 | trong do da biet tu dem 54: ['590.13762', '590.15405', '590.15759', '590.16236', '590.16351']
+ung vien moi (bo nam ban ghi da biet): 1
+  590.14659 | hang xom 590.14673 (lech +1) | o phan biet 2, hop ca 2
+
+GP1: ung vien moi 1 | p hoan vi 1.00000
+GP2: chieu lech cua 6 ung vien: {-2: 2, 1: 2, 2: 1, -1: 1}
+GP3: chuoi dai nhat (so ban ghi lien tiep moi ban hop ban ke tiep): 2
+GP4: ban ghi co o sai 57/442 = 0.1290 | nguong 1,5 lan 0,130 = 0.1950
+     da lam tron de doi chieu: 12.9 phan tram so voi 13,0 phan tram cua doi chung dem 51
+
+TONG KET: {'GP1': 'TRUOT', 'GP2': 'TRUOT', 'GP3': 'TRUOT', 'GP4': 'TRUOT'}

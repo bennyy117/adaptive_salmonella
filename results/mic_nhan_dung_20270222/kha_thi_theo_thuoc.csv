@@ -1,0 +1,28 @@
+dot,thuoc,o,khang_cu,khang_moi,o5_cu,o5_moi,doi
+HO,amoxicillin/clavulanic acid,8,152,152,6,6,0
+HO,azithromycin,8,0,0,0,0,0
+HO,cefoxitin,8,132,142,7,7,10
+HO,ceftiofur,8,0,0,0,0,0
+HO,chloramphenicol,8,66,66,3,3,0
+HO,ciprofloxacin,8,2,2,0,0,0
+HO,gentamicin,8,256,256,7,7,0
+HO,nalidixic acid,8,23,23,2,2,0
+HO,streptomycin,8,0,0,0,0,0
+HO,sulfisoxazole,8,0,227,0,6,227
+HS,amoxicillin/clavulanic acid,8,152,152,6,6,0
+HS,azithromycin,8,0,0,0,0,0
+HS,cefoxitin,8,132,142,7,7,10
+HS,ceftiofur,8,0,0,0,0,0
+HS,chloramphenicol,8,66,66,3,3,0
+HS,ciprofloxacin,8,2,2,0,0,0
+HS,gentamicin,8,256,256,7,7,0
+HS,nalidixic acid,8,23,23,2,2,0
+HS,streptomycin,8,0,0,0,0,0
+HS,sulfisoxazole,8,0,227,0,6,227
+HY,amoxicillin/clavulanic acid,5,110,110,4,4,0
+HY,cefoxitin,8,132,142,7,7,10
+HY,chloramphenicol,8,66,66,3,3,0
+HY,ciprofloxacin,6,2,2,0,0,0
+HY,gentamicin,8,256,256,7,7,0
+HY,nalidixic acid,8,23,23,2,2,0
+HY,sulfisoxazole,8,0,227,0,6,227

@@ -1,0 +1,6 @@
+lbfgs mac dinh (ban goc)   AP mo hinh tung o [0.9846, 0.9955, 1.0, 0.9614, 0.9772, 0.993]
+                           hon hop: cho hon +0.0365, tru thang +0.0137, dong duoc 0.623 (luat ky vong chinh xac: +0.0383, 0.641) | nhat quan A: +0.0486, 0.717 | nhat quan B: +0.0398, tru thang +0.0200, dong duoc 0.498
+lbfgs tol=1e-10            AP mo hinh tung o [0.9846, 0.9955, 1.0, 0.9614, 0.9772, 0.9938]
+                           hon hop: cho hon +0.0366, tru thang +0.0139, dong duoc 0.621 (luat ky vong chinh xac: +0.0384, 0.639) | nhat quan A: +0.0488, 0.715 | nhat quan B: +0.0400, tru thang +0.0201, dong duoc 0.497
+newton-cg tol=1e-10        AP mo hinh tung o [0.9846, 0.9955, 1.0, 0.9614, 0.9772, 0.9938]
+                           hon hop: cho hon +0.0366, tru thang +0.0139, dong duoc 0.621 (luat ky vong chinh xac: +0.0384, 0.639) | nhat quan A: +0.0488, 0.715 | nhat quan B: +0.0400, tru thang +0.0201, dong duoc 0.497
