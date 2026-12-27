@@ -1,0 +1,34 @@
+=== 1. HAD (bo 2 serovar, nhan dung CLSI) ===
+  [HAD]  amoxicillin/clavulanic acid  (58.1s)
+  [HAD]  chloramphenicol              (70.3s)
+  [HAD]  sulfisoxazole                (52.4s)
+  [HAD]  cefoxitin                    (113.7s)
+  [HAD]  ciprofloxacin                (0.0s)
+  [HAD]  nalidixic acid               (164.1s)
+  [HAD]  gentamicin                   (146.0s)
+da ghi has_had_theo_o.csv (143 o, 715 dong)
+
+=== 2. QUET LOSO (Hinh 5B, nhan dung CLSI) ===
+  [QUET] amoxicillin/clavulanic acid  (11.9s)
+  [QUET] chloramphenicol              (13.6s)
+  [QUET] sulfisoxazole                (15.4s)
+  [QUET] cefoxitin                    (32.7s)
+  [QUET] ciprofloxacin                (0.0s)
+  [QUET] nalidixic acid               (26.4s)
+  [QUET] gentamicin                   (33.2s)
+da ghi has_quet_theo_o.csv (29 o, 145 dong)
+
+=== 3. HU (Mondrian, nhan dung CLSI) ===
+  [HU]   nalidixic acid               (154.1s)
+  [HU]   azithromycin                 (62.1s)
+  [HU]   streptomycin                 (60.1s)
+  [HU]   amoxicillin/clavulanic acid  (38.4s)
+  [HU]   chloramphenicol              (98.4s)
+  [HU]   ciprofloxacin                (34.5s)
+  [HU]   gentamicin                   (60.2s)
+  [HU]   ceftiofur                    (117.1s)
+  [HU]   cefoxitin                    (55.3s)
+  [HU]   sulfisoxazole                (42.7s)
+da ghi has_hu_theo_o.csv (80 o)
+
+XONG TOAN BO HAS trong 1461.1s

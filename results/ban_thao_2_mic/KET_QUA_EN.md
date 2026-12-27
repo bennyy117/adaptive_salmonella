@@ -1,5 +1,13 @@
 # Results (working draft, written 11:09 on 14/12/2026)
 
+> **Audit-trail notice (updated 27/12/2026).** This file preserves the chronological long-form results
+> under the original label convention (`t >= log2(R)`) through round HAK. After round HAH identified the
+> right-censored CLSI breakpoint error (`> 256` for sulfisoxazole, `> 16` for cefoxitin), rounds HAM,
+> HAN, HAO, HAL, HAP, HAQ, HAR, WL, HAS and HAT recomputed the affected analyses under the interval
+> resistance label and extended the study to ten unseen serovars, conformal risk control, a graph
+> network, and allele-level features. **The unified submission text is `KET_QUA_GON_EN.md` (assembled
+> into `BAN_NOP_GHEP_EN.md`); do not quote pre-HAM/HAN figures from this audit trail.**
+
 All sections are scored. The three sections added at 11:22 on 14/12/2026 cover the objective change
 and the two standard-method comparisons.
 

@@ -28,11 +28,14 @@ unlabelled genomes.
 
 Our central result is a criterion that we did not expect and that reorganises the rest. We had
 attributed the difference between a repair that helps and one that merely hedges to where it sits,
-inside the model or in the calibration layer. That is wrong: two repairs that both change the model
-sit at opposite ends of the cost scale. What separates them is **how much a repair widens the
-prediction sets**, which predicts its cost per unit of missed resistance avoided at r 0.993 across
-four repairs and with a perfect rank order within a single repair swept across strengths on 107
-cells. It is answerable by printing one more column.
+inside the model or in the calibration layer. That is wrong: two repairs that both change the model sit
+far apart on the cost scale. What tracks cost across the full range is **how much a repair widens the
+prediction sets**, Pearson r 0.965 across four repairs under the interval resistance label and a perfect
+rank order within a single repair swept across strengths (135 cells, Spearman rho 1.000). The same
+criterion also exposes a dimensionality trap when expanding to allele-level features inside density-ratio
+weighting: sparse allele columns halve effective calibration sample size and wipe out 22 points of
+confident calls, whereas compact drug-catalogue indicators narrow sets and raise calls yet still do not
+beat hard decision-layer conjunction on missed resistance. It is answerable by printing one more column.
 
 Five features may interest your reviewers in particular.
 
@@ -46,8 +49,9 @@ the missed-resistant rate unchanged to the last digit.
 **A reporting problem that is not specific to our method.** Restricting any measure to exact MIC
 readings deletes 80.1 percent of resistant genomes, because resistant isolates are the ones censored
 above. And the conventional pooled very-major-error rate hides complete failure on drugs where
-resistance is rare: on our data the same measure reads 32.3 percent averaged over drugs and 10.3
-percent pooled over isolates. We recommend reporting per drug alongside prevalence.
+resistance is rare: on our data under the interval label the same measure reads 27.1 percent averaged
+over six drugs and 7.8 percent pooled over isolates, a 3.5-fold gap. We recommend reporting per drug
+alongside prevalence.
 
 **A worked example, and a concrete answer to what should be done next.** We run the recommended
 pipeline on two held-out lineages and list what would be reported for individual isolates. One cell

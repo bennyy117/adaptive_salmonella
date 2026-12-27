@@ -1,0 +1,9 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAT,HAT1,92,75,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,gentamicin moi: B bo sot 4 vs A 23 (vach <=12)
+HAT,HAT2,92,70,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,tong moi: B bo sot 43 vs A 70 (vach <70)
+HAT,HAT3,92,65,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,chac B=0.4603 vs A=0.6826; Kish B=0.0747 vs A=0.1617
+HAT,HAT4,92,75,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,tong moi: C bo sot 43 vs A 70 (vach <=55)
+HAT,HAT5,92,65,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,C mot minh bo sot 43 vs A+qt 41 (vach >41)
+HAT,HAT6,92,70,truot,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,"B+qt=32 (<43), C+qt=42 (<=43), B+qt trong [38,44]"
+HAT,HAT7,92,70,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,"do phu 62 o: A=0.9344, B=0.9508, C=0.9306"
+HAT,HAT8,92,60,dat,results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md,results/mic_dac_trung_mo_rong_20270223/cham_hat.txt,LOSO: sot B=16 vs A=19; chac B=0.6689 vs A=0.7787

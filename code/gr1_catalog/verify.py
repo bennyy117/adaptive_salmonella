@@ -5787,7 +5787,7 @@ if _SC.exists():
             _ch89.append(round(100 * _b.dung.mean() - _b.confidence.mean(), 1))
     # Tong so pin lai de biet khi no doi; con DANG thi kiem theo cau truc, khoi phai sua moi dot.
     check("so cai: tong phep thu va so sai",
-          [len(_R89), int((_R89.outcome == "truot").sum())], [955, 308])
+          [len(_R89), int((_R89.outcome == "truot").sum())], [993, 311])
     check("so cai: trong MOI bang do tin, thuc te VUOT tuyen bo",
           [len(_ch89), bool(all(_c > 0 for _c in _ch89))], [5, True])
     _som = ["HG", "HH", "HI", "HJ", "HK", "HL", "HM", "HN", "HO", "HP", "HQ"]

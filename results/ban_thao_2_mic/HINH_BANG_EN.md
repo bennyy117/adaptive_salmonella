@@ -18,19 +18,21 @@ prevalence from 0.1 to 15.3 percent mean no single pooled figure describes these
 ## Figure 1
 
 Missed resistance as a staircase in prevalence. Each point is one drug; the horizontal axis is the
-percentage of tested genomes that are resistant by CLSI breakpoint, on a logarithmic scale, and the
-vertical axis is the percentage of those resistant genomes that receive a confident susceptible call
-from the one-sided conformal bound. The five drugs shown are the ones carrying both a breakpoint and
-at least twenty resistant genomes. Nalidixic acid, the rarest at 1.4 percent, misses every one;
-gentamicin, the most common at 15.3 percent, misses 1.6 percent.
+percentage of tested genomes that are resistant by CLSI interval breakpoint, on a logarithmic scale, and
+the vertical axis is the percentage of those resistant genomes that receive a confident susceptible call
+from the one-sided conformal bound. The six drugs shown are the ones carrying both a breakpoint and at
+least twenty resistant genomes under the interval label (now including sulfisoxazole at 14.5 percent
+resistant, 1.4 percent missed). Nalidixic acid, the rarest at 1.4 percent, misses every one; gentamicin,
+the most common at 15.3 percent, misses 1.6 percent.
 
 ## Figure 2
 
 The repair options on the trade-off plane. The horizontal axis is the fraction of genomes given a
 confident call, inverted so that better is to the left; the vertical axis is the fraction of resistant
-genomes called confidently susceptible, so better is down. Points are averages over the five
-qualifying drugs. The class-weighted likelihood lies below and to the left of the decision-layer guard,
-that is, better on both axes; applying both is better again on the vertical axis.
+genomes called confidently susceptible, so better is down. Points are averages over the six qualifying
+drugs under the interval label. The class-weighted likelihood (0.035 missed, 0.874 confident) lies below
+and to the left of the decision-layer guard (0.073, 0.836), that is, better on both axes; applying both
+reaches 0.0269 on the vertical axis.
 
 ## Figure 3
 
@@ -44,12 +46,13 @@ efficiency, not coverage.
 
 ## Figure 4
 
-The two-by-two factorial. The horizontal axis is coverage and the vertical axis is the missed-resistant
-rate, both averaged over the qualifying drugs; the dashed line is nominal coverage. Vertical arrows are
-the objective change, which drops the missed rate without moving coverage; horizontal arrows are the
-calibration change, which moves coverage and drops the missed rate by less. The separation is
-one-sided: the objective change does not affect coverage, while calibration does affect the missed
-rate, but by widening rather than by discriminating, and at 8.7 times the cost per unit.
+The two-by-two factorial. The horizontal axis is coverage (seven drugs) and the vertical axis is the
+missed-resistant rate (six qualifying drugs under the interval label), both averaged over drugs; the
+dashed line is nominal coverage. Vertical arrows are the objective change, which drops the missed rate
+(0.278 to 0.034) without moving coverage; horizontal arrows are the calibration change, which moves
+coverage (0.843 to 0.917) and drops the missed rate by less (0.278 to 0.124). The separation is
+one-sided: the objective change does not affect coverage, while calibration does affect the missed rate,
+but by widening rather than by discriminating, and at 10.0 times the cost per unit.
 
 ## Figure 5
 
@@ -64,21 +67,27 @@ changes the objective or the calibration layer. The hollow marker is where the f
 ratio of one, a hypothetical repair that does not widen the sets at all.
 
 **Panel B, within one repair.** The class weight swept as balanced weights raised to a power of 0.5,
-1.0, 1.5 and 2.0. The points plotted are the descriptive sweep over 22 cells under leave-one-serovar-out;
-a preregistered replication over 107 cells under leave-two-serovars-out reproduces the same rank order,
-Spearman rho 1.000, and the same monotone rise in cost, 0.128, 0.159, 0.780 and 2.067. Rank order is
-perfect here, against 0.800 in panel A. The slope differs between panels, 4.103 against 0.712, because
-panel B climbs a saturating benefit curve from one baseline while panel A spans four different ones; the
-shape and direction transfer, the number does not. Half the balanced weight is the cheapest setting but
-does not reach the same missed-resistant rate as the full weight, 0.0401 against 0.0285 on the
+1.0, 1.5 and 2.0. The plotted points show the initial descriptive leave-one-serovar-out sweep (22
+cells under the earlier label); rerunning that leave-one-serovar-out sweep under the interval label
+(28 cells across six drugs) gives the same perfect rank order, Spearman rho 1.000, and monotone costs
+of 0.148, 0.227, 0.880 and 2.547. A preregistered replication under leave-two-serovars-out with the
+interval label (135 cells across six drugs) reproduces the same rank order, Spearman rho 1.000 and
+Pearson r 0.996, and monotone rise in cost, 0.146, 0.182, 0.945 and 2.488 (a 17.0-fold span). Rank
+order is perfect here, against 0.800 in panel A. The slope differs between panels, 4.819 on the
+135-cell interval-label sweep against 0.920 in panel A, because panel B climbs a saturating benefit
+curve from one baseline while panel A spans four different ones; the shape and direction transfer, the
+number does not. Half the balanced weight is the cheapest setting (width ratio 0.999 against 1.045)
+but does not reach the same missed-resistant rate as the full weight, 0.0357 against 0.0276 on the
 preregistered folds.
 
-The two repairs that change the model sit at opposite ends, which is why the model against calibration
-layer distinction fails and the width distinction replaces it. The relationship is close to linear,
-Pearson r 0.993, and survives dropping any one point, r between 0.942 and 0.999. It is not a reliable
-ranking: the two cheapest repairs are within 5.5 percent of each other on width and come out in the
-wrong order, Spearman rho 0.800, p 0.200. Four points are four measurements rather than an estimated
-law, and the leave-one-out prediction errors run from 0.032 to 0.140.
+The two repairs that change the model sit far apart on the cost scale, which is why the model against
+calibration layer distinction fails and the width distinction replaces it. Under the interval label the
+relationship across all four points is linear, Pearson r 0.965 (p 0.035), though driven by the
+high-width anchor (dropping relaxed proportional odds lowers r to 0.458; dropping any of the other three
+leaves r between 0.965 and 0.998). It is not a reliable ranking: the two narrowest repairs sit within
+5.5 percent on width yet differ 8.4-fold in cost (0.229 against 0.027), Spearman rho 0.800, p 0.200.
+Four points are four measurements rather than an estimated law, and leave-one-out prediction errors run
+from 0.047 to 0.373.
 
 ## Table 2
 

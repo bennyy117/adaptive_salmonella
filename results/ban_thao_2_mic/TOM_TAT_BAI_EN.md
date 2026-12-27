@@ -18,13 +18,12 @@ coverage, nine of ten at nominal, beating either, because pooling offsets the co
 effective calibration size that reweighting causes. On ten unseen serovars it holds 0.927.
 
 Class imbalance is different. The fraction of resistant genomes called confidently susceptible runs
-from 1.4 to 100 percent, tracking prevalence. An asymmetric loss and label-conditional
-Mondrian calibration leave it unchanged: missed isolates are ones the model is confidently wrong
-about. Inverse class frequency weighting of the censored likelihood cuts it from
-0.323 to 0.039 and leaves coverage untouched; calibration lowers it only by widening, at 8.7 times
-the cost. Across four repairs, how much each widens the sets predicts cost, r 0.993, whichever layer it
-changes. Requiring agreement with a gene-catalogue rule
-cuts missed resistance from 2.2 to 1.5 percent for 17 confident calls in 11,563.
+from 1.4 to 100 percent across six drugs, tracking prevalence. An asymmetric loss and label-conditional
+Mondrian calibration leave it unchanged: missed isolates are ones the model is confidently wrong about.
+Inverse class frequency weighting of the censored likelihood cuts it from 0.271 to 0.035 and leaves
+coverage untouched; calibration lowers it only by widening, at 10.0 times the cost. Across four
+repairs, widening tracks cost, r 0.965, whichever layer it changes. Requiring agreement with a
+gene-catalogue rule cuts missed resistance from 2.2 to 1.5 percent for 17 confident calls in 11,563.
 
 Failure cannot be anticipated without labels: across 258 fresh folds five unlabelled diagnostics
 stay below 0.30, the standard covariate-shift test weakest, while a labelled measure reaches 0.336.
@@ -47,7 +46,7 @@ for 17 actionable answers in 11,563. No unlabelled diagnostic warns of failure i
 All genomes and phenotypes are public (BV-BRC). The repository at [repository] holds the analysis
 code; a reference implementation of the recommended pipeline as a single class; the preregistration
 document for every round, each with numbered predictions, stated confidences, emptiness rules and
-reading rules fixed before the round was run; the cumulative prediction ledger of 875 scored
+reading rules fixed before the round was run; the cumulative prediction ledger of 993 scored
 predictions; the plotted values behind every figure as a CSV beside it; and an independent
 recomputation script that recalculates every reported figure from the result files and passes more
 than 1,600 checks.

@@ -1,0 +1,86 @@
+=== CONG G0 (nhanh A so voi HAL, 20.684 dong) ===
+  khac muc_tren=0, chac=0, ghep=0, phu=0 -> QUA
+
+=== 1. MUOI SEROVAR MOI (14.683 quan sat, 2.172 khang) ===
+              n   n_R    chac  n_chac  bo_sot     vme  phu_cell  rong_cell  n_cell
+nhanh                                                                             
+quy_tac   14683  2172  0.8456   12416      49  0.0226       NaN        NaN       0
+A         14683  2172  0.6826   10022      70  0.0322    0.9344     2.8344      62
+A+qt      14683  2172  0.6804    9990      41  0.0189       NaN        NaN       0
+B         14683  2172  0.4603    6758      43  0.0198    0.9508     4.0432      62
+B+qt      14683  2172  0.4591    6741      32  0.0147       NaN        NaN       0
+B_w30     14683  2172  0.6510    9559      57  0.0262    0.9166     2.8735      62
+B_w30+qt  14683  2172  0.6497    9539      42  0.0193       NaN        NaN       0
+C         14683  2172  0.7108   10436      43  0.0198    0.9306     2.7302      62
+C+qt      14683  2172  0.7107   10435      42  0.0193       NaN        NaN       0
+
+=== 2. DOI CHUNG BA SEROVAR COHORT (6.001 quan sat, 502 khang) ===
+             n  n_R    chac  n_chac  bo_sot     vme  phu_cell  rong_cell  n_cell
+nhanh                                                                           
+quy_tac   6001  502  0.9168    5502      27  0.0538       NaN        NaN       0
+A         6001  502  0.8274    4965      25  0.0498    0.9445     2.3990      19
+A+qt      6001  502  0.8272    4964      24  0.0478       NaN        NaN       0
+B         6001  502  0.7655    4594      25  0.0498    0.9474     2.7232      19
+B+qt      6001  502  0.7652    4592      23  0.0458       NaN        NaN       0
+B_w30     6001  502  0.7790    4675      25  0.0498    0.9505     2.7220      19
+B_w30+qt  6001  502  0.7787    4673      23  0.0458       NaN        NaN       0
+C         6001  502  0.8320    4993      24  0.0478    0.9453     2.3240      19
+C+qt      6001  502  0.8320    4993      24  0.0478       NaN        NaN       0
+
+=== 3. COHORT LOSO (11.563 quan sat, 868 khang) ===
+              n  n_R    chac  n_chac  bo_sot     vme  phu_cell  rong_cell  n_cell
+nhanh                                                                            
+quy_tac   11563  868  0.9172   10606      31  0.0357       NaN        NaN       0
+A         11563  868  0.7787    9004      19  0.0219    0.9239     3.0007      51
+A+qt      11563  868  0.7769    8983      15  0.0173       NaN        NaN       0
+B         11563  868  0.6689    7735      16  0.0184    0.9292     3.4473      51
+B+qt      11563  868  0.6685    7730      15  0.0173       NaN        NaN       0
+B_w30     11563  868  0.7392    8547      19  0.0219    0.9255     3.0423      51
+B_w30+qt  11563  868  0.7374    8527      16  0.0184       NaN        NaN       0
+C         11563  868  0.8043    9300      17  0.0196    0.9267     2.9504      51
+C+qt      11563  868  0.8042    9299      16  0.0184       NaN        NaN       0
+
+=== 4. MUOI SEROVAR MOI THEO THUOC ===
+                              n_R  sot_qt  sot_A  sot_B  sot_B_w30  sot_C  ghep_A  ghep_B  ghep_C  chac_A  chac_B  chac_B_w30  chac_C
+thuoc                                                                                                                                
+amoxicillin/clavulanic acid   435      14      7      5          7      7       7       5       7  0.4712  0.3129      0.4735  0.4721
+cefoxitin                     370      10     10     10         10     10      10       8      10  0.7966  0.5695      0.7947  0.7966
+chloramphenicol                69       2      8      8          8      2       2       2       2  0.8744  0.6164      0.8644  0.8928
+ciprofloxacin                   1       0      0      0          0      0       0       0       0  0.3089  0.1520      0.0906  0.4600
+gentamicin                    199       6     23      4         10      6       5       4       6  0.8643  0.5281      0.8946  0.8946
+nalidixic acid                 10       0      1      1          1      1       0       0       0  0.9849  0.7094      0.9617  0.9830
+sulfisoxazole                1088      17     21     15         21     17      17      13      17  0.4634  0.3239      0.4634  0.4614
+
+=== 5. MUOI SEROVAR MOI THEO SEROVAR ===
+                     n   n_R  sot_A  chac_A  sot_B  chac_B  sot_B_w30  chac_B_w30  sot_C  chac_C
+serovar                                                                                         
+Agona              756   107      3  0.6693      0  0.1190          3      0.6481      2  0.6918
+Derby              958   105      1  0.6420      1  0.1336          1      0.5898      0  0.6701
+Hadar             2207   100      8  0.7943      2  0.1939          9      0.7585      9  0.8487
+I 4,[5],12:i:-     824    83      1  0.7075      1  0.6845          1      0.7112      0  0.7791
+IIIa 18:z4,z23:-   642    38      0  0.8972      0  0.7913          0      0.8178      0  0.8972
+Muenchen           580    42      3  0.8724      1  0.7276          1      0.7897      1  0.8724
+Reading           1042    62      2  0.9271      2  0.8177          2      0.8186      2  0.9271
+Schwarzengrund     981    33      8  0.9602      8  0.8654          8      0.8950      8  0.9613
+Senftenberg        665    94     22  0.7684      5  0.6602          9      0.7128      0  0.6947
+Typhimurium       6028  1508     22  0.5083     23  0.4111         23      0.5070     21  0.5479
+
+=== 6. KISH ESS / n_hc TRUNG VI (70 lo serovar moi) ===
+  A     : 0.1617
+  B     : 0.0747
+  B_w30 : 0.1617
+  C     : 0.1106
+
+  Ngoai Typhimurium (n_R=664): sot={'A': 48, 'B': 20, 'B_w30': 34, 'C': 22} | ghep={'A': 20, 'B': 12, 'B_w30': 21, 'C': 21}
+
+=== CHAM 8 DU DOAN HAT ===
+  HAT1 (tin 75): DAT | gentamicin moi: B bo sot 4 vs A 23 (vach <=12)
+  HAT2 (tin 70): DAT | tong moi: B bo sot 43 vs A 70 (vach <70)
+  HAT3 (tin 65): DAT | chac B=0.4603 vs A=0.6826; Kish B=0.0747 vs A=0.1617
+  HAT4 (tin 75): DAT | tong moi: C bo sot 43 vs A 70 (vach <=55)
+  HAT5 (tin 65): DAT | C mot minh bo sot 43 vs A+qt 41 (vach >41)
+  HAT6 (tin 70): TRUOT | B+qt=32 (<43), C+qt=42 (<=43), B+qt trong [38,44]
+  HAT7 (tin 70): DAT | do phu 62 o: A=0.9344, B=0.9508, C=0.9306
+  HAT8 (tin 60): DAT | LOSO: sot B=16 vs A=19; chac B=0.6689 vs A=0.7787
+
+TONG KET HAT: 8 phep thu that, 7 dat, 1 truot (du bao 2.50)

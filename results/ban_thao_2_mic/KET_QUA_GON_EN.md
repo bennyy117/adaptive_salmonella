@@ -1,7 +1,8 @@
 # Results, consolidated (working draft, written 12:55 on 14/12/2026)
 
-Nine sections in place of the twenty-four of `KET_QUA_EN.md`, which is kept as the long version and
-as the audit trail. Every number here is carried over unchanged.
+Thirteen sections in place of the twenty-four of `KET_QUA_EN.md`, which is kept as the earlier long
+version and audit trail, extended through the external-serovar, risk-control, graph-network,
+interval-label unification, and expanded-feature rounds.
 
 ## 1. The ten drugs are not one population, and the base model is an ordinary one
 
@@ -120,15 +121,16 @@ the bound is non-vacuous on nine of ten drugs, and 84.9 percent of genomes recei
 susceptible call with an error between 0.4 and 3.5 percent.
 
 The headline appears only here. The fraction of genuinely resistant genomes receiving a confident
-susceptible call forms a staircase in prevalence (Figure 1): nalidixic acid, 1.4 percent resistant,
-misses 100 percent; chloramphenicol, 3.9 percent, 56.25 percent; cefoxitin, 7.9 percent, 2.3 percent;
-amoxicillin-clavulanic acid, 9.4 percent, 1.4 percent; gentamicin, 15.3 percent, 1.6 percent.
+susceptible call forms a staircase in resistance prevalence across the six qualifying drugs (Figure 1):
+nalidixic acid, 1.4 percent resistant, misses 100 percent; chloramphenicol, 3.9 percent, 56.25 percent;
+cefoxitin, 8.5 percent, 2.1 percent; amoxicillin-clavulanic acid, 9.4 percent, 1.4 percent;
+sulfisoxazole, 14.5 percent, 1.4 percent; gentamicin, 15.3 percent, 1.6 percent.
 
 **How this is aggregated decides whether the failure is visible at all.** Averaging over drugs, one
-vote each, gives 32.3 percent. Pooling all resistant genomes gives 10.3 percent, a threefold
-difference, because gentamicin contributes 255 resistant genomes and nalidixic acid 18. The pooled
-figure is the one conventionally reported, and it hides a drug that fails completely. Report per drug,
-alongside prevalence for that drug.
+vote each, gives 27.1 percent. Pooling all resistant genomes in qualifying cells gives 7.8 percent, a
+3.5-fold difference, because gentamicin contributes 255 resistant genomes, sulfisoxazole 221 and
+nalidixic acid 18. The pooled figure is the one conventionally reported, and it hides a drug that fails
+completely. Report per drug, alongside prevalence for that drug.
 
 ## 6. Repairing the class failure: four interventions, one of which discriminates
 
@@ -140,13 +142,14 @@ drug's strongest correlate at 0.858. The plain classifier is not uniformly bette
 common it is worse, 0.750 for gentamicin against the pipeline's 0.984.
 
 Supplying that classifier's score to the ordinal model as a feature improves resistant coverage on two
-of five drugs and degrades overall coverage on two of five. The same score as a decision-layer guard
-cuts the missed-resistant rate from 0.323 to 0.085 for 2.9 percentage points of confident calls. A
-signal usable as a decision rule but not as a feature points at the objective.
+of five drugs and degrades overall coverage on two of five (under the earlier label). The same score as
+a decision-layer guard cuts the missed-resistant rate from 0.271 to 0.073 across the six qualifying
+drugs (chloramphenicol 0.5625 to 0.000, nalidixic acid 1.000 to 0.389) for 4.6 percentage points of
+confident calls. A signal usable as a decision rule but not as a feature points at the objective.
 
 **Changing the objective works, and works better than the decision rule.** Weighting the censored
-likelihood by inverse class frequency inside each fold cuts the rate to **0.039** and costs *fewer*
-confident calls than the guard, 0.878 against 0.858 (Figure 2); both together reach 0.0297. The
+likelihood by inverse class frequency inside each fold cuts the rate to **0.035** and costs *fewer*
+confident calls than the guard, 0.874 against 0.836 (Figure 2); both together reach 0.0269. The
 mechanism explains why the conformal layer cannot absorb it: for chloramphenicol with Kentucky held
 out the fitted thresholds move by **+0.0016** while the coefficient on `floR` rises from 4.897 to
 **6.206**. Class weighting does not shift the intercept, the classical concern with weighted maximum
@@ -155,26 +158,31 @@ recalibration but not to a change in ranking.
 
 Three other interventions fail in the same instructive way, and two of them were attempts at a
 stronger base model that produced a weaker one. An asymmetric penalty on the mass below the
-observation leaves the missed-resistant rate **identical on all 25 cells** where it is defined, while
-changing coverage on 13 of the round's 80 cells and the confident-call rate on 9. Label-conditional
-Mondrian calibration, the repair reported for minority-class under-coverage in molecular
-classification, leaves it **identical on all five drugs to the last digit**, while lowering the
-confident-call rate for amoxicillin-clavulanic acid from 0.729 to 0.437. Enriching the feature map
+observation leaves the missed-resistant rate **identical on all 25 cells** where it was defined under
+the earlier label, while changing coverage on 13 of the round's 80 cells and the confident-call rate on
+9. Label-conditional Mondrian calibration, the repair reported for minority-class under-coverage in
+molecular classification, leaves it **identical to the baseline on all six qualifying drugs, to the
+last digit**, while lowering the confident-call rate for amoxicillin-clavulanic acid from 0.729 to
+0.437; on sulfisoxazole every one of the 227 resistant isolates is right-censored (greater than 256
+mg/L), leaving zero exact-reading resistant calibration points in all eight folds and forcing fallback
+to the marginal threshold. Enriching the feature map
 with pairwise interactions raises coverage on seven of ten, but by widening, and lowers pooled
 essential agreement from 0.9428 to 0.9261. Relaxing proportional odds, with K minus one independent
-classifiers per cumulative threshold, *does* lower the missed rate from 0.108 to 0.033, but by nearly
-doubling set width, 2.11 to 4.05 levels, leaving 19 of 74 cells vacuous for most genomes, and it
-lowers essential agreement further, to **0.7935**. By a preregistered reading rule committed to in
-advance of each, we therefore report as a limitation, rather than as a closed question, whether some
-stronger censored model would remove the need for any of this.
+classifiers per cumulative threshold, *does* lower the pooled missed rate from 0.081 to 0.027 under the
+interval label (0.108 to 0.033 under the earlier label), but by nearly doubling set width, 2.11 to 4.05
+levels, leaving 19 of 74 cells vacuous for most genomes, and it lowers essential agreement further, to
+**0.7935**. By a preregistered reading rule committed to in advance of each, we therefore report as a
+limitation, rather than as a closed question, whether some stronger censored model would remove the
+need for any of this.
 
-**Cost per unit of missed-resistant reduction**, measured in confident calls given up, separates them:
+**Cost per unit of missed-resistant reduction**, measured in confident calls given up under the
+interval resistance label, separates them:
 
 | repair | located in | cost per unit |
 |---|---|---|
 | class-weighted likelihood | the objective | **0.027** |
-| pooled cross-lineage plus weights | the calibration layer | 0.237 |
-| relaxed proportional odds | the model | **0.677** |
+| pooled cross-lineage plus weights | the calibration layer | 0.275 |
+| relaxed proportional odds | the model | **0.948** |
 
 These come from three cell sets, so the ranking is indicative, but the spread is too wide to be
 accidental. A calibration layer, an over-parameterised feature map and a model with a constraint
@@ -182,18 +190,21 @@ removed all buy fewer misses by flattening the predictive distribution. Exactly 
 buys them by discriminating better.
 
 The fourth attempt, gradient boosting directly on the censored likelihood with an analytic gradient
-checked against numerical differentiation, is the exception that sharpens the rule. It is not
-uniformly stronger either: held-out log-likelihood improves on four of ten drugs, so by the same
-preregistered rule the limitation stands after three independent attempts. But it **does not widen the
-sets**, width ratio 1.011, and its cost per unit is **0.053**, second only to class weighting. It
-halves the missed-resistant rate, 0.108 to 0.054, for three tenths of a percentage point of confident
-calls.
+checked against numerical differentiation, sharpens the rule in a more nuanced way once evaluated under
+the interval resistance label. It is not uniformly stronger either: held-out log-likelihood improves on
+four of ten drugs, so by the same preregistered rule the limitation stands after four independent
+attempts (including the graph network of Section 12). It **does not widen the sets**, width ratio 1.011.
+Under the earlier label it halved the missed-resistant rate (0.108 to 0.054) at a cost of 0.053; under
+the interval label, however, it lowers the pooled missed rate only from **0.081 to 0.068** and its cost
+per unit jumps fourfold to **0.229**, second to class weighting in rank but close to pooled
+cross-lineage calibration (0.275).
 
-Its gain is concentrated on the drug where an earlier section showed signal being discarded. For
-chloramphenicol, held-out log-likelihood rises from -0.894 to -0.816, coverage from 0.826 to 0.912,
-and the missed rate falls from 0.5625 to **0.0469** — the same value class weighting reaches, by a
-completely different route. Where there is no structure to find it hurts: gentamicin's log-likelihood
-falls and its missed rate rises from 0.0157 to 0.0235.
+The reason is visible per drug. For chloramphenicol, held-out log-likelihood rises from -0.894 to
+-0.816, coverage from 0.826 to 0.912, and the missed rate falls from 0.5625 to **0.0469** — the same
+value class weighting reaches, by a completely different route. Where there is no structure to find it
+hurts: gentamicin's log-likelihood falls and its missed rate rises from 0.0157 to 0.0235, and under the
+interval label boosting misses **0.109** of sulfisoxazole-resistant isolates against **0.014** for the
+linear model, erasing most of the aggregate reduction.
 
 **It cannot be switched on selectively.** Held-out gain is uncorrelated with training-set gain
 (-0.083, p 0.48) and with the number of rounds retained (-0.125, p 0.29); tightening a threshold on
@@ -201,57 +212,61 @@ training gain lowers the average held-out gain rather than raising it, from 0.00
 leave-one-cell-out simulation of per-drug selection is right on 41 of 74 cells, 55.4 percent, below
 the 56.8 percent achieved by never boosting at all. The gain lives in individual cells, not in drugs:
 chloramphenicol has the largest mean gain, 0.115, with a standard deviation of 0.251 and half its
-cells negative. This parallels the final section: there, coverage failure cannot be anticipated from
+cells negative. This parallels Section 9: there, coverage failure cannot be anticipated from
 unlabelled genomes; here, a model improvement cannot be anticipated from labelled ones.
 
-**This revises the criterion.** How much a repair widens the sets predicts what it costs (Figure 5):
+**This revises the criterion.** How much a repair widens the sets still tracks what it costs across
+the four repairs under the interval label (Figure 5A):
 
 | repair | width ratio | cost per unit |
 |---|---|---|
-| gradient boosting | 1.011 | 0.053 |
-| class-weighted likelihood | 1.067 | 0.027 |
-| pooled cross-lineage plus weights | 1.247 | 0.237 |
-| relaxed proportional odds | 1.922 | 0.677 |
+| gradient boosting | 1.011 | 0.229 |
+| class-weighted likelihood | 1.066 | 0.027 |
+| pooled cross-lineage plus weights | 1.247 | 0.275 |
+| relaxed proportional odds | 1.922 | 0.948 |
 
-The two are related in magnitude rather than in rank, and the distinction matters. As a *ranking*, width
-ratio gets one adjacent pair the wrong way round, Spearman rho 0.800, p 0.200; the inverted pair are
-the two repairs whose width ratios differ by 5.5 percent, which is to say they are tied on the
-predictor while their costs differ two-fold. As a *magnitude*, the relationship is close to linear,
-Pearson r 0.993, p 0.007, and it survives dropping any one of the four points, r between 0.942 and
-0.999. The fitted line is cost equal to 0.712 times the width ratio minus 0.686, so each additional ten
-percent of width costs a further 0.071 per unit of missed-resistant reduction, and a repair that does
-not widen the sets at all is predicted to cost 0.027, the cheapest of the four. That intercept does not
-transfer to other cell sets: the sweep described below observes 0.128 at a width ratio of 0.999 on a
-different 107 cells.
-
-Four points are four measurements, not an estimated law, and the leave-one-out prediction errors, 0.032
-to 0.140, are of the same size as the values being predicted at the cheap end. What the four points
-support is the qualitative claim and a rough slope, not a calibrated rule.
+The two are related in magnitude rather than in rank, and the interval label exposes a fragility at the
+narrow end. As a *ranking*, width ratio gets one adjacent pair the wrong way round, Spearman rho 0.800,
+p 0.200; the two repairs whose width ratios sit near one (1.011 and 1.066) now differ **8.4-fold** in
+cost (0.229 against 0.027), showing that not widening sets is necessary for a cheap repair but not
+sufficient when a model hurts a single drug like sulfisoxazole. As a *magnitude*, the linear
+relationship remains strong across the full span, Pearson **r 0.965, p 0.035**, with fitted line
+`cost = 0.920 × width_ratio - 0.837` (predicted cost **0.083** at width ratio 1, no longer the cheapest
+measured). Crucially, that linear correlation rests on the high-width anchor: dropping any of the first
+three points leaves r between 0.965 and 0.998, whereas dropping relaxed proportional odds drops r to
+**0.458**, and leave-one-out prediction errors run from 0.047 to 0.373. Four points are four
+measurements, not an estimated law; they support the qualitative claim that large widening is always
+expensive, not a calibrated slope.
 
 **The same relationship holds inside a single repair, and holds more cleanly there.** Sweeping the
 strength of one repair, the class weight, as balanced weights raised to a power between zero and two,
-gives four more points (Figure 5B). On a preregistered run over 107 cells their rank order is perfect,
-Spearman rho 1.000, against 0.800 across the four repairs, and cost rises monotonically through 0.128,
-0.159, 0.780 and 2.067, a factor of 16.1 from the gentlest setting to the strongest. The slope is not
-transferable, 4.103 within against 0.712 across, because the within-repair curve climbs a saturating
-benefit from one baseline while the across-repair comparison spans four. What transfers is the shape and
-the direction: a repair pushed harder widens the sets and costs more per unit, in that order, every
-time. The relationship is therefore a property of the trade-off rather than a coincidence of four
-heterogeneous repairs.
+gives four more points (Figure 5B). On a preregistered rerun under the interval resistance label over
+135 cells across all six qualifying breakpoint drugs (143 before a degeneracy guard), their rank order
+is perfect, Spearman **rho 1.000** (Pearson **r 0.996**), against 0.800 across the four repairs, and
+cost rises monotonically through **0.146, 0.182, 0.945 and 2.488**, a factor of **17.0** from the
+gentlest setting to the strongest. The slope is not transferable, 4.819 within against 0.920 across,
+because the within-repair curve climbs a saturating benefit from one baseline while the across-repair
+comparison spans four. What transfers is the shape and the direction: a repair pushed harder widens
+the sets and costs more per unit, in that order, every time. The relationship is therefore a property
+of the trade-off rather than a coincidence of four heterogeneous repairs.
 
 **The sweep also locates our own configuration on that curve, and it is not the cheapest point.** Half
-the balanced weight costs 0.128 per unit of missed resistance avoided against 0.159 for the full
-balanced weight, and it does not widen the sets at all, width ratio 0.999 against 1.066. But it stops at
-a missed-resistant rate of 0.0401 where the full weight reaches 0.0285. It is a different point on the
-trade-off, cheaper and less cautious, not a better version of the same thing. Past the balanced weight
-the cost rises steeply, to 0.780 at one and a half times and 2.067 at twice, buying a further 0.007 of
-missed resistance. The balanced weight is therefore not a knob that rewards turning up.
+the balanced weight costs 0.146 per unit of missed resistance avoided against 0.182 for the full
+balanced weight, and it does not widen the sets at all, width ratio **0.999** against **1.045**. But
+it stops at a missed-resistant rate of **0.0357** where the full weight reaches **0.0276**, a gap of
+0.0081. It is a different point on the trade-off, cheaper and less cautious, not a better version of
+the same thing. Past the balanced weight the cost rises steeply, to 0.945 at one and a half times and
+2.488 at twice, buying a further 0.005 of missed resistance (0.0221 and 0.0223). The balanced weight
+is therefore not a knob that rewards turning up.
 
-A descriptive sweep on 22 cells had suggested that half the weight reaches the *same* missed rate as
-the full weight, which would have made it a free improvement. The preregistered run on 107 cells shows
-it does not, by 0.0116, and we registered that comparison and its threshold before running precisely
-because the first result was a minimum located after seeing the data. We report the full balanced weight
-throughout, because that is what was preregistered and scored everywhere else in this paper.
+A descriptive leave-one-serovar-out sweep (22 cells under the earlier label, and 28 cells under the
+interval label, where rho is also 1.000 and costs run 0.148, 0.227, 0.880 and 2.547) had suggested
+that half the weight reaches the *same* missed rate as the full weight (0.0229 for both under the
+interval label), which would have made it a free improvement. The preregistered leave-two-serovars-out
+rerun on 135 cells confirms it does not, by 0.0081, and we registered that comparison and its
+threshold before running precisely because the first result was a minimum located after seeing the
+data. We report the full balanced weight throughout, because that is what was preregistered and scored
+everywhere else in this paper.
 
 The distinction is therefore not between the model and the calibration layer: two of these change the
 model, and one of those buys caution while the other buys discrimination. **The distinction is how much
@@ -271,27 +286,28 @@ of a maximum chosen after the fact, and is why the round was run.
 
 ## 7. The two failures are separable, but only in one direction
 
-Crossing the two repairs in a two-by-two design on the drugs carrying a resistant breakpoint, with
-both outcomes measured on the same folds (Figure 4):
+Crossing the two repairs in a two-by-two design on the drugs carrying a resistant breakpoint (seven
+drugs for coverage, six with at least twenty resistant genomes under the interval label), with both
+outcomes measured on the same folds (Figure 4):
 
 | | baseline objective | class-weighted objective |
 |---|---|---|
-| **split conformal** | coverage 0.843, missed 0.331 | coverage 0.842, missed 0.038 |
-| **pooled plus weighted** | coverage 0.917, missed 0.147 | coverage **0.919**, missed **0.028** |
+| **split conformal** | coverage 0.843, missed 0.278 | coverage 0.842, missed 0.034 |
+| **pooled plus weighted** | coverage 0.917, missed 0.124 | coverage **0.918**, missed **0.025** |
 
-The objective change leaves coverage alone: cross-effect **+0.0005** against a main effect of +0.0754,
-seven tenths of one percent. The calibration change does *not* leave the missed rate alone, cutting it
-from 0.331 to 0.147, which contradicts the simplest reading of the sections above. The resolution is
-in how: calibration widens sets from 2.15 to 2.68 levels and gives up 0.0437 of confident calls, where
-the objective repair gives up 0.0080, so per unit it is **8.7 times** more expensive. The repairs that
-left the rate untouched entirely are exactly the calibration changes that do not widen. The two are
-sub-additive, interaction +0.1746.
+The objective change leaves coverage alone: cross-effect **-0.0001** against a main effect of +0.0749,
+about a tenth of one percent. The calibration change does *not* leave the missed rate alone, cutting it
+from 0.278 to 0.124, which contradicts the simplest reading of the sections above. The resolution is in
+how: calibration widens sets from 2.15 to 2.68 levels and gives up 0.0424 of confident calls, where the
+objective repair gives up 0.0067, so per unit it is **10.0 times** more expensive (0.275 against
+0.027). The repairs that left the rate untouched entirely are exactly the calibration changes that do
+not widen. The two are sub-additive, interaction +0.1453.
 
 **This cell is the clearest single statement of what the pipeline is worth**, because both corners are
-measured on one run over one set of folds. Against an unrepaired baseline, applying both moves
-coverage from 0.843 to 0.919, drugs at nominal from one of seven to six of seven, and the
-missed-resistant rate from 0.331 to 0.028, a twelvefold reduction, for 5.3 percentage points of
-confident calls and 0.78 of a dilution level.
+measured on one run over one set of folds. Against an unrepaired baseline, applying both moves coverage
+from 0.843 to 0.918, drugs at nominal from one of seven to six of seven, and the missed-resistant rate
+from 0.278 to 0.025, an elevenfold reduction, for 5.3 percentage points of confident calls and 0.78 of a
+dilution level.
 
 ## 8. What a laboratory actually sees, on one drug that works and one that fails
 
@@ -550,6 +566,17 @@ margin. The pattern survives the interval label: on sulfisoxazole the pooled arm
 227 resistant isolates where the pipeline misses 5, and on cefoxitin 34 of 142 where the pipeline
 misses 2.
 
+A preregistered pilot tested the obvious lineage-aware remedy on the same saved predictions under the
+interval label (six drugs, 46 cells feasible for both arms, 848 resistant isolates): setting the
+threshold to the worst-case empirical $(1-\alpha)$ quantile across training lineages holding at least
+five resistant calibration isolates. That worst-lineage rule cuts pooled risk control's missed rate by
+31 percent — from 0.129 to **0.088** at target 0.05 (109 to 75 misses) and from 0.165 to 0.107 at
+target 0.10 — for 2.8 percentage points of confident calls (0.782 to 0.754), rescuing gentamicin
+(0.125 to 0.016). Yet it **still fails its nominal 0.05 target** and remains more than four times worse
+than the recommended coverage pipeline on the same cells (17 of 848, 0.020, at 0.809 confident calls):
+cefoxitin with Heidelberg held out still misses 27 of 35 resistant isolates because the held-out
+lineage is harder than every training lineage.
+
 ## 12. A graph over gene families makes the model worse
 
 Every model above is linear in the thirty family indicators. A preregistered round replaced that linear
@@ -593,3 +620,80 @@ on the new serovars, the network misses 43 resistant observations against 41 for
 with confident calls on 0.710 against 0.680, about what the linear combination buys by loosening alpha.
 The recommended configuration stays linear; the network is an option for a laboratory that values more
 decisive calls, not a gain in safety.
+
+## 13. Allele-level features expose a dimensionality trap in density weighting; catalogue columns avoid it, yet decision-layer conjunction still wins
+
+Section 10 traced more than half of the combination's extra catches on ten unseen serovars (18 of 29)
+to gentamicin-resistant isolates carrying `grdA` (17) or `armA` (1), which lie outside the 30-family
+matrix. Two questions follow directly: whether moving the ordinal predictor itself to allele-level
+features closes that gap without a decision-layer rule, and whether feeding the seven binary
+drug-catalogue indicators directly into the ordinal model beats applying the same catalogue as a hard
+conjunction at the decision layer.
+
+A preregistered round compared four arms on the seven breakpoint drugs under the interval resistance
+label, using the same BV-BRC annotation source and the same recommended pipeline (`BoDuDoanMIC` at
+alpha 0.10): the 30-family baseline (`A`, reproducing all 20,684 outputs of Section 10 with zero
+discrepancies); 30 families plus all 37 NDARO allele symbols occurring in 3 to N-3 of the 1,677
+training genomes (`B`, 67 features, selected strictly on training genomes without drug maps or MIC
+labels); a diagnostic arm fitting the 67-feature ordinal model while computing density-ratio weights on
+the 30 families (`B_w30`), to separate discrimination from covariate-shift reweighting; and 30
+families plus the seven binary drug-catalogue indicators (`C`, 37 features). Each arm was evaluated
+on the ten unseen serovars (14,683 observations, 2,172 resistant, 62 coverage cells), the three
+control serovars (6,001 observations, 502 resistant, 19 cells), and leave-one-serovar-out folds of the
+eight-serovar cohort (11,563 observations, 868 resistant, 51 cells).
+
+| arm (ten unseen serovars) | confident calls | missed / 2,172 | VME | coverage (62 cells) | mean width |
+|---|---|---|---|---|---|
+| allele-catalogue rule | 0.8456 | 49 | 0.0226 | — | — |
+| `A` (30 families) | 0.6826 | 70 | 0.0322 | 0.9344 | 2.834 |
+| `A` + rule | 0.6804 | **41** | **0.0189** | — | — |
+| `B` (67 allele features) | 0.4603 | 43 | 0.0198 | 0.9508 | 4.043 |
+| `B` + rule | 0.4591 | 32 | 0.0147 | — | — |
+| `B_w30` (67 model, 30-family weights) | 0.6510 | 57 | 0.0262 | 0.9166 | 2.874 |
+| `B_w30` + rule | 0.6497 | 42 | 0.0193 | — | — |
+| `C` (30 families + 7 catalogue columns) | **0.7108** | 43 | 0.0198 | 0.9306 | **2.730** |
+| `C` + rule | 0.7107 | 42 | 0.0193 | — | — |
+
+**Raw allele expansion (`B`) buys half of its apparent safety by collapsing density-ratio sample size.**
+Viewed on missed resistance alone, `B` appears to close the out-of-cohort gap, cutting total misses
+from 70 to 43 (gentamicin from 23 to 4; outside Typhimurium from 48 to 20) while holding two-sided
+coverage at 0.951. Printing set width and effective calibration size shows what happened. Doubling
+feature dimensionality lets the domain classifier separate unseen serovars much more sharply: median
+normalised Kish effective sample size across the 70 serovar-by-drug batches drops more than twofold,
+from 0.162 (`A`) to **0.075** (`B`), mean set width jumps from 2.834 to **4.043 levels**, and
+confident calls fall by 22.2 percentage points, from 0.683 to **0.460** (collapsing to 0.119 in
+Agona, 0.134 in Derby and 0.194 in Hadar).
+
+**`B_w30` separates the two mechanisms cleanly.** Holding density-ratio weights fixed on the 30
+families recovers confident calls to 0.651 (width 2.874, coverage 0.917) and reveals the genuine
+allele-level discrimination gain: `B_w30` catches 15 of the 17 `grdA` gentamicin-resistant isolates
+from the 13 `grdA` genomes present in training, reducing gentamicin misses from 23 to 10 and total
+misses from 70 to 57 (34 outside Typhimurium). It cannot catch mechanisms absent from training: it
+still misses the single `armA` gentamicin isolate and all six non-`floR` chloramphenicol misses
+(chloramphenicol stays at 8 misses in `A`, `B` and `B_w30`). The remaining drop from `B_w30` to `B`
+— from 57 to 43 alone, and from 42 to 32 when combined with the rule — is density-ratio over-caution:
+eight of the nine extra mechanism-absent isolates withheld by `B` plus rule over `A` plus rule sit in
+Agona and Hadar, where `B` withholds more than four fifths of all calls (and our preregistered
+prediction that `B` plus rule would miss 38 to 44 isolates failed for that reason; `B_w30` plus rule
+misses 42). Cohort leave-one-serovar-out confirms the same split: `B` reduces misses from 19 to 16
+only by widening sets from 3.001 to 3.447 levels and giving up 11.0 percentage points of confident
+calls (0.779 to 0.669), whereas `B_w30` leaves misses completely unchanged at **19** (calls 0.739,
+width 3.042).
+
+**Putting the seven catalogue indicators inside the model (`C`) avoids the dimensionality trap, yet
+hard conjunction at the decision layer remains safer.** Adding the seven binary drug-catalogue columns
+to the 30 families avoids sparse high-dimensional separation (median Kish 0.111) and groups
+zero-training-count alleles with seen mechanisms of the same drug: `C` catches all 18 `grdA`/`armA`
+gentamicin isolates (gentamicin misses 23 to 6, all six mechanism-absent) and all six extra
+chloramphenicol isolates (8 to 2), cutting total out-of-cohort misses from 70 to **43** (22 outside
+Typhimurium) while **narrowing** sets (2.730 against 2.834 levels, coverage 0.931) and **raising**
+confident calls from 0.683 to **0.711**. The same pattern holds on the three control serovars (24
+misses against 25, calls 0.832 against 0.827, width 2.324 against 2.399) and on cohort
+leave-one-serovar-out (17 misses against 19, calls **0.804** against 0.779, width 2.950 against
+3.001, coverage 0.927). Yet `C` alone still does not beat decision-layer conjunction `A` plus rule on
+missed resistance (**43** against **41** out of cohort; **17** against **15** in cohort), because a
+finite L2-penalised linear weight on a binary indicator can still be overridden on a borderline
+isolate (one nalidixic-acid isolate in Muenchen), whereas decision-layer conjunction hard-blocks
+every catalogued determinant. Combining `C` with the rule eliminates that miss at the cost of a
+single call in 14,683 (**42** misses at **0.711** confident calls out of cohort; **16** misses at
+**0.804** in cohort), giving a sharper operating option alongside the recommended `A` plus rule.

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 import chay_hc as H                                     # noqa: E402
 import chay_hi as I                                     # noqa: E402
+from hah_kha_thi import nhan_khang                      # noqa: E402
 
 OUT = ROOT / "results/ban_thao_2_mic"
 
@@ -25,7 +26,8 @@ def main():
     DT = pd.read_csv(ROOT / "results/mic_do_dong_thuan_20270212/dong_thuan_theo_thuoc.csv",
                      index_col=0)
     HT = pd.read_csv(ROOT / "results/mic_trong_so_20270209/ht_theo_thuoc.csv", index_col=0)
-    HS = pd.read_csv(ROOT / "results/mic_doi_muc_tieu_20270207/hs_theo_thuoc.csv", index_col=0)
+    # Nhan khang dung theo CLSI (dot HAM, results/mic_nhan_dung_20270222/hs_theo_thuoc.csv)
+    HS = pd.read_csv(ROOT / "results/mic_nhan_dung_20270222/hs_theo_thuoc.csv", index_col=0)
     o = []
     for ab in THUOC:
         g = lab[lab.antibiotic == ab].drop_duplicates("genome_id")
@@ -34,7 +36,7 @@ def main():
                         np.where(np.isin(sign, [">", ">="]), 2, 0))
         lv = I.luoi(t, kind)
         smax, rmin = H.CLSI.get(ab, (None, None))
-        kh = float((t >= np.log2(rmin)).mean()) if rmin else np.nan
+        kh = float(nhan_khang(t, kind, rmin, "kiem_duyet").mean()) if rmin else np.nan
         o.append(dict(
             drug=ab, genomes=len(g), grid_levels=len(lv),
             censored=float((kind != 0).mean()),

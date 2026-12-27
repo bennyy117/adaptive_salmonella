@@ -78,7 +78,7 @@ def main():
                    ("phuong phap", len(pp_than.split())), ("chu thich", len(hb_than.split()))]:
         print(f"    {ten:16s} {n:5d}")
     thieu = [x for x in ["Figure 1", "Figure 2", "Figure 3", "Figure 4", "Figure 5", "Figure 6",
-                         "Table 1", "Table 2"] if x not in s]
+                         "Figure 7", "Figure 8", "Table 1", "Table 2", "Table 3"] if x not in s]
     print(f"  hinh va bang khong duoc nhac den trong ban ghep: {thieu or 'khong thieu cai nao'}")
 
 

@@ -4,11 +4,13 @@ Viết 13:22 ngày 14/12/2026. Mỗi câu kèm chỗ trong bản thảo đã tr�
 
 ## 1. "Có phải chỉ vì mô hình nền yếu không?"
 
-**Đã thử ba hướng, cả ba cho mô hình yếu hơn.** Làm giàu đặc trưng: độ đồng thuận 0,9428 xuống
-0,9261. Bỏ tỉ lệ odds: xuống 0,7935. Tăng cường gradient trên chính hàm hợp lý có kiểm duyệt: log hợp
-lý giữ lại chỉ tốt lên ở 4 trên 10 thuốc. Mỗi lần đều có quy tắc đọc chốt **trước** buộc ghi đúng như
-vậy. **Vững, và đã viết vào Giới hạn.** Chỗ yếu còn lại: không bài nào chứng minh được là không tồn
-tại mô hình mạnh hơn.
+**Đã thử bốn hướng, cả bốn đều không cho mô hình mạnh hơn đều trên các thuốc.** Làm giàu đặc trưng:
+độ đồng thuận 0,9428 xuống 0,9261. Bỏ tỉ lệ odds: xuống 0,7935. Tăng cường gradient trên chính hàm
+hợp lý có kiểm duyệt: log hợp lý giữ lại chỉ tốt lên ở 4 trên 10 thuốc (và dưới nhãn khoảng CLSI làm
+tăng bỏ sót sulfisoxazole lên 0,109 so với 0,014). Mạng đồ thị đồng xuất hiện họ gene (`HAI`): độ
+đồng thuận giảm còn 0,9359 và bỏ sót tăng 0,035 → 0,054; mạng ẩn không đồ thị (`HAP`) trên 10 serovar
+mới không an toàn hơn (69 so với 70). Mỗi lần đều có quy tắc đọc chốt **trước** buộc ghi đúng như vậy.
+**Vững, và đã viết vào Giới hạn.**
 
 ## 2. "Sao không dùng conformal có trọng số, phép chuẩn cho dịch chuyển hiệp biến?"
 
@@ -17,19 +19,19 @@ dòng. Cộng cả hai thì tốt nhất: 0,9220 và 9 trên 10 thuốc. **Vữn
 
 ## 3. "Sao không dùng Mondrian theo nhãn, phép chữa cho lớp thiểu số?"
 
-**Đã dùng, và nó không chuyển.** Tỉ lệ bỏ sót y hệt nền trên cả năm thuốc, không sai một chữ số, dù
-nó làm tụt dám quyết tới 0,29 điểm ở amox clav. **Vững, và là một trong năm kết quả âm có đối chứng.**
+**Đã dùng, và nó không chuyển (đã chạy lại trên đủ 6 thuốc theo nhãn khoảng CLSI, đợt HAS).** Tỉ lệ
+bỏ sót y hệt nền trên cả sáu thuốc, không sai một chữ số, dù nó làm tụt dám quyết tới 0,29 điểm ở
+amox clav; riêng sulfisoxazole có 0 điểm hiệu chuẩn kháng đo chính xác ở 8/8 fold nên buộc lùi 100%
+về ngưỡng biên. **Vững, và là một trong năm kết quả âm có đối chứng.**
 
 ## 4. "Một đoàn hệ, tám dòng. Có khái quát được không?"
 
-**Không, và bài nói thế, kèm lý do thật.** Đoàn hệ ngoài có đúng tám serovar vì **kịch bản lấy dữ
-liệu của một đợt trước ghi cứng tám serovar ấy và chặn mỗi serovar ở 350 bộ gene**; trước khi lọc,
-Saintpaul đứng đúng 350 và Heidelberg 349. BV-BRC **còn** serovar khác có MIC. Bài nói thẳng chuyện
-ấy thay vì ngụ ý dữ liệu đã cạn, và nói rõ vì sao không mở rộng: mọi con số gắn với đoàn hệ này và
-với một bộ kiểm chứng tính lại từng con số từ nó. **Đây là chỗ một người phản biện có tài khoản
-BV-BRC sẽ kiểm trong năm phút, nên phải nói đúng.** Đoàn hệ nội bộ đã kiểm
-và loại vì thang MIC thưa và đứt quãng. **Đây là giới hạn chính của bài.** Cái giảm nhẹ: mọi kết quả
-âm được làm mạnh thêm, chứ không yếu đi, bởi tính không độc lập của các ô.
+**Đã kiểm định ngoài mù trên 10 serovar mới của BV-BRC (2.120 bộ gen, 2.172 ca kháng, đợt HAG/HAL).**
+Độ phủ hai phía chuyển rất vững (`0,927` so với `0,876` chia đôi chuẩn, thắng 10/10 serovar), nhưng
+bỏ sót ngoài Typhimurium tăng gấp ba (`0,072`) và lời gọi chắc giảm còn `0,683` do trọng số tỉ số mật
+độ. Bài nói rõ phép kiểm này ngoại tuyến về **dòng** chứ chưa ngoại tuyến về **phòng thí nghiệm/nguồn
+dữ liệu** (vẫn cùng BV-BRC và bảng vi pha loãng), và giữ rõ lý do loại đoàn hệ NARMS nội bộ (thang
+MIC thưa và đứt quãng). **Đã được giảm nhẹ mạnh so với bản đầu.**
 
 ## 5. "74 ô nhưng chỉ 8 dòng, trị p của anh lạc quan."
 
@@ -83,9 +85,14 @@ cách chia bỏ một serovar:
 Thắng F1 ở 5 trên 7 thuốc, và hai chỗ thua thì một là chênh 0,001. **Kết quả âm có chứng minh, giờ
 vững qua cả embedding lẫn GNN huấn luyện.**
 
-**Vững hơn em tưởng.** Chỗ còn thật sự thiếu, và phải nói rõ vì nó hẹp hơn nhiều so với câu phản biện
-chung chung: phép so GNN ấy là **gọi kháng hay nhạy nhị phân**, không phải dự đoán MIC thứ tự. Chưa ai
-thử một biểu diễn học được **cho chính bài toán MIC thứ tự có kiểm duyệt** của bài này.
+**Vững hơn nhiều sau các đợt HAI, HAP và HAT.** Cả hai khoảng trống cũ đều đã được kiểm nghiệm trực
+tiếp trên chính bài toán MIC thứ tự có kiểm duyệt: (1) biểu diễn học được dạng GCN đồng xuất hiện
+(`HAI`) làm mô hình tệ đi và mạng ẩn (`HAP`) không an toàn hơn tuyến tính; (2) mở rộng sang **67 đặc
+trưng mức allele** (`HAT`, nhánh `B` và `B_w30`) bắt được `15/17` ca gentamicin `grdA` nhưng dính bẫy
+chiều cao trong trọng số mật độ (Kish giảm một nửa `0,162 → 0,075`, gọi chắc tụt `0,683 → 0,460`);
+đưa **7 cột danh mục** vào mô hình (`C`) tránh được bẫy đó (gọi chắc `0,711`) nhưng vẫn không an toàn
+bằng ghép cứng tầng quyết định (`43` so với `41`). Phần còn mở giờ thu hẹp rất gọn: chỉ còn **k-mer
+tham chiếu tự do và trình tự thô** cho bài toán MIC thứ tự.
 
 ## 9. "Hiệu chuẩn theo nhóm với cỡ nhóm nhỏ thì phân vị vô nghĩa."
 
@@ -105,31 +112,39 @@ tập huấn luyện (am 0,083) cũng không với số vòng đã giữ (am 0,1
 
 ## 12. "Làm sao tin con số nào trong bài này?"
 
-**Mỗi con số có một phép tính lại độc lập.** `code/gr1_catalog/verify.py` chạy hơn 1.500 phép kiểm,
-mỗi phép tính lại từ tệp nguồn rồi so với trị đã báo. Mỗi đợt có chốt trước ghi số dự đoán, độ tin,
-quy tắc rỗng và quy tắc đọc, viết **trước** khi chạy. Sổ cái tích luỹ 859 phép thử thật với 291 sai,
-và chính độ tin ấy được soát lại trong Phương pháp. **Vững, và là điểm bán của bài.**
+**Mỗi con số có một phép tính lại độc lập.** `code/gr1_catalog/verify.py` kết hợp các bộ kiểm chứng
+độc lập cho từng đợt mới (`verify_hag/hah/hal/ham/han/has/hat.py`) và bộ kiểm toán nhất quán văn bản
+`soat_ban_thao_2.py` kiểm lại từng bảng, từng hình và từng con số từ tệp nguồn. Mỗi đợt có chốt trước
+ghi số dự đoán, độ tin, quy tắc rỗng và quy tắc đọc, viết **trước** khi chạy. Sổ cái tích luỹ **993
+phép thử thật với 311 sai** (cả 5 băng độ tin bảo thủ +3,8 đến +9,5 điểm phần trăm), và chính độ tin
+ấy được soát lại trong Phương pháp. **Vững, và là điểm bán của bài.**
 
 ## 13. "Thế quy tắc gene mà các phòng thí nghiệm đang dùng thì sao? Có cần conformal không?"
 
-**Đây là câu nặng nhất, và câu trả lời thẳng là: một mình thì không.** Với danh mục allele đúng của dự
-án, quy tắc "không mang allele nào của thuốc thì báo nhạy" cho lời gọi chắc **0,9286** và bỏ sót
-**0,0380**, còn đường ống cho 0,7504 và 0,0222. Đường ống một mình mua mỗi ca kháng bắt thêm bằng **178**
-xét nghiệm. Người phản biện có quyền nói đó là giá quá đắt, và bài **nói trước** điều ấy.
+**Đây là câu nặng nhất, và câu trả lời thẳng là: một mình thì không.** Dưới nhãn khoảng CLSI (11.563
+quan sát, 868 ca kháng trong cohort), quy tắc "không mang allele nào của thuốc thì báo nhạy" cho lời
+gọi chắc **0,9183** và bỏ sót **0,0346** (`30/868`), còn đường ống cho `0,7593` và `0,0219` (`19/868`,
+tốn `167` xét nghiệm mỗi ca kháng bắt thêm). Ngoài cohort (10 serovar mới, `2.172` ca kháng), đường
+ống một mình thậm chí bỏ sót nhiều hơn quy tắc (`70` so với `49`).
 
-**Nhưng hai thứ bỏ sót những ca khác nhau, và bài khuyến nghị ghép chúng.** Chỉ báo nhạy khi cả hai cùng
-nói nhạy: bỏ sót **8 trên 631** (0,0127), mất **17** lời gọi chắc trên 9.999 so với đường ống một mình,
-trội ở cả sáu thuốc và cả tám dòng giữ lại, không tham số, và **thừa hưởng** bảo đảm conformal vì nó chỉ
-rút bớt lời gọi. Nên câu trả lời đúng là: **conformal không thay quy tắc, nó gác cổng sau quy tắc**, và
-thứ nó thêm mà quy tắc không có là một tỉ lệ sai được nói trước. **Vững, đã chốt trước (đợt HAK).**
+**Nhưng hai thứ bỏ sót những ca khác nhau, và bài khuyến nghị ghép chúng.** Chỉ báo nhạy khi cả hai
+cùng nói nhạy: bỏ sót **13/868** (`0,0150`) trong cohort (mất `17` lời gọi chắc trên `11.563`), và
+**41/2.172** (`0,0189`) trên 10 serovar mới (chỉ mất `3` ca nhạy để bắt thêm `29` ca kháng). Ngay cả
+khi đưa thẳng 7 cột danh mục vào mô hình (`HAT`, nhánh `C`), mô hình một mình vẫn bỏ sót nhiều hơn
+phép ghép cứng (`43` so với `41` ngoài cohort; `17` so với `15` trên LOSO). Ở `alpha = 0,20`, phép
+ghép còn trội hoàn toàn đường ống ở `0,10` trên cả hai trục. **Vững, đã chốt trước qua `HAK`, `HAL`,
+`HAR` và `HAT`.**
 
 Chỗ còn yếu: so sánh này ở mức gọi nhạy hay kháng. Quy tắc không cho MIC, còn đường ống cho cả khoảng
 MIC; giá trị ấy bài chưa định lượng.
 
-## Ba chỗ yếu thật, xếp theo mức nghiêm trọng
+## Ba chỗ yếu thật còn lại (cập nhật 27/12/2026), xếp theo mức nghiêm trọng
 
-1. **Một đoàn hệ, tám dòng.** Không khắc phục được bằng dữ liệu đang có.
-2. **Chưa ai thử biểu diễn học được cho chính bài toán MIC thứ tự.** K-mer, pangenome và một GNN
-   huấn luyện thì **đã so**, và đều không hơn ma trận 30 họ khi chia theo dòng; nhưng cả ba phép so ấy
-   đều ở mức gọi kháng nhạy nhị phân, không ở mức MIC.
-3. **Hai khẳng định (M12, M15) là cực đại hậu nghiệm**, đang được thử lại trên fold mới ở đợt HAC.
+1. **Ngoại tuyến về dòng (10 serovar mới) nhưng vẫn cùng một nguồn cơ sở dữ liệu (BV-BRC) và bảng vi
+   pha loãng.** Chưa có kiểm định độc lập từ phòng thí nghiệm khác hoặc loài vi khuẩn khác (đoàn hệ
+   NARMS nội bộ bị loại có căn cứ vì thang MIC đứt quãng).
+2. **Chưa thử biểu diễn tham chiếu tự do (k-mer hoặc trình tự thô) cho bài toán MIC thứ tự có kiểm
+   duyệt.** (GCN, mạng ẩn, 67 đặc trưng allele và 7 cột danh mục đều đã được kiểm nghiệm trực tiếp
+   trong `HAI`, `HAP`, `HAT`.)
+3. **Bản gốc Nguyễn và cộng sự 2019 (JCM) chưa tải được bản PDF** để xác nhận mốc so sánh VME của
+   ngành trước khi đưa con số đó vào bản thảo (hiện bản thảo không trích số chưa kiểm chứng ấy).

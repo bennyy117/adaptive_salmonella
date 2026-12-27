@@ -64,10 +64,12 @@ recorded number instead of the interval, as an earlier stage of this work did, m
 recorded one dilution below R as a right-censored reading: 227 sulfisoxazole isolates recorded as
 greater than 256 mg/L against R = 512, and 10 cefoxitin isolates recorded as greater than 16 mg/L
 against R = 32. With the interval label the seven breakpoint drugs hold 868 resistant genomes rather
-than 631, and sulfisoxazole holds 227 rather than none. Some analyses reported below were completed
-before this was found and use the earlier label; each says so where it is reported, and the
-recommended pipeline, the gene-rule comparison and the combination are reported with the interval
-label.
+than 631, and sulfisoxazole holds 227 rather than none. All core results in this manuscript — the per-drug summary, prevalence staircase, repair comparison,
+two-by-two factorial, across- and within-repair width–cost analyses, label-conditional Mondrian
+calibration, conformal risk control, gene-catalogue comparison, combination, and external serovar
+validation — are reported with the interval label; only two secondary sensitivity checks completed
+earlier (the asymmetric loss penalty and the classifier-as-feature arm) and the descriptive sweep
+plotted in Figure 5B use the earlier label, and each is marked explicitly where reported.
 
 ## Base model
 
@@ -136,10 +138,10 @@ distinct levels. This yields 74 usable serovar-by-drug cells out of a possible 8
 
 **Three rounds use a second fold structure, leave-two-serovars-out**, holding out every pair of
 serovars in turn so that each model sees six lineages rather than seven and every test set is a
-combination the first design never produced. The same admissibility conditions apply. This yields 278
-cells across ten drugs and 28 pairs for the replication of the diagnostic null, 115 for the sweep of
-class-weight strength on the drugs carrying a resistant breakpoint, and six or seven held-out folds per
-genome for the stratified analysis of missed isolates. Training sets under the two designs overlap, so
+combination the first design never produced. The same admissibility conditions apply. This yields 278 cells across ten drugs and 28 pairs for the replication of the diagnostic null, 143
+(135 after a degeneracy guard) for the interval-label sweep of class-weight strength across the six
+qualifying breakpoint drugs, and six or seven held-out folds per genome for the stratified analysis of
+missed isolates. Training sets under the two designs overlap, so
 the second is a semi-independent replication rather than an independent one; we say so wherever its
 results appear.
 
@@ -181,7 +183,10 @@ controlled quantity is the probability that a resistant isolate is called suscep
 attainable only when n reaches 9 at alpha 0.10 and 19 at alpha 0.05, and an unattainable cell makes no
 susceptible call. Calibration sets were built either by a random split of all training genomes or by
 pooling cross-lineage scores as for coverage, on the same class-weighted model, so that the risk and
-coverage arms differ only in their threshold.
+coverage arms differ only in their threshold. A preregistered pilot on the same saved predictions
+tested a worst-lineage threshold: for each training serovar holding at least five resistant
+calibration isolates, the empirical (1-alpha) quantile of m was computed within that serovar and the
+maximum across qualifying training serovars was deployed on the held-out lineage.
 
 ## Decision layer
 
@@ -246,6 +251,21 @@ pipeline was fitted once per drug on all eight cohort serovars and applied to ea
 batch; coverage was computed on exact readings in cells with at least twenty of them, and missed
 resistance and confident calls on all readings.
 
+## Expanded allele-level and catalogue-in-model features
+
+To test whether moving past the 30 gene families removes the need for a decision-layer rule, four
+feature-and-weighting arms were compared on the seven breakpoint drugs under the interval resistance
+label using the same BV-BRC NDARO annotations and the recommended pipeline (`BoDuDoanMIC`, alpha 0.10):
+(A) the 30-family matrix; (B) the 30 families augmented with all NDARO allele symbols present in at
+least 3 and at most N-3 of the 1,677 training genomes (37 additional binary columns, 67 total),
+selected strictly on training genomes without drug mappings or MIC labels; (`B_w30`) a diagnostic
+control fitting the censored ordinal model on the 67 columns of B while estimating the covariate-shift
+density-ratio weights on the 30 columns of A; and (C) the 30 families augmented with the seven binary
+drug-catalogue indicators (37 total). All four arms and their conjunctions with the allele-catalogue
+rule were evaluated on the ten unseen serovars (14,683 observations, 2,172 resistant), the three
+control serovars (6,001 observations, 502 resistant), and leave-one-serovar-out folds of the
+eight-serovar cohort (11,563 observations, 868 resistant).
+
 ## Reproducibility and self-checking
 
 Every round is preregistered in a file written before the run, carrying numbered predictions with
@@ -270,9 +290,9 @@ with each piece switchable, so that the factorial table can be reproduced from t
 falls back to standard split conformal when no lineage qualifies, and to the unweighted likelihood
 when no resistance labels are supplied, reporting either fallback on the fitted object.
 
-The ledger makes the stated confidences auditable, and we audit them. Across 875 scored predictions
+The ledger makes the stated confidences auditable, and we audit them. Across 993 scored predictions
 the stated figures are well calibrated and slightly conservative: in every confidence band the
-realised accuracy exceeds the stated value, by 2.2 to 8.9 percentage points.
+realised accuracy exceeds the stated value, by 3.8 to 9.5 percentage points.
 
 Within the work reported here the record divides in two, and we report both halves. The first eleven
 rounds of this arc were **overconfident**: 53 predictions at a mean stated confidence of 62.3 realised

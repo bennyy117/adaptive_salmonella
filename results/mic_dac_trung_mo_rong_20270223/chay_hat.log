@@ -1,0 +1,23 @@
+Ma tran: A=(6385, 30), B=(6385, 67), C=(6385, 37)
+
+=== 1. CHAY NGOAI COHORT (HAL framework, 4 nhanh A, B, B_w30, C) ===
+  [EXT] amoxicillin/clavulanic acid  (44.3s)
+  [EXT] chloramphenicol              (67.9s)
+  [EXT] sulfisoxazole                (36.2s)
+  [EXT] cefoxitin                    (73.7s)
+  [EXT] ciprofloxacin                (31.3s)
+  [EXT] nalidixic acid               (155.5s)
+  [EXT] gentamicin                   (65.1s)
+da ghi hat_ngoai_theo_bo_gen.csv (20684 dong)
+
+=== 2. CHAY COHORT LOSO (8 serovar, 7 thuoc, 4 nhanh A, B, B_w30, C) ===
+  [LOSO] amoxicillin/clavulanic acid  (249.6s)
+  [LOSO] chloramphenicol              (394.2s)
+  [LOSO] sulfisoxazole                (187.8s)
+  [LOSO] cefoxitin                    (330.8s)
+  [LOSO] ciprofloxacin                (160.5s)
+  [LOSO] nalidixic acid               (591.8s)
+  [LOSO] gentamicin                   (304.4s)
+da ghi hat_loso_theo_bo_gen.csv (11563 dong)
+
+XONG TOAN BO HAT trong 2696.3s

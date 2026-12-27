@@ -1,0 +1,9 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAS,HAS1,92,80,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,HAD nhan dung (135 o): Spearman rho = 1.0000
+HAS,HAS2,92,75,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,"gia [0.1461, 0.1823, 0.9454, 2.4877], ti so 2.0/0.5 = 17.03x"
+HAS,HAS3,92,70,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,gia 0.5=0.1461 vs 1.0=0.1823; rong 0.5=0.9988 vs 1.0=1.0448
+HAS,HAS4,92,60,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,bo_sot(0.5)=0.0357 - bo_sot(1.0)=0.0276 = +0.0081 (vach >0.005)
+HAS,HAS5,92,65,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,gia(1.0) = 0.1823 so voi vach >0.165 (cu 0.1592)
+HAS,HAS6,92,60,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,"QUET LOSO (28 o): rho=1.0000, gia 0.5=0.1482 vs 1.0=0.2265"
+HAS,HAS7,92,85,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,HU Mondrian C vs A: max|diff|=0.0e+00 tren ca 6 thuoc (5 sau loc chac>=0.50)
+HAS,HAS8,92,70,dat,results/mic_nhan_dung_con_lai_20270223/PREREGISTRATION_HAS.md,results/mic_nhan_dung_con_lai_20270223/cham_has.txt,"suy_bien_B=9/10, sulfisoxazole n_hc_khang==0: 8/8"

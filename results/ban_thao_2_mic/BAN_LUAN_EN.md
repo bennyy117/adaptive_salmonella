@@ -42,11 +42,12 @@ alone at almost no cost in actionable answers.
 
 ## Discussion
 
-Measured on one run over one set of folds, applying both repairs moves coverage from 0.843 to 0.919,
-taking drugs at nominal from one of seven to six of seven, and cuts the fraction of resistant isolates
-called confidently susceptible from 0.331 to 0.028. It costs 5.3 percentage points of confident calls
-and 0.78 of a dilution level. That is what the pipeline is worth; the rest of this section is about
-which part of it does what, and why that matters more than the headline.
+Measured on one run over one set of folds under the interval resistance label, applying both repairs
+moves coverage from 0.843 to 0.918, taking drugs at nominal from one of seven to six of seven, and cuts
+the fraction of resistant isolates called confidently susceptible from 0.278 to 0.025. It costs 5.3
+percentage points of confident calls and 0.78 of a dilution level. That is what the pipeline is worth;
+the rest of this section is about which part of it does what, and why that matters more than the
+headline.
 
 Two things fail, and they are not the same thing.
 
@@ -69,29 +70,31 @@ a laboratory adopting the pipeline for a lineage it has not seen should expect t
 
 **Class imbalance is a calibration problem only in the weak sense that caution helps.** A two-by-two
 factorial separates the two repairs cleanly in one direction and not the other. The objective change
-does not touch coverage: its cross-effect is seven tenths of one percent of the calibration factor's
-main effect. The calibration change does touch the missed-resistant rate, halving it, but it pays for
-that with width and with confident calls, and per unit of improvement it is nearly nine times more
-expensive than changing the objective. The repairs that leave the rate untouched entirely are
-precisely the calibration changes that do not widen. The honest summary is therefore not that
-calibration cannot help, but that it can only help by being more cautious, while the objective helps
-by discriminating better.
+does not touch coverage: its cross-effect is about a tenth of one percent of the calibration factor's
+main effect. The calibration change does touch the missed-resistant rate, more than halving it, but it
+pays for that with width and with confident calls, and per unit of improvement it is **ten times** more
+expensive than changing the objective. The repairs that leave the rate untouched entirely are precisely
+the calibration changes that do not widen. The honest summary is therefore not that calibration cannot
+help, but that it can only help by being more cautious, while the objective helps by discriminating
+better.
 
 **Class imbalance is not a calibration problem in the strong sense.** Overall coverage
 can sit at its nominal level while the fraction of genuinely resistant isolates called confidently
-susceptible runs from 1.4 percent to 100 percent, tracking how rare resistance is for that drug. Two
-different calibration repairs, an asymmetric loss and label-conditional Mondrian calibration, leave
-that fraction identical to the baseline to the last digit, while visibly moving the decision boundary
-for other genomes. The reason is simple once stated: a missed resistant isolate is one the model is
+susceptible runs from 1.4 percent to 100 percent, tracking how rare resistance is for that drug. An
+asymmetric loss (under the earlier label) and label-conditional Mondrian calibration (across all six
+qualifying drugs under the interval label) leave that fraction identical to the baseline to the last
+digit, while visibly moving the decision boundary for other genomes; on sulfisoxazole, because every
+resistant isolate is right-censored, exact-reading Mondrian calibration has zero resistant calibration
+points in every fold and falls back to the marginal threshold. The reason is simple once stated: a missed resistant isolate is one the model is
 confidently wrong about, with almost all predicted mass below its true level, and no quantile can
 raise a bound past that.
 
 What does work is changing the model or importing an outside signal. Weighting the censored
-likelihood by inverse class frequency cuts the missed-resistant rate eightfold and costs *fewer*
-confident calls than a decision-layer guard built on a separate classifier. The mechanism is
-measurable: weighting leaves the fitted thresholds where they were and widens the discriminative
-coefficients. Conformal prediction is invariant to monotone recalibration, so an intercept shift
-would have been absorbed; a slope change is not.
+likelihood by inverse class frequency cuts the missed-resistant rate nearly eightfold (0.271 to 0.035)
+and costs *fewer* confident calls than a decision-layer guard built on a separate classifier (0.874
+against 0.836). The mechanism is measurable: weighting leaves the fitted thresholds where they were and
+widens the discriminative coefficients. Conformal prediction is invariant to monotone recalibration, so
+an intercept shift would have been absorbed; a slope change is not.
 
 **How many lineages a laboratory needs is the wrong question, and asking it correctly changes the
 advice.** We expected coverage to climb with the number of training lineages and to find a threshold
@@ -194,10 +197,29 @@ that level misses 629 of 2,172; a threshold should never be loosened without the
 that its value comes from the catalogue as much as from the conformal layer; what the conformal layer
 contributes that no rule can is a stated error rate and a mechanism for holding it across lineages.
 
+**The same width–caution principle governs feature expansion, and reveals a dimensionality trap in
+weighted conformal prediction (Section 13).** Expanding the 30-family matrix with 37 training-selected
+NDARO allele symbols (`B`) cuts out-of-cohort misses from 70 to 43, which looks like a feature-space
+remedy until width and effective sample size are inspected. Holding density-ratio weights fixed on
+the 30 families (`B_w30`) shows that genuine allele-level discrimination — mostly catching 15 of 17
+`grdA` gentamicin isolates — accounts for only 13 of those 27 catches (70 to 57) and zero catches on
+cohort leave-one-serovar-out (19 unchanged). The remaining gain comes from high-dimensional covariate
+separation collapsing median normalised Kish sample size from 0.162 to 0.075, widening sets from 2.83
+to 4.04 levels and wiping out 22 percentage points of confident calls (0.683 to 0.460). Conversely,
+adding the seven compact drug-catalogue indicators inside the model (`C`) avoids the dimensionality
+trap, captures zero-training-count alleles such as `armA` and `catA`, narrows sets (2.73 levels), and
+raises confident calls both out of cohort (0.711) and in cohort (0.804); yet even `C` alone misses
+slightly more resistant isolates than hard decision-layer conjunction `A` plus rule (43 against 41
+out of cohort; 17 against 15 in cohort). For weighted conformal pipelines, sparse feature expansion
+should not be passed unchecked into the density-ratio estimator, and compact catalogue signals belong
+at the decision layer — or in both layers (`C` plus rule) — rather than inside the linear model alone.
+
 **Guaranteeing missed resistance directly is worse, not better.** A reader will ask why we repair
 coverage at all when conformal risk control can bound the very major error rate itself. We ran it, and
 on held-out lineages it missed 12 to 16 percent of resistant isolates at nominal levels of 5 and 10
-percent, against 2.2 percent for the pipeline that promises nothing about them (Section 11). The reason
+percent, against 2.2 percent for the pipeline that promises nothing about them (Section 11). Even a
+worst-lineage pilot that sets the threshold from the hardest training lineage still misses 8.8 percent
+at a 5 percent target against 2.0 percent for the coverage pipeline on the same cells. The reason
 generalises beyond this dataset. A loss that charges only for missed resistance lets the threshold
 fall to the lowest value the calibration isolates allow, and under lineage shift the calibration
 isolates are the easy ones. The coverage criterion is chosen by every genome, most of them susceptible,
@@ -207,10 +229,11 @@ exchangeable calibration data inherits the same weakness, and a laboratory shoul
 nominal level as protection on a lineage it has not calibrated on.
 
 **A reporting recommendation follows directly.** Aggregated very major error rates hide the failure
-they are meant to expose. On our own data the same measure reads 32.3 percent averaged over drugs and
-10.3 percent pooled over isolates, because the drugs with abundant resistance dominate the pool. The
-pooled figure is the one conventionally reported, and it conceals a drug that fails completely.
-Report per drug, alongside the prevalence of resistance for that drug.
+they are meant to expose. On our own data under the interval label, the same measure reads 27.1 percent
+averaged over six drugs and 7.8 percent pooled over isolates, a 3.5-fold gap, because the drugs with
+abundant resistance dominate the pool. The pooled figure is the one conventionally reported, and it
+conceals a drug that fails completely. Report per drug, alongside the prevalence of resistance for that
+drug.
 
 **The predictor being calibrated is an ordinary one, and that matters for reading everything above.**
 Its essential agreement under lineage splits is 0.9428 pooled, within the range reported for
@@ -236,17 +259,16 @@ limitations, as the result of four attempts rather than as an open thread.
 
 **Those attempts also corrected our own account of what separates a good repair from a merely
 cautious one.** We had attributed the difference to where a repair sits, inside the model or in the
-calibration layer. Boosting refutes that: it changes the model, as relaxing proportional odds does,
-yet the two sit at opposite ends of the cost scale. What does separate them is how much they widen the
-sets: width ratios 1.011, 1.067, 1.247 and 1.922 against costs 0.053, 0.027, 0.237 and 0.677, a close
-to linear relationship, Pearson r 0.993, that survives dropping any one of the four points. It is not a
-reliable *ranking* — the two cheapest repairs are tied on width to within 5.5 percent and come out in
-the wrong order, Spearman rho 0.800 — and four points are four measurements rather than an estimated
-law. But the fitted slope says something usable: every further ten percent of width costs about 0.071
-per unit of missed resistance, and the line's value where a repair does not widen at all, 0.027, is the
-cheapest cost we measured. **The criterion is how much a repair widens the sets, and it is answerable by
-printing one more column.** A calibration layer always lands on the cautious side because widening is
-the only move available to it.
+calibration layer. Boosting refutes that: it changes the model, as relaxing proportional odds does, yet
+the two sit far apart on the cost scale. What tracks cost across the full range is how much a repair
+widens the sets: width ratios 1.011, 1.066, 1.247 and 1.922 against costs 0.229, 0.027, 0.275 and 0.948
+under the interval label, Pearson r 0.965 (p 0.035). It is neither a reliable *ranking* — the two
+narrowest repairs sit within 5.5 percent on width yet differ 8.4-fold in cost because boosting misses
+10.9 percent of sulfisoxazole-resistant isolates, Spearman rho 0.800 — nor independent of its
+high-width anchor (dropping relaxed proportional odds drops r to 0.458). **Avoiding large widening is
+necessary for a cheap repair, not sufficient on its own, and the within-repair sweep gives the cleaner
+proof of the width–cost trade-off.** A calibration layer always lands on the cautious side because
+widening is the only move available to it.
 
 Boosting's gain is real but not deployable, and we checked rather than assumed. On the drug where an
 earlier section showed signal being discarded it reaches the same missed-resistant rate as class
@@ -291,47 +313,53 @@ tested concentration. Every measure in this paper that could be computed on
 censored readings was; those that could not are reported as not applicable rather than computed on
 the surviving fifth.
 
-**No uniformly stronger base model was found, after three attempts.** Enriching the feature map,
-removing the proportional-odds constraint, and boosting directly on the censored likelihood each
-failed to improve the model across drugs: pooled essential agreement fell to 0.9261 and then to
-0.7935, and held-out log-likelihood improved on four of ten drugs. Each round's reading rule committed
-us in advance to recording this rather than reinterpreting it. Whether a stronger censored model
-exists is therefore open, and the two failure signatures reported here survive all three attempts only
-as weak evidence, since none of the comparison arms was stronger than the baseline. The one partial
+**No uniformly stronger base model was found, after four attempts.** Enriching the feature map,
+removing the proportional-odds constraint, boosting directly on the censored likelihood, and training a
+graph convolutional network over gene-family co-occurrence each failed to improve the model across
+drugs: pooled essential agreement fell to 0.9261, 0.7935 and 0.9359, and held-out log-likelihood
+improved on four of ten drugs for both boosting and the graph network. Each round's reading rule
+committed us in advance to recording this rather than reinterpreting it. Whether a stronger censored
+model exists is therefore open, and the two failure signatures reported here survive all four attempts
+only as weak evidence, since none of the comparison arms was stronger than the baseline. The one partial
 success, boosting on chloramphenicol, is reported as an observation and not as a deployment option,
-because we could find no signal that identifies in advance where boosting will help: held-out gain is
-uncorrelated with training gain and with the number of rounds the inner validation retained, and a
-leave-one-cell-out simulation of per-drug selection is right 55.4 percent of the time against 56.8 for
-never boosting at all.
+because it hurts sulfisoxazole (0.109 missed against 0.014 linear) and we could find no signal that
+identifies in advance where boosting will help: held-out gain is uncorrelated with training gain and
+with the number of rounds the inner validation retained, and a leave-one-cell-out simulation of per-drug
+selection is right 55.4 percent of the time against 56.8 for never boosting at all.
 
-**One learned representation was tried for the ordinal problem itself, and it made the model
-worse.** A graph network over co-occurrence of the thirty families, trained on the same censored
-likelihood, was no better than the linear model and worse than the same network without its graph
-(Section 12); earlier work on this cohort had found the same at the level of binary calls, where a
-bipartite graph network reached F1 0.519 against 0.724 for the family matrix. A graph-free hidden-layer
-network, confirmed on unseen serovars, was no safer and somewhat more decisive. Representations that do
-not start from the thirty families, at the level of alleles, k-mers or sequence, remain untested for
-the ordinal problem.
+**One learned representation and two expanded feature representations were tried for the ordinal
+problem itself.** A graph network over co-occurrence of the thirty families, trained on the same
+censored likelihood, was no better than the linear model and worse than the same network without its
+graph (Section 12); earlier work on this cohort had found the same at the level of binary calls,
+where a bipartite graph network reached F1 0.519 against 0.724 for the family matrix. A graph-free
+hidden-layer network, confirmed on unseen serovars, was no safer and somewhat more decisive.
+Allele-level expansion (Section 13) caught `grdA` gentamicin resistance but collapsed effective
+calibration size inside density-ratio reweighting, while adding compact drug-catalogue columns
+narrowed sets and raised confident calls yet still did not beat hard decision-layer conjunction on
+missed resistance. Reference-free representations at the level of k-mers or raw sequence remain
+untested for the censored ordinal problem.
 
 **Hyperparameters were fixed, not tuned, with one exception that we did sweep.** The penalty was held
 at one throughout and the asymmetric penalty at a single value, so that comparisons between calibration
 schemes were not confounded by tuning. The most consequential hyperparameter, the strength of the class
-weight, was swept afterwards in a preregistered run across 107 cells. Cost per unit rises monotonically
-with the weight, 0.128, 0.159, 0.780 and 2.067, so strengths above balanced are poor value. Half the
-balanced weight is the cheapest setting and barely widens the sets at all, but it reaches a
-missed-resistant rate of 0.0401 against 0.0285 for the full weight, so it is a different point on the
-trade-off rather than a free improvement; which of the two a laboratory should use depends on what it
-is willing to pay. The rest of the hyperparameters remain untuned, and a tuned version of any arm might
-do better. The boosting learning rate, depth and patience were fixed on simulated data before any fit to
-the cohort, where the chosen setting slightly *worsened* held-out likelihood when no nonlinearity was
-present, confirming it does not manufacture signal. A tuned version of any arm might do better.
+weight, was swept afterwards in a preregistered run across 135 cells under the interval resistance
+label. Cost per unit rises monotonically with the weight, 0.146, 0.182, 0.945 and 2.488 (a 17.0-fold
+span), so strengths above balanced are poor value. Half the balanced weight is the cheapest setting
+and barely widens the sets at all (width ratio 0.999 against 1.045), but it reaches a missed-resistant
+rate of 0.0357 against 0.0276 for the full weight, so it is a different point on the trade-off rather
+than a free improvement; which of the two a laboratory should use depends on what it is willing to
+pay. The rest of the hyperparameters remain untuned, and a tuned version of any arm might do better. The
+boosting learning rate, depth and patience were fixed on simulated data before any fit to the cohort,
+where the chosen setting slightly *worsened* held-out likelihood when no nonlinearity was present,
+confirming it does not manufacture signal.
 
 **The central criterion was assembled from four rounds, not preregistered as a comparison.** Each of
 the four repairs was preregistered and scored on its own, but the comparison that orders them by width
 ratio was constructed afterwards, from four cell sets that are not identical, and the four points are
 four measurements rather than an estimated relationship. We did two things about this. We tested the
 same relationship *within* a single repair, sweeping its strength, in a round preregistered before the
-sweep was run, and it holds there with a perfect rank order on 107 cells. And we report the across-repair
+sweep was run, and it holds there with a perfect rank order on 135 cells under the interval resistance
+label. And we report the across-repair
 figures with their leave-one-out prediction errors, which are of the same size as the values being
 predicted at the cheap end. A reader should take the ordering and the direction as supported and the
 slope as indicative.

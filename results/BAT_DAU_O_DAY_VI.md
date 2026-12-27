@@ -1,4 +1,21 @@
-# Bắt đầu ở đây (sau đợt HAB)
+# Bắt đầu ở đây (sau đợt HAT và đợt thống nhất toàn diện Bản thảo 2)
+
+## 27/12/2026 — Hoàn tất thống nhất nhãn CLSI (`HAS`), mở rộng đặc trưng mức allele (`HAT`), và soát toàn diện Bản thảo 2
+
+Sau chuỗi chạy `HAG`–`HAR` và pilot `WL` (tối 14/12/2026), kiểm toán phát hiện các hình vẽ (`hinh_1`, `hinh_2`, `hinh_4`, `hinh_5A`) đã cập nhật theo nhãn kháng khoảng CLSI (`HAM`/`HAN`) nhưng toàn bộ văn bản Bản thảo 2 và `bang_1.csv` vẫn giữ số nhãn cũ, đồng thời 3 phân tích cohort (`HAD` quét độ mạnh trọng số, `quet_trong_so`, `HU` Mondrian) chưa chạy lại với nhãn khoảng CLSI và hạn chế về đặc trưng mức allele cho MIC thứ tự vẫn còn mở. Ba việc lớn đã hoàn tất và được kiểm chứng độc lập:
+
+1. **Đợt HAS (`results/mic_nhan_dung_con_lai_20270223/`, chấm 8/8 đạt; `verify_has.py` 2.180/2.180 khớp, gồm cả kiểm chứng độc lập cho pilot `WL`):**
+   - Quét độ mạnh trọng số bỏ-hai-serovar (`135` ô sau lọc trên đủ 6 thuốc): `rho = 1,000`, `r = 0,996`, giá tăng đơn điệu `0,146 / 0,182 / 0,945 / 2,488` (gấp `17,0×`), nửa trọng số bỏ sót `0,0357` so với `0,0276` của trọng số đầy đủ (chênh `0,0081`). Quét LOSO 28 ô cùng cho `rho = 1,000` (`0,148 / 0,227 / 0,880 / 2,547`).
+   - Mondrian theo nhãn (`HU`): trùng nền tới chữ số cuối trên **cả 6 thuốc**; sulfisoxazole có **0 điểm hiệu chuẩn kháng đo chính xác ở 8/8 fold** (227/227 ca kháng đều `> 256 mg/L`), buộc lùi 100% về ngưỡng biên.
+   - Ghi nhận chi tiết kỹ thuật đa nền tảng: trên macOS SciPy 1.18, ngưỡng rời rạc không dung sai (`Pte >= 1 - q2`) lật đồng loạt các bộ gen 0-gene trùng nhau ở mức 1 ULP, nhưng giá gộp trùng tới 4 chữ số thập phân (`lech <= 2e-5`).
+2. **Đợt HAT (`results/mic_dac_trung_mo_rong_20270223/`, Cổng G0 = 0 sai khác trên 20.684 dòng, chấm 7/8 đạt; `verify_hat.py` 95/95 khớp):**
+   - Kiểm nghiệm trực tiếp 4 nhánh trên 10 serovar mới (`14.683` quan sát, `2.172` R), 3 serovar đối chứng (`6.001` quan sát) và cohort LOSO (`11.563` quan sát, `868` R): `A` (30 họ), `B` (+37 ký hiệu allele NDARO lọc trên tập huấn luyện, 67 cột), `B_w30` (mô hình 67 cột nhưng trọng số mật độ giữ trên 30 họ), và `C` (30 họ + 7 cột danh mục theo thuốc, 37 cột).
+   - **Phát hiện chính:** `B` cắt bỏ sót ngoài cohort từ `70 → 43` (gentamicin `23 → 4`), nhưng làm sụp cỡ mẫu hiệu dụng Kish từ `0,162 → 0,075`, nới bề rộng từ `2,83 → 4,04` mức và mất `22,2` điểm lời gọi chắc (`0,683 → 0,460`, Agona tụt còn `0,119`). `B_w30` chứng minh chỉ một nửa lợi ích (`70 → 57`, bắt `15/17` ca `grdA`, LOSO `19` không đổi) là phân biệt thật; phần còn lại (`57 → 43` và `B+qt = 32` làm trượt `HAT6`) là sự quá dè dặt do chiều cao trong ước lượng tỉ số mật độ.
+   - Đưa 7 cột danh mục vào mô hình (`C`) tránh được cái bẫy chiều cao: thu hẹp tập (`2,73` mức), tăng gọi chắc (`0,711` ngoài cohort, `0,804` LOSO), bắt trọn cả `armA`/`catA` (0 mẫu huấn luyện) và hạ bỏ sót còn `43` ngoài cohort (`17` LOSO) — nhưng vẫn không an toàn bằng phép ghép cứng tầng quyết định `A + quy tắc` (`41` ngoài cohort, `15` LOSO); `C + quy tắc` đạt `42` bỏ sót ở `0,711` gọi chắc.
+3. **Thống nhất toàn bộ Bản thảo 2 (`results/ban_thao_2_mic/`):**
+   - Đồng bộ toàn bộ văn bản (`TOM_TAT_BAI_EN.md`, `KET_QUA_GON_EN.md` gồm đủ 13 mục, `BAN_LUAN_EN.md`, `PHUONG_PHAP_EN.md`, `HINH_BANG_EN.md`, `THU_GUI_TOA_SOAN_EN.md`), tái tạo `bang_1.csv` theo nhãn khoảng CLSI, ghép lại `BAN_NOP_GHEP_EN.md`, cập nhật sổ cái tích luỹ (`results/du_doan_tat_ca.csv`: **993 phép thử thật, 682 đạt, 311 sai**, cả 5 băng độ tin đều bảo thủ +3,8 đến +9,5 điểm phần trăm), cập nhật mốc `verify.py`, và chạy sạch bộ kiểm toán tự động `code/gr1_mic/soat_ban_thao_2.py`.
+
+---
 
 ## 19:15 ngày 14/12/2026, phiên năm tiếng thứ hai: ba phiên song song, và một sửa sai lớn của chính chiều nay
 

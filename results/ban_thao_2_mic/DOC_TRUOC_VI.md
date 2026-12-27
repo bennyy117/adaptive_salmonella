@@ -1,5 +1,9 @@
 # Thư mục bản thảo thứ hai: đọc theo thứ tự này
 
+> **Cập nhật 27/12/2026 (thống nhất hoàn chỉnh toàn bản thảo).** Toàn bộ văn bản nộp (`TOM_TAT_BAI_EN.md`, `KET_QUA_GON_EN.md` — **13 mục**, `BAN_LUAN_EN.md`, `PHUONG_PHAP_EN.md`, `HINH_BANG_EN.md`, `THU_GUI_TOA_SOAN_EN.md`), bảng 1 (`bang_1.csv`) và bản ghép (`BAN_NOP_GHEP_EN.md`) đã được đồng bộ hoàn toàn sang **nhãn kháng khoảng CLSI** (gộp đầy đủ các đợt `HAG`–`HAR`, pilot `WL`, `HAS` 135 ô & Mondrian 6 thuốc, và `HAT` mở rộng đặc trưng mức allele & danh mục trong mô hình). Sổ cái tích luỹ hiện có **993 phép thử thật (682 đạt, 311 sai)**; toàn bộ bản thảo qua bộ kiểm toán nhất quán tự động `code/gr1_mic/soat_ban_thao_2.py` (`0` lỗi). Cấu hình khuyến nghị vẫn là **ghép quy tắc danh mục allele với đường ống tuyến tính 30 họ** (`13/868` bỏ sót trong cohort, `41/2.172` trên 10 serovar mới); phương án `C + quy tắc` (7 cột danh mục trong mô hình + chốt chặn tầng quyết định) được báo cáo như điểm vận hành sắc hơn (`42/2.172` ở `0,711` gọi chắc).
+>
+> *(Ghi chú cũ tối 14/12/2026 về đợt HAJ/HAK giữ nguyên bên dưới để theo dõi lịch sử.)*
+>
 > **Cập nhật tối 14/12/2026, đọc trước.** Cấu hình khuyến nghị của bài **đã đổi**: nay là **ghép quy tắc
 > gene với đường ống**, chỉ gọi nhạy khi cả hai cùng nói nhạy. Bỏ sót 8 trên 631 ca kháng (1,3%) thay vì
 > 14 (2,2%), mất 17 lời gọi chắc trên 9.999, trội đường ống một mình ở cả sáu thuốc và cả tám dòng giữ
