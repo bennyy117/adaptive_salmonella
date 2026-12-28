@@ -94,7 +94,7 @@ def add_xy_line_chart(slide, left, top, width, height, title, x_vals, y_vals,
 
 
 def add_column_chart(slide, left, top, width, height, title, categories, series_list,
-                     colors=None, y_max=None, num_fmt="0.0", data_label_fmt="0.0",
+                     colors=None, y_max=None, y_min=0.0, num_fmt="0.0", data_label_fmt="0.0",
                      show_legend=True, horizontal=False, per_bar_colors=None):
     data = CategoryChartData()
     data.categories = categories
@@ -143,5 +143,5 @@ def add_column_chart(slide, left, top, width, height, title, categories, series_
     dl.position = XL_LABEL_POSITION.OUTSIDE_END
 
     _style_axis(ch.category_axis, 11, grid=False)
-    _style_axis(ch.value_axis, 11, num_fmt, y_max, 0.0, grid=True)
+    _style_axis(ch.value_axis, 11, num_fmt, y_max, y_min, grid=True)
     return ch

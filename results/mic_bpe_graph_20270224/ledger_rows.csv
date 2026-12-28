@@ -1,0 +1,9 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAU,HAU1,93,75,truot,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,"ZS_all48 BPE=0.6732 vs Shuf=0.8030 (gap=-0.1298, hom=0.7288)"
+HAU,HAU2,93,55,truot,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,ZS_all48 BPE=0.6732 vs Kmer3=0.8464 (gap=-0.1732)
+HAU,HAU3,93,70,truot,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,all179 mean drug AUC BPE=0.7830 vs Shuf=0.8699
+HAU,HAU4,93,65,dat,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,ext10 sot_BPE=60 (vs 41 A+qt); LOSO LL BPE=-1.1883 vs Lin66=-1.0786
+HAU,HAU5,93,70,dat,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,LOSO LL DualEmb_GCN=-1.2707 vs DualEmb_NoGraph=-1.2077
+HAU,HAU6,93,65,dat,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,LOSO LL DualEmb_ResGCN=-1.1942 vs DualEmb_GCN=-1.2707
+HAU,HAU7,93,60,truot,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,LOSO LL ResGCN=-1.1942 vs ShufGraph=-1.2508 (gap=+0.0566)
+HAU,HAU8,93,60,dat,results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md,results/mic_bpe_graph_20270224/cham_hau.txt,ext10 LL DualEmb_NoGraph=-1.1570 vs DualEmb_ShufProt=-1.2187 (gap=+0.0616)

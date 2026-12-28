@@ -1,0 +1,31 @@
+[G0a] BPE-CrossAttn grad_err=1.77e-08 fast_diff=1.04e-17
+[G0a] DualEmbGraph grad_errs={'nograph': '6.07e-09', 'gcn': '6.46e-09', 'resgcn': '1.34e-08'}
+Prots: total=179, train>=1=99, nodes>=3=66, unseen48=48
+Vocab sizes: drug_BPE=65, prot_BPE=129, kmer3=256, shuf_BPE=129
+Top 15 learned drug SMILES BPE merges: ['C(', 'O)', 'C(=', '=C', 'C(=O)', 'C(C(', 'C1', 'C)', 'C2', 'N)', '=C(', '=O)', 'C3', 'C=C', 'CC1']
+Top 15 learned protein BPE merges: ['LL', 'AA', 'LA', 'LG', 'IA', 'AV', 'AL', 'PV', 'VG', 'IG', 'PA', 'LT', 'LS', 'LD', 'LV']
+
+=== PHAN 1: Y TUONG 1 (BPE-CrossAttn vs Kmer3-CrossAttn vs ShufSeq-CrossAttn) ===
+  [P1 LOSO] hold=Anatum         (90.9s)
+  [P1 LOSO] hold=Enteritidis    (91.8s)
+  [P1 LOSO] hold=Heidelberg     (86.0s)
+  [P1 LOSO] hold=Infantis       (87.1s)
+  [P1 LOSO] hold=Kentucky       (93.2s)
+  [P1 LOSO] hold=Montevideo     (87.2s)
+  [P1 LOSO] hold=Newport        (85.9s)
+  [P1 LOSO] hold=Saintpaul      (90.8s)
+  [P1 FULL] BPE_CrossAttn      zs_auc=0.6732 (hom=0.7288, nov=0.4500) all179_auc=0.7830 (44.5s)
+  [P1 FULL] Kmer3_CrossAttn    zs_auc=0.8464 (hom=0.8529, nov=0.8692) all179_auc=0.8414 (35.6s)
+  [P1 FULL] ShufSeq_CrossAttn  zs_auc=0.8030 (hom=0.8791, nov=0.5397) all179_auc=0.8699 (42.1s)
+
+=== PHAN 2: Y TUONG 2 (Do thi du 66 gene: Lin66, NoGraph, GCN, ResGCN, ShufGraph, ShufProt) ===
+Z66_real shape=(66, 78) (iFeature 46 + BPE_SVD 16 + Kmer3_SVD 16)
+  [P2] amoxicillin/clavulanic acid  edges=177 resgcn_gamma=0.474 (333.2s)
+  [P2] chloramphenicol              edges=205 resgcn_gamma=0.997 (294.9s)
+  [P2] sulfisoxazole                edges=197 resgcn_gamma=0.973 (282.4s)
+  [P2] cefoxitin                    edges=205 resgcn_gamma=0.011 (295.5s)
+  [P2] ciprofloxacin                edges=205 resgcn_gamma=0.955 (325.1s)
+  [P2] nalidixic acid               edges=205 resgcn_gamma=0.967 (294.6s)
+  [P2] gentamicin                   edges=205 resgcn_gamma=0.103 (299.8s)
+
+HOAN TAT hau_chay.py trong 2967.0s

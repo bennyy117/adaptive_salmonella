@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-27 22:50:57 +0700",
+  "n_proteins_requested": 179,
+  "n_proteins_fetched": 179,
+  "missing_proteins": [],
+  "n_drugs": 22,
+  "sha256": {
+    "ndaro_179_proteins.fasta": "bb2af69d5cc6225890a9b83919a0f397d12413ff37ca2a292b19d8baf3cd5697",
+    "ndaro_179_meta.csv": "95606eb68ee96f1aa7cf7badfb167bcc9eae42210c79618e188d282a542da0cc",
+    "drug_smiles.csv": "4cbbe83ae7149e4c76e4bd10d3780e26439389728203f846cee8cffe4682408b"
+  }
+}

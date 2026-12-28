@@ -1,0 +1,180 @@
+source_id,ky_hieu,aa_len,n_train_1677,n_unseen10,n_ctrl3,product
+AKE96626.1,bla,318,0,0,0,Subclass B3 beta-lactamase (EC 3.5.2.6)
+WP_000018321.1,aph(3')-Ia,271,7,14,0,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_000018326.1,aph(3')-Ia,271,16,12,1,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_000018329.1,aph(3')-Ia,271,17,123,5,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_000018330.1,aph(3')-Ia,271,19,38,2,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_000019304.1,dfrA19,189,0,2,0,hypothetical protein
+WP_000027050.1,blaTEM,286,1,3,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_000027057.1,blaTEM,286,314,326,88,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_000034420.1,sul3,263,3,10,2,Dihydropteroate synthase (EC 2.5.1.15)
+WP_000052512.1,msr(E),491,1,1,0,ABC-F type ribosomal protection protein => Msr(E)
+WP_000072047.1,gyrB,804,0,1,0,DNA gyrase subunit B (EC 5.99.1.3)
+WP_000095725.1,cmlA1,419,3,7,1,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_000113609.1,,193,0,5,1,"Transcriptional regulator, AcrR family"
+WP_000116906.1,aph(6)-Ic,280,73,6,76,Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id
+WP_000131886.1,aac(3)-VIa,299,146,146,82,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_000131935.1,ble,126,74,7,76,Bleomycin resistance protein
+WP_000151233.1,,259,8,15,2,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_000155092.1,mph(E),294,1,1,0,Macrolide 2'-phosphotransferase => Mph(E)/Mph(G) family
+WP_000214119.1,floR,404,23,6,8,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_000214121.1,floR,404,0,1,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_000214122.1,floR,404,1,5,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_000214123.1,floR,404,37,12,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_000219391.1,mph(A),301,1,4,1,Macrolide 2'-phosphotransferase => Mph(A) family
+WP_000259018.1,sul1,279,8,37,6,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_000259031.1,sul1,279,206,272,90,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_000259032.1,sul1,279,4,5,3,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_000359986.1,armA,257,0,1,0,hypothetical protein
+WP_000381802.1,ant(2'')-Ia,177,57,11,16,Aminoglycoside 2''-nucleotidyltransferase (EC 2.7.7.46) => ANT(2'')-Ia (AadB family)
+WP_000412211.1,catA1,219,0,1,1,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatA1/CatA4 family
+WP_000480968.1,aph(6)-Id,278,359,554,407,Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id
+WP_000480972.1,aph(6)-Id,278,1,2,0,Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id
+WP_000503573.1,aadA5,262,1,1,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_000557454.1,aac(3)-IId,286,71,18,29,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_000572405.1,aph(3')-IIa,264,74,6,76,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-II/APH(3')-XV
+WP_000679427.1,qacE,115,213,278,98,"Small multidrug resistance (SMR) efflux transporter => QacE delta 1, quaternary ammonium compounds"
+WP_000742814.1,aph(4)-Ia,341,19,8,3,Aminoglycoside 4-phosphotransferase (EC 2.7.1.-) => APH(4)-I
+WP_000777554.1,dfrA1,157,0,2,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_000777555.1,dfrA1,157,8,1,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_000781812.1,,158,7,26,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_000800531.1,qacL,110,3,8,1,"Small multidrug resistance (SMR) efflux transporter => QacE, quaternary ammonium compounds"
+WP_000804063.1,tet(A),399,63,72,14,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_000804064.1,tet(A),399,142,1107,63,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_000841446.1,tet(C),396,119,8,7,"Tetracycline resistance, MFS efflux pump => Tet(C)"
+WP_000841448.1,tet(C),391,6,2,0,"Tetracycline resistance, MFS efflux pump => Tet(C)"
+WP_000941933.1,fosA7.5,140,0,0,0,Fosfomycin resistance protein FosA
+WP_000941934.1,fosA7,140,420,5,375,Fosfomycin resistance protein FosA
+WP_000941935.1,fosA7.2,140,2,108,0,Fosfomycin resistance protein FosA
+WP_000946487.1,sul1,283,1,0,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_000976513.1,,381,1,7,6,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_000976514.1,blaCMY,381,148,428,126,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_001007673.1,blaOXA-2,275,0,0,1,Class D beta-lactamase (EC 3.5.2.6) => OXA-2 family
+WP_001011939.1,catA2,213,0,2,0,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatA2 family
+WP_001039466.1,tet(D),394,0,3,0,"Tetracycline resistance, MFS efflux pump => Tet(D)"
+WP_001043260.1,sul2,271,86,754,30,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_001043265.1,sul2,271,1,79,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_001082319.1,aph(3'')-Ib,267,364,613,400,Aminoglycoside 3''-phosphotransferase (EC 2.7.1.87) => APH(3'')-I
+WP_001083725.1,dfrA12,165,5,9,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_001089064.1,tet(B),401,5,10,2,"Tetracycline resistance, MFS efflux pump => Tet(B)"
+WP_001089068.1,tet(B),401,279,145,373,"Tetracycline resistance, MFS efflux pump => Tet(B)"
+WP_001089072.1,tet(B),401,187,6,5,"Tetracycline resistance, MFS efflux pump => Tet(B)"
+WP_001132507.1,,1049,1,1,0,"Multidrug efflux system AcrAB-TolC, inner-membrane proton/drug antiporter AcrB (RND type)"
+WP_001199192.1,aac(3)-IVa,258,19,9,3,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_001206315.1,aadA1,262,2,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001206316.1,aadA1,263,178,158,83,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001206317.1,aadA1,263,1,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001206356.1,aadA2,263,55,21,11,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001212189.1,,356,3,6,2,Sensor protein BasS/PmrB (activates BasR/PmrA)
+WP_001242578.1,bleO,134,2,2,0,Bleomycin resistance protein
+WP_001256773.1,,419,0,1,0,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_001256776.1,,419,0,1,0,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_001257840.1,tet(G),391,1,37,0,"Tetracycline resistance, MFS efflux pump => Tet(G)"
+WP_001261740.1,aadA2,263,5,90,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001281271.1,gyrA,878,16,6,2,DNA gyrase subunit A (EC 5.99.1.3)
+WP_001281910.1,parC,752,0,0,0,DNA topoisomerase IV subunit A (EC 5.99.1.3)
+WP_001297013.1,tet(C),396,9,22,3,"Tetracycline resistance, MFS efflux pump => Tet(C)"
+WP_001303005.1,,281,0,1,0,Aminoglycoside 6-phosphotransferase (EC 2.7.1.72) => APH(6)-Ic/APH(6)-Id
+WP_001317507.1,,157,0,1,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_001355915.1,dfrA15,157,2,0,0,hypothetical protein
+WP_001360292.1,,259,17,4,2,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001389366.1,dfrA17,157,1,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001424636.1,,265,0,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001436322.1,aadA7,265,0,4,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001516695.1,qnrS1,218,0,0,0,Pentapeptide repeat protein QnrB family
+WP_001580422.1,aadA,262,1677,2119,869,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family) @ Aminoglycoside 9-nucleotidyltransferase (EC 2.7.7.-) => ANT(9)-I
+WP_001617865.1,blaCTX-M-14,291,0,0,0,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_001682441.1,aadA1,263,75,11,28,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001694495.1,floR,404,0,0,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_001747811.1,floR,404,1,37,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_001829870.1,,161,0,1,0,Lincosamide nucleotidyltransferase => Lnu(A)
+WP_001931474.1,blaPSE,288,2,40,0,"Class A beta-lactamase (EC 3.5.2.6) => CARB/PSE family, carbenicillin-hydrolyzing"
+WP_002089484.1,aac(3)-Ia,154,0,0,0,Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-I
+WP_002333496.1,lnu(G),267,1,1,0,Lincosamide nucleotidyltransferase => Lnu(B)
+WP_002904004.1,blaSHV-12,286,0,3,0,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_003108247.1,blaVIM-2,266,0,0,0,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_003159191.1,aac(6')-Ib,184,18,4,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_003436401.1,vanR,233,0,0,0,Vancomycin (or other glycopeptides) response regulator VanR => VanG-type
+WP_003830719.1,qacG2,110,1,0,0,small multidrug resistance family (SMR) protein
+WP_004193258.1,,215,1,0,0,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_004201280.1,dfrA14,157,0,1,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_006285584.1,vanY,293,0,0,0,D-Ala-D-Ala dipeptidase/carboxypeptidase (EC 3.4.16.4)(EC 3.4.13.22) => VanXY-unclassified
+WP_010890144.1,dfrB3,78,1,0,0,hypothetical protein
+WP_010890145.1,qacE,110,0,2,0,"Small multidrug resistance (SMR) efflux transporter => QacE delta 1, quaternary ammonium compounds"
+WP_011266118.1,,404,0,0,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_011453052.1,sul2,272,2,0,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_011872849.1,,191,0,0,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_012145975.1,,298,0,2,0,Subclass B3 beta-lactamase (EC 3.5.2.6)
+WP_012300772.1,cmlA5,419,4,1,7,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_012477822.1,,271,7,13,0,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_012537714.1,,218,0,1,0,Pentapeptide repeat protein QnrB family
+WP_012561099.1,floR,404,10,0,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_012579084.1,qnrA,218,0,0,0,Pentapeptide repeat protein QnrB family
+WP_012579085.1,,399,0,21,0,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_012695470.1,aph(3')-Ia,271,4,2,4,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_012695484.1,aac(6')-IIc,193,0,2,0,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_012695485.1,aac(3)-IIg,269,0,2,0,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_012695486.1,arr,137,0,2,0,rifampin ADP-ribosyl transferase
+WP_012695489.1,qnrB2,214,0,2,0,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_012705551.1,blaR1,593,0,0,0,Beta-lactamase regulatory sensor-transducer BlaR1
+WP_012954666.1,qnrB,214,13,19,0,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_013188473.1,blaCTX-M-1,291,0,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_013188475.1,blaCTX-M-65,291,5,0,0,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_013263788.1,aac(6')-Il,152,0,0,0,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z"
+WP_014325825.1,,301,0,0,1,23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(42)
+WP_014839980.1,fosA3,138,5,0,0,Fosfomycin resistance protein FosA
+WP_015058868.1,blaTEM-135,286,0,1,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_015058990.1,dfrA,160,6,1,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_015387340.1,blaCTX-M-55,291,1,0,0,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_016809943.1,blaFOX,382,1,0,0,"Class C beta-lactamase (EC 3.5.2.6) => FOX/TRU family, cephalosporin-hydrolyzing"
+WP_021038045.1,floR,404,1,1,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_021526512.1,,286,0,1,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_021529707.1,dfrA14,157,14,2,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_021566672.1,ere(A),408,0,2,0,Erythromycin esterase (EC 3.1.1.-) => EreA family
+WP_023216493.1,,140,0,0,0,Fosfomycin resistance protein FosA
+WP_023231494.1,,140,0,129,0,Fosfomycin resistance protein FosA
+WP_023281079.1,blaHER,290,24,10,11,Class A beta-lactamase (EC 3.5.2.6) => HER family
+WP_024131607.1,,263,0,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_024198294.1,,263,0,0,3,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_025205684.1,,141,343,250,375,Fosfomycin resistance protein FosA
+WP_031306504.1,,263,0,2,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_031611451.1,,274,0,2,0,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_032488579.1,aac(6')-Ib,184,0,1,0,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_032491570.1,,279,0,1,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_032492097.1,qac,110,3,1,1,small multidrug resistance family (SMR) protein
+WP_032492336.1,,409,3,3,2,"Macrolide resistance, MFS efflux pump => Mef(B)"
+WP_032492580.1,,263,0,0,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_038404949.1,aac(3)-Id,158,0,0,0,Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-I
+WP_044067522.1,,263,0,2,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_045899678.1,,157,0,0,1,Dihydrofolate reductase (EC 1.5.1.3)
+WP_046622360.1,aadA1,263,18,2,1,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_049589868.1,mcr-1.1,541,1,0,0,"Lipid A phosphoethanolamine transferase, putative"
+WP_052905207.1,grdA,168,13,21,7,hypothetical protein
+WP_058652112.1,,195,0,1,0,hypothetical protein
+WP_058653118.1,,140,0,8,0,Fosfomycin resistance protein FosA
+WP_058664416.1,,263,0,18,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_063610930.1,,377,0,0,1,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063839878.1,,463,18,5,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_063839881.1,,260,0,0,0,hypothetical protein
+WP_063840273.1,,299,146,144,82,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_063842098.1,,269,0,3,0,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_063842202.1,arr,143,0,0,0,rifampin ADP-ribosyl transferase
+WP_063844519.1,,303,0,0,1,23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(42)
+WP_063854743.1,,105,14,4,8,small multidrug resistance family (SMR) protein
+WP_063855037.1,,279,0,1,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_063855066.1,sul1,275,0,0,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_063855569.1,,271,1,0,0,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_063856111.1,,639,0,3,0,"Tetracycline resistance, ribosomal protection type => Tet(M)"
+WP_063856397.1,,639,0,2,0,"Tetracycline resistance, ribosomal protection type => Tet(M)"
+WP_063856444.1,,378,0,1,0,"Tetracycline resistance, tetracycline-inactivating enzyme => Tet(X)"
+WP_063856726.1,,232,0,0,0,Vancomycin (or other glycopeptides) response regulator VanR => VanF/M-type
+WP_063859818.1,,381,1,2,3,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_063859842.1,,377,0,1,1,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_063859854.1,blaCMY,380,2,5,1,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_065102238.1,,381,0,1,0,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_065825693.1,,214,0,1,0,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_071846307.1,,501,2,5,4,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_071846326.1,,265,0,31,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_079820715.1,,140,0,0,0,Fosfomycin resistance protein FosA
+WP_148044406.1,,381,0,1,0,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_150378267.1,,388,0,1,0,"Tetracycline resistance, tetracycline-inactivating enzyme => Tet(X)"

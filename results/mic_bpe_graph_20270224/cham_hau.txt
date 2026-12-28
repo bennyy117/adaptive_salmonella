@@ -1,0 +1,80 @@
+=== CONG G0a (DAO HAM GIAI TICH) ===
+  {'bpe_grad_err': 1.7737063896927538e-08, 'bpe_fast_diff': 1.0408340855860843e-17, 'dual_grad_errs': {'nograph': 6.067048030633515e-09, 'gcn': 6.456166962154342e-09, 'resgcn': 1.3442780180672464e-08}}
+
+=== 1. Y TUONG 1: ZERO-SHOT 48 PROTEIN MOI & DINH VI 179 PROTEIN ===
+  BPE_CrossAttn     : ZS_all48=0.6732 (hom=0.7288, nov=0.4500) | all179_mean_drug_AUC=0.7830
+  Kmer3_CrossAttn   : ZS_all48=0.8464 (hom=0.8529, nov=0.8692) | all179_mean_drug_AUC=0.8414
+  ShufSeq_CrossAttn : ZS_all48=0.8030 (hom=0.8791, nov=0.5397) | all179_mean_drug_AUC=0.8699
+
+=== 2. Y TUONG 1: HIEU NANG MIC (LOSO 8 SEROVAR & 10 SEROVAR MOI) ===
+                   loso_ll_drug_mean  loso_ll_obs  loso_ea  ext_ll_drug   chac  sot    vme  ghep_sot
+arm                                                                                                 
+BPE_CrossAttn                -1.1883      -1.1863   0.7312      -1.4004 0.5252   60 0.0276        38
+Kmer3_CrossAttn              -1.1729      -1.1704   0.7467      -1.1581 0.6010   74 0.0341        39
+ShufSeq_CrossAttn            -1.1213      -1.1218   0.7449      -1.0875 0.5867   78 0.0359        41
+
+=== 3. Y TUONG 2: DO THI 66 GENE (LOSO 8 SEROVAR & 10 SEROVAR MOI) ===
+                   loso_ll_drug_mean  loso_ll_obs  loso_ea  gamma_mean  ext_ll_drug  ext_ll_obs   chac  sot    vme  ghep_sot
+arm                                                                                                                         
+Lin66                        -1.0786      -1.0789   0.7873         NaN      -1.0866     -1.0879 0.6305  165 0.0760        36
+DualEmb_NoGraph              -1.2077      -1.2087   0.7394      0.0000      -1.1570     -1.1597 0.6130  156 0.0718        44
+DualEmb_GCN                  -1.2707      -1.2706   0.7134      1.0000      -1.3722     -1.3753 0.5766  347 0.1598        39
+DualEmb_ResGCN               -1.1942      -1.1951   0.7323      0.4863      -1.0720     -1.0732 0.6019  178 0.0820        40
+DualEmb_ShufGraph            -1.2508      -1.2507   0.7185      0.4669      -1.1621     -1.1646 0.6187  224 0.1031        39
+DualEmb_ShufProt             -1.2024      -1.2024   0.7375      0.0000      -1.2187     -1.2193 0.6490  389 0.1791        41
+
+=== 4. KIEM PHA LOANG HIEU UNG DON GENE (floR & sul2) ===
+gene                 floR   sul2
+arm                             
+DualEmb_GCN       -1.1062 0.7965
+DualEmb_NoGraph    3.1168 3.0917
+DualEmb_ResGCN    -1.1947 0.9874
+DualEmb_ShufGraph  1.3651 2.3598
+DualEmb_ShufProt   1.4546 0.9402
+Lin66              3.9457 3.4320
+
+=== 5. BAN DO CROSS-ATTENTION MUC TOKEN (Y TUONG 1) ===
+  cefoxitin x blaCMY-2 (Class C beta-lactamase) (WP_000976514.1): score=6.8872, L_d=19, L_p=262
+    drug_BPE='C' -> prot_BPE='AF' (aa 347-348) attn=0.8103 contrib=0.1967
+    drug_BPE='S' -> prot_BPE='KS' (aa 244-245) attn=0.0892 contrib=0.1088
+    drug_BPE='S' -> prot_BPE='KS' (aa 4-5) attn=0.0892 contrib=0.1088
+    drug_BPE='S' -> prot_BPE='KS' (aa 362-363) attn=0.0892 contrib=0.1088
+    motif check (SVSK/YAN/KTG ±5aa): {'motifs': [{'motif': 'SVSK', 'aa_1idx': '84-87'}, {'motif': 'YAN', 'aa_1idx': '170-172'}, {'motif': 'KTG', 'aa_1idx': '335-337'}], 'window_token_frac': 0.1183, 'window_attn_mass': 0.1357, 'enrichment': 1.147}
+  amoxicillin/clavulanic acid x blaCMY-2 (Class C beta-lactamase) (WP_000976514.1): score=5.3154, L_d=28, L_p=262
+    drug_BPE='C' -> prot_BPE='AF' (aa 347-348) attn=0.8103 contrib=0.1335
+    drug_BPE='S' -> prot_BPE='KS' (aa 4-5) attn=0.0892 contrib=0.0738
+    drug_BPE='S' -> prot_BPE='KS' (aa 362-363) attn=0.0892 contrib=0.0738
+    drug_BPE='S' -> prot_BPE='KS' (aa 244-245) attn=0.0892 contrib=0.0738
+    motif check (SVSK/YAN/KTG ±5aa): {'motifs': [{'motif': 'SVSK', 'aa_1idx': '84-87'}, {'motif': 'YAN', 'aa_1idx': '170-172'}, {'motif': 'KTG', 'aa_1idx': '335-337'}], 'window_token_frac': 0.1183, 'window_attn_mass': 0.1243, 'enrichment': 1.051}
+  chloramphenicol x floR (MFS efflux) (WP_000214123.1): score=1.8619, L_d=16, L_p=261
+    drug_BPE='C' -> prot_BPE='AF' (aa 88-89) attn=0.2272 contrib=0.0655
+    drug_BPE='C' -> prot_BPE='AF' (aa 107-108) attn=0.2272 contrib=0.0655
+    drug_BPE='C' -> prot_BPE='AF' (aa 253-254) attn=0.2272 contrib=0.0655
+    drug_BPE='C' -> prot_BPE='AF' (aa 344-345) attn=0.2272 contrib=0.0655
+  sulfisoxazole x sul2 (DHPS) (WP_001043260.1): score=3.1275, L_d=15, L_p=169
+    drug_BPE='S' -> prot_BPE='KS' (aa 213-214) attn=0.1334 contrib=0.206
+    drug_BPE='S' -> prot_BPE='KS' (aa 120-121) attn=0.1334 contrib=0.206
+    drug_BPE='S' -> prot_BPE='KS' (aa 3-4) attn=0.1334 contrib=0.206
+    drug_BPE='N' -> prot_BPE='T' (aa 63-63) attn=0.0826 contrib=0.1663
+  gentamicin x grdA (gentamicin) (WP_052905207.1): score=2.2709, L_d=26, L_p=115
+    drug_BPE='N' -> prot_BPE='T' (aa 15-15) attn=0.1682 contrib=0.1952
+    drug_BPE='N' -> prot_BPE='T' (aa 76-76) attn=0.1682 contrib=0.1952
+    drug_BPE='N' -> prot_BPE='T' (aa 128-128) attn=0.1682 contrib=0.1952
+    drug_BPE='N' -> prot_BPE='T' (aa 100-100) attn=0.1682 contrib=0.1952
+  gentamicin x ant(2'')-Ia (gentamicin) (WP_000381802.1): score=1.3949, L_d=26, L_p=120
+    drug_BPE='N' -> prot_BPE='T' (aa 146-146) attn=0.2438 contrib=0.283
+    drug_BPE='N' -> prot_BPE='T' (aa 157-157) attn=0.2438 contrib=0.283
+    drug_BPE='C' -> prot_BPE='T' (aa 146-146) attn=0.1438 contrib=0.1511
+    drug_BPE='C' -> prot_BPE='T' (aa 157-157) attn=0.1438 contrib=0.1511
+
+=== CHAM 8 DU DOAN HAU ===
+  HAU1 (tin 75): TRUOT | ZS_all48 BPE=0.6732 vs Shuf=0.8030 (gap=-0.1298, hom=0.7288)
+  HAU2 (tin 55): TRUOT | ZS_all48 BPE=0.6732 vs Kmer3=0.8464 (gap=-0.1732)
+  HAU3 (tin 70): TRUOT | all179 mean drug AUC BPE=0.7830 vs Shuf=0.8699
+  HAU4 (tin 65): DAT   | ext10 sot_BPE=60 (vs 41 A+qt); LOSO LL BPE=-1.1883 vs Lin66=-1.0786
+  HAU5 (tin 70): DAT   | LOSO LL DualEmb_GCN=-1.2707 vs DualEmb_NoGraph=-1.2077
+  HAU6 (tin 65): DAT   | LOSO LL DualEmb_ResGCN=-1.1942 vs DualEmb_GCN=-1.2707
+  HAU7 (tin 60): TRUOT | LOSO LL ResGCN=-1.1942 vs ShufGraph=-1.2508 (gap=+0.0566)
+  HAU8 (tin 60): DAT   | ext10 LL DualEmb_NoGraph=-1.1570 vs DualEmb_ShufProt=-1.2187 (gap=+0.0616)
+
+TONG KET HAU: 8 phep thu that, 4 dat, 4 truot (du bao truot 2.80)

@@ -1,0 +1,336 @@
+[
+  {
+    "drug": "cefoxitin",
+    "source_id": "WP_000976514.1",
+    "desc": "blaCMY-2 (Class C beta-lactamase)",
+    "total_score": 6.8872,
+    "n_drug_bpe": 19,
+    "n_prot_bpe": 262,
+    "top_pairs": [
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 347,
+        "aa_end": 348,
+        "attn_weight": 0.8103,
+        "contrib": 0.1967
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 244,
+        "aa_end": 245,
+        "attn_weight": 0.0892,
+        "contrib": 0.1088
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 4,
+        "aa_end": 5,
+        "attn_weight": 0.0892,
+        "contrib": 0.1088
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 362,
+        "aa_end": 363,
+        "attn_weight": 0.0892,
+        "contrib": 0.1088
+      },
+      {
+        "drug_tok": "2)",
+        "prot_tok": "KS",
+        "aa_start": 362,
+        "aa_end": 363,
+        "attn_weight": 0.0345,
+        "contrib": 0.0542
+      },
+      {
+        "drug_tok": "2)",
+        "prot_tok": "KS",
+        "aa_start": 4,
+        "aa_end": 5,
+        "attn_weight": 0.0345,
+        "contrib": 0.0542
+      }
+    ],
+    "motif_check": {
+      "motifs": [
+        {
+          "motif": "SVSK",
+          "aa_1idx": "84-87"
+        },
+        {
+          "motif": "YAN",
+          "aa_1idx": "170-172"
+        },
+        {
+          "motif": "KTG",
+          "aa_1idx": "335-337"
+        }
+      ],
+      "window_token_frac": 0.1183,
+      "window_attn_mass": 0.1357,
+      "enrichment": 1.147
+    }
+  },
+  {
+    "drug": "amoxicillin/clavulanic acid",
+    "source_id": "WP_000976514.1",
+    "desc": "blaCMY-2 (Class C beta-lactamase)",
+    "total_score": 5.3154,
+    "n_drug_bpe": 28,
+    "n_prot_bpe": 262,
+    "top_pairs": [
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 347,
+        "aa_end": 348,
+        "attn_weight": 0.8103,
+        "contrib": 0.1335
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 4,
+        "aa_end": 5,
+        "attn_weight": 0.0892,
+        "contrib": 0.0738
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 362,
+        "aa_end": 363,
+        "attn_weight": 0.0892,
+        "contrib": 0.0738
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 244,
+        "aa_end": 245,
+        "attn_weight": 0.0892,
+        "contrib": 0.0738
+      },
+      {
+        "drug_tok": "2)",
+        "prot_tok": "KS",
+        "aa_start": 4,
+        "aa_end": 5,
+        "attn_weight": 0.0345,
+        "contrib": 0.0368
+      },
+      {
+        "drug_tok": "2)",
+        "prot_tok": "KS",
+        "aa_start": 362,
+        "aa_end": 363,
+        "attn_weight": 0.0345,
+        "contrib": 0.0368
+      }
+    ],
+    "motif_check": {
+      "motifs": [
+        {
+          "motif": "SVSK",
+          "aa_1idx": "84-87"
+        },
+        {
+          "motif": "YAN",
+          "aa_1idx": "170-172"
+        },
+        {
+          "motif": "KTG",
+          "aa_1idx": "335-337"
+        }
+      ],
+      "window_token_frac": 0.1183,
+      "window_attn_mass": 0.1243,
+      "enrichment": 1.051
+    }
+  },
+  {
+    "drug": "chloramphenicol",
+    "source_id": "WP_000214123.1",
+    "desc": "floR (MFS efflux)",
+    "total_score": 1.8619,
+    "n_drug_bpe": 16,
+    "n_prot_bpe": 261,
+    "top_pairs": [
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 88,
+        "aa_end": 89,
+        "attn_weight": 0.2272,
+        "contrib": 0.0655
+      },
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 107,
+        "aa_end": 108,
+        "attn_weight": 0.2272,
+        "contrib": 0.0655
+      },
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 253,
+        "aa_end": 254,
+        "attn_weight": 0.2272,
+        "contrib": 0.0655
+      },
+      {
+        "drug_tok": "C",
+        "prot_tok": "AF",
+        "aa_start": 344,
+        "aa_end": 345,
+        "attn_weight": 0.2272,
+        "contrib": 0.0655
+      }
+    ],
+    "motif_check": null
+  },
+  {
+    "drug": "sulfisoxazole",
+    "source_id": "WP_001043260.1",
+    "desc": "sul2 (DHPS)",
+    "total_score": 3.1275,
+    "n_drug_bpe": 15,
+    "n_prot_bpe": 169,
+    "top_pairs": [
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 213,
+        "aa_end": 214,
+        "attn_weight": 0.1334,
+        "contrib": 0.206
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 120,
+        "aa_end": 121,
+        "attn_weight": 0.1334,
+        "contrib": 0.206
+      },
+      {
+        "drug_tok": "S",
+        "prot_tok": "KS",
+        "aa_start": 3,
+        "aa_end": 4,
+        "attn_weight": 0.1334,
+        "contrib": 0.206
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 63,
+        "aa_end": 63,
+        "attn_weight": 0.0826,
+        "contrib": 0.1663
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 91,
+        "aa_end": 91,
+        "attn_weight": 0.0826,
+        "contrib": 0.1663
+      }
+    ],
+    "motif_check": null
+  },
+  {
+    "drug": "gentamicin",
+    "source_id": "WP_052905207.1",
+    "desc": "grdA (gentamicin)",
+    "total_score": 2.2709,
+    "n_drug_bpe": 26,
+    "n_prot_bpe": 115,
+    "top_pairs": [
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 15,
+        "aa_end": 15,
+        "attn_weight": 0.1682,
+        "contrib": 0.1952
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 76,
+        "aa_end": 76,
+        "attn_weight": 0.1682,
+        "contrib": 0.1952
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 128,
+        "aa_end": 128,
+        "attn_weight": 0.1682,
+        "contrib": 0.1952
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 100,
+        "aa_end": 100,
+        "attn_weight": 0.1682,
+        "contrib": 0.1952
+      }
+    ],
+    "motif_check": null
+  },
+  {
+    "drug": "gentamicin",
+    "source_id": "WP_000381802.1",
+    "desc": "ant(2'')-Ia (gentamicin)",
+    "total_score": 1.3949,
+    "n_drug_bpe": 26,
+    "n_prot_bpe": 120,
+    "top_pairs": [
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 146,
+        "aa_end": 146,
+        "attn_weight": 0.2438,
+        "contrib": 0.283
+      },
+      {
+        "drug_tok": "N",
+        "prot_tok": "T",
+        "aa_start": 157,
+        "aa_end": 157,
+        "attn_weight": 0.2438,
+        "contrib": 0.283
+      },
+      {
+        "drug_tok": "C",
+        "prot_tok": "T",
+        "aa_start": 146,
+        "aa_end": 146,
+        "attn_weight": 0.1438,
+        "contrib": 0.1511
+      },
+      {
+        "drug_tok": "C",
+        "prot_tok": "T",
+        "aa_start": 157,
+        "aa_end": 157,
+        "attn_weight": 0.1438,
+        "contrib": 0.1511
+      }
+    ],
+    "motif_check": null
+  }
+]

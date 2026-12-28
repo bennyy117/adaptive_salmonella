@@ -1,0 +1,13 @@
+thuoc,gene,arm,single_gene_eta
+chloramphenicol,floR,Lin66,3.945670011958221
+chloramphenicol,floR,DualEmb_NoGraph,3.1168268904780247
+chloramphenicol,floR,DualEmb_GCN,-1.1062107993532044
+chloramphenicol,floR,DualEmb_ResGCN,-1.1947320264322798
+chloramphenicol,floR,DualEmb_ShufGraph,1.365117861414773
+chloramphenicol,floR,DualEmb_ShufProt,1.454554534078131
+sulfisoxazole,sul2,Lin66,3.4319576282461703
+sulfisoxazole,sul2,DualEmb_NoGraph,3.091685607250808
+sulfisoxazole,sul2,DualEmb_GCN,0.7964727140479637
+sulfisoxazole,sul2,DualEmb_ResGCN,0.9874212125423554
+sulfisoxazole,sul2,DualEmb_ShufGraph,2.35981619234208
+sulfisoxazole,sul2,DualEmb_ShufProt,0.9401855954604861

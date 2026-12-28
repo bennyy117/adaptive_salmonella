@@ -1,0 +1,211 @@
+arm,thuoc,serovar,n,n_R,ll,ea,n_chac,n_sot,n_ghep_chac,n_ghep_sot
+BPE_CrossAttn,amoxicillin/clavulanic acid,Agona,109,15,-1.2176606151774603,0.45,1,0,1,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Derby,137,12,-0.5742714596678435,0.375,0,0,0,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Hadar,319,4,-1.2155280838382116,0.17557251908396945,12,0,12,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,"I 4,[5],12:i:-",119,5,-1.1360522265203548,0.041666666666666664,49,0,49,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",92,0,-0.40330967774714804,0.6666666666666666,67,0,67,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Muenchen,83,0,-0.5911965582429868,1.0,44,0,44,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Reading,151,6,-1.024430594382693,0.5116279069767442,92,0,92,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Schwarzengrund,142,4,-0.7757104510980947,0.5714285714285714,98,1,98,1
+BPE_CrossAttn,amoxicillin/clavulanic acid,Senftenberg,96,11,-1.3461903810915476,0.5789473684210527,43,0,43,0
+BPE_CrossAttn,amoxicillin/clavulanic acid,Typhimurium,868,378,-0.8772773142821593,0.576271186440678,104,4,104,4
+BPE_CrossAttn,chloramphenicol,Agona,109,5,-0.9295367751971417,0.875,80,0,80,0
+BPE_CrossAttn,chloramphenicol,Derby,137,2,-0.8950302833082768,0.9925925925925926,129,0,129,0
+BPE_CrossAttn,chloramphenicol,Hadar,319,0,-2.1539704963783026,0.9619047619047619,305,0,305,0
+BPE_CrossAttn,chloramphenicol,"I 4,[5],12:i:-",119,1,-1.1246901251093928,0.6186440677966102,73,0,73,0
+BPE_CrossAttn,chloramphenicol,"IIIa 18:z4,z23:-",92,0,-1.2932868938959694,0.9775280898876404,90,0,90,0
+BPE_CrossAttn,chloramphenicol,Muenchen,84,0,-3.229449777041217,0.5853658536585366,50,0,50,0
+BPE_CrossAttn,chloramphenicol,Reading,152,3,-0.9604276025643952,0.8775510204081632,131,0,131,0
+BPE_CrossAttn,chloramphenicol,Schwarzengrund,142,0,-0.8523283376087689,0.9436619718309859,134,0,134,0
+BPE_CrossAttn,chloramphenicol,Senftenberg,96,8,-0.9148741136431555,0.9222222222222223,86,3,83,0
+BPE_CrossAttn,chloramphenicol,Typhimurium,867,50,-3.621284154875889,0.1978021978021978,165,3,164,2
+BPE_CrossAttn,sulfisoxazole,Agona,102,55,-0.6396241300077353,0.9545454545454546,44,0,44,0
+BPE_CrossAttn,sulfisoxazole,Derby,137,62,-0.7600960001142457,0.9178082191780822,70,0,70,0
+BPE_CrossAttn,sulfisoxazole,Hadar,295,52,-1.1125012657499982,0.9459459459459459,244,4,244,4
+BPE_CrossAttn,sulfisoxazole,"I 4,[5],12:i:-",110,59,-0.7542079406032569,0.9777777777777777,51,0,51,0
+BPE_CrossAttn,sulfisoxazole,"IIIa 18:z4,z23:-",91,19,-1.0897524256539903,0.9111111111111111,69,0,69,0
+BPE_CrossAttn,sulfisoxazole,Muenchen,81,36,-0.897193104599504,0.9142857142857143,43,0,43,0
+BPE_CrossAttn,sulfisoxazole,Reading,133,32,-0.9446981673018829,1.0,102,1,101,1
+BPE_CrossAttn,sulfisoxazole,Schwarzengrund,138,16,-1.0840405484546163,0.9803921568627451,127,5,127,5
+BPE_CrossAttn,sulfisoxazole,Senftenberg,90,30,-1.313961415403089,0.6949152542372882,44,0,44,0
+BPE_CrossAttn,sulfisoxazole,Typhimurium,830,727,-0.3781002512018878,0.9473684210526315,108,9,106,7
+BPE_CrossAttn,cefoxitin,Agona,109,14,-1.8662738709416051,0.6041666666666666,69,1,69,1
+BPE_CrossAttn,cefoxitin,Derby,137,12,-2.2688588213438696,0.864,121,0,121,0
+BPE_CrossAttn,cefoxitin,Hadar,319,3,-0.7889441555449052,0.9462025316455697,303,1,303,1
+BPE_CrossAttn,cefoxitin,"I 4,[5],12:i:-",119,5,-1.2653069884950088,0.956140350877193,72,0,72,0
+BPE_CrossAttn,cefoxitin,"IIIa 18:z4,z23:-",92,0,-0.7214737991805408,0.9891304347826086,88,0,88,0
+BPE_CrossAttn,cefoxitin,Muenchen,83,0,-1.2711984672357899,0.8674698795180723,81,0,81,0
+BPE_CrossAttn,cefoxitin,Reading,151,6,-1.6629188569889635,0.8206896551724138,143,0,143,0
+BPE_CrossAttn,cefoxitin,Schwarzengrund,142,4,-0.861213038220679,0.9645390070921985,136,1,136,1
+BPE_CrossAttn,cefoxitin,Senftenberg,96,11,-1.7549671635491755,0.8409090909090909,67,0,67,0
+BPE_CrossAttn,cefoxitin,Typhimurium,866,315,-1.6497656533504814,0.833578792341679,454,6,454,6
+BPE_CrossAttn,ciprofloxacin,Agona,109,0,-1.0842011203215587,0.2777777777777778,0,0,0,0
+BPE_CrossAttn,ciprofloxacin,Derby,136,1,-0.7723725898679894,0.0,1,1,0,0
+BPE_CrossAttn,ciprofloxacin,Hadar,317,0,-1.2742886557357906,0.0,0,0,0,0
+BPE_CrossAttn,ciprofloxacin,"I 4,[5],12:i:-",119,0,-1.0071002232481714,0.030303030303030304,14,0,14,0
+BPE_CrossAttn,ciprofloxacin,"IIIa 18:z4,z23:-",91,0,-0.5658701746153567,0.0,4,0,4,0
+BPE_CrossAttn,ciprofloxacin,Muenchen,83,0,-0.7042019143049625,0.125,3,0,2,0
+BPE_CrossAttn,ciprofloxacin,Reading,151,0,-1.2506342427749602,0.025,35,0,35,0
+BPE_CrossAttn,ciprofloxacin,Schwarzengrund,133,0,-0.33595926236039597,0.0,44,0,44,0
+BPE_CrossAttn,ciprofloxacin,Senftenberg,95,0,-1.3812385814781911,0.038461538461538464,17,0,17,0
+BPE_CrossAttn,ciprofloxacin,Typhimurium,864,0,-2.586218196839324,0.10377358490566038,38,0,37,0
+BPE_CrossAttn,nalidixic acid,Agona,109,1,-1.2049655339682641,0.6944444444444444,53,0,53,0
+BPE_CrossAttn,nalidixic acid,Derby,137,2,-1.1932154701014215,0.9481481481481482,70,1,69,0
+BPE_CrossAttn,nalidixic acid,Hadar,319,2,-1.0613593128893897,0.9652996845425867,316,0,315,0
+BPE_CrossAttn,nalidixic acid,"I 4,[5],12:i:-",119,1,-0.7828763213754634,0.9495798319327731,116,1,112,0
+BPE_CrossAttn,nalidixic acid,"IIIa 18:z4,z23:-",92,0,-1.9766503426977464,0.9239130434782609,91,0,91,0
+BPE_CrossAttn,nalidixic acid,Muenchen,83,2,-1.0766439695734662,0.9397590361445783,81,2,79,0
+BPE_CrossAttn,nalidixic acid,Reading,152,0,-0.8204513495071118,0.9671052631578947,149,0,149,0
+BPE_CrossAttn,nalidixic acid,Schwarzengrund,142,0,-0.9332842362340336,0.9859154929577465,142,0,142,0
+BPE_CrossAttn,nalidixic acid,Senftenberg,96,0,-1.0596419877441747,0.71875,77,0,76,0
+BPE_CrossAttn,nalidixic acid,Typhimurium,867,2,-1.9344178447541827,0.3190751445086705,581,2,579,0
+BPE_CrossAttn,gentamicin,Agona,109,17,-1.908854739547241,0.6764705882352942,58,0,58,0
+BPE_CrossAttn,gentamicin,Derby,137,14,-1.2235349742022124,0.8907563025210085,68,1,66,0
+BPE_CrossAttn,gentamicin,Hadar,319,39,-1.0365364452196881,0.9742489270386266,186,2,186,2
+BPE_CrossAttn,gentamicin,"I 4,[5],12:i:-",119,12,-1.0725850250110978,0.9886363636363636,108,1,107,0
+BPE_CrossAttn,gentamicin,"IIIa 18:z4,z23:-",92,19,-1.0105710208915784,0.9705882352941176,71,0,71,0
+BPE_CrossAttn,gentamicin,Muenchen,83,4,-1.0068904434064285,0.96875,81,2,79,0
+BPE_CrossAttn,gentamicin,Reading,152,15,-1.033738277369837,0.9814814814814815,135,1,134,1
+BPE_CrossAttn,gentamicin,Schwarzengrund,142,9,-1.3576141796177679,0.9636363636363636,134,2,132,1
+BPE_CrossAttn,gentamicin,Senftenberg,96,34,-1.4538138260572548,0.8813559322033898,53,2,51,0
+BPE_CrossAttn,gentamicin,Typhimurium,866,36,-1.4054362992778848,0.9204244031830239,797,3,792,1
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Agona,109,15,-1.4724579558859112,0.55,0,0,0,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Derby,137,12,-1.1668768633459068,0.25,3,0,3,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Hadar,319,4,-1.2627772161337256,0.13740458015267176,20,0,20,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,"I 4,[5],12:i:-",119,5,-1.0183282396945945,0.8333333333333334,62,0,62,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",92,0,-0.36566901484272546,0.6666666666666666,70,0,70,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Muenchen,83,0,-0.4508459014245768,1.0,72,0,72,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Reading,151,6,-1.0320340878994239,0.46511627906976744,130,0,130,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Schwarzengrund,142,4,-0.8004347458120339,0.6071428571428571,125,1,125,1
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Senftenberg,96,11,-1.0801025450467907,0.5,55,0,55,0
+Kmer3_CrossAttn,amoxicillin/clavulanic acid,Typhimurium,868,378,-0.780691634849352,0.7175141242937854,129,4,129,4
+Kmer3_CrossAttn,chloramphenicol,Agona,109,5,-0.7761641846717965,0.8942307692307693,91,0,91,0
+Kmer3_CrossAttn,chloramphenicol,Derby,137,2,-0.92353137116815,0.9851851851851852,131,0,131,0
+Kmer3_CrossAttn,chloramphenicol,Hadar,319,0,-0.986093003576071,0.9841269841269841,316,0,316,0
+Kmer3_CrossAttn,chloramphenicol,"I 4,[5],12:i:-",119,1,-0.8113987122468455,0.9491525423728814,111,0,111,0
+Kmer3_CrossAttn,chloramphenicol,"IIIa 18:z4,z23:-",92,0,-1.3508465621737407,0.9887640449438202,91,0,91,0
+Kmer3_CrossAttn,chloramphenicol,Muenchen,84,0,-2.616576250673242,1.0,84,0,84,0
+Kmer3_CrossAttn,chloramphenicol,Reading,152,3,-0.8358892236652568,0.9931972789115646,147,0,147,0
+Kmer3_CrossAttn,chloramphenicol,Schwarzengrund,142,0,-0.8328398339584974,0.971830985915493,139,0,139,0
+Kmer3_CrossAttn,chloramphenicol,Senftenberg,96,8,-0.8019899328907961,0.9666666666666667,90,3,87,0
+Kmer3_CrossAttn,chloramphenicol,Typhimurium,867,50,-3.2439292966394855,0.536019536019536,230,22,209,2
+Kmer3_CrossAttn,sulfisoxazole,Agona,102,55,-0.7302669250936256,1.0,46,0,46,0
+Kmer3_CrossAttn,sulfisoxazole,Derby,137,62,-0.7549585702436687,0.9452054794520548,70,0,70,0
+Kmer3_CrossAttn,sulfisoxazole,Hadar,295,52,-1.0850445173059073,0.9459459459459459,244,4,244,4
+Kmer3_CrossAttn,sulfisoxazole,"I 4,[5],12:i:-",110,59,-0.6146458091361933,0.9777777777777777,51,0,51,0
+Kmer3_CrossAttn,sulfisoxazole,"IIIa 18:z4,z23:-",91,19,-1.13029066127481,0.9111111111111111,69,0,69,0
+Kmer3_CrossAttn,sulfisoxazole,Muenchen,81,36,-0.8048549087970818,0.9714285714285714,45,0,45,0
+Kmer3_CrossAttn,sulfisoxazole,Reading,133,32,-0.8640293227703404,0.9894736842105263,101,1,101,1
+Kmer3_CrossAttn,sulfisoxazole,Schwarzengrund,138,16,-1.1329685011071222,0.9803921568627451,127,5,127,5
+Kmer3_CrossAttn,sulfisoxazole,Senftenberg,90,30,-0.795299113152124,0.9830508474576272,61,1,60,0
+Kmer3_CrossAttn,sulfisoxazole,Typhimurium,830,727,-0.36658620009094983,0.9605263157894737,106,7,106,7
+Kmer3_CrossAttn,cefoxitin,Agona,109,14,-1.3478486699598906,0.8854166666666666,95,1,95,1
+Kmer3_CrossAttn,cefoxitin,Derby,137,12,-1.718310351212333,0.872,122,0,122,0
+Kmer3_CrossAttn,cefoxitin,Hadar,319,3,-0.6666838827796244,0.9810126582278481,305,1,305,1
+Kmer3_CrossAttn,cefoxitin,"I 4,[5],12:i:-",119,5,-1.1753463192295894,0.9385964912280702,112,0,112,0
+Kmer3_CrossAttn,cefoxitin,"IIIa 18:z4,z23:-",92,0,-0.8126050690451906,0.9891304347826086,91,0,91,0
+Kmer3_CrossAttn,cefoxitin,Muenchen,83,0,-1.2543626077524987,0.8554216867469879,83,0,83,0
+Kmer3_CrossAttn,cefoxitin,Reading,151,6,-1.5354094203793867,0.8137931034482758,144,0,144,0
+Kmer3_CrossAttn,cefoxitin,Schwarzengrund,142,4,-0.973694449271467,0.9574468085106383,137,1,137,1
+Kmer3_CrossAttn,cefoxitin,Senftenberg,96,11,-1.38065472759943,0.8977272727272727,84,0,84,0
+Kmer3_CrossAttn,cefoxitin,Typhimurium,866,315,-1.621221476345768,0.8718703976435935,483,7,483,7
+Kmer3_CrossAttn,ciprofloxacin,Agona,109,0,-0.9332253076302189,0.1111111111111111,18,0,18,0
+Kmer3_CrossAttn,ciprofloxacin,Derby,136,1,-0.5829141102526006,0.2777777777777778,9,0,9,0
+Kmer3_CrossAttn,ciprofloxacin,Hadar,317,0,-1.0780631836666323,0.0,1,0,1,0
+Kmer3_CrossAttn,ciprofloxacin,"I 4,[5],12:i:-",119,0,-1.0024861029856351,0.06060606060606061,12,0,12,0
+Kmer3_CrossAttn,ciprofloxacin,"IIIa 18:z4,z23:-",91,0,-0.44135101006818056,0.0,90,0,90,0
+Kmer3_CrossAttn,ciprofloxacin,Muenchen,83,0,-0.5042231826139166,0.125,1,0,1,0
+Kmer3_CrossAttn,ciprofloxacin,Reading,151,0,-1.2697532286221247,0.0125,127,0,127,0
+Kmer3_CrossAttn,ciprofloxacin,Schwarzengrund,133,0,-0.27941307804385684,0.0,45,0,45,0
+Kmer3_CrossAttn,ciprofloxacin,Senftenberg,95,0,-0.976650999488042,0.07692307692307693,25,0,25,0
+Kmer3_CrossAttn,ciprofloxacin,Typhimurium,864,0,-1.331357495397263,0.5849056603773585,51,0,51,0
+Kmer3_CrossAttn,nalidixic acid,Agona,109,1,-0.6716535776277602,0.9629629629629629,102,0,102,0
+Kmer3_CrossAttn,nalidixic acid,Derby,137,2,-1.0064379146104834,0.9777777777777777,128,0,128,0
+Kmer3_CrossAttn,nalidixic acid,Hadar,319,2,-1.033108425528896,0.9652996845425867,316,0,316,0
+Kmer3_CrossAttn,nalidixic acid,"I 4,[5],12:i:-",119,1,-0.8967081156348614,0.957983193277311,117,1,113,0
+Kmer3_CrossAttn,nalidixic acid,"IIIa 18:z4,z23:-",92,0,-1.9099441133434427,0.967391304347826,92,0,92,0
+Kmer3_CrossAttn,nalidixic acid,Muenchen,83,2,-0.87381907189963,0.9759036144578314,82,1,81,0
+Kmer3_CrossAttn,nalidixic acid,Reading,152,0,-0.7112541847060814,0.9868421052631579,151,0,151,0
+Kmer3_CrossAttn,nalidixic acid,Schwarzengrund,142,0,-0.8503365584069115,0.9788732394366197,139,0,139,0
+Kmer3_CrossAttn,nalidixic acid,Senftenberg,96,0,-0.8741360295886899,0.9166666666666666,90,0,89,0
+Kmer3_CrossAttn,nalidixic acid,Typhimurium,867,2,-0.7924939182921276,0.9838150289017341,856,0,855,0
+Kmer3_CrossAttn,gentamicin,Agona,109,17,-1.55395002466342,0.8235294117647058,60,1,59,0
+Kmer3_CrossAttn,gentamicin,Derby,137,14,-1.3570891905735543,0.5798319327731093,67,1,65,0
+Kmer3_CrossAttn,gentamicin,Hadar,319,39,-1.0178458389266671,0.9570815450643777,184,2,184,2
+Kmer3_CrossAttn,gentamicin,"I 4,[5],12:i:-",119,12,-1.1251760783940146,0.9886363636363636,107,0,107,0
+Kmer3_CrossAttn,gentamicin,"IIIa 18:z4,z23:-",92,19,-1.0244502774876796,0.9705882352941176,71,0,71,0
+Kmer3_CrossAttn,gentamicin,Muenchen,83,4,-1.0024605990111992,0.96875,81,2,79,0
+Kmer3_CrossAttn,gentamicin,Reading,152,15,-1.000381356243112,0.9814814814814815,134,1,134,1
+Kmer3_CrossAttn,gentamicin,Schwarzengrund,142,9,-1.2812165961151185,0.9727272727272728,133,2,131,1
+Kmer3_CrossAttn,gentamicin,Senftenberg,96,34,-1.5258275854143388,0.8813559322033898,61,4,57,0
+Kmer3_CrossAttn,gentamicin,Typhimurium,866,36,-1.4157377597750653,0.9389920424403183,802,1,800,1
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Agona,109,15,-0.7596223526035587,0.45,35,1,35,1
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Derby,137,12,-0.5356939908275581,0.5,22,0,22,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Hadar,319,4,-1.536438773507695,0.11450381679389313,270,1,270,1
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,"I 4,[5],12:i:-",119,5,-1.14492853491867,0.041666666666666664,68,0,68,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,"IIIa 18:z4,z23:-",92,0,-0.39605113489455196,0.6666666666666666,72,0,72,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Muenchen,83,0,-0.4772994684554675,1.0,80,0,80,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Reading,151,6,-1.1166467761288255,0.4186046511627907,127,0,127,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Schwarzengrund,142,4,-0.7591314991898486,0.5714285714285714,130,1,130,1
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Senftenberg,96,11,-1.3634981025213413,0.34210526315789475,66,0,66,0
+ShufSeq_CrossAttn,amoxicillin/clavulanic acid,Typhimurium,868,378,-0.8000944154701087,0.4745762711864407,222,6,222,6
+ShufSeq_CrossAttn,chloramphenicol,Agona,109,5,-0.7367351809339503,0.9807692307692307,97,0,97,0
+ShufSeq_CrossAttn,chloramphenicol,Derby,137,2,-0.8825833899408144,0.9777777777777777,110,0,110,0
+ShufSeq_CrossAttn,chloramphenicol,Hadar,319,0,-1.0452170693888223,0.9968253968253968,318,0,318,0
+ShufSeq_CrossAttn,chloramphenicol,"I 4,[5],12:i:-",119,1,-0.7279892959875228,1.0,116,0,116,0
+ShufSeq_CrossAttn,chloramphenicol,"IIIa 18:z4,z23:-",92,0,-1.5368035693753095,0.9887640449438202,91,0,91,0
+ShufSeq_CrossAttn,chloramphenicol,Muenchen,84,0,-1.8814359779717664,1.0,84,0,84,0
+ShufSeq_CrossAttn,chloramphenicol,Reading,152,3,-0.797813192493053,1.0,149,0,149,0
+ShufSeq_CrossAttn,chloramphenicol,Schwarzengrund,142,0,-0.7614912076559244,0.9929577464788732,142,0,142,0
+ShufSeq_CrossAttn,chloramphenicol,Senftenberg,96,8,-0.6203765135276057,0.9666666666666667,89,2,87,0
+ShufSeq_CrossAttn,chloramphenicol,Typhimurium,867,50,-2.087040073870772,0.6605616605616605,513,18,497,2
+ShufSeq_CrossAttn,sulfisoxazole,Agona,102,55,-0.8493160499622757,0.6363636363636364,47,1,46,0
+ShufSeq_CrossAttn,sulfisoxazole,Derby,137,62,-0.7963587715857298,0.7123287671232876,73,0,73,0
+ShufSeq_CrossAttn,sulfisoxazole,Hadar,295,52,-1.0745593677462322,0.9459459459459459,244,4,244,4
+ShufSeq_CrossAttn,sulfisoxazole,"I 4,[5],12:i:-",110,59,-0.5695590697742775,0.9777777777777777,51,0,51,0
+ShufSeq_CrossAttn,sulfisoxazole,"IIIa 18:z4,z23:-",91,19,-1.0418495175613487,0.9111111111111111,69,0,69,0
+ShufSeq_CrossAttn,sulfisoxazole,Muenchen,81,36,-0.6774093708548661,0.9142857142857143,43,0,43,0
+ShufSeq_CrossAttn,sulfisoxazole,Reading,133,32,-0.9213508842436908,0.9894736842105263,99,1,99,1
+ShufSeq_CrossAttn,sulfisoxazole,Schwarzengrund,138,16,-1.1469760649382796,0.9705882352941176,125,5,125,5
+ShufSeq_CrossAttn,sulfisoxazole,Senftenberg,90,30,-0.8475120999189089,0.9661016949152542,60,0,60,0
+ShufSeq_CrossAttn,sulfisoxazole,Typhimurium,830,727,-0.43115191635944305,0.9473684210526315,106,7,106,7
+ShufSeq_CrossAttn,cefoxitin,Agona,109,14,-1.9733605919851716,0.8541666666666666,94,1,94,1
+ShufSeq_CrossAttn,cefoxitin,Derby,137,12,-2.2314301278833963,0.88,122,0,122,0
+ShufSeq_CrossAttn,cefoxitin,Hadar,319,3,-0.7275035556746696,0.9841772151898734,316,1,316,1
+ShufSeq_CrossAttn,cefoxitin,"I 4,[5],12:i:-",119,5,-0.9431011388580852,0.9473684210526315,113,0,113,0
+ShufSeq_CrossAttn,cefoxitin,"IIIa 18:z4,z23:-",92,0,-0.6969177130131724,0.9891304347826086,91,0,91,0
+ShufSeq_CrossAttn,cefoxitin,Muenchen,83,0,-1.673135529532166,0.8554216867469879,83,0,83,0
+ShufSeq_CrossAttn,cefoxitin,Reading,151,6,-1.8652617504574291,0.8137931034482758,144,0,144,0
+ShufSeq_CrossAttn,cefoxitin,Schwarzengrund,142,4,-0.8680396183866339,0.9645390070921985,137,1,137,1
+ShufSeq_CrossAttn,cefoxitin,Senftenberg,96,11,-1.9810271014231844,0.8409090909090909,83,0,83,0
+ShufSeq_CrossAttn,cefoxitin,Typhimurium,866,315,-1.375958529536813,0.8851251840942562,488,7,488,7
+ShufSeq_CrossAttn,ciprofloxacin,Agona,109,0,-0.9322765922938744,0.05555555555555555,0,0,0,0
+ShufSeq_CrossAttn,ciprofloxacin,Derby,136,1,-0.6251332529038356,0.2222222222222222,0,0,0,0
+ShufSeq_CrossAttn,ciprofloxacin,Hadar,317,0,-1.0029768459457087,0.0,0,0,0,0
+ShufSeq_CrossAttn,ciprofloxacin,"I 4,[5],12:i:-",119,0,-0.8926660511306441,0.06060606060606061,9,0,9,0
+ShufSeq_CrossAttn,ciprofloxacin,"IIIa 18:z4,z23:-",91,0,-0.4543441466274858,0.0,24,0,24,0
+ShufSeq_CrossAttn,ciprofloxacin,Muenchen,83,0,-0.6367409787615419,0.25,1,0,1,0
+ShufSeq_CrossAttn,ciprofloxacin,Reading,151,0,-1.2167484811797777,0.0,24,0,24,0
+ShufSeq_CrossAttn,ciprofloxacin,Schwarzengrund,133,0,-0.36376142432523045,0.0,13,0,13,0
+ShufSeq_CrossAttn,ciprofloxacin,Senftenberg,95,0,-0.9984930187476879,0.0,29,0,29,0
+ShufSeq_CrossAttn,ciprofloxacin,Typhimurium,864,0,-0.5615015410852965,0.07547169811320754,48,0,48,0
+ShufSeq_CrossAttn,nalidixic acid,Agona,109,1,-1.098964525882717,0.9444444444444444,4,0,4,0
+ShufSeq_CrossAttn,nalidixic acid,Derby,137,2,-1.2750080197232931,0.6296296296296297,8,0,8,0
+ShufSeq_CrossAttn,nalidixic acid,Hadar,319,2,-0.8922995037418888,0.9905362776025236,319,2,316,0
+ShufSeq_CrossAttn,nalidixic acid,"I 4,[5],12:i:-",119,1,-0.9752238244891346,0.907563025210084,113,0,113,0
+ShufSeq_CrossAttn,nalidixic acid,"IIIa 18:z4,z23:-",92,0,-2.0262725985356154,0.9456521739130435,92,0,92,0
+ShufSeq_CrossAttn,nalidixic acid,Muenchen,83,2,-1.1326591130986532,0.8674698795180723,79,0,79,0
+ShufSeq_CrossAttn,nalidixic acid,Reading,152,0,-0.7884596225855827,0.9736842105263158,150,0,150,0
+ShufSeq_CrossAttn,nalidixic acid,Schwarzengrund,142,0,-0.9329265703978415,0.9436619718309859,138,0,138,0
+ShufSeq_CrossAttn,nalidixic acid,Senftenberg,96,0,-0.8975722057271623,0.875,87,0,87,0
+ShufSeq_CrossAttn,nalidixic acid,Typhimurium,867,2,-0.9069747060078659,0.9583815028901734,843,0,842,0
+ShufSeq_CrossAttn,gentamicin,Agona,109,17,-1.639175309352631,0.6470588235294118,52,0,52,0
+ShufSeq_CrossAttn,gentamicin,Derby,137,14,-1.7579120089158324,0.5630252100840336,61,0,61,0
+ShufSeq_CrossAttn,gentamicin,Hadar,319,39,-1.107889792045426,0.9656652360515021,13,0,13,0
+ShufSeq_CrossAttn,gentamicin,"I 4,[5],12:i:-",119,12,-1.3742755319771505,0.5795454545454546,62,0,62,0
+ShufSeq_CrossAttn,gentamicin,"IIIa 18:z4,z23:-",92,19,-1.0070002894935866,0.9705882352941176,71,0,71,0
+ShufSeq_CrossAttn,gentamicin,Muenchen,83,4,-1.0790178770833048,0.9375,78,2,76,0
+ShufSeq_CrossAttn,gentamicin,Reading,152,15,-1.0510928711747427,0.9722222222222222,132,1,132,1
+ShufSeq_CrossAttn,gentamicin,Schwarzengrund,142,9,-1.3895197110753403,0.9636363636363636,132,2,130,1
+ShufSeq_CrossAttn,gentamicin,Senftenberg,96,34,-1.4654716746488567,0.8305084745762712,66,13,53,0
+ShufSeq_CrossAttn,gentamicin,Typhimurium,866,36,-1.7392473006075542,0.8249336870026526,577,1,577,1

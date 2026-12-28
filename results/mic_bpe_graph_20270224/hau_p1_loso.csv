@@ -1,0 +1,169 @@
+arm,serovar,thuoc,n,ll,ea,converged
+BPE_CrossAttn,Anatum,amoxicillin/clavulanic acid,172,-0.970013623134599,0.42857142857142855,1
+BPE_CrossAttn,Anatum,chloramphenicol,178,-0.5970246934083544,1.0,1
+BPE_CrossAttn,Anatum,sulfisoxazole,175,-1.502250312757666,0.9545454545454546,1
+BPE_CrossAttn,Anatum,cefoxitin,178,-1.3732923631842546,0.9248554913294798,1
+BPE_CrossAttn,Anatum,ciprofloxacin,178,-1.018319522270723,0.0,1
+BPE_CrossAttn,Anatum,nalidixic acid,178,-0.8536216314265943,0.943502824858757,1
+BPE_CrossAttn,Anatum,gentamicin,178,-1.211936980395478,0.9893617021276596,1
+Kmer3_CrossAttn,Anatum,amoxicillin/clavulanic acid,172,-0.39554138566346436,0.6428571428571429,1
+Kmer3_CrossAttn,Anatum,chloramphenicol,178,-0.6765194791498248,1.0,1
+Kmer3_CrossAttn,Anatum,sulfisoxazole,175,-1.265923723277312,0.9285714285714286,1
+Kmer3_CrossAttn,Anatum,cefoxitin,178,-1.41805128926768,0.8901734104046243,1
+Kmer3_CrossAttn,Anatum,ciprofloxacin,178,-0.6881847548400074,0.0,1
+Kmer3_CrossAttn,Anatum,nalidixic acid,178,-0.798234498857252,0.9491525423728814,1
+Kmer3_CrossAttn,Anatum,gentamicin,178,-1.0248373066029393,0.9893617021276596,1
+ShufSeq_CrossAttn,Anatum,amoxicillin/clavulanic acid,172,-0.4811797874821818,0.5714285714285714,1
+ShufSeq_CrossAttn,Anatum,chloramphenicol,178,-0.6572475731428242,1.0,1
+ShufSeq_CrossAttn,Anatum,sulfisoxazole,175,-1.3101618183943946,0.9090909090909091,1
+ShufSeq_CrossAttn,Anatum,cefoxitin,178,-1.7378689392705895,0.884393063583815,1
+ShufSeq_CrossAttn,Anatum,ciprofloxacin,178,-0.6824521784620345,0.30434782608695654,1
+ShufSeq_CrossAttn,Anatum,nalidixic acid,178,-0.8070209952110912,0.9378531073446328,1
+ShufSeq_CrossAttn,Anatum,gentamicin,178,-0.9541517064328191,0.9893617021276596,1
+BPE_CrossAttn,Enteritidis,amoxicillin/clavulanic acid,245,-0.6266623325570547,0.625,1
+BPE_CrossAttn,Enteritidis,chloramphenicol,245,-0.7381822188658295,0.9918367346938776,1
+BPE_CrossAttn,Enteritidis,sulfisoxazole,228,-1.2085149161363653,0.967391304347826,1
+BPE_CrossAttn,Enteritidis,cefoxitin,245,-0.830666898333016,0.9754098360655737,1
+BPE_CrossAttn,Enteritidis,ciprofloxacin,245,-1.3348302429367782,0.0,1
+BPE_CrossAttn,Enteritidis,nalidixic acid,245,-0.807401439066049,0.9918367346938776,1
+BPE_CrossAttn,Enteritidis,gentamicin,245,-0.9444627947799145,0.9841269841269841,1
+Kmer3_CrossAttn,Enteritidis,amoxicillin/clavulanic acid,245,-0.5941339604432814,0.625,1
+Kmer3_CrossAttn,Enteritidis,chloramphenicol,245,-0.7124469853789844,0.9918367346938776,1
+Kmer3_CrossAttn,Enteritidis,sulfisoxazole,228,-1.2131248510958255,0.967391304347826,1
+Kmer3_CrossAttn,Enteritidis,cefoxitin,245,-0.8152899051075463,0.9754098360655737,1
+Kmer3_CrossAttn,Enteritidis,ciprofloxacin,245,-1.1890380832737653,0.006802721088435374,1
+Kmer3_CrossAttn,Enteritidis,nalidixic acid,245,-0.7108270984581023,0.9959183673469387,1
+Kmer3_CrossAttn,Enteritidis,gentamicin,245,-0.9056170449389094,0.9841269841269841,1
+ShufSeq_CrossAttn,Enteritidis,amoxicillin/clavulanic acid,245,-0.6125125768223175,0.625,1
+ShufSeq_CrossAttn,Enteritidis,chloramphenicol,245,-0.732106359461181,0.9918367346938776,1
+ShufSeq_CrossAttn,Enteritidis,sulfisoxazole,228,-1.2096397247653385,0.967391304347826,1
+ShufSeq_CrossAttn,Enteritidis,cefoxitin,245,-0.7840845629344961,0.9754098360655737,1
+ShufSeq_CrossAttn,Enteritidis,ciprofloxacin,245,-1.2113003882012807,0.0,1
+ShufSeq_CrossAttn,Enteritidis,nalidixic acid,245,-0.8654792116508208,0.9918367346938776,1
+ShufSeq_CrossAttn,Enteritidis,gentamicin,245,-0.9147378450597924,0.9841269841269841,1
+BPE_CrossAttn,Heidelberg,amoxicillin/clavulanic acid,338,-1.4622128498609883,0.15463917525773196,1
+BPE_CrossAttn,Heidelberg,chloramphenicol,342,-1.3285178104566975,0.9258160237388724,1
+BPE_CrossAttn,Heidelberg,sulfisoxazole,310,-1.8358845844921945,0.6369426751592356,1
+BPE_CrossAttn,Heidelberg,cefoxitin,342,-1.1517391020322505,0.940809968847352,1
+BPE_CrossAttn,Heidelberg,ciprofloxacin,342,-0.6756769568832854,0.0,1
+BPE_CrossAttn,Heidelberg,nalidixic acid,342,-2.149456634291122,0.7953216374269005,1
+BPE_CrossAttn,Heidelberg,gentamicin,342,-1.3372413830064058,0.7819148936170213,1
+Kmer3_CrossAttn,Heidelberg,amoxicillin/clavulanic acid,338,-1.5161652228684641,0.15463917525773196,1
+Kmer3_CrossAttn,Heidelberg,chloramphenicol,342,-1.6659448289374843,0.7477744807121661,1
+Kmer3_CrossAttn,Heidelberg,sulfisoxazole,310,-2.09166052426471,0.643312101910828,1
+Kmer3_CrossAttn,Heidelberg,cefoxitin,342,-2.3333436367757527,0.8130841121495327,1
+Kmer3_CrossAttn,Heidelberg,ciprofloxacin,342,-0.48039760740517296,0.0625,1
+Kmer3_CrossAttn,Heidelberg,nalidixic acid,342,-1.2675086303482055,0.9590643274853801,1
+Kmer3_CrossAttn,Heidelberg,gentamicin,342,-1.4893427332667355,0.776595744680851,1
+ShufSeq_CrossAttn,Heidelberg,amoxicillin/clavulanic acid,338,-0.8325096657337452,0.4948453608247423,1
+ShufSeq_CrossAttn,Heidelberg,chloramphenicol,342,-1.2837415019839584,0.9673590504451038,1
+ShufSeq_CrossAttn,Heidelberg,sulfisoxazole,310,-1.3311247080044453,0.7515923566878981,1
+ShufSeq_CrossAttn,Heidelberg,cefoxitin,342,-1.0037735279695144,0.9657320872274143,1
+ShufSeq_CrossAttn,Heidelberg,ciprofloxacin,342,-0.6287651438804563,0.0,1
+ShufSeq_CrossAttn,Heidelberg,nalidixic acid,342,-3.223090728122246,0.7397660818713451,1
+ShufSeq_CrossAttn,Heidelberg,gentamicin,342,-1.0928801762615548,0.8297872340425532,1
+BPE_CrossAttn,Infantis,amoxicillin/clavulanic acid,98,-0.9509072252788668,0.6,1
+BPE_CrossAttn,Infantis,chloramphenicol,128,-0.8971289513656066,0.9716981132075472,1
+BPE_CrossAttn,Infantis,sulfisoxazole,126,-1.0223824448443155,0.9696969696969697,1
+BPE_CrossAttn,Infantis,cefoxitin,128,-1.7162476211038364,0.9099099099099099,1
+BPE_CrossAttn,Infantis,ciprofloxacin,128,-1.5354756686188669,0.022222222222222223,1
+BPE_CrossAttn,Infantis,nalidixic acid,128,-1.4350298533493313,0.9661016949152542,1
+BPE_CrossAttn,Infantis,gentamicin,128,-1.1472260242830958,0.8809523809523809,1
+Kmer3_CrossAttn,Infantis,amoxicillin/clavulanic acid,98,-1.1747405024363813,0.6,1
+Kmer3_CrossAttn,Infantis,chloramphenicol,128,-0.8353653445973442,0.9811320754716981,1
+Kmer3_CrossAttn,Infantis,sulfisoxazole,126,-1.1989381594596493,0.9242424242424242,1
+Kmer3_CrossAttn,Infantis,cefoxitin,128,-1.5246309853707047,0.8558558558558559,1
+Kmer3_CrossAttn,Infantis,ciprofloxacin,128,-1.8572565192984063,0.044444444444444446,1
+Kmer3_CrossAttn,Infantis,nalidixic acid,128,-1.2764957673232615,0.9491525423728814,1
+Kmer3_CrossAttn,Infantis,gentamicin,128,-1.3894170308117522,0.8571428571428571,1
+ShufSeq_CrossAttn,Infantis,amoxicillin/clavulanic acid,98,-0.950626153447609,0.65,1
+ShufSeq_CrossAttn,Infantis,chloramphenicol,128,-0.8528924659553934,0.9905660377358491,1
+ShufSeq_CrossAttn,Infantis,sulfisoxazole,126,-1.1956988797420023,0.8939393939393939,1
+ShufSeq_CrossAttn,Infantis,cefoxitin,128,-1.7049022137920824,0.8828828828828829,1
+ShufSeq_CrossAttn,Infantis,ciprofloxacin,128,-1.4804171506775647,0.0,1
+ShufSeq_CrossAttn,Infantis,nalidixic acid,128,-1.174252072081206,0.9915254237288136,1
+ShufSeq_CrossAttn,Infantis,gentamicin,128,-1.5225334653046398,0.8571428571428571,1
+BPE_CrossAttn,Kentucky,amoxicillin/clavulanic acid,245,-0.5228779250791998,0.8571428571428571,1
+BPE_CrossAttn,Kentucky,chloramphenicol,245,-2.6511434020057707,0.974025974025974,1
+BPE_CrossAttn,Kentucky,sulfisoxazole,238,-1.6089137590782177,0.8532608695652174,1
+BPE_CrossAttn,Kentucky,cefoxitin,245,-1.0350580793401516,0.9620253164556962,1
+BPE_CrossAttn,Kentucky,ciprofloxacin,245,-0.6274026278679566,0.0,1
+BPE_CrossAttn,Kentucky,nalidixic acid,245,-1.1053139199360726,0.9714285714285714,1
+BPE_CrossAttn,Kentucky,gentamicin,245,-1.0551624449186077,0.9672131147540983,1
+Kmer3_CrossAttn,Kentucky,amoxicillin/clavulanic acid,245,-0.38944369588017635,0.8571428571428571,1
+Kmer3_CrossAttn,Kentucky,chloramphenicol,245,-2.63339341682496,0.9956709956709957,1
+Kmer3_CrossAttn,Kentucky,sulfisoxazole,238,-2.378170671670769,0.9565217391304348,1
+Kmer3_CrossAttn,Kentucky,cefoxitin,245,-1.0621164168696442,0.9578059071729957,1
+Kmer3_CrossAttn,Kentucky,ciprofloxacin,245,-0.3536275359827865,0.1,1
+Kmer3_CrossAttn,Kentucky,nalidixic acid,245,-1.2194283324841357,0.9714285714285714,1
+Kmer3_CrossAttn,Kentucky,gentamicin,245,-1.0163428816659623,0.9836065573770492,1
+ShufSeq_CrossAttn,Kentucky,amoxicillin/clavulanic acid,245,-0.4600876104952068,0.8571428571428571,1
+ShufSeq_CrossAttn,Kentucky,chloramphenicol,245,-1.6393008319715567,0.9956709956709957,1
+ShufSeq_CrossAttn,Kentucky,sulfisoxazole,238,-1.2016802296986298,0.9836956521739131,1
+ShufSeq_CrossAttn,Kentucky,cefoxitin,245,-1.0433664725799692,0.9409282700421941,1
+ShufSeq_CrossAttn,Kentucky,ciprofloxacin,245,-0.30345306383102955,0.1,1
+ShufSeq_CrossAttn,Kentucky,nalidixic acid,245,-1.1114208809991692,0.9959183673469387,1
+ShufSeq_CrossAttn,Kentucky,gentamicin,245,-1.0553162797629163,0.9726775956284153,1
+BPE_CrossAttn,Montevideo,amoxicillin/clavulanic acid,110,-0.9024270705845452,0.5333333333333333,1
+BPE_CrossAttn,Montevideo,chloramphenicol,121,-0.6750354032558382,0.9831932773109243,1
+BPE_CrossAttn,Montevideo,sulfisoxazole,115,-1.700076108857173,0.8194444444444444,1
+BPE_CrossAttn,Montevideo,cefoxitin,121,-1.1215355985641557,0.896551724137931,1
+BPE_CrossAttn,Montevideo,ciprofloxacin,121,-0.6426441364436476,0.1,1
+BPE_CrossAttn,Montevideo,nalidixic acid,121,-1.0811730705652725,0.9421487603305785,1
+BPE_CrossAttn,Montevideo,gentamicin,121,-2.3182824893297167,0.7692307692307693,1
+Kmer3_CrossAttn,Montevideo,amoxicillin/clavulanic acid,110,-0.6337249244431102,0.8666666666666667,1
+Kmer3_CrossAttn,Montevideo,chloramphenicol,121,-0.7390187583043946,0.9831932773109243,1
+Kmer3_CrossAttn,Montevideo,sulfisoxazole,115,-1.737912052395846,0.5972222222222222,1
+Kmer3_CrossAttn,Montevideo,cefoxitin,121,-0.9305716788886743,0.9568965517241379,1
+Kmer3_CrossAttn,Montevideo,ciprofloxacin,121,-0.7352470329431281,0.05,1
+Kmer3_CrossAttn,Montevideo,nalidixic acid,121,-1.0249209110435404,0.8677685950413223,1
+Kmer3_CrossAttn,Montevideo,gentamicin,121,-2.1618253576139486,0.7788461538461539,1
+ShufSeq_CrossAttn,Montevideo,amoxicillin/clavulanic acid,110,-0.7192092240480741,0.7333333333333333,1
+ShufSeq_CrossAttn,Montevideo,chloramphenicol,121,-0.5915113442594455,0.9747899159663865,1
+ShufSeq_CrossAttn,Montevideo,sulfisoxazole,115,-1.4763787452369608,0.9305555555555556,1
+ShufSeq_CrossAttn,Montevideo,cefoxitin,121,-0.9558997225377606,0.9396551724137931,1
+ShufSeq_CrossAttn,Montevideo,ciprofloxacin,121,-0.48528637791246665,0.05,1
+ShufSeq_CrossAttn,Montevideo,nalidixic acid,121,-1.0490173522496062,0.9008264462809917,1
+ShufSeq_CrossAttn,Montevideo,gentamicin,121,-2.075329500063183,0.7980769230769231,1
+BPE_CrossAttn,Newport,amoxicillin/clavulanic acid,69,-0.5860863313236135,0.9,1
+BPE_CrossAttn,Newport,chloramphenicol,80,-0.701463384171902,0.9555555555555556,1
+BPE_CrossAttn,Newport,sulfisoxazole,68,-0.7688873367981932,1.0,1
+BPE_CrossAttn,Newport,cefoxitin,79,-0.6661553282614371,0.9583333333333334,1
+BPE_CrossAttn,Newport,ciprofloxacin,80,-1.9208856032922512,0.5,1
+BPE_CrossAttn,Newport,nalidixic acid,80,-2.744443598740974,0.5375,1
+BPE_CrossAttn,Newport,gentamicin,80,-1.6477850079278447,0.5573770491803278,1
+Kmer3_CrossAttn,Newport,amoxicillin/clavulanic acid,69,-0.5988176339393037,0.9,1
+Kmer3_CrossAttn,Newport,chloramphenicol,80,-0.4930509111787991,1.0,1
+Kmer3_CrossAttn,Newport,sulfisoxazole,68,-0.7789219029550472,0.967741935483871,1
+Kmer3_CrossAttn,Newport,cefoxitin,79,-0.8531704105857933,0.9583333333333334,1
+Kmer3_CrossAttn,Newport,ciprofloxacin,80,-2.103989732875534,0.3333333333333333,1
+Kmer3_CrossAttn,Newport,nalidixic acid,80,-1.4676889391785053,0.925,1
+Kmer3_CrossAttn,Newport,gentamicin,80,-2.0224154593630166,0.5409836065573771,1
+ShufSeq_CrossAttn,Newport,amoxicillin/clavulanic acid,69,-0.7275385631799741,0.9,1
+ShufSeq_CrossAttn,Newport,chloramphenicol,80,-0.8567698033470394,0.9111111111111111,1
+ShufSeq_CrossAttn,Newport,sulfisoxazole,68,-0.7938419777805953,0.967741935483871,1
+ShufSeq_CrossAttn,Newport,cefoxitin,79,-0.6801815766527457,0.9791666666666666,1
+ShufSeq_CrossAttn,Newport,ciprofloxacin,80,-1.4831579864962308,0.16666666666666666,1
+ShufSeq_CrossAttn,Newport,nalidixic acid,80,-2.251858851487848,0.525,1
+ShufSeq_CrossAttn,Newport,gentamicin,80,-2.337508760828977,0.5573770491803278,1
+BPE_CrossAttn,Saintpaul,amoxicillin/clavulanic acid,338,-1.9888267436282794,0.08653846153846154,1
+BPE_CrossAttn,Saintpaul,chloramphenicol,338,-0.6761337766711161,0.9556213017751479,1
+BPE_CrossAttn,Saintpaul,sulfisoxazole,304,-1.1535688185202297,0.8423236514522822,1
+BPE_CrossAttn,Saintpaul,cefoxitin,338,-1.1762117963349572,0.9337349397590361,1
+BPE_CrossAttn,Saintpaul,ciprofloxacin,338,-0.6050175391921685,0.0,1
+BPE_CrossAttn,Saintpaul,nalidixic acid,338,-1.1245044319095272,0.9303030303030303,1
+BPE_CrossAttn,Saintpaul,gentamicin,338,-1.0679156460065475,0.8285714285714286,1
+Kmer3_CrossAttn,Saintpaul,amoxicillin/clavulanic acid,338,-1.5757077550187881,0.1201923076923077,1
+Kmer3_CrossAttn,Saintpaul,chloramphenicol,338,-0.623485229459669,0.9763313609467456,1
+Kmer3_CrossAttn,Saintpaul,sulfisoxazole,304,-0.9123992544145889,0.9585062240663901,1
+Kmer3_CrossAttn,Saintpaul,cefoxitin,338,-1.3221854226410445,0.9367469879518072,1
+Kmer3_CrossAttn,Saintpaul,ciprofloxacin,338,-0.6087430379346559,0.0,1
+Kmer3_CrossAttn,Saintpaul,nalidixic acid,338,-0.9449023866007081,0.9878787878787879,1
+Kmer3_CrossAttn,Saintpaul,gentamicin,338,-1.0893262551992253,0.9714285714285714,1
+ShufSeq_CrossAttn,Saintpaul,amoxicillin/clavulanic acid,338,-1.6341511145361654,0.07211538461538461,1
+ShufSeq_CrossAttn,Saintpaul,chloramphenicol,338,-0.8094153131956642,0.9260355029585798,1
+ShufSeq_CrossAttn,Saintpaul,sulfisoxazole,304,-1.0500279585606327,0.8547717842323651,1
+ShufSeq_CrossAttn,Saintpaul,cefoxitin,338,-1.6039874108926377,0.9307228915662651,1
+ShufSeq_CrossAttn,Saintpaul,ciprofloxacin,338,-0.6773674065935097,0.0,1
+ShufSeq_CrossAttn,Saintpaul,nalidixic acid,338,-1.3627796099763356,0.7515151515151515,1
+ShufSeq_CrossAttn,Saintpaul,gentamicin,338,-1.0970410973078613,0.8523809523809524,1

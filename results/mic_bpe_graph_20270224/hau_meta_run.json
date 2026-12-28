@@ -1,0 +1,124 @@
+{
+  "g0a": {
+    "bpe_grad_err": 1.7737063896927538e-08,
+    "bpe_fast_diff": 1.0408340855860843e-17,
+    "dual_grad_errs": {
+      "nograph": 6.067048030633515e-09,
+      "gcn": 6.456166962154342e-09,
+      "resgcn": 1.3442780180672464e-08
+    }
+  },
+  "vocab": {
+    "drug_bpe": 65,
+    "prot_bpe": 129,
+    "kmer3": 256,
+    "shuf_bpe": 129,
+    "top_drug_merges": [
+      "C(",
+      "O)",
+      "C(=",
+      "=C",
+      "C(=O)",
+      "C(C(",
+      "C1",
+      "C)",
+      "C2",
+      "N)",
+      "=C(",
+      "=O)",
+      "C3",
+      "C=C",
+      "CC1",
+      "1)",
+      "C(=O)O",
+      "O)O)",
+      "2)",
+      "3)"
+    ],
+    "top_prot_merges": [
+      "LL",
+      "AA",
+      "LA",
+      "LG",
+      "IA",
+      "AV",
+      "AL",
+      "PV",
+      "VG",
+      "IG",
+      "PA",
+      "LT",
+      "LS",
+      "LD",
+      "LV",
+      "AG",
+      "VT",
+      "PD",
+      "AR",
+      "FG"
+    ]
+  },
+  "p1_zeroshot": {
+    "BPE_CrossAttn": {
+      "zs_all48_auc": 0.6732104700854701,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.7288289928974686,
+      "zs_homolog_pos": 19,
+      "zs_novelfold_auc": 0.44999999999999996,
+      "zs_novelfold_pos": 5,
+      "all179_mean_drug_auc": 0.7830460114325112,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.9562091503267974,
+        "chloramphenicol": 0.6158536585365854,
+        "sulfisoxazole": 0.9321357285429142,
+        "cefoxitin": 0.9437908496732026,
+        "ciprofloxacin": 0.6686390532544378,
+        "nalidixic acid": 0.676923076923077,
+        "gentamicin": 0.6877705627705628
+      },
+      "converged": true
+    },
+    "Kmer3_CrossAttn": {
+      "zs_all48_auc": 0.84642094017094,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.8528501183755236,
+      "zs_homolog_pos": 19,
+      "zs_novelfold_auc": 0.8692307692307693,
+      "zs_novelfold_pos": 5,
+      "all179_mean_drug_auc": 0.8413870455540382,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.903921568627451,
+        "chloramphenicol": 0.7422764227642277,
+        "sulfisoxazole": 0.7699600798403193,
+        "cefoxitin": 0.8830065359477124,
+        "ciprofloxacin": 0.8958579881656805,
+        "nalidixic acid": 0.9289940828402367,
+        "gentamicin": 0.7656926406926406
+      },
+      "converged": true
+    },
+    "ShufSeq_CrossAttn": {
+      "zs_all48_auc": 0.8030181623931623,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.8790748497541432,
+      "zs_homolog_pos": 19,
+      "zs_novelfold_auc": 0.5397435897435897,
+      "zs_novelfold_pos": 5,
+      "all179_mean_drug_auc": 0.869899314561123,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.9385620915032679,
+        "chloramphenicol": 0.8556910569105691,
+        "sulfisoxazole": 0.8138722554890219,
+        "cefoxitin": 0.9359477124183007,
+        "ciprofloxacin": 0.927810650887574,
+        "nalidixic acid": 0.9112426035502958,
+        "gentamicin": 0.7061688311688312
+      },
+      "converged": true
+    }
+  },
+  "elapsed_sec": 2967.0
+}
