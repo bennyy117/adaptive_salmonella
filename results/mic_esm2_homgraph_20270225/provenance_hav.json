@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-29 01:27:37 +0700",
+  "esm_model": "facebook/esm2_t12_35M_UR50D",
+  "chem_model": "DeepChem/ChemBERTa-77M-MTR",
+  "n_proteins": 179,
+  "esm_dim": 480,
+  "n_drugs": 22,
+  "chem_dim": 384,
+  "elapsed_sec": 114.1,
+  "sha256": {
+    "esm2_mean_real.npy": "7e4648b656fa8c21e75467b6d0ce4e194e22e2c27274f840bf130c4e7c87eb82",
+    "esm2_cls_real.npy": "0e49223e1a765614becce0db62dfaffef3e7d32d1cf1a248c8eda48eb3c13fe0",
+    "esm2_mean_shuf.npy": "ab38719bde5dd948d300d0c6bfb14ea43f015ddb3e28bf77b2dab3e3eee39109",
+    "esm2_cls_shuf.npy": "10afebe2801939cfee051a7a88b90aa227366d47adf7d367fc8f9cea56377308",
+    "esm2_res_real.npz": "fb4fdee84c0f263ff009ae5f6134afa1e15a3e5fc6c7a96cd43113598100bb4e",
+    "esm2_res_shuf.npz": "ad9e0f6c5c150696cd347a23279f034e620c5ce6881460ad0c59feabe9699829",
+    "chemberta_mean.npy": "a1cfbe7a16a9fd3946743ecd7ea7f1c5ecda9b9662c0d9380dce71a462308303",
+    "chemberta_tok.npz": "b68aea8c96ab2c0fc6ac23aada92344d32a9427e827880aa11be0d14c20085c1",
+    "chemberta_tok_strs.json": "5dab56b4f53e2450eb2a2b188f6f7f1ca90bd3b1e49c50166a69a9c9154b72f2"
+  }
+}

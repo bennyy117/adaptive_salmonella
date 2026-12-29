@@ -1,0 +1,39 @@
+species,n_lab,method,ll
+E_coli,20,Scratch LinRaw (discrete),-2.253903047737853
+E_coli,50,Scratch LinRaw (discrete),-1.4272706270213076
+E_coli,100,Scratch LinRaw (discrete),-1.1151110494714864
+E_coli,200,Scratch LinRaw (discrete),-1.068587934080537
+E_coli,20,AdaptiveTransfer (NoTau),-2.12049270841406
+E_coli,50,AdaptiveTransfer (NoTau),-1.3371054323931488
+E_coli,100,AdaptiveTransfer (NoTau),-1.0453852900451284
+E_coli,200,AdaptiveTransfer (NoTau),-1.0354736200696228
+E_coli,20,AdaptiveTransfer (SalTau),-1.3794845502265376
+E_coli,50,AdaptiveTransfer (SalTau),-1.233377170846874
+E_coli,100,AdaptiveTransfer (SalTau),-1.1108466640130337
+E_coli,20,Scratch ESM-2 + SelfTau,-1.319356376038069
+E_coli,50,Scratch ESM-2 + SelfTau,-1.121384731638135
+E_coli,100,Scratch ESM-2 + SelfTau,-1.0061516310246208
+E_coli,200,Scratch ESM-2 + SelfTau,-0.9546555759618606
+E_coli,20,UniMIC-ESM2 (Adaptive + SelfTau),-1.264412501117403
+E_coli,50,UniMIC-ESM2 (Adaptive + SelfTau),-1.1021685382967845
+E_coli,100,UniMIC-ESM2 (Adaptive + SelfTau),-1.0024471285488805
+E_coli,200,UniMIC-ESM2 (Adaptive + SelfTau),-0.957895341923436
+K_pneumoniae,20,Scratch LinRaw (discrete),-2.47168139115844
+K_pneumoniae,50,Scratch LinRaw (discrete),-1.3081469019191434
+K_pneumoniae,100,Scratch LinRaw (discrete),-1.0140995236445491
+K_pneumoniae,200,Scratch LinRaw (discrete),-0.849542135888129
+K_pneumoniae,20,AdaptiveTransfer (NoTau),-2.5091952092057257
+K_pneumoniae,50,AdaptiveTransfer (NoTau),-1.25479584195928
+K_pneumoniae,100,AdaptiveTransfer (NoTau),-0.9686271005783105
+K_pneumoniae,200,AdaptiveTransfer (NoTau),-0.8215006204583386
+K_pneumoniae,20,AdaptiveTransfer (SalTau),-1.0882660434130758
+K_pneumoniae,50,AdaptiveTransfer (SalTau),-0.9302587122811536
+K_pneumoniae,100,AdaptiveTransfer (SalTau),-0.8481841296226295
+K_pneumoniae,20,Scratch ESM-2 + SelfTau,-0.9852125621459547
+K_pneumoniae,50,Scratch ESM-2 + SelfTau,-0.8796684273103492
+K_pneumoniae,100,Scratch ESM-2 + SelfTau,-0.8281193481742163
+K_pneumoniae,200,Scratch ESM-2 + SelfTau,-0.7775733956460205
+K_pneumoniae,20,UniMIC-ESM2 (Adaptive + SelfTau),-0.9750727050442908
+K_pneumoniae,50,UniMIC-ESM2 (Adaptive + SelfTau),-0.8758509305205269
+K_pneumoniae,100,UniMIC-ESM2 (Adaptive + SelfTau),-0.8246852078126669
+K_pneumoniae,200,UniMIC-ESM2 (Adaptive + SelfTau),-0.7742313598642543

@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAV,HAV1,94,75,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,ZS48 ESM2_Mean=0.9079 vs BPE=0.6732 (+0.2346) & ShufESM2=0.7818 (+0.1261)
+HAV,HAV2,94,60,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"max(ESM2_Mean=0.9079, ESM2_ResCA=0.9431)=0.9431 vs HAU Kmer3=0.8464"
+HAV,HAV3,94,65,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"blaCMY-2 catalytic enrichment: cef=0.680x, aug=3.172x, mean=1.926x (<2.0)"
+HAV,HAV4,94,70,truot,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"NodeGate_iFeat: floR=+3.3991 (>2.0, HAU -1.1947); LOSO LL=-1.1978 vs HAU ResGCN=-1.1942"
+HAV,HAV5,94,65,truot,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,NoGraph_ESM2 Ext LL=-1.1354 vs Shuf=-1.1094 & HAU iFeat=-1.1570
+HAV,HAV6,94,80,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"Ext10 sot: ESM2_Hom=48 vs Lin179=166, ShufESM2=167, HAU Lin66=165 (<=82)"
+HAV,HAV7,94,70,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"Ext10 ESM2_Hom(w30): sot=48 (<=60 vs A=70), cov62=0.9289 (>=0.90)"
+HAV,HAV8,94,65,truot,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"Ext10 ESM2_Hom(wpca): Kish=0.0214 (>=0.12), cov62=0.9290, chac=0.5096, sot=168 (<70)"
+HAV,HAV9,94,55,truot,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"Ext10 LL ESM2_Hom=-1.0253 (sot=48) vs Kmer3_Hom=-0.9827 (sot=53); floR=+6.68, sul2=+4.48"
+HAV,HAV10,94,65,dat,results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md,results/mic_esm2_homgraph_20270225/cham_hav.txt,"ESM2_Hom(w30): alone sot=48 (>=41), +rule sot=44 (in [38,44], A+qt=41)"

@@ -1,0 +1,184 @@
+source_id,ky_hieu,aa_len,n_ecoli,n_kpneumo,product
+WP_000019358.1,,107,5,0,DNA-binding transcriptional dual regulator SoxS
+WP_000031017.1,,302,7,0,Macrolide 2'-phosphotransferase => Mph(B) family
+WP_000186237.1,cat,210,47,196,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family
+WP_000214125.1,,404,0,8,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_000237816.1,arr-2,150,5,19,rifampin ADP-ribosyl transferase
+WP_000239590.1,blaCTX-M-15,291,64,223,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_000239591.1,,291,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_000281668.1,cyaA,848,72,0,Adenylate cyclase (EC 4.6.1.1)
+WP_000347934.1,bepE,1050,0,134,"RND efflux system, inner membrane transporter"
+WP_000361704.1,pipB2,218,0,1,Pentapeptide repeat protein QnrB family
+WP_000412428.1,,154,1,0,Redox-sensitive transcriptional activator SoxR
+WP_000557452.1,yokD,286,40,91,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_000623140.1,ptsI,575,28,0,Phosphoenolpyruvate-protein phosphotransferase of PTS system (EC 2.7.3.9)
+WP_000691727.1,,639,1,0,"Tetracycline resistance, ribosomal protection type => Tet(M)"
+WP_000703418.1,dhfrI,157,9,5,Dihydrofolate reductase (EC 1.5.1.3)
+WP_000704156.1,sat2,174,23,5,hypothetical protein
+WP_000706731.1,per1,299,0,11,"Class A beta-lactamase (EC 3.5.2.6) => VEB family, extended-spectrum"
+WP_000722315.1,bla_3,274,0,93,Class D beta-lactamase (EC 3.5.2.6)
+WP_000843414.1,,144,37,0,Multiple antibiotic resistance protein MarR
+WP_000846390.1,blaOXA-10,266,0,15,Class D beta-lactamase (EC 3.5.2.6) => OXA-10 family
+WP_000879194.1,uhpT,463,146,0,Hexose phosphate transport protein UhpT
+WP_000939727.1,,273,7,23,Lincosamide nucleotidyltransferase => Lnu(F)/Lnu(G)
+WP_000948731.1,,452,487,0,Glycerol-3-phosphate transporter
+WP_000949574.1,,195,5,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_001027119.1,folA_2,187,0,1,hypothetical protein
+WP_001143450.1,,186,0,6,Dihydrofolate reductase (EC 1.5.1.3)
+WP_001209508.1,aadA1,263,2,15,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001281243.1,gyrA,878,213,0,DNA gyrase subunit A (EC 5.99.1.3)
+WP_001281881.1,parC,752,143,0,DNA topoisomerase IV subunit A (EC 5.99.1.3)
+WP_001300761.1,,363,32,0,Sensor protein BasS/PmrB (activates BasR/PmrA)
+WP_001334766.1,bla_4,276,58,168,Class D beta-lactamase (EC 3.5.2.6) => OXA-1 family
+WP_001336292.1,,377,55,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_001348218.1,dhfrI_2,160,7,46,Dihydrofolate reductase (EC 1.5.1.3)
+WP_001443153.1,,377,159,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_001460207.1,,377,35,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_001620095.1,bla_1,286,4,194,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_001749984.1,ant1,281,0,175,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001749985.1,dhfrI,157,0,175,hypothetical protein
+WP_001749986.1,,150,0,170,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_001749994.1,pipB2,214,2,94,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_001830196.1,,157,0,1,hypothetical protein
+WP_001973670.1,tetA_2,399,0,1,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_002075262.1,cat,210,0,1,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family
+WP_002321849.1,erm(B),245,0,10,23S rRNA (adenine(2058)-N(6))-dimethyltransferase (EC 2.1.1.184) => Erm(B)
+WP_002914189.1,bepF,391,2,512,"RND efflux system, membrane fusion protein"
+WP_004146118.1,fosA,139,2,563,Fosfomycin resistance protein FosA
+WP_004149398.1,bepF,391,0,49,"RND efflux system, membrane fusion protein"
+WP_004149399.1,bepE_2,1050,0,105,"RND efflux system, inner membrane transporter"
+WP_004152396.1,,293,0,24,"Class A beta-lactamase (EC 3.5.2.6) => KPC family, carbapenem-hydrolyzing"
+WP_004174783.1,bepE_2,1050,1,15,"RND efflux system, inner membrane transporter"
+WP_004176269.1,bla_1,286,1,171,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_004179754.1,bla_1,286,0,129,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_004183952.1,bla,286,0,2,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_004187529.1,dfrA,165,0,2,Dihydrofolate reductase (EC 1.5.1.3)
+WP_004197546.1,blaP,288,0,1,Class A beta-lactamase (EC 3.5.2.6) => SCO family
+WP_004199234.1,,293,0,152,"Class A beta-lactamase (EC 3.5.2.6) => KPC family, carbapenem-hydrolyzing"
+WP_004201164.1,blaNDM-1,270,0,64,Subclass B1 beta-lactamase (EC 3.5.2.6) => NDM family
+WP_004201167.1,ble,121,0,132,bleomycin resistance protein
+WP_004201260.1,pipB2,214,0,1,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_004205995.1,bla_1,286,0,5,"Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum"
+WP_004212918.1,bepF,391,0,2,"RND efflux system, membrane fusion protein"
+WP_004214174.1,fosA,139,0,21,Fosfomycin resistance protein FosA
+WP_004236386.1,ampC,379,0,15,Class C beta-lactamase (EC 3.5.2.6) => DHA/MOR family
+WP_004890321.1,bepF,391,0,10,"RND efflux system, membrane fusion protein"
+WP_009486251.1,fosA,139,0,2,Fosfomycin resistance protein FosA
+WP_010708502.1,aacA-aphD_1,178,0,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_011091028.1,blaCTX-M,291,1,4,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_011117369.1,bla,286,0,3,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_011152976.1,cmlA2,219,1,7,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatA1/CatA4 family
+WP_011205810.1,neo,271,0,2,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-I
+WP_011270171.1,blaP,293,0,1,hypothetical protein
+WP_011453054.1,floR,404,5,0,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_011645017.1,bla_3,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_011931119.1,,391,1,0,"Tetracycline resistance, MFS efflux pump => Tet(Y)"
+WP_012372818.1,,251,0,86,hypothetical protein
+WP_012372821.1,,511,1,2,Uncharacterized MFS-type transporter
+WP_012477587.1,bla_2,286,0,2,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_012477595.1,bla_2,285,1,33,Class A beta-lactamase (EC 3.5.2.6) => LAP family
+WP_012579083.1,fosA,139,0,13,Fosfomycin resistance protein FosA
+WP_012658785.1,blaP,287,0,2,Class A beta-lactamase (EC 3.5.2.6) => GES family
+WP_012967412.1,bepE_2,1050,0,23,"RND efflux system, inner membrane transporter"
+WP_013279314.1,,286,3,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_014386410.1,aph(3')-VI,259,0,3,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-III/APH(3')-IV/APH(3')-VI/APH(3')-VII
+WP_014386481.1,pipB2,214,4,57,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_015056382.1,blaCMY-4,381,0,2,Class C beta-lactamase (EC 3.5.2.6) => CMY/CMY-2/CFE/LAT family
+WP_015058977.1,,286,10,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_015059047.1,emrE_2,110,0,3,"Small multidrug resistance (SMR) efflux transporter => QacE, quaternary ammonium compounds"
+WP_015059985.1,,418,0,5,Erythromycin esterase (EC 3.1.1.-) => EreA family
+WP_015059991.1,blaOXA-48,265,1,19,"Class D beta-lactamase (EC 3.5.2.6) => OXA-48 family, some variants carbapenem-hydrolyzing"
+WP_015060052.1,,265,0,67,"Class D beta-lactamase (EC 3.5.2.6) => OXA-48 family, some variants carbapenem-hydrolyzing"
+WP_015060501.1,,258,0,51,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_015632396.1,,259,0,3,hypothetical protein
+WP_016439437.1,aacA-aphD_2,299,0,1,Aminoglycoside 2''-phosphotransferase (EC 2.7.1.190) => APH(2'')
+WP_016947602.1,bepE_2,1050,1,84,"RND efflux system, inner membrane transporter"
+WP_019704817.1,bepE_2,1050,0,7,"RND efflux system, inner membrane transporter"
+WP_020316986.1,,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_021312368.1,bepE_2,1050,0,132,"RND efflux system, inner membrane transporter"
+WP_021440083.1,bla,288,0,14,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_021561477.1,,286,2,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_022065596.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => LEN family
+WP_022631510.1,,184,0,2,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_023158217.1,bla,286,0,2,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_023280043.1,bla,286,0,11,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_023282555.1,bla_1,286,1,3,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_023297577.1,bla_1,286,0,5,Class A beta-lactamase (EC 3.5.2.6) => LEN family
+WP_023316270.1,bla,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_023323140.1,bepE_2,1050,0,3,"RND efflux system, inner membrane transporter"
+WP_023325206.1,bla_1,286,0,10,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_023340103.1,bla,286,0,4,Class A beta-lactamase (EC 3.5.2.6) => LEN family
+WP_023342632.1,bepE_2,1050,0,80,"RND efflux system, inner membrane transporter"
+WP_023408309.1,,270,0,6,Subclass B1 beta-lactamase (EC 3.5.2.6) => NDM family
+WP_023434793.1,,259,0,3,hypothetical protein
+WP_025368619.1,cmlA1,419,0,1,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_025368620.1,,291,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_025672409.1,,263,2,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_029391998.1,dhfrI,157,0,4,hypothetical protein
+WP_031281281.1,,210,0,3,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family
+WP_031942321.1,tet(A),399,4,2,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_032084014.1,,406,1,0,Erythromycin esterase (EC 3.1.1.-) => EreA family
+WP_032277257.1,bla_2,291,7,13,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_032488413.1,bla_4,286,1,3,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_032489926.1,bla_2,291,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_032490158.1,,157,1,0,Dihydrofolate reductase (EC 1.5.1.3)
+WP_032491400.1,,105,0,1,small multidrug resistance family (SMR) protein
+WP_032491464.1,,263,0,2,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_032491824.1,,263,1,13,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_032491956.1,ampC,390,0,1,"Class C beta-lactamase (EC 3.5.2.6) => ACC family, cephalosporin-hydrolyzing"
+WP_032492008.1,blm,266,0,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_032492472.1,,266,0,2,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_032494237.1,bla_2,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_032495011.1,ampC,382,0,2,"Class C beta-lactamase (EC 3.5.2.6) => FOX/TRU family, cephalosporin-hydrolyzing"
+WP_032495187.1,,266,0,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_033554192.1,parE,630,118,0,DNA topoisomerase IV subunit B (EC 5.99.1.3)
+WP_043907054.1,,265,0,5,"Class D beta-lactamase (EC 3.5.2.6) => OXA-48 family, some variants carbapenem-hydrolyzing"
+WP_048334865.1,bla_1,286,0,2,"Class A beta-lactamase (EC 3.5.2.6) => OKP-A family, broad-spectrum"
+WP_049156962.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => LEN family
+WP_057215100.1,bla_1,286,0,1,"Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum"
+WP_063277905.1,,141,1,0,Fosfomycin resistance protein FosA
+WP_063840278.1,,183,0,6,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ia (and related AACs)
+WP_063840321.1,aac(6')-Ib-cr,184,50,2,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib-cr fluoroquinolone-acetylating
+WP_063840416.1,ant1_2,263,0,3,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_063840437.1,,259,0,1,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_063840440.1,aadA,259,0,1,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_063842627.1,,377,2,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063844408.1,dhfrI,157,0,7,hypothetical protein
+WP_063859976.1,blaCTX-M,291,1,0,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_063860041.1,bla_3,291,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_063860050.1,bla_2,290,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_063860068.1,bla_2,290,0,1,"Class A beta-lactamase (EC 3.5.2.6) => CTX-M family, extended-spectrum"
+WP_063860228.1,,377,158,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063860256.1,,377,32,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063860263.1,,377,5,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063860454.1,,377,49,0,Class C beta-lactamase (EC 3.5.2.6) => BlaEC family
+WP_063860820.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => LEN family
+WP_063860861.1,,270,0,62,Subclass B1 beta-lactamase (EC 3.5.2.6) => NDM family
+WP_063860905.1,bla,286,0,3,"Class A beta-lactamase (EC 3.5.2.6) => OKP-A family, broad-spectrum"
+WP_063860911.1,bla,286,0,1,"Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum"
+WP_063860923.1,bla,286,0,2,"Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum"
+WP_063860931.1,bla,286,0,1,"Class A beta-lactamase (EC 3.5.2.6) => OKP-B family, broad-spectrum"
+WP_063864611.1,bla_1,286,0,2,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864613.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864615.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864617.1,bla_1,286,0,15,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864621.1,bla_1,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864652.1,bla_2,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864675.1,bla_1,286,0,3,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864677.1,,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864678.1,bla,286,0,4,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864679.1,bla,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864681.1,bla,286,0,2,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864684.1,bla,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864696.1,bla,286,0,1,Class A beta-lactamase (EC 3.5.2.6) => SHV family
+WP_063864910.1,,286,1,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_063865390.1,bepF,391,0,9,"RND efflux system, membrane fusion protein"
+WP_063865509.1,mexB_1,1050,0,1,"RND efflux system, inner membrane transporter"
+WP_063866158.1,,214,0,3,Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10
+WP_064760451.1,,511,1,0,Uncharacterized MFS-type transporter
+WP_070342360.1,,273,1,0,Lincosamide nucleotidyltransferase => Lnu(F)/Lnu(G)
+WP_070342364.1,,281,1,0,Lincosamide nucleotidyltransferase => Lnu(F)/Lnu(G)
+WP_071846198.1,,263,3,0,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_075985685.1,,286,2,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family
+WP_089631889.1,nfsA,240,8,0,Oxygen-insensitive NADPH nitroreductase (EC 1.-.-.-)
+WP_159373457.1,,286,2,0,Class A beta-lactamase (EC 3.5.2.6) => TEM family

@@ -1,0 +1,601 @@
+genome_id,genome_name,taxon_id,species,serovar,mlst,biosample_accession,isolation_country,geographic_group,collection_year,isolation_source,host_name,genome_status,antimicrobial_resistance_evidence,n_drugs,dup_bs
+470.2843,Acinetobacter baumannii strain AR_0036,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04014877,,,,,,WGS,AMR Panel,6,False
+470.2844,Acinetobacter baumannii strain AR_0037,470,Acinetobacter baumannii,,MLST.abaumannii_2.85,SAMN04014878,,,,,,WGS,AMR Panel,6,False
+470.2845,Acinetobacter baumannii strain AR_0033,470,Acinetobacter baumannii,,MLST.abaumannii_2.85,SAMN04014874,,,,,,WGS,AMR Panel,6,False
+470.2846,Acinetobacter baumannii strain AR_0035,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04014876,,,,,,WGS,AMR Panel,6,False
+470.2847,Acinetobacter baumannii strain AR_0045,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04014886,,,,,,WGS,AMR Panel,6,False
+470.4701,Acinetobacter baumannii strain AR_0056,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04014897,,,,,,Complete,AMR Panel,6,False
+470.4702,Acinetobacter baumannii strain AR_0063,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04014904,,,,,,Complete,AMR Panel,6,False
+470.4704,Acinetobacter baumannii strain AR_0078,470,Acinetobacter baumannii,,MLST.abaumannii_2.229,SAMN04014919,,,,,,Complete,AMR Panel,6,False
+470.4748,Acinetobacter baumannii strain AR_0088,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04014929,,,,,,Complete,AMR Panel,6,False
+470.4785,Acinetobacter baumannii strain AR_0102,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04014943,,,,,,Complete,AMR Panel,6,False
+470.4786,Acinetobacter baumannii strain AR_0101,470,Acinetobacter baumannii,,MLST.Acinetobacter_baumannii_2.79,SAMN04014942,,,,,,Complete,AMR Panel,6,False
+470.4901,Acinetobacter baumannii strain AR_0083,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04014924,,,,,,Complete,AMR Panel,6,False
+470.5040,Acinetobacter baumannii strain CCUG 70743,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07602915,Sweden,Europe,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5299,Acinetobacter baumannii strain Pesh-31,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708306,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5300,Acinetobacter baumannii strain Lah-01,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708285,Pakistan,Asia,2013.0,Tracheal Secretions,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5301,Acinetobacter baumannii strain Pesh-25,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708301,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5302,Acinetobacter baumannii strain Pesh-20,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708299,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5303,Acinetobacter baumannii strain Pesh-33,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708307,Pakistan,Asia,2015.0,EB,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5304,Acinetobacter baumannii strain Pesh-28,470,Acinetobacter baumannii,,MLST.abaumannii_2.158,SAMN09708304,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5305,Acinetobacter baumannii strain Pesh-10,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708294,Pakistan,Asia,2015.0,Catheter tip,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5306,Acinetobacter baumannii strain Pesh-07,470,Acinetobacter baumannii,,MLST.abaumannii_2.158,SAMN09708293,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5307,Acinetobacter baumannii strain Pesh-06,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708292,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5308,Acinetobacter baumannii strain Lah-14,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708288,Pakistan,Asia,2013.0,Tracheal Secretions,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5309,Acinetobacter baumannii strain Lah-08,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708287,Pakistan,Asia,2013.0,Catheter tip,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5310,Acinetobacter baumannii strain Pesh-37,470,Acinetobacter baumannii,,MLST.abaumannii_2.1106,SAMN09708309,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.5410,Acinetobacter baumannii strain AR_0070,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04014911,,,,,,Complete,AMR Panel,6,False
+470.5421,Acinetobacter baumannii strain AR_0052,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04014893,,,,,,Complete,AMR Panel,6,False
+470.7374,Acinetobacter baumannii strain FDA-CDC-AR_0273,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901663,,,,,,WGS,AMR Panel,6,False
+470.7375,Acinetobacter baumannii strain FDA-CDC-AR_0274,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901664,,,,,,WGS,AMR Panel,6,False
+470.7376,Acinetobacter baumannii strain FDA-CDC-AR_0275,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901665,,,,,,WGS,AMR Panel,6,False
+470.7377,Acinetobacter baumannii strain FDA-CDC-AR_0277,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901667,,,,,,WGS,AMR Panel,6,False
+470.7378,Acinetobacter baumannii strain FDA-CDC-AR_0278,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901668,,,,,,WGS,AMR Panel,6,False
+470.7379,Acinetobacter baumannii strain FDA-CDC-AR_0279,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901669,,,,,,WGS,AMR Panel,6,False
+470.7380,Acinetobacter baumannii strain FDA-CDC-AR_0280,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901670,,,,,,WGS,AMR Panel,6,False
+470.7381,Acinetobacter baumannii strain FDA-CDC-AR_0281,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901671,,,,,,WGS,AMR Panel,6,False
+470.7382,Acinetobacter baumannii strain FDA-CDC-AR_0282,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901672,,,,,,WGS,AMR Panel,6,False
+470.7383,Acinetobacter baumannii strain FDA-CDC-AR_0283,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901673,,,,,,WGS,AMR Panel,6,False
+470.7384,Acinetobacter baumannii strain FDA-CDC-AR_0284,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901674,,,,,,WGS,AMR Panel,6,False
+470.7385,Acinetobacter baumannii strain FDA-CDC-AR_0285,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901675,,,,,,WGS,AMR Panel,6,False
+470.7386,Acinetobacter baumannii strain FDA-CDC-AR_0286,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901676,,,,,,WGS,AMR Panel,6,False
+470.7387,Acinetobacter baumannii strain FDA-CDC-AR_0287,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901677,,,,,,WGS,AMR Panel,6,False
+470.7388,Acinetobacter baumannii strain FDA-CDC-AR_0288,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901678,,,,,,WGS,AMR Panel,6,False
+470.7389,Acinetobacter baumannii strain FDA-CDC-AR_0289,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901679,,,,,,WGS,AMR Panel,6,False
+470.7390,Acinetobacter baumannii strain FDA-CDC-AR_0290,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901680,,,,,,WGS,AMR Panel,6,False
+470.7391,Acinetobacter baumannii strain FDA-CDC-AR_0291,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901681,,,,,,WGS,AMR Panel,6,False
+470.7392,Acinetobacter baumannii strain FDA-CDC-AR_0292,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901682,,,,,,WGS,AMR Panel,6,False
+470.7393,Acinetobacter baumannii strain FDA-CDC-AR_0293,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901683,,,,,,WGS,AMR Panel,6,False
+470.7394,Acinetobacter baumannii strain FDA-CDC-AR_0294,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901684,,,,,,WGS,AMR Panel,6,False
+470.7395,Acinetobacter baumannii strain FDA-CDC-AR_0295,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901685,,,,,,WGS,AMR Panel,6,False
+470.7396,Acinetobacter baumannii strain FDA-CDC-AR_0296,470,Acinetobacter baumannii,,MLST.abaumannii_2.1091,SAMN04901686,,,,,,WGS,AMR Panel,6,False
+470.7397,Acinetobacter baumannii strain FDA-CDC-AR_0297,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901687,,,,,,WGS,AMR Panel,6,False
+470.7398,Acinetobacter baumannii strain FDA-CDC-AR_0298,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901688,,,,,,WGS,AMR Panel,6,False
+470.7399,Acinetobacter baumannii strain FDA-CDC-AR_0299,470,Acinetobacter baumannii,,MLST.abaumannii_2.149,SAMN04901689,,,,,,WGS,AMR Panel,6,False
+470.7400,Acinetobacter baumannii strain FDA-CDC-AR_0300,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901690,,,,,,WGS,AMR Panel,6,False
+470.7401,Acinetobacter baumannii strain FDA-CDC-AR_0301,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901691,,,,,,WGS,AMR Panel,6,False
+470.7402,Acinetobacter baumannii strain FDA-CDC-AR_0302,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901692,,,,,,WGS,AMR Panel,6,False
+470.7403,Acinetobacter baumannii strain FDA-CDC-AR_0303,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901693,,,,,,WGS,AMR Panel,6,False
+470.7404,Acinetobacter baumannii strain FDA-CDC-AR_0304,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901694,,,,,,WGS,AMR Panel,6,False
+470.7405,Acinetobacter baumannii strain FDA-CDC-AR_0305,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901695,,,,,,WGS,AMR Panel,6,False
+470.7406,Acinetobacter baumannii strain FDA-CDC-AR_0306,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN04901696,,,,,,WGS,AMR Panel,6,False
+470.7407,Acinetobacter baumannii strain FDA-CDC-AR_0307,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901697,,,,,,WGS,AMR Panel,6,False
+470.7408,Acinetobacter baumannii strain FDA-CDC-AR_0308,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901698,,,,,,WGS,AMR Panel,6,False
+470.7409,Acinetobacter baumannii strain FDA-CDC-AR_0309,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901699,,,,,,WGS,AMR Panel,6,False
+470.7410,Acinetobacter baumannii strain FDA-CDC-AR_0310,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901700,,,,,,WGS,AMR Panel,6,False
+470.7411,Acinetobacter baumannii strain FDA-CDC-AR_0311,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04901701,,,,,,WGS,AMR Panel,6,False
+470.7412,Acinetobacter baumannii strain FDA-CDC-AR_0312,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04901702,,,,,,WGS,AMR Panel,6,False
+470.7413,Acinetobacter baumannii strain FDA-CDC-AR_0313,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04901703,,,,,,WGS,AMR Panel,6,False
+470.7426,Acinetobacter baumannii strain MRSN11680,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549865,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7427,Acinetobacter baumannii strain MRSN11683,470,Acinetobacter baumannii,,MLST.abaumannii_2.414,SAMN04549824,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7428,Acinetobacter baumannii strain MRSN11684,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550075,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7429,Acinetobacter baumannii strain MRSN11687,470,Acinetobacter baumannii,,MLST.abaumannii_2.53,SAMN04550105,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7431,Acinetobacter baumannii strain MRSN11690,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555501,USA,North America,2007.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7432,Acinetobacter baumannii strain MRSN11695,470,Acinetobacter baumannii,,MLST.abaumannii_2.229,SAMN04555173,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7433,Acinetobacter baumannii strain MRSN11698,470,Acinetobacter baumannii,,MLST.abaumannii_2.1132,SAMN04555193,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7434,Acinetobacter baumannii strain MRSN11700,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555289,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7438,Acinetobacter baumannii strain MRSN11707,470,Acinetobacter baumannii,,MLST.abaumannii_2.962,SAMN04555214,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7440,Acinetobacter baumannii strain MRSN11709,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546716,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7442,Acinetobacter baumannii strain MRSN11712,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04515789,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7444,Acinetobacter baumannii strain MRSN11714,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515390,USA,North America,2007.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7445,Acinetobacter baumannii strain MRSN11716,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555479,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7446,Acinetobacter baumannii strain MRSN11720,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04568502,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7447,Acinetobacter baumannii strain MRSN11721,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555502,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7448,Acinetobacter baumannii strain MRSN11722,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555174,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7450,Acinetobacter baumannii strain MRSN11725,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555194,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7451,Acinetobacter baumannii strain MRSN11726,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555290,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7452,Acinetobacter baumannii strain MRSN11727,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555215,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7454,Acinetobacter baumannii strain MRSN11732,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546717,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7456,Acinetobacter baumannii strain MRSN11736,470,Acinetobacter baumannii,,MLST.abaumannii_2.48,SAMN04515391,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7457,Acinetobacter baumannii strain MRSN11737,470,Acinetobacter baumannii,,MLST.abaumannii_2.150,SAMN04555480,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7458,Acinetobacter baumannii strain MRSN11738,470,Acinetobacter baumannii,,,SAMN04568503,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7461,Acinetobacter baumannii strain MRSN11744,470,Acinetobacter baumannii,,MLST.abaumannii_2.164,SAMN04555503,USA,North America,2007.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7465,Acinetobacter baumannii strain MRSN11748,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555175,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7468,Acinetobacter baumannii strain MRSN11751,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555195,USA,North America,2007.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7470,Acinetobacter baumannii strain MRSN11756,470,Acinetobacter baumannii,,MLST.abaumannii_2.437,SAMN04555291,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7471,Acinetobacter baumannii strain MRSN11757,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04555216,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7472,Acinetobacter baumannii strain MRSN11759,470,Acinetobacter baumannii,,MLST.abaumannii_2.501,SAMN04546718,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7474,Acinetobacter baumannii strain MRSN11761,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515791,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7475,Acinetobacter baumannii strain MRSN11762,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515392,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7476,Acinetobacter baumannii strain MRSN11763,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555481,USA,North America,2007.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7477,Acinetobacter baumannii strain MRSN11764,470,Acinetobacter baumannii,,MLST.abaumannii_2.150,SAMN04568504,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7479,Acinetobacter baumannii strain MRSN11766,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555504,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7480,Acinetobacter baumannii strain MRSN11767,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555176,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7481,Acinetobacter baumannii strain MRSN11769,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555196,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7482,Acinetobacter baumannii strain MRSN11770,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555292,USA,North America,2007.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7483,Acinetobacter baumannii strain MRSN11771,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555217,USA,North America,2007.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7486,Acinetobacter baumannii strain MRSN11776,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546719,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7487,Acinetobacter baumannii strain MRSN11777,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04545389,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7488,Acinetobacter baumannii strain MRSN11778,470,Acinetobacter baumannii,,MLST.abaumannii_2.150,SAMN04547088,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7489,Acinetobacter baumannii strain MRSN11780,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549255,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7490,Acinetobacter baumannii strain MRSN11781,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549300,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7492,Acinetobacter baumannii strain MRSN11784,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549498,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7494,Acinetobacter baumannii strain MRSN11790,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549546,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7495,Acinetobacter baumannii strain MRSN11792,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549866,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7496,Acinetobacter baumannii strain MRSN11793,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549825,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7497,Acinetobacter baumannii strain MRSN11795,470,Acinetobacter baumannii,,MLST.abaumannii_2.49,SAMN04550076,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7498,Acinetobacter baumannii strain MRSN11796,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04550106,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7517,Acinetobacter baumannii strain MRSN1308,470,Acinetobacter baumannii,,MLST.abaumannii_2.48,SAMN04515792,USA,North America,2003.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7527,Acinetobacter baumannii strain MRSN15037,470,Acinetobacter baumannii,,MLST.abaumannii_2.20,SAMN04547089,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7528,Acinetobacter baumannii strain MRSN15038,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04549256,USA,North America,2003.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7531,Acinetobacter baumannii strain MRSN15043,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549499,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7532,Acinetobacter baumannii strain MRSN15044,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549547,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7535,Acinetobacter baumannii strain MRSN15047,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04549867,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7537,Acinetobacter baumannii strain MRSN15064,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549826,USA,North America,2003.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7540,Acinetobacter baumannii strain MRSN15067,470,Acinetobacter baumannii,,MLST.abaumannii_2.136,SAMN04550077,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7541,Acinetobacter baumannii strain MRSN15068,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550107,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7543,Acinetobacter baumannii strain MRSN15071,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545390,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7544,Acinetobacter baumannii strain MRSN15072,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547090,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7545,Acinetobacter baumannii strain MRSN15073,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04549257,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7546,Acinetobacter baumannii strain MRSN15075,470,Acinetobacter baumannii,,MLST.abaumannii_2.464,SAMN04549301,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7547,Acinetobacter baumannii strain MRSN15076,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549500,USA,North America,2003.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7548,Acinetobacter baumannii strain MRSN15078,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549868,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7550,Acinetobacter baumannii strain MRSN15080,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549827,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7552,Acinetobacter baumannii strain MRSN15082,470,Acinetobacter baumannii,,MLST.abaumannii_2.6,SAMN04550078,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7553,Acinetobacter baumannii strain MRSN15083,470,Acinetobacter baumannii,,MLST.abaumannii_2.515,SAMN04550108,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7554,Acinetobacter baumannii strain MRSN15084,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04545391,USA,North America,2003.0,TISSUE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7557,Acinetobacter baumannii strain MRSN15087,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04547091,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7559,Acinetobacter baumannii strain MRSN15088,470,Acinetobacter baumannii,,MLST.abaumannii_2.107,SAMN04549258,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7562,Acinetobacter baumannii strain MRSN1966,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515393,USA,North America,2003.0,OTHER,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7564,Acinetobacter baumannii strain MRSN1971,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04555482,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.7565,Acinetobacter baumannii strain MRSN1973,470,Acinetobacter baumannii,,MLST.abaumannii_2.414,SAMN04568505,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8020,Acinetobacter baumannii strain MRSN7723,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549513,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8061,Acinetobacter baumannii strain MRSN7817,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549844,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8062,Acinetobacter baumannii strain MRSN7818,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04525208,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8063,Acinetobacter baumannii strain MRSN7819,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04550095,USA,North America,2006.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8064,Acinetobacter baumannii strain MRSN7821,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04550124,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8066,Acinetobacter baumannii strain MRSN7824,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545410,USA,North America,2006.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8067,Acinetobacter baumannii strain MRSN7828,470,Acinetobacter baumannii,,MLST.abaumannii_2.967,SAMN04525209,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8068,Acinetobacter baumannii strain MRSN7829,470,Acinetobacter baumannii,,MLST.abaumannii_2.967,SAMN04547107,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8069,Acinetobacter baumannii strain MRSN7831,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549275,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8070,Acinetobacter baumannii strain MRSN7832,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549318,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8075,Acinetobacter baumannii strain MRSN867,470,Acinetobacter baumannii,,MLST.abaumannii_2.415,SAMN04568523,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8077,Acinetobacter baumannii strain MRSN885,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555521,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8078,Acinetobacter baumannii strain MRSN886,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555192,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8080,Acinetobacter baumannii strain MRSN889,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555213,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8088,Acinetobacter baumannii strain MRSN891,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555310,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8089,Acinetobacter baumannii strain MRSN896,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555234,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8091,Acinetobacter baumannii strain MRSN902,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546731,USA,North America,2007.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8389,Acinetobacter baumannii strain Pesh-36,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708308,Pakistan,Asia,2015.0,Catheter tip,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8390,Acinetobacter baumannii strain Pesh-29,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708305,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8391,Acinetobacter baumannii strain Pesh-16,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708298,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8392,Acinetobacter baumannii strain Pesh-27,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708303,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8393,Acinetobacter baumannii strain Pesh-14,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708297,Pakistan,Asia,2015.0,EB,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8394,Acinetobacter baumannii strain Pesh-11,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708295,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8395,Acinetobacter baumannii strain Pesh-05,470,Acinetobacter baumannii,,MLST.abaumannii_2.1106,SAMN09708291,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8396,Acinetobacter baumannii strain Pesh-04,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN09708290,Pakistan,Asia,2015.0,Catheter tip,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8397,Acinetobacter baumannii strain Pesh-22,470,Acinetobacter baumannii,,MLST.abaumannii_2.23,SAMN09708300,Pakistan,Asia,2015.0,Pus,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8398,Acinetobacter baumannii strain Pesh-26,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN09708302,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8399,Acinetobacter baumannii strain Pesh-13,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN09708296,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8400,Acinetobacter baumannii strain Pesh-01,470,Acinetobacter baumannii,,MLST.abaumannii_2.158,SAMN09708289,Pakistan,Asia,2015.0,Nasobronchial lavage,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.8401,Acinetobacter baumannii strain Lah-04,470,Acinetobacter baumannii,,,SAMN09708286,Pakistan,Asia,2013.0,Tracheal Secretions,"Human, Homo sapiens",WGS,AMR Panel,6,False
+470.1320,Acinetobacter baumannii strain ORAB03,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277099,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1321,Acinetobacter baumannii strain ORAB02,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277097,USA,,2012.0,sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1322,Acinetobacter baumannii strain ORAB01,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277095,USA,,2012.0,blood,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1323,Acinetobacter baumannii strain ORAB08,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277092,USA,,2013.0,bronchoalveolar lavage fluid,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1324,Acinetobacter baumannii strain ORAB09,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277100,USA,,2013.0,urine,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1326,Acinetobacter baumannii strain ORAB13,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277098,USA,,2013.0,urine,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1327,Acinetobacter baumannii strain ORAB14,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277103,USA,,2013.0,blood,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1328,Acinetobacter baumannii strain ORAB16,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277094,USA,,2013.0,urine,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1329,Acinetobacter baumannii strain ORAB15,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277104,USA,,2013.0,sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1330,Acinetobacter baumannii strain ORAB17,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277093,USA,,2013.0,,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1331,Acinetobacter baumannii strain ORAB18,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN03277096,USA,,2013.0,bronchoalveolar lavage fluid,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1770,Acinetobacter baumannii strain ORABSC,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04432983,USA,,2012.0,groin/axilla,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1772,Acinetobacter baumannii strain ORAB23,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04432978,USA,,2014.0,urie,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1808,Acinetobacter baumannii strain ORAB6b,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04432982,USA,,2014.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.1809,Acinetobacter baumannii strain ORAB21,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04432977,USA,,2014.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2238,Acinetobacter baumannii strain CCF34,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993414,,,2014.0,*Blood-Isolator Tube,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2239,Acinetobacter baumannii strain CCF36,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993416,,,2015.0,Tracheal aspirate,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2240,Acinetobacter baumannii strain CCF33,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993413,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2241,Acinetobacter baumannii strain CCF1,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993337,,,2015.0,Groin swab,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2242,Acinetobacter baumannii strain CCF38,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993418,,,2012.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2243,Acinetobacter baumannii strain CCF4,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993340,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2245,Acinetobacter baumannii strain CCF3,470,Acinetobacter baumannii,,MLST.abaumannii_2.1088,SAMN04993339,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2246,Acinetobacter baumannii strain CCF5,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993341,,,2014.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2247,Acinetobacter baumannii strain CCF6,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993343,,,2014.0,Left hip wound swab,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2248,Acinetobacter baumannii strain CCF7,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993345,,,2014.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2249,Acinetobacter baumannii strain CCF8,470,Acinetobacter baumannii,,MLST.abaumannii_2.406,SAMN04993349,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2250,Acinetobacter baumannii strain CCF9,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993350,,,2014.0,Tracheal aspirate,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2251,Acinetobacter baumannii strain CCF12,470,Acinetobacter baumannii,,MLST.abaumannii_2.250,SAMN04993355,,,2015.0,Tracheal aspirate,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2255,Acinetobacter baumannii strain CCF18,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993366,,,2015.0,Tissue/wound/sacral,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2257,Acinetobacter baumannii strain CCF21,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993372,,,2014.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2259,Acinetobacter baumannii strain CCF23,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993377,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2260,Acinetobacter baumannii strain CCF25,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993379,,,2015.0,Wound swab,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2261,Acinetobacter baumannii strain CCF35,470,Acinetobacter baumannii,,MLST.abaumannii_2.499,SAMN04993415,,,2015.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2262,Acinetobacter baumannii strain CCF37,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993417,,,2014.0,Respiratory Specimen?,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2263,Acinetobacter baumannii strain CCF39,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993419,,,2015.0,Sacral bone,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2264,Acinetobacter baumannii strain CCF42,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993422,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2268,Acinetobacter baumannii strain CCF14,470,Acinetobacter baumannii,,MLST.abaumannii_2.632,SAMN04993359,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2269,Acinetobacter baumannii strain CCF15,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993360,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2270,Acinetobacter baumannii strain CCF19,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993368,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2271,Acinetobacter baumannii strain CCF24,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993378,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2272,Acinetobacter baumannii strain CCF40,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993420,,,2015.0,Right buttock,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2273,Acinetobacter baumannii strain CCF28,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993382,,,2014.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2274,Acinetobacter baumannii strain CCF29,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993384,,,2015.0,sacral bone,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2276,Acinetobacter baumannii strain CCF31,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993386,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2277,Acinetobacter baumannii strain CCF43,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993424,,,2015.0,NT Tube/Respiratory,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2278,Acinetobacter baumannii strain CCF44,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993426,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2279,Acinetobacter baumannii strain CCF45,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993427,,,2015.0,Bronchial Washing,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2281,Acinetobacter baumannii strain CCF49,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993432,,,2012.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2285,Acinetobacter baumannii strain CCF55,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993442,,,2015.0,Bronchalveolar Lavage (BAL),"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2286,Acinetobacter baumannii strain CCF26,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993381,,,2014.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2287,Acinetobacter baumannii strain CCF32,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993412,,,2015.0,Tissue,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2290,Acinetobacter baumannii strain CCF53,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993438,,,2015.0,Tracheal aspirate,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2292,Acinetobacter baumannii strain CCF58,470,Acinetobacter baumannii,,MLST.abaumannii_2.632,SAMN04993445,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2293,Acinetobacter baumannii strain CCF59,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993447,,,2015.0,Bronchial Washing,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2295,Acinetobacter baumannii strain CCF62,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993451,,,2014.0,Leg - LEFT ANTERIOR TIBIAL,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2296,Acinetobacter baumannii strain CCF63,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993453,,,2015.0,ABDOMINAL WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2297,Acinetobacter baumannii strain CCF64,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993455,,,2015.0,Left foot wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2298,Acinetobacter baumannii strain CCF66,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993390,,,2015.0,Tissue - left hip hematoma,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2300,Acinetobacter baumannii strain CCF65,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993388,,,2015.0,Drainage,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2301,Acinetobacter baumannii strain CCF67,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993393,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2302,Acinetobacter baumannii strain CCF69,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993399,,,2015.0,Sputum,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2304,Acinetobacter baumannii strain CCF72,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993405,,,2013.0,blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2305,Acinetobacter baumannii strain CCF73,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993407,,,2013.0,Blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.2307,Acinetobacter baumannii strain CCF75,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04993411,,,2013.0,blood culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.3764,Acinetobacter baumannii strain ARLG-1818,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN06827909,USA,North America,2009.0,sputum,,WGS,AMR Panel,5,False
+470.3765,Acinetobacter baumannii strain ARLG-1775,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN06827878,USA,North America,2007.0,urine,,WGS,AMR Panel,5,False
+470.3766,Acinetobacter baumannii strain ARLG-1915,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN06827874,USA,North America,,,,WGS,AMR Panel,5,False
+470.3767,Acinetobacter baumannii strain ARLG-1788,470,Acinetobacter baumannii,,MLST.abaumannii_2.406,SAMN06827877,USA,North America,2008.0,blood,,WGS,AMR Panel,5,False
+470.3768,Acinetobacter baumannii strain ARLG-1777,470,Acinetobacter baumannii,,MLST.abaumannii_2.406,SAMN06827876,USA,North America,2007.0,wound,,WGS,AMR Panel,5,False
+470.3769,Acinetobacter baumannii strain ARLG-1860,470,Acinetobacter baumannii,,MLST.abaumannii_2.79,SAMN06827873,USA,North America,,,,WGS,AMR Panel,5,False
+470.3770,Acinetobacter baumannii strain ARLG-1894,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN06827872,USA,North America,,,,WGS,AMR Panel,5,False
+470.3771,Acinetobacter baumannii strain ARLG-1854,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN06827875,USA,North America,,,,WGS,AMR Panel,5,False
+470.3772,Acinetobacter baumannii strain ARLG-1912,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN06827910,USA,North America,,,,WGS,AMR Panel,5,False
+470.4286,Acinetobacter baumannii strain AYP-A2,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445112,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",Complete,AMR Panel,5,False
+470.7414,Acinetobacter baumannii strain MRSN10191,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549497,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7416,Acinetobacter baumannii strain MRSN10372,470,Acinetobacter baumannii,,MLST.abaumannii_2.56,SAMN04549545,USA,North America,2007.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7455,Acinetobacter baumannii strain MRSN11735,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515790,USA,North America,2007.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7560,Acinetobacter baumannii strain MRSN1598,470,Acinetobacter baumannii,,MLST.abaumannii_2.412,SAMN04480660,USA,North America,2010.0,Surveillance,,WGS,AMR Panel,5,False
+470.7586,Acinetobacter baumannii strain MRSN7068,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555293,USA,North America,2003.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7588,Acinetobacter baumannii strain MRSN7070,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555218,USA,North America,2003.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7590,Acinetobacter baumannii strain MRSN7073,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04544429,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7591,Acinetobacter baumannii strain MRSN7074,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515793,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7592,Acinetobacter baumannii strain MRSN7079,470,Acinetobacter baumannii,,MLST.abaumannii_2.515,SAMN04515394,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7593,Acinetobacter baumannii strain MRSN7084,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568506,USA,North America,2003.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7594,Acinetobacter baumannii strain MRSN7080,470,Acinetobacter baumannii,,MLST.abaumannii_2.515,SAMN04555483,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7596,Acinetobacter baumannii strain MRSN7087,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555505,USA,North America,2003.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7597,Acinetobacter baumannii strain MRSN7088,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555177,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7598,Acinetobacter baumannii strain MRSN7091,470,Acinetobacter baumannii,,MLST.abaumannii_2.437,SAMN04555197,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7599,Acinetobacter baumannii strain MRSN7097,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555294,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7600,Acinetobacter baumannii strain MRSN7099,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555219,USA,North America,2004.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7601,Acinetobacter baumannii strain MRSN7100,470,Acinetobacter baumannii,,MLST.abaumannii_2.625,SAMN04546720,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7602,Acinetobacter baumannii strain MRSN7102,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04515794,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7604,Acinetobacter baumannii strain MRSN7111,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515395,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7605,Acinetobacter baumannii strain MRSN7112,470,Acinetobacter baumannii,,,SAMN04555484,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7606,Acinetobacter baumannii strain MRSN7114,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04568507,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7607,Acinetobacter baumannii strain MRSN7115,470,Acinetobacter baumannii,,,SAMN04555506,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7608,Acinetobacter baumannii strain MRSN7116,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555178,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7609,Acinetobacter baumannii strain MRSN7117,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555198,USA,North America,2004.0,ANAEROBIC CULTURE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7610,Acinetobacter baumannii strain MRSN7118,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555295,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7611,Acinetobacter baumannii strain MRSN7119,470,Acinetobacter baumannii,,MLST.abaumannii_2.625,SAMN04555220,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7612,Acinetobacter baumannii strain MRSN7122,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04546721,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7613,Acinetobacter baumannii strain MRSN7124,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04515396,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7614,Acinetobacter baumannii strain MRSN7125,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555485,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7615,Acinetobacter baumannii strain MRSN7126,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04568508,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7616,Acinetobacter baumannii strain MRSN7127,470,Acinetobacter baumannii,,MLST.abaumannii_2.966,SAMN04555507,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7618,Acinetobacter baumannii strain MRSN7129,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555179,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7619,Acinetobacter baumannii strain MRSN7130,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555199,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7620,Acinetobacter baumannii strain MRSN7131,470,Acinetobacter baumannii,,,SAMN04555296,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7621,Acinetobacter baumannii strain MRSN7132,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555221,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7622,Acinetobacter baumannii strain MRSN7133,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04546722,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7624,Acinetobacter baumannii strain MRSN7137,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04515795,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7625,Acinetobacter baumannii strain MRSN7138,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515397,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7626,Acinetobacter baumannii strain MRSN7139,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555486,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7627,Acinetobacter baumannii strain MRSN7140,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568509,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7628,Acinetobacter baumannii strain MRSN7142,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555508,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7629,Acinetobacter baumannii strain MRSN7143,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555180,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7630,Acinetobacter baumannii strain MRSN7145,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555297,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7631,Acinetobacter baumannii strain MRSN7146,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555222,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7633,Acinetobacter baumannii strain MRSN7148,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04546723,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7635,Acinetobacter baumannii strain MRSN7150,470,Acinetobacter baumannii,,MLST.abaumannii_2.971,SAMN04515796,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7636,Acinetobacter baumannii strain MRSN7153,470,Acinetobacter baumannii,,MLST.abaumannii_2.203,SAMN04515398,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7639,Acinetobacter baumannii strain MRSN7156,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555487,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7640,Acinetobacter baumannii strain MRSN7157,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568510,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7641,Acinetobacter baumannii strain MRSN7158,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555509,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7642,Acinetobacter baumannii strain MRSN7159,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555181,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7645,Acinetobacter baumannii strain MRSN7162,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555200,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7646,Acinetobacter baumannii strain MRSN7163,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555298,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7647,Acinetobacter baumannii strain MRSN7164,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555223,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7648,Acinetobacter baumannii strain MRSN7165,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04544430,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7649,Acinetobacter baumannii strain MRSN7166,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515797,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7650,Acinetobacter baumannii strain MRSN7167,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515399,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7651,Acinetobacter baumannii strain MRSN7168,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555488,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7652,Acinetobacter baumannii strain MRSN7169,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568511,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7654,Acinetobacter baumannii strain MRSN7171,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555510,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7655,Acinetobacter baumannii strain MRSN7172,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555182,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7657,Acinetobacter baumannii strain MRSN7175,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555201,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7658,Acinetobacter baumannii strain MRSN7181,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555224,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7659,Acinetobacter baumannii strain MRSN7183,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04544431,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7661,Acinetobacter baumannii strain MRSN7185,470,Acinetobacter baumannii,,MLST.abaumannii_2.136,SAMN04515798,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7662,Acinetobacter baumannii strain MRSN7186,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515400,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7663,Acinetobacter baumannii strain MRSN7188,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555489,USA,North America,2003.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7664,Acinetobacter baumannii strain MRSN7189,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568512,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7665,Acinetobacter baumannii strain MRSN7202,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555511,USA,North America,2003.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7667,Acinetobacter baumannii strain MRSN7206,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555183,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7668,Acinetobacter baumannii strain MRSN7207,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555202,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7669,Acinetobacter baumannii strain MRSN7208,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555299,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7670,Acinetobacter baumannii strain MRSN7209,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555225,USA,North America,2003.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7671,Acinetobacter baumannii strain MRSN7211,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515799,USA,North America,2003.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7672,Acinetobacter baumannii strain MRSN7212,470,Acinetobacter baumannii,,MLST.abaumannii_2.81,SAMN04515401,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7673,Acinetobacter baumannii strain MRSN7214,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04555490,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7674,Acinetobacter baumannii strain MRSN7216,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04568513,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7676,Acinetobacter baumannii strain MRSN7218,470,Acinetobacter baumannii,,,SAMN04555512,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7677,Acinetobacter baumannii strain MRSN7219,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555184,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7679,Acinetobacter baumannii strain MRSN7221,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04555203,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7682,Acinetobacter baumannii strain MRSN7224,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555300,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7683,Acinetobacter baumannii strain MRSN7226,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04546724,USA,North America,2003.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7684,Acinetobacter baumannii strain MRSN7227,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515800,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7685,Acinetobacter baumannii strain MRSN7228,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515402,USA,North America,2003.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7686,Acinetobacter baumannii strain MRSN7229,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555491,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7687,Acinetobacter baumannii strain MRSN7231,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04568514,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7692,Acinetobacter baumannii strain MRSN7237,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555185,USA,North America,2003.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7694,Acinetobacter baumannii strain MRSN7239,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555204,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7695,Acinetobacter baumannii strain MRSN7240,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555301,USA,North America,2003.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7696,Acinetobacter baumannii strain MRSN7241,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555226,USA,North America,2003.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7697,Acinetobacter baumannii strain MRSN7243,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04544432,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7698,Acinetobacter baumannii strain MRSN7245,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515801,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7699,Acinetobacter baumannii strain MRSN7247,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515403,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7700,Acinetobacter baumannii strain MRSN7248,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555492,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7701,Acinetobacter baumannii strain MRSN7249,470,Acinetobacter baumannii,,MLST.abaumannii_2.414,SAMN04568515,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7702,Acinetobacter baumannii strain MRSN7250,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555513,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7703,Acinetobacter baumannii strain MRSN7251,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555186,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7704,Acinetobacter baumannii strain MRSN7252,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555205,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7705,Acinetobacter baumannii strain MRSN7253,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555302,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7706,Acinetobacter baumannii strain MRSN7254,470,Acinetobacter baumannii,,,SAMN04555227,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7707,Acinetobacter baumannii strain MRSN7255,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546725,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7708,Acinetobacter baumannii strain MRSN7256,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515802,USA,North America,2004.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7710,Acinetobacter baumannii strain MRSN7258,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515404,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7711,Acinetobacter baumannii strain MRSN7259,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555493,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7712,Acinetobacter baumannii strain MRSN7261,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568516,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7713,Acinetobacter baumannii strain MRSN7263,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555187,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7714,Acinetobacter baumannii strain MRSN7262,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555514,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7715,Acinetobacter baumannii strain MRSN7267,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555206,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7716,Acinetobacter baumannii strain MRSN7269,470,Acinetobacter baumannii,,MLST.abaumannii_2.1115,SAMN04555303,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7717,Acinetobacter baumannii strain MRSN7270,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555228,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7719,Acinetobacter baumannii strain MRSN7272,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546726,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7721,Acinetobacter baumannii strain MRSN7274,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515803,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7722,Acinetobacter baumannii strain MRSN7277,470,Acinetobacter baumannii,,MLST.abaumannii_2.1115,SAMN04515405,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7723,Acinetobacter baumannii strain MRSN7278,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555494,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7725,Acinetobacter baumannii strain MRSN7280,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568517,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7727,Acinetobacter baumannii strain MRSN7282,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555515,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7729,Acinetobacter baumannii strain MRSN7285,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555188,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7730,Acinetobacter baumannii strain MRSN7286,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555207,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7731,Acinetobacter baumannii strain MRSN7289,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555304,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7732,Acinetobacter baumannii strain MRSN7290,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04555229,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7733,Acinetobacter baumannii strain MRSN7291,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04546727,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7734,Acinetobacter baumannii strain MRSN7293,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515804,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7735,Acinetobacter baumannii strain MRSN7294,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515406,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7736,Acinetobacter baumannii strain MRSN7295,470,Acinetobacter baumannii,,MLST.abaumannii_2.464,SAMN04555495,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7737,Acinetobacter baumannii strain MRSN7296,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04568518,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7738,Acinetobacter baumannii strain MRSN7297,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555516,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7739,Acinetobacter baumannii strain MRSN7298,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555189,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7740,Acinetobacter baumannii strain MRSN7299,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555208,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7741,Acinetobacter baumannii strain MRSN7301,470,Acinetobacter baumannii,,MLST.abaumannii_2.968,SAMN04555305,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7742,Acinetobacter baumannii strain MRSN7303,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04555230,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7746,Acinetobacter baumannii strain MRSN7308,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515805,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7749,Acinetobacter baumannii strain MRSN7311,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04515407,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7750,Acinetobacter baumannii strain MRSN7313,470,Acinetobacter baumannii,,,SAMN04555496,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7752,Acinetobacter baumannii strain MRSN7316,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568519,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7753,Acinetobacter baumannii strain MRSN7318,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555517,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7754,Acinetobacter baumannii strain MRSN7321,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555190,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7755,Acinetobacter baumannii strain MRSN7322,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555209,USA,North America,2004.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7756,Acinetobacter baumannii strain MRSN7323,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555306,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7758,Acinetobacter baumannii strain MRSN7325,470,Acinetobacter baumannii,,MLST.abaumannii_2.970,SAMN04555231,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7759,Acinetobacter baumannii strain MRSN7326,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546728,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7760,Acinetobacter baumannii strain MRSN7327,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515806,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7763,Acinetobacter baumannii strain MRSN7331,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555497,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7764,Acinetobacter baumannii strain MRSN7336,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555518,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7765,Acinetobacter baumannii strain MRSN7338,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555210,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7766,Acinetobacter baumannii strain MRSN7342,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555307,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7767,Acinetobacter baumannii strain MRSN7343,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555232,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7770,Acinetobacter baumannii strain MRSN7346,470,Acinetobacter baumannii,,MLST.abaumannii_2.48,SAMN04516582,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7772,Acinetobacter baumannii strain MRSN7348,470,Acinetobacter baumannii,,MLST.abaumannii_2.412,SAMN04515807,USA,North America,2000.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7775,Acinetobacter baumannii strain MRSN7351,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04515408,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7776,Acinetobacter baumannii strain MRSN7352,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555498,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7777,Acinetobacter baumannii strain MRSN7353,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04568520,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7780,Acinetobacter baumannii strain MRSN7356,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555519,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7783,Acinetobacter baumannii strain MRSN7360,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555211,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7785,Acinetobacter baumannii strain MRSN7362,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555308,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7787,Acinetobacter baumannii strain MRSN7364,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555233,USA,North America,2004.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7790,Acinetobacter baumannii strain MRSN7367,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04546729,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7791,Acinetobacter baumannii strain MRSN7368,470,Acinetobacter baumannii,,MLST.abaumannii_2.372,SAMN04515808,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7796,Acinetobacter baumannii strain MRSN7376,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555499,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7801,Acinetobacter baumannii strain MRSN7381,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04568521,USA,North America,2004.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7802,Acinetobacter baumannii strain MRSN7382,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555520,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7803,Acinetobacter baumannii strain MRSN7383,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555191,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7804,Acinetobacter baumannii strain MRSN7385,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555212,USA,North America,2004.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7812,Acinetobacter baumannii strain MRSN7393,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04555309,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7814,Acinetobacter baumannii strain MRSN7397,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04546730,USA,North America,2004.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7815,Acinetobacter baumannii strain MRSN7398,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04515809,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7821,Acinetobacter baumannii strain MRSN7406,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04515409,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7825,Acinetobacter baumannii strain MRSN7410,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04555500,USA,North America,2004.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7827,Acinetobacter baumannii strain MRSN7412,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04568522,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7830,Acinetobacter baumannii strain MRSN7415,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04550079,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7835,Acinetobacter baumannii strain MRSN7420,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550109,USA,North America,2004.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7838,Acinetobacter baumannii strain MRSN7424,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545392,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7840,Acinetobacter baumannii strain MRSN7435,470,Acinetobacter baumannii,,MLST.abaumannii_2.412,SAMN04547092,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7841,Acinetobacter baumannii strain MRSN7436,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549259,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7842,Acinetobacter baumannii strain MRSN7437,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549302,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7844,Acinetobacter baumannii strain MRSN7440,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549501,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7846,Acinetobacter baumannii strain MRSN7446,470,Acinetobacter baumannii,,MLST.abaumannii_2.963,SAMN04549548,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7851,Acinetobacter baumannii strain MRSN7456,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549869,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7853,Acinetobacter baumannii strain MRSN7458,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549828,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7854,Acinetobacter baumannii strain MRSN7460,470,Acinetobacter baumannii,,MLST.abaumannii_2.126,SAMN04488288,USA,North America,2005.0,Surveillance,,WGS,AMR Panel,5,False
+470.7858,Acinetobacter baumannii strain MRSN7463,470,Acinetobacter baumannii,,MLST.abaumannii_2.49,SAMN04550080,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7859,Acinetobacter baumannii strain MRSN7465,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04550110,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7863,Acinetobacter baumannii strain MRSN7470,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04545393,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7864,Acinetobacter baumannii strain MRSN7471,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547093,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7865,Acinetobacter baumannii strain MRSN7472,470,Acinetobacter baumannii,,MLST.abaumannii_2.78,SAMN04549260,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7868,Acinetobacter baumannii strain MRSN7477,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549502,USA,North America,2005.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7870,Acinetobacter baumannii strain MRSN7479,470,Acinetobacter baumannii,,MLST.abaumannii_2.417,SAMN04549549,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7872,Acinetobacter baumannii strain MRSN7482,470,Acinetobacter baumannii,,MLST.abaumannii_2.437,SAMN04549870,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7873,Acinetobacter baumannii strain MRSN7483,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04549829,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7874,Acinetobacter baumannii strain MRSN7484,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550081,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7876,Acinetobacter baumannii strain MRSN7486,470,Acinetobacter baumannii,,MLST.abaumannii_2.37,SAMN04550111,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7877,Acinetobacter baumannii strain MRSN7487,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545394,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7878,Acinetobacter baumannii strain MRSN7488,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547094,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7879,Acinetobacter baumannii strain MRSN7489,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549261,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7880,Acinetobacter baumannii strain MRSN7491,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549303,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7881,Acinetobacter baumannii strain MRSN7492,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549503,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7882,Acinetobacter baumannii strain MRSN7495,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549550,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7885,Acinetobacter baumannii strain MRSN7499,470,Acinetobacter baumannii,,MLST.abaumannii_2.136,SAMN04549871,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7886,Acinetobacter baumannii strain MRSN7500,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549830,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7887,Acinetobacter baumannii strain MRSN7503,470,Acinetobacter baumannii,,MLST.abaumannii_2.285,SAMN04550082,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7888,Acinetobacter baumannii strain MRSN7504,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550112,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7889,Acinetobacter baumannii strain MRSN7505,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545395,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7890,Acinetobacter baumannii strain MRSN7506,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547095,USA,North America,2005.0,SURVEILLANCE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7891,Acinetobacter baumannii strain MRSN7508,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549262,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7892,Acinetobacter baumannii strain MRSN7509,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549304,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7893,Acinetobacter baumannii strain MRSN7510,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549504,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7894,Acinetobacter baumannii strain MRSN7511,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549551,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7895,Acinetobacter baumannii strain MRSN7512,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549872,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7896,Acinetobacter baumannii strain MRSN7514,470,Acinetobacter baumannii,,,SAMN04549831,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7897,Acinetobacter baumannii strain MRSN7515,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04550083,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7898,Acinetobacter baumannii strain MRSN7518,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545396,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7899,Acinetobacter baumannii strain MRSN7517,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04550113,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7900,Acinetobacter baumannii strain MRSN7520,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04547096,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7902,Acinetobacter baumannii strain MRSN7524,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549263,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7903,Acinetobacter baumannii strain MRSN7525,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549305,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7904,Acinetobacter baumannii strain MRSN7526,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549505,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7905,Acinetobacter baumannii strain MRSN7531,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04549832,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7906,Acinetobacter baumannii strain MRSN7532,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550084,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7907,Acinetobacter baumannii strain MRSN7535,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545397,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7908,Acinetobacter baumannii strain MRSN7539,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04547097,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7909,Acinetobacter baumannii strain MRSN7543,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549306,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7910,Acinetobacter baumannii strain MRSN7544,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549506,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7911,Acinetobacter baumannii strain MRSN7545,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549552,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7912,Acinetobacter baumannii strain MRSN7547,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549873,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7913,Acinetobacter baumannii strain MRSN7548,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549833,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7914,Acinetobacter baumannii strain MRSN7549,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550085,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7915,Acinetobacter baumannii strain MRSN7550,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550114,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7916,Acinetobacter baumannii strain MRSN7551,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04545398,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7917,Acinetobacter baumannii strain MRSN7555,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549264,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7919,Acinetobacter baumannii strain MRSN7558,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549307,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7921,Acinetobacter baumannii strain MRSN7563,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549507,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7922,Acinetobacter baumannii strain MRSN7564,470,Acinetobacter baumannii,,MLST.abaumannii_2.48,SAMN04549553,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7923,Acinetobacter baumannii strain MRSN7565,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549874,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7924,Acinetobacter baumannii strain MRSN7566,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549834,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7925,Acinetobacter baumannii strain MRSN7567,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550086,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7926,Acinetobacter baumannii strain MRSN7568,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04550115,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7927,Acinetobacter baumannii strain MRSN7569,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545399,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7929,Acinetobacter baumannii strain MRSN7571,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04547098,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7930,Acinetobacter baumannii strain MRSN7574,470,Acinetobacter baumannii,,MLST.abaumannii_2.71,SAMN04525189,USA,North America,2005.0,Wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7931,Acinetobacter baumannii strain MRSN7576,470,Acinetobacter baumannii,,MLST.abaumannii_2.150,SAMN04549265,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7932,Acinetobacter baumannii strain MRSN7577,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549308,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7934,Acinetobacter baumannii strain MRSN7579,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549508,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7935,Acinetobacter baumannii strain MRSN7580,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549554,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7937,Acinetobacter baumannii strain MRSN7585,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04549875,USA,North America,2005.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7938,Acinetobacter baumannii strain MRSN7586,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549835,USA,North America,2005.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7939,Acinetobacter baumannii strain MRSN7588,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04550087,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7940,Acinetobacter baumannii strain MRSN7590,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550116,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7941,Acinetobacter baumannii strain MRSN7591,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545400,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7942,Acinetobacter baumannii strain MRSN7593,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04547099,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7943,Acinetobacter baumannii strain MRSN7594,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549266,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7944,Acinetobacter baumannii strain MRSN7597,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549509,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7945,Acinetobacter baumannii strain MRSN7598,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04549555,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7947,Acinetobacter baumannii strain MRSN7600,470,Acinetobacter baumannii,,MLST.abaumannii_2.49,SAMN04549876,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7948,Acinetobacter baumannii strain MRSN7604,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04525190,USA,North America,2005.0,Sterile Body Site,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7950,Acinetobacter baumannii strain MRSN7607,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550088,USA,North America,2005.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7951,Acinetobacter baumannii strain MRSN7610,470,Acinetobacter baumannii,,MLST.abaumannii_2.1,SAMN04550117,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7952,Acinetobacter baumannii strain MRSN7611,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545401,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7953,Acinetobacter baumannii strain MRSN7612,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04547100,USA,North America,2005.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7955,Acinetobacter baumannii strain MRSN7618,470,Acinetobacter baumannii,,MLST.abaumannii_2.250,SAMN04549556,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7956,Acinetobacter baumannii strain MRSN7619,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525191,USA,North America,2005.0,Anaerobic Culture,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7957,Acinetobacter baumannii strain MRSN7626,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549877,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7958,Acinetobacter baumannii strain MRSN7627,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04479997,USA,North America,2005.0,Wound,,WGS,AMR Panel,5,False
+470.7959,Acinetobacter baumannii strain MRSN7628,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550089,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7961,Acinetobacter baumannii strain MRSN7631,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04525192,USA,North America,2005.0,Respiratory,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7963,Acinetobacter baumannii strain MRSN7637,470,Acinetobacter baumannii,,MLST.abaumannii_2.437,SAMN04545402,USA,North America,2005.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7964,Acinetobacter baumannii strain MRSN7639,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547101,USA,North America,2005.0,ANAEROBIC CULTURE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7966,Acinetobacter baumannii strain MRSN7642,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549268,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7967,Acinetobacter baumannii strain MRSN7643,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549310,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7968,Acinetobacter baumannii strain MRSN7644,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549510,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7969,Acinetobacter baumannii strain MRSN7646,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549557,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7970,Acinetobacter baumannii strain MRSN7647,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04525193,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7971,Acinetobacter baumannii strain MRSN7648,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549878,USA,North America,2006.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7972,Acinetobacter baumannii strain MRSN7649,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549837,USA,North America,2006.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7973,Acinetobacter baumannii strain MRSN7653,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545403,USA,North America,2006.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7974,Acinetobacter baumannii strain MRSN7654,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547102,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7976,Acinetobacter baumannii strain MRSN7657,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549269,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7977,Acinetobacter baumannii strain MRSN7658,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549311,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7978,Acinetobacter baumannii strain MRSN7659,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549511,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7980,Acinetobacter baumannii strain MRSN7662,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04525194,USA,North America,2006.0,Sterile Body Site,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7981,Acinetobacter baumannii strain MRSN7667,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549879,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7983,Acinetobacter baumannii strain MRSN7669,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549838,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7985,Acinetobacter baumannii strain MRSN7671,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550090,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7986,Acinetobacter baumannii strain MRSN7672,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04550118,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7987,Acinetobacter baumannii strain MRSN7673,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04545404,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7988,Acinetobacter baumannii strain MRSN7674,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525195,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7989,Acinetobacter baumannii strain MRSN7675,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525196,USA,North America,2006.0,Sterile Fluid,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7990,Acinetobacter baumannii strain MRSN7676,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547103,USA,North America,2006.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7992,Acinetobacter baumannii strain MRSN7678,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549270,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7993,Acinetobacter baumannii strain MRSN7679,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549312,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7994,Acinetobacter baumannii strain MRSN7683,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549512,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7995,Acinetobacter baumannii strain MRSN7684,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525197,USA,North America,2006.0,Sterile Body Site,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7996,Acinetobacter baumannii strain MRSN7686,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549558,USA,North America,2006.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7997,Acinetobacter baumannii strain MRSN7689,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04549880,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7998,Acinetobacter baumannii strain MRSN7690,470,Acinetobacter baumannii,,MLST.abaumannii_2.23,SAMN04525198,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.7999,Acinetobacter baumannii strain MRSN7693,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04525199,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8000,Acinetobacter baumannii strain MRSN7694,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549839,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8001,Acinetobacter baumannii strain MRSN7695,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550091,USA,North America,2006.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8002,Acinetobacter baumannii strain MRSN7697,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550119,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8003,Acinetobacter baumannii strain MRSN7698,470,Acinetobacter baumannii,,MLST.abaumannii_2.625,SAMN04545405,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8004,Acinetobacter baumannii strain MRSN7699,470,Acinetobacter baumannii,,MLST.abaumannii_2.32,SAMN04547104,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8005,Acinetobacter baumannii strain MRSN7701,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549313,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8006,Acinetobacter baumannii strain MRSN7703,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04525200,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8009,Acinetobacter baumannii strain MRSN7709,470,Acinetobacter baumannii,,MLST.abaumannii_2.1104,SAMN04549559,USA,North America,2006.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8010,Acinetobacter baumannii strain MRSN7710,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549881,USA,North America,2006.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8011,Acinetobacter baumannii strain MRSN7711,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549840,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8012,Acinetobacter baumannii strain MRSN7712,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04550092,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8013,Acinetobacter baumannii strain MRSN7713,470,Acinetobacter baumannii,,MLST.abaumannii_2.81,SAMN04550120,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8014,Acinetobacter baumannii strain MRSN7714,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04545406,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8015,Acinetobacter baumannii strain MRSN7716,470,Acinetobacter baumannii,,MLST.abaumannii_2.415,SAMN04525201,USA,North America,2006.0,Urine,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8016,Acinetobacter baumannii strain MRSN7717,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547105,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8018,Acinetobacter baumannii strain MRSN7720,470,Acinetobacter baumannii,,MLST.abaumannii_2.961,SAMN04549271,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8019,Acinetobacter baumannii strain MRSN7722,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549314,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8021,Acinetobacter baumannii strain MRSN7724,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549560,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8022,Acinetobacter baumannii strain MRSN7725,470,Acinetobacter baumannii,,MLST.abaumannii_2.412,SAMN04549882,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8023,Acinetobacter baumannii strain MRSN7726,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549841,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8025,Acinetobacter baumannii strain MRSN7731,470,Acinetobacter baumannii,,MLST.abaumannii_2.164,SAMN04525202,USA,North America,2006.0,Respiratory,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8026,Acinetobacter baumannii strain MRSN7735,470,Acinetobacter baumannii,,MLST.abaumannii_2.78,SAMN04550121,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8027,Acinetobacter baumannii strain MRSN7740,470,Acinetobacter baumannii,,MLST.abaumannii_2.464,SAMN04545407,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8028,Acinetobacter baumannii strain MRSN7745,470,Acinetobacter baumannii,,MLST.abaumannii_2.625,SAMN04549272,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8029,Acinetobacter baumannii strain MRSN7748,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525203,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8030,Acinetobacter baumannii strain MRSN7749,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549315,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8032,Acinetobacter baumannii strain MRSN7752,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549514,USA,North America,2006.0,URINE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8033,Acinetobacter baumannii strain MRSN7753,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04525204,USA,North America,2006.0,Respiratory,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8034,Acinetobacter baumannii strain MRSN7756,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549561,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8035,Acinetobacter baumannii strain MRSN7759,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549883,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8036,Acinetobacter baumannii strain MRSN7760,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549842,USA,North America,2006.0,BLOOD,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8037,Acinetobacter baumannii strain MRSN7761,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04550093,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8038,Acinetobacter baumannii strain MRSN7767,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550122,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8039,Acinetobacter baumannii strain MRSN7768,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04525205,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8040,Acinetobacter baumannii strain MRSN7769,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04545408,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8042,Acinetobacter baumannii strain MRSN7777,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04547106,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8043,Acinetobacter baumannii strain MRSN7779,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549273,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8044,Acinetobacter baumannii strain MRSN7780,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549316,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8045,Acinetobacter baumannii strain MRSN7782,470,Acinetobacter baumannii,,MLST.abaumannii_2.150,SAMN04549515,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8046,Acinetobacter baumannii strain MRSN7787,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549562,USA,North America,2006.0,STERILE BODY FLUID,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8048,Acinetobacter baumannii strain MRSN7791,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04525206,USA,North America,2006.0,Sterile Body Site,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8049,Acinetobacter baumannii strain MRSN7792,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549884,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8050,Acinetobacter baumannii strain MRSN7794,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04549843,USA,North America,2006.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8051,Acinetobacter baumannii strain MRSN7797,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04550094,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8052,Acinetobacter baumannii strain MRSN7798,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04550123,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8053,Acinetobacter baumannii strain MRSN7799,470,Acinetobacter baumannii,,MLST.abaumannii_2.10,SAMN04545409,USA,North America,2006.0,RESPIRATORY,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8054,Acinetobacter baumannii strain MRSN7805,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04525207,USA,North America,2006.0,Surveillance,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8055,Acinetobacter baumannii strain MRSN7806,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549274,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8056,Acinetobacter baumannii strain MRSN7807,470,Acinetobacter baumannii,,MLST.abaumannii_2.25,SAMN04549317,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8057,Acinetobacter baumannii strain MRSN7811,470,Acinetobacter baumannii,,MLST.abaumannii_2.3,SAMN04549516,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8058,Acinetobacter baumannii strain MRSN7814,470,Acinetobacter baumannii,,MLST.abaumannii_2.19,SAMN04549563,USA,North America,2006.0,STERILE BODY SITE,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8060,Acinetobacter baumannii strain MRSN7816,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN04549885,USA,North America,2006.0,WOUND,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8113,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445127,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8114,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445126,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8116,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.Acinetobacter_baumannii_1.105,SAMN07445132,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8117,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445124,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8121,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445119,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8122,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445120,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8123,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445114,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8125,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445113,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8126,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445115,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False
+470.8127,Acinetobacter baumannii strain not applicable,470,Acinetobacter baumannii,,MLST.abaumannii_2.2,SAMN07445116,Australia,Oceania,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,5,False

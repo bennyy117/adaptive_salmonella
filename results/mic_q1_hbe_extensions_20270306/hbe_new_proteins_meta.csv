@@ -1,0 +1,178 @@
+source_id,ky_hieu,aa_len,n_genomes,product
+WP_000196697.1,,299,1,Macrolide 2'-phosphotransferase => Mph(C) family
+WP_000571065.1,,169,1,hypothetical protein
+WP_000733285.1,,281,1,Class A beta-lactamase (EC 3.5.2.6) => BlaZ family
+WP_001021787.1,,274,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001096392.1,,585,1,Beta-lactamase regulatory sensor-transducer BlaR1
+WP_001096887.1,,264,1,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-III/APH(3')-IV/APH(3')-VI/APH(3')-VII
+WP_001284656.1,,126,1,Beta-lactamase repressor BlaI
+WP_001535723.1,,259,2,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_002447408.1,,488,1,ABC-F type ribosomal protection protein => Msr(A)
+WP_003082280.1,fosA,135,492,Fosfomycin resistance protein FosA
+WP_003091448.1,gyrA,923,88,DNA gyrase subunit A (EC 5.99.1.3)
+WP_003092152.1,nalD,212,2,"Transcriptional regulator, AcrR family"
+WP_003093423.1,blaPDC,397,29,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003094139.1,ftsI,579,14,Cell division protein FtsI [Peptidoglycan synthetase] (EC 2.4.1.129)
+WP_003094842.1,nfxB,187,1,Transcriptional regulator NfxB
+WP_003095687.1,parC,754,26,DNA topoisomerase IV subunit A (EC 5.99.1.3)
+WP_003097028.1,blaOXA,262,76,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003097268.1,gyrB,806,12,DNA gyrase subunit B (EC 5.99.1.3)
+WP_003098126.1,parR,235,1,Two-component transcriptional response regulator ParR
+WP_003099707.1,blaOXA,262,77,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003101289.1,blaPDC,397,33,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003102062.1,parE,629,5,DNA topoisomerase IV subunit B (EC 5.99.1.3)
+WP_003110141.1,blaPDC,397,9,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003112576.1,oprD,443,95,"Outer membrane low permeability porin, OprD family => OccD1/OprD basic amino acids, carbapenem uptake"
+WP_003112709.1,catB7,212,489,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family
+WP_003112844.1,ampD,188,4,"1,6-anhydro-N-acetylmuramyl-L-alanine amidase"
+WP_003112923.1,pmrB,477,58,Sensory histidine kinase QseC
+WP_003113011.1,aph(3')-IIb,268,492,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-II/APH(3')-XV
+WP_003114897.1,mexR,147,12,"Multidrug resistance operon repressor MexR, MarR family"
+WP_003118203.1,blaPDC,397,31,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003118452.1,blaOXA,262,44,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003119095.1,blaPDC,397,86,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003121934.1,blaPDC,397,97,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003122322.1,blaOXA,262,7,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003132309.1,aph(3')-IIb,268,7,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-II/APH(3')-XV
+WP_003132320.1,blaPDC,397,12,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003137570.1,blaPDC,397,19,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_003137572.1,ampR,296,8,"Transcriptional regulator AmpR, LysR family"
+WP_003155734.1,aac(3)-I,158,7,Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-I
+WP_003159545.1,,183,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ia (and related AACs)
+WP_003159548.1,blaIMP,246,4,Subclass B1 beta-lactamase (EC 3.5.2.6) => IMP family
+WP_003161096.1,blaOXA,262,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003161965.1,blaOXA,262,84,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_003454242.1,blaPDC,404,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_005297378.1,cmx,391,2,"Chloramphenicol resistance, MFS efflux pump => Cmx family"
+WP_009313329.1,blaPDC,397,5,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_010793618.1,blaOXA,262,10,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_010794258.1,aadA7,265,12,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_012074328.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_012477387.1,catB2,210,1,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family
+WP_012695458.1,aac(6')-Ib,184,4,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_013136949.1,aac(6')-Ia,185,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ia (and related AACs)
+WP_013250881.1,ges-1,287,2,Class A beta-lactamase (EC 3.5.2.6) => GES family
+WP_014386424.1,,404,2,"Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family"
+WP_014603442.1,blaOXA,262,5,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_015060824.1,,110,6,"Small multidrug resistance (SMR) efflux transporter => QacE, quaternary ammonium compounds"
+WP_015243636.1,,110,1,small multidrug resistance family (SMR) protein
+WP_015256839.1,,293,1,"Class A beta-lactamase (EC 3.5.2.6) => KPC family, carbapenem-hydrolyzing"
+WP_015649877.1,blaOXA,262,53,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_016263090.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_016562272.1,blaPDC,397,3,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_016852290.1,blaOXA,262,54,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_017002439.1,blaOXA,262,7,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_019407932.1,aph(3')-XV,264,2,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-II/APH(3')-XV
+WP_019485147.1,blaOXA,262,15,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_019485213.1,blaPDC,397,21,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_019727244.1,,293,1,Dihydropteroate synthase type-2 (EC 2.5.1.15) @ Sulfonamide resistance protein
+WP_022580963.1,blaPDC,397,4,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_022675713.1,aadA6,281,17,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_023085632.1,blaPDC,397,3,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023089477.1,blaPDC,397,3,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023091031.1,ampC,397,4,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023092413.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023096365.1,blaOXA,262,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_023097100.1,blaOXA,262,11,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_023100808.1,blaPDC,397,5,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023107469.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_023109643.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023114693.1,blaPDC,397,5,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023115067.1,blaPDC,397,38,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023122435.1,blaOXA,262,5,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_023130930.1,blaPDC,397,6,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_023132404.1,blaOXA,262,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_023622803.1,aac(6')-IIa,184,2,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_023874922.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_029610673.1,blaPDC,397,4,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_031630420.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_031633255.1,,395,1,"Multidrug resistance transporter, Bcr/CflA family"
+WP_031687354.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_031690214.1,,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_031757092.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_031965243.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_032490175.1,,246,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => IMP family
+WP_032490448.1,blaOXA,276,2,Class D beta-lactamase (EC 3.5.2.6) => OXA-1 family
+WP_032491311.1,bla,276,8,Class D beta-lactamase (EC 3.5.2.6) => OXA-1 family
+WP_032494864.1,,299,6,"Class A beta-lactamase (EC 3.5.2.6) => VEB family, extended-spectrum"
+WP_033887259.1,blaOXA,262,7,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033937969.1,blaOXA,262,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033945151.1,blaPDC,404,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_033949287.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033954903.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033955867.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033968246.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033969586.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_033977759.1,blaPDC,397,6,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_033978625.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033982123.1,blaPDC,397,8,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_033989974.1,blaOXA,262,8,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_033990638.1,blaPDC,397,15,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_033998317.1,,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_034005326.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_034005655.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_034006142.1,aac(3)-Ic,156,2,Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-I
+WP_034022424.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_034033411.1,blaOXA,262,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_034041053.1,blaPDC,397,3,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_034047652.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_034054438.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_034075190.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_034080264.1,,266,2,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_034080731.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_034081664.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_039819893.1,,246,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => IMP family
+WP_042862943.1,cmlA,419,1,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_043083525.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_043089496.1,blaPDC,397,11,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_043104614.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_049031504.1,aacA4,184,2,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_049291121.1,blaOXA,262,6,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_051449075.1,,184,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_057384527.1,blaOXA,262,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_058017838.1,blaOXA,262,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_058169253.1,blaPDC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_058169941.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_058354753.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_059262723.1,blaADC,388,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063838853.1,,328,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_063840261.1,,271,2,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_063840280.1,aac(6')-Ib,184,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_063840509.1,,251,2,Aminoglycoside 4'-nucleotidyltransferase (EC 2.7.7.-) => ANT(4')-II
+WP_063842214.1,arr,150,2,NAD(+)--rifampin ADP-ribosyltransferase
+WP_063843217.1,catA1,219,1,Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatA1/CatA4 family
+WP_063844477.1,,78,1,trimethoprim-resistant dihydrofolate reductase DfrB2
+WP_063844482.1,dfrB,78,2,trimethoprim-resistant dihydrofolate reductase DfrB5
+WP_063848609.1,,246,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => IMP family
+WP_063854935.1,,180,1,Streptothricin acetyltransferase => sat-4
+WP_063857817.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857819.1,blaAER,304,1,"Class A beta-lactamase (EC 3.5.2.6) => AER family, carbenicillin-hydrolyzing"
+WP_063860937.1,bla,266,1,Class D beta-lactamase (EC 3.5.2.6) => OXA-10 family
+WP_063862711.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063862716.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063864264.1,,266,1,Class D beta-lactamase (EC 3.5.2.6) => OXA-10 family
+WP_063864564.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_063864582.1,ampC,397,2,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_063864587.1,blaPDC,397,4,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_063864599.1,,309,2,"Class A beta-lactamase (EC 3.5.2.6) => PME family, extended-spectrum"
+WP_063864747.1,,276,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => SPM family
+WP_063865201.1,,266,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => VIM family
+WP_063866469.1,,247,2,16S rRNA (guanine(1405)-N(7))-methyltransferase (EC 2.1.1.179)
+WP_063978070.1,blaKHM,241,1,Subclass B1 beta-lactamase (EC 3.5.2.6) => KHM family
+WP_063978482.1,aac(6')-Ib,184,1,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_064483992.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_064511511.1,,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_068981609.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981616.1,,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981621.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981624.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981640.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_068981643.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_068981645.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_071846321.1,aadA22,263,1,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_105248276.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_148044433.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_179284365.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_204376245.1,blaPDC,397,1,Class C beta-lactamase (EC 3.5.2.6) => PDC family
+WP_229998008.1,blaOXA,262,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-50 family, oxacillin-hydrolyzing"
+WP_230924646.1,blaPRC,379,1,Class C beta-lactamase (EC 3.5.2.6)

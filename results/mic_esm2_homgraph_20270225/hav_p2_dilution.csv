@@ -1,0 +1,9 @@
+thuoc,gene,arm,single_gene_eta,node_gamma
+chloramphenicol,floR,NodeGate_ResGCN_iFeat,3.3990778502119516,0.022914608848232782
+chloramphenicol,floR,DualEmb_NoGraph_ESM2,2.8550908356276876,0.0
+chloramphenicol,floR,DualEmb_NoGraph_ESM2Shuf,2.802300220793167,0.0
+chloramphenicol,floR,NodeGate_ResGCN_ESM2,2.686705751671353,0.03195552034490988
+sulfisoxazole,sul2,NodeGate_ResGCN_iFeat,3.0787599214488846,0.02636222590167931
+sulfisoxazole,sul2,DualEmb_NoGraph_ESM2,2.742397158829737,0.0
+sulfisoxazole,sul2,DualEmb_NoGraph_ESM2Shuf,3.109878098199288,0.0
+sulfisoxazole,sul2,NodeGate_ResGCN_ESM2,2.564647478080763,0.036881473303687434

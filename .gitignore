@@ -16,3 +16,11 @@ results/gr1_reannot_20261120/cache_full/
 slides/_r*/
 slides/_render*/
 
+# Reproducible large (>40 MB) ESM-2 per-residue caches & scratch folders
+results/mic_esm2_homgraph_20270225/esm2_res_real.npz
+results/mic_esm2_homgraph_20270225/esm2_res_shuf.npz
+results/mic_cross_genus_20270227/hax_new_esm2_35m_res_real.npz
+results/mic_chrom_mut_20270306/
+results/mic_chromosomal_mut_20270306/
+
+

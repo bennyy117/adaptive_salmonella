@@ -1,0 +1,935 @@
+{
+  "p1_zs183": [
+    {
+      "arm": "ESM2_35M_Mean_ChemBERTa",
+      "converged": 1,
+      "n_pairs": 1281,
+      "n_pos": 64,
+      "zs_new183_auc": 0.7537489728841413,
+      "mean_drug_auc": 0.7782799776910208,
+      "per_drug_json": "{\"amoxicillin/clavulanic acid\": 0.6868098159509202, \"chloramphenicol\": 0.7694805194805194, \"cefoxitin\": 0.7036809815950921, \"ciprofloxacin\": 0.9878571428571429, \"nalidixic acid\": 0.7435714285714287}"
+    },
+    {
+      "arm": "ESM2_35M_ShufSeq_ChemBERTa",
+      "converged": 1,
+      "n_pairs": 1281,
+      "n_pos": 64,
+      "zs_new183_auc": 0.7217286359901397,
+      "mean_drug_auc": 0.7277339255836188,
+      "per_drug_json": "{\"amoxicillin/clavulanic acid\": 0.6487730061349694, \"chloramphenicol\": 0.6371753246753247, \"cefoxitin\": 0.583435582822086, \"ciprofloxacin\": 0.8957142857142857, \"nalidixic acid\": 0.8735714285714286}"
+    },
+    {
+      "arm": "ESM2_150M_Mean_ChemBERTa",
+      "converged": 1,
+      "n_pairs": 1281,
+      "n_pos": 64,
+      "zs_new183_auc": 0.7814811010682005,
+      "mean_drug_auc": 0.7608586168432794,
+      "per_drug_json": "{\"amoxicillin/clavulanic acid\": 0.8214723926380368, \"chloramphenicol\": 0.5560064935064934, \"cefoxitin\": 0.7389570552147239, \"ciprofloxacin\": 0.94, \"nalidixic acid\": 0.7478571428571428}"
+    },
+    {
+      "arm": "ESM2_150M_ShufSeq_ChemBERTa",
+      "converged": 1,
+      "n_pairs": 1281,
+      "n_pos": 64,
+      "zs_new183_auc": 0.6348474732949876,
+      "mean_drug_auc": 0.6309066209863756,
+      "per_drug_json": "{\"amoxicillin/clavulanic acid\": 0.6662576687116564, \"chloramphenicol\": 0.573051948051948, \"cefoxitin\": 0.45950920245398774, \"ciprofloxacin\": 0.9242857142857143, \"nalidixic acid\": 0.5314285714285715}"
+    },
+    {
+      "arm": "ESM2_35M_ResCrossAttn",
+      "converged": 1,
+      "n_pairs": 1281,
+      "n_pos": 64,
+      "zs_new183_auc": 0.9015766228430568,
+      "mean_drug_auc": 0.8593463070671659,
+      "per_drug_json": "{\"amoxicillin/clavulanic acid\": 0.9214723926380368, \"chloramphenicol\": 0.7362012987012986, \"cefoxitin\": 0.9383435582822085, \"ciprofloxacin\": 0.9249999999999999, \"nalidixic acid\": 0.7757142857142857}"
+    }
+  ],
+  "p2_species": [
+    {
+      "species": "E_coli",
+      "model": "HAT_A",
+      "scheme": "w_unweighted",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.5302156945910235,
+      "ea": 0.7777124898632568,
+      "chac": 0.6059782608695652,
+      "sot": 65,
+      "vme": 0.07214206437291898,
+      "ghep_chac": 0.5995244565217391,
+      "ghep_sot": 54,
+      "ghep_vme": 0.05993340732519423,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.6824149031570195,
+      "rong_cell": 2.765931077121916,
+      "n_cell": 6,
+      "kish_med": 1.0
+    },
+    {
+      "species": "E_coli",
+      "model": "HAT_A",
+      "scheme": "w_raw",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.5302156945910235,
+      "ea": 0.7777124898632568,
+      "chac": 0.2625679347826087,
+      "sot": 31,
+      "vme": 0.03440621531631521,
+      "ghep_chac": 0.2578125,
+      "ghep_sot": 18,
+      "ghep_vme": 0.01997780244173141,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.954773858595369,
+      "rong_cell": 5.796891753386306,
+      "n_cell": 6,
+      "kish_med": 0.0418536232049084
+    },
+    {
+      "species": "E_coli",
+      "model": "HAT_A",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.5302156945910235,
+      "ea": 0.7777124898632568,
+      "chac": 0.5112092391304348,
+      "sot": 63,
+      "vme": 0.06992230854605994,
+      "ghep_chac": 0.5057744565217391,
+      "ghep_sot": 52,
+      "ghep_vme": 0.05771365149833518,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.7977336060096497,
+      "rong_cell": 4.005624748848323,
+      "n_cell": 6,
+      "kish_med": 0.1909730419807083
+    },
+    {
+      "species": "E_coli",
+      "model": "Lin179_Raw",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.9522648374572107,
+      "ea": 0.6965802108397227,
+      "chac": 0.6083559782608695,
+      "sot": 272,
+      "vme": 0.3018867924528302,
+      "ghep_chac": 0.5135869565217391,
+      "ghep_sot": 39,
+      "ghep_vme": 0.04328523862375139,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.7661959248045332,
+      "rong_cell": 3.417543179383793,
+      "n_cell": 6,
+      "kish_med": 0.5186953799993216
+    },
+    {
+      "species": "E_coli",
+      "model": "ShufESM2_150M",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.6410726256268795,
+      "ea": 0.7487805549311616,
+      "chac": 0.48845108695652173,
+      "sot": 116,
+      "vme": 0.12874583795782463,
+      "ghep_chac": 0.4578804347826087,
+      "ghep_sot": 37,
+      "ghep_vme": 0.041065482796892344,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.8431287643670053,
+      "rong_cell": 3.8050900055081898,
+      "n_cell": 6,
+      "kish_med": 0.3780205630943635
+    },
+    {
+      "species": "E_coli",
+      "model": "Kmer3_HomGraph",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -1.6840980160831251,
+      "ea": 0.6735539133583897,
+      "chac": 0.36820652173913043,
+      "sot": 35,
+      "vme": 0.038845726970033294,
+      "ghep_chac": 0.35733695652173914,
+      "ghep_sot": 16,
+      "ghep_vme": 0.017758046614872364,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.7664315372567999,
+      "rong_cell": 3.8948626465762426,
+      "n_cell": 6,
+      "kish_med": 0.2447851711845215
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_35M_t85",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.553163250760256,
+      "ea": 0.6365180153430013,
+      "chac": 0.32404891304347827,
+      "sot": 21,
+      "vme": 0.023307436182019976,
+      "ghep_chac": 0.3203125,
+      "ghep_sot": 14,
+      "ghep_vme": 0.01553829078801332,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.6484043431825678,
+      "rong_cell": 3.82639833392261,
+      "n_cell": 6,
+      "kish_med": 0.1500000000000001
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_unweighted",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.3616381780940765,
+      "ea": 0.6476985455902241,
+      "chac": 0.4093070652173913,
+      "sot": 25,
+      "vme": 0.02774694783573807,
+      "ghep_chac": 0.405570652173913,
+      "ghep_sot": 16,
+      "ghep_vme": 0.017758046614872364,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.552628496074406,
+      "rong_cell": 2.431175471698376,
+      "n_cell": 6,
+      "kish_med": 1.0
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_raw",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.3616381780940765,
+      "ea": 0.6476985455902241,
+      "chac": 0.16915760869565216,
+      "sot": 14,
+      "vme": 0.01553829078801332,
+      "ghep_chac": 0.16745923913043478,
+      "ghep_sot": 9,
+      "ghep_vme": 0.009988901220865706,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.8713594347874213,
+      "rong_cell": 5.4305685884822275,
+      "n_cell": 6,
+      "kish_med": 0.0418536232049084
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_prog",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.3616381780940765,
+      "ea": 0.6476985455902241,
+      "chac": 0.3485054347826087,
+      "sot": 29,
+      "vme": 0.03218645948945616,
+      "ghep_chac": 0.34273097826086957,
+      "ghep_sot": 15,
+      "ghep_vme": 0.016648168701442843,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.8088631393457195,
+      "rong_cell": 4.543762415538949,
+      "n_cell": 6,
+      "kish_med": 0.061235718529007
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.3616381780940765,
+      "ea": 0.6476985455902241,
+      "chac": 0.34103260869565216,
+      "sot": 23,
+      "vme": 0.025527192008879023,
+      "ghep_chac": 0.3372961956521739,
+      "ghep_sot": 15,
+      "ghep_vme": 0.016648168701442843,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.668205645865811,
+      "rong_cell": 3.3335178245538337,
+      "n_cell": 6,
+      "kish_med": 0.15
+    },
+    {
+      "species": "E_coli",
+      "model": "ESM2_150M_tnull",
+      "scheme": "w_prog_ess",
+      "n": 2944,
+      "n_R": 901,
+      "ll": -2.465999851952533,
+      "ea": 0.6469138729801188,
+      "chac": 0.3563179347826087,
+      "sot": 24,
+      "vme": 0.026637069922308545,
+      "ghep_chac": 0.350883152173913,
+      "ghep_sot": 16,
+      "ghep_vme": 0.017758046614872364,
+      "rule_chac": 0.6854619565217391,
+      "rule_sot": 82,
+      "phu_cell": 0.6790065748028261,
+      "rong_cell": 3.9692510644736263,
+      "n_cell": 6,
+      "kish_med": 0.15
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "HAT_A",
+      "scheme": "w_unweighted",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.2219416679660973,
+      "ea": 0.3892311061559145,
+      "chac": 0.6520833333333333,
+      "sot": 837,
+      "vme": 0.529746835443038,
+      "ghep_chac": 0.5820833333333333,
+      "ghep_sot": 679,
+      "ghep_vme": 0.429746835443038,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.34714482810016767,
+      "rong_cell": 2.8504703179235067,
+      "n_cell": 4,
+      "kish_med": 1.0
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "HAT_A",
+      "scheme": "w_raw",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.2219416679660973,
+      "ea": 0.3892311061559145,
+      "chac": 0.02625,
+      "sot": 18,
+      "vme": 0.01139240506329114,
+      "ghep_chac": 0.02375,
+      "ghep_sot": 15,
+      "ghep_vme": 0.00949367088607595,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.9577577442795944,
+      "rong_cell": 7.1400353230059475,
+      "n_cell": 4,
+      "kish_med": 0.1040897274499788
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "HAT_A",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.2219416679660973,
+      "ea": 0.3892311061559145,
+      "chac": 0.5775,
+      "sot": 710,
+      "vme": 0.44936708860759494,
+      "ghep_chac": 0.5054166666666666,
+      "ghep_sot": 545,
+      "ghep_vme": 0.3449367088607595,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.48939606818748993,
+      "rong_cell": 3.6341484385321117,
+      "n_cell": 4,
+      "kish_med": 0.15
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "Lin179_Raw",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.455929548889908,
+      "ea": 0.40347093181761273,
+      "chac": 0.5070833333333333,
+      "sot": 699,
+      "vme": 0.44240506329113927,
+      "ghep_chac": 0.36,
+      "ghep_sot": 368,
+      "ghep_vme": 0.23291139240506328,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6991687427689215,
+      "rong_cell": 4.776836340367243,
+      "n_cell": 4,
+      "kish_med": 0.3333484696674337
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ShufESM2_150M",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.5087282483762747,
+      "ea": 0.4114463893692949,
+      "chac": 0.5225,
+      "sot": 725,
+      "vme": 0.4588607594936709,
+      "ghep_chac": 0.36833333333333335,
+      "ghep_sot": 384,
+      "ghep_vme": 0.2430379746835443,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6958737534922594,
+      "rong_cell": 4.689493986027102,
+      "n_cell": 4,
+      "kish_med": 0.3564582407514232
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "Kmer3_HomGraph",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.0128358642171857,
+      "ea": 0.48433083658377407,
+      "chac": 0.5216666666666666,
+      "sot": 591,
+      "vme": 0.3740506329113924,
+      "ghep_chac": 0.41833333333333333,
+      "ghep_sot": 396,
+      "ghep_vme": 0.25063291139240507,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6959910475479676,
+      "rong_cell": 4.290347118032148,
+      "n_cell": 4,
+      "kish_med": 0.2226572890813603
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_35M_t85",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.0003775123288747,
+      "ea": 0.43104140001376123,
+      "chac": 0.4845833333333333,
+      "sot": 562,
+      "vme": 0.3556962025316456,
+      "ghep_chac": 0.41541666666666666,
+      "ghep_sot": 439,
+      "ghep_vme": 0.27784810126582277,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.7426270879490472,
+      "rong_cell": 4.978704398919433,
+      "n_cell": 4,
+      "kish_med": 0.1500000000000001
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_unweighted",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -2.8987782954436834,
+      "ea": 0.4804603554189799,
+      "chac": 0.56875,
+      "sot": 705,
+      "vme": 0.4462025316455696,
+      "ghep_chac": 0.5091666666666667,
+      "ghep_sot": 589,
+      "ghep_vme": 0.37278481012658227,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.5490671277175666,
+      "rong_cell": 3.1282005345078687,
+      "n_cell": 4,
+      "kish_med": 1.0
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_raw",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -2.8987782954436834,
+      "ea": 0.4804603554189799,
+      "chac": 0.022916666666666665,
+      "sot": 18,
+      "vme": 0.01139240506329114,
+      "ghep_chac": 0.019166666666666665,
+      "ghep_sot": 13,
+      "ghep_vme": 0.008227848101265823,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.9718404997436368,
+      "rong_cell": 7.242735950822138,
+      "n_cell": 4,
+      "kish_med": 0.1040897274499788
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_prog",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -2.8987782954436834,
+      "ea": 0.4804603554189799,
+      "chac": 0.52875,
+      "sot": 614,
+      "vme": 0.3886075949367089,
+      "ghep_chac": 0.4675,
+      "ghep_sot": 513,
+      "ghep_vme": 0.3246835443037975,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6716905815252645,
+      "rong_cell": 4.1291309314355855,
+      "n_cell": 4,
+      "kish_med": 0.0702870737885201
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_150M_t85",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -2.8987782954436834,
+      "ea": 0.4804603554189799,
+      "chac": 0.5383333333333333,
+      "sot": 634,
+      "vme": 0.4012658227848101,
+      "ghep_chac": 0.47583333333333333,
+      "ghep_sot": 530,
+      "ghep_vme": 0.33544303797468356,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6716905815252645,
+      "rong_cell": 4.097485361815332,
+      "n_cell": 4,
+      "kish_med": 0.15
+    },
+    {
+      "species": "K_pneumoniae",
+      "model": "ESM2_150M_tnull",
+      "scheme": "w_prog_ess",
+      "n": 2400,
+      "n_R": 1580,
+      "ll": -3.008161029512621,
+      "ea": 0.48494189587802233,
+      "chac": 0.5416666666666666,
+      "sot": 614,
+      "vme": 0.3886075949367089,
+      "ghep_chac": 0.4875,
+      "ghep_sot": 538,
+      "ghep_vme": 0.34050632911392403,
+      "rule_chac": 0.6470833333333333,
+      "rule_sot": 819,
+      "phu_cell": 0.6504047642657582,
+      "rong_cell": 4.107879693204516,
+      "n_cell": 4,
+      "kish_med": 0.1500000000000001
+    }
+  ],
+  "p3_stratified": [
+    {
+      "species": "E_coli",
+      "axis": "US vs Non-US",
+      "group": "Non-USA",
+      "n": 2006,
+      "n_R": 558,
+      "chac": 0.3514456630109671,
+      "sot": 18,
+      "vme": 0.03225806451612903,
+      "phu_obs": 0.6031468531468531
+    },
+    {
+      "species": "E_coli",
+      "axis": "US vs Non-US",
+      "group": "USA",
+      "n": 938,
+      "n_R": 343,
+      "chac": 0.3187633262260128,
+      "sot": 5,
+      "vme": 0.014577259475218658,
+      "phu_obs": 0.6259541984732825
+    },
+    {
+      "species": "E_coli",
+      "axis": "Standard",
+      "group": "(missing)",
+      "n": 713,
+      "n_R": 122,
+      "chac": 0.2973352033660589,
+      "sot": 7,
+      "vme": 0.05737704918032787,
+      "phu_obs": 0.6313932980599647
+    },
+    {
+      "species": "E_coli",
+      "axis": "Standard",
+      "group": "CLSI",
+      "n": 1564,
+      "n_R": 550,
+      "chac": 0.3337595907928389,
+      "sot": 12,
+      "vme": 0.02181818181818182,
+      "phu_obs": 0.5849056603773585
+    },
+    {
+      "species": "E_coli",
+      "axis": "Standard",
+      "group": "EUCAST",
+      "n": 667,
+      "n_R": 229,
+      "chac": 0.4047976011994003,
+      "sot": 4,
+      "vme": 0.017467248908296942,
+      "phu_obs": 0.665
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Country(top)",
+      "group": "Greece",
+      "n": 84,
+      "n_R": 71,
+      "chac": 0.6309523809523809,
+      "sot": 41,
+      "vme": 0.5774647887323944,
+      "phu_obs": 0.38461538461538464
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Country(top)",
+      "group": "Italy",
+      "n": 104,
+      "n_R": 79,
+      "chac": 0.5192307692307693,
+      "sot": 35,
+      "vme": 0.4430379746835443,
+      "phu_obs": 1.0
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Country(top)",
+      "group": "Thailand",
+      "n": 296,
+      "n_R": 146,
+      "chac": 0.40878378378378377,
+      "sot": 15,
+      "vme": 0.10273972602739725,
+      "phu_obs": 0.725
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Country(top)",
+      "group": "United Kingdom",
+      "n": 752,
+      "n_R": 327,
+      "chac": 0.6914893617021277,
+      "sot": 185,
+      "vme": 0.5657492354740061,
+      "phu_obs": 0.6702127659574468
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Country(top)",
+      "group": "Vietnam",
+      "n": 1092,
+      "n_R": 898,
+      "chac": 0.46153846153846156,
+      "sot": 326,
+      "vme": 0.36302895322939865,
+      "phu_obs": 0.5272727272727272
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Method",
+      "group": "Agar dilution",
+      "n": 752,
+      "n_R": 327,
+      "chac": 0.6914893617021277,
+      "sot": 185,
+      "vme": 0.5657492354740061,
+      "phu_obs": 0.6702127659574468
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Method",
+      "group": "Broth dilution",
+      "n": 556,
+      "n_R": 355,
+      "chac": 0.48201438848920863,
+      "sot": 123,
+      "vme": 0.3464788732394366,
+      "phu_obs": 0.734375
+    },
+    {
+      "species": "K_pneumoniae",
+      "axis": "Method",
+      "group": "MIC",
+      "n": 1092,
+      "n_R": 898,
+      "chac": 0.46153846153846156,
+      "sot": 326,
+      "vme": 0.36302895322939865,
+      "phu_obs": 0.5272727272727272
+    }
+  ],
+  "new_neighbors": [
+    {
+      "source_id": "WP_001443153.1",
+      "ky_hieu": "nan",
+      "n_ecoli": 159,
+      "n_kpneumo": 0,
+      "product": "Class C beta-lactamase (EC 3.5.2.6) => BlaEC family",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_000976514.1",
+          "blaCMY",
+          0.9393
+        ],
+        [
+          "WP_000976513.1",
+          "nan",
+          0.9383
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_063860228.1",
+      "ky_hieu": "nan",
+      "n_ecoli": 158,
+      "n_kpneumo": 0,
+      "product": "Class C beta-lactamase (EC 3.5.2.6) => BlaEC family",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_000976513.1",
+          "nan",
+          0.9583
+        ],
+        [
+          "WP_000976514.1",
+          "blaCMY",
+          0.9573
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_000557452.1",
+      "ky_hieu": "yokD",
+      "n_ecoli": 40,
+      "n_kpneumo": 91,
+      "product": "Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_000557454.1",
+          "aac(3)-IId",
+          0.9915
+        ],
+        [
+          "WP_063840273.1",
+          "nan",
+          0.8863
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_000186237.1",
+      "ky_hieu": "cat",
+      "n_ecoli": 47,
+      "n_kpneumo": 196,
+      "product": "Chloramphenicol O-acetyltransferase (EC 2.3.1.28) => CatB family",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_001242578.1",
+          "bleO",
+          0.5374
+        ],
+        [
+          "WP_012954666.1",
+          "qnrB",
+          0.5041
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_001281243.1",
+      "ky_hieu": "gyrA",
+      "n_ecoli": 213,
+      "n_kpneumo": 0,
+      "product": "DNA gyrase subunit A (EC 5.99.1.3)",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_001281271.1",
+          "gyrA",
+          0.9942
+        ],
+        [
+          "WP_000052512.1",
+          "msr(E)",
+          0.2797
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_011453054.1",
+      "ky_hieu": "floR",
+      "n_ecoli": 5,
+      "n_kpneumo": 0,
+      "product": "Chloramphenicol/florfenicol resistance, MFS efflux pump => FloR family",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_000214123.1",
+          "floR",
+          0.9998
+        ],
+        [
+          "WP_021038045.1",
+          "floR",
+          0.9997
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_014386481.1",
+      "ky_hieu": "pipB2",
+      "n_ecoli": 4,
+      "n_kpneumo": 57,
+      "product": "Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_012954666.1",
+          "qnrB",
+          0.9972
+        ],
+        [
+          "WP_004193258.1",
+          "nan",
+          0.9962
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_001749994.1",
+      "ky_hieu": "pipB2",
+      "n_ecoli": 2,
+      "n_kpneumo": 94,
+      "product": "Pentapeptide repeat protein QnrB family => Quinolone resistance protein QnrB10",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_012954666.1",
+          "qnrB",
+          0.9976
+        ],
+        [
+          "WP_004193258.1",
+          "nan",
+          0.9955
+        ]
+      ]
+    },
+    {
+      "source_id": "WP_063840321.1",
+      "ky_hieu": "aac(6')-Ib-cr",
+      "n_ecoli": 50,
+      "n_kpneumo": 2,
+      "product": "Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib-cr fluoroquinolone-acetylating",
+      "top_sal_neighbors_150m": [
+        [
+          "WP_003159191.1",
+          "aac(6')-Ib",
+          0.9939
+        ],
+        [
+          "WP_063839878.1",
+          "nan",
+          0.5088
+        ]
+      ]
+    }
+  ],
+  "preds": [
+    {
+      "pred_id": "HAX1",
+      "confidence": 75,
+      "outcome": "truot",
+      "note": "ZS183: ResCA=0.9016, Mean35M=0.7537 vs Shuf=0.7217"
+    },
+    {
+      "pred_id": "HAX2",
+      "confidence": 75,
+      "outcome": "dat",
+      "note": "E. coli sot: 150M=23 vs Lin179=272 (diff=249) & Shuf=116"
+    },
+    {
+      "pred_id": "HAX3",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "E. coli GEN: 150M sot=6 (VME=0.0331) vs Lin179=39"
+    },
+    {
+      "pred_id": "HAX4",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "E. coli FOX (blaEC effect): chac 150M=0.0517 (<0.35) vs Lin179=0.8171 (drop=0.7654)"
+    },
+    {
+      "pred_id": "HAX5",
+      "confidence": 70,
+      "outcome": "truot",
+      "note": "Cov (w_prog_ess): E. coli(6 cells)=0.6682 vs K. pneumo(4 cells)=0.6717 (<0.90)"
+    },
+    {
+      "pred_id": "HAX6",
+      "confidence": 65,
+      "outcome": "dat",
+      "note": "10 cross-genus cells cov: w_prog_ess=0.6696 vs w_unweighted=0.5512; Kish12_med=0.1500"
+    },
+    {
+      "pred_id": "HAX7",
+      "confidence": 65,
+      "outcome": "truot",
+      "note": "Combined cross-genus sot: ESM2_150M=657 (ec=23, kp=634) vs Kmer3=626 (ec=35, kp=591)"
+    },
+    {
+      "pred_id": "HAX8",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "K. pneumo: 150M sot=634 vs Lin179=699; GEN VME=0.1136 (30/264)"
+    },
+    {
+      "pred_id": "HAX9",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "E. coli VME: Non-US=0.0323 vs US=0.0146 (|diff|=0.0177 <=0.10)"
+    },
+    {
+      "pred_id": "HAX10",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "+rule sot: E. coli 15 (vs 150M=23, A=63); K. pneumo 530 (vs 150M=634, A=710)"
+    }
+  ]
+}

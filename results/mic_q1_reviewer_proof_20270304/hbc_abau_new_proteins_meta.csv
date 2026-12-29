@@ -1,0 +1,131 @@
+source_id,ky_hieu,aa_len,n_abau,product
+WP_000116450.1,gyrA,904,31,DNA gyrase subunit A (EC 5.99.1.3)
+WP_000202259.1,parC,739,30,DNA topoisomerase IV subunit A (EC 5.99.1.3)
+WP_000381803.1,ant(2'')-Ia,177,160,Aminoglycoside 2''-nucleotidyltransferase (EC 2.7.7.46) => ANT(2'')-Ia (AadB family)
+WP_000422633.1,aph(3')-VI,259,6,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-III/APH(3')-IV/APH(3')-VI/APH(3')-VII
+WP_000422636.1,aph(3')-VI,259,190,Aminoglycoside 3'-phosphotransferase (EC 2.7.1.95) => APH(3')-III/APH(3')-IV/APH(3')-VI/APH(3')-VII
+WP_000442373.1,dfrB,78,2,hypothetical protein
+WP_000559382.1,pmrB,444,3,Two-component system sensor histidine kinase
+WP_000713530.1,,275,15,"Class D beta-lactamase (EC 3.5.2.6) => OXA-24 family, carbapenem-hydrolyzing"
+WP_000777201.1,fos,135,4,Fosfomycin resistance protein FosA
+WP_000854009.1,,276,4,"Class D beta-lactamase (EC 3.5.2.6) => OXA-134 family, carbapenem-hydrolyzing"
+WP_000854010.1,,276,17,"Class D beta-lactamase (EC 3.5.2.6) => OXA-134 family, carbapenem-hydrolyzing"
+WP_000960976.1,aac(6')-Ian,190,14,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_001021775.1,,274,9,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021776.1,blaOXA,274,6,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021777.1,,274,5,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021778.1,,274,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021779.1,blaOXA,274,32,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021780.1,,274,8,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021781.1,,274,10,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021782.1,blaOXA,274,17,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021783.1,blaOXA,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021784.1,,274,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021785.1,,274,86,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021786.1,blaOXA,274,12,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021788.1,blaOXA,274,10,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021789.1,blaOXA,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021792.1,blaOXA,274,176,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021793.1,,274,54,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001021795.1,blaOXA-33,274,17,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001022756.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001022758.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_001046004.1,blaOXA,273,111,"Class D beta-lactamase (EC 3.5.2.6) => OXA-23 family, carbapenem-hydrolyzing"
+WP_001100753.1,,308,10,"Class A beta-lactamase (EC 3.5.2.6) => PER family, extended-spectrum"
+WP_001109644.1,,183,51,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ia (and related AACs)
+WP_001112624.1,ant(3'')-IIa,262,18,"Aminoglycoside 3''-nucleotidyltransferase, putative"
+WP_001159760.1,blaADC,383,143,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001159761.1,blaADC,388,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211000.1,blaGES,287,2,Class A beta-lactamase (EC 3.5.2.6) => GES family
+WP_001211201.1,blaADC,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211203.1,,383,4,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211205.1,,383,5,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211212.1,blaADC,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211216.1,,383,8,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211217.1,blaADC,383,71,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211218.1,blaADC,383,148,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211219.1,,383,3,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211221.1,,383,4,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211226.1,blaADC,383,10,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211232.1,blaADC,383,14,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211237.1,,383,7,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001211238.1,blaADC,383,23,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_001279062.1,ant(3'')-IIa,262,13,"Aminoglycoside 3''-nucleotidyltransferase, putative"
+WP_001279068.1,ant(3'')-IIa,262,2,"Aminoglycoside 3''-nucleotidyltransferase, putative"
+WP_002002480.1,blaOXA,280,4,"Class D beta-lactamase (EC 3.5.2.6) => OXA-58 family, carbapenem-hydrolyzing"
+WP_002033109.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_002047441.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_002063884.1,aac(3),286,16,"Aminoglycoside N(3)-acetyltransferase (EC 2.3.1.81) => AAC(3)-II,III,IV,VI,VIII,IX,X"
+WP_003112187.1,blaADC,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_004739487.1,blaADC,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_004856455.1,tet(39),395,28,"Tetracycline resistance, MFS efflux pump => Tet(39)"
+WP_005111033.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_005139262.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_005227858.1,,285,1,Class D beta-lactamase (EC 3.5.2.6) => OXA-286 family
+WP_009510932.1,,146,1,"Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ic,f,g,h,j,k,l,r-z"
+WP_012754353.1,,275,10,"Class D beta-lactamase (EC 3.5.2.6) => OXA-24 family, carbapenem-hydrolyzing"
+WP_015589625.1,blaRTG,298,7,"Class A beta-lactamase (EC 3.5.2.6) => CARB/RTG family, carbenicillin-hydrolyzing"
+WP_017480710.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_024160909.1,,421,10,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_024433915.1,blaOXA,274,5,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_029424390.1,blaOXA,274,14,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_029424536.1,,383,6,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_031379793.1,adeS,361,3,Osmosensitive K+ channel histidine kinase KdpD
+WP_031960432.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_031973850.1,,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_031976872.1,,274,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_032007272.1,,273,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-213 family, carbapenem-hydrolyzing"
+WP_032025569.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_032030965.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_032051604.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_032058439.1,blaOXA,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_032490446.1,aadB,177,3,Aminoglycoside 2''-nucleotidyltransferase (EC 2.7.7.46) => ANT(2'')-Ia (AadB family)
+WP_032491181.1,dfrA20,169,2,Dihydrofolate reductase (EC 1.5.1.3)
+WP_032492328.1,,409,17,"Chloramphenicol resistance, MFS efflux pump => CmlA family"
+WP_032495440.1,blaPER,308,4,"Class A beta-lactamase (EC 3.5.2.6) => PER family, extended-spectrum"
+WP_038405930.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_039099030.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_039208445.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_044403015.1,,286,1,Subclass B3 beta-lactamase (EC 3.5.2.6)
+WP_048608579.1,,281,2,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_049581834.1,dfrA45,164,5,Dihydrofolate reductase (EC 1.5.1.3)
+WP_057094079.1,,274,3,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_057691006.1,blaADC,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_057991970.1,blaMCA,390,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063855982.1,,399,85,"Tetracycline resistance, MFS efflux pump => Tet(A)"
+WP_063857786.1,,388,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857798.1,,383,4,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857807.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857808.1,,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857818.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_063857836.1,,298,1,"Class A beta-lactamase (EC 3.5.2.6) => CARB/RTG family, carbenicillin-hydrolyzing"
+WP_063862738.1,,274,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063862743.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063862768.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063862810.1,blaOXA,280,2,"Class D beta-lactamase (EC 3.5.2.6) => OXA-58 family, carbapenem-hydrolyzing"
+WP_063864536.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_063864745.1,blaSPG,285,8,Subclass B3 beta-lactamase (EC 3.5.2.6)
+WP_068981607.1,,385,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981608.1,,383,4,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981611.1,,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981612.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981613.1,,383,6,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981619.1,,383,2,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981620.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981622.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981623.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981625.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981626.1,,383,3,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981627.1,,388,17,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981628.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981629.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981630.1,,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family
+WP_068981631.1,,298,4,"Class A beta-lactamase (EC 3.5.2.6) => CARB/RTG family, carbenicillin-hydrolyzing"
+WP_068981635.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_068981638.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_068981644.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_068981646.1,,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_071593228.1,,419,2,Aminoglycoside N(6')-acetyltransferase (EC 2.3.1.82) => AAC(6')-Ib/AAC(6')-II
+WP_071846263.1,,263,4,Aminoglycoside 3''-nucleotidyltransferase (EC 2.7.7.-) => ANT(3'')-Ia (AadA family)
+WP_122630854.1,blaOXA,274,1,"Class D beta-lactamase (EC 3.5.2.6) => OXA-51 family, carbapenem-hydrolyzing"
+WP_133238964.1,blaADC,383,1,Class C beta-lactamase (EC 3.5.2.6) => ADC family

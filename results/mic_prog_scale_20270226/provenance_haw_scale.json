@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-29 02:26:23 +0700",
+  "models": [
+    "facebook/esm2_t6_8M_UR50D",
+    "facebook/esm2_t30_150M_UR50D"
+  ],
+  "n_proteins": 179,
+  "elapsed_sec": 332.5,
+  "sha256": {
+    "esm2_8m_mean_real.npy": "d1c83425fe53741b3a7681e5964424ffa631d493ec138622c585da637ea7127a",
+    "esm2_8m_mean_shuf.npy": "732caa8ae037690548ef8b6469ee870c0e6a9e9588839adbaf784bfe9a959a72",
+    "esm2_150m_mean_real.npy": "5c1fae28132076c0f37456eb26550a8cc3513fb196e5033cde5fe5b725c69375",
+    "esm2_150m_mean_shuf.npy": "f142b2eb3ad9a4790f8b6a30a179574cf5a81d452233a9765e458c09a977b913"
+  }
+}

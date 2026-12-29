@@ -1,0 +1,254 @@
+{
+  "g0a": {
+    "bilinear": 1.0633370826275097e-08,
+    "res_cross_attn": 1.4169503598226996e-08,
+    "node_gate_resgcn": 7.152913650276815e-09
+  },
+  "p1_zeroshot": {
+    "ESM2_Mean_ChemBERTa": {
+      "zs_all48_auc": 0.9078525641025641,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.9278819887087963,
+      "zs_novelfold_auc": 0.8250000000000001,
+      "all179_mean_drug_auc": 0.9163493181845814,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.9679738562091503,
+        "chloramphenicol": 0.9589430894308943,
+        "sulfisoxazole": 0.7180638722554892,
+        "cefoxitin": 0.9915032679738561,
+        "ciprofloxacin": 0.9893491124260355,
+        "nalidixic acid": 0.8313609467455622,
+        "gentamicin": 0.9572510822510824
+      },
+      "converged": true
+    },
+    "ESM2_ShufSeq_ChemBERTa": {
+      "zs_all48_auc": 0.781784188034188,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.8659624840648333,
+      "zs_novelfold_auc": 0.4551282051282052,
+      "all179_mean_drug_auc": 0.7861854461475871,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.8549019607843137,
+        "chloramphenicol": 0.9060975609756098,
+        "sulfisoxazole": 0.7549900199600798,
+        "cefoxitin": 0.7901960784313725,
+        "ciprofloxacin": 0.7597633136094674,
+        "nalidixic acid": 0.7798816568047339,
+        "gentamicin": 0.6574675324675324
+      },
+      "converged": true
+    },
+    "ESM2_ResCrossAttn": {
+      "zs_all48_auc": 0.9431089743589743,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.9865234019304316,
+      "zs_novelfold_auc": 0.7743589743589744,
+      "all179_mean_drug_auc": 0.9508216093966494,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 1.0,
+        "chloramphenicol": 0.9853658536585366,
+        "sulfisoxazole": 0.9570858283433135,
+        "cefoxitin": 0.9928104575163399,
+        "ciprofloxacin": 0.9822485207100591,
+        "nalidixic acid": 0.9573964497041421,
+        "gentamicin": 0.7808441558441558
+      },
+      "converged": true
+    },
+    "ESM2_ResCrossAttn_ShufSeq": {
+      "zs_all48_auc": 0.893028846153846,
+      "zs_all48_pos": 24,
+      "zs_all48_n": 336,
+      "zs_homolog_auc": 0.9668548533964669,
+      "zs_novelfold_auc": 0.6205128205128205,
+      "all179_mean_drug_auc": 0.9009797595590457,
+      "per_drug_auc": {
+        "amoxicillin/clavulanic acid": 0.9372549019607843,
+        "chloramphenicol": 0.95,
+        "sulfisoxazole": 0.8822355289421158,
+        "cefoxitin": 0.9522875816993465,
+        "ciprofloxacin": 0.9639053254437869,
+        "nalidixic acid": 0.942603550295858,
+        "gentamicin": 0.6785714285714285
+      },
+      "converged": true
+    }
+  },
+  "cmy_attention": [
+    {
+      "drug": "cefoxitin",
+      "source_id": "WP_000976514.1",
+      "total_score": 8.0772,
+      "L_p": 381,
+      "window_aa_frac": 0.105,
+      "window_attn_mass": 0.0714,
+      "enrichment": 0.6803,
+      "motifs": [
+        {
+          "motif": "SVSK",
+          "aa_1idx": "84-87"
+        },
+        {
+          "motif": "YAN",
+          "aa_1idx": "170-172"
+        },
+        {
+          "motif": "KTG",
+          "aa_1idx": "335-337"
+        }
+      ],
+      "top_residues": [
+        {
+          "aa_1idx": 32,
+          "aa": "V",
+          "attn": 0.02926,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 143,
+          "aa": "D",
+          "attn": 0.02721,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 247,
+          "aa": "V",
+          "attn": 0.02526,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 349,
+          "aa": "V",
+          "attn": 0.02405,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 346,
+          "aa": "V",
+          "attn": 0.02309,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 190,
+          "aa": "Y",
+          "attn": 0.02283,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 109,
+          "aa": "V",
+          "attn": 0.02199,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 50,
+          "aa": "V",
+          "attn": 0.02095,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 254,
+          "aa": "V",
+          "attn": 0.01969,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 144,
+          "aa": "D",
+          "attn": 0.01793,
+          "in_motif_win": false
+        }
+      ]
+    },
+    {
+      "drug": "amoxicillin/clavulanic acid",
+      "source_id": "WP_000976514.1",
+      "total_score": 8.4615,
+      "L_p": 381,
+      "window_aa_frac": 0.105,
+      "window_attn_mass": 0.333,
+      "enrichment": 3.1718,
+      "motifs": [
+        {
+          "motif": "SVSK",
+          "aa_1idx": "84-87"
+        },
+        {
+          "motif": "YAN",
+          "aa_1idx": "170-172"
+        },
+        {
+          "motif": "KTG",
+          "aa_1idx": "335-337"
+        }
+      ],
+      "top_residues": [
+        {
+          "aa_1idx": 81,
+          "aa": "E",
+          "attn": 0.08982,
+          "in_motif_win": true
+        },
+        {
+          "aa_1idx": 83,
+          "aa": "G",
+          "attn": 0.04466,
+          "in_motif_win": true
+        },
+        {
+          "aa_1idx": 58,
+          "aa": "P",
+          "attn": 0.03324,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 102,
+          "aa": "E",
+          "attn": 0.01791,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 86,
+          "aa": "S",
+          "attn": 0.01782,
+          "in_motif_win": true
+        },
+        {
+          "aa_1idx": 107,
+          "aa": "D",
+          "attn": 0.01678,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 80,
+          "aa": "F",
+          "attn": 0.01479,
+          "in_motif_win": true
+        },
+        {
+          "aa_1idx": 210,
+          "aa": "T",
+          "attn": 0.01384,
+          "in_motif_win": false
+        },
+        {
+          "aa_1idx": 338,
+          "aa": "S",
+          "attn": 0.01323,
+          "in_motif_win": true
+        },
+        {
+          "aa_1idx": 170,
+          "aa": "Y",
+          "attn": 0.01251,
+          "in_motif_win": true
+        }
+      ]
+    }
+  ],
+  "elapsed_sec": 2494.0
+}

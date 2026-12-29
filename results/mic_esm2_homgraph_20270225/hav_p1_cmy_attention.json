@@ -1,0 +1,427 @@
+[
+  {
+    "drug": "cefoxitin",
+    "source_id": "WP_000976514.1",
+    "total_score": 8.0772,
+    "L_p": 381,
+    "window_aa_frac": 0.105,
+    "window_attn_mass": 0.0714,
+    "enrichment": 0.6803,
+    "motifs": [
+      {
+        "motif": "SVSK",
+        "aa_1idx": "84-87"
+      },
+      {
+        "motif": "YAN",
+        "aa_1idx": "170-172"
+      },
+      {
+        "motif": "KTG",
+        "aa_1idx": "335-337"
+      }
+    ],
+    "top_residues": [
+      {
+        "aa_1idx": 32,
+        "aa": "V",
+        "attn": 0.02926,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 143,
+        "aa": "D",
+        "attn": 0.02721,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 247,
+        "aa": "V",
+        "attn": 0.02526,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 349,
+        "aa": "V",
+        "attn": 0.02405,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 346,
+        "aa": "V",
+        "attn": 0.02309,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 190,
+        "aa": "Y",
+        "attn": 0.02283,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 109,
+        "aa": "V",
+        "attn": 0.02199,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 50,
+        "aa": "V",
+        "attn": 0.02095,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 254,
+        "aa": "V",
+        "attn": 0.01969,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 144,
+        "aa": "D",
+        "attn": 0.01793,
+        "in_motif_win": false
+      }
+    ]
+  },
+  {
+    "drug": "amoxicillin/clavulanic acid",
+    "source_id": "WP_000976514.1",
+    "total_score": 8.4615,
+    "L_p": 381,
+    "window_aa_frac": 0.105,
+    "window_attn_mass": 0.333,
+    "enrichment": 3.1718,
+    "motifs": [
+      {
+        "motif": "SVSK",
+        "aa_1idx": "84-87"
+      },
+      {
+        "motif": "YAN",
+        "aa_1idx": "170-172"
+      },
+      {
+        "motif": "KTG",
+        "aa_1idx": "335-337"
+      }
+    ],
+    "top_residues": [
+      {
+        "aa_1idx": 81,
+        "aa": "E",
+        "attn": 0.08982,
+        "in_motif_win": true
+      },
+      {
+        "aa_1idx": 83,
+        "aa": "G",
+        "attn": 0.04466,
+        "in_motif_win": true
+      },
+      {
+        "aa_1idx": 58,
+        "aa": "P",
+        "attn": 0.03324,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 102,
+        "aa": "E",
+        "attn": 0.01791,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 86,
+        "aa": "S",
+        "attn": 0.01782,
+        "in_motif_win": true
+      },
+      {
+        "aa_1idx": 107,
+        "aa": "D",
+        "attn": 0.01678,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 80,
+        "aa": "F",
+        "attn": 0.01479,
+        "in_motif_win": true
+      },
+      {
+        "aa_1idx": 210,
+        "aa": "T",
+        "attn": 0.01384,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 338,
+        "aa": "S",
+        "attn": 0.01323,
+        "in_motif_win": true
+      },
+      {
+        "aa_1idx": 170,
+        "aa": "Y",
+        "attn": 0.01251,
+        "in_motif_win": true
+      }
+    ]
+  },
+  {
+    "drug": "chloramphenicol",
+    "source_id": "WP_000976514.1",
+    "total_score": -0.6255,
+    "L_p": 381,
+    "window_aa_frac": 0.105,
+    "window_attn_mass": 0.0303,
+    "enrichment": 0.289,
+    "motifs": [
+      {
+        "motif": "SVSK",
+        "aa_1idx": "84-87"
+      },
+      {
+        "motif": "YAN",
+        "aa_1idx": "170-172"
+      },
+      {
+        "motif": "KTG",
+        "aa_1idx": "335-337"
+      }
+    ],
+    "top_residues": [
+      {
+        "aa_1idx": 199,
+        "aa": "L",
+        "attn": 0.07823,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 24,
+        "aa": "T",
+        "attn": 0.06711,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 110,
+        "aa": "T",
+        "attn": 0.0418,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 147,
+        "aa": "D",
+        "attn": 0.03327,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 105,
+        "aa": "L",
+        "attn": 0.03213,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 13,
+        "aa": "T",
+        "attn": 0.02823,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 10,
+        "aa": "L",
+        "attn": 0.02494,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 70,
+        "aa": "N",
+        "attn": 0.0221,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 117,
+        "aa": "T",
+        "attn": 0.02141,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 106,
+        "aa": "S",
+        "attn": 0.02017,
+        "in_motif_win": false
+      }
+    ]
+  },
+  {
+    "drug": "sulfisoxazole",
+    "source_id": "WP_000976514.1",
+    "total_score": -0.1771,
+    "L_p": 381,
+    "window_aa_frac": 0.105,
+    "window_attn_mass": 0.0093,
+    "enrichment": 0.0887,
+    "motifs": [
+      {
+        "motif": "SVSK",
+        "aa_1idx": "84-87"
+      },
+      {
+        "motif": "YAN",
+        "aa_1idx": "170-172"
+      },
+      {
+        "motif": "KTG",
+        "aa_1idx": "335-337"
+      }
+    ],
+    "top_residues": [
+      {
+        "aa_1idx": 9,
+        "aa": "A",
+        "attn": 0.04819,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 8,
+        "aa": "C",
+        "attn": 0.04175,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 260,
+        "aa": "A",
+        "attn": 0.02688,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 325,
+        "aa": "A",
+        "attn": 0.02642,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 7,
+        "aa": "C",
+        "attn": 0.02402,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 10,
+        "aa": "L",
+        "attn": 0.02158,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 300,
+        "aa": "A",
+        "attn": 0.02138,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 328,
+        "aa": "V",
+        "attn": 0.02126,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 319,
+        "aa": "V",
+        "attn": 0.02097,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 321,
+        "aa": "V",
+        "attn": 0.01571,
+        "in_motif_win": false
+      }
+    ]
+  },
+  {
+    "drug": "gentamicin",
+    "source_id": "WP_000976514.1",
+    "total_score": 0.5926,
+    "L_p": 381,
+    "window_aa_frac": 0.105,
+    "window_attn_mass": 0.0081,
+    "enrichment": 0.0769,
+    "motifs": [
+      {
+        "motif": "SVSK",
+        "aa_1idx": "84-87"
+      },
+      {
+        "motif": "YAN",
+        "aa_1idx": "170-172"
+      },
+      {
+        "motif": "KTG",
+        "aa_1idx": "335-337"
+      }
+    ],
+    "top_residues": [
+      {
+        "aa_1idx": 300,
+        "aa": "A",
+        "attn": 0.07663,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 275,
+        "aa": "A",
+        "attn": 0.06262,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 312,
+        "aa": "A",
+        "attn": 0.0476,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 9,
+        "aa": "A",
+        "attn": 0.04099,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 3,
+        "aa": "K",
+        "attn": 0.03854,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 1,
+        "aa": "M",
+        "attn": 0.0384,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 325,
+        "aa": "A",
+        "attn": 0.03267,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 2,
+        "aa": "M",
+        "attn": 0.03034,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 260,
+        "aa": "A",
+        "attn": 0.0254,
+        "in_motif_win": false
+      },
+      {
+        "aa_1idx": 318,
+        "aa": "A",
+        "attn": 0.02322,
+        "in_motif_win": false
+      }
+    ]
+  }
+]

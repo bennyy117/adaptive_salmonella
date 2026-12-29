@@ -1,0 +1,501 @@
+genome_id,genome_name,taxon_id,species,serovar,mlst,biosample_accession,isolation_country,geographic_group,collection_year,isolation_source,host_name,genome_status,antimicrobial_resistance_evidence,n_drugs,dup_bs
+287.12764,Pseudomonas aeruginosa strain PAER_1,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649233,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12765,Pseudomonas aeruginosa strain PAER_2,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649234,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12766,Pseudomonas aeruginosa strain PAER_3,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649235,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12767,Pseudomonas aeruginosa strain PAER_4,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649236,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12768,Pseudomonas aeruginosa strain PAER_5,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649237,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12769,Pseudomonas aeruginosa strain PAER_6,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649238,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12770,Pseudomonas aeruginosa strain PAER_7,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649239,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12771,Pseudomonas aeruginosa strain PAER_8,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649240,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.12772,Pseudomonas aeruginosa strain PAER_9,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN12649241,USA,,,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.2972,Pseudomonas aeruginosa strain AR_0103,287,Pseudomonas aeruginosa,,MLST.paeruginosa.964,SAMN04014944,,,,,,WGS,AMR Panel,6,False
+287.2973,Pseudomonas aeruginosa strain AR_0092,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04014933,,,,,,Complete,AMR Panel,6,False
+287.2975,Pseudomonas aeruginosa strain AR_0100,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04014941,,,,,,WGS,AMR Panel,6,False
+287.2976,Pseudomonas aeruginosa strain AR_0105,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04014946,,,,,,WGS,AMR Panel,6,False
+287.2977,Pseudomonas aeruginosa strain AR_0054,287,Pseudomonas aeruginosa,,MLST.paeruginosa.654,SAMN04014895,,,,,,WGS,AMR Panel,6,False
+287.2978,Pseudomonas aeruginosa strain AR_0064,287,Pseudomonas aeruginosa,,MLST.paeruginosa.277,SAMN04014905,,,,,,WGS,AMR Panel,6,False
+287.2979,Pseudomonas aeruginosa strain AR_0094,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN04014935,,,,,,WGS,AMR Panel,6,False
+287.2980,Pseudomonas aeruginosa strain AR_0108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04014949,,,,,,WGS,AMR Panel,6,False
+287.34447,Pseudomonas aeruginosa JBABADF-19-0256,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00497498,Japan,,,,"Human, Homo sapiens",WGS,Computational Method,6,False
+287.49042,Pseudomonas aeruginosa JBABADF-19-0199,287,Pseudomonas aeruginosa,,MLST.paeruginosa.671,SAMD00658269,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49043,Pseudomonas aeruginosa JBABADF-19-0201,287,Pseudomonas aeruginosa,,MLST.paeruginosa.308,SAMD00658270,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49044,Pseudomonas aeruginosa JBABADF-19-0204,287,Pseudomonas aeruginosa,,MLST.paeruginosa.447,SAMD00658271,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49046,Pseudomonas aeruginosa JBABADF-19-0224,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658273,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49047,Pseudomonas aeruginosa JBABADF-19-0235,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2105,SAMD00658275,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49048,Pseudomonas aeruginosa JBABADF-19-0228,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658274,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49049,Pseudomonas aeruginosa JBABADF-19-0243,287,Pseudomonas aeruginosa,,MLST.paeruginosa.207,SAMD00658276,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49050,Pseudomonas aeruginosa JBABADF-19-0250,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658278,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49053,Pseudomonas aeruginosa JBABADI-19-0033,287,Pseudomonas aeruginosa,,MLST.paeruginosa.389,SAMD00658282,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49054,Pseudomonas aeruginosa JBABADF-19-0257,287,Pseudomonas aeruginosa,,MLST.paeruginosa.671,SAMD00658280,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49055,Pseudomonas aeruginosa JBABADI-19-0039,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3539,SAMD00658283,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49056,Pseudomonas aeruginosa JBABADI-19-0069,287,Pseudomonas aeruginosa,,MLST.paeruginosa.829,SAMD00658285,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49057,Pseudomonas aeruginosa JBABADI-19-0046,287,Pseudomonas aeruginosa,,MLST.paeruginosa.829,SAMD00658284,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49058,Pseudomonas aeruginosa JBABADI-19-0072,287,Pseudomonas aeruginosa,,MLST.paeruginosa.829,SAMD00658286,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49060,Pseudomonas aeruginosa JBABADI-19-0081,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658287,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49061,Pseudomonas aeruginosa JBABADI-19-0112,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658290,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49063,Pseudomonas aeruginosa JBABADI-19-0113,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658291,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49064,Pseudomonas aeruginosa JBABAGH-19-0187,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658292,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49065,Pseudomonas aeruginosa JBABAGH-19-0188,287,Pseudomonas aeruginosa,,MLST.paeruginosa.298,SAMD00658293,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49066,Pseudomonas aeruginosa JBABAGH-19-0196,287,Pseudomonas aeruginosa,,MLST.paeruginosa.298,SAMD00658294,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49068,Pseudomonas aeruginosa JBABAGH-19-0221,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658296,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49069,Pseudomonas aeruginosa JBABAIF-19-0066,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658298,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49070,Pseudomonas aeruginosa JBABAIF-19-0064,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658297,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49072,Pseudomonas aeruginosa JBAGABE-19-0108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.175,SAMD00658302,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49074,Pseudomonas aeruginosa JBAGABE-19-0107,287,Pseudomonas aeruginosa,,MLST.paeruginosa.175,SAMD00658301,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49075,Pseudomonas aeruginosa JBAIAAD-19-0097,287,Pseudomonas aeruginosa,,MLST.paeruginosa.377,SAMD00658304,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49077,Pseudomonas aeruginosa JBBAAAE-19-0038,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658306,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49078,Pseudomonas aeruginosa JBBBAAH-19-0175,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1027,SAMD00658307,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49079,Pseudomonas aeruginosa JBBBAAH-19-0176,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658308,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49080,Pseudomonas aeruginosa JBBBAAI-19-0061,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658309,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49081,Pseudomonas aeruginosa JBBBAAI-19-0063,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658310,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49082,Pseudomonas aeruginosa JBBBAAI-19-0071,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658311,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49083,Pseudomonas aeruginosa JBBBAAI-19-0079,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658312,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49084,Pseudomonas aeruginosa JBBBABI-19-0175,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658313,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49085,Pseudomonas aeruginosa JBBBABI-19-0192,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658314,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49086,Pseudomonas aeruginosa JBBBACD-19-0142,287,Pseudomonas aeruginosa,,MLST.paeruginosa.480,SAMD00658315,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49087,Pseudomonas aeruginosa JBBBACD-19-0143,287,Pseudomonas aeruginosa,,MLST.paeruginosa.254,SAMD00658316,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49088,Pseudomonas aeruginosa JBBBACD-19-0145,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658317,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49089,Pseudomonas aeruginosa JBBBACD-19-0154,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658318,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49091,Pseudomonas aeruginosa JBBBACD-19-0169,287,Pseudomonas aeruginosa,,MLST.paeruginosa.499,SAMD00658320,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49092,Pseudomonas aeruginosa JBBBACD-19-0170,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658321,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49093,Pseudomonas aeruginosa JBBBACD-19-0171,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1123,SAMD00658322,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49094,Pseudomonas aeruginosa JBBBACD-19-0178,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1123,SAMD00658324,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49095,Pseudomonas aeruginosa JBBBACD-19-0179,287,Pseudomonas aeruginosa,,MLST.paeruginosa.266,SAMD00658325,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49096,Pseudomonas aeruginosa JBBBACD-19-0181,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1123,SAMD00658326,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49097,Pseudomonas aeruginosa JBBBACD-19-0172,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1123,SAMD00658323,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49098,Pseudomonas aeruginosa JBBBACD-19-0182,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658327,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49099,Pseudomonas aeruginosa JBBBACD-19-0184,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658328,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49100,Pseudomonas aeruginosa JBBCADC-19-0119,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1655,SAMD00658330,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49101,Pseudomonas aeruginosa JBBCADC-19-0117,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1027,SAMD00658329,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49102,Pseudomonas aeruginosa JBBCADC-19-0126,287,Pseudomonas aeruginosa,,MLST.paeruginosa.447,SAMD00658331,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49103,Pseudomonas aeruginosa JBBCADC-19-0127,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658332,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49104,Pseudomonas aeruginosa JBBCADC-19-0129,287,Pseudomonas aeruginosa,,MLST.paeruginosa.611,SAMD00658333,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49105,Pseudomonas aeruginosa JBBCADC-19-0136,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1027,SAMD00658334,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49106,Pseudomonas aeruginosa JBBCADC-19-0137,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1027,SAMD00658335,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49108,Pseudomonas aeruginosa JBBCADC-19-0150,287,Pseudomonas aeruginosa,,MLST.paeruginosa.485,SAMD00658339,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49109,Pseudomonas aeruginosa JBBCADC-19-0151,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658340,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49110,Pseudomonas aeruginosa JBBCADC-19-0143,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1123,SAMD00658337,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49111,Pseudomonas aeruginosa JBBCADC-19-0148,287,Pseudomonas aeruginosa,,MLST.paeruginosa.377,SAMD00658338,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49112,Pseudomonas aeruginosa JBBCADC-19-0161,287,Pseudomonas aeruginosa,,MLST.paeruginosa.313,SAMD00658341,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49113,Pseudomonas aeruginosa JBBCADC-19-0165,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1415,SAMD00658342,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49116,Pseudomonas aeruginosa JBBDAAF-19-0083,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658346,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49117,Pseudomonas aeruginosa JBBDAAF-19-0086,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658347,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49118,Pseudomonas aeruginosa JBBDAAF-19-0089,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658348,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49119,Pseudomonas aeruginosa JBBDAAF-19-0118,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658349,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49120,Pseudomonas aeruginosa JBBDAAF-19-0123,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658350,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49121,Pseudomonas aeruginosa JBBDAAF-19-0126,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2414,SAMD00658351,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49122,Pseudomonas aeruginosa JBBDAAF-19-0133,287,Pseudomonas aeruginosa,,MLST.paeruginosa.108,SAMD00658354,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49123,Pseudomonas aeruginosa JBBDAAF-19-0127,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658352,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49124,Pseudomonas aeruginosa JBBDAAF-19-0131,287,Pseudomonas aeruginosa,,MLST.paeruginosa.273,SAMD00658353,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49125,Pseudomonas aeruginosa JBBDAAF-19-0135,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658355,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49126,Pseudomonas aeruginosa JBBDAAF-19-0143,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658356,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49127,Pseudomonas aeruginosa JBBDAAF-19-0144,287,Pseudomonas aeruginosa,,MLST.paeruginosa.273,SAMD00658357,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49129,Pseudomonas aeruginosa JBBDAAF-19-0146,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2126,SAMD00658359,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49131,Pseudomonas aeruginosa JBBDAAF-19-0148,287,Pseudomonas aeruginosa,,MLST.paeruginosa.273,SAMD00658361,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49134,Pseudomonas aeruginosa JBBDABE-19-0139,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658364,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49135,Pseudomonas aeruginosa JBBDABE-19-0144,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658365,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49136,Pseudomonas aeruginosa JBBDABE-19-0163,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658366,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49137,Pseudomonas aeruginosa JBBDABE-19-0166,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658367,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49138,Pseudomonas aeruginosa JBBDABE-19-0170,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658368,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49139,Pseudomonas aeruginosa JBBDABE-19-0174,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658369,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49140,Pseudomonas aeruginosa JBBDABE-19-0176,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658370,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49141,Pseudomonas aeruginosa JBBDABE-19-0180,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658371,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49143,Pseudomonas aeruginosa JBBDAFG-19-0270,287,Pseudomonas aeruginosa,,MLST.paeruginosa.360,SAMD00658373,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49144,Pseudomonas aeruginosa JBBDAFG-19-0271,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2952,SAMD00658374,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49145,Pseudomonas aeruginosa JBBDAFG-19-0272,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2596,SAMD00658375,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49146,Pseudomonas aeruginosa JBBDAFG-19-0278,287,Pseudomonas aeruginosa,,MLST.paeruginosa.360,SAMD00658377,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49147,Pseudomonas aeruginosa JBBDAFG-19-0292,287,Pseudomonas aeruginosa,,MLST.paeruginosa.360,SAMD00658378,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49148,Pseudomonas aeruginosa JBBDAFG-19-0277,287,Pseudomonas aeruginosa,,MLST.paeruginosa.298,SAMD00658376,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49149,Pseudomonas aeruginosa JBBDAFH-19-0252,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658379,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49150,Pseudomonas aeruginosa JBBDAFH-19-0254,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658380,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49152,Pseudomonas aeruginosa JBBDAFH-19-0299,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2689,SAMD00658382,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49154,Pseudomonas aeruginosa JBBDAJA-19-0124,287,Pseudomonas aeruginosa,,MLST.paeruginosa.275,SAMD00658384,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49155,Pseudomonas aeruginosa JBBDAJA-19-0125,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658385,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49156,Pseudomonas aeruginosa JBBDAJA-19-0126,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658386,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49157,Pseudomonas aeruginosa JBBDAJB-19-0079,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658387,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49159,Pseudomonas aeruginosa JBBEABG-19-0033,287,Pseudomonas aeruginosa,,MLST.paeruginosa.508,SAMD00658389,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49163,Pseudomonas aeruginosa JBBEABG-19-0047,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658393,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49164,Pseudomonas aeruginosa JBBEABG-19-0049,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658394,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49165,Pseudomonas aeruginosa JBBEADE-19-0184,287,Pseudomonas aeruginosa,,MLST.paeruginosa.245,SAMD00658395,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49166,Pseudomonas aeruginosa JBBEADE-19-0193,287,Pseudomonas aeruginosa,,MLST.paeruginosa.245,SAMD00658396,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49167,Pseudomonas aeruginosa JBBEADE-19-0248,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658397,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49168,Pseudomonas aeruginosa JBBEADE-19-0254,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658398,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49169,Pseudomonas aeruginosa JBBEADE-19-0258,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658399,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49170,Pseudomonas aeruginosa JBBEADE-19-0260,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658400,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49171,Pseudomonas aeruginosa JBBEADE-19-0277,287,Pseudomonas aeruginosa,,MLST.paeruginosa.309,SAMD00658401,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49172,Pseudomonas aeruginosa JBBEADF-19-0331,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1416,SAMD00658402,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49173,Pseudomonas aeruginosa JBBEADF-19-0333,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1416,SAMD00658403,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49174,Pseudomonas aeruginosa JBBEADI-19-0069,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2038,SAMD00658405,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49175,Pseudomonas aeruginosa JBBEADF-19-0336,287,Pseudomonas aeruginosa,,MLST.paeruginosa.242,SAMD00658404,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49176,Pseudomonas aeruginosa JBBEADI-19-0073,287,Pseudomonas aeruginosa,,MLST.paeruginosa.309,SAMD00658406,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49177,Pseudomonas aeruginosa JBBEADI-19-0075,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658407,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49178,Pseudomonas aeruginosa JBBEADI-19-0076,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658408,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49179,Pseudomonas aeruginosa JBBEADI-19-0078,287,Pseudomonas aeruginosa,,MLST.paeruginosa.308,SAMD00658409,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49180,Pseudomonas aeruginosa JBBEADI-19-0080,287,Pseudomonas aeruginosa,,MLST.paeruginosa.16,SAMD00658410,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49181,Pseudomonas aeruginosa JBBFABC-19-0060,287,Pseudomonas aeruginosa,,MLST.paeruginosa.428,SAMD00658411,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49182,Pseudomonas aeruginosa JBBFABC-19-0062,287,Pseudomonas aeruginosa,,MLST.paeruginosa.164,SAMD00658412,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49183,Pseudomonas aeruginosa JBBFABC-19-0085,287,Pseudomonas aeruginosa,,MLST.paeruginosa.164,SAMD00658413,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49184,Pseudomonas aeruginosa JBBFABC-19-0090,287,Pseudomonas aeruginosa,,MLST.paeruginosa.708,SAMD00658415,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49185,Pseudomonas aeruginosa JBBFABC-19-0091,287,Pseudomonas aeruginosa,,MLST.paeruginosa.258,SAMD00658416,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49186,Pseudomonas aeruginosa JBBGAAF-19-0125,287,Pseudomonas aeruginosa,,MLST.paeruginosa.569,SAMD00658418,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49187,Pseudomonas aeruginosa JBBFABG-19-0165,287,Pseudomonas aeruginosa,,MLST.paeruginosa.207,SAMD00658417,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49188,Pseudomonas aeruginosa JBBGAAF-19-0128,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658419,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49189,Pseudomonas aeruginosa JBBHABC-19-0057,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658420,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49190,Pseudomonas aeruginosa JBBHABC-19-0058,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658421,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49191,Pseudomonas aeruginosa JBBHABC-19-0059,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2633,SAMD00658422,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49193,Pseudomonas aeruginosa JBCAAAI-19-0100,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658424,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49194,Pseudomonas aeruginosa JBCAAAI-19-0101,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658425,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49195,Pseudomonas aeruginosa JBCAAAI-19-0102,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1064,SAMD00658426,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49196,Pseudomonas aeruginosa JBCAADB-19-0058,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658427,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49197,Pseudomonas aeruginosa JBCAADB-19-0061,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658428,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49198,Pseudomonas aeruginosa JBCAADB-19-0064,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658429,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49199,Pseudomonas aeruginosa JBCAADB-19-0065,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658430,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49200,Pseudomonas aeruginosa JBCAADB-19-0066,287,Pseudomonas aeruginosa,,MLST.paeruginosa.167,SAMD00658431,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49201,Pseudomonas aeruginosa JBCAADB-19-0067,287,Pseudomonas aeruginosa,,MLST.paeruginosa.167,SAMD00658432,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49202,Pseudomonas aeruginosa JBCAADB-19-0070,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658433,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49203,Pseudomonas aeruginosa JBCAADB-19-0077,287,Pseudomonas aeruginosa,,MLST.paeruginosa.167,SAMD00658434,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49204,Pseudomonas aeruginosa JBCAADB-19-0081,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658435,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49205,Pseudomonas aeruginosa JBCAADB-19-0082,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658436,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49206,Pseudomonas aeruginosa JBCAADB-19-0083,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658437,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49207,Pseudomonas aeruginosa JBCAADB-19-0084,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658438,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49208,Pseudomonas aeruginosa JBCAADB-19-0085,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658439,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49209,Pseudomonas aeruginosa JBCAADB-19-0086,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMD00658440,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49210,Pseudomonas aeruginosa JBCAADB-19-0088,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658441,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49211,Pseudomonas aeruginosa JBCAADB-19-0089,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658442,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49212,Pseudomonas aeruginosa JBCAADB-19-0090,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658443,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49214,Pseudomonas aeruginosa JBCAADB-19-0092,287,Pseudomonas aeruginosa,,MLST.paeruginosa.167,SAMD00658445,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49215,Pseudomonas aeruginosa JBCBAAC-19-0097,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658446,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49216,Pseudomonas aeruginosa JBCBAAC-19-0101,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658447,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49217,Pseudomonas aeruginosa JBCBAAD-19-0051,287,Pseudomonas aeruginosa,,MLST.paeruginosa.314,SAMD00658448,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49218,Pseudomonas aeruginosa JBCBAAD-19-0105,287,Pseudomonas aeruginosa,,MLST.paeruginosa.277,SAMD00658449,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49219,Pseudomonas aeruginosa JBCBAAD-19-0107,287,Pseudomonas aeruginosa,,MLST.paeruginosa.266,SAMD00658450,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49220,Pseudomonas aeruginosa JBCBAAJ-19-0112,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658451,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49221,Pseudomonas aeruginosa JBCBAAJ-19-0113,287,Pseudomonas aeruginosa,,MLST.paeruginosa.779,SAMD00658452,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49222,Pseudomonas aeruginosa JBCBAAJ-19-0114,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658453,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49223,Pseudomonas aeruginosa JBCBAAJ-19-0115,287,Pseudomonas aeruginosa,,MLST.paeruginosa.242,SAMD00658454,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49224,Pseudomonas aeruginosa JBCBAAJ-19-0120,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658455,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49226,Pseudomonas aeruginosa JBCCABB-19-0100,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658457,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49227,Pseudomonas aeruginosa JBCCABB-19-0110,287,Pseudomonas aeruginosa,,MLST.paeruginosa.671,SAMD00658458,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49228,Pseudomonas aeruginosa JBCDAAB-19-0208,287,Pseudomonas aeruginosa,,MLST.paeruginosa.385,SAMD00658459,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49229,Pseudomonas aeruginosa JBCDAAB-19-0211,287,Pseudomonas aeruginosa,,MLST.paeruginosa.385,SAMD00658460,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49230,Pseudomonas aeruginosa JBCDAAB-19-0236,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658462,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49231,Pseudomonas aeruginosa JBCDAAB-19-0212,287,Pseudomonas aeruginosa,,MLST.paeruginosa.385,SAMD00658461,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49232,Pseudomonas aeruginosa JBCDAAB-19-0249,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658464,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49233,Pseudomonas aeruginosa JBCDAAB-19-0265,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658465,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49234,Pseudomonas aeruginosa JBCDAAB-19-0248,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2620,SAMD00658463,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49235,Pseudomonas aeruginosa JBCDAAB-19-0290,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658466,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49236,Pseudomonas aeruginosa JBCDAAB-19-0291,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658467,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49237,Pseudomonas aeruginosa JBCDAAB-19-0309,287,Pseudomonas aeruginosa,,MLST.paeruginosa.514,SAMD00658468,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49238,Pseudomonas aeruginosa JBCDAAB-19-0313,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658469,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49239,Pseudomonas aeruginosa JBCDAAB-19-0317,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658470,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49240,Pseudomonas aeruginosa JBCDABA-19-0272,287,Pseudomonas aeruginosa,,MLST.paeruginosa.266,SAMD00658471,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49241,Pseudomonas aeruginosa JBCDACH-19-0071,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658473,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49245,Pseudomonas aeruginosa JBCDADA-19-0225,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3970,SAMD00658476,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49246,Pseudomonas aeruginosa JBCDADA-19-0227,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658477,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49247,Pseudomonas aeruginosa JBCDAGC-19-0029,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658478,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49248,Pseudomonas aeruginosa JBCGACB-19-0255,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658479,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49249,Pseudomonas aeruginosa JBCGACB-19-0256,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658480,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49251,Pseudomonas aeruginosa JBCGACB-19-0258,287,Pseudomonas aeruginosa,,MLST.paeruginosa.308,SAMD00658482,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49253,Pseudomonas aeruginosa JBCGACB-19-0260,287,Pseudomonas aeruginosa,,MLST.paeruginosa.395,SAMD00658483,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49254,Pseudomonas aeruginosa JBCHAAB-19-0103,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658485,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49255,Pseudomonas aeruginosa JBCHAAB-19-0105,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2735,SAMD00658486,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49256,Pseudomonas aeruginosa JBCHAAB-19-0107,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658487,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49257,Pseudomonas aeruginosa JBCHAAB-19-0108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658488,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49258,Pseudomonas aeruginosa JBCHAAB-19-0109,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2406,SAMD00658489,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49259,Pseudomonas aeruginosa JBCHAAB-19-0110,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658490,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49260,Pseudomonas aeruginosa JBCHAAB-19-0111,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658491,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49261,Pseudomonas aeruginosa JBCHAAB-19-0112,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658492,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49262,Pseudomonas aeruginosa JBCHAAB-19-0115,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2406,SAMD00658493,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49263,Pseudomonas aeruginosa JBCHAAB-19-0116,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658494,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49264,Pseudomonas aeruginosa JBCHACA-19-0097,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMD00658495,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49265,Pseudomonas aeruginosa JBCHAEA-19-0228,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658496,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49266,Pseudomonas aeruginosa JBCHAEA-19-0237,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658497,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49268,Pseudomonas aeruginosa JBCHAEA-19-0244,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658499,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49269,Pseudomonas aeruginosa JBCHAEA-19-0248,287,Pseudomonas aeruginosa,,MLST.paeruginosa.303,SAMD00658500,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49270,Pseudomonas aeruginosa JBCHAEJ-19-0101,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658501,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49271,Pseudomonas aeruginosa JBCHAEJ-19-0103,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658502,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49272,Pseudomonas aeruginosa JBCHAEJ-19-0106,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658503,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49273,Pseudomonas aeruginosa JBCHAEJ-19-0108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1226,SAMD00658504,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49274,Pseudomonas aeruginosa JBCHAEJ-19-0115,287,Pseudomonas aeruginosa,,MLST.paeruginosa.395,SAMD00658505,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49276,Pseudomonas aeruginosa JBCHAEJ-19-0121,287,Pseudomonas aeruginosa,,MLST.paeruginosa.508,SAMD00658507,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49277,Pseudomonas aeruginosa JBCHAFC-19-0090,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658508,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49278,Pseudomonas aeruginosa JBCHAFC-19-0091,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3889,SAMD00658509,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49279,Pseudomonas aeruginosa JBCHAFC-19-0097,287,Pseudomonas aeruginosa,,MLST.paeruginosa.606,SAMD00658510,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49280,Pseudomonas aeruginosa JBCIAAB-19-0181,287,Pseudomonas aeruginosa,,MLST.paeruginosa.633,SAMD00658511,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49281,Pseudomonas aeruginosa JBCIAAB-19-0186,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658513,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49283,Pseudomonas aeruginosa JBCIAAH-19-0614,287,Pseudomonas aeruginosa,,MLST.paeruginosa.316,SAMD00658514,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49284,Pseudomonas aeruginosa JBCIAAH-19-0616,287,Pseudomonas aeruginosa,,MLST.paeruginosa.455,SAMD00658515,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49286,Pseudomonas aeruginosa JBCIAAH-19-0639,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1756,SAMD00658517,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49287,Pseudomonas aeruginosa JBCIAAH-19-0667,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658518,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49288,Pseudomonas aeruginosa JBCIAAH-19-0672,287,Pseudomonas aeruginosa,,MLST.paeruginosa.316,SAMD00658519,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49290,Pseudomonas aeruginosa JBCIAAH-19-0693,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658521,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49291,Pseudomonas aeruginosa JBCIAAH-19-0711,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658522,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49292,Pseudomonas aeruginosa JBCIAAH-19-0713,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658523,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49293,Pseudomonas aeruginosa JBCIAAH-19-0714,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658524,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49295,Pseudomonas aeruginosa JBCIACA-19-0564,287,Pseudomonas aeruginosa,,MLST.paeruginosa.319,SAMD00658526,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49296,Pseudomonas aeruginosa JBCIACA-19-0565,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658527,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49297,Pseudomonas aeruginosa JBCIACA-19-0568,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658529,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49298,Pseudomonas aeruginosa JBCIACA-19-0605,287,Pseudomonas aeruginosa,,MLST.paeruginosa.275,SAMD00658530,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49299,Pseudomonas aeruginosa JBCIACE-19-0426,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658533,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49300,Pseudomonas aeruginosa JBCIACE-19-0427,287,Pseudomonas aeruginosa,,MLST.paeruginosa.970,SAMD00658534,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49301,Pseudomonas aeruginosa JBCIACE-19-0432,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658535,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49302,Pseudomonas aeruginosa JBCIACA-19-0631,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658531,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49303,Pseudomonas aeruginosa JBCIACE-19-0450,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658536,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49304,Pseudomonas aeruginosa JBCIACE-19-0470,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658537,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49305,Pseudomonas aeruginosa JBCIACE-19-0473,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658538,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49306,Pseudomonas aeruginosa JBCIACE-19-0475,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658539,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49308,Pseudomonas aeruginosa JBCIACE-19-0488,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658541,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49309,Pseudomonas aeruginosa JBCIACE-19-0503,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658542,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49310,Pseudomonas aeruginosa JBCIACE-19-0504,287,Pseudomonas aeruginosa,,MLST.paeruginosa.309,SAMD00658543,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49311,Pseudomonas aeruginosa JBCIACE-19-0512,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658544,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49312,Pseudomonas aeruginosa JBCIACE-19-0526,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2998,SAMD00658545,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49313,Pseudomonas aeruginosa JBCIACE-19-0527,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658546,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49314,Pseudomonas aeruginosa JBCIACE-19-0529,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1811,SAMD00658547,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49315,Pseudomonas aeruginosa JBCIACE-19-0530,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1811,SAMD00658548,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49316,Pseudomonas aeruginosa JBCIACE-19-0537,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658550,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49317,Pseudomonas aeruginosa JBCIAEJ-19-0102,287,Pseudomonas aeruginosa,,MLST.paeruginosa.983,SAMD00658551,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49318,Pseudomonas aeruginosa JBCIACE-19-0531,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658549,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49319,Pseudomonas aeruginosa JBCIAEJ-19-0122,287,Pseudomonas aeruginosa,,MLST.paeruginosa.500,SAMD00658553,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49320,Pseudomonas aeruginosa JBCIAEJ-19-0126,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658554,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49321,Pseudomonas aeruginosa JBCIAEJ-19-0105,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658552,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49322,Pseudomonas aeruginosa JBDAAAB-19-0120,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMD00658555,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49323,Pseudomonas aeruginosa JBDAAAB-19-0160,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658557,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49324,Pseudomonas aeruginosa JBDAAAB-19-0157,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658556,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49325,Pseudomonas aeruginosa JBDAAAB-19-0163,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658558,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49327,Pseudomonas aeruginosa JBDAAAH-19-0059,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1342,SAMD00658560,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49328,Pseudomonas aeruginosa JBDAAAH-19-0062,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658561,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49329,Pseudomonas aeruginosa JBDAAAH-19-0063,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658562,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49330,Pseudomonas aeruginosa JBDAAAH-19-0064,287,Pseudomonas aeruginosa,,MLST.paeruginosa.16,SAMD00658563,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49331,Pseudomonas aeruginosa JBDAAAH-19-0065,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658564,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49332,Pseudomonas aeruginosa JBDBAAB-19-0135,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658565,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49333,Pseudomonas aeruginosa JBDBAAB-19-0136,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMD00658566,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49334,Pseudomonas aeruginosa JBDBAAB-19-0137,287,Pseudomonas aeruginosa,,MLST.paeruginosa.532,SAMD00658567,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49335,Pseudomonas aeruginosa JBDBAAB-19-0141,287,Pseudomonas aeruginosa,,MLST.paeruginosa.207,SAMD00658568,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49336,Pseudomonas aeruginosa JBDBAAB-19-0142,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658569,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49337,Pseudomonas aeruginosa JBDBAAB-19-0144,287,Pseudomonas aeruginosa,,MLST.paeruginosa.207,SAMD00658570,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49338,Pseudomonas aeruginosa JBDBAAB-19-0146,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1480,SAMD00658572,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49339,Pseudomonas aeruginosa JBDBAAB-19-0145,287,Pseudomonas aeruginosa,,MLST.paeruginosa.514,SAMD00658571,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49340,Pseudomonas aeruginosa JBDBAAJ-19-0048,287,Pseudomonas aeruginosa,,MLST.paeruginosa.245,SAMD00658573,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49341,Pseudomonas aeruginosa JBDCAAC-19-0185,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3654,SAMD00658574,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49342,Pseudomonas aeruginosa JBDCAAC-19-0193,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658575,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49343,Pseudomonas aeruginosa JBDCAAC-19-0194,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658576,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49344,Pseudomonas aeruginosa JBDCAAE-19-0481,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658578,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49345,Pseudomonas aeruginosa JBDCAAE-19-0477,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658577,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49346,Pseudomonas aeruginosa JBDCAAE-19-0490,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658580,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49347,Pseudomonas aeruginosa JBDDAAF-19-0360,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658581,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49348,Pseudomonas aeruginosa JBDCAAE-19-0488,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658579,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49349,Pseudomonas aeruginosa JBDDAAF-19-0371,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658582,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49350,Pseudomonas aeruginosa JBDDAAF-19-0395,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658583,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49351,Pseudomonas aeruginosa JBDDAAF-19-0412,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658584,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49352,Pseudomonas aeruginosa JBDDAAF-19-0413,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2061,SAMD00658585,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49356,Pseudomonas aeruginosa JBDEAAB-19-0243,287,Pseudomonas aeruginosa,,MLST.paeruginosa.298,SAMD00658589,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49357,Pseudomonas aeruginosa JBDEAAB-19-0249,287,Pseudomonas aeruginosa,,MLST.paeruginosa.181,SAMD00658590,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49358,Pseudomonas aeruginosa JBDEAAB-19-0250,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658591,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49359,Pseudomonas aeruginosa JBDEAAB-19-0252,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658593,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49360,Pseudomonas aeruginosa JBDEAAB-19-0251,287,Pseudomonas aeruginosa,,MLST.paeruginosa.245,SAMD00658592,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49361,Pseudomonas aeruginosa JBDEABG-19-0372,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658594,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49362,Pseudomonas aeruginosa JBDEABG-19-0374,287,Pseudomonas aeruginosa,,MLST.paeruginosa.379,SAMD00658595,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49363,Pseudomonas aeruginosa JBDEABG-19-0375,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658596,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49364,Pseudomonas aeruginosa JBDFABA-19-0103,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1009,SAMD00658597,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49365,Pseudomonas aeruginosa JBDFABA-19-0122,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1009,SAMD00658598,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49366,Pseudomonas aeruginosa JBDFABA-19-0144,287,Pseudomonas aeruginosa,,MLST.paeruginosa.676,SAMD00658599,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49367,Pseudomonas aeruginosa JBDFABA-19-0155,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1009,SAMD00658600,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49368,Pseudomonas aeruginosa JBDFABA-19-0157,287,Pseudomonas aeruginosa,,MLST.paeruginosa.491,SAMD00658601,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49369,Pseudomonas aeruginosa JBDFABA-19-0158,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658602,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49370,Pseudomonas aeruginosa JBDFABE-19-0065,287,Pseudomonas aeruginosa,,MLST.paeruginosa.242,SAMD00658603,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49371,Pseudomonas aeruginosa JBDFABE-19-0067,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658604,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49372,Pseudomonas aeruginosa JBDFABE-19-0069,287,Pseudomonas aeruginosa,,MLST.paeruginosa.970,SAMD00658605,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49375,Pseudomonas aeruginosa JBDGAAG-19-0165,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658608,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49376,Pseudomonas aeruginosa JBDGAAG-19-0216,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1195,SAMD00658609,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49377,Pseudomonas aeruginosa JBDGAAG-19-0218,287,Pseudomonas aeruginosa,,MLST.paeruginosa.804,SAMD00658610,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49378,Pseudomonas aeruginosa JBDHAAI-19-0193,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658611,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49379,Pseudomonas aeruginosa JBDIABB-19-0243,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658612,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49380,Pseudomonas aeruginosa JBEAACG-19-0082,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658613,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49381,Pseudomonas aeruginosa JBEAACG-19-0083,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658614,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49382,Pseudomonas aeruginosa JBEAACG-19-0090,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658615,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49383,Pseudomonas aeruginosa JBEAACG-19-0095,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMD00658616,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49385,Pseudomonas aeruginosa JBEAACH-19-0258,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658618,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49386,Pseudomonas aeruginosa JBEAACH-19-0259,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658619,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49387,Pseudomonas aeruginosa JBEAACH-19-0261,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658620,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49388,Pseudomonas aeruginosa JBEAACH-19-0263,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658621,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49389,Pseudomonas aeruginosa JBEAACH-19-0264,287,Pseudomonas aeruginosa,,MLST.paeruginosa.360,SAMD00658622,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49390,Pseudomonas aeruginosa JBEAAFA-19-0488,287,Pseudomonas aeruginosa,,MLST.paeruginosa.633,SAMD00658623,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49391,Pseudomonas aeruginosa JBEAAFA-19-0496,287,Pseudomonas aeruginosa,,MLST.paeruginosa.242,SAMD00658624,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49392,Pseudomonas aeruginosa JBEAAFA-19-0524,287,Pseudomonas aeruginosa,,MLST.paeruginosa.633,SAMD00658625,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49393,Pseudomonas aeruginosa JBEAAFA-19-0570,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658627,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49395,Pseudomonas aeruginosa JBEAAFA-19-0573,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMD00658628,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49396,Pseudomonas aeruginosa JBEAAFA-19-0575,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658630,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49398,Pseudomonas aeruginosa JBEAAFA-19-0576,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMD00658631,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49399,Pseudomonas aeruginosa JBEAAFA-19-0586,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMD00658632,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49400,Pseudomonas aeruginosa JBEDAAB-19-0014,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1596,SAMD00658633,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49401,Pseudomonas aeruginosa JBEDAAB-19-0016,287,Pseudomonas aeruginosa,,MLST.paeruginosa.186,SAMD00658634,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49402,Pseudomonas aeruginosa JBEDAAB-19-0017,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2685,SAMD00658635,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49403,Pseudomonas aeruginosa JBEDAAB-19-0022,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2685,SAMD00658636,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49404,Pseudomonas aeruginosa JBEDAAB-19-0025,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658637,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49405,Pseudomonas aeruginosa JBEDACG-19-0113,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMD00658638,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49406,Pseudomonas aeruginosa JBEDACG-19-0114,287,Pseudomonas aeruginosa,,MLST.paeruginosa.379,SAMD00658639,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49407,Pseudomonas aeruginosa JBEFAAC-19-0100,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658640,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49408,Pseudomonas aeruginosa JBEFAAC-19-0102,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658641,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49409,Pseudomonas aeruginosa JBEFAAC-19-0108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.16,SAMD00658642,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49410,Pseudomonas aeruginosa JBEFAAC-19-0109,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658643,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49411,Pseudomonas aeruginosa JBEFAAC-19-0115,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658644,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49412,Pseudomonas aeruginosa JBEHAAB-19-0211,287,Pseudomonas aeruginosa,,MLST.paeruginosa.-,SAMD00658646,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49414,Pseudomonas aeruginosa JBEHABI-19-0335,287,Pseudomonas aeruginosa,,MLST.paeruginosa.654,SAMD00658647,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49415,Pseudomonas aeruginosa JBEHABI-19-0340,287,Pseudomonas aeruginosa,,MLST.paeruginosa.654,SAMD00658648,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49416,Pseudomonas aeruginosa JBEHABI-19-0389,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2057,SAMD00658649,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.49417,Pseudomonas aeruginosa JBEHABI-19-0395,287,Pseudomonas aeruginosa,,MLST.paeruginosa.160,SAMD00658650,Japan,,,,"Human, Homo sapiens",WGS,,6,False
+287.51776,Pseudomonas aeruginosa AUK-628,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN31867204,India,Asia,2021.0,clinical,"Human, Homo sapiens",Complete,AMR Panel,6,False
+287.5685,Pseudomonas aeruginosa strain AR_0360,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.1712,SAMN07291503,,,,,,Complete,AMR Panel,6,False
+287.5686,Pseudomonas aeruginosa strain AR_0354,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN07291497,,,,,,Complete,AMR Panel,6,False
+287.5687,Pseudomonas aeruginosa strain AR_0353,287,Pseudomonas aeruginosa,,MLST.paeruginosa.308,SAMN07291496,,,,,,Complete,AMR Panel,6,False
+287.5688,Pseudomonas aeruginosa strain AR_0230,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04901620,,,,,,Complete,AMR Panel,6,False
+287.5689,Pseudomonas aeruginosa strain AR_0356,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1006,SAMN07291499,,,,,,Complete,AMR Panel,6,False
+287.5690,Pseudomonas aeruginosa strain AR_0357,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN07291500,,,,,,Complete,AMR Panel,6,False
+287.5701,Pseudomonas aeruginosa strain AR_0355,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN07291498,,,,,,WGS,AMR Panel,6,False
+287.5702,Pseudomonas aeruginosa strain AR_0359,287,Pseudomonas aeruginosa,,MLST.paeruginosa.245,SAMN07291502,,,,,,WGS,AMR Panel,6,False
+287.5703,Pseudomonas aeruginosa strain AR_0358,287,Pseudomonas aeruginosa,,MLST.paeruginosa.395,SAMN07291501,,,,,,WGS,AMR Panel,6,False
+287.5704,Pseudomonas aeruginosa strain AR_0351,287,Pseudomonas aeruginosa,,MLST.paeruginosa.4020,SAMN07291494,,,,,,WGS,AMR Panel,6,False
+287.5746,Pseudomonas aeruginosa strain AR_0443,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN07291536,,,,,,Complete,AMR Panel,6,False
+287.5747,Pseudomonas aeruginosa strain AR_0440,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN07291533,,,,,,Complete,AMR Panel,6,False
+287.5748,Pseudomonas aeruginosa strain AR439,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.179,SAMN07291532,,,,,,Complete,AMR Panel,6,False
+287.5749,Pseudomonas aeruginosa strain AR442,287,Pseudomonas aeruginosa,,MLST.paeruginosa.395,SAMN07291535,,,,,,Complete,AMR Panel,6,False
+287.5750,Pseudomonas aeruginosa strain AR445,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMN07291538,,,,,,Complete,AMR Panel,6,False
+287.5751,Pseudomonas aeruginosa strain AR441,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1006,SAMN07291534,,,,,,Complete,AMR Panel,6,False
+287.5752,Pseudomonas aeruginosa strain AR444,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN07291537,,,,,,Complete,AMR Panel,6,False
+287.5778,Pseudomonas aeruginosa strain AR_0095,287,Pseudomonas aeruginosa,,MLST.paeruginosa.620,SAMN04014936,,,,,,Complete,AMR Panel,6,False
+287.5955,Pseudomonas aeruginosa strain AR_0446,287,Pseudomonas aeruginosa,,MLST.paeruginosa.4019,SAMN07291539,,,,,,Complete,AMR Panel,6,False
+287.5959,Pseudomonas aeruginosa strain AR_0110,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04014951,,,,,,Complete,AMR Panel,6,False
+287.5969,Pseudomonas aeruginosa strain AR_0447,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.179,SAMN07291540,,,,,,WGS,AMR Panel,6,False
+287.5971,Pseudomonas aeruginosa strain AR_460,287,Pseudomonas aeruginosa,,,SAMN07291553,,,,,,Complete,AMR Panel,6,False
+287.5972,Pseudomonas aeruginosa strain AR_455,287,Pseudomonas aeruginosa,,MLST.paeruginosa.298,SAMN07291548,,,,,,Complete,AMR Panel,6,False
+287.5973,Pseudomonas aeruginosa strain AR_458,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.274,SAMN07291551,,,,,,Complete,AMR Panel,6,False
+287.6326,Pseudomonas aeruginosa strain AR_0459,287,Pseudomonas aeruginosa,,MLST.paeruginosa.4021,SAMN07291552,,,,,,WGS,AMR Panel,6,False
+287.6327,Pseudomonas aeruginosa strain AR_0457,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN07291550,,,,,,WGS,AMR Panel,6,False
+287.6328,Pseudomonas aeruginosa strain AR_0456,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN07291549,,,,,,WGS,AMR Panel,6,False
+287.6329,Pseudomonas aeruginosa strain AR_0449,287,Pseudomonas aeruginosa,,MLST.paeruginosa.308,SAMN07291542,,,,,,WGS,AMR Panel,6,False
+287.6330,Pseudomonas aeruginosa strain AR_0241,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMN04901631,,,,,,WGS,AMR Panel,6,False
+287.6331,Pseudomonas aeruginosa strain AR_0352,287,Pseudomonas aeruginosa,,,SAMN07291495,,,,,,WGS,AMR Panel,6,False
+287.6492,Pseudomonas aeruginosa strain AR_0111,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04014952,,,,,,Complete,AMR Panel,6,False
+287.7771,Pseudomonas aeruginosa strain MRSN8914,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1419,SAMN09788319,USA,,2007.0,bone,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7772,Pseudomonas aeruginosa strain MRSN8915,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMN09788318,USA,,2007.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7773,Pseudomonas aeruginosa strain MRSN994,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.27,SAMN09788315,USA,,2010.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7774,Pseudomonas aeruginosa strain MRSN8139,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1503,SAMN09788322,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7775,Pseudomonas aeruginosa strain MRSN7014,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.1129,SAMN09788325,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7776,Pseudomonas aeruginosa strain MRSN8912,287,Pseudomonas aeruginosa,,MLST.paeruginosa.532,SAMN09788320,USA,,2007.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7777,Pseudomonas aeruginosa strain MRSN8136,287,Pseudomonas aeruginosa,,MLST.paeruginosa.381,SAMN09788323,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7778,Pseudomonas aeruginosa strain MRSN6695,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.497,SAMN09788327,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7779,Pseudomonas aeruginosa strain MRSN6241,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3043,SAMN09788329,USA,,2011.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7780,Pseudomonas aeruginosa strain MRSN6678,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788328,USA,,2012.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7781,Pseudomonas aeruginosa strain MRSN6220,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.244,SAMN09788330,USA,,2011.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7782,Pseudomonas aeruginosa strain MRSN5524,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788332,USA,,2004.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7783,Pseudomonas aeruginosa strain MRSN5539,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788331,USA,,2005.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7784,Pseudomonas aeruginosa strain MRSN552,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1654,SAMN09788333,USA,,2010.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7785,Pseudomonas aeruginosa strain MRSN5519,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788334,USA,,2004.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7786,Pseudomonas aeruginosa strain MRSN4841,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788337,USA,,2011.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7787,Pseudomonas aeruginosa strain MRSN5498,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3014,SAMN09788336,USA,,2005.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7788,Pseudomonas aeruginosa strain MRSN443463,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2851,SAMN09788338,USA,,2017.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7789,Pseudomonas aeruginosa strain MRSN315,287,Pseudomonas aeruginosa,,MLST.paeruginosa.108,SAMN09788352,USA,,2010.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7790,Pseudomonas aeruginosa strain MRSN19711,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2865,SAMN09788366,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7791,Pseudomonas aeruginosa strain MRSN20190,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3036,SAMN09788365,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7792,Pseudomonas aeruginosa strain MRSN9873,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3045,SAMN09788316,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7793,Pseudomonas aeruginosa strain MRSN9718,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1601,SAMN09788317,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7794,Pseudomonas aeruginosa strain MRSN8141,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3043,SAMN09788321,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7795,Pseudomonas aeruginosa strain MRSN8130,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMN09788324,USA,,2012.0,blood,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7796,Pseudomonas aeruginosa strain MRSN6739,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3015,SAMN09788326,USA,,2011.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7797,Pseudomonas aeruginosa strain MRSN5508,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3002,SAMN09788335,USA,,2005.0,sterile body fluid,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7798,Pseudomonas aeruginosa strain MRSN435288,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.3012,SAMN09788340,USA,,2016.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7799,Pseudomonas aeruginosa strain MRSN321,287,Pseudomonas aeruginosa,,MLST.paeruginosa.663,SAMN09788350,USA,,2010.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7800,Pseudomonas aeruginosa strain MRSN25678,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3039,SAMN09788357,USA,,2014.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7801,Pseudomonas aeruginosa strain MRSN18754,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.166,SAMN09788375,USA,,2013.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7802,Pseudomonas aeruginosa strain MRSN390231,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2572,SAMN09788343,USA,,2016.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7803,Pseudomonas aeruginosa strain MRSN436311,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3013,SAMN09788339,USA,,2016.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7804,Pseudomonas aeruginosa strain MRSN373401,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.347,SAMN09788344,USA,,2016.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7805,Pseudomonas aeruginosa strain MRSN3705,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2031,SAMN09788345,Guam,Oceania,2011.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7806,Pseudomonas aeruginosa strain MRSN29192,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3010,SAMN09788354,USA,,2015.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7807,Pseudomonas aeruginosa strain MRSN25762,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.17,SAMN09788356,USA,,2014.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7808,Pseudomonas aeruginosa strain MRSN2444,287,Pseudomonas aeruginosa,,MLST.paeruginosa.654,SAMN09788359,USA,,2009.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7809,Pseudomonas aeruginosa strain MRSN3587,287,Pseudomonas aeruginosa,,MLST.paeruginosa.164,SAMN09788364,USA,,2011.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7810,Pseudomonas aeruginosa strain MRSN2101,287,Pseudomonas aeruginosa,,MLST.paeruginosa.827,SAMN09788363,USA,,2011.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7811,Pseudomonas aeruginosa strain MRSN23861,287,Pseudomonas aeruginosa,,MLST.paeruginosa.282,SAMN09788360,USA,,2014.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7812,Pseudomonas aeruginosa strain MRSN20176,287,Pseudomonas aeruginosa,,MLST.paeruginosa.316,SAMN09788414,Afghanistan,Asia,2013.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7813,Pseudomonas aeruginosa strain MRSN1948,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.845,SAMN09788367,USA,,2010.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7814,Pseudomonas aeruginosa strain MRSN1906,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.244,SAMN09788370,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7815,Pseudomonas aeruginosa strain MRSN1938,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.677,SAMN09788368,USA,,2010.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7816,Pseudomonas aeruginosa strain MRSN1899,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1074,SAMN09788372,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7817,Pseudomonas aeruginosa strain MRSN1902,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3008,SAMN09788371,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7818,Pseudomonas aeruginosa strain MRSN18970,287,Pseudomonas aeruginosa,,MLST.paeruginosa.192,SAMN09788413,USA,,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7819,Pseudomonas aeruginosa strain MRSN17849,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2065,SAMN09788378,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7820,Pseudomonas aeruginosa strain MRSN16744,287,Pseudomonas aeruginosa,,MLST.paeruginosa.309,SAMN09788382,USA,,2013.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7821,Pseudomonas aeruginosa strain MRSN16740,287,Pseudomonas aeruginosa,,MLST.paeruginosa.633,SAMN09788383,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7822,Pseudomonas aeruginosa strain MRSN1688,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.699,SAMN09788380,USA,,2010.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7823,Pseudomonas aeruginosa strain MRSN16383,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3006,SAMN09788384,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7824,Pseudomonas aeruginosa strain MRSN16345,287,Pseudomonas aeruginosa,,MLST.paeruginosa.211,SAMN09788385,USA,,2013.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7825,Pseudomonas aeruginosa strain MRSN1613,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2952,SAMN09788388,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7826,Pseudomonas aeruginosa strain MRSN1601,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.3032,SAMN09788390,USA,,2010.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7827,Pseudomonas aeruginosa strain MRSN1583,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3005,SAMN09788391,USA,,2010.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7828,Pseudomonas aeruginosa strain MRSN1617,287,Pseudomonas aeruginosa,,MLST.paeruginosa.390,SAMN09788387,USA,,2010.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7829,Pseudomonas aeruginosa strain MRSN1388,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.1105,SAMN09788396,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7830,Pseudomonas aeruginosa strain MRSN15678,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN09788393,USA,,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7831,Pseudomonas aeruginosa strain MRSN14981,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3004,SAMN09788395,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7832,Pseudomonas aeruginosa strain MRSN409937,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1337,SAMN09788341,USA,,2016.0,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7833,Pseudomonas aeruginosa strain MRSN351791,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.252,SAMN09788348,USA,,2015.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7834,Pseudomonas aeruginosa strain MRSN346179,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3011,SAMN09788349,USA,,2015.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7835,Pseudomonas aeruginosa strain MRSN30858,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2142,SAMN09788353,USA,,2015.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7836,Pseudomonas aeruginosa strain MRSN26263,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3009,SAMN09788355,USA,,2014.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7837,Pseudomonas aeruginosa strain MRSN1925,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.155,SAMN09788369,USA,,2010.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7838,Pseudomonas aeruginosa strain MRSN25623,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3038,SAMN09788358,USA,,2014.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7839,Pseudomonas aeruginosa strain MRSN18562,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3034,SAMN09788376,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7840,Pseudomonas aeruginosa strain MRSN16344,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3033,SAMN09788386,USA,,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7841,Pseudomonas aeruginosa strain MRSN1612,287,Pseudomonas aeruginosa,,MLST.paeruginosa.207,SAMN09788389,USA,,2010.0,ear,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7842,Pseudomonas aeruginosa strain MRSN1739,287,Pseudomonas aeruginosa,,MLST.paeruginosa.463,SAMN09788379,USA,,2010.0,blood,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7843,Pseudomonas aeruginosa strain MRSN16847,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMN09788381,USA,,2013.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7844,Pseudomonas aeruginosa strain MRSN15753,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.274,SAMN09788392,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7845,Pseudomonas aeruginosa strain MRSN1380,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.241,SAMN09788397,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7846,Pseudomonas aeruginosa strain MRSN15566,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2855,SAMN09788394,USA,,2013.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7847,Pseudomonas aeruginosa strain MRSN1356,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3031,SAMN09788398,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7848,Pseudomonas aeruginosa strain MRSN12914,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN09788401,Afghanistan,Asia,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7849,Pseudomonas aeruginosa strain MRSN12283,287,Pseudomonas aeruginosa,,MLST.paeruginosa.646,SAMN09788404,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7850,Pseudomonas aeruginosa strain MRSN12365,287,Pseudomonas aeruginosa,,MLST.paeruginosa.253,SAMN09788403,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7851,Pseudomonas aeruginosa strain MRSN358800,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3040,SAMN09788347,USA,,2015.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7852,Pseudomonas aeruginosa strain MRSN11538,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.1229,SAMN09788407,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7853,Pseudomonas aeruginosa strain MRSN11278,287,Pseudomonas aeruginosa,,MLST.paeruginosa.829,SAMN09788412,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7854,Pseudomonas aeruginosa strain MRSN11281,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.875,SAMN09788411,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7855,Pseudomonas aeruginosa strain MRSN13488,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1414,SAMN09788399,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7856,Pseudomonas aeruginosa strain MRSN1344,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3003,SAMN09788400,USA,,2010.0,groin,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7857,Pseudomonas aeruginosa strain MRSN12368,287,Pseudomonas aeruginosa,,MLST.paeruginosa.1685,SAMN09788402,USA,,2012.0,blood,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7858,Pseudomonas aeruginosa strain MRSN11285,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3030,SAMN09788410,USA,,2012.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7859,Pseudomonas aeruginosa strain MRSN12282,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.348,SAMN09788405,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7860,Pseudomonas aeruginosa strain MRSN11536,287,Pseudomonas aeruginosa,,MLST.paeruginosa.621,SAMN09788408,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7861,Pseudomonas aeruginosa strain MRSN11286,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.2387,SAMN09788409,USA,,2012.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.7862,Pseudomonas aeruginosa strain MRSN11976,287,Pseudomonas aeruginosa,,MLST.paeruginosa.111,SAMN09788406,USA,,2012.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8027,Pseudomonas aeruginosa strain MRSN401528,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.3042,SAMN09788342,USA,,2016.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8028,Pseudomonas aeruginosa strain MRSN369569,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3041,SAMN09788346,USA,,2015.0,,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8029,Pseudomonas aeruginosa strain MRSN2144,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.179,SAMN09788361,USA,,2010.0,urine,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8030,Pseudomonas aeruginosa strain MRSN18855,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3035,SAMN09788373,USA,,2013.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8031,Pseudomonas aeruginosa strain MRSN2108,287,Pseudomonas aeruginosa,,MLST.paeruginosa.3037,SAMN09788362,USA,,2011.0,sterile tissue,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8032,Pseudomonas aeruginosa strain MRSN18803,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.2132,SAMN09788374,USA,,2013.0,respiratory,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8033,Pseudomonas aeruginosa strain MRSN317,287,Pseudomonas aeruginosa,,MLST.paeruginosa.137,SAMN09788351,USA,,2010.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8034,Pseudomonas aeruginosa strain MRSN18560,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.3007,SAMN09788377,USA,,2013.0,wound,"Human, Homo sapiens",WGS,AMR Panel,6,False
+287.8510,Pseudomonas aeruginosa strain FDA-CDC-AR_0229,287,Pseudomonas aeruginosa,,,SAMN04901619,,,,,,WGS,AMR Panel,6,False
+287.8511,Pseudomonas aeruginosa strain FDA-CDC-AR_0231,287,Pseudomonas aeruginosa,,MLST.paeruginosa.282,SAMN04901621,,,,,,WGS,AMR Panel,6,False
+287.8512,Pseudomonas aeruginosa strain FDA-CDC-AR_0232,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04901622,,,,,,WGS,AMR Panel,6,False
+287.8513,Pseudomonas aeruginosa strain FDA-CDC-AR_0233,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.27,SAMN04901623,,,,,,WGS,AMR Panel,6,False
+287.8514,Pseudomonas aeruginosa strain FDA-CDC-AR_0234,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04901624,,,,,,WGS,AMR Panel,6,False
+287.8515,Pseudomonas aeruginosa strain FDA-CDC-AR_0235,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN04901625,,,,,,WGS,AMR Panel,6,False
+287.8516,Pseudomonas aeruginosa strain FDA-CDC-AR_0236,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMN04901626,,,,,,WGS,AMR Panel,6,False
+287.8517,Pseudomonas aeruginosa strain FDA-CDC-AR_0237,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.27,SAMN04901627,,,,,,WGS,AMR Panel,6,False
+287.8518,Pseudomonas aeruginosa strain FDA-CDC-AR_0238,287,Pseudomonas aeruginosa,,MLST.paeruginosa.2012,SAMN04901628,,,,,,WGS,AMR Panel,6,False
+287.8519,Pseudomonas aeruginosa strain FDA-CDC-AR_0239,287,Pseudomonas aeruginosa,,MLST.paeruginosa.316,SAMN04901629,,,,,,WGS,AMR Panel,6,False
+287.8520,Pseudomonas aeruginosa strain FDA-CDC-AR_0240,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04901630,,,,,,WGS,AMR Panel,6,False
+287.8521,Pseudomonas aeruginosa strain FDA-CDC-AR_0242,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04901632,,,,,,WGS,AMR Panel,6,False
+287.8522,Pseudomonas aeruginosa strain FDA-CDC-AR_0243,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04901633,,,,,,WGS,AMR Panel,6,False
+287.8523,Pseudomonas aeruginosa strain FDA-CDC-AR_0244,287,Pseudomonas aeruginosa,,MLST.paeruginosa.313,SAMN04901634,,,,,,WGS,AMR Panel,6,False
+287.8524,Pseudomonas aeruginosa strain FDA-CDC-AR_0245,287,Pseudomonas aeruginosa,,MLST.paeruginosa.446,SAMN04901635,,,,,,WGS,AMR Panel,6,False
+287.8525,Pseudomonas aeruginosa strain FDA-CDC-AR_0246,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN04901636,,,,,,WGS,AMR Panel,6,False
+287.8526,Pseudomonas aeruginosa strain FDA-CDC-AR_0247,287,Pseudomonas aeruginosa,,MLST.paeruginosa.966,SAMN04901637,,,,,,WGS,AMR Panel,6,False
+287.8527,Pseudomonas aeruginosa strain FDA-CDC-AR_0248,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04901638,,,,,,WGS,AMR Panel,6,False
+287.8528,Pseudomonas aeruginosa strain FDA-CDC-AR_0249,287,Pseudomonas aeruginosa,,MLST.paeruginosa.233,SAMN04901639,,,,,,WGS,AMR Panel,6,False
+287.8529,Pseudomonas aeruginosa strain FDA-CDC-AR_0250,287,Pseudomonas aeruginosa,,MLST.paeruginosa.357,SAMN04901640,,,,,,WGS,AMR Panel,6,False
+287.8530,Pseudomonas aeruginosa strain FDA-CDC-AR_0251,287,Pseudomonas aeruginosa,,MLST.Pseudomonas_aeruginosa.1600,SAMN04901641,,,,,,WGS,AMR Panel,6,False
+287.8531,Pseudomonas aeruginosa strain FDA-CDC-AR_0252,287,Pseudomonas aeruginosa,,MLST.paeruginosa.235,SAMN04901642,,,,,,WGS,AMR Panel,6,False
+287.8532,Pseudomonas aeruginosa strain FDA-CDC-AR_0253,287,Pseudomonas aeruginosa,,MLST.paeruginosa.966,SAMN04901643,,,,,,WGS,AMR Panel,6,False

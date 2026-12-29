@@ -1,0 +1,21 @@
+case,family,arm,delta_eta
+cmlA_from_floR,cmlA,Lin179 / Shuf,0.0
+cmlA_from_floR,cmlA,3-mer HomGraph,0.0
+cmlA_from_floR,cmlA,ESM-2 35M,3.713837970299431
+cmlA_from_floR,cmlA,ESM-2 150M,7.063006589358519
+aac3IVa_from_aac3,aac(3)-IVa,Lin179 / Shuf,0.0
+aac3IVa_from_aac3,aac(3)-IVa,3-mer HomGraph,0.0
+aac3IVa_from_aac3,aac(3)-IVa,ESM-2 35M,6.19897217672916
+aac3IVa_from_aac3,aac(3)-IVa,ESM-2 150M,4.865310572853907
+aac3IId_from_aac3,aac(3)-IId,Lin179 / Shuf,0.0
+aac3IId_from_aac3,aac(3)-IId,3-mer HomGraph,0.0
+aac3IId_from_aac3,aac(3)-IId,ESM-2 35M,5.531332690135105
+aac3IId_from_aac3,aac(3)-IId,ESM-2 150M,6.301861811987351
+blaFOX_from_blaCMY,blaFOX,Lin179 / Shuf,0.0
+blaFOX_from_blaCMY,blaFOX,3-mer HomGraph,0.0
+blaFOX_from_blaCMY,blaFOX,ESM-2 35M,8.24419575651276
+blaFOX_from_blaCMY,blaFOX,ESM-2 150M,8.214499406150708
+sul3_from_sul12,sul3,Lin179 / Shuf,0.0
+sul3_from_sul12,sul3,3-mer HomGraph,0.0
+sul3_from_sul12,sul3,ESM-2 35M,0.0
+sul3_from_sul12,sul3,ESM-2 150M,0.0

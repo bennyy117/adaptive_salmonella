@@ -1,0 +1,186 @@
+species,thuoc,seed,n_lab,alpha0,lam0,eff_lam
+E_coli,amoxicillin/clavulanic acid,0,20,0.0,1.0,0.0
+E_coli,amoxicillin/clavulanic acid,0,50,0.0,1.0,0.0
+E_coli,amoxicillin/clavulanic acid,0,100,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,1,20,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,1,50,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,1,100,0.0,1.0,0.0
+E_coli,amoxicillin/clavulanic acid,2,20,0.0,1.0,0.0
+E_coli,amoxicillin/clavulanic acid,2,50,1.0,2.0,2.0
+E_coli,amoxicillin/clavulanic acid,2,100,0.0,1.0,0.0
+E_coli,amoxicillin/clavulanic acid,3,20,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,3,50,1.0,2.0,2.0
+E_coli,amoxicillin/clavulanic acid,3,100,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,4,20,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,4,50,1.0,8.0,8.0
+E_coli,amoxicillin/clavulanic acid,4,100,1.0,2.0,2.0
+E_coli,cefoxitin,0,20,1.0,8.0,8.0
+E_coli,cefoxitin,0,50,1.0,8.0,8.0
+E_coli,cefoxitin,0,100,1.0,2.0,2.0
+E_coli,cefoxitin,0,200,1.0,8.0,8.0
+E_coli,cefoxitin,1,20,1.0,0.5,0.5
+E_coli,cefoxitin,1,50,0.0,1.0,0.0
+E_coli,cefoxitin,1,100,1.0,2.0,2.0
+E_coli,cefoxitin,1,200,1.0,8.0,8.0
+E_coli,cefoxitin,2,20,1.0,0.5,0.5
+E_coli,cefoxitin,2,50,0.0,1.0,0.0
+E_coli,cefoxitin,2,100,0.0,1.0,0.0
+E_coli,cefoxitin,2,200,0.0,1.0,0.0
+E_coli,cefoxitin,3,20,1.0,8.0,8.0
+E_coli,cefoxitin,3,50,1.0,0.5,0.5
+E_coli,cefoxitin,3,100,0.0,1.0,0.0
+E_coli,cefoxitin,3,200,0.0,1.0,0.0
+E_coli,cefoxitin,4,20,1.0,2.0,2.0
+E_coli,cefoxitin,4,50,1.0,2.0,2.0
+E_coli,cefoxitin,4,100,1.0,8.0,8.0
+E_coli,cefoxitin,4,200,1.0,2.0,2.0
+E_coli,chloramphenicol,0,20,1.0,0.5,0.5
+E_coli,chloramphenicol,0,50,1.0,0.5,0.5
+E_coli,chloramphenicol,0,100,1.0,0.5,0.5
+E_coli,chloramphenicol,1,20,0.0,1.0,0.0
+E_coli,chloramphenicol,1,50,0.0,1.0,0.0
+E_coli,chloramphenicol,1,100,0.0,1.0,0.0
+E_coli,chloramphenicol,2,20,0.0,1.0,0.0
+E_coli,chloramphenicol,2,50,0.0,1.0,0.0
+E_coli,chloramphenicol,2,100,0.0,1.0,0.0
+E_coli,chloramphenicol,3,20,1.0,2.0,2.0
+E_coli,chloramphenicol,3,50,0.0,1.0,0.0
+E_coli,chloramphenicol,3,100,0.0,1.0,0.0
+E_coli,chloramphenicol,4,20,0.0,1.0,0.0
+E_coli,chloramphenicol,4,50,0.0,1.0,0.0
+E_coli,chloramphenicol,4,100,0.0,1.0,0.0
+E_coli,ciprofloxacin,0,20,1.0,8.0,8.0
+E_coli,ciprofloxacin,0,50,1.0,8.0,8.0
+E_coli,ciprofloxacin,0,100,1.0,0.5,0.5
+E_coli,ciprofloxacin,0,200,0.0,1.0,0.0
+E_coli,ciprofloxacin,1,20,1.0,0.5,0.5
+E_coli,ciprofloxacin,1,50,1.0,8.0,8.0
+E_coli,ciprofloxacin,1,100,0.0,1.0,0.0
+E_coli,ciprofloxacin,1,200,1.0,0.5,0.5
+E_coli,ciprofloxacin,2,20,1.0,8.0,8.0
+E_coli,ciprofloxacin,2,50,1.0,2.0,2.0
+E_coli,ciprofloxacin,2,100,1.0,0.5,0.5
+E_coli,ciprofloxacin,2,200,0.0,1.0,0.0
+E_coli,ciprofloxacin,3,20,1.0,2.0,2.0
+E_coli,ciprofloxacin,3,50,0.0,1.0,0.0
+E_coli,ciprofloxacin,3,100,0.0,1.0,0.0
+E_coli,ciprofloxacin,3,200,1.0,0.5,0.5
+E_coli,ciprofloxacin,4,20,0.0,1.0,0.0
+E_coli,ciprofloxacin,4,50,0.0,1.0,0.0
+E_coli,ciprofloxacin,4,100,0.0,1.0,0.0
+E_coli,ciprofloxacin,4,200,1.0,2.0,2.0
+E_coli,gentamicin,0,20,1.0,8.0,8.0
+E_coli,gentamicin,0,50,1.0,2.0,2.0
+E_coli,gentamicin,0,100,1.0,8.0,8.0
+E_coli,gentamicin,0,200,0.0,1.0,0.0
+E_coli,gentamicin,1,20,1.0,8.0,8.0
+E_coli,gentamicin,1,50,1.0,2.0,2.0
+E_coli,gentamicin,1,100,1.0,2.0,2.0
+E_coli,gentamicin,1,200,1.0,8.0,8.0
+E_coli,gentamicin,2,20,1.0,8.0,8.0
+E_coli,gentamicin,2,50,1.0,0.5,0.5
+E_coli,gentamicin,2,100,1.0,8.0,8.0
+E_coli,gentamicin,2,200,1.0,8.0,8.0
+E_coli,gentamicin,3,20,1.0,0.5,0.5
+E_coli,gentamicin,3,50,1.0,0.5,0.5
+E_coli,gentamicin,3,100,1.0,2.0,2.0
+E_coli,gentamicin,3,200,1.0,0.5,0.5
+E_coli,gentamicin,4,20,1.0,2.0,2.0
+E_coli,gentamicin,4,50,1.0,0.5,0.5
+E_coli,gentamicin,4,100,1.0,8.0,8.0
+E_coli,gentamicin,4,200,1.0,8.0,8.0
+E_coli,nalidixic acid,0,20,1.0,8.0,8.0
+E_coli,nalidixic acid,0,50,1.0,2.0,2.0
+E_coli,nalidixic acid,0,100,0.0,1.0,0.0
+E_coli,nalidixic acid,1,20,0.0,1.0,0.0
+E_coli,nalidixic acid,1,50,1.0,0.5,0.5
+E_coli,nalidixic acid,1,100,1.0,8.0,8.0
+E_coli,nalidixic acid,2,20,1.0,0.5,0.5
+E_coli,nalidixic acid,2,50,1.0,8.0,8.0
+E_coli,nalidixic acid,2,100,1.0,2.0,2.0
+E_coli,nalidixic acid,3,20,0.0,1.0,0.0
+E_coli,nalidixic acid,3,50,0.0,1.0,0.0
+E_coli,nalidixic acid,3,100,0.0,1.0,0.0
+E_coli,nalidixic acid,4,20,0.0,1.0,0.0
+E_coli,nalidixic acid,4,50,0.0,1.0,0.0
+E_coli,nalidixic acid,4,100,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,0,20,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,0,50,1.0,2.0,2.0
+K_pneumoniae,amoxicillin/clavulanic acid,0,100,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,0,200,1.0,2.0,2.0
+K_pneumoniae,amoxicillin/clavulanic acid,1,20,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,1,50,1.0,0.5,0.5
+K_pneumoniae,amoxicillin/clavulanic acid,1,100,1.0,2.0,2.0
+K_pneumoniae,amoxicillin/clavulanic acid,1,200,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,2,20,1.0,8.0,8.0
+K_pneumoniae,amoxicillin/clavulanic acid,2,50,1.0,2.0,2.0
+K_pneumoniae,amoxicillin/clavulanic acid,2,100,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,2,200,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,3,20,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,3,50,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,3,100,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,3,200,1.0,2.0,2.0
+K_pneumoniae,amoxicillin/clavulanic acid,4,20,1.0,8.0,8.0
+K_pneumoniae,amoxicillin/clavulanic acid,4,50,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,4,100,0.0,1.0,0.0
+K_pneumoniae,amoxicillin/clavulanic acid,4,200,1.0,2.0,2.0
+K_pneumoniae,cefoxitin,0,20,1.0,0.5,0.5
+K_pneumoniae,cefoxitin,0,50,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,0,100,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,0,200,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,1,20,1.0,8.0,8.0
+K_pneumoniae,cefoxitin,1,50,1.0,8.0,8.0
+K_pneumoniae,cefoxitin,1,100,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,1,200,1.0,2.0,2.0
+K_pneumoniae,cefoxitin,2,20,1.0,8.0,8.0
+K_pneumoniae,cefoxitin,2,50,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,2,100,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,2,200,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,3,20,1.0,8.0,8.0
+K_pneumoniae,cefoxitin,3,50,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,3,100,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,3,200,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,4,20,1.0,0.5,0.5
+K_pneumoniae,cefoxitin,4,50,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,4,100,0.0,1.0,0.0
+K_pneumoniae,cefoxitin,4,200,1.0,0.5,0.5
+K_pneumoniae,ciprofloxacin,0,20,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,0,50,1.0,8.0,8.0
+K_pneumoniae,ciprofloxacin,0,100,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,0,200,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,1,20,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,1,50,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,1,100,1.0,2.0,2.0
+K_pneumoniae,ciprofloxacin,1,200,1.0,8.0,8.0
+K_pneumoniae,ciprofloxacin,2,20,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,2,50,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,2,100,1.0,2.0,2.0
+K_pneumoniae,ciprofloxacin,2,200,1.0,8.0,8.0
+K_pneumoniae,ciprofloxacin,3,20,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,3,50,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,3,100,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,3,200,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,4,20,0.0,1.0,0.0
+K_pneumoniae,ciprofloxacin,4,50,1.0,8.0,8.0
+K_pneumoniae,ciprofloxacin,4,100,1.0,2.0,2.0
+K_pneumoniae,ciprofloxacin,4,200,1.0,8.0,8.0
+K_pneumoniae,gentamicin,0,20,1.0,0.5,0.5
+K_pneumoniae,gentamicin,0,50,0.0,1.0,0.0
+K_pneumoniae,gentamicin,0,100,0.0,1.0,0.0
+K_pneumoniae,gentamicin,0,200,1.0,8.0,8.0
+K_pneumoniae,gentamicin,1,20,1.0,8.0,8.0
+K_pneumoniae,gentamicin,1,50,1.0,8.0,8.0
+K_pneumoniae,gentamicin,1,100,1.0,8.0,8.0
+K_pneumoniae,gentamicin,1,200,0.0,1.0,0.0
+K_pneumoniae,gentamicin,2,20,0.0,1.0,0.0
+K_pneumoniae,gentamicin,2,50,1.0,8.0,8.0
+K_pneumoniae,gentamicin,2,100,0.0,1.0,0.0
+K_pneumoniae,gentamicin,2,200,1.0,8.0,8.0
+K_pneumoniae,gentamicin,3,20,0.0,1.0,0.0
+K_pneumoniae,gentamicin,3,50,1.0,8.0,8.0
+K_pneumoniae,gentamicin,3,100,1.0,8.0,8.0
+K_pneumoniae,gentamicin,3,200,0.0,1.0,0.0
+K_pneumoniae,gentamicin,4,20,1.0,8.0,8.0
+K_pneumoniae,gentamicin,4,50,1.0,8.0,8.0
+K_pneumoniae,gentamicin,4,100,1.0,8.0,8.0
+K_pneumoniae,gentamicin,4,200,0.0,1.0,0.0

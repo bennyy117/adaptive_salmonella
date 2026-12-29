@@ -1,0 +1,11 @@
+{
+  "g0a": {
+    "E_coli_NA->EU_ll_diff": 0.0,
+    "K_pneumoniae_SEA->EUAm_ll_diff": 2.220446049250313e-16
+  },
+  "g0b": {
+    "SelfTau": 7.77909914262409e-09,
+    "SalTau": 3.589953267990609e-08
+  },
+  "elapsed_sec": 355.1
+}

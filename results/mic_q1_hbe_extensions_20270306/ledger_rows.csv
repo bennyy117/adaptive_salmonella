@@ -1,0 +1,11 @@
+round,pred_id,confidence,outcome,note
+HBE,HBE1,85,truot,"EC CIP EA 0.7335->0.7678 (d=+0.0343); CIP+NAL LL -0.7832->-0.7047 (d=+0.0785; VME 0.26%->0.00%, AUROC 0.9803->0.9922)"
+HBE,HBE2,80,dat,"EC LL -0.9983->-0.9621 (p=1.40e-05, vs GBDT p=9.31e-09); KP -0.8275->-0.7814"
+HBE,HBE3,75,dat,"Temporal EC dLL=+0.4039 (-1.467->-1.063), dEA=+0.0434 (80.0%->84.3%); KP dLL=+0.1022 (-1.517->-1.414)"
+HBE,HBE4,80,dat,"SelfCoreDecouple Abau6=70 (37 ADC + 33 OXA-51), Paer6=88 (49 PDC + 35 OXA-50 + APH/FosA/CatB7), acquired carb FP=0"
+HBE,HBE5,85,dat,"Abau6 UniMIC LL=-0.9061 (#1/6), p(GBDT)=4.71e-07, p(GBDT_ESM2)=1.64e-07, p(NoTau)=2.02e-03"
+HBE,HBE6,75,truot,"Abau6 AUROC=0.9018, cov=0.8986, LL -0.9061 vs RF_Fair -0.9151 (d=+0.0090, p=0.792 tied)"
+HBE,HBE7,75,dat,"Abau6 IMP+MEM carbapenem AUROC=0.9045, VME=3.37%"
+HBE,HBE8,80,dat,"Paer6 UniMIC LL=-1.4327 (#1/6), beats 4/5 at p<0.05 (vs RF_Fair CI [+0.0016,+0.0787], p=0.058)"
+HBE,HBE9,80,dat,"Paer6 cov=0.9112 (target 0.90), UniMIC beats NoTau on 6/6 drugs"
+HBE,HBE10,75,dat,Biological ceiling confirmed: Paer6 AUROC=0.7548 < Abau6 AUROC=0.9018

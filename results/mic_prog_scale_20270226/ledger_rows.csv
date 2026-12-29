@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAW,HAW1,95,80,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"ESM2_Hom(w_prog_ess): Kish=0.3403, cov62=0.9232, chac=0.6777, sot=47 (<=60)"
+HAW,HAW2,95,75,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"HAT_A Typh chac: 0.5083->0.6886 (+0.1803), Typh cov=0.9324, cov62=0.9226"
+HAW,HAW3,95,80,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"HAT_B chac raw=0.4603 -> raw_ess=0.6292 (Kish=0.150, cov=0.9426), prog_ess=0.7232 (Kish=0.364, cov=0.9188)"
+HAW,HAW4,95,65,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,ESM2_Hom Typh cov: w_prog_ess=0.9138 vs w_unweighted=0.8847; cov62=0.9232
+HAW,HAW5,95,65,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"Conjunction(w30): sot=43 (<=45 vs Hom=48), chac=0.6072 (drop=0.0478)"
+HAW,HAW6,95,65,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,150M LL=-0.9684 vs 8M=-1.2422; sot 150M=48 vs Shuf150M=167
+HAW,HAW7,95,70,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"150M tau_null=0.7853: sot=47, cov62=0.9220, floR=+9.10, sul2=+3.96"
+HAW,HAW8,95,60,truot,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,ZS48 150M=0.8551 vs 8M=0.8272 & Shuf150M=0.7455
+HAW,HAW9,95,75,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,LOFO transferred (>+1.0): ESM2_35M=4/5 vs Kmer3=0/5 & ShufESM2=0/5
+HAW,HAW10,95,55,dat,results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md,results/mic_prog_scale_20270226/cham_haw.txt,"3-seed ResCA: min ZS48=0.9093 (>=0.90); cmy_aug enrich=[3.172, 0.317, 0.932] (min=0.317x)"

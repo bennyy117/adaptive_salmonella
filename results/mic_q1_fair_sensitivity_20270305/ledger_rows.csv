@@ -1,0 +1,9 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HBD,HBD1,102,85,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,"Sal10 Fair: UniMIC sot=46 LL=-0.9606 AUC=0.9847 vs GBDT(1072/-1.180/0.912), RF(1073/-1.032/0.876), MLP(650/-1.056/0.778), Kmer3(911/-1.437/0.882)"
+HBD,HBD2,102,75,truot,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,Sal10 Decomp: GBDT_Raw(1072/-1.180) -> GBDT_on_ESM2(906/-1.180) -> UniMIC(46/-0.961)
+HBD,HBD3,102,80,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,"CG Fair LL: raw 12/12=True, vs GBDT_ESM2 4/4=True; max p=1.52e-12"
+HBD,HBD4,102,75,truot,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,A. baumannii Fair: ZS AUC 0.9197/0.7954 LL -1.649/-4.432; @100 UniMIC -0.5381 vs GBDT/RF/GBDT_ESM2 (max p=1.60e-01)
+HBD,HBD5,102,85,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,"SelfCore 5-grid: Sal sot max=46, EC FOX min=0.7853, EC LL min=-1.4627"
+HBD,HBD6,102,85,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,4-Cont lam_delta [0.5..8.0]: LL min=-1.3808 max=-1.3424 (NoTau -2.2818); cov min=0.8948
+HBD,HBD7,102,85,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,n=20 lam_delta [0.5..8.0]: EC min=-1.3301 (NoTau -2.1178); KP min=-1.0020 (NoTau -2.5265)
+HBD,HBD8,102,80,dat,results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md,results/mic_q1_fair_sensitivity_20270305/cham_hbd.txt,"rho_min [0.10..0.35]: 4-Cont cov [0.9035, 0.9058] VME max=0.0694; Sal cov min=0.9140 sot max=46"

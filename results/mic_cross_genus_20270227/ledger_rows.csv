@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAX,HAX1,96,75,truot,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,"ZS183: ResCA=0.9016, Mean35M=0.7537 vs Shuf=0.7217"
+HAX,HAX2,96,75,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,E. coli sot: 150M=23 vs Lin179=272 (diff=249) & Shuf=116
+HAX,HAX3,96,70,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,E. coli GEN: 150M sot=6 (VME=0.0331) vs Lin179=39
+HAX,HAX4,96,70,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,E. coli FOX (blaEC effect): chac 150M=0.0517 (<0.35) vs Lin179=0.8171 (drop=0.7654)
+HAX,HAX5,96,70,truot,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,Cov (w_prog_ess): E. coli(6 cells)=0.6682 vs K. pneumo(4 cells)=0.6717 (<0.90)
+HAX,HAX6,96,65,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,10 cross-genus cells cov: w_prog_ess=0.6696 vs w_unweighted=0.5512; Kish12_med=0.1500
+HAX,HAX7,96,65,truot,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,"Combined cross-genus sot: ESM2_150M=657 (ec=23, kp=634) vs Kmer3=626 (ec=35, kp=591)"
+HAX,HAX8,96,70,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,K. pneumo: 150M sot=634 vs Lin179=699; GEN VME=0.1136 (30/264)
+HAX,HAX9,96,70,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,E. coli VME: Non-US=0.0323 vs US=0.0146 (|diff|=0.0177 <=0.10)
+HAX,HAX10,96,70,dat,results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md,results/mic_cross_genus_20270227/cham_hax.txt,"+rule sot: E. coli 15 (vs 150M=23, A=63); K. pneumo 530 (vs 150M=634, A=710)"

@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "g0a": {
+      "bilinear": 1.0633370826275097e-08,
+      "res_cross_attn": 1.4169503598226996e-08,
+      "node_gate_resgcn": 7.152913650276815e-09
+    },
+    "p1_zeroshot": {
+      "ESM2_Mean_ChemBERTa": {
+        "zs_all48_auc": 0.9078525641025641,
+        "zs_all48_pos": 24,
+        "zs_all48_n": 336,
+        "zs_homolog_auc": 0.9278819887087963,
+        "zs_novelfold_auc": 0.8250000000000001,
+        "all179_mean_drug_auc": 0.9163493181845814,
+        "per_drug_auc": {
+          "amoxicillin/clavulanic acid": 0.9679738562091503,
+          "chloramphenicol": 0.9589430894308943,
+          "sulfisoxazole": 0.7180638722554892,
+          "cefoxitin": 0.9915032679738561,
+          "ciprofloxacin": 0.9893491124260355,
+          "nalidixic acid": 0.8313609467455622,
+          "gentamicin": 0.9572510822510824
+        },
+        "converged": true
+      },
+      "ESM2_ShufSeq_ChemBERTa": {
+        "zs_all48_auc": 0.781784188034188,
+        "zs_all48_pos": 24,
+        "zs_all48_n": 336,
+        "zs_homolog_auc": 0.8659624840648333,
+        "zs_novelfold_auc": 0.4551282051282052,
+        "all179_mean_drug_auc": 0.7861854461475871,
+        "per_drug_auc": {
+          "amoxicillin/clavulanic acid": 0.8549019607843137,
+          "chloramphenicol": 0.9060975609756098,
+          "sulfisoxazole": 0.7549900199600798,
+          "cefoxitin": 0.7901960784313725,
+          "ciprofloxacin": 0.7597633136094674,
+          "nalidixic acid": 0.7798816568047339,
+          "gentamicin": 0.6574675324675324
+        },
+        "converged": true
+      },
+      "ESM2_ResCrossAttn": {
+        "zs_all48_auc": 0.9431089743589743,
+        "zs_all48_pos": 24,
+        "zs_all48_n": 336,
+        "zs_homolog_auc": 0.9865234019304316,
+        "zs_novelfold_auc": 0.7743589743589744,
+        "all179_mean_drug_auc": 0.9508216093966494,
+        "per_drug_auc": {
+          "amoxicillin/clavulanic acid": 1.0,
+          "chloramphenicol": 0.9853658536585366,
+          "sulfisoxazole": 0.9570858283433135,
+          "cefoxitin": 0.9928104575163399,
+          "ciprofloxacin": 0.9822485207100591,
+          "nalidixic acid": 0.9573964497041421,
+          "gentamicin": 0.7808441558441558
+        },
+        "converged": true
+      },
+      "ESM2_ResCrossAttn_ShufSeq": {
+        "zs_all48_auc": 0.893028846153846,
+        "zs_all48_pos": 24,
+        "zs_all48_n": 336,
+        "zs_homolog_auc": 0.9668548533964669,
+        "zs_novelfold_auc": 0.6205128205128205,
+        "all179_mean_drug_auc": 0.9009797595590457,
+        "per_drug_auc": {
+          "amoxicillin/clavulanic acid": 0.9372549019607843,
+          "chloramphenicol": 0.95,
+          "sulfisoxazole": 0.8822355289421158,
+          "cefoxitin": 0.9522875816993465,
+          "ciprofloxacin": 0.9639053254437869,
+          "nalidixic acid": 0.942603550295858,
+          "gentamicin": 0.6785714285714285
+        },
+        "converged": true
+      }
+    },
+    "cmy_attention": [
+      {
+        "drug": "cefoxitin",
+        "source_id": "WP_000976514.1",
+        "total_score": 8.0772,
+        "L_p": 381,
+        "window_aa_frac": 0.105,
+        "window_attn_mass": 0.0714,
+        "enrichment": 0.6803,
+        "motifs": [
+          {
+            "motif": "SVSK",
+            "aa_1idx": "84-87"
+          },
+          {
+            "motif": "YAN",
+            "aa_1idx": "170-172"
+          },
+          {
+            "motif": "KTG",
+            "aa_1idx": "335-337"
+          }
+        ],
+        "top_residues": [
+          {
+            "aa_1idx": 32,
+            "aa": "V",
+            "attn": 0.02926,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 143,
+            "aa": "D",
+            "attn": 0.02721,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 247,
+            "aa": "V",
+            "attn": 0.02526,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 349,
+            "aa": "V",
+            "attn": 0.02405,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 346,
+            "aa": "V",
+            "attn": 0.02309,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 190,
+            "aa": "Y",
+            "attn": 0.02283,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 109,
+            "aa": "V",
+            "attn": 0.02199,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 50,
+            "aa": "V",
+            "attn": 0.02095,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 254,
+            "aa": "V",
+            "attn": 0.01969,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 144,
+            "aa": "D",
+            "attn": 0.01793,
+            "in_motif_win": false
+          }
+        ]
+      },
+      {
+        "drug": "amoxicillin/clavulanic acid",
+        "source_id": "WP_000976514.1",
+        "total_score": 8.4615,
+        "L_p": 381,
+        "window_aa_frac": 0.105,
+        "window_attn_mass": 0.333,
+        "enrichment": 3.1718,
+        "motifs": [
+          {
+            "motif": "SVSK",
+            "aa_1idx": "84-87"
+          },
+          {
+            "motif": "YAN",
+            "aa_1idx": "170-172"
+          },
+          {
+            "motif": "KTG",
+            "aa_1idx": "335-337"
+          }
+        ],
+        "top_residues": [
+          {
+            "aa_1idx": 81,
+            "aa": "E",
+            "attn": 0.08982,
+            "in_motif_win": true
+          },
+          {
+            "aa_1idx": 83,
+            "aa": "G",
+            "attn": 0.04466,
+            "in_motif_win": true
+          },
+          {
+            "aa_1idx": 58,
+            "aa": "P",
+            "attn": 0.03324,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 102,
+            "aa": "E",
+            "attn": 0.01791,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 86,
+            "aa": "S",
+            "attn": 0.01782,
+            "in_motif_win": true
+          },
+          {
+            "aa_1idx": 107,
+            "aa": "D",
+            "attn": 0.01678,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 80,
+            "aa": "F",
+            "attn": 0.01479,
+            "in_motif_win": true
+          },
+          {
+            "aa_1idx": 210,
+            "aa": "T",
+            "attn": 0.01384,
+            "in_motif_win": false
+          },
+          {
+            "aa_1idx": 338,
+            "aa": "S",
+            "attn": 0.01323,
+            "in_motif_win": true
+          },
+          {
+            "aa_1idx": 170,
+            "aa": "Y",
+            "attn": 0.01251,
+            "in_motif_win": true
+          }
+        ]
+      }
+    ],
+    "elapsed_sec": 2494.0
+  },
+  "p1_tab": [
+    {
+      "arm": "ESM2_Mean_ChemBERTa",
+      "loso_ll_drug": -1.2733408496702778,
+      "loso_ea": 0.7860929479900324,
+      "ext_ll_drug": -1.0624985233228548,
+      "chac": 0.5367431723762174,
+      "sot": 74,
+      "vme": 0.03406998158379374,
+      "ghep_sot": 35,
+      "phu_cell": 0.9356813805833998,
+      "rong_cell": 3.602321809373687,
+      "n_cell": 62
+    },
+    {
+      "arm": "ESM2_ShufSeq_ChemBERTa",
+      "loso_ll_drug": -1.4086890324303099,
+      "loso_ea": 0.749194630512057,
+      "ext_ll_drug": -1.449477717281053,
+      "chac": 0.48457399713954913,
+      "sot": 92,
+      "vme": 0.0423572744014733,
+      "ghep_sot": 32,
+      "phu_cell": 0.9174615377316471,
+      "rong_cell": 3.8783804812328375,
+      "n_cell": 62
+    },
+    {
+      "arm": "ESM2_ResCrossAttn",
+      "loso_ll_drug": -1.0717644714359191,
+      "loso_ea": 0.7849869814921862,
+      "ext_ll_drug": -0.9880487004287726,
+      "chac": 0.6282775999455152,
+      "sot": 49,
+      "vme": 0.02255985267034991,
+      "ghep_sot": 41,
+      "phu_cell": 0.928782880937676,
+      "rong_cell": 3.390436464617925,
+      "n_cell": 62
+    },
+    {
+      "arm": "ESM2_ResCrossAttn_ShufSeq",
+      "loso_ll_drug": -1.234616706464442,
+      "loso_ea": 0.7456929225608401,
+      "ext_ll_drug": -1.1079456546778579,
+      "chac": 0.5342913573520398,
+      "sot": 50,
+      "vme": 0.02302025782688766,
+      "ghep_sot": 34,
+      "phu_cell": 0.935564909684105,
+      "rong_cell": 3.766176760355795,
+      "n_cell": 62
+    }
+  ],
+  "p2_tab": [
+    {
+      "arm": "NodeGate_ResGCN_iFeat",
+      "loso_ll_drug": -1.1978179825497122,
+      "loso_ea": 0.7436460841015923,
+      "gamma_mean": 0.04971540647237436,
+      "ext_ll_drug": -1.1891035101128122,
+      "chac": 0.5890485595586733,
+      "sot": 166,
+      "vme": 0.07642725598526703,
+      "ghep_sot": 40,
+      "phu_cell": 0.9392287885054079,
+      "rong_cell": 3.816678924317979
+    },
+    {
+      "arm": "DualEmb_NoGraph_ESM2",
+      "loso_ll_drug": -1.1141444035496193,
+      "loso_ea": 0.7506419869890568,
+      "gamma_mean": 0.0,
+      "ext_ll_drug": -1.1354444975657907,
+      "chac": 0.6267792685418512,
+      "sot": 145,
+      "vme": 0.06675874769797421,
+      "ghep_sot": 36,
+      "phu_cell": 0.9300589897102112,
+      "rong_cell": 3.4326308758610757
+    },
+    {
+      "arm": "DualEmb_NoGraph_ESM2Shuf",
+      "loso_ll_drug": -1.1325436073572224,
+      "loso_ea": 0.7537912322945483,
+      "gamma_mean": 0.0,
+      "ext_ll_drug": -1.1093674540666936,
+      "chac": 0.6136348157733433,
+      "sot": 174,
+      "vme": 0.08011049723756906,
+      "ghep_sot": 37,
+      "phu_cell": 0.9261996807923194,
+      "rong_cell": 3.2366947239238213
+    },
+    {
+      "arm": "NodeGate_ResGCN_ESM2",
+      "loso_ll_drug": -1.130230642344481,
+      "loso_ea": 0.7575607452576472,
+      "gamma_mean": 0.04894227289029426,
+      "ext_ll_drug": -1.2280435322044139,
+      "chac": 0.5378328679425186,
+      "sot": 142,
+      "vme": 0.06537753222836096,
+      "ghep_sot": 36,
+      "phu_cell": 0.9153688616582714,
+      "rong_cell": 3.3843422898258884
+    }
+  ],
+  "p2_dilution": [
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "NodeGate_ResGCN_iFeat",
+      "single_gene_eta": 3.399077850211952,
+      "node_gamma": 0.0229146088482327
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "DualEmb_NoGraph_ESM2",
+      "single_gene_eta": 2.855090835627688,
+      "node_gamma": 0.0
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "DualEmb_NoGraph_ESM2Shuf",
+      "single_gene_eta": 2.802300220793167,
+      "node_gamma": 0.0
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "NodeGate_ResGCN_ESM2",
+      "single_gene_eta": 2.686705751671353,
+      "node_gamma": 0.0319555203449098
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "NodeGate_ResGCN_iFeat",
+      "single_gene_eta": 3.078759921448885,
+      "node_gamma": 0.0263622259016793
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "DualEmb_NoGraph_ESM2",
+      "single_gene_eta": 2.742397158829737,
+      "node_gamma": 0.0
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "DualEmb_NoGraph_ESM2Shuf",
+      "single_gene_eta": 3.109878098199288,
+      "node_gamma": 0.0
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "NodeGate_ResGCN_ESM2",
+      "single_gene_eta": 2.564647478080763,
+      "node_gamma": 0.0368814733036874
+    }
+  ],
+  "p3_tab": [
+    {
+      "arm": "Lin179_Raw_w30",
+      "loso_ll_drug": -0.9958221013045078,
+      "loso_ea": 0.812061341530347,
+      "loso_chac": 0.7487676208596385,
+      "loso_sot": 27,
+      "loso_ghep_sot": 16,
+      "loso_phu": 0.9205329220298315,
+      "ext_ll_drug": -1.0963742897043285,
+      "ext_ea": 0.7847383174807477,
+      "chac": 0.6152012531499013,
+      "sot": 166,
+      "vme": 0.07642725598526703,
+      "non_typh_sot": 91,
+      "ghep_sot": 36,
+      "phu_cell": 0.9199073177110932,
+      "rong_cell": 2.9936433436159127,
+      "n_cell": 62,
+      "kish_med": 0.1617490431034374
+    },
+    {
+      "arm": "ESM2_HomGraph_w30",
+      "loso_ll_drug": -1.0032819022852346,
+      "loso_ea": 0.8084349501676291,
+      "loso_chac": 0.7319899680013837,
+      "loso_sot": 19,
+      "loso_ghep_sot": 16,
+      "loso_phu": 0.9285006819560451,
+      "ext_ll_drug": -1.0252986570738587,
+      "ext_ea": 0.8203630933550112,
+      "chac": 0.6549751413198938,
+      "sot": 48,
+      "vme": 0.022099447513812154,
+      "non_typh_sot": 26,
+      "ghep_sot": 44,
+      "phu_cell": 0.9288669779062464,
+      "rong_cell": 3.0638200192424896,
+      "n_cell": 62,
+      "kish_med": 0.1617490431034374
+    },
+    {
+      "arm": "ESM2_HomGraph_wpca",
+      "loso_ll_drug": -1.0032819022852346,
+      "loso_ea": 0.8084349501676291,
+      "loso_chac": 0.6749113551846406,
+      "loso_sot": 48,
+      "loso_ghep_sot": 13,
+      "loso_phu": 0.9126838906399056,
+      "ext_ll_drug": -1.0252986570738587,
+      "ext_ea": 0.8203630933550112,
+      "chac": 0.509568889191582,
+      "sot": 168,
+      "vme": 0.07734806629834254,
+      "non_typh_sot": 17,
+      "ghep_sot": 34,
+      "phu_cell": 0.9290465103177852,
+      "rong_cell": 3.720632095013331,
+      "n_cell": 62,
+      "kish_med": 0.021428243783510652
+    },
+    {
+      "arm": "Kmer3_HomGraph_w30",
+      "loso_ll_drug": -0.9586270277196706,
+      "loso_ea": 0.8087973309689068,
+      "loso_chac": 0.7356222433624492,
+      "loso_sot": 19,
+      "loso_ghep_sot": 15,
+      "loso_phu": 0.9283733388670726,
+      "ext_ll_drug": -0.982684629019513,
+      "ext_ea": 0.8009079815365818,
+      "chac": 0.6651229312810734,
+      "sot": 53,
+      "vme": 0.02440147329650092,
+      "non_typh_sot": 30,
+      "ghep_sot": 42,
+      "phu_cell": 0.9220428539883906,
+      "rong_cell": 2.8989825133277716,
+      "n_cell": 62,
+      "kish_med": 0.1617490431034374
+    },
+    {
+      "arm": "ShufESM2_HomGraph_w30",
+      "loso_ll_drug": -0.97915088962629,
+      "loso_ea": 0.8082484490260996,
+      "loso_chac": 0.7435786560581165,
+      "loso_sot": 22,
+      "loso_ghep_sot": 16,
+      "loso_phu": 0.9253567147548651,
+      "ext_ll_drug": -1.0875178822998162,
+      "ext_ea": 0.7847337545504193,
+      "chac": 0.6574269563440713,
+      "sot": 167,
+      "vme": 0.07688766114180479,
+      "non_typh_sot": 95,
+      "ghep_sot": 38,
+      "phu_cell": 0.9162524364165506,
+      "rong_cell": 2.889731246078344,
+      "n_cell": 62,
+      "kish_med": 0.1617490431034374
+    }
+  ],
+  "p3_ctrl": [
+    {
+      "arm": "Lin179_Raw_w30",
+      "ext_ll_drug": -0.7607657625849497,
+      "ext_ll_obs": -0.757621479307727,
+      "ext_ea": 0.8304703772215496,
+      "chac": 0.7395434094317613,
+      "n_chac": 4438,
+      "sot": 24,
+      "vme": 0.04780876494023904,
+      "ghep_chac": 0.7393767705382436,
+      "ghep_sot": 23,
+      "ghep_vme": 0.045816733067729085,
+      "non_typh_sot": 24,
+      "non_typh_ghep_sot": 23,
+      "phu_cell": 0.9507735488939576,
+      "rong_cell": 2.8636802684820726,
+      "n_cell": 19,
+      "kish_med": 0.2248736323490034
+    },
+    {
+      "arm": "ESM2_HomGraph_w30",
+      "ext_ll_drug": -0.781271681654242,
+      "ext_ll_obs": -0.7784535081920544,
+      "ext_ea": 0.8249847501883083,
+      "chac": 0.7808698550241626,
+      "n_chac": 4686,
+      "sot": 24,
+      "vme": 0.04780876494023904,
+      "ghep_chac": 0.7807032161306449,
+      "ghep_sot": 23,
+      "ghep_vme": 0.045816733067729085,
+      "non_typh_sot": 24,
+      "non_typh_ghep_sot": 23,
+      "phu_cell": 0.9522710570904928,
+      "rong_cell": 2.7852318945414387,
+      "n_cell": 19,
+      "kish_med": 0.2248736323490034
+    },
+    {
+      "arm": "ESM2_HomGraph_wpca",
+      "ext_ll_drug": -0.781271681654242,
+      "ext_ll_obs": -0.7784535081920544,
+      "ext_ea": 0.8249847501883083,
+      "chac": 0.7795367438760207,
+      "n_chac": 4678,
+      "sot": 25,
+      "vme": 0.049800796812749,
+      "ghep_chac": 0.7793701049825029,
+      "ghep_sot": 24,
+      "ghep_vme": 0.04780876494023904,
+      "non_typh_sot": 25,
+      "non_typh_ghep_sot": 24,
+      "phu_cell": 0.9418045071502587,
+      "rong_cell": 2.7417511173145868,
+      "n_cell": 19,
+      "kish_med": 0.1669037868058108
+    },
+    {
+      "arm": "Kmer3_HomGraph_w30",
+      "ext_ll_drug": -0.7671440736895426,
+      "ext_ll_obs": -0.7641757298194573,
+      "ext_ea": 0.8250074343554774,
+      "chac": 0.7545409098483586,
+      "n_chac": 4528,
+      "sot": 24,
+      "vme": 0.04780876494023904,
+      "ghep_chac": 0.7543742709548409,
+      "ghep_sot": 23,
+      "ghep_vme": 0.045816733067729085,
+      "non_typh_sot": 24,
+      "non_typh_ghep_sot": 23,
+      "phu_cell": 0.9488011494909125,
+      "rong_cell": 2.750391103591147,
+      "n_cell": 19,
+      "kish_med": 0.2248736323490034
+    },
+    {
+      "arm": "ShufESM2_HomGraph_w30",
+      "ext_ll_drug": -0.7592539309468803,
+      "ext_ll_obs": -0.7561014437271892,
+      "ext_ea": 0.8303580681469763,
+      "chac": 0.7460423262789535,
+      "n_chac": 4477,
+      "sot": 24,
+      "vme": 0.04780876494023904,
+      "ghep_chac": 0.7458756873854357,
+      "ghep_sot": 23,
+      "ghep_vme": 0.045816733067729085,
+      "non_typh_sot": 24,
+      "non_typh_ghep_sot": 23,
+      "phu_cell": 0.9512369819984315,
+      "rong_cell": 2.8512645120636626,
+      "n_cell": 19,
+      "kish_med": 0.2248736323490034
+    }
+  ],
+  "p3_dilution": [
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "Lin179_Raw_w30",
+      "single_gene_eta": 4.6901225323178215
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR_rare_WP001747811",
+      "arm": "Lin179_Raw_w30",
+      "single_gene_eta": 0.0576197567331509
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "ESM2_HomGraph_w30",
+      "single_gene_eta": 6.68255522475348
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR_rare_WP001747811",
+      "arm": "ESM2_HomGraph_w30",
+      "single_gene_eta": 6.669608342044519
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "Kmer3_HomGraph_w30",
+      "single_gene_eta": 9.040525834553238
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR_rare_WP001747811",
+      "arm": "Kmer3_HomGraph_w30",
+      "single_gene_eta": 8.884552668066611
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR",
+      "arm": "ShufESM2_HomGraph_w30",
+      "single_gene_eta": 5.447608709216072
+    },
+    {
+      "thuoc": "chloramphenicol",
+      "gene": "floR_rare_WP001747811",
+      "arm": "ShufESM2_HomGraph_w30",
+      "single_gene_eta": 1.3335149742661443
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "Lin179_Raw_w30",
+      "single_gene_eta": 3.43898465581589
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2_rare_WP001043265",
+      "arm": "Lin179_Raw_w30",
+      "single_gene_eta": 0.0
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "ESM2_HomGraph_w30",
+      "single_gene_eta": 4.476890051418489
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2_rare_WP001043265",
+      "arm": "ESM2_HomGraph_w30",
+      "single_gene_eta": 4.476815379394709
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "Kmer3_HomGraph_w30",
+      "single_gene_eta": 3.936102636559312
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2_rare_WP001043265",
+      "arm": "Kmer3_HomGraph_w30",
+      "single_gene_eta": 3.920002532240658
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2",
+      "arm": "ShufESM2_HomGraph_w30",
+      "single_gene_eta": 3.732616112522642
+    },
+    {
+      "thuoc": "sulfisoxazole",
+      "gene": "sul2_rare_WP001043265",
+      "arm": "ShufESM2_HomGraph_w30",
+      "single_gene_eta": 0.0
+    },
+    {
+      "thuoc": "cefoxitin",
+      "gene": "blaCMY_unseen_WP065102238",
+      "arm": "Lin179_Raw_w30",
+      "single_gene_eta": 0.0
+    },
+    {
+      "thuoc": "cefoxitin",
+      "gene": "blaCMY_unseen_WP065102238",
+      "arm": "ESM2_HomGraph_w30",
+      "single_gene_eta": 9.003460346144037
+    },
+    {
+      "thuoc": "cefoxitin",
+      "gene": "blaCMY_unseen_WP065102238",
+      "arm": "Kmer3_HomGraph_w30",
+      "single_gene_eta": 8.749670522693929
+    },
+    {
+      "thuoc": "cefoxitin",
+      "gene": "blaCMY_unseen_WP065102238",
+      "arm": "ShufESM2_HomGraph_w30",
+      "single_gene_eta": 0.1861780822582172
+    }
+  ],
+  "cmy_enrichment": {
+    "cefoxitin": 0.6803,
+    "amox_clav": 3.1718,
+    "mean": 1.92605
+  },
+  "preds": [
+    {
+      "pred_id": "HAV1",
+      "confidence": 75,
+      "outcome": "dat",
+      "note": "ZS48 ESM2_Mean=0.9079 vs BPE=0.6732 (+0.2346) & ShufESM2=0.7818 (+0.1261)"
+    },
+    {
+      "pred_id": "HAV2",
+      "confidence": 60,
+      "outcome": "dat",
+      "note": "max(ESM2_Mean=0.9079, ESM2_ResCA=0.9431)=0.9431 vs HAU Kmer3=0.8464"
+    },
+    {
+      "pred_id": "HAV3",
+      "confidence": 65,
+      "outcome": "dat",
+      "note": "blaCMY-2 catalytic enrichment: cef=0.680x, aug=3.172x, mean=1.926x (<2.0)"
+    },
+    {
+      "pred_id": "HAV4",
+      "confidence": 70,
+      "outcome": "truot",
+      "note": "NodeGate_iFeat: floR=+3.3991 (>2.0, HAU -1.1947); LOSO LL=-1.1978 vs HAU ResGCN=-1.1942"
+    },
+    {
+      "pred_id": "HAV5",
+      "confidence": 65,
+      "outcome": "truot",
+      "note": "NoGraph_ESM2 Ext LL=-1.1354 vs Shuf=-1.1094 & HAU iFeat=-1.1570"
+    },
+    {
+      "pred_id": "HAV6",
+      "confidence": 80,
+      "outcome": "dat",
+      "note": "Ext10 sot: ESM2_Hom=48 vs Lin179=166, ShufESM2=167, HAU Lin66=165 (<=82)"
+    },
+    {
+      "pred_id": "HAV7",
+      "confidence": 70,
+      "outcome": "dat",
+      "note": "Ext10 ESM2_Hom(w30): sot=48 (<=60 vs A=70), cov62=0.9289 (>=0.90)"
+    },
+    {
+      "pred_id": "HAV8",
+      "confidence": 65,
+      "outcome": "truot",
+      "note": "Ext10 ESM2_Hom(wpca): Kish=0.0214 (>=0.12), cov62=0.9290, chac=0.5096, sot=168 (<70)"
+    },
+    {
+      "pred_id": "HAV9",
+      "confidence": 55,
+      "outcome": "truot",
+      "note": "Ext10 LL ESM2_Hom=-1.0253 (sot=48) vs Kmer3_Hom=-0.9827 (sot=53); floR=+6.68, sul2=+4.48"
+    },
+    {
+      "pred_id": "HAV10",
+      "confidence": 65,
+      "outcome": "dat",
+      "note": "ESM2_Hom(w30): alone sot=48 (>=41), +rule sot=44 (in [38,44], A+qt=41)"
+    }
+  ]
+}

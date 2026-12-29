@@ -1,0 +1,225 @@
+arm,serovar,thuoc,n,ll,ea,converged
+ESM2_Mean_ChemBERTa,Anatum,amoxicillin/clavulanic acid,172,-0.4659813181940945,0.8571428571428571,1
+ESM2_Mean_ChemBERTa,Anatum,chloramphenicol,178,-0.7627881072139743,0.9943820224719101,1
+ESM2_Mean_ChemBERTa,Anatum,sulfisoxazole,175,-1.2915100188758792,0.9545454545454546,1
+ESM2_Mean_ChemBERTa,Anatum,cefoxitin,178,-1.2944507643302485,0.8728323699421965,1
+ESM2_Mean_ChemBERTa,Anatum,ciprofloxacin,178,-0.9317800571510155,0.21739130434782608,1
+ESM2_Mean_ChemBERTa,Anatum,nalidixic acid,178,-0.7724289091075301,0.9378531073446328,1
+ESM2_Mean_ChemBERTa,Anatum,gentamicin,178,-0.972376769462225,0.9893617021276596,1
+ESM2_ShufSeq_ChemBERTa,Anatum,amoxicillin/clavulanic acid,172,-0.40488858449651466,0.8571428571428571,1
+ESM2_ShufSeq_ChemBERTa,Anatum,chloramphenicol,178,-1.2528517454359707,0.9831460674157303,1
+ESM2_ShufSeq_ChemBERTa,Anatum,sulfisoxazole,175,-1.3378277105656238,0.9155844155844156,1
+ESM2_ShufSeq_ChemBERTa,Anatum,cefoxitin,178,-2.202762696237801,0.8323699421965318,1
+ESM2_ShufSeq_ChemBERTa,Anatum,ciprofloxacin,178,-0.7521014094060479,0.0,1
+ESM2_ShufSeq_ChemBERTa,Anatum,nalidixic acid,178,-1.181817393515028,0.9491525423728814,1
+ESM2_ShufSeq_ChemBERTa,Anatum,gentamicin,178,-1.1468063299560305,0.9787234042553191,1
+ESM2_ResCrossAttn,Anatum,amoxicillin/clavulanic acid,172,-0.3498981664502067,0.8571428571428571,1
+ESM2_ResCrossAttn,Anatum,chloramphenicol,178,-0.6529415040199158,0.9943820224719101,1
+ESM2_ResCrossAttn,Anatum,sulfisoxazole,175,-1.1425595072508732,0.9805194805194806,1
+ESM2_ResCrossAttn,Anatum,cefoxitin,178,-2.1707900585310647,0.8786127167630058,1
+ESM2_ResCrossAttn,Anatum,ciprofloxacin,178,-0.6661433098674407,0.2608695652173913,1
+ESM2_ResCrossAttn,Anatum,nalidixic acid,178,-0.7244510993705849,0.9491525423728814,1
+ESM2_ResCrossAttn,Anatum,gentamicin,178,-1.0608275832385792,0.9893617021276596,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,amoxicillin/clavulanic acid,172,-0.45005729421668883,0.5714285714285714,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,chloramphenicol,178,-0.6514187997831227,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,sulfisoxazole,175,-1.2582186236856383,0.9805194805194806,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,cefoxitin,178,-2.4273111280894493,0.884393063583815,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,ciprofloxacin,178,-0.6243639282135552,0.0,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,nalidixic acid,178,-0.627961310454392,0.943502824858757,1
+ESM2_ResCrossAttn_ShufSeq,Anatum,gentamicin,178,-1.045847705762861,0.9893617021276596,1
+ESM2_Mean_ChemBERTa,Enteritidis,amoxicillin/clavulanic acid,245,-0.5471624892446226,0.96875,1
+ESM2_Mean_ChemBERTa,Enteritidis,chloramphenicol,245,-0.7508614448640947,1.0,1
+ESM2_Mean_ChemBERTa,Enteritidis,sulfisoxazole,228,-1.1956582761162666,0.967391304347826,1
+ESM2_Mean_ChemBERTa,Enteritidis,cefoxitin,245,-0.8240943561305167,0.9754098360655737,1
+ESM2_Mean_ChemBERTa,Enteritidis,ciprofloxacin,245,-1.1657349247655995,0.006802721088435374,1
+ESM2_Mean_ChemBERTa,Enteritidis,nalidixic acid,245,-0.7231206454329745,0.9918367346938776,1
+ESM2_Mean_ChemBERTa,Enteritidis,gentamicin,245,-0.9176979125605239,0.9841269841269841,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,amoxicillin/clavulanic acid,245,-0.5922964059031277,0.84375,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,chloramphenicol,245,-0.7847187403690244,0.9959183673469387,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,sulfisoxazole,228,-1.2048961123780777,0.967391304347826,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,cefoxitin,245,-0.9165598117517824,0.9713114754098361,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,ciprofloxacin,245,-1.2075862371745305,0.006802721088435374,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,nalidixic acid,245,-0.6936640439288774,0.9959183673469387,1
+ESM2_ShufSeq_ChemBERTa,Enteritidis,gentamicin,245,-1.0062674371007256,0.9841269841269841,1
+ESM2_ResCrossAttn,Enteritidis,amoxicillin/clavulanic acid,245,-0.5619126120352396,0.625,1
+ESM2_ResCrossAttn,Enteritidis,chloramphenicol,245,-0.8377893806494712,0.9959183673469387,1
+ESM2_ResCrossAttn,Enteritidis,sulfisoxazole,228,-1.1982872823985458,0.967391304347826,1
+ESM2_ResCrossAttn,Enteritidis,cefoxitin,245,-0.8695145630407732,0.9713114754098361,1
+ESM2_ResCrossAttn,Enteritidis,ciprofloxacin,245,-1.3502409099918544,0.0,1
+ESM2_ResCrossAttn,Enteritidis,nalidixic acid,245,-0.6996410149346499,0.9959183673469387,1
+ESM2_ResCrossAttn,Enteritidis,gentamicin,245,-0.9439203551438078,0.9841269841269841,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,amoxicillin/clavulanic acid,245,-0.551433489624113,0.75,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,chloramphenicol,245,-0.7844801556273071,0.9959183673469387,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,sulfisoxazole,228,-1.2191675629825205,0.967391304347826,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,cefoxitin,245,-0.8138185097574993,0.9754098360655737,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,ciprofloxacin,245,-1.4781002157124759,0.0,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,nalidixic acid,245,-0.7271955914085095,0.9918367346938776,1
+ESM2_ResCrossAttn_ShufSeq,Enteritidis,gentamicin,245,-0.9761371960171508,0.9841269841269841,1
+ESM2_Mean_ChemBERTa,Heidelberg,amoxicillin/clavulanic acid,338,-0.9822536600311607,0.23711340206185566,1
+ESM2_Mean_ChemBERTa,Heidelberg,chloramphenicol,342,-2.2548410931544565,0.7833827893175074,1
+ESM2_Mean_ChemBERTa,Heidelberg,sulfisoxazole,310,-2.4703429634026897,0.643312101910828,1
+ESM2_Mean_ChemBERTa,Heidelberg,cefoxitin,342,-2.6455931633954135,0.9470404984423676,1
+ESM2_Mean_ChemBERTa,Heidelberg,ciprofloxacin,342,-0.623690549968886,0.0,1
+ESM2_Mean_ChemBERTa,Heidelberg,nalidixic acid,342,-4.604054988735026,0.7309941520467836,1
+ESM2_Mean_ChemBERTa,Heidelberg,gentamicin,342,-2.918868110166799,0.925531914893617,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,amoxicillin/clavulanic acid,338,-1.5714380682878624,0.5360824742268041,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,chloramphenicol,342,-1.8100316610258167,0.9525222551928784,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,sulfisoxazole,310,-1.8743891718494348,0.5159235668789809,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,cefoxitin,342,-1.0143379011540092,0.9781931464174455,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,ciprofloxacin,342,-0.7752301227267612,0.0,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,nalidixic acid,342,-4.613303998748148,0.7514619883040936,1
+ESM2_ShufSeq_ChemBERTa,Heidelberg,gentamicin,342,-2.497511997612271,0.7287234042553191,1
+ESM2_ResCrossAttn,Heidelberg,amoxicillin/clavulanic acid,338,-1.6120118134250645,0.17525773195876287,1
+ESM2_ResCrossAttn,Heidelberg,chloramphenicol,342,-0.7677059709765625,0.9762611275964391,1
+ESM2_ResCrossAttn,Heidelberg,sulfisoxazole,310,-0.9680440936593094,0.9554140127388535,1
+ESM2_ResCrossAttn,Heidelberg,cefoxitin,342,-1.7905327969215317,0.9252336448598131,1
+ESM2_ResCrossAttn,Heidelberg,ciprofloxacin,342,-0.6542288295038077,0.0,1
+ESM2_ResCrossAttn,Heidelberg,nalidixic acid,342,-2.5080952881970395,0.7894736842105263,1
+ESM2_ResCrossAttn,Heidelberg,gentamicin,342,-1.220689261206413,0.8936170212765957,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,amoxicillin/clavulanic acid,338,-1.3987640567075554,0.16494845360824742,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,chloramphenicol,342,-1.0709254139388957,0.9614243323442137,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,sulfisoxazole,310,-1.0361996064380903,0.9745222929936306,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,cefoxitin,342,-1.6049206714851447,0.9221183800623053,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,ciprofloxacin,342,-0.8977653228119804,0.0,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,nalidixic acid,342,-1.8977069334004668,0.7573099415204678,1
+ESM2_ResCrossAttn_ShufSeq,Heidelberg,gentamicin,342,-3.783959783933531,0.1595744680851064,1
+ESM2_Mean_ChemBERTa,Infantis,amoxicillin/clavulanic acid,98,-0.9531646866418796,0.75,1
+ESM2_Mean_ChemBERTa,Infantis,chloramphenicol,128,-1.109059934119411,0.9716981132075472,1
+ESM2_Mean_ChemBERTa,Infantis,sulfisoxazole,126,-1.0871928170156953,0.9696969696969697,1
+ESM2_Mean_ChemBERTa,Infantis,cefoxitin,128,-1.6693167142935446,0.8558558558558559,1
+ESM2_Mean_ChemBERTa,Infantis,ciprofloxacin,128,-1.204464185196818,0.0,1
+ESM2_Mean_ChemBERTa,Infantis,nalidixic acid,128,-1.3219852907254588,0.9491525423728814,1
+ESM2_Mean_ChemBERTa,Infantis,gentamicin,128,-1.158509202381484,0.9285714285714286,1
+ESM2_ShufSeq_ChemBERTa,Infantis,amoxicillin/clavulanic acid,98,-0.8009365291507586,0.8,1
+ESM2_ShufSeq_ChemBERTa,Infantis,chloramphenicol,128,-1.1758498020980284,0.9622641509433962,1
+ESM2_ShufSeq_ChemBERTa,Infantis,sulfisoxazole,126,-1.174685443916709,0.9696969696969697,1
+ESM2_ShufSeq_ChemBERTa,Infantis,cefoxitin,128,-2.095381532940128,0.7837837837837838,1
+ESM2_ShufSeq_ChemBERTa,Infantis,ciprofloxacin,128,-1.1582757388959082,0.0,1
+ESM2_ShufSeq_ChemBERTa,Infantis,nalidixic acid,128,-1.5045327445051049,0.9576271186440678,1
+ESM2_ShufSeq_ChemBERTa,Infantis,gentamicin,128,-1.170774577815631,0.9166666666666666,1
+ESM2_ResCrossAttn,Infantis,amoxicillin/clavulanic acid,98,-0.8750417775226191,0.6,1
+ESM2_ResCrossAttn,Infantis,chloramphenicol,128,-0.7107195900300991,1.0,1
+ESM2_ResCrossAttn,Infantis,sulfisoxazole,126,-1.081301049722033,0.9696969696969697,1
+ESM2_ResCrossAttn,Infantis,cefoxitin,128,-1.4448547528924482,0.8558558558558559,1
+ESM2_ResCrossAttn,Infantis,ciprofloxacin,128,-1.0986563995824525,0.0,1
+ESM2_ResCrossAttn,Infantis,nalidixic acid,128,-1.19603136329345,0.9830508474576272,1
+ESM2_ResCrossAttn,Infantis,gentamicin,128,-1.0510015925395246,0.9285714285714286,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,amoxicillin/clavulanic acid,98,-1.2543709721366831,0.6,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,chloramphenicol,128,-0.8065037662943227,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,sulfisoxazole,126,-1.0713246833726,0.9696969696969697,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,cefoxitin,128,-1.7754599129407262,0.9009009009009009,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,ciprofloxacin,128,-1.0232187762308158,0.0,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,nalidixic acid,128,-1.323344826213428,0.9491525423728814,1
+ESM2_ResCrossAttn_ShufSeq,Infantis,gentamicin,128,-1.0634107353975333,0.9166666666666666,1
+ESM2_Mean_ChemBERTa,Kentucky,amoxicillin/clavulanic acid,245,-0.36555564825251385,0.9523809523809523,1
+ESM2_Mean_ChemBERTa,Kentucky,chloramphenicol,245,-1.4053347872214743,0.9956709956709957,1
+ESM2_Mean_ChemBERTa,Kentucky,sulfisoxazole,238,-1.5868323640052586,0.9891304347826086,1
+ESM2_Mean_ChemBERTa,Kentucky,cefoxitin,245,-1.2255995384572498,0.9578059071729957,1
+ESM2_Mean_ChemBERTa,Kentucky,ciprofloxacin,245,-0.25453652682364974,0.0,1
+ESM2_Mean_ChemBERTa,Kentucky,nalidixic acid,245,-1.5859622317720476,0.9836734693877551,1
+ESM2_Mean_ChemBERTa,Kentucky,gentamicin,245,-0.9635163464707247,0.994535519125683,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,amoxicillin/clavulanic acid,245,-0.3955995622780142,0.9523809523809523,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,chloramphenicol,245,-2.3182759362070637,0.9956709956709957,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,sulfisoxazole,238,-1.7581052953753038,0.9782608695652174,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,cefoxitin,245,-1.2478950529536836,0.9620253164556962,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,ciprofloxacin,245,-0.32785170181374834,0.0,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,nalidixic acid,245,-1.5121332325944714,0.9959183673469387,1
+ESM2_ShufSeq_ChemBERTa,Kentucky,gentamicin,245,-0.9996932546259064,0.9890710382513661,1
+ESM2_ResCrossAttn,Kentucky,amoxicillin/clavulanic acid,245,-0.39768425574360644,0.9047619047619048,1
+ESM2_ResCrossAttn,Kentucky,chloramphenicol,245,-1.1769347140753696,1.0,1
+ESM2_ResCrossAttn,Kentucky,sulfisoxazole,238,-1.4026632959012455,0.9891304347826086,1
+ESM2_ResCrossAttn,Kentucky,cefoxitin,245,-1.1833831206163699,0.9620253164556962,1
+ESM2_ResCrossAttn,Kentucky,ciprofloxacin,245,-0.2698007496024693,0.0,1
+ESM2_ResCrossAttn,Kentucky,nalidixic acid,245,-1.1707839669425437,0.9959183673469387,1
+ESM2_ResCrossAttn,Kentucky,gentamicin,245,-1.0704154659749505,0.994535519125683,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,amoxicillin/clavulanic acid,245,-0.37713645909915094,0.8571428571428571,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,chloramphenicol,245,-2.159605180097735,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,sulfisoxazole,238,-1.4649069586451355,0.9836956521739131,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,cefoxitin,245,-1.2403382394523192,0.9535864978902954,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,ciprofloxacin,245,-0.4189958559834854,0.1,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,nalidixic acid,245,-1.2788676419240732,0.9877551020408163,1
+ESM2_ResCrossAttn_ShufSeq,Kentucky,gentamicin,245,-1.0668077183439006,0.9890710382513661,1
+ESM2_Mean_ChemBERTa,Montevideo,amoxicillin/clavulanic acid,110,-0.5126703874449212,0.7333333333333333,1
+ESM2_Mean_ChemBERTa,Montevideo,chloramphenicol,121,-0.7070371774669421,1.0,1
+ESM2_Mean_ChemBERTa,Montevideo,sulfisoxazole,115,-1.544111889453398,0.8611111111111112,1
+ESM2_Mean_ChemBERTa,Montevideo,cefoxitin,121,-0.8724765500022527,0.9396551724137931,1
+ESM2_Mean_ChemBERTa,Montevideo,ciprofloxacin,121,-0.6534026788721734,0.0,1
+ESM2_Mean_ChemBERTa,Montevideo,nalidixic acid,121,-1.0393772534114296,0.9752066115702479,1
+ESM2_Mean_ChemBERTa,Montevideo,gentamicin,121,-1.926743798207343,0.8269230769230769,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,amoxicillin/clavulanic acid,110,-0.8329715867696779,0.7333333333333333,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,chloramphenicol,121,-0.9408641998494611,0.9495798319327731,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,sulfisoxazole,115,-1.6422032827413766,0.5555555555555556,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,cefoxitin,121,-1.2364409123071112,0.853448275862069,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,ciprofloxacin,121,-0.6172344498435046,0.05,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,nalidixic acid,121,-1.452128282179665,0.9173553719008265,1
+ESM2_ShufSeq_ChemBERTa,Montevideo,gentamicin,121,-2.4839102848593617,0.625,1
+ESM2_ResCrossAttn,Montevideo,amoxicillin/clavulanic acid,110,-0.5125411051896162,0.8666666666666667,1
+ESM2_ResCrossAttn,Montevideo,chloramphenicol,121,-0.7558780712959006,0.9831932773109243,1
+ESM2_ResCrossAttn,Montevideo,sulfisoxazole,115,-1.6588748911257694,0.8333333333333334,1
+ESM2_ResCrossAttn,Montevideo,cefoxitin,121,-0.9615553797533045,0.8793103448275862,1
+ESM2_ResCrossAttn,Montevideo,ciprofloxacin,121,-0.7230997661591434,0.0,1
+ESM2_ResCrossAttn,Montevideo,nalidixic acid,121,-0.8001895313202416,1.0,1
+ESM2_ResCrossAttn,Montevideo,gentamicin,121,-2.241867075666453,0.7980769230769231,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,amoxicillin/clavulanic acid,110,-0.5715443584036943,0.7333333333333333,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,chloramphenicol,121,-0.5644279386075595,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,sulfisoxazole,115,-1.5473885764790645,0.9444444444444444,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,cefoxitin,121,-1.2144349612044758,0.9396551724137931,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,ciprofloxacin,121,-0.715274199633807,0.0,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,nalidixic acid,121,-1.4276999796015843,0.8842975206611571,1
+ESM2_ResCrossAttn_ShufSeq,Montevideo,gentamicin,121,-2.327306335164189,0.5961538461538461,1
+ESM2_Mean_ChemBERTa,Newport,amoxicillin/clavulanic acid,69,-0.7825594301906073,0.9,1
+ESM2_Mean_ChemBERTa,Newport,chloramphenicol,80,-0.6508579471155382,0.9777777777777777,1
+ESM2_Mean_ChemBERTa,Newport,sulfisoxazole,68,-0.9117748761746941,1.0,1
+ESM2_Mean_ChemBERTa,Newport,cefoxitin,79,-0.7419825280712569,0.9791666666666666,1
+ESM2_Mean_ChemBERTa,Newport,ciprofloxacin,80,-0.8809647071602962,0.3333333333333333,1
+ESM2_Mean_ChemBERTa,Newport,nalidixic acid,80,-1.3439054535598,0.925,1
+ESM2_Mean_ChemBERTa,Newport,gentamicin,80,-1.2484821810241724,0.9672131147540983,1
+ESM2_ShufSeq_ChemBERTa,Newport,amoxicillin/clavulanic acid,69,-0.7413158755880266,0.9,1
+ESM2_ShufSeq_ChemBERTa,Newport,chloramphenicol,80,-0.7386112773601059,1.0,1
+ESM2_ShufSeq_ChemBERTa,Newport,sulfisoxazole,68,-1.8966088848896505,1.0,1
+ESM2_ShufSeq_ChemBERTa,Newport,cefoxitin,79,-1.118912400720717,0.9583333333333334,1
+ESM2_ShufSeq_ChemBERTa,Newport,ciprofloxacin,80,-0.8284819031571466,0.16666666666666666,1
+ESM2_ShufSeq_ChemBERTa,Newport,nalidixic acid,80,-1.3090910858568123,0.925,1
+ESM2_ShufSeq_ChemBERTa,Newport,gentamicin,80,-1.538735300894151,0.9344262295081968,1
+ESM2_ResCrossAttn,Newport,amoxicillin/clavulanic acid,69,-0.671506215935165,0.9,1
+ESM2_ResCrossAttn,Newport,chloramphenicol,80,-0.6702187284633416,0.9777777777777777,1
+ESM2_ResCrossAttn,Newport,sulfisoxazole,68,-0.6989385296523227,0.967741935483871,1
+ESM2_ResCrossAttn,Newport,cefoxitin,79,-0.652704103944982,0.9583333333333334,1
+ESM2_ResCrossAttn,Newport,ciprofloxacin,80,-0.7645210940370095,0.3333333333333333,1
+ESM2_ResCrossAttn,Newport,nalidixic acid,80,-1.231500917858927,0.9375,1
+ESM2_ResCrossAttn,Newport,gentamicin,80,-1.0317591748510928,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Newport,amoxicillin/clavulanic acid,69,-1.7345018496771953,0.8,1
+ESM2_ResCrossAttn_ShufSeq,Newport,chloramphenicol,80,-0.6084183838018784,1.0,1
+ESM2_ResCrossAttn_ShufSeq,Newport,sulfisoxazole,68,-0.7141573469815455,0.967741935483871,1
+ESM2_ResCrossAttn_ShufSeq,Newport,cefoxitin,79,-1.085397968617715,0.9583333333333334,1
+ESM2_ResCrossAttn_ShufSeq,Newport,ciprofloxacin,80,-0.6713024328497834,0.16666666666666666,1
+ESM2_ResCrossAttn_ShufSeq,Newport,nalidixic acid,80,-1.3324202863205488,0.95,1
+ESM2_ResCrossAttn_ShufSeq,Newport,gentamicin,80,-1.2179562195171818,1.0,1
+ESM2_Mean_ChemBERTa,Saintpaul,amoxicillin/clavulanic acid,338,-1.2850022799425413,0.49038461538461536,1
+ESM2_Mean_ChemBERTa,Saintpaul,chloramphenicol,338,-0.7861116314940467,0.9644970414201184,1
+ESM2_Mean_ChemBERTa,Saintpaul,sulfisoxazole,304,-0.9249093779094224,0.9294605809128631,1
+ESM2_Mean_ChemBERTa,Saintpaul,cefoxitin,338,-1.2716050916555015,0.9487951807228916,1
+ESM2_Mean_ChemBERTa,Saintpaul,ciprofloxacin,338,-0.6267221396511042,0.06,1
+ESM2_Mean_ChemBERTa,Saintpaul,nalidixic acid,338,-1.0893011376396025,0.9545454545454546,1
+ESM2_Mean_ChemBERTa,Saintpaul,gentamicin,338,-0.9682895079913584,0.9714285714285714,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,amoxicillin/clavulanic acid,338,-1.61479006577665,0.35096153846153844,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,chloramphenicol,338,-1.3332789801660296,0.6834319526627219,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,sulfisoxazole,304,-1.2567422523462324,0.5684647302904564,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,cefoxitin,338,-2.8970390562909554,0.4186746987951807,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,ciprofloxacin,338,-1.1168117797544292,0.48,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,nalidixic acid,338,-1.1750830605354519,0.9484848484848485,1
+ESM2_ShufSeq_ChemBERTa,Saintpaul,gentamicin,338,-1.307356299326645,0.9285714285714286,1
+ESM2_ResCrossAttn,Saintpaul,amoxicillin/clavulanic acid,338,-1.4519093439436346,0.2403846153846154,1
+ESM2_ResCrossAttn,Saintpaul,chloramphenicol,338,-0.6335862241113164,0.9970414201183432,1
+ESM2_ResCrossAttn,Saintpaul,sulfisoxazole,304,-0.8867073931205847,0.9543568464730291,1
+ESM2_ResCrossAttn,Saintpaul,cefoxitin,338,-1.3504501056012619,0.9307228915662651,1
+ESM2_ResCrossAttn,Saintpaul,ciprofloxacin,338,-0.9358509285510374,0.14,1
+ESM2_ResCrossAttn,Saintpaul,nalidixic acid,338,-1.1831879501776068,0.9606060606060606,1
+ESM2_ResCrossAttn,Saintpaul,gentamicin,338,-1.079115445016256,0.9523809523809523,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,amoxicillin/clavulanic acid,338,-1.5171158985335387,0.13942307692307693,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,chloramphenicol,338,-0.7377892381607338,0.9822485207100592,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,sulfisoxazole,304,-0.786917036594269,0.979253112033195,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,cefoxitin,338,-2.3944062512508397,0.5933734939759037,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,ciprofloxacin,338,-0.7229558714650354,0.1,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,nalidixic acid,338,-1.5868160721742002,0.9424242424242424,1
+ESM2_ResCrossAttn_ShufSeq,Saintpaul,gentamicin,338,-1.122313729263836,0.9,1

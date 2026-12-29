@@ -1,0 +1,11 @@
+round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
+HAY,HAY1,97,85,dat,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"Sal10 masked=0, sot=46, chac=0.7214, cov62=0.9218"
+HAY,HAY2,97,85,truot,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,E. coli CoreMask: FOX chac=0.7753 cov=0.7692; AUG chac=0.5079 cov=0.5957
+HAY,HAY3,97,80,truot,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"E. coli CoreMask overall: cov6=0.7734 (raw 0.6682), chac=0.5316, LL=-1.6156 (raw -2.3616), VME=0.0633, GEN_VME=0.0331"
+HAY,HAY4,97,75,dat,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"Recalib_Only@50 cov: E. coli=0.9312, K. pneumo=0.9565 (>=0.88)"
+HAY,HAY5,97,75,dat,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"K. pneumo@100 FT vs Recalib: VME 0.0147 vs 0.0255, width 5.599 vs 6.002, LL -0.9872 vs -2.9117"
+HAY,HAY6,97,80,dat,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,E. coli@20 LL: FT=-2.1340 vs ScrESM2=-2.2372 & ScrLin=-2.2539; VME FT=0.0408 vs ScrLin=0.1106
+HAY,HAY7,97,70,truot,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,K. pneumo@20 LL: FT=-2.5368 vs ScrESM2=-2.4729 & ScrLin=-2.4717
+HAY,HAY8,97,70,truot,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"K. pneumo FT-Scr gap: @20=-0.0640 -> @200=-0.0114; @200 VME=0.0152, cov=0.9183"
+HAY,HAY9,97,65,dat,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,"K. pneumo@50 Thresh vs Recalib: LL -1.4511 vs -2.9117, width 5.963 vs 6.169, cov=0.9623"
+HAY,HAY10,97,70,truot,results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md,results/mic_coremask_fewshot_20270228/cham_hay.txt,Scratch@50 ESM2 vs LinRaw LL: E. coli -1.4537 vs -1.4273; K. pneumo -1.2400 vs -1.3081

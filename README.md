@@ -1,18 +1,15 @@
-> ## Đọc cái này trước, 15:58 ngày 14/12/2026
+> ## Đọc cái này trước, cập nhật 29/12/2026
 >
-> **Phần còn lại của tệp này là giai đoạn GCN GR1, đã xong từ lâu.** Dự án hiện có **hai bản thảo**:
+> Dự án hiện có **ba bản thảo** (toàn bộ số liệu của Bản thảo 1–2 được giữ nguyên bất biến):
 >
 > | | nơi đọc |
 > |---|---|
-> | **Bản thảo 1**, GCN GR1 và giải phẫu phần dư | `results/ban_thao_q1/` |
+> | **Bản thảo 3 (Mới nhất — Chuẩn nộp Q1)**, `UniMIC-ESM2`: dự báo MIC không danh mục ánh xạ gene–thuốc xuyên **5 chi, 3 bộ vi khuẩn (`26.780` MIC mù)** | [README_UNIMIC.md](README_UNIMIC.md) · `results/ban_thao_3_unimic/` (`MANUSCRIPT_3_UNIMIC_Q1.docx`, `SUPPLEMENTARY_INFO_UNIMIC_Q1.docx`, 7 hình 300 DPI, 8 bảng) |
 > | **Bản thảo 2**, dự đoán MIC có bảo đảm không phân phối | `results/ban_thao_2_mic/` |
+> | **Bản thảo 1**, GCN GR1 và giải phẫu phần dư | `results/ban_thao_q1/` |
 >
-> Vào `results/ban_thao_2_mic/DOC_TRUOC_VI.md` để biết đọc tệp nào theo thứ tự nào, và
-> `results/ban_thao_2_mic/BAN_NOP_GHEP_EN.md` để xem bản nộp ghép sẵn.
->
-> Nhật ký từng đêm: `results/BAT_DAU_O_DAY_VI.md`, mới nhất ở trên cùng.
-> Sổ cái dự đoán: `results/du_doan_tat_ca.csv`, **875 phép thử thật, 293 sai**.
-> Bộ kiểm chứng: `code/gr1_catalog/verify.py`, tính lại mọi con số đã báo từ tệp nguồn.
+> Kiểm toán tự động toàn bộ Bản thảo 3 (**104/104 phép kiểm, 12/12 bộ kiểm chứng độc lập xanh, 10 đợt chốt trước `HAV–HBE` / 96 phép thử**): `python code/gr1_mic/soat_ban_thao_3.py`.
+> Sổ cái Bản thảo 2 giữ nguyên: `results/du_doan_tat_ca.csv` (**993 phép thử thật, 311 sai**; `code/gr1_mic/soat_ban_thao_2.py` **218/218**).
 
 # GCN GR1 trên dữ liệu Salmonella
 
