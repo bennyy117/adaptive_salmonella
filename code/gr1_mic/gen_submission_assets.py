@@ -7,7 +7,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle, Rectangle
 from scipy.optimize import minimize
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -228,6 +228,184 @@ def render_minimal_diagram(stem: str, page_name: str, nodes: list, edges: list,
 
     plt.tight_layout(pad=0.06)
     fig.savefig(OUT_PNG / f"{stem}.png", dpi=240, facecolor=WHITE, bbox_inches="tight")
+    plt.close(fig)
+
+
+# xây dựng và tạo dữ liệu cho phần build visual q1 overview
+def build_visual_q1_overview(lang: str = "en"):
+    vi = (lang == "vi")
+    fig, ax = plt.subplots(figsize=(15.6, 8.2), dpi=300)
+    fig.patch.set_facecolor(WHITE)
+    ax.set_facecolor(WHITE)
+    ax.set_xlim(0.0, 16.0)
+    ax.set_ylim(0.0, 8.55)
+    ax.axis("off")
+
+    # thực hiện xử lý cho hàm box
+    def box(x, y, w, h, title, sub="", ec=NAVY, fc=WHITE, lw=2.0, fs=12.5, sub_fs=10.5):
+        tcol = WHITE if fc == NAVY else BLACK
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.12",
+                                    facecolor=fc, edgecolor=ec, linewidth=lw, zorder=3))
+        if sub:
+            ax.text(x + w / 2, y + h * 0.67, title, ha="center", va="center",
+                    fontsize=fs, fontweight="bold", color=tcol, zorder=5)
+            ax.text(x + w / 2, y + h * 0.28, sub, ha="center", va="center",
+                    fontsize=sub_fs, color=tcol, zorder=5)
+        else:
+            ax.text(x + w / 2, y + h / 2, title, ha="center", va="center",
+                    fontsize=fs, fontweight="bold", color=tcol, zorder=5)
+
+    # thực hiện xử lý cho hàm arr
+    def arr(p1, p2, col=NAVY, ls="-", lw=2.0, lbl="", lxy=None):
+        ax.add_patch(FancyArrowPatch(p1, p2, arrowstyle="-|>,head_length=8,head_width=4.8",
+                                     color=col, linestyle=ls, linewidth=lw, zorder=5))
+        if lbl:
+            lx, ly = lxy if lxy else ((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2 + 0.24)
+            ax.text(lx, ly, lbl, ha="center", va="center", fontsize=10.5, fontweight="bold",
+                    color=BLACK, bbox=dict(boxstyle="round,pad=0.08", fc=WHITE, ec="none"), zorder=7)
+
+    ax.text(0.25, 8.32, "a  " + ("Dữ liệu WGS & MIC" if vi else "WGS & Censored MICs"),
+            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(5.15, 8.32, "b  " + ("Đồ thị ESM-2 & Tách lõi (0% nhãn)" if vi else "ESM-2 Graph & SelfCoreDecouple (0% labels)"),
+            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+
+    t_x = np.linspace(0.38, 2.38, 90)
+    ax.plot(t_x, 7.30 + 0.22 * np.sin(8.5 * (t_x - 0.38)), color=NAVY, lw=2.4, zorder=4)
+    ax.plot(t_x, 7.30 - 0.22 * np.sin(8.5 * (t_x - 0.38)), color=CRIMSON, lw=2.4, zorder=4)
+    for xi in np.linspace(0.48, 2.28, 9):
+        y1 = 7.30 + 0.22 * np.sin(8.5 * (xi - 0.38))
+        y2 = 7.30 - 0.22 * np.sin(8.5 * (xi - 0.38))
+        ax.plot([xi, xi], [y1, y2], color=BLACK, lw=1.1, zorder=3)
+    ax.text(3.45, 7.46, "4,503 WGS" if not vi else "4.503 bộ gen", fontsize=12.0, fontweight="bold", color=BLACK, ha="center")
+    ax.text(3.45, 7.06, "669 FASTA", fontsize=11.0, color=BLACK, ha="center")
+
+    concs = ["0.5", "1", "2", "4", "8", "16", "32"]
+    for idx, c in enumerate(concs):
+        cx = 0.56 + idx * 0.58
+        cy = 5.82
+        fc_c = NAVY if idx == 3 else WHITE
+        ec_c = CRIMSON if idx == 4 else NAVY
+        ax.add_patch(Circle((cx, cy), 0.24, facecolor=fc_c, edgecolor=ec_c, lw=2.2 if idx in (3, 4) else 1.6, zorder=4))
+        ax.text(cx, cy, c, ha="center", va="center", fontsize=9.8, fontweight="bold",
+                color=WHITE if idx == 3 else BLACK, zorder=5)
+    ax.text(2.88, 5.38, "S_max", fontsize=10.0, fontweight="bold", color=BLACK, ha="center")
+    ax.text(2.30, 5.00, "26,780 MICs  (<=, =, >)" if not vi else "26.780 MIC  (<=, =, >)",
+            fontsize=11.5, fontweight="bold", color=BLACK, ha="center")
+
+    box(5.15, 6.72, 2.35, 1.12, "ESM-2 150M", "669 x 640", ec=NAVY)
+    arr((4.25, 7.28), (5.15, 7.28), col=NAVY, lbl="FASTA", lxy=(4.68, 7.56))
+
+    core_pts = [(8.95, 7.32, "blaEC"), (8.72, 6.32, "Core"), (9.65, 6.72, "")]
+    acc_pts = [(11.82, 7.32, "blaCMY"), (12.45, 6.62, "blaFOX"), (11.70, 6.08, "blaKPC")]
+    for i in range(len(core_pts)):
+        for j in range(i + 1, len(core_pts)):
+            ax.plot([core_pts[i][0], core_pts[j][0]], [core_pts[i][1], core_pts[j][1]], color=CRIMSON, lw=2.2, zorder=3)
+    ax.plot([acc_pts[0][0], acc_pts[1][0]], [acc_pts[0][1], acc_pts[1][1]], color=NAVY, lw=2.2, zorder=3)
+    for (x1, y1, _), (x2, y2, _) in [(core_pts[0], acc_pts[0]), (core_pts[2], acc_pts[0])]:
+        ax.plot([x1, x2], [y1, y2], color=CRIMSON, lw=1.8, ls="--", zorder=3)
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        ax.text(mx, my, "X", ha="center", va="center", fontsize=13.5, fontweight="bold",
+                color=WHITE, bbox=dict(boxstyle="circle,pad=0.08", fc=CRIMSON, ec=CRIMSON), zorder=6)
+    for x, y, lbl in core_pts:
+        ax.add_patch(Circle((x, y), 0.21, facecolor=CRIMSON, edgecolor=CRIMSON, lw=1.5, zorder=5))
+        if lbl:
+            dy_t = 0.34 if lbl == "blaEC" else -0.34
+            ax.text(x, y + dy_t, lbl, ha="center", va="center", fontsize=10.5, fontweight="bold", color=BLACK, zorder=6)
+    for x, y, lbl in acc_pts:
+        ax.add_patch(Circle((x, y), 0.21, facecolor=NAVY, edgecolor=NAVY, lw=1.5, zorder=5))
+        if lbl == "blaKPC":
+            ax.text(x + 0.30, y, lbl, ha="left", va="center", fontsize=10.5, fontweight="bold", color=BLACK, zorder=6)
+        elif lbl == "blaCMY":
+            ax.text(x, y + 0.34, lbl, ha="center", va="center", fontsize=10.5, fontweight="bold", color=BLACK, zorder=6)
+        else:
+            ax.text(x, y - 0.34, lbl, ha="center", va="center", fontsize=10.5, fontweight="bold", color=BLACK, zorder=6)
+    ax.text(10.35, 7.62, "cos 0.95 -> CUT", fontsize=10.5, fontweight="bold", color=BLACK, ha="center")
+    ax.text(10.45, 5.58, "Core >= 80%  |  225 / 225" if not vi else "Lõi >= 80%  |  225 / 225",
+            fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
+    arr((7.50, 7.28), (8.55, 7.28), col=NAVY, lbl="A_hom", lxy=(8.02, 7.56))
+
+    bits = [1, 0, 1, 0, 0, 1, 0, 0]
+    for bi, bv in enumerate(bits):
+        bx = 5.18 + bi * 0.29
+        ax.add_patch(Rectangle((bx, 5.52), 0.24, 0.42, facecolor=NAVY if bv else WHITE, edgecolor=BLACK, lw=1.4, zorder=4))
+        ax.text(bx + 0.12, 5.73, str(bv), ha="center", va="center", fontsize=9.5, fontweight="bold",
+                color=WHITE if bv else BLACK, zorder=5)
+    ax.text(6.32, 5.20, "QRDR / Porin (N x 8)", fontsize=10.8, fontweight="bold", color=BLACK, ha="center")
+    arr((4.38, 5.73), (5.12, 5.73), col=BLACK, ls="--", lbl="AA", lxy=(4.75, 5.98))
+
+    box(13.65, 6.22, 2.10, 1.25, "Max-Pool", "X_ft", ec=NAVY, fc=NAVY, fs=13.0, sub_fs=11.5)
+    arr((12.75, 6.84), (13.65, 6.84), col=NAVY, lbl="A_dec", lxy=(13.18, 7.12))
+    ax.plot([6.32, 6.32, 14.70, 14.70], [4.95, 4.78, 4.78, 6.22], color=BLACK, lw=1.6, ls="--", zorder=3)
+    ax.text(10.50, 4.78, "X_qp", fontsize=10.5, fontweight="bold", color=BLACK,
+            ha="center", va="center", bbox=dict(fc=WHITE, ec="none", pad=1.0), zorder=6)
+
+    ax.plot([0.25, 15.75], [4.42, 4.42], color=BLACK, lw=0.8, ls=":", alpha=0.35)
+
+    ax.text(0.25, 4.18, "c  " + ("Hồi quy MIC & SelfTau" if vi else "Censored MIC & SelfTau"),
+            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(8.15, 4.18, "d  " + ("Conformal 90% & Quyết định" if vi else "90% Conformal & Clinical Call"),
+            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+
+    box(0.32, 2.38, 2.55, 1.15, "AdaptiveTransfer", "3-fold CV", ec=NAVY)
+    box(0.32, 0.55, 2.55, 1.15, "Censored NLL", "=, <=, >", ec=NAVY)
+    arr((1.60, 2.38), (1.60, 1.70), col=NAVY, lbl="prior", lxy=(2.08, 2.04))
+
+    ax.plot([14.70, 14.70, 0.08, 0.08, 0.32], [6.22, 4.42, 4.42, 2.95, 2.95], color=NAVY, lw=1.8, zorder=3)
+    ax.annotate("", xy=(0.32, 2.95), xytext=(0.14, 2.95), arrowprops=dict(arrowstyle="-|>", color=NAVY, lw=2.0), zorder=6)
+    ax.text(7.50, 4.42, "X_ft (N x P_ft)", fontsize=10.8, fontweight="bold", color=BLACK,
+            ha="center", va="center", bbox=dict(fc=WHITE, ec="none", pad=1.2), zorder=7)
+
+    ax.plot([3.45, 7.45], [2.72, 2.72], color=BLACK, lw=1.8, zorder=3)
+    ax.text(5.45, 3.12, "NoTau: gap -> 0 (-13.85)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
+    for tx in [4.05, 4.16, 4.27, 6.30, 7.10]:
+        ax.plot([tx, tx], [2.46, 2.98], color=CRIMSON, lw=3.0, zorder=5)
+
+    ax.plot([3.45, 7.45], [1.22, 1.22], color=BLACK, lw=1.8, zorder=3)
+    ax.text(5.45, 1.66, "SelfTau: 1 logit / 2x (-1.355)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
+    for ki, tx in enumerate([3.80, 4.62, 5.44, 6.26, 7.08]):
+        ax.plot([tx, tx], [0.96, 1.48], color=NAVY, lw=3.0, zorder=5)
+        ax.text(tx, 0.72, f"t{ki}", fontsize=10.5, fontweight="bold", color=BLACK, ha="center")
+    arr((2.87, 1.15), (3.42, 1.15), col=NAVY)
+
+    box(8.18, 2.38, 2.45, 1.15, "w_prog_ess", "ESS >= 15%", ec=NAVY)
+    box(8.18, 0.55, 2.45, 1.15, "90% Quantile" if not vi else "Phân vị 90%", "90.5% cov", ec=NAVY)
+    arr((9.40, 2.38), (9.40, 1.70), col=BLACK, ls="--", lbl="w^b", lxy=(9.80, 2.04))
+    arr((7.45, 2.95), (8.18, 2.95), col=NAVY, lbl="eta, P", lxy=(7.80, 3.22))
+
+    probs = [0.04, 0.26, 0.48, 0.15, 0.04, 0.02, 0.01]
+    bins = ["1", "2", "4", "8", "16", "32", "64"]
+    base_y = 1.28
+    max_h = 1.95
+    for idx, (pr, bn) in enumerate(zip(probs, bins)):
+        bx = 11.15 + idx * 0.65
+        bh = pr / 0.50 * max_h
+        in_set = idx in (1, 2, 3)
+        fc_b = NAVY if in_set else WHITE
+        ax.add_patch(Rectangle((bx, base_y), 0.46, bh, facecolor=fc_b, edgecolor=BLACK, lw=1.4, zorder=4))
+        ax.text(bx + 0.23, base_y - 0.16, bn, ha="center", va="top", fontsize=10.5, fontweight="bold", color=BLACK, zorder=5)
+
+    ax.add_patch(Rectangle((11.72, base_y - 0.04), 1.94, max_h + 0.14,
+                           facecolor="#E2E8F0", edgecolor=NAVY, lw=1.6, ls="--", alpha=0.35, zorder=3))
+    ax.text(12.69, base_y + max_h + 0.22, "90% [L, U]", ha="center", va="bottom",
+            fontsize=11.5, fontweight="bold", color=BLACK, zorder=6)
+
+    bp_x = 13.72
+    ax.plot([bp_x, bp_x], [base_y - 0.08, base_y + max_h + 0.30], color=CRIMSON, lw=2.8, ls="--", zorder=5)
+    ax.text(bp_x + 0.12, base_y + max_h + 0.04, "S_max", ha="left", va="center",
+            fontsize=11.5, fontweight="bold", color=BLACK, zorder=6)
+
+    ax.text(13.45, 0.72, "U <= S_max -> Clear S (2.12% VME)" if not vi else "U <= S_max -> Gọi chắc S (VME 2,12%)",
+            ha="center", va="center", fontsize=11.0, fontweight="bold", color=BLACK)
+    ax.text(13.45, 0.34, "U > S_max -> Defer AST" if not vi else "U > S_max -> Cấy AST",
+            ha="center", va="center", fontsize=11.0, fontweight="bold", color=BLACK)
+    arr((10.63, 1.15), (11.10, 1.15), col=BLACK, ls="--")
+
+    plt.tight_layout(pad=0.08)
+    stem = "01_arch_overview_vi" if vi else "01_arch_overview_en"
+    fig.savefig(OUT_PNG / f"{stem}.png", dpi=300, facecolor=WHITE, bbox_inches="tight")
+    if not vi:
+        for ext in ("png", "svg", "pdf"):
+            fig.savefig(OUT_PNG / f"fig1_q1_architecture_nature.{ext}", dpi=300, facecolor=WHITE, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -527,8 +705,10 @@ def build_architecture_diagrams():
             canvas_w=23.90, canvas_h=3.05, title_fs=22.0, sub_fs=18.5, edge_fs=15.5, groups=groups,
         )
 
+    build_visual_q1_overview("en")
+    build_visual_q1_overview("vi")
     shutil.copyfile(OUT_PNG / "01_arch_overview_en.png", OUT_PNG / "arch_overall.png")
-    print(f"Saved {len(list(OUT_DRAWIO.glob('*.drawio')))} tight-box huge-text .drawio files and PNGs")
+    print(f"Saved visual Q1 overviews + {len(list(OUT_DRAWIO.glob('*.drawio')))} .drawio files and PNGs")
 
 
 # thực hiện xử lý cho hàm style slide ax
