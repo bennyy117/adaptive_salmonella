@@ -67,8 +67,8 @@ def add_slide(prs, title_text, notes_list, script_text):
 
 
 # thêm danh sách gạch đầu dòng vào vị trí chỉ định trên slide
-def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=10):
-    font_pt = max(font_pt, 20)
+def add_bullets(sl, x, y, w, h, items, font_pt=22, space_after=11):
+    font_pt = max(font_pt, 21)
     tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = tb.text_frame
     tf.word_wrap = True
@@ -91,47 +91,41 @@ def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=10):
 
 
 # thêm thành phần add panel vào tài liệu đầu ra
-def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=20):
-    font_pt = max(font_pt, 20)
-    rect = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
-    rect.fill.solid(); rect.fill.fore_color.rgb = WHITE
-    rect.line.color.rgb = BORDER; rect.line.width = Pt(1.2)
-
-    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(0.06))
-    bar.fill.solid(); bar.fill.fore_color.rgb = accent
-    bar.line.fill.background()
-
-    tb = sl.shapes.add_textbox(Inches(x + 0.16), Inches(y + 0.14), Inches(w - 0.30), Inches(h - 0.22))
+def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=22):
+    font_pt = max(font_pt, 22)
+    tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = tb.text_frame
     tf.word_wrap = True
     tf.vertical_anchor = MSO_ANCHOR.TOP
-    p0 = tf.paragraphs[0]; p0.space_after = Pt(8)
+    tf.margin_left = Inches(0.02); tf.margin_right = Inches(0.04)
+    tf.margin_top = Inches(0.02); tf.margin_bottom = Inches(0.02)
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(12)
     r0 = p0.add_run(); r0.text = title
-    r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 1, 21)); r0.font.bold = True; r0.font.color.rgb = accent
-    for ln in lines:
-        p = tf.add_paragraph(); p.space_after = Pt(6)
+    r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 3, 25)); r0.font.bold = True; r0.font.color.rgb = accent
+
+    line = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.50), Inches(min(w * 0.45, 2.2)), Inches(0.04))
+    line.fill.solid(); line.fill.fore_color.rgb = accent
+    line.line.fill.background()
+
+    for idx, ln in enumerate(lines):
+        p = tf.add_paragraph()
+        p.space_before = Pt(8 if idx == 0 else 0)
+        p.space_after = Pt(8)
         r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
-    return rect
+    return tb
 
 
 # thêm thành phần add kpi box vào tài liệu đầu ra
 def add_kpi_box(sl, x, y, w, h, big_num, label, accent=NAVY):
-    rect = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
-    rect.fill.solid(); rect.fill.fore_color.rgb = WHITE
-    rect.line.color.rgb = BORDER; rect.line.width = Pt(1.2)
-    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(0.08), Inches(h))
-    bar.fill.solid(); bar.fill.fore_color.rgb = accent
-    bar.line.fill.background()
-
-    tb = sl.shapes.add_textbox(Inches(x + 0.18), Inches(y + 0.12), Inches(w - 0.26), Inches(h - 0.20))
-    tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = MSO_ANCHOR.MIDDLE
-    p0 = tf.paragraphs[0]; p0.space_after = Pt(2)
+    tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = MSO_ANCHOR.TOP
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(4)
     r0 = p0.add_run(); r0.text = big_num
-    r0.font.name = FONT; r0.font.size = Pt(28); r0.font.bold = True; r0.font.color.rgb = accent
+    r0.font.name = FONT; r0.font.size = Pt(34); r0.font.bold = True; r0.font.color.rgb = accent
     p1 = tf.add_paragraph()
     r1 = p1.add_run(); r1.text = label
-    r1.font.name = FONT; r1.font.size = Pt(20); r1.font.color.rgb = DARK
+    r1.font.name = FONT; r1.font.size = Pt(21); r1.font.color.rgb = DARK
 
 
 # thêm bảng dữ liệu định dạng chuẩn vào slide
@@ -297,19 +291,15 @@ def build_deck():
     add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Clinical Reality", [
         "• AMR links to 4.95M deaths/year (Lancet 2022).",
         "• Culture AST takes 24 to 72 hours.",
-        "• Hospital panels censor up to 91% of MICs",
-        "  (e.g., <= 0.25 or > 32 mg/L).",
-        "• Plain binary S/R throws away quantitative",
-        "  dilution steps and censoring bounds.",
-    ], accent=NAVY)
-    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Why Conformal Uncertainty Is Essential", [
+        "• Hospital panels censor up to 91% of MICs.",
+        "• Binary S/R drops dilution steps and bounds.",
+    ], accent=NAVY, font_pt=23)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Why Conformal Uncertainty", [
         "• VME (True R called S) risks treatment failure.",
-        "• FDA standalone AST bar: VME <= 1.5%, EA >= 90%.",
-        "• Our output: full MIC distribution + 90% set.",
-        "• Safe upper bound U <= S_max clears safe S.",
-        "• Uncertain isolates automatically defer to",
-        "  standard laboratory culture AST.",
-    ], accent=CRIMSON)
+        "• FDA standalone bar: VME <= 1.5%, EA >= 90%.",
+        "• Output: MIC distribution + 90% Conformal set.",
+        "• Clear safe S; defer uncertain cases to culture.",
+    ], accent=CRIMSON, font_pt=23)
 
     sl = add_slide(
         prs, "Baseline Critique: You et al. (Engineering, 2025) vs. UniMIC-ESM2", notes_list,
@@ -371,17 +361,15 @@ def build_deck():
     add_panel(sl, 0.45, 1.15, 6.05, 5.25, "ESM-2 150M HomGraph", [
         "• Frozen 640-d embeddings, zero drug catalogs.",
         "• Train-only centering removes anisotropy.",
-        "• Max-pool preserves signal of novel alleles.",
-        "• Transfers 4 / 5 unseen families (LOFO)",
-        "  versus 0 / 5 for 3-mer and discrete models.",
-    ], accent=NAVY)
+        "• Max-pool keeps signal of novel alleles.",
+        "• Transfers 4 / 5 unseen families (LOFO) vs 0 / 5.",
+    ], accent=NAVY, font_pt=23)
     add_panel(sl, 6.80, 1.15, 6.05, 5.25, "SelfCoreDecouple (0% Labels)", [
-        "• Trap: E. coli core blaEC (95.5%) mimics",
-        "  plasmid blaCMY-2 (cosine 0.95).",
+        "• E. coli core blaEC (95.5%) mimics blaCMY-2.",
         "• Clusters cos >= 0.97 & prevalence >= 80%.",
         "• Cuts Core <-> Accessory edges; keeps column.",
-        "• Result: 225 / 225 (100%) across 3 orders.",
-    ], accent=CRIMSON)
+        "• 225 / 225 (100%) precision across 3 orders.",
+    ], accent=CRIMSON, font_pt=23)
 
     sl = add_slide(
         prs, "Key Innovation 3 & 4: AdaptiveTransfer & SelfTau", notes_list,
@@ -391,20 +379,18 @@ def build_deck():
         "lần để học đúng blaKPC, blaNDM-1 và blaOXA-48. Trong khi đó, SelfTau neo khoảng cách giữa các ngưỡng MIC bị khuyết về "
         "1 logit mỗi bậc pha loãng hai lần, chữa dứt điểm lỗi sụp đổ ngưỡng khi đổi máy xét nghiệm giữa các châu lục."
     )
-    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "AdaptiveTransfer (Nested 3-Fold CV)", [
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "AdaptiveTransfer (Nested CV)", [
         "• Empirical Bayes prior centered at Salmonella.",
-        "• Inner 3-fold CV picks (alpha0, lam0) blindly.",
+        "• Inner 3-fold CV selects (alpha0, lam0) blindly.",
         "• K. pn. GEN: keeps strong prior (lam0 = 5.60).",
-        "• K. pn. FOX: shuts off prior 90% of splits",
-        "  to learn blaKPC, blaNDM-1, blaOXA-48.",
-    ], accent=NAVY)
+        "• K. pn. FOX: turns off prior 90% to learn KPC/NDM.",
+    ], accent=NAVY, font_pt=23)
     add_panel(sl, 6.80, 1.15, 6.05, 5.25, "SelfTau (Source-Free Cutpoints)", [
         "• Narrow hospital panels leave empty MIC bins.",
-        "• Standard MLE collapses gaps -> -13.85 nats.",
-        "• SelfTau anchors spacing r_m to 1 logit/step",
-        "  (lam_d = 2.0) while keeping intercept free.",
+        "• Standard MLE collapses gaps to -13.85 nats.",
+        "• Anchors spacing to 1 logit/step (lam_d = 2.0).",
         "• Beats source-anchored SalTau on 4 continents.",
-    ], accent=CRIMSON)
+    ], accent=CRIMSON, font_pt=23)
 
     sl = add_slide(
         prs, "Key Innovation 5 & Extension: w_prog_ess & QRDR/Porin", notes_list,
@@ -415,19 +401,17 @@ def build_deck():
         "chính xác cho nhóm fluoroquinolone và dữ liệu theo thời gian."
     )
     add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Weighted Conformal (w_prog_ess)", [
-        "• Density ratio in compact prognostic space",
-        "  phi = [eta, P] (0% test labels).",
+        "• Density ratio in prognostic space [eta, P].",
+        "• Uses 0% target test labels.",
         "• 60-step bisection enforces Kish ESS >= 15%.",
-        "• Restores 4-continent coverage:",
-        "  76.48% -> 90.50% (NAL: 16.3% -> 99.9%).",
-    ], accent=NAVY)
+        "• Restores 4-continent coverage: 76.5% -> 90.5%.",
+    ], accent=NAVY, font_pt=23)
     add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Modular QRDR & Porin (HBE)", [
-        "• 8 unsupervised binary features from 4 PGFams:",
-        "  gyrA (S83, D87), parC (S80, E84), OmpF, OmpC.",
+        "• 8 unsupervised features: gyrA, parC, OmpF/C.",
         "• gyrA_S83 enriches CIP-R 149x in E. coli.",
         "• Future E. coli (2013 to 2022): +0.404 nats LL.",
         "• Few-shot E. coli CIP: 0.00% VME, 0.992 AUROC.",
-    ], accent=CRIMSON)
+    ], accent=CRIMSON, font_pt=23)
 
     sl = add_slide(
         prs, "3. Blind Multi-Order Dataset & Anti-Leakage Design", notes_list,
@@ -581,21 +565,18 @@ def build_deck():
         "dự báo kháng sinh mới với ChemBERTa-2 và kiểm chứng tiến cứu tại bệnh viện."
     )
     add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Transparent Boundaries", [
-        "• Positioned as clinical triage & surveillance,",
-        "  not a standalone FDA culture replacement.",
-        "• Non-CDS regulation caps P. aeruginosa",
-        "  AUROC at 0.755 (vs 0.902 CRAB).",
+        "• Clinical triage tool, not standalone FDA AST.",
+        "• Non-CDS regulation caps Paer AUROC at 0.755.",
         "• Abau6 ties RF_Fair on LL (p = 0.792).",
         "• Full ledger: 64 passed, 32 failed / 96 tests.",
-    ], accent=CRIMSON)
+    ], accent=CRIMSON, font_pt=23)
     add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Hospital SOP & Next Steps", [
-        "• SOP: unlabeled SelfCoreDecouple + recalibrate",
-        "  every 50 local isolates; defer uncertain cases.",
-        "• Next 1: Non-coding promoter & efflux encoders.",
+        "• SOP: unlabeled core cut + 50-isolate recal.",
+        "• Next 1: Promoter & efflux motif encoders.",
         "• Next 2: Zero-shot novel drugs (ChemBERTa-2).",
         "• Next 3: Nanopore rapid triage (< 6 hours).",
         "• Next 4: Prospective Vietnam hospital study.",
-    ], accent=NAVY)
+    ], accent=NAVY, font_pt=23)
 
     sl_end = prs.slides.add_slide(prs.slide_layouts[10])
     clean_placeholders(sl_end)

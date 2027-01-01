@@ -132,16 +132,10 @@ def render_minimal_diagram(stem: str, page_name: str, nodes: list, edges: list,
     if groups:
         for g in groups:
             gx, gy, gw, gh = g["x"], g["y"], g["w"], g["h"]
-            gb = FancyBboxPatch(
-                (gx, gy), gw, gh,
-                boxstyle="round,pad=0.03,rounding_size=0.12",
-                linewidth=1.8, linestyle="--", edgecolor=NAVY, facecolor=WHITE, zorder=1,
-            )
-            ax.add_patch(gb)
-            lx_off = g.get("lx_off", 0.16)
+            lx_off = g.get("lx_off", 0.08)
             ax.text(
-                gx + lx_off, gy + gh - 0.08, g["label"],
-                ha="left", va="top", fontsize=edge_fs + 1.5, fontweight="bold", color=BLACK, zorder=2,
+                gx + lx_off, gy + gh - 0.06, g["label"],
+                ha="left", va="top", fontsize=edge_fs + 2.0, fontweight="bold", color=BLACK, zorder=2,
             )
 
     nmap = {n["id"]: n for n in nodes}

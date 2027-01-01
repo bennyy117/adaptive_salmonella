@@ -82,8 +82,8 @@ def add_slide(prs, title_text):
 
 
 # thêm danh sách gạch đầu dòng vào vị trí chỉ định trên slide
-def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=9):
-    font_pt = max(font_pt, 20)
+def add_bullets(sl, x, y, w, h, items, font_pt=21, space_after=10):
+    font_pt = max(font_pt, 21)
     tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = tb.text_frame; tf.word_wrap = True
     for i, item in enumerate(items):
@@ -102,25 +102,27 @@ def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=9):
 
 
 # thêm thành phần add panel vào tài liệu đầu ra
-def add_panel(sl, x, y, w, h, header, lines, accent=NAVY, font_pt=20):
-    font_pt = max(font_pt, 20)
-    rect = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
-    rect.fill.solid(); rect.fill.fore_color.rgb = WHITE
-    rect.line.color.rgb = BORDER; rect.line.width = Pt(1.2)
-    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(0.06))
+def add_panel(sl, x, y, w, h, header, lines, accent=NAVY, font_pt=21):
+    font_pt = max(font_pt, 21)
+    tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = MSO_ANCHOR.TOP
+    tf.margin_left = Inches(0.02); tf.margin_right = Inches(0.04)
+    tf.margin_top = Inches(0.02); tf.margin_bottom = Inches(0.02)
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(8)
+    r0 = p0.add_run(); r0.text = header
+    r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 2, 23)); r0.font.bold = True; r0.font.color.rgb = accent
+
+    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.44), Inches(min(w * 0.42, 2.4)), Inches(0.04))
     bar.fill.solid(); bar.fill.fore_color.rgb = accent
     bar.line.fill.background()
 
-    tb = sl.shapes.add_textbox(Inches(x + 0.16), Inches(y + 0.12), Inches(w - 0.30), Inches(h - 0.18))
-    tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = MSO_ANCHOR.TOP
-    p0 = tf.paragraphs[0]; p0.space_after = Pt(5)
-    r0 = p0.add_run(); r0.text = header
-    r0.font.name = FONT; r0.font.size = Pt(max(font_pt, 21)); r0.font.bold = True; r0.font.color.rgb = accent
-    for ln in lines:
-        p = tf.add_paragraph(); p.space_after = Pt(4)
+    for idx, ln in enumerate(lines):
+        p = tf.add_paragraph()
+        p.space_before = Pt(6 if idx == 0 else 0)
+        p.space_after = Pt(5)
         r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
-    return rect
+    return tb
 
 
 # thêm bảng dữ liệu định dạng chuẩn vào slide
@@ -204,25 +206,23 @@ def _emit_highlighted_line(p, line_no: int, code_str: str, font_pt: int = 20):
 # tạo khung hiển thị mã nguồn nền trắng cỡ chữ lớn có tô màu cú pháp
 def add_code_box_white(sl, x, y, w, h, file_badge: str, numbered_lines: list, font_pt=20):
     font_pt = max(font_pt, 20)
-    box = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
-    box.fill.solid(); box.fill.fore_color.rgb = WHITE
-    box.line.color.rgb = BORDER; box.line.width = Pt(1.4)
-    tf = box.text_frame; tf.word_wrap = True
+    tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    tf = tb.text_frame; tf.word_wrap = True
     tf.vertical_anchor = MSO_ANCHOR.TOP
-    tf.margin_left = Inches(0.18); tf.margin_right = Inches(0.14)
-    tf.margin_top = Inches(0.12); tf.margin_bottom = Inches(0.10)
+    tf.margin_left = Inches(0.06); tf.margin_right = Inches(0.06)
+    tf.margin_top = Inches(0.04); tf.margin_bottom = Inches(0.04)
 
-    p0 = tf.paragraphs[0]; p0.space_after = Pt(6)
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(8)
     p0.alignment = PP_ALIGN.LEFT
     r0 = p0.add_run(); r0.text = f"Tệp mã nguồn: {file_badge}"
-    r0.font.name = FONT; r0.font.size = Pt(20); r0.font.bold = True; r0.font.color.rgb = CRIMSON
+    r0.font.name = FONT; r0.font.size = Pt(21); r0.font.bold = True; r0.font.color.rgb = CRIMSON
 
     for lno, txt in numbered_lines:
         p = tf.add_paragraph(); p.space_after = Pt(0)
         p.alignment = PP_ALIGN.LEFT
         clean_txt = re.sub(r' {3,}#', '  #', txt.replace("\t", "  "))
         _emit_highlighted_line(p, lno, clean_txt, font_pt=font_pt)
-    return box
+    return tb
 
 
 # tạo chuỗi slide mã nguồn nền trắng kèm slide giải thích từng dòng
