@@ -91,12 +91,12 @@ def add_bullets(sl, x, y, w, h, items, font_pt=22, space_after=11):
 
 
 # thêm thành phần add panel vào tài liệu đầu ra
-def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=22):
-    font_pt = max(font_pt, 22)
+def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=22, v_center=False):
+    font_pt = max(font_pt, 21)
     tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = tb.text_frame
     tf.word_wrap = True
-    tf.vertical_anchor = MSO_ANCHOR.TOP
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE if v_center else MSO_ANCHOR.TOP
     tf.margin_left = Inches(0.02); tf.margin_right = Inches(0.04)
     tf.margin_top = Inches(0.02); tf.margin_bottom = Inches(0.02)
     p0 = tf.paragraphs[0]; p0.space_after = Pt(12)
@@ -105,8 +105,8 @@ def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=22):
 
     for idx, ln in enumerate(lines):
         p = tf.add_paragraph()
-        p.space_before = Pt(4 if idx == 0 else 0)
-        p.space_after = Pt(8)
+        p.space_before = Pt(2 if idx == 0 else 0)
+        p.space_after = Pt(10)
         r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
     return tb
@@ -454,16 +454,16 @@ def build_deck():
         "log-likelihood đạt -0,9606 nats. Đặc biệt ở bài kiểm tra che hoàn toàn cả họ gen LOFO, mô hình chuyển giao thành công "
         "4 trên 5 họ gen trong khi 3-mer và mô hình rời rạc chỉ đạt 0 trên 5."
     )
-    add_pic_fit(sl, ARCH / "slide_chart_1_sal_lofo.png", 0.30, 1.05, 8.20, 5.45)
-    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "10 Unseen Serovars", [
-        "• VME: 2.12% (46/2,172)",
-        "• Res. sens: 97.88%",
-        "• Clear S: 83.05%",
-        "• AUROC: 0.9847",
+    add_pic_fit(sl, ARCH / "slide_chart_1_sal_lofo.png", 0.30, 1.05, 8.15, 5.45)
+    add_panel(sl, 8.65, 1.05, 4.30, 5.45, "10 Unseen Serovars", [
+        "• VME: 2.12% (46 / 2,172)",
+        "• Resistant sens: 97.88%",
+        "• Clear S calls: 83.05%",
+        "• S/R AUROC: 0.9847",
         "• Coverage: 91.51%",
-        "• LL: -0.9606 nats",
-        "• LOFO: 4 / 5 families",
-    ], accent=NAVY)
+        "• Held-out LL: -0.9606 nats",
+        "• LOFO: 4 / 5 unseen families",
+    ], accent=NAVY, font_pt=21, v_center=True)
 
     sl = add_slide(
         prs, "Result 1B: Fair Unweighted ML Decomposition (Round HBD)", notes_list,
@@ -473,16 +473,12 @@ def build_deck():
         "cận trên Conformal, các mô hình cây không trọng số bị vọt VME lên tới 41,7% đến 49,4%, bỏ sót khoảng 1.000 ca kháng thuốc. "
         "UniMIC-ESM2 vừa giảm VME từ 20 đến 23 lần, vừa thắng có ý nghĩa thống kê toàn bộ 5 đối thủ về log-likelihood."
     )
-    add_pic_fit(sl, ARCH / "slide_chart_2_fair_ml.png", 0.30, 1.05, 8.20, 5.45)
-    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "Graph vs. Head", [
-        "• ESM-2 boosts GBDT",
-        "  AUROC +7.1 pp.",
-        "• Fair trees hit 41.7%",
-        "  to 49.4% VME!",
-        "• UniMIC cuts VME",
-        "  20 to 23x AND wins",
-        "  LL (p <= 0.021).",
-    ], accent=CRIMSON)
+    add_pic_fit(sl, ARCH / "slide_chart_2_fair_ml.png", 0.30, 1.05, 8.15, 5.45)
+    add_panel(sl, 8.65, 1.05, 4.30, 5.45, "Graph vs. Head", [
+        "• ESM-2 boosts fair GBDT AUROC by +7.1 pp.",
+        "• Unweighted trees suffer 41.7% to 49.4% VME.",
+        "• UniMIC cuts VME 20 to 23x and beats all 5 baselines on LL (p <= 0.021).",
+    ], accent=CRIMSON, font_pt=21, v_center=True)
 
     sl = add_slide(
         prs, "Result 2 & 3: SelfCoreDecouple & Cross-Genus Few-Shot", notes_list,
@@ -504,16 +500,13 @@ def build_deck():
         "cả phiên bản dùng ngưỡng Salmonella, còn độ phủ Conformal hồi phục chuẩn lên 90,50%. Phép thử nhân quả thu hẹp khung đo "
         "theo chuẩn máy Vitek khẳng định SelfTau thắng tuyệt đối 6 trên 6 kháng sinh."
     )
-    add_pic_fit(sl, ARCH / "slide_chart_4_continent.png", 0.30, 1.05, 8.20, 5.45)
-    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "4-Continent Rescue", [
-        "• EU->NA NAL: +11.85",
-        "  (-13.85 -> -2.00).",
-        "• Mean LL: -1.355",
-        "  (beats SalTau).",
-        "• Cov: 76.5% -> 90.5%.",
-        "• Vitek causal test:",
-        "  6/6 wins (+8.6 pp).",
-    ], accent=NAVY)
+    add_pic_fit(sl, ARCH / "slide_chart_4_continent.png", 0.30, 1.05, 8.15, 5.45)
+    add_panel(sl, 8.65, 1.05, 4.30, 5.45, "4-Continent Rescue", [
+        "• EU->NA NAL: +11.85 nats (-13.85 -> -2.00).",
+        "• 4-continent LL: -1.355 (beats SalTau).",
+        "• Coverage: 76.5% -> 90.5%.",
+        "• Vitek causal test: 6 / 6 wins (+8.6 pp EA).",
+    ], accent=NAVY, font_pt=21, v_center=True)
 
     sl = add_slide(
         prs, "Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin", notes_list,
@@ -523,16 +516,12 @@ def build_deck():
         "A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi "
         "khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT."
     )
-    add_pic_fit(sl, ARCH / "slide_chart_5_multiorder.png", 0.30, 1.05, 8.20, 5.45)
-    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "Order 2, 3 & Time", [
-        "• Future E. coli QRDR:",
-        "  +0.404 nats, 0% VME.",
-        "• Abau6 (Order 2):",
-        "  #1 LL, 89.9% Cov,",
-        "  0.905 carb AUROC.",
-        "• Paer6 (Order 3):",
-        "  #1 LL, 30/30 GBDT.",
-    ], accent=NAVY)
+    add_pic_fit(sl, ARCH / "slide_chart_5_multiorder.png", 0.30, 1.05, 8.15, 5.45)
+    add_panel(sl, 8.65, 1.05, 4.30, 5.45, "Order 2, 3 & Time", [
+        "• Future E. coli + QRDR: +0.404 nats, 0% CIP VME.",
+        "• Abau6 CRAB (Order 2): #1 LL, 89.9% Cov, 0.905 carb AUROC.",
+        "• Paer6 (Order 3): #1 LL, 30 / 30 wins vs GBDT.",
+    ], accent=NAVY, font_pt=21, v_center=True)
 
     sl = add_slide(
         prs, "Statistical Verification: Paired Bootstrap & Wilcoxon Tests", notes_list,
