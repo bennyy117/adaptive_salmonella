@@ -1,9 +1,9 @@
-# UniMIC-ESM2: Drug-Catalog-Free Protein Language Model Homology Graphs with Self-Decoupled Core Filtering, Threshold-Geometry Regularization, and Covariate-Shift Conformal MIC Prediction
+# UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents
 
 [![Verification Audit](https://img.shields.io/badge/Automated%20Audit-104%2F104%20PASS-00867D)](#reproducing-the-full-audit)
 [![Preregistered Rounds](https://img.shields.io/badge/Preregistered%20Rounds-HAV--HBE%20(96%20tests)-153866)](#preregistered-experimental-progression)
 
-Repository accompanying Manuscript 3: **"UniMIC-ESM2: Drug-Catalog-Free Protein Language Model Homology Graphs with Self-Decoupled Core Filtering, Threshold-Geometry Regularization, and Covariate-Shift Conformal MIC Prediction Across Bacterial Genera, Orders, and Continents."**
+Repository accompanying Manuscript 3: **"UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents."**
 
 ---
 

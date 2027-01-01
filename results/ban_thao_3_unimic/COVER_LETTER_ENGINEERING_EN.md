@@ -2,7 +2,7 @@
 
 Dear Editors,
 
-We are pleased to submit our original research article entitled **"UniMIC-ESM2: Drug-Catalog-Free Protein Language Model Homology Graphs with Self-Decoupled Core Filtering, Threshold-Geometry Regularization, and Covariate-Shift Conformal MIC Prediction Across Bacterial Genera, Orders, and Continents"** for consideration for publication in *Engineering*.
+We are pleased to submit our original research article entitled **"UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents"** for consideration for publication in *Engineering*.
 
 ### Direct Relevance & Scientific Advance Over *Engineering* (2025)
 In 2025, *Engineering* published You et al. ("Developing a predictive platform for *Salmonella* antimicrobial resistance based on a large language model and quantum computing", *Engineering* 48: 174–184, 2025; doi:10.1016/j.eng.2025.01.013), demonstrating language-model-assisted genomic antimicrobial resistance (AMR) prediction on 1,167 near-clonal *Salmonella* Typhimurium isolates across five antibiotics. Translating genomic antimicrobial susceptibility testing (AST) into multi-hospital surveillance and risk triage requires overcoming five foundational engineering and statistical bottlenecks:

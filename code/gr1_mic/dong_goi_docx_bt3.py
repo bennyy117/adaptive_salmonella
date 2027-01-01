@@ -469,9 +469,7 @@ def build_main_manuscript():
     p_t = doc.add_paragraph()
     p_t.paragraph_format.space_after = Pt(8)
     rt = p_t.add_run(
-        "UniMIC-ESM2: Drug-Catalog-Free Protein Language Model Homology Graphs with Self-Decoupled Core Filtering, "
-        "Threshold-Geometry Regularization, and Covariate-Shift Conformal MIC Prediction Across Bacterial Genera, "
-        "Orders, and Continents"
+        "UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents"
     )
     rt.bold = True
     rt.font.name = "Calibri"
@@ -1487,9 +1485,8 @@ def build_supplementary():
     p = doc.add_paragraph()
     r = p.add_run("Supplementary Information — UniMIC-ESM2 (Tables S1–S7)")
     r.bold = True; r.font.name = "Calibri"; r.font.size = Pt(15.0); r.font.color.rgb = RGBColor(21, 56, 102)
-    add_p(doc, "Companion supplementary tables for: UniMIC-ESM2: Drug-Catalog-Free Protein Language Model Homology Graphs "
-               "with Self-Decoupled Core Filtering, Threshold-Geometry Regularization, and Covariate-Shift Conformal MIC "
-               "Prediction Across Bacterial Genera, Orders, and Continents.", italic=True)
+    add_p(doc, "Companion supplementary tables for: UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction "
+               "Across Bacterial Orders and Continents.", italic=True)
 
     s1 = pd.read_csv(B3 / "bang_s1_sens_selfcore.csv")
     add_styled_table(
