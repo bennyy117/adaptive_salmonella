@@ -1,25 +1,27 @@
 from pathlib import Path
+from PIL import Image
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.enum.shapes import MSO_SHAPE
+import docx
+from docx.shared import Pt as DocPt, RGBColor as DocRGB
 
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATE = Path(r"C:\Users\naryl\Downloads\[HUST] - BLUE PPT TEMPLATE 2026 - 16x9.pptx")
 ARCH = ROOT / "submission_final_unimic/figures_arch"
 B3 = ROOT / "results/ban_thao_3_unimic"
 OUT_PPTX = ROOT / "submission_final_unimic/Slide_Bao_cao_Cuoi_ky_UniMIC_ESM2.pptx"
+OUT_SCRIPT_MD = ROOT / "submission_final_unimic/Script_Thuyet_trinh_GR2_UniMIC_ESM2.md"
+OUT_SCRIPT_DOCX = ROOT / "submission_final_unimic/Script_Thuyet_trinh_GR2_UniMIC_ESM2.docx"
 
 NAVY = RGBColor(0x00, 0x33, 0x66)
 CRIMSON = RGBColor(0xB8, 0x1D, 0x24)
-TEAL = RGBColor(0x00, 0x7D, 0x74)
-DARK = RGBColor(0x1A, 0x24, 0x33)
+DARK = RGBColor(0x1E, 0x29, 0x3B)
 MUTED = RGBColor(0x47, 0x55, 0x69)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
-SOFT_BG = RGBColor(0xF4, 0xF8, 0xFC)
-TEAL_BG = RGBColor(0xED, 0xFA, 0xF8)
-WARN_BG = RGBColor(0xFE, 0xF2, 0xF2)
+SUBTLE_BG = RGBColor(0xF8, 0xFA, 0xFC)
 BORDER = RGBColor(0xCB, 0xD5, 0xE1)
 FONT = "Calibri"
 
@@ -32,16 +34,16 @@ def delete_slide(prs, idx):
 
 
 # xóa các khung giữ chỗ thừa trên slide trừ số trang
-def clean_non_number_placeholders(slide):
+def clean_placeholders(slide):
     for sh in list(slide.shapes):
         if sh.is_placeholder and sh.placeholder_format.idx not in (12,):
             sp = sh._element
             sp.getparent().remove(sp)
 
 
-# tạo tiêu đề chữ trắng trên thanh đầu trang slide
-def set_slide_header(slide, title_text):
-    clean_non_number_placeholders(slide)
+# thực hiện xử lý cho hàm set header
+def set_header(slide, title_text):
+    clean_placeholders(slide)
     tb = slide.shapes.add_textbox(Inches(0.42), Inches(0.08), Inches(12.50), Inches(0.56))
     tf = tb.text_frame
     tf.word_wrap = True
@@ -55,49 +57,18 @@ def set_slide_header(slide, title_text):
     r.font.color.rgb = WHITE
 
 
-# thêm slide chuyển mục theo mẫu đại học bách khoa hà nội
-def add_section_slide(prs, num_str, title_str, subtitle_str):
-    sl = prs.slides.add_slide(prs.slide_layouts[5])
-    clean_non_number_placeholders(sl)
-    tb = sl.shapes.add_textbox(Inches(5.15), Inches(1.85), Inches(7.75), Inches(4.5))
-    tf = tb.text_frame
-    tf.word_wrap = True
-    p0 = tf.paragraphs[0]
-    r0 = p0.add_run()
-    r0.text = num_str
-    r0.font.name = FONT
-    r0.font.size = Pt(24)
-    r0.font.bold = True
-    r0.font.color.rgb = TEAL
-
-    p1 = tf.add_paragraph()
-    p1.space_before = Pt(12)
-    r1 = p1.add_run()
-    r1.text = title_str
-    r1.font.name = FONT
-    r1.font.size = Pt(36)
-    r1.font.bold = True
-    r1.font.color.rgb = CRIMSON
-
-    p2 = tf.add_paragraph()
-    p2.space_before = Pt(16)
-    r2 = p2.add_run()
-    r2.text = subtitle_str
-    r2.font.name = FONT
-    r2.font.size = Pt(21)
-    r2.font.color.rgb = DARK
-    return sl
-
-
 # thêm slide nội dung nền trắng theo mẫu chuẩn
-def add_content_slide(prs, title_text):
+def add_slide(prs, title_text, notes_list, script_text):
     sl = prs.slides.add_slide(prs.slide_layouts[1])
-    set_slide_header(sl, title_text)
+    set_header(sl, title_text)
+    sl.notes_slide.notes_text_frame.text = script_text
+    notes_list.append((len(prs.slides), title_text, script_text))
     return sl
 
 
 # thêm danh sách gạch đầu dòng vào vị trí chỉ định trên slide
-def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=8):
+def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=10):
+    font_pt = max(font_pt, 20)
     tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
     tf = tb.text_frame
     tf.word_wrap = True
@@ -107,47 +78,67 @@ def add_bullets(sl, x, y, w, h, items, font_pt=20, space_after=8):
         if isinstance(item, tuple):
             lead, rest = item
             r1 = p.add_run()
-            r1.text = f"▪ {lead}: "
+            r1.text = f"• {lead}: "
             r1.font.name = FONT; r1.font.size = Pt(font_pt); r1.font.bold = True; r1.font.color.rgb = NAVY
             r2 = p.add_run()
             r2.text = rest
             r2.font.name = FONT; r2.font.size = Pt(font_pt); r2.font.color.rgb = DARK
         else:
             r = p.add_run()
-            r.text = f"▪ {item}"
+            r.text = f"• {item}"
             r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
     return tb
 
 
-# thêm khung thẻ tóm tắt có tiêu đề và nội dung trên slide
-def add_card(sl, x, y, w, h, header, body_lines, fill=SOFT_BG, accent=NAVY, font_pt=20):
-    rect = sl.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
-    rect.adjustments[0] = 0.04
-    rect.fill.solid(); rect.fill.fore_color.rgb = fill
-    rect.line.color.rgb = accent; rect.line.width = Pt(1.5)
-    tf = rect.text_frame
+# thêm thành phần add panel vào tài liệu đầu ra
+def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=20):
+    font_pt = max(font_pt, 20)
+    rect = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
+    rect.fill.solid(); rect.fill.fore_color.rgb = WHITE
+    rect.line.color.rgb = BORDER; rect.line.width = Pt(1.2)
+
+    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(0.06))
+    bar.fill.solid(); bar.fill.fore_color.rgb = accent
+    bar.line.fill.background()
+
+    tb = sl.shapes.add_textbox(Inches(x + 0.16), Inches(y + 0.14), Inches(w - 0.30), Inches(h - 0.22))
+    tf = tb.text_frame
     tf.word_wrap = True
     tf.vertical_anchor = MSO_ANCHOR.TOP
-    tf.margin_left = Inches(0.18); tf.margin_right = Inches(0.16)
-    tf.margin_top = Inches(0.14); tf.margin_bottom = Inches(0.10)
-    p0 = tf.paragraphs[0]
-    p0.space_after = Pt(6)
-    r0 = p0.add_run()
-    r0.text = header
-    r0.font.name = FONT; r0.font.size = Pt(max(font_pt, 20)); r0.font.bold = True; r0.font.color.rgb = accent
-    for ln in body_lines:
-        p = tf.add_paragraph()
-        p.space_after = Pt(4)
-        r = p.add_run()
-        r.text = ln
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(8)
+    r0 = p0.add_run(); r0.text = title
+    r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 1, 21)); r0.font.bold = True; r0.font.color.rgb = accent
+    for ln in lines:
+        p = tf.add_paragraph(); p.space_after = Pt(6)
+        r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
     return rect
 
 
+# thêm thành phần add kpi box vào tài liệu đầu ra
+def add_kpi_box(sl, x, y, w, h, big_num, label, accent=NAVY):
+    rect = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
+    rect.fill.solid(); rect.fill.fore_color.rgb = WHITE
+    rect.line.color.rgb = BORDER; rect.line.width = Pt(1.2)
+    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(0.08), Inches(h))
+    bar.fill.solid(); bar.fill.fore_color.rgb = accent
+    bar.line.fill.background()
+
+    tb = sl.shapes.add_textbox(Inches(x + 0.18), Inches(y + 0.12), Inches(w - 0.26), Inches(h - 0.20))
+    tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    p0 = tf.paragraphs[0]; p0.space_after = Pt(2)
+    r0 = p0.add_run(); r0.text = big_num
+    r0.font.name = FONT; r0.font.size = Pt(28); r0.font.bold = True; r0.font.color.rgb = accent
+    p1 = tf.add_paragraph()
+    r1 = p1.add_run(); r1.text = label
+    r1.font.name = FONT; r1.font.size = Pt(20); r1.font.color.rgb = DARK
+
+
 # thêm bảng dữ liệu định dạng chuẩn vào slide
 def add_table(sl, x, y, w, h, headers, rows, font_pt=20, col_widths=None, hi_row_fn=None):
-    tbl_shape = sl.shapes.add_table(len(rows) + 1, len(headers), Inches(x), Inches(y), Inches(w), Inches(h))
-    tbl = tbl_shape.table
+    font_pt = max(font_pt, 20)
+    ts = sl.shapes.add_table(len(rows) + 1, len(headers), Inches(x), Inches(y), Inches(w), Inches(h))
+    tbl = ts.table
     if col_widths:
         for ci, cw in enumerate(col_widths):
             tbl.columns[ci].width = Inches(cw)
@@ -161,7 +152,7 @@ def add_table(sl, x, y, w, h, headers, rows, font_pt=20, col_widths=None, hi_row
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.bold = True; r.font.color.rgb = WHITE
     for ri, row in enumerate(rows):
         is_hi = hi_row_fn(row) if hi_row_fn else False
-        bg = TEAL_BG if is_hi else (WHITE if ri % 2 == 0 else SOFT_BG)
+        bg = SUBTLE_BG if (is_hi or ri % 2 == 1) else WHITE
         for ci, val in enumerate(row):
             cell = tbl.cell(ri + 1, ci)
             cell.fill.solid(); cell.fill.fore_color.rgb = bg
@@ -170,19 +161,18 @@ def add_table(sl, x, y, w, h, headers, rows, font_pt=20, col_widths=None, hi_row
             p.alignment = PP_ALIGN.LEFT if ci == 0 else PP_ALIGN.CENTER
             r = p.add_run(); r.text = str(val)
             r.font.name = FONT; r.font.size = Pt(font_pt); r.font.bold = is_hi
-            r.font.color.rgb = TEAL if (is_hi and ci == 0) else DARK
-    return tbl_shape
+            r.font.color.rgb = NAVY if (is_hi and ci == 0) else DARK
+    return ts
 
 
 # chèn hình ảnh tự động co giãn vừa khung giữ nguyên tỷ lệ
 def add_pic_fit(sl, img_path, x, y, max_w, max_h):
-    from PIL import Image
     with Image.open(img_path) as im:
         iw, ih = im.size
     ratio = min(max_w / iw, max_h / ih)
     w, h = iw * ratio, ih * ratio
-    cx = x + (max_w - w) / 2
-    cy = y + (max_h - h) / 2
+    cx = x + (max_w - w) / 2.0
+    cy = y + (max_h - h) / 2.0
     return sl.shapes.add_picture(str(img_path), Inches(cx), Inches(cy), Inches(w), Inches(h))
 
 
@@ -197,26 +187,45 @@ def reset_template_and_extract_cover_logo(prs, logo_out: Path):
         delete_slide(prs, idx)
 
 
-# tạo slide bìa mở đầu theo mẫu đại học bách khoa hà nội
-def add_hust_cover_slide(prs, logo_path: Path, title_text: str, subtitle_lines: list):
-    sl = prs.slides.add_slide(prs.slide_layouts[0])
-    clean_non_number_placeholders(sl)
-    if logo_path.exists():
-        sl.shapes.add_picture(str(logo_path), Inches(0.42), Inches(0.36), Inches(3.47), Inches(1.04))
-    tb1 = sl.shapes.add_textbox(Inches(0.45), Inches(1.70), Inches(8.6), Inches(2.15))
-    tf1 = tb1.text_frame; tf1.word_wrap = True
-    p = tf1.paragraphs[0]
-    r = p.add_run(); r.text = title_text
-    r.font.name = FONT; r.font.size = Pt(31); r.font.bold = True; r.font.color.rgb = CRIMSON
+# lưu kết quả đầu ra cho phần save speaker scripts
+def save_speaker_scripts(notes_list):
+    md_lines = [
+        "# KỊCH BẢN THUYẾT TRÌNH CUỐI KỲ GR2: UniMIC-ESM2",
+        "",
+        "Sinh viên: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST)",
+        "Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang",
+        "Thời lượng dự kiến: 12 đến 15 phút (20 slide)",
+        "",
+    ]
+    for snum, title, script in notes_list:
+        md_lines.append(f"## Slide {snum}: {title}")
+        md_lines.append("")
+        md_lines.append(script)
+        md_lines.append("")
+    OUT_SCRIPT_MD.write_text("\n".join(md_lines), encoding="utf-8")
 
-    tb2 = sl.shapes.add_textbox(Inches(0.45), Inches(4.05), Inches(8.5), Inches(2.65))
-    tf2 = tb2.text_frame; tf2.word_wrap = True
-    for i, (txt, bld, col, sz) in enumerate(subtitle_lines):
-        p = tf2.paragraphs[0] if i == 0 else tf2.add_paragraph()
-        p.space_after = Pt(7)
-        r = p.add_run(); r.text = txt
-        r.font.name = FONT; r.font.size = Pt(sz); r.font.bold = bld; r.font.color.rgb = col
-    return sl
+    doc = docx.Document()
+    h = doc.add_heading("KỊCH BẢN THUYẾT TRÌNH CUỐI KỲ GR2: UniMIC-ESM2", level=0)
+    for run in h.runs:
+        run.font.color.rgb = DocRGB(0x00, 0x33, 0x66)
+    p_meta = doc.add_paragraph(
+        "Sinh viên: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST)\n"
+        "Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang\n"
+        "Thời lượng dự kiến: 12 đến 15 phút (20 slide)"
+    )
+    for run in p_meta.runs:
+        run.font.size = DocPt(11)
+
+    for snum, title, script in notes_list:
+        sh = doc.add_heading(f"Slide {snum}: {title}", level=2)
+        for run in sh.runs:
+            run.font.color.rgb = DocRGB(0x00, 0x33, 0x66)
+        p = doc.add_paragraph(script)
+        p.paragraph_format.space_after = DocPt(8)
+        for run in p.runs:
+            run.font.size = DocPt(11.5)
+    doc.save(str(OUT_SCRIPT_DOCX))
+    print(f"Saved Speaker Script: {OUT_SCRIPT_MD} & {OUT_SCRIPT_DOCX}")
 
 
 # tạo toàn bộ bài trình chiếu báo cáo cuối kỳ
@@ -224,238 +233,391 @@ def build_deck():
     prs = Presentation(str(TEMPLATE))
     logo_path = ARCH / "hust_logo_cover.png"
     reset_template_and_extract_cover_logo(prs, logo_path)
+    notes_list = []
 
-    add_hust_cover_slide(
-        prs, logo_path,
-        "UniMIC-ESM2:\nDrug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents",
-        [
-            ("GRADUATION RESEARCH II — FINAL PROJECT DEFENSE", True, NAVY, 21),
-            ("Student: Nguyen Bich Loan (20235966) — Global ICT, SoICT, HUST", False, DARK, 20),
-            ("Supervisor: Dr. Nguyen Hong Quang — Dept. of Computer Engineering", False, DARK, 20),
-            ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, TEAL, 20),
-        ],
+    sl0 = prs.slides.add_slide(prs.slide_layouts[0])
+    clean_placeholders(sl0)
+    if logo_path.exists():
+        sl0.shapes.add_picture(str(logo_path), Inches(0.42), Inches(0.36), Inches(3.47), Inches(1.04))
+    tb1 = sl0.shapes.add_textbox(Inches(0.45), Inches(1.75), Inches(8.6), Inches(2.1))
+    tf1 = tb1.text_frame; tf1.word_wrap = True
+    r = tf1.paragraphs[0].add_run()
+    r.text = "UniMIC-ESM2:\nDrug-Catalog-Free Conformal MIC Prediction\nAcross Bacterial Orders and Continents"
+    r.font.name = FONT; r.font.size = Pt(29); r.font.bold = True; r.font.color.rgb = CRIMSON
+
+    tb2 = sl0.shapes.add_textbox(Inches(0.45), Inches(4.15), Inches(8.6), Inches(2.5))
+    tf2 = tb2.text_frame; tf2.word_wrap = True
+    for i, (txt, bld, col) in enumerate([
+        ("GRADUATION RESEARCH II | FINAL DEFENSE", True, NAVY),
+        ("Student: Nguyen Bich Loan (20235966), Global ICT, SoICT, HUST", False, DARK),
+        ("Supervisor: Dr. Nguyen Hong Quang, Dept. of Computer Engineering", False, DARK),
+        ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, MUTED),
+    ]):
+        p = tf2.paragraphs[0] if i == 0 else tf2.add_paragraph()
+        p.space_after = Pt(8)
+        rr = p.add_run(); rr.text = txt
+        rr.font.name = FONT; rr.font.size = Pt(20); rr.font.bold = bld; rr.font.color.rgb = col
+    s0_script = (
+        "Kính chào thầy cô trong hội đồng. Em là Nguyễn Bích Loan, sinh viên chương trình Global ICT, "
+        "Trường Công nghệ Thông tin và Truyền thông, Đại học Bách khoa Hà Nội. Hôm nay em xin trình bày "
+        "kết quả đề tài Graduation Research II dưới sự hướng dẫn của TS. Nguyễn Hồng Quang: hệ thống "
+        "UniMIC-ESM2 dự báo nồng độ ức chế tối thiểu MIC kèm khoảng tin cậy Conformal, không dùng bảng tra "
+        "gen kháng thuốc thủ công, và đã được kiểm chứng xuyên qua nhiều bộ vi khuẩn và nhiều châu lục."
     )
+    sl0.notes_slide.notes_text_frame.text = s0_script
+    notes_list.append((1, "Title Slide", s0_script))
 
-    sl = add_content_slide(prs, "Agenda & Executive Summary")
-    add_bullets(sl, 0.45, 1.05, 6.2, 5.4, [
-        ("1. Clinical Problem & Baseline Critique", "AMR urgency, censored MICs, and 5 bottlenecks of You et al. (Engineering 2025)."),
-        ("2. UniMIC-ESM2 Architecture", "5 core modules + modular QRDR/Porin extension running on laptop CPU."),
-        ("3. Multi-Order Data & Anti-Leakage", "26,780 blind external MICs across 5 genera & 3 bacterial orders; 0 BioSample overlap."),
-        ("4. Experimental Results (HAV–HBE)", "96 preregistered tests, Fair ML decomposition, 4 continents, 3 orders, temporal shift."),
-        ("5. Honest Limits & Clinical SOP", "Transparent boundaries vs. FDA AST and 50-isolate local recalibration."),
+    sl = add_slide(
+        prs, "Executive Summary at a Glance", notes_list,
+        "Slide này tóm tắt nhanh bốn con số quan trọng nhất của toàn bộ nghiên cứu. Chúng em kiểm thử mù trên "
+        "26.780 mẫu MIC nuôi cấy pha loãng ngoài phòng thí nghiệm, trải dài 4.503 bộ gen, 5 chi và 3 bộ vi khuẩn. "
+        "Trên 10 serovar Salmonella hoàn toàn chưa thấy, tỉ lệ bỏ sót ca kháng nguy hiểm VME chỉ còn 2,12%, thấp hơn "
+        "20 đến 23 lần so với cây quyết định không gán trọng số. Mô đun tách gen lõi không giám sát đạt độ chính xác "
+        "tuyệt đối 225 trên 225 mà không dùng nhãn. Và toàn bộ 104 phép kiểm toán tự động đều khớp hoàn toàn trên CPU laptop."
+    )
+    add_kpi_box(sl, 0.45, 1.15, 3.00, 1.55, "26,780 MICs", "4,503 genomes\n5 genera, 3 orders", NAVY)
+    add_kpi_box(sl, 3.65, 1.15, 2.95, 1.55, "2.12% VME", "20 to 23x lower\nthan fair trees", CRIMSON)
+    add_kpi_box(sl, 6.80, 1.15, 2.95, 1.55, "225 / 225", "100% core precision\n0% target labels", NAVY)
+    add_kpi_box(sl, 9.95, 1.15, 2.95, 1.55, "104 / 104", "Automated CPU audit\n~20s laptop run", NAVY)
+    add_bullets(sl, 0.45, 3.15, 12.4, 3.4, [
+        ("Problem", "Culture AST takes 24 to 72 hours; binary ML drops censored MICs and fails across hospitals."),
+        ("Method", "5 core modules (ESM-2 graph, SelfCoreDecouple, AdaptiveTransfer, SelfTau, Conformal) + QRDR/Porin."),
+        ("Rigor", "10 preregistered rounds (HAV to HBE): 96 locked tests (64 passed, 32 failed vs 23.55 expected)."),
+        ("Positioning", "Honest clinical triage & surveillance tool (defer uncertain cases to culture AST)."),
     ], font_pt=20, space_after=12)
-    add_card(sl, 6.95, 1.10, 5.9, 5.2, "Key Headline Achievements", [
-        "• 26,780 blind external broth-dilution MICs",
-        "• 4,503 genomes • 5 genera • 3 bacterial orders",
-        "• 2.12% VME (20–23× lower than fair trees)",
-        "• 4/5 unseen gene-family transfer (LOFO)",
-        "• 225/225 (100%) unsupervised core precision",
-        "• 90.50% 4-continent coverage (from 76.48%)",
-        "• +0.404 nats temporal gain via QRDR/Porin",
-        "• 104/104 automated audit PASS in ~20s CPU",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
 
-    sl = add_content_slide(prs, "1. Clinical Motivation: Censored MICs & VME Safety")
-    add_bullets(sl, 0.45, 1.05, 12.4, 2.8, [
-        ("Global AMR Burden", "4.95M associated deaths/year (Lancet 2022); WHO Priority-1 Gram-negatives dominate ICU mortality."),
-        ("Culture AST Bottleneck", "Broth microdilution takes 24–72 hours; WGS enables rapid genome-to-MIC prediction."),
-        ("Censored Laboratory Data", "Commercial panels (Vitek/Sensititre) censor up to 91% of clinical MICs (≤ c or > c)."),
-    ], font_pt=20, space_after=10)
-    add_card(sl, 0.45, 4.05, 6.0, 2.45, "Very Major Error (VME) — Highest Clinical Risk", [
-        "• True Resistant (R) misclassified as Susceptible (S).",
-        "• Leads to ineffective therapy in septic patients.",
-        "• Standalone FDA AST threshold: VME ≤ 1.5%, EA ≥ 90%.",
-    ], fill=WARN_BG, accent=CRIMSON, font_pt=20)
-    add_card(sl, 6.75, 4.05, 6.1, 2.45, "Why Uncertainty Quantification Matters", [
-        "• Output full MIC distribution + 90% Conformal set.",
-        "• Confidently clear safe S cases (U ≤ S_max).",
-        "• Defer uncertain boundary isolates to culture AST.",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+    sl = add_slide(
+        prs, "1. Clinical Problem: Why Censored MIC & Uncertainty Matter", notes_list,
+        "Về mặt lâm sàng, xét nghiệm kháng sinh đồ nuôi cấy mất từ 24 đến 72 giờ, khiến bác sĩ phải dùng kháng sinh "
+        "theo kinh nghiệm trong lúc chờ đợi. Khi chuyển sang dự báo từ bộ gen, có hai thách thức lớn. Thứ nhất, máy xét "
+        "nghiệm thực tế thường cho kết quả bị kiểm duyệt kiểu nhỏ hơn hoặc lớn hơn ngưỡng, chiếm tới 91% dữ liệu ở bệnh viện. "
+        "Thứ hai, hai loại sai sót có hậu quả rất khác nhau: bỏ sót ca kháng thuốc VME đe dọa tính mạng bệnh nhân. Vì vậy, "
+        "hệ thống cần xuất ra khoảng tin cậy 90% để chỉ kết luận chắc chắn với ca an toàn và chuyển ca giáp ranh đi nuôi cấy."
+    )
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Clinical Reality", [
+        "• AMR links to 4.95M deaths/year (Lancet 2022).",
+        "• Culture AST takes 24 to 72 hours.",
+        "• Hospital panels censor up to 91% of MICs",
+        "  (e.g., <= 0.25 or > 32 mg/L).",
+        "• Plain binary S/R throws away quantitative",
+        "  dilution steps and censoring bounds.",
+    ], accent=NAVY)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Why Conformal Uncertainty Is Essential", [
+        "• VME (True R called S) risks treatment failure.",
+        "• FDA standalone AST bar: VME <= 1.5%, EA >= 90%.",
+        "• Our output: full MIC distribution + 90% set.",
+        "• Safe upper bound U <= S_max clears safe S.",
+        "• Uncertain isolates automatically defer to",
+        "  standard laboratory culture AST.",
+    ], accent=CRIMSON)
 
-    sl = add_content_slide(prs, "Critical Analysis of Baseline: You et al. (Engineering, 2025)")
-    add_table(sl, 0.42, 1.05, 12.48, 5.45,
-              ["Dimension", "You et al. (Engineering 2025 — SARPLLM)", "UniMIC-ESM2 (This Research)"],
+    sl = add_slide(
+        prs, "Baseline Critique: You et al. (Engineering, 2025) vs. UniMIC-ESM2", notes_list,
+        "Đề tài của em cải tiến trực tiếp trên bài báo gốc SARPLLM của You và cộng sự đăng trên tạp chí Engineering năm 2025. "
+        "Bài gốc dùng chọn lọc đặc trưng toàn cục và fine-tune mô hình ngôn ngữ lớn Qwen2 trên 1.167 bộ gen thuộc duy nhất "
+        "một serovar Salmonella để phân loại nhị phân S và R. So với bài gốc, UniMIC-ESM2 khắc phục năm điểm nghẽn: "
+        "dự báo phân phối MIC kiểm duyệt kèm khoảng tin cậy, mở rộng lên 26.780 mẫu MIC qua 5 chi và 3 bộ vi khuẩn, bỏ hoàn "
+        "toàn bảng tra gen thuốc thủ công, xử lý dịch chuyển lục địa và thời gian, đồng thời chạy rất nhẹ trên CPU laptop."
+    )
+    add_table(sl, 0.42, 1.15, 12.48, 5.25,
+              ["Aspect", "You et al. (Engineering 2025)", "UniMIC-ESM2 (This Thesis)"],
               [
-                  ["Clinical Output", "Binary S/R only (drops MIC & censoring)", "Censored MIC distribution + 90% Conformal set"],
-                  ["Cohort Scope", "1,167 genomes, 1 serovar (S. Typhimurium)", "26,780 blind MICs • 4,503 genomes • 5 genera • 3 orders"],
-                  ["Gene Encoding", "Global χ²+CMIM + QSMOTEN + Qwen2/LoRA", "Frozen ESM-2 150M HomGraph (0 manual drug tables)"],
-                  ["Novel Genes", "Not tested on unseen gene families", "4/5 unseen families (LOFO); 0.920 cross-order AUROC"],
-                  ["Shift & Audit", "Random split only; heavy GPU; no audit", "4 continents, Vitek causal, temporal, 104/104 CPU audit"],
-              ], font_pt=20, col_widths=[2.4, 4.9, 5.18], hi_row_fn=lambda r: False)
+                  ["Target", "Binary S/R only (no MIC)", "Censored MIC dist + 90% Conformal set"],
+                  ["Scope", "1,167 genomes, 1 serovar", "26,780 blind MICs, 5 genera, 3 orders"],
+                  ["Encoding", "Global chi2+CMIM + Qwen2 LoRA", "Frozen ESM-2 150M graph (0 drug tables)"],
+                  ["Novel Genes", "Not tested on unseen families", "4/5 unseen families (LOFO); 0.920 order 2"],
+                  ["Hardware", "Heavy GPU fine-tuning", "Laptop CPU (~0.004s/drug), 104/104 audit"],
+              ], font_pt=20, col_widths=[2.15, 4.95, 5.38], hi_row_fn=lambda r: False)
 
-    sl = add_content_slide(prs, "2. End-to-End 7-Block UniMIC-ESM2 Architecture")
-    add_pic_fit(sl, ARCH / "arch_overall.png", 0.35, 0.95, 12.6, 5.65)
+    sl = add_slide(
+        prs, "2. System Architecture Overview (7 Modular Blocks)", notes_list,
+        "Bây giờ em xin trình bày kiến trúc UniMIC-ESM2 qua ba sơ đồ tách lớp rõ ràng. Ở mức tổng quan gồm 7 khối: "
+        "Khối 1 làm sạch dữ liệu WGS và MIC; Khối 2 xây dựng đồ thị tương đồng protein bằng ESM-2 150M đóng băng; "
+        "Khối 3 là SelfCoreDecouple tự động cắt liên kết sai từ gen lõi không cần nhãn; Khối 4 là nhánh mở rộng đột biến "
+        "điểm QRDR và mất porin; Khối 5 hồi quy MIC kiểm duyệt kết hợp AdaptiveTransfer và SelfTau; Khối 6 hiệu chuẩn "
+        "Conformal có trọng số; và Khối 7 kiểm thử mù chống rò rỉ dữ liệu."
+    )
+    add_pic_fit(sl, ARCH / "01_arch_overview_en.png", 0.35, 0.95, 12.62, 5.75)
 
-    sl = add_content_slide(prs, "2B. Modules 1 & 2: ESM-2 150M HomGraph & SelfCoreDecouple")
-    add_card(sl, 0.42, 1.05, 6.1, 5.35, "Module 1: ESM-2 150M HomGraph", [
-        "• Frozen facebook/esm2_t30_150M_UR50D → E ∈ R^(669×640) (0 manual drug tables).",
-        "• Train-only centered cosine C ≥ 0.85 → sparse graph A_hom.",
-        "• Max-pooling x̃_{i,v} = d_v^(-1/2) max_{u ∈ P_i} A_{u,v}.",
-        "• Transfers 4/5 unseen gene families (LOFO) vs. 0/5 for 3-mer & discrete!",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
-    add_card(sl, 6.78, 1.05, 6.1, 5.35, "Module 2: SelfCoreDecouple (0% Labels)", [
-        "• Trap: E. coli chromosomal blaEC (95.5%) shares 0.95 cosine with plasmid blaCMY-2.",
-        "• Unlabeled clustering (cos ≥ 0.97, prevalence ≥ 80%) flags species-core loci.",
-        "• Cuts cross-class edges (Core ↔ Accessory) without deleting core columns.",
-        "• 225/225 (100.0%) core precision across 4 genera & 3 orders; 0 carbapenemase FPs!",
-    ], fill=SOFT_BG, accent=CRIMSON, font_pt=20)
+    sl = add_slide(
+        prs, "2A. Stage 1 Architecture: Features, Core Decoupling & QRDR/Porin", notes_list,
+        "Đi sâu vào Giai đoạn 1 trích xuất đặc trưng gồm ba luồng song song. Luồng A đưa 669 chuỗi protein RefSeq qua "
+        "ESM-2 150M đóng băng, tâm hóa chỉ trên tập train để tránh rò rỉ, rồi dựng đồ thị cosine từ 0,85 trở lên và chuẩn hóa bậc. "
+        "Luồng B là điểm nhấn quan trọng: trên bộ gen chưa gán nhãn của loài đích, SelfCoreDecouple gom các cụm protein giống "
+        "nhau từ 0,97 và xuất hiện ở ít nhất 80% số chủng để đánh dấu gen lõi, sau đó cắt đứt cạnh nối chéo giữa gen lõi và gen "
+        "phụ kiện trước khi gộp cực đại max-pool. Luồng C trích xuất 8 bit đột biến điểm gyrA, parC và mất kênh porin rồi nối vào ma trận cuối."
+    )
+    add_pic_fit(sl, ARCH / "02_arch_stage1_en.png", 0.35, 0.95, 12.62, 5.75)
 
-    sl = add_content_slide(prs, "Modules 3 & 4: AdaptiveTransfer & Source-Free SelfTau")
-    add_card(sl, 0.42, 1.05, 6.1, 5.35, "Module 3: AdaptiveTransfer (Nested CV)", [
-        "• Empirical-Bayes prior: (λ_0/2)||β_sal − α_0 β̂_sal||².",
-        "• Inner 3-fold CV inside X_ad selects (α_0, λ_0) ∈ {(0,1),(1,0.5),(1,2),(1,8)}.",
-        "• Prevents negative transfer automatically:",
-        "  – K. pn. GEN: keeps strong prior (λ_0 = 5.60).",
-        "  – K. pn. FOX: shuts off prior 90% of splits to learn blaKPC/blaNDM-1/blaOXA-48!",
-    ], fill=SOFT_BG, accent=NAVY, font_pt=20)
-    add_card(sl, 6.78, 1.05, 6.1, 5.35, "Module 4: SelfTau Threshold Geometry", [
-        "• Smooth cutpoints: τ_k = τ_0 + Σ softplus(r_m).",
-        "• Narrow hospital panels leave empty bins → NoTau collapses Δ_m → 0 (−13.85 nats!).",
-        "• SelfTau anchors r_m → ln(e−1) (1 logit/2× step) with λ_δ = 2.0, free intercept τ_0.",
-        "• Source-free & beats Salmonella-anchored SalTau across 4 continents & 6/6 Vitek drugs!",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+    sl = add_slide(
+        prs, "2B. Stage 2 Architecture: Censored MIC Model & Weighted Conformal", notes_list,
+        "Tiếp theo là Giai đoạn 2 gồm mô hình hóa và hiệu chuẩn độ bất định. Ở nửa trên, ma trận đặc trưng đi qua "
+        "AdaptiveTransfer dùng cross-validation lồng 3 fold ngay trong tập train để tự chọn giữ hay tắt tiên nghiệm từ Salmonella. "
+        "Hàm mất mát NLL kiểm duyệt xử lý đồng thời cả ba loại nhãn bằng, nhỏ hơn bằng và lớn hơn, kết hợp tiên nghiệm giãn cách "
+        "SelfTau rồi tối ưu bằng L-BFGS-B với đạo hàm giải tích chính xác. Ở nửa dưới, điểm dự báo và phân phối xác suất được "
+        "đưa sang không gian tiên lượng để ước lượng tỉ số mật độ, điều tiết bằng chia đôi đảm bảo kích thước mẫu hiệu dụng Kish "
+        "ít nhất 15%, từ đó xuất ra khoảng tin cậy 90% và quyết định lâm sàng."
+    )
+    add_pic_fit(sl, ARCH / "03_arch_stage2_en.png", 0.35, 0.95, 12.62, 5.75)
 
-    sl = add_content_slide(prs, "Module 5 (w_prog_ess Conformal) & Modular QRDR/Porin")
-    add_card(sl, 0.42, 1.05, 6.1, 5.35, "Module 5: Weighted Conformal w_prog_ess", [
-        "• Covariate shift crashes 4-continent coverage to 76.48% (NAL: 16.3%).",
-        "• Density ratio in compact prognostic space φ = [η, P] ∈ R^(K+1) (0% test labels).",
-        "• 60-step bisection enforces Kish ESS ≥ 15% (w^β).",
-        "• Restores 4-continent coverage: 76.48% → 90.50% (NAL: 16.3% → 99.9%).",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
-    add_card(sl, 6.78, 1.05, 6.1, 5.35, "Extension: Unsupervised QRDR & Porin", [
-        "• 8 label-blind chromosomal features from 4 universal PGFams:",
-        "  – gyrA (S83, D87, dbl) & parC (S80, E84) via HPHGD motif.",
-        "  – OmpF/OmpK35 & OmpC/OmpK36 truncation (< 85% species median).",
-        "• Appended modularly: +0.404 nats temporal E. coli & 0.00% CIP VME!",
-    ], fill=SOFT_BG, accent=CRIMSON, font_pt=20)
+    sl = add_slide(
+        prs, "Key Innovation 1 & 2: ESM-2 HomGraph & SelfCoreDecouple", notes_list,
+        "Slide này làm rõ hai cải tiến cốt lõi ở tầng biểu diễn. Thứ nhất, dùng max-pooling trên đồ thị ESM-2 thay vì lấy trung "
+        "bình giúp bảo toàn trọn vẹn tín hiệu của gen kháng lạ khi một họ gen chưa từng gặp xuất hiện, nhờ đó chuyển giao thành công "
+        "4 trên 5 họ gen bị che hoàn toàn. Thứ hai, khi chuyển từ Salmonella sang E. coli, gen lõi blaEC có mặt ở 95,5% chủng "
+        "E. coli lại giống tới 95% với gen plasmid blaCMY-2, gây báo động giả hàng loạt. SelfCoreDecouple tự phát hiện và cắt cạnh "
+        "chéo với độ chính xác 225 trên 225 qua 4 chi và 3 bộ vi khuẩn mà không cần bất kỳ nhãn MIC nào."
+    )
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "ESM-2 150M HomGraph", [
+        "• Frozen 640-d embeddings, zero drug catalogs.",
+        "• Train-only centering removes anisotropy.",
+        "• Max-pool preserves signal of novel alleles.",
+        "• Transfers 4 / 5 unseen families (LOFO)",
+        "  versus 0 / 5 for 3-mer and discrete models.",
+    ], accent=NAVY)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "SelfCoreDecouple (0% Labels)", [
+        "• Trap: E. coli core blaEC (95.5%) mimics",
+        "  plasmid blaCMY-2 (cosine 0.95).",
+        "• Clusters cos >= 0.97 & prevalence >= 80%.",
+        "• Cuts Core <-> Accessory edges; keeps column.",
+        "• Result: 225 / 225 (100%) across 3 orders.",
+    ], accent=CRIMSON)
 
-    sl = add_content_slide(prs, "3. Multi-Order Blind Dataset (26,780 MICs • 3 Orders • 0 Duplicates)")
-    add_table(sl, 0.40, 1.05, 12.52, 4.95,
-              ["Cohort", "Order", "Genomes", "MICs", "Exact", "Key Shift Stress Test"],
+    sl = add_slide(
+        prs, "Key Innovation 3 & 4: AdaptiveTransfer & SelfTau", notes_list,
+        "Ở tầng mô hình hóa, hai cải tiến giúp vượt qua dịch chuyển giữa các bệnh viện và các loài. AdaptiveTransfer dùng kiểm "
+        "chứng chéo lồng 3 fold ngay trong tập huấn luyện đích: với thuốc dùng chung cơ chế như gentamicin trên K. pneumoniae, "
+        "nó giữ tiên nghiệm mạnh; ngược lại với cefoxitin nơi cơ chế chuyển sang carbapenemase, nó tự tắt tiên nghiệm tới 90% số "
+        "lần để học đúng blaKPC, blaNDM-1 và blaOXA-48. Trong khi đó, SelfTau neo khoảng cách giữa các ngưỡng MIC bị khuyết về "
+        "1 logit mỗi bậc pha loãng hai lần, chữa dứt điểm lỗi sụp đổ ngưỡng khi đổi máy xét nghiệm giữa các châu lục."
+    )
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "AdaptiveTransfer (Nested 3-Fold CV)", [
+        "• Empirical Bayes prior centered at Salmonella.",
+        "• Inner 3-fold CV picks (alpha0, lam0) blindly.",
+        "• K. pn. GEN: keeps strong prior (lam0 = 5.60).",
+        "• K. pn. FOX: shuts off prior 90% of splits",
+        "  to learn blaKPC, blaNDM-1, blaOXA-48.",
+    ], accent=NAVY)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "SelfTau (Source-Free Cutpoints)", [
+        "• Narrow hospital panels leave empty MIC bins.",
+        "• Standard MLE collapses gaps -> -13.85 nats.",
+        "• SelfTau anchors spacing r_m to 1 logit/step",
+        "  (lam_d = 2.0) while keeping intercept free.",
+        "• Beats source-anchored SalTau on 4 continents.",
+    ], accent=CRIMSON)
+
+    sl = add_slide(
+        prs, "Key Innovation 5 & Extension: w_prog_ess & QRDR/Porin", notes_list,
+        "Hai mảnh ghép cuối cùng giải quyết dịch chuyển phân bố và đột biến điểm. Dưới dịch chuyển lục địa, độ phủ Conformal "
+        "không trọng số tụt xuống còn 76,48%. Mô đun w_prog_ess ước lượng tỉ số mật độ trong không gian tiên lượng gọn gàng và "
+        "dùng thuật toán chia đôi ép sàn Kish ESS tối thiểu 15%, kéo độ phủ về chuẩn 90,50% mà không đụng vào nhãn test. Song "
+        "song đó, nhánh mở rộng QRDR và Porin trích 8 đặc trưng không giám sát từ gyrA, parC, OmpF và OmpC, giúp tăng mạnh độ "
+        "chính xác cho nhóm fluoroquinolone và dữ liệu theo thời gian."
+    )
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Weighted Conformal (w_prog_ess)", [
+        "• Density ratio in compact prognostic space",
+        "  phi = [eta, P] (0% test labels).",
+        "• 60-step bisection enforces Kish ESS >= 15%.",
+        "• Restores 4-continent coverage:",
+        "  76.48% -> 90.50% (NAL: 16.3% -> 99.9%).",
+    ], accent=NAVY)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Modular QRDR & Porin (HBE)", [
+        "• 8 unsupervised binary features from 4 PGFams:",
+        "  gyrA (S83, D87), parC (S80, E84), OmpF, OmpC.",
+        "• gyrA_S83 enriches CIP-R 149x in E. coli.",
+        "• Future E. coli (2013 to 2022): +0.404 nats LL.",
+        "• Few-shot E. coli CIP: 0.00% VME, 0.992 AUROC.",
+    ], accent=CRIMSON)
+
+    sl = add_slide(
+        prs, "3. Blind Multi-Order Dataset & Anti-Leakage Design", notes_list,
+        "Về dữ liệu, toàn bộ 26.780 mẫu MIC kiểm thử ngoài đều được lọc nghiêm ngặt: 100% đo bằng phương pháp phòng thí nghiệm "
+        "pha loãng mg/L, 0% khoanh giấy khuếch tán và 0 trùng lặp BioSample trên toàn bộ 4.503 bộ gen. Dữ liệu phủ ba bộ vi khuẩn "
+        "khác nhau gồm Enterobacterales, Moraxellales và Pseudomonadales với 669 protein RefSeq duy nhất. Mọi thống kê tiền xử lý, "
+        "tâm hóa đồ thị, chọn siêu tham số và hiệu chuẩn Conformal đều được khóa chặt bên trong tập huấn luyện để chống rò rỉ tuyệt đối."
+    )
+    add_table(sl, 0.42, 1.08, 12.48, 4.35,
+              ["External Cohort", "Order", "Genomes", "MICs", "Exact", "Stress Test"],
               [
-                  ["S. enterica (Blind)", "Enterobacterales", "1,663", "14,683", "9,854", "10 unseen serovars; LOFO"],
-                  ["E. coli", "Enterobacterales", "600", "3,522", "1,394", "NA ↔ EU; 2013–2022 shift"],
-                  ["K. pneumoniae", "Enterobacterales", "600", "2,405", "375", "97.3% non-US; EU/Am ↔ SEA"],
-                  ["A. baumannii CRAB", "Moraxellales", "600", "3,170", "828", "WHO Priority-1 • 6 CRAB drugs"],
-                  ["P. aeruginosa", "Pseudomonadales", "500", "3,000", "1,490", "3rd Order • 78.8% non-US"],
-                  ["Total External", "3 Orders / 5 Genera", "4,503*", "26,780", "13,941", "669 RefSeq proteins • 0 dups"],
-              ], font_pt=20, col_widths=[2.65, 2.35, 1.45, 1.35, 1.30, 3.42], hi_row_fn=lambda r: "Total" in r[0])
+                  ["S. enterica", "Enterobacterales", "1,663", "14,683", "9,854", "10 unseen serovars, LOFO"],
+                  ["E. coli", "Enterobacterales", "600", "3,522", "1,394", "NA <-> EU, 2013 to 2022"],
+                  ["K. pneumoniae", "Enterobacterales", "600", "2,405", "375", "97.3% non US, SEA shift"],
+                  ["A. baumannii CRAB", "Moraxellales", "600", "3,170", "828", "WHO Priority 1, 6 drugs"],
+                  ["P. aeruginosa", "Pseudomonadales", "500", "3,000", "1,490", "3rd order, 78.8% non US"],
+                  ["Total Blind", "3 Orders, 5 Genera", "4,503*", "26,780", "13,941", "669 proteins, 0 BioSample dups"],
+              ], font_pt=20, col_widths=[2.55, 2.35, 1.40, 1.30, 1.25, 3.63], hi_row_fn=lambda r: "Total" in r[0])
+    add_bullets(sl, 0.45, 5.60, 12.4, 1.0, [
+        ("7-Layer Anti-Leakage", "0 BioSample overlap, disjoint serovars/continents/years, train-only centering, nested 3-fold CV, 5-fold OOF conformal."),
+    ], font_pt=20, space_after=4)
 
-    sl = add_content_slide(prs, "Real L-BFGS-B Convergence & Flat Sensitivity Plateaus")
-    add_pic_fit(sl, ARCH / "plot_loss_lbfgs.png", 0.35, 1.0, 6.25, 5.4)
-    add_pic_fit(sl, ARCH / "plot_sensitivity_plateaus.png", 6.72, 1.0, 6.25, 5.4)
+    sl = add_slide(
+        prs, "Training Convergence & Flat Hyperparameter Plateaus", notes_list,
+        "Hình bên trái ghi lại đường cong hội tụ thực tế của bộ tối ưu L-BFGS-B trên dữ liệu thật A. baumannii imipenem: "
+        "cả hàm mất mát huấn luyện lẫn tập kiểm định đều giảm trơn tru và hội tụ trong vòng 15 đến 35 bước lặp, chuẩn đạo hàm "
+        "giảm nhanh xuống dưới ngưỡng dừng. Hình bên phải chứng minh các siêu tham số mặc định không hề bị chọn theo cảm tính: "
+        "SelfCoreDecouple cho kết quả giống hệt nhau trên cả 5 điểm lưới, còn SelfTau và w_prog_ess đều nằm trên vùng cao nguyên "
+        "phẳng rộng gấp 7 đến 16 lần."
+    )
+    add_pic_fit(sl, ARCH / "plot_loss_lbfgs.png", 0.35, 1.05, 6.25, 5.35)
+    add_pic_fit(sl, ARCH / "plot_sensitivity_plateaus.png", 6.72, 1.05, 6.25, 5.35)
 
-    sl = add_content_slide(prs, "Seven-Vector Anti-Data-Leakage Architecture")
-    add_bullets(sl, 0.45, 1.05, 12.4, 5.5, [
-        ("1. Zero BioSample Overlap", "Global deduplication across all 4,503 external genomes (audited automatically)."),
-        ("2. Phylogenetic Disjointness", "10 unseen serovars, cross-genus, cross-order, and cross-continent splits."),
-        ("3. Train-Only Centering", "Embedding mean μ_tr and homology edges fitted strictly on training proteins."),
-        ("4. Nested Inner 3-Fold CV", "AdaptiveTransfer (α_0, λ_0) tuned exclusively inside target training set X_ad."),
-        ("5. 0% Target Labels in Unsupervised Modules", "SelfCoreDecouple and w_prog_ess never touch target MIC labels."),
-        ("6. Out-of-Fold Conformal & Chronological Splits", "5-fold OOF conformal scores; strict past → future temporal cutoffs."),
-    ], font_pt=20, space_after=10)
-
-    sl = add_content_slide(prs, "4. Exp 1: Drug-Catalog-Free Salmonella (10 Unseen Serovars) & LOFO")
-    add_pic_fit(sl, B3 / "hinh_1_salmonella_lofo.png", 0.35, 0.98, 7.6, 5.6)
-    add_card(sl, 8.10, 1.08, 4.85, 5.35, "Headline Results (14,683 MICs)", [
-        "• VME: 2.12% (46 / 2,172 misses)",
-        "• Resistant sensitivity: 97.88%",
-        "• Confident S clearance: 83.05%",
+    sl = add_slide(
+        prs, "4. Result 1: Catalog-Free Salmonella & LOFO Transfer", notes_list,
+        "Bước sang phần kết quả thực nghiệm. Trước hết, trên 10 serovar Salmonella hoàn toàn chưa thấy với 14.683 mẫu MIC, "
+        "UniMIC-ESM2 không dùng bảng tra gen thuốc đạt tỉ lệ VME chỉ 2,12%, tức 46 ca sót trên 2.172 ca kháng, tương ứng độ nhạy "
+        "ca kháng 97,88% đồng thời vẫn loại trừ chắc chắn 83,05% ca nhạy cảm. Độ phủ Conformal đạt 91,51%, AUROC đạt 0,9847 và "
+        "log-likelihood đạt -0,9606 nats. Đặc biệt ở bài kiểm tra che hoàn toàn cả họ gen LOFO, mô hình chuyển giao thành công "
+        "4 trên 5 họ gen trong khi 3-mer và mô hình rời rạc chỉ đạt 0 trên 5."
+    )
+    add_pic_fit(sl, B3 / "hinh_1_salmonella_lofo.png", 0.35, 1.00, 7.75, 5.60)
+    add_panel(sl, 8.25, 1.10, 4.65, 5.40, "10 Unseen Serovars", [
+        "• VME: 2.12% (46 / 2,172)",
+        "• Resistant sens: 97.88%",
+        "• Clear S calls: 83.05%",
         "• S/R AUROC: 0.9847",
-        "• Coverage (62 cells): 91.51%",
-        "• Mean width: 2.70 dilutions",
-        "• Held-out LL: −0.9606 nats",
-        "• LOFO transfer: 4 / 5 families",
-        "  (0 / 5 for 3-mer & discrete)",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+        "• Coverage: 91.51% (w = 2.70)",
+        "• Held-out LL: -0.9606 nats",
+        "• LOFO: 4 / 5 (vs 0 / 5 base)",
+    ], accent=NAVY)
 
-    sl = add_content_slide(prs, "Exp 1B: Fair Unweighted ML & GBDT_on_ESM2 Decomposition (HBD)")
-    add_pic_fit(sl, B3 / "hinh_6_fair_ml_sensitivity.png", 0.35, 0.98, 7.5, 5.6)
-    add_card(sl, 8.00, 1.08, 4.95, 5.35, "Separating Graph vs. Head Gains", [
-        "• Giving ESM-2 graph to fair GBDT lifts AUROC +7.1 pp (0.912 → 0.982).",
-        "• BUT fair unweighted trees explode to 41.7%–49.4% VME (906–1,073 misses!).",
-        "• UniMIC-ESM2 beats ALL 5 fair ML baselines on LL (p = 2.9e-8 to 0.021)",
-        "  AND cuts VME 20–23× (2.12%)!",
-        "• Cross-genus: 16/16 wins vs. GBDT_on_ESM2 (p = 2.41×10⁻¹⁷).",
-    ], fill=SOFT_BG, accent=NAVY, font_pt=20)
+    sl = add_slide(
+        prs, "Result 1B: Fair Unweighted ML Decomposition (Round HBD)", notes_list,
+        "Để đối chứng công bằng nhất với các mô hình học máy cổ điển, chúng em loại bỏ hoàn toàn trọng số lớp gây lệch xác suất "
+        "trên GBDT, Random Forest và MLP, thậm chí đưa chính đặc trưng đồ thị ESM-2 của chúng em vào cho GBDT. Kết quả tách bạch "
+        "rất rõ: đồ thị ESM-2 tự nó giúp GBDT tăng 7,1 điểm phần trăm AUROC. Tuy nhiên, nếu thiếu mô hình hồi quy kiểm duyệt và "
+        "cận trên Conformal, các mô hình cây không trọng số bị vọt VME lên tới 41,7% đến 49,4%, bỏ sót khoảng 1.000 ca kháng thuốc. "
+        "UniMIC-ESM2 vừa giảm VME từ 20 đến 23 lần, vừa thắng có ý nghĩa thống kê toàn bộ 5 đối thủ về log-likelihood."
+    )
+    add_pic_fit(sl, B3 / "hinh_6_fair_ml_sensitivity.png", 0.35, 1.00, 7.65, 5.60)
+    add_panel(sl, 8.15, 1.10, 4.75, 5.40, "Graph vs. Head Gains", [
+        "• ESM-2 graph lifts fair GBDT",
+        "  AUROC +7.1 pp (0.912 -> 0.982).",
+        "• Fair trees suffer 41.7% to 49.4%",
+        "  VME (906 to 1,073 missed R).",
+        "• UniMIC cuts VME 20 to 23x",
+        "  AND beats all 5 on LL",
+        "  (p = 2.94e-8 to 0.021).",
+    ], accent=CRIMSON)
 
-    sl = add_content_slide(prs, "4C. Exp 2 & 3: SelfCoreDecouple (225/225) & Cross-Genus Few-Shot")
-    add_pic_fit(sl, B3 / "hinh_2_selfcore_decouple.png", 0.35, 1.00, 6.20, 4.30)
-    add_pic_fit(sl, B3 / "hinh_3_fewshot_curves.png", 6.72, 1.00, 6.20, 4.30)
-    add_card(sl, 0.38, 5.38, 12.55, 1.18, "Zero-Label Core Precision & Zero Negative Transfer:", [
-        "• 225/225 (100%) core precision (E. coli FOX ×15, AUG ×195); K. pn. @20 VME drops 10× (33.8% → 3.3%), shutting off prior 90% on FOX.",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+    sl = add_slide(
+        prs, "Result 2 & 3: SelfCoreDecouple & Cross-Genus Few-Shot", notes_list,
+        "Khi chuyển sang các chi vi khuẩn khác là E. coli và K. pneumoniae, SelfCoreDecouple lập tức giải cứu dự báo không cần "
+        "nhãn trên E. coli: số ca kết luận chắc chắn với cefoxitin tăng 15 lần từ 5,2% lên 77,5%, và với amoxicillin/clavulanate "
+        "tăng 195 lần từ 0,3% lên 50,8%. Khi có thêm ít mẫu gán nhãn từ 20 đến 50 chủng đích, AdaptiveTransfer giảm VME trên "
+        "K. pneumoniae đa kháng gấp 10 lần ngay tại 20 mẫu (từ 33,8% xuống 3,3%) và không hề gặp hiện tượng chuyển giao âm."
+    )
+    add_pic_fit(sl, B3 / "hinh_2_selfcore_decouple.png", 0.35, 1.00, 6.20, 4.45)
+    add_pic_fit(sl, B3 / "hinh_3_fewshot_curves.png", 6.72, 1.00, 6.20, 4.45)
+    add_bullets(sl, 0.45, 5.58, 12.4, 1.05, [
+        ("Key Takeaway", "Zero-label E. coli FOX calls jump 15x (5.2% -> 77.5%) and AUG 195x (0.3% -> 50.8%); K. pn. VME drops 10x at n = 20 (33.8% -> 3.3%)."),
+    ], font_pt=20, space_after=4)
 
-    sl = add_content_slide(prs, "Exp 4: Four Real Cross-Continent Shifts & Vitek Causal Ablation")
-    add_pic_fit(sl, B3 / "hinh_4_cross_continent.png", 0.35, 0.98, 7.6, 5.6)
-    add_card(sl, 8.10, 1.08, 4.85, 5.35, "Panel & Shift Rescue", [
-        "• EU→NA NAL: +11.85 nats (−13.85 → −1.995).",
-        "• 4-continent LL: −2.289 → −1.355 (beats SalTau −1.465).",
-        "• 4-continent Cov: 76.48% → 90.50% (NAL 16.3% → 99.9%).",
-        "• Synthetic Vitek ablation: wins 6/6 drugs (+8.6 pp EA).",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+    sl = add_slide(
+        prs, "Result 4: Four Real Cross-Continent Shifts & Vitek Causal Test", notes_list,
+        "Ở kịch bản triển khai xuyên lục địa giữa Bắc Mỹ, Châu Âu và Đông Nam Á, mô hình không điều chuẩn ngưỡng bị sụp đổ "
+        "nặng tới -13,85 nats trên thuốc nalidixic acid và độ phủ Conformal tụt xuống 76,48%. Nhờ kết hợp SelfTau và w_prog_ess, "
+        "log-likelihood trên nalidixic acid tăng vọt +11,85 nats, trung bình 4 chiều lục địa tăng từ -2,289 lên -1,355 nats, vượt "
+        "cả phiên bản dùng ngưỡng Salmonella, còn độ phủ Conformal hồi phục chuẩn lên 90,50%. Phép thử nhân quả thu hẹp khung đo "
+        "theo chuẩn máy Vitek khẳng định SelfTau thắng tuyệt đối 6 trên 6 kháng sinh."
+    )
+    add_pic_fit(sl, B3 / "hinh_4_cross_continent.png", 0.35, 1.00, 7.75, 5.60)
+    add_panel(sl, 8.25, 1.10, 4.65, 5.40, "4-Continent Rescue", [
+        "• EU -> NA NAL: +11.85 nats",
+        "  (-13.85 -> -1.995).",
+        "• 4-continent LL: -1.355",
+        "  (beats SalTau -1.465).",
+        "• Coverage: 76.48% -> 90.50%",
+        "  (NAL: 16.3% -> 99.9%).",
+        "• Vitek causal test: 6 / 6 wins",
+        "  (+8.6 pp EA).",
+    ], accent=NAVY)
 
-    sl = add_content_slide(prs, "4E. Exp 5: Multi-Order (CRAB6 & Paer6), Temporal Shift & QRDR/Porin")
-    add_pic_fit(sl, B3 / "hinh_7_qrdr_crab_paer.png", 0.35, 0.98, 7.55, 5.6)
-    add_card(sl, 8.05, 1.05, 4.90, 5.40, "3-Order & Temporal Highlights", [
-        "• Zero-shot Sal → Abau GEN: 0.9197 AUROC; #1 LL on 3-genus temporal splits.",
-        "• QRDR/Porin future E. coli (2013–22): +0.404 nats LL, EA 80.0→84.3%, CIP VME = 0.00%!",
-        "• Abau6 CRAB (828 exact): #1 LL (−0.9061), 89.9% Cov, 0.9045 carbapenem AUROC.",
-        "• Paer6 Order 3 (1,490 exact): #1 LL (−1.4327, 30/30 vs GBDT p=1.86e-9) & 91.1% Cov.",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
+    sl = add_slide(
+        prs, "Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin", notes_list,
+        "Trong đợt kiểm thử mở rộng HBE, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo "
+        "thời gian. Với nhánh QRDR và Porin trên E. coli tương lai giai đoạn 2013 đến 2022, mọi độ đo đều tăng đồng loạt: "
+        "log-likelihood tăng +0,404 nats, EA tăng lên 84,3% và VME ciprofloxacin giảm về đúng 0,00%. Trên bộ vi khuẩn thứ hai "
+        "A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi "
+        "khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT."
+    )
+    add_pic_fit(sl, B3 / "hinh_7_qrdr_crab_paer.png", 0.35, 1.00, 7.65, 5.60)
+    add_panel(sl, 8.15, 1.10, 4.75, 5.40, "Order 2, Order 3 & Time", [
+        "• Future E. coli + QRDR/Porin:",
+        "  +0.404 nats LL, 0.00% CIP VME.",
+        "• Abau6 CRAB (Order 2, 828 eq):",
+        "  #1 LL (-0.9061), 89.9% Cov,",
+        "  0.9045 carbapenem AUROC.",
+        "• Paer6 (Order 3, 1,490 eq):",
+        "  #1 LL (-1.4327, 30/30 GBDT),",
+        "  #1 AUROC (0.7548), 91.1% Cov.",
+    ], accent=NAVY)
 
-    sl = add_content_slide(prs, "Statistical Rigor: Paired Bootstrap 95% CI & Wilcoxon Tests")
-    add_table(sl, 0.42, 1.05, 12.48, 5.3,
-              ["Benchmark (LL)", "Competitor", "Wins", "Mean ΔLL", "Wilcoxon p"],
+    sl = add_slide(
+        prs, "Statistical Verification: Paired Bootstrap & Wilcoxon Tests", notes_list,
+        "Mọi khẳng định vượt trội đều được kiểm định thống kê chặt chẽ bằng paired Bootstrap 2.000 lần lặp và kiểm định "
+        "Wilcoxon hai phía trên từng cặp đơn vị đánh giá. Như bảng tóm tắt cho thấy, khoảng tin cậy 95% đều dương rõ rệt và "
+        "giá trị p rất nhỏ trên cả Salmonella, chuyển giao liên chi, mở rộng QRDR và hai bộ vi khuẩn Order 2, Order 3."
+    )
+    add_table(sl, 0.42, 1.15, 12.48, 5.25,
+              ["Benchmark (Held-out LL)", "Baseline", "Wins", "Mean dLL", "Wilcoxon p"],
               [
-                  ["Sal10 Unseen Serovars", "GBDT_Fair (class_weight=None)", "60/70+", "+0.281", "2.94×10⁻⁸"],
-                  ["Sal10 Unseen Serovars", "GBDT_on_ESM2_HomGraph", "47/70", "+0.114", "1.66×10⁻²"],
-                  ["Cross-Genus Few-Shot", "GBDT_on_ESM2_HomGraph", "16/16", "+0.443", "2.41×10⁻¹⁷"],
-                  ["QRDR/Porin E. coli @100", "UniMIC_CDS_Only (ablation)", "26/30", "+0.036", "1.40×10⁻⁵"],
-                  ["Abau6 CRAB (Order 2)", "GBDT_Fair / GBDT_on_ESM2", "26–29/30", "+0.169–0.234", "≤ 4.71×10⁻⁷"],
-                  ["Paer6 (Order 3)", "GBDT_Fair / GBDT_on_ESM2", "30/30", "+0.415–0.495", "1.86×10⁻⁹"],
-              ], font_pt=20, col_widths=[3.2, 3.6, 1.5, 2.0, 2.18], hi_row_fn=lambda r: "Order 3" in r[0])
+                  ["Sal10 Unseen Serovars", "GBDT_Fair (unweighted)", "60 / 70+", "+0.281", "2.94e-8"],
+                  ["Sal10 Unseen Serovars", "GBDT_on_ESM2_HomGraph", "47 / 70", "+0.114", "1.66e-2"],
+                  ["Cross-Genus Few-Shot", "GBDT_on_ESM2_HomGraph", "16 / 16", "+0.443", "2.41e-17"],
+                  ["E. coli @100 + QRDR", "UniMIC_CDS_Only", "26 / 30", "+0.036", "1.40e-5"],
+                  ["Abau6 CRAB (Order 2)", "GBDT_Fair / GBDT_ESM2", "26 to 29 / 30", "+0.169 to 0.234", "<= 4.71e-7"],
+                  ["Paer6 (Order 3)", "GBDT_Fair / GBDT_ESM2", "30 / 30", "+0.415 to 0.495", "1.86e-9"],
+              ], font_pt=20, col_widths=[3.25, 3.55, 1.75, 2.05, 1.88], hi_row_fn=lambda r: "Order 3" in r[0])
 
-    sl = add_content_slide(prs, "5. Transparent Scientific Boundaries & Negative Results")
-    add_bullets(sl, 0.45, 1.05, 12.4, 5.45, [
-        ("Not Standalone FDA AST", "FDA requires VME ≤ 1.5% & EA ≥ 90% on every drug → framed honestly for genomic surveillance & risk triage."),
-        ("Non-CDS Regulatory Ceiling", "Promoter mutations (ampC) and P. aeruginosa oprD/Mex regulation cap CDS AUROC (0.755 vs. 0.902 CRAB)."),
-        ("Abau6 Tie with RF_Fair", "On 5/6 drugs without Salmonella prior, LL ties RF_Fair (p = 0.792); RF_Fair has higher EA (73.1% vs 59.9%)."),
-        ("Documented Negative Rounds", "blaCMY-2 residue attention unstable across seeds; Active_Hybrid degrades tail LL; sul3 fails zero-shot."),
-        ("Preregistered Calibration", "64 passed / 32 failed out of 96 tests (vs. 23.55 expected misses) — zero p-hacking."),
-    ], font_pt=20, space_after=10)
+    sl = add_slide(
+        prs, "5. Honest Limits, Clinical SOP & Future Work", notes_list,
+        "Cuối cùng, chúng em trình bày thẳng thắn những giới hạn thực tế của hệ thống. Theo chuẩn FDA cho thiết bị xét nghiệm "
+        "độc lập, VME phải dưới 1,5% và EA đạt ít nhất 90% trên mọi thuốc. Vì các cơ chế ngoài vùng mã hóa như đột biến promoter "
+        "hay bơm đẩy điều hòa ở P. aeruginosa vẫn tạo trần sinh học, UniMIC-ESM2 được định vị trung thực là công cụ giám sát bộ "
+        "gen và phân tầng rủi ro lâm sàng. Quy trình triển khai khuyến nghị gồm tách lõi không nhãn tại bệnh viện, hiệu chuẩn "
+        "lại sau mỗi 50 chủng mới và chuyển các ca giáp ranh đi nuôi cấy. Hướng mở rộng tiếp theo là mã hóa vùng promoter, "
+        "dự báo kháng sinh mới với ChemBERTa-2 và kiểm chứng tiến cứu tại bệnh viện."
+    )
+    add_panel(sl, 0.45, 1.15, 6.05, 5.25, "Transparent Boundaries", [
+        "• Positioned as clinical triage & surveillance,",
+        "  not a standalone FDA culture replacement.",
+        "• Non-CDS regulation caps P. aeruginosa",
+        "  AUROC at 0.755 (vs 0.902 CRAB).",
+        "• Abau6 ties RF_Fair on LL (p = 0.792).",
+        "• Full ledger: 64 passed, 32 failed / 96 tests.",
+    ], accent=CRIMSON)
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Hospital SOP & Next Steps", [
+        "• SOP: unlabeled SelfCoreDecouple + recalibrate",
+        "  every 50 local isolates; defer uncertain cases.",
+        "• Next 1: Non-coding promoter & efflux encoders.",
+        "• Next 2: Zero-shot novel drugs (ChemBERTa-2).",
+        "• Next 3: Nanopore rapid triage (< 6 hours).",
+        "• Next 4: Prospective Vietnam hospital study.",
+    ], accent=NAVY)
 
-    sl = add_content_slide(prs, "Conclusions, Deployment SOP & Future Directions")
-    add_card(sl, 0.42, 1.08, 6.1, 5.3, "Core Conclusions", [
-        "• UniMIC-ESM2 resolves all 5 bottlenecks of You et al. (2025) on CPU laptop.",
-        "• Validated blindly on 26,780 MICs across 5 genera, 3 orders, 4 continents.",
-        "• 104/104 automated audit reproducibility via soat_ban_thao_3.py.",
-        "• Recommended hospital SOP: unlabeled SelfCoreDecouple + 50-isolate recalibration.",
-    ], fill=TEAL_BG, accent=TEAL, font_pt=20)
-    add_card(sl, 6.78, 1.08, 6.1, 5.3, "Future Directions", [
-        "1. Upstream non-coding promoter & regulatory motif encoders (ampC, ISAba1, oprD).",
-        "2. Zero-shot novel antibiotic transfer via ChemBERTa-2 on 30+ drug panels.",
-        "3. Direct-from-specimen Oxford Nanopore rapid metagenomic triage (< 6h).",
-        "4. Prospective multi-center hospital study in Vietnam under TRIPOD+AI.",
-    ], fill=SOFT_BG, accent=NAVY, font_pt=20)
-
-    sl = prs.slides.add_slide(prs.slide_layouts[10])
-    clean_non_number_placeholders(sl)
-    tb = sl.shapes.add_textbox(Inches(5.2), Inches(2.2), Inches(7.6), Inches(3.6))
+    sl_end = prs.slides.add_slide(prs.slide_layouts[10])
+    clean_placeholders(sl_end)
+    tb = sl_end.shapes.add_textbox(Inches(5.2), Inches(2.25), Inches(7.6), Inches(3.5))
     tf = tb.text_frame; tf.word_wrap = True
-    p0 = tf.paragraphs[0]
-    r0 = p0.add_run(); r0.text = "THANK YOU!"
-    r0.font.name = FONT; r0.font.size = Pt(48); r0.font.bold = True; r0.font.color.rgb = CRIMSON
+    r0 = tf.paragraphs[0].add_run(); r0.text = "THANK YOU!"
+    r0.font.name = FONT; r0.font.size = Pt(46); r0.font.bold = True; r0.font.color.rgb = CRIMSON
     p1 = tf.add_paragraph(); p1.space_before = Pt(18)
     r1 = p1.add_run(); r1.text = "Questions & Discussion"
     r1.font.name = FONT; r1.font.size = Pt(28); r1.font.bold = True; r1.font.color.rgb = NAVY
     p2 = tf.add_paragraph(); p2.space_before = Pt(16)
     r2 = p2.add_run(); r2.text = "Code & 104/104 Audit: https://github.com/bennyy117/adaptive_salmonella"
-    r2.font.name = FONT; r2.font.size = Pt(20); r2.font.color.rgb = TEAL
+    r2.font.name = FONT; r2.font.size = Pt(20); r2.font.color.rgb = DARK
+    end_script = (
+        "Phần trình bày của em đến đây là kết thúc. Em xin trân trọng cảm ơn thầy cô đã lắng nghe và "
+        "rất mong nhận được câu hỏi cũng như góp ý từ hội đồng ạ."
+    )
+    sl_end.notes_slide.notes_text_frame.text = end_script
+    notes_list.append((len(prs.slides), "Thank You & Q&A", end_script))
 
     OUT_PPTX.parent.mkdir(parents=True, exist_ok=True)
     prs.save(str(OUT_PPTX))
-    print(f"Saved Final Presentation: {OUT_PPTX} ({len(prs.slides)} slides)")
+    save_speaker_scripts(notes_list)
+    print(f"Saved Minimalist Final Presentation: {OUT_PPTX} ({len(prs.slides)} slides)")
 
 
 if __name__ == "__main__":

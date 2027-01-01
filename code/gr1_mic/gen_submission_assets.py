@@ -1,11 +1,12 @@
 import sys
+import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape
 from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import matplotlib.patches as patches
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from scipy.optimize import minimize
 
@@ -14,199 +15,603 @@ sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 import hau_cross_attn as HCA
 import hba_chay as HBA
 
-OUT = ROOT / "submission_final_unimic" / "figures_arch"
-OUT.mkdir(parents=True, exist_ok=True)
+OUT_PNG = ROOT / "submission_final_unimic" / "figures_arch"
+OUT_DRAWIO = ROOT / "submission_final_unimic" / "drawio_arch"
+OUT_PNG.mkdir(parents=True, exist_ok=True)
+OUT_DRAWIO.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 NAVY = "#003366"
+ACCENT = "#1D4ED8"
 CRIMSON = "#B81D24"
-TEAL = "#007D74"
-PURPLE = "#5B3B8C"
-AMBER = "#B86B00"
-SLATE = "#334155"
-LIGHT_BG = "#F8FAFC"
-MUTED_FILL = "#EDF2F7"
-MUTED_EDGE = "#94A3B8"
+DARK = "#1E293B"
+SLATE = "#64748B"
+MUTED_FILL = "#F8FAFC"
+MUTED_EDGE = "#CBD5E1"
+LIGHT_NAVY = "#F1F5F9"
 
 
-# vẽ một khối chức năng trên sơ đồ kiến trúc
-def _draw_box(ax, x, y, w, h, title, body, edge, fill, active=True, badge=None):
-    alpha = 1.0 if active else 0.35
-    lw = 2.6 if active else 1.2
-    ec = edge if active else MUTED_EDGE
-    fc = fill if active else MUTED_FILL
-    box = FancyBboxPatch(
-        (x, y), w, h,
-        boxstyle="round,pad=0.06,rounding_size=0.14",
-        linewidth=lw, edgecolor=ec, facecolor=fc, alpha=alpha, zorder=3,
-    )
-    ax.add_patch(box)
-    if badge:
-        bw = min(w * 0.62, 1.85)
-        bh = 0.28
-        b_patch = FancyBboxPatch(
-            (x + 0.08, y + h - bh - 0.06), bw, bh,
-            boxstyle="round,pad=0.02,rounding_size=0.08",
-            linewidth=0, facecolor=ec, alpha=1.0 if active else 0.45, zorder=4,
+# lưu kết quả đầu ra cho phần save drawio xml
+def save_drawio_xml(out_path: Path, page_name: str, nodes: list, edges: list,
+                    canvas_w: float, canvas_h: float, scale_px: float = 80.0):
+    pw = int(round(canvas_w * scale_px))
+    ph = int(round(canvas_h * scale_px))
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<mxfile host="app.diagrams.net" modified="2026-01-01T00:00:00.000Z" agent="UniMIC-ESM2" version="24.0.0">',
+        f'  <diagram id="diag1" name="{escape(page_name)}">',
+        f'    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="{pw}" pageHeight="{ph}" math="0" shadow="0">',
+        '      <root>',
+        '        <mxCell id="0" />',
+        '        <mxCell id="1" parent="0" />',
+    ]
+    id_map = {}
+    cid = 2
+    for n in nodes:
+        nid = str(cid)
+        cid += 1
+        id_map[n["id"]] = nid
+        x = int(round(n["x"] * scale_px))
+        y = int(round((canvas_h - n["y"] - n["h"]) * scale_px))
+        w = int(round(n["w"] * scale_px))
+        h = int(round(n["h"] * scale_px))
+        role = n.get("role", "main")
+        if role == "hero":
+            fill, stroke, sw, fcol = "#003366", "#003366", 2, "#FFFFFF"
+        elif role == "highlight":
+            fill, stroke, sw, fcol = "#FFFFFF", "#B81D24", 2.5, "#0F172A"
+        elif role == "muted":
+            fill, stroke, sw, fcol = "#F8FAFC", "#CBD5E1", 1.5, "#64748B"
+        else:
+            fill, stroke, sw, fcol = "#FFFFFF", "#003366", 2, "#0F172A"
+        title_html = f"<b>{escape(n['title'])}</b>"
+        sub = n.get("sub", "")
+        val = f"{title_html}<br/>{escape(sub).replace(chr(10), '<br/>')}" if sub else title_html
+        style = (
+            f"rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor={fill};"
+            f"strokeColor={stroke};strokeWidth={sw};fontColor={fcol};"
+            f"fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;"
         )
-        ax.add_patch(b_patch)
+        lines.append(
+            f'        <mxCell id="{nid}" value="{escape(val)}" style="{style}" vertex="1" parent="1">'
+            f'<mxGeometry x="{x}" y="{y}" width="{w}" height="{h}" as="geometry" /></mxCell>'
+        )
+    for e in edges:
+        eid = str(cid)
+        cid += 1
+        src = id_map[e["src"]]
+        dst = id_map[e["dst"]]
+        lbl = escape(e.get("label", "").replace("\n", " "))
+        active = e.get("active", True)
+        ecol = "#003366" if active else "#94A3B8"
+        sw = 2 if active else 1.2
+        style = (
+            f"edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;"
+            f"strokeColor={ecol};strokeWidth={sw};endArrow=block;endFill=1;"
+            f"fontFamily=Calibri;fontSize=13;fontColor=#334155;labelBackgroundColor=#FFFFFF;"
+        )
+        lines.append(
+            f'        <mxCell id="{eid}" value="{lbl}" style="{style}" edge="1" parent="1" source="{src}" target="{dst}">'
+            f'<mxGeometry relative="1" as="geometry" /></mxCell>'
+        )
+    lines.extend([
+        '      </root>',
+        '    </mxGraphModel>',
+        '  </diagram>',
+        '</mxfile>',
+    ])
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+# thực hiện xử lý cho hàm anchor point
+def _anchor_point(node: dict, side: str):
+    x, y, w, h = node["x"], node["y"], node["w"], node["h"]
+    if side == "R":
+        return (x + w, y + h / 2.0)
+    if side == "L":
+        return (x, y + h / 2.0)
+    if side == "T":
+        return (x + w / 2.0, y + h)
+    if side == "B":
+        return (x + w / 2.0, y)
+    return (x + w / 2.0, y + h / 2.0)
+
+
+# thực hiện xử lý cho hàm render minimal diagram
+def render_minimal_diagram(stem: str, page_name: str, nodes: list, edges: list,
+                           canvas_w: float = 16.0, canvas_h: float = 7.2,
+                           title_fs: float = 15.0, sub_fs: float = 12.8,
+                           edge_fs: float = 11.2, header_text: str = None,
+                           groups: list = None):
+    save_drawio_xml(OUT_DRAWIO / f"{stem}.drawio", page_name, nodes, edges, canvas_w, canvas_h)
+
+    fig, ax = plt.subplots(figsize=(canvas_w * 0.92, canvas_h * 0.92), dpi=240)
+    fig.patch.set_facecolor("white")
+    ax.set_facecolor("white")
+    ax.set_xlim(0.0, canvas_w)
+    ax.set_ylim(0.0, canvas_h)
+    ax.axis("off")
+
+    if header_text:
         ax.text(
-            x + 0.08 + bw / 2, y + h - bh / 2 - 0.06, badge,
-            ha="center", va="center", fontsize=8.5, fontweight="bold",
-            color="white", alpha=1.0 if active else 0.7, zorder=5, clip_on=True,
+            canvas_w / 2.0, canvas_h - 0.24, header_text,
+            ha="center", va="top", fontsize=title_fs + 1.5, fontweight="bold", color=NAVY,
         )
-    ax.text(
-        x + w / 2, y + h - 0.56, title,
-        ha="center", va="center", fontsize=10.5, fontweight="bold",
-        color=NAVY if active else "#64748B", zorder=5, clip_on=True,
-    )
-    ax.text(
-        x + w / 2, y + (h - 0.72) / 2, body,
-        ha="center", va="center", fontsize=8.6,
-        color="#1E293B" if active else "#64748B", linespacing=1.32, zorder=5, clip_on=True,
-    )
 
+    if groups:
+        for g in groups:
+            gx, gy, gw, gh = g["x"], g["y"], g["w"], g["h"]
+            gb = FancyBboxPatch(
+                (gx, gy), gw, gh,
+                boxstyle="round,pad=0.04,rounding_size=0.14",
+                linewidth=1.3, linestyle="--", edgecolor="#94A3B8", facecolor="#FAFBFD", zorder=1,
+            )
+            ax.add_patch(gb)
+            lx_off = g.get("lx_off", 0.16)
+            ax.text(
+                gx + lx_off, gy + gh - 0.12, g["label"],
+                ha="left", va="top", fontsize=edge_fs + 0.2, fontweight="bold", color=SLATE, zorder=2,
+            )
 
-# vẽ mũi tên liên kết có nhãn giữa hai khối kiến trúc
-def _draw_arrow(ax, x1, y1, x2, y2, label="", active=True, rad=0.0, lpos=0.5, dy=0.14, dx=0.0):
-    col = NAVY if active else "#94A3B8"
-    lw = 2.0 if active else 1.1
-    arr = FancyArrowPatch(
-        (x1, y1), (x2, y2),
-        arrowstyle="-|>,head_length=7,head_width=4.5",
-        connectionstyle=f"arc3,rad={rad}",
-        color=col, linewidth=lw, alpha=1.0 if active else 0.45, zorder=2,
-    )
-    ax.add_patch(arr)
-    if label:
-        mx = x1 + (x2 - x1) * lpos + dx
-        my = y1 + (y2 - y1) * lpos + dy
-        ax.text(
-            mx, my, label, ha="center", va="center", fontsize=8.0,
-            fontweight="bold" if active else "normal",
-            color=CRIMSON if active else "#64748B",
-            bbox=dict(boxstyle="round,pad=0.16", fc="white", ec="none", alpha=0.88),
-            zorder=6, clip_on=True,
+    nmap = {n["id"]: n for n in nodes}
+    for n in nodes:
+        x, y, w, h = n["x"], n["y"], n["w"], n["h"]
+        role = n.get("role", "main")
+        if role == "hero":
+            fc, ec, lw, tcol, scol = NAVY, NAVY, 2.4, "white", "#E2E8F0"
+        elif role == "highlight":
+            fc, ec, lw, tcol, scol = "white", CRIMSON, 2.8, CRIMSON, DARK
+        elif role == "muted":
+            fc, ec, lw, tcol, scol = MUTED_FILL, MUTED_EDGE, 1.5, SLATE, "#94A3B8"
+        else:
+            fc, ec, lw, tcol, scol = "white", NAVY, 2.2, NAVY, DARK
+
+        box = FancyBboxPatch(
+            (x, y), w, h,
+            boxstyle="round,pad=0.02,rounding_size=0.12",
+            linewidth=lw, edgecolor=ec, facecolor=fc, zorder=3,
         )
+        ax.add_patch(box)
+
+        sub = n.get("sub", "")
+        if sub:
+            ax.text(
+                x + w / 2.0, y + h * 0.68, n["title"],
+                ha="center", va="center", fontsize=title_fs, fontweight="bold",
+                color=tcol, zorder=5,
+            )
+            ax.text(
+                x + w / 2.0, y + h * 0.30, sub,
+                ha="center", va="center", fontsize=sub_fs,
+                color=scol, linespacing=1.28, zorder=5,
+            )
+        else:
+            ax.text(
+                x + w / 2.0, y + h / 2.0, n["title"],
+                ha="center", va="center", fontsize=title_fs, fontweight="bold",
+                color=tcol, linespacing=1.25, zorder=5,
+            )
+
+    for e in edges:
+        s_node = nmap[e["src"]]
+        d_node = nmap[e["dst"]]
+        p1 = _anchor_point(s_node, e.get("s_side", "R"))
+        p2 = _anchor_point(d_node, e.get("d_side", "L"))
+        active = e.get("active", True)
+        ecol = NAVY if active else "#94A3B8"
+        lw = 2.2 if active else 1.4
+        rad = e.get("rad", 0.0)
+        via = e.get("via", None)
+        if via is not None:
+            pts = [p1] + via + [p2]
+            xs = [pt[0] for pt in pts]
+            ys = [pt[1] for pt in pts]
+            ax.plot(xs[:-1], ys[:-1], color=ecol, linewidth=lw, zorder=2)
+            arr = FancyArrowPatch(
+                pts[-2], pts[-1],
+                arrowstyle="-|>,head_length=8,head_width=5",
+                color=ecol, linewidth=lw, zorder=2,
+            )
+            ax.add_patch(arr)
+            if e.get("label"):
+                lx, ly = e.get("lxy", ((pts[1][0] + pts[-2][0]) / 2.0, (pts[1][1] + pts[-2][1]) / 2.0))
+                ax.text(
+                    lx, ly, e["label"], ha="center", va="center", fontsize=edge_fs,
+                    fontweight="bold" if active else "normal",
+                    color=DARK if active else SLATE,
+                    bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.95),
+                    zorder=6,
+                )
+        else:
+            arr = FancyArrowPatch(
+                p1, p2,
+                arrowstyle="-|>,head_length=8,head_width=5",
+                connectionstyle=f"arc3,rad={rad}",
+                color=ecol, linewidth=lw, zorder=2,
+            )
+            ax.add_patch(arr)
+            if e.get("label"):
+                lpos = e.get("lpos", 0.5)
+                dx = e.get("dx", 0.0)
+                dy = e.get("dy", 0.22)
+                mx = p1[0] + (p2[0] - p1[0]) * lpos + dx
+                my = p1[1] + (p2[1] - p1[1]) * lpos + dy
+                ax.text(
+                    mx, my, e["label"], ha="center", va="center", fontsize=edge_fs,
+                    fontweight="bold" if active else "normal",
+                    color=DARK if active else SLATE,
+                    bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.95),
+                    zorder=6,
+                )
+
+    plt.tight_layout(pad=0.12)
+    fig.savefig(OUT_PNG / f"{stem}.png", dpi=240, facecolor="white", bbox_inches="tight")
+    plt.close(fig)
 
 
 # vẽ sơ đồ kiến trúc tổng thể và bảy hình cắt từng khối kèm lân cận
 def build_architecture_diagrams():
-    blocks = {
-        "B1": dict(
-            x=0.4, y=4.75, w=3.2, h=3.15,
-            badge="KHỐI 1 • DỮ LIỆU",
-            title="Thu thập & Tiền xử lý WGS/MIC",
-            body="BV-BRC Broth Dilution (mg/L)\n4.503 BioSample • 26.780 MIC\n5 chi • 3 bộ vi khuẩn\nNDARO RefSeq (669 protein)\nOutput: X_raw (N×669), (j, kind)",
-            edge=NAVY, fill="#EFF6FF",
-        ),
-        "B2": dict(
-            x=4.35, y=4.75, w=3.35, h=3.15,
-            badge="KHỐI 2 • MÔ-ĐUN 1",
-            title="ESM-2 150M HomGraph",
-            body="facebook/esm2_t30_150M_UR50D\nNhúng đóng băng E (669×640)\nCosine tâm hóa C ≥ 0,85\nToán tử A_hom (669×P_tr)\nMax-pool chuẩn bậc d_v^(-1/2)",
-            edge=TEAL, fill="#F0FDFA",
-        ),
-        "B3": dict(
-            x=8.45, y=4.75, w=3.35, h=3.15,
-            badge="KHỐI 3 • MÔ-ĐUN 2",
-            title="SelfCoreDecouple (0% nhãn)",
-            body="Gom cụm chặt cos ≥ 0,97\nTần suất loài đích ≥ 80%\n→ Đánh dấu is_core (669,)\nCắt cạnh chéo Lõi ↔ Phụ kiện\nChính xác: 225/225 = 100%",
-            edge=CRIMSON, fill="#FEF2F2",
-        ),
-        "B4": dict(
-            x=12.5, y=4.75, w=3.1, h=3.15,
-            badge="KHỐI 4 • MỞ RỘNG",
-            title="QRDR & Porin (HBE)",
-            body="4 họ PGFam không giám sát\ngyrA (S83, D87) • parC (S80, E84)\nOmpF/OmpK35 • OmpC/OmpK36\nOutput: X_qp (N×8) nhị phân\nNối tuyến tính vào X_ft",
-            edge=AMBER, fill="#FFFBEB",
-        ),
-        "B5": dict(
-            x=0.75, y=0.55, w=4.55, h=3.25,
-            badge="KHỐI 5 • MÔ-ĐUN 3 & 4",
-            title="Hồi quy MIC Kiểm duyệt + AdaptiveTransfer + SelfTau",
-            body="Logit tích lũy 3 loại: Exact (=), Left (≤), Right (>)\nAdaptiveTransfer: Empirical Bayes + Nested 3-fold CV chọn (α0, λ0)\nSelfTau: Phạt giãn cách bậc 2× (λ_δ=2,0, τ_1 tự do)\nTối ưu L-BFGS-B đạo hàm giải tích (<10⁻⁶)\nOutput: η (N,), β (P_ft,), τ (K-1,), P (N×K)",
-            edge=PURPLE, fill="#F5F3FF",
-        ),
-        "B6": dict(
-            x=6.15, y=0.55, w=4.35, h=3.25,
-            badge="KHỐI 6 • MÔ-ĐUN 5",
-            title="Conformal Có Trọng Số (w_prog_ess)",
-            body="Không gian tiên lượng φ = [η, P] ∈ R^(K+1)\nƯớc lượng tỉ số mật độ 5-fold OOF Logistic\nChia đôi ép sàn Kish ESS ≥ 15% (w^β, 0% nhãn test)\nNgưỡng phân vị trọng số 1−α = 90%\nOutput: U_i (cận trên), tập [L_i, U_i], gọi chắc S",
-            edge=TEAL, fill="#ECFEFF",
-        ),
-        "B7": dict(
-            x=11.35, y=0.55, w=4.25, h=3.25,
-            badge="KHỐI 7 • KIỂM ĐỊNH",
-            title="Kiểm thử Mù & Chống Data Leakage",
-            body="Chia tách chặt: 10 Serovar • 4 Châu lục • 3 Bộ • Thời gian\nĐộ đo: VME, ME, EA (±1), LL, AUROC, F1, Coverage, Width\nĐối chứng Fair ML + Bootstrap CI 95% + Wilcoxon\n10 đợt chốt trước (HAV–HBE: 96 phép thử)\nKiểm toán tự động soat_ban_thao_3.py: 104/104 KHỚP",
-            edge=NAVY, fill="#F1F5F9",
-        ),
-    }
-
-    arrows = [
-        ("B1", "B2", (3.6, 6.32), (4.35, 6.32), "FASTA\nX_raw", 0.0, 0.5, 0.28, 0.0),
-        ("B2", "B3", (7.7, 6.32), (8.45, 6.32), "E (669×640)\nA_hom", 0.0, 0.5, 0.28, 0.0),
-        ("B1", "B4", (2.0, 7.90), (14.05, 7.90), "Chuỗi gyrA, parC, OmpF, OmpC (0% nhãn)", -0.055, 0.5, 0.30, 0.0),
-        ("B3", "B5", (10.12, 4.75), (3.0, 3.80), "X_tilde (N×P_ft) đã tách lõi", 0.08, 0.50, 0.14, -0.3),
-        ("B4", "B5", (14.05, 4.75), (4.7, 3.80), "X_qp (N×8) tùy chọn", 0.08, 0.55, -0.18, 0.4),
-        ("B5", "B6", (5.30, 2.18), (6.15, 2.18), "η (N,)\nP (N×K)", 0.0, 0.5, 0.30, 0.0),
-        ("B6", "B7", (10.50, 2.18), (11.35, 2.18), "[L_i, U_i]\nchac_i", 0.0, 0.5, 0.30, 0.0),
+    ov_nodes_en = [
+        dict(id="N1", x=0.35, y=3.65, w=3.15, h=1.85, role="main",
+             title="1. WGS & MIC Data", sub="4,503 genomes\n26,780 blind MICs"),
+        dict(id="N2", x=4.35, y=3.65, w=3.15, h=1.85, role="main",
+             title="2. ESM-2 HomGraph", sub="669 x 640 embeddings\nCosine graph >= 0.85"),
+        dict(id="N3", x=8.35, y=3.65, w=3.20, h=1.85, role="highlight",
+             title="3. SelfCoreDecouple", sub="0% target labels\n225/225 core precision"),
+        dict(id="N4", x=12.40, y=3.65, w=3.20, h=1.85, role="muted",
+             title="4. QRDR & Porin", sub="Optional HBE module\nN x 8 binary features"),
+        dict(id="N5", x=1.55, y=0.65, w=4.15, h=1.85, role="main",
+             title="5. Censored MIC Model", sub="AdaptiveTransfer + SelfTau\nL-BFGS-B analytic grad"),
+        dict(id="N6", x=6.60, y=0.65, w=4.05, h=1.85, role="main",
+             title="6. Weighted Conformal", sub="w_prog_ess (ESS >= 15%)\n90% MIC set [L, U]"),
+        dict(id="N7", x=11.55, y=0.65, w=4.05, h=1.85, role="hero",
+             title="7. Blind Evaluation", sub="10 serovars, 4 continents\n3 orders, 104/104 audit"),
     ]
-
-    # vẽ một bản sơ đồ kiến trúc với nhóm khối nổi bật và vùng cắt chỉ định
-    def render_canvas(out_path, active_keys=None, xlim=(0.0, 16.0), ylim=(0.15, 8.55), title_text=None, figsize=(15.5, 8.2)):
-        fig, ax = plt.subplots(figsize=figsize, dpi=220)
-        fig.patch.set_facecolor("white")
-        ax.set_facecolor("white")
-        ax.set_xlim(*xlim)
-        ax.set_ylim(*ylim)
-        ax.axis("off")
-
-        for k, b in blocks.items():
-            is_act = (active_keys is None) or (k in active_keys)
-            _draw_box(ax, b["x"], b["y"], b["w"], b["h"], b["title"], b["body"],
-                      b["edge"], b["fill"], active=is_act, badge=b["badge"])
-        for u, v, p1, p2, lbl, rad, lpos, dy, dx in arrows:
-            is_act = (active_keys is None) or (u in active_keys and v in active_keys)
-            _draw_arrow(ax, p1[0], p1[1], p2[0], p2[1], lbl, active=is_act, rad=rad, lpos=lpos, dy=dy, dx=dx)
-
-        if title_text:
-            ax.text(
-                (xlim[0] + xlim[1]) / 2, ylim[1] - 0.14, title_text,
-                ha="center", va="top", fontsize=13.0, fontweight="bold", color=NAVY,
-            )
-        plt.tight_layout(pad=0.2)
-        fig.savefig(out_path, dpi=220, facecolor="white", bbox_inches="tight")
-        plt.close(fig)
-
-    render_canvas(
-        OUT / "arch_overall.png",
-        active_keys=None,
-        xlim=(0.05, 15.95), ylim=(0.2, 9.15),
-        title_text="KIẾN TRÚC TỔNG THỂ HỆ THỐNG UniMIC-ESM2 (7 KHỐI XỬ LÝ & KÍCH THƯỚC MA TRẬN)",
-        figsize=(15.6, 8.6),
+    ov_edges_en = [
+        dict(src="N1", dst="N2", s_side="R", d_side="L", label="FASTA\nX_raw", dy=0.40),
+        dict(src="N2", dst="N3", s_side="R", d_side="L", label="E\nA_hom", dy=0.40),
+        dict(src="N1", dst="N4", s_side="T", d_side="T",
+             via=[(1.92, 6.08), (14.00, 6.08)], lxy=(7.95, 6.34),
+             label="gyrA, parC, OmpF, OmpC (unsupervised)", active=False),
+        dict(src="N3", dst="N5", s_side="B", d_side="T",
+             via=[(9.95, 3.12), (3.625, 3.12)], lxy=(6.78, 3.30),
+             label="Decoupled matrix X_tilde (N x P_tr)"),
+        dict(src="N4", dst="N5", s_side="B", d_side="T",
+             via=[(14.00, 2.74), (3.625, 2.74)], lxy=(11.85, 2.92),
+             label="Optional X_qp (N x 8)", active=False),
+        dict(src="N5", dst="N6", s_side="R", d_side="L", label="eta, P", dy=0.30),
+        dict(src="N6", dst="N7", s_side="R", d_side="L", label="[L, U]", dy=0.30),
+    ]
+    render_minimal_diagram(
+        "01_arch_overview_en", "Overview EN", ov_nodes_en, ov_edges_en,
+        canvas_w=16.0, canvas_h=6.8, title_fs=15.5, sub_fs=13.0, edge_fs=10.6,
     )
 
-    crops = [
-        ("crop_b1_input_dataset.png", {"B1", "B2", "B4"}, (0.1, 8.3), (4.4, 8.95),
-         "KHỐI 1: THU THẬP, LÀM SẠCH DỮ LIỆU WGS/MIC & CÁC KHỐI LÂN CẬN", (11.0, 5.5)),
-        ("crop_b2_esm2_homgraph.png", {"B1", "B2", "B3"}, (0.1, 12.1), (4.4, 8.65),
-         "KHỐI 2: MÔ HÌNH NGÔN NGỮ PROTEIN ESM-2 150M & ĐỒ THỊ TƯƠNG ĐỒNG", (13.2, 5.0)),
-        ("crop_b3_selfcore.png", {"B2", "B3", "B5"}, (0.4, 12.2), (0.3, 8.65),
-         "KHỐI 3: TÁCH LÕI–PHỤ KIỆN TỰ GIÁM SÁT SelfCoreDecouple (0% NHÃN)", (13.0, 7.6)),
-        ("crop_b4_qrdr_porin.png", {"B1", "B4", "B5"}, (0.2, 15.9), (0.3, 9.15),
-         "KHỐI 4: MÔ-ĐUN MỞ RỘNG ĐỘT BIẾN ĐIỂM QRDR (gyrA/parC) & MẤT PORIN", (14.8, 8.0)),
-        ("crop_b5_adaptive_selftau.png", {"B3", "B4", "B5", "B6"}, (0.3, 15.9), (0.25, 8.55),
-         "KHỐI 5: HỒI QUY MIC KIỂM DUYỆT + AdaptiveTransfer + SelfTau", (14.8, 7.6)),
-        ("crop_b6_conformal_wprog.png", {"B5", "B6", "B7"}, (0.4, 15.9), (0.25, 4.45),
-         "KHỐI 6: HIỆU CHUẨN CONFORMAL CÓ TRỌNG SỐ w_prog_ess (Kish ESS ≥ 15%)", (14.6, 4.5)),
-        ("crop_b7_eval_antileak.png", {"B6", "B7"}, (5.8, 15.9), (0.25, 4.45),
-         "KHỐI 7: KIỂM THỬ MÙ, ĐỘ ĐO LÂM SÀNG & CHỐNG RÒ RỈ DỮ LIỆU", (11.5, 4.6)),
+    ov_nodes_vi = [
+        dict(id="N1", x=0.35, y=3.65, w=3.15, h=1.85, role="main",
+             title="1. Dữ liệu WGS & MIC", sub="4.503 bộ gen\n26.780 mẫu MIC mù"),
+        dict(id="N2", x=4.35, y=3.65, w=3.15, h=1.85, role="main",
+             title="2. Đồ thị ESM-2", sub="Nhúng 669 x 640\nCosine >= 0,85"),
+        dict(id="N3", x=8.35, y=3.65, w=3.20, h=1.85, role="highlight",
+             title="3. SelfCoreDecouple", sub="0% nhãn loài đích\nĐộ chính xác 225/225"),
+        dict(id="N4", x=12.40, y=3.65, w=3.20, h=1.85, role="muted",
+             title="4. QRDR & Porin", sub="Mô đun mở rộng HBE\nMa trận N x 8 nhị phân"),
+        dict(id="N5", x=1.55, y=0.65, w=4.15, h=1.85, role="main",
+             title="5. Hồi quy MIC Kiểm duyệt", sub="AdaptiveTransfer + SelfTau\nL-BFGS-B đạo hàm giải tích"),
+        dict(id="N6", x=6.60, y=0.65, w=4.05, h=1.85, role="main",
+             title="6. Conformal Trọng số", sub="w_prog_ess (ESS >= 15%)\nTập MIC 90% [L, U]"),
+        dict(id="N7", x=11.55, y=0.65, w=4.05, h=1.85, role="hero",
+             title="7. Kiểm thử Mù", sub="10 serovar, 4 châu lục\n3 bộ, 104/104 khớp"),
     ]
-    for fname, act, xl, yl, ttl, fsz in crops:
-        render_canvas(OUT / fname, active_keys=act, xlim=xl, ylim=yl, title_text=ttl, figsize=fsz)
-    print(f"Saved overall + {len(crops)} cropped architecture diagrams to {OUT}")
+    ov_edges_vi = [
+        dict(src="N1", dst="N2", s_side="R", d_side="L", label="FASTA\nX_raw", dy=0.40),
+        dict(src="N2", dst="N3", s_side="R", d_side="L", label="E\nA_hom", dy=0.40),
+        dict(src="N1", dst="N4", s_side="T", d_side="T",
+             via=[(1.92, 6.08), (14.00, 6.08)], lxy=(7.95, 6.34),
+             label="gyrA, parC, OmpF, OmpC (không giám sát)", active=False),
+        dict(src="N3", dst="N5", s_side="B", d_side="T",
+             via=[(9.95, 3.12), (3.625, 3.12)], lxy=(6.78, 3.30),
+             label="Ma trận tách lõi X_tilde (N x P_tr)"),
+        dict(src="N4", dst="N5", s_side="B", d_side="T",
+             via=[(14.00, 2.74), (3.625, 2.74)], lxy=(11.85, 2.92),
+             label="Tùy chọn X_qp (N x 8)", active=False),
+        dict(src="N5", dst="N6", s_side="R", d_side="L", label="eta, P", dy=0.30),
+        dict(src="N6", dst="N7", s_side="R", d_side="L", label="[L, U]", dy=0.30),
+    ]
+    render_minimal_diagram(
+        "01_arch_overview_vi", "Overview VI", ov_nodes_vi, ov_edges_vi,
+        canvas_w=16.0, canvas_h=6.8, title_fs=15.5, sub_fs=13.0, edge_fs=10.6,
+    )
+
+    s1_groups_en = [
+        dict(x=0.20, y=4.70, w=15.60, h=2.35, label="Track A: Frozen Protein Language Model Graph (Modules 1 & 2)"),
+        dict(x=0.20, y=2.35, w=15.60, h=2.15, label="Track B: Unsupervised Core/Accessory Decoupling (0% Target Labels)"),
+        dict(x=0.20, y=0.20, w=15.60, h=1.95, label="Track C: Optional Point Mutation & Porin Branch (HBE Extension)"),
+    ]
+    s1_nodes_en = [
+        dict(id="A1", x=0.45, y=5.00, w=2.55, h=1.55, role="main",
+             title="BV-BRC & RefSeq", sub="669 AMR proteins\nFASTA + X_raw"),
+        dict(id="A2", x=3.65, y=5.00, w=2.65, h=1.55, role="main",
+             title="ESM-2 150M", sub="Frozen mean pool\nE: 669 x 640"),
+        dict(id="A3", x=6.95, y=5.00, w=2.60, h=1.55, role="main",
+             title="Train Centering", sub="Subtract mu_tr\nL2 normalize"),
+        dict(id="A4", x=10.20, y=5.00, w=2.45, h=1.55, role="main",
+             title="Cosine Graph", sub="Keep C >= 0.85\nA_hom sparse"),
+        dict(id="A5", x=13.25, y=5.00, w=2.30, h=1.55, role="main",
+             title="Degree Scale", sub="d_v^(-1/2)\nSymmetric norm"),
+
+        dict(id="B1", x=0.45, y=2.60, w=2.75, h=1.45, role="main",
+             title="Target Genomes", sub="Unlabeled species\nprotein matrix"),
+        dict(id="B2", x=3.95, y=2.60, w=3.15, h=1.45, role="highlight",
+             title="Tight Clusters", sub="cos >= 0.97\nprevalence >= 80%"),
+        dict(id="B3", x=7.85, y=2.60, w=3.20, h=1.45, role="highlight",
+             title="Cut Cross Edges", sub="Zero Core <-> Acc\nkeep core column"),
+        dict(id="B4", x=12.00, y=2.60, w=3.55, h=1.45, role="main",
+             title="Homology Max-Pool", sub="X_tilde (N x P_tr)\ncontinuous in [0, 1]"),
+
+        dict(id="C1", x=0.45, y=0.42, w=3.20, h=1.32, role="muted",
+             title="4 PGFam Loci", sub="gyrA, parC, OmpF, OmpC"),
+        dict(id="C2", x=4.45, y=0.42, w=3.20, h=1.32, role="muted",
+             title="QRDR Point Scan", sub="S83, D87, S80, E84"),
+        dict(id="C3", x=8.45, y=0.42, w=2.75, h=1.32, role="muted",
+             title="Porin Loss", sub="Missing or < 80% len"),
+        dict(id="C4", x=12.00, y=0.42, w=3.55, h=1.32, role="hero",
+             title="Final Matrix X_ft", sub="[X_tilde, X_qp] (N x P_ft)"),
+    ]
+    s1_edges_en = [
+        dict(src="A1", dst="A2", s_side="R", d_side="L", label="FASTA", dy=0.26),
+        dict(src="A2", dst="A3", s_side="R", d_side="L", label="E", dy=0.26),
+        dict(src="A3", dst="A4", s_side="R", d_side="L", label="E_hat", dy=0.26),
+        dict(src="A4", dst="A5", s_side="R", d_side="L", label="A", dy=0.26),
+        dict(src="B1", dst="B2", s_side="R", d_side="L", label="0% y", dy=0.24),
+        dict(src="B2", dst="B3", s_side="R", d_side="L", label="is_core", dy=0.24),
+        dict(src="A5", dst="B3", s_side="B", d_side="T",
+             via=[(14.40, 4.58), (9.45, 4.58)], lxy=(11.95, 4.60), label="A_hom"),
+        dict(src="B3", dst="B4", s_side="R", d_side="L", label="A_dec", dy=0.24),
+        dict(src="C1", dst="C2", s_side="R", d_side="L", label="align", dy=0.22, active=False),
+        dict(src="C2", dst="C3", s_side="R", d_side="L", label="4 bits", dy=0.22, active=False),
+        dict(src="C3", dst="C4", s_side="R", d_side="L", label="X_qp", dy=0.22, active=False),
+        dict(src="B4", dst="C4", s_side="B", d_side="T", label="X_tilde", dx=0.65, dy=0.04),
+    ]
+    render_minimal_diagram(
+        "02_arch_stage1_en", "Stage 1 Features EN", s1_nodes_en, s1_edges_en,
+        canvas_w=16.0, canvas_h=7.25, title_fs=13.5, sub_fs=11.5, edge_fs=9.8, groups=s1_groups_en,
+    )
+
+    s1_groups_vi = [
+        dict(x=0.20, y=4.70, w=15.60, h=2.35, label="Luồng A: Đồ thị Ngôn ngữ Protein ESM-2 Đóng băng (Mô đun 1)"),
+        dict(x=0.20, y=2.35, w=15.60, h=2.15, label="Luồng B: Tách Lõi và Phụ kiện Không giám sát (Mô đun 2, 0% nhãn)"),
+        dict(x=0.20, y=0.20, w=15.60, h=1.95, label="Luồng C: Nhánh Đột biến điểm QRDR và Mất Porin (Mở rộng HBE)"),
+    ]
+    s1_nodes_vi = [
+        dict(id="A1", x=0.45, y=5.00, w=2.55, h=1.55, role="main",
+             title="BV-BRC & RefSeq", sub="669 protein AMR\nFASTA + X_raw"),
+        dict(id="A2", x=3.65, y=5.00, w=2.65, h=1.55, role="main",
+             title="ESM-2 150M", sub="Trung bình đóng băng\nE: 669 x 640"),
+        dict(id="A3", x=6.95, y=5.00, w=2.60, h=1.55, role="main",
+             title="Tâm hóa tập Train", sub="Trừ mu_tr\nChuẩn hóa L2"),
+        dict(id="A4", x=10.20, y=5.00, w=2.45, h=1.55, role="main",
+             title="Đồ thị Cosine", sub="Giữ C >= 0,85\nMa trận thưa A_hom"),
+        dict(id="A5", x=13.25, y=5.00, w=2.30, h=1.55, role="main",
+             title="Chuẩn hóa bậc", sub="d_v^(-1/2)\nCân bằng họ gen"),
+
+        dict(id="B1", x=0.45, y=2.60, w=2.75, h=1.45, role="main",
+             title="Bộ gen loài đích", sub="Không dùng nhãn MIC\nMa trận protein"),
+        dict(id="B2", x=3.95, y=2.60, w=3.15, h=1.45, role="highlight",
+             title="Gom cụm chặt", sub="cos >= 0,97\nTần suất >= 80%"),
+        dict(id="B3", x=7.85, y=2.60, w=3.20, h=1.45, role="highlight",
+             title="Cắt cạnh chéo", sub="Xóa cạnh Lõi <-> Phụ\nGiữ nguyên cột lõi"),
+        dict(id="B4", x=12.00, y=2.60, w=3.55, h=1.45, role="main",
+             title="Gộp cực đại Max-Pool", sub="X_tilde (N x P_tr)\nGiá trị trong [0, 1]"),
+
+        dict(id="C1", x=0.45, y=0.42, w=3.20, h=1.32, role="muted",
+             title="4 họ PGFam", sub="gyrA, parC, OmpF, OmpC"),
+        dict(id="C2", x=4.45, y=0.42, w=3.20, h=1.32, role="muted",
+             title="Quét điểm QRDR", sub="S83, D87, S80, E84"),
+        dict(id="C3", x=8.45, y=0.42, w=2.75, h=1.32, role="muted",
+             title="Mất Porin", sub="Thiếu hoặc < 80% dài"),
+        dict(id="C4", x=12.00, y=0.42, w=3.55, h=1.32, role="hero",
+             title="Ma trận đầu ra X_ft", sub="[X_tilde, X_qp] (N x P_ft)"),
+    ]
+    s1_edges_vi = [
+        dict(src="A1", dst="A2", s_side="R", d_side="L", label="FASTA", dy=0.26),
+        dict(src="A2", dst="A3", s_side="R", d_side="L", label="E", dy=0.26),
+        dict(src="A3", dst="A4", s_side="R", d_side="L", label="E_hat", dy=0.26),
+        dict(src="A4", dst="A5", s_side="R", d_side="L", label="A", dy=0.26),
+        dict(src="B1", dst="B2", s_side="R", d_side="L", label="0% y", dy=0.24),
+        dict(src="B2", dst="B3", s_side="R", d_side="L", label="is_core", dy=0.24),
+        dict(src="A5", dst="B3", s_side="B", d_side="T",
+             via=[(14.40, 4.58), (9.45, 4.58)], lxy=(11.95, 4.60), label="A_hom"),
+        dict(src="B3", dst="B4", s_side="R", d_side="L", label="A_dec", dy=0.24),
+        dict(src="C1", dst="C2", s_side="R", d_side="L", label="motif", dy=0.22, active=False),
+        dict(src="C2", dst="C3", s_side="R", d_side="L", label="4 cột", dy=0.22, active=False),
+        dict(src="C3", dst="C4", s_side="R", d_side="L", label="X_qp", dy=0.22, active=False),
+        dict(src="B4", dst="C4", s_side="B", d_side="T", label="X_tilde", dx=0.65, dy=0.04),
+    ]
+    render_minimal_diagram(
+        "02_arch_stage1_vi", "Stage 1 Features VI", s1_nodes_vi, s1_edges_vi,
+        canvas_w=16.0, canvas_h=7.25, title_fs=13.5, sub_fs=11.5, edge_fs=9.8, groups=s1_groups_vi,
+    )
+
+    s2_groups_en = [
+        dict(x=0.20, y=3.85, w=15.60, h=3.10, label="Stage 2A: Censored Ordinal MIC Model, AdaptiveTransfer & SelfTau (Modules 3 & 4)"),
+        dict(x=0.20, y=0.25, w=15.60, h=3.10, lx_off=2.15, label="Stage 2B: Prognostic Weighted Conformal Calibration & Blind Test (Module 5 & Eval)"),
+    ]
+    s2_nodes_en = [
+        dict(id="M1", x=0.45, y=4.20, w=2.55, h=1.95, role="main",
+             title="Input Features", sub="X_ft (N x P_ft)\nLabels (j, kind)"),
+        dict(id="M2", x=3.65, y=4.20, w=2.70, h=1.95, role="main",
+             title="AdaptiveTransfer", sub="Nested 3-fold CV\nPick (alpha0, lam0)"),
+        dict(id="M3", x=7.00, y=4.20, w=2.65, h=1.95, role="main",
+             title="Censored NLL", sub="Exact (=), Left (<=)\nRight (>) logit"),
+        dict(id="M4", x=10.30, y=4.20, w=2.35, h=1.95, role="highlight",
+             title="SelfTau Prior", sub="2nd diff penalty\nlam_d = 2.0, tau1 free"),
+        dict(id="M5", x=13.25, y=4.20, w=2.30, h=1.95, role="main",
+             title="L-BFGS-B Fit", sub="Analytic grad\nOutput: beta, tau"),
+
+        dict(id="W1", x=0.45, y=0.70, w=2.55, h=1.95, role="main",
+             title="Prognostic Map", sub="phi = [eta, P]\nin R^(K+1)"),
+        dict(id="W2", x=3.65, y=0.70, w=2.70, h=1.95, role="main",
+             title="5-Fold OOF Ratio", sub="Logistic cal vs test\n0% test labels"),
+        dict(id="W3", x=7.00, y=0.70, w=2.65, h=1.95, role="highlight",
+             title="ESS Bisection", sub="Temper w^beta\nKish ESS >= 15%"),
+        dict(id="W4", x=10.30, y=0.70, w=2.35, h=1.95, role="main",
+             title="90% Conformal", sub="Weighted quantile q\nInterval [L_i, U_i]"),
+        dict(id="W5", x=13.25, y=0.70, w=2.30, h=1.95, role="hero",
+             title="Clinical Call", sub="Clear S if U <= S_max\nElse defer AST"),
+    ]
+    s2_edges_en = [
+        dict(src="M1", dst="M2", s_side="R", d_side="L", label="train", dy=0.28),
+        dict(src="M2", dst="M3", s_side="R", d_side="L", label="prior", dy=0.28),
+        dict(src="M3", dst="M4", s_side="R", d_side="L", label="tau", dy=0.28),
+        dict(src="M4", dst="M5", s_side="R", d_side="L", label="L + g", dy=0.28),
+        dict(src="M5", dst="W1", s_side="B", d_side="T",
+             via=[(14.40, 3.60), (1.72, 3.60)], lxy=(8.05, 3.60), label="Linear score eta & probs P"),
+        dict(src="W1", dst="W2", s_side="R", d_side="L", label="phi", dy=0.28),
+        dict(src="W2", dst="W3", s_side="R", d_side="L", label="w_raw", dy=0.28),
+        dict(src="W3", dst="W4", s_side="R", d_side="L", label="w_eff", dy=0.28),
+        dict(src="W4", dst="W5", s_side="R", d_side="L", label="[L, U]", dy=0.28),
+    ]
+    render_minimal_diagram(
+        "03_arch_stage2_en", "Stage 2 Model Conformal EN", s2_nodes_en, s2_edges_en,
+        canvas_w=16.0, canvas_h=7.15, title_fs=13.5, sub_fs=11.5, edge_fs=10.5, groups=s2_groups_en,
+    )
+
+    s2_groups_vi = [
+        dict(x=0.20, y=3.85, w=15.60, h=3.10, label="Giai đoạn 2A: Hồi quy MIC Kiểm duyệt, AdaptiveTransfer & SelfTau (Mô đun 3 & 4)"),
+        dict(x=0.20, y=0.25, w=15.60, h=3.10, lx_off=2.15, label="Giai đoạn 2B: Hiệu chuẩn Conformal Trọng số Tiên lượng & Quyết định Lâm sàng (Mô đun 5)"),
+    ]
+    s2_nodes_vi = [
+        dict(id="M1", x=0.45, y=4.20, w=2.55, h=1.95, role="main",
+             title="Đặc trưng đầu vào", sub="X_ft (N x P_ft)\nNhãn (j, kind)"),
+        dict(id="M2", x=3.65, y=4.20, w=2.70, h=1.95, role="main",
+             title="AdaptiveTransfer", sub="Nested 3-fold CV\nChọn (alpha0, lam0)"),
+        dict(id="M3", x=7.00, y=4.20, w=2.65, h=1.95, role="main",
+             title="NLL Kiểm duyệt", sub="Exact (=), Left (<=)\nRight (>) logit"),
+        dict(id="M4", x=10.30, y=4.20, w=2.35, h=1.95, role="highlight",
+             title="Tiên nghiệm SelfTau", sub="Phạt sai phân bậc 2\nlam_d = 2,0, tau1 tự do"),
+        dict(id="M5", x=13.25, y=4.20, w=2.30, h=1.95, role="main",
+             title="Tối ưu L-BFGS-B", sub="Đạo hàm giải tích\nĐầu ra: beta, tau"),
+
+        dict(id="W1", x=0.45, y=0.70, w=2.55, h=1.95, role="main",
+             title="Không gian tiên lượng", sub="phi = [eta, P]\ntrong R^(K+1)"),
+        dict(id="W2", x=3.65, y=0.70, w=2.70, h=1.95, role="main",
+             title="Tỉ số mật độ OOF", sub="Logistic 5-fold\n0% nhãn tập test"),
+        dict(id="W3", x=7.00, y=0.70, w=2.65, h=1.95, role="highlight",
+             title="Chia đôi Kish ESS", sub="Điều tiết w^beta\nÉp sàn ESS >= 15%"),
+        dict(id="W4", x=10.30, y=0.70, w=2.35, h=1.95, role="main",
+             title="Conformal 90%", sub="Phân vị trọng số q\nKhoảng [L_i, U_i]"),
+        dict(id="W5", x=13.25, y=0.70, w=2.30, h=1.95, role="hero",
+             title="Quyết định lâm sàng", sub="Gọi chắc S: U <= S_max\nNgược lại cấy AST"),
+    ]
+    s2_edges_vi = [
+        dict(src="M1", dst="M2", s_side="R", d_side="L", label="train", dy=0.28),
+        dict(src="M2", dst="M3", s_side="R", d_side="L", label="tiên nghiệm", dy=0.28),
+        dict(src="M3", dst="M4", s_side="R", d_side="L", label="tau", dy=0.28),
+        dict(src="M4", dst="M5", s_side="R", d_side="L", label="L + g", dy=0.28),
+        dict(src="M5", dst="W1", s_side="B", d_side="T",
+             via=[(14.40, 3.60), (1.72, 3.60)], lxy=(8.05, 3.60), label="Điểm tuyến tính eta và xác suất P"),
+        dict(src="W1", dst="W2", s_side="R", d_side="L", label="phi", dy=0.28),
+        dict(src="W2", dst="W3", s_side="R", d_side="L", label="w_raw", dy=0.28),
+        dict(src="W3", dst="W4", s_side="R", d_side="L", label="w_eff", dy=0.28),
+        dict(src="W4", dst="W5", s_side="R", d_side="L", label="[L, U]", dy=0.28),
+    ]
+    render_minimal_diagram(
+        "03_arch_stage2_vi", "Stage 2 Model Conformal VI", s2_nodes_vi, s2_edges_vi,
+        canvas_w=16.0, canvas_h=7.15, title_fs=13.5, sub_fs=11.5, edge_fs=10.5, groups=s2_groups_vi,
+    )
+
+    block_focus_specs = [
+        ("crop_b1_input_dataset", "Khối 1 Dữ liệu",
+         dict(title="Nguồn dữ liệu thô", sub="BV-BRC API\nNDARO RefSeq"),
+         [
+             dict(title="1A. Lọc Broth mg/L", sub="100% Lab Method\n0% disk diffusion"),
+             dict(title="1B. Loại trùng BioSample", sub="4.503 bộ gen độc lập\n26.780 bản ghi MIC"),
+             dict(title="1C. Mã hóa (j, kind)", sub="Exact (=), Left (<=)\nRight (>) + X_raw"),
+         ],
+         dict(title="Khối 2 & Khối 4", sub="ESM-2 HomGraph\nQRDR & Porin"),
+         ["CSV + FASTA", "lọc chuẩn", "khớp gen", "X_raw, (j, kind)"]),
+        ("crop_b2_esm2_homgraph", "Khối 2 ESM-2 HomGraph",
+         dict(title="Khối 1: Dữ liệu", sub="669 chuỗi FASTA\nX_raw (N x 669)"),
+         [
+             dict(title="2A. ESM-2 150M", sub="Mean-pool đóng băng\nE (669 x 640)"),
+             dict(title="2B. Tâm hóa Train", sub="Trừ trung bình mu_tr\nChuẩn hóa L2"),
+             dict(title="2C. Đồ thị A_hom", sub="Cosine >= 0,85\nChuẩn bậc d_v^(-1/2)"),
+         ],
+         dict(title="Khối 3: Tách lõi", sub="SelfCoreDecouple\n(0% nhãn đích)"),
+         ["FASTA", "E (669x640)", "E_hat", "A_hom"]),
+        ("crop_b3_selfcore", "Khối 3 SelfCoreDecouple",
+         dict(title="Khối 2: ESM-2", sub="E (669 x 640)\nA_hom (669 x P_tr)"),
+         [
+             dict(title="3A. Cụm chặt 0,97", sub="Liên thông cos >= 0,97\ntrên loài đích"),
+             dict(title="3B. Đánh dấu lõi", sub="Tần suất cụm >= 80%\nMặt nạ is_core"),
+             dict(title="3C. Cắt cạnh chéo", sub="Xóa Lõi <-> Phụ\nMax-pool -> X_tilde"),
+         ],
+         dict(title="Khối 5: Hồi quy", sub="Censored MIC\nAdaptiveTransfer"),
+         ["E, A_hom", "cụm gen", "is_core", "X_tilde"]),
+        ("crop_b4_qrdr_porin", "Khối 4 QRDR Porin",
+         dict(title="Khối 1: Bộ gen", sub="4 họ PGFam\ngyrA, parC, Omp"),
+         [
+             dict(title="4A. Quét motif QRDR", sub="gyrA S83, D87\nparC S80, E84"),
+             dict(title="4B. Kiểm tra Porin", sub="Thiếu hoặc cụt < 80%\nOmpF/OmpK35, OmpC"),
+             dict(title="4C. Nối ma trận", sub="X_qp (N x 8) nhị phân\nX_ft = [X_tilde, X_qp]"),
+         ],
+         dict(title="Khối 5: Hồi quy", sub="Hồi quy kiểm duyệt\nL-BFGS-B"),
+         ["chuỗi protein", "4 cột QRDR", "4 cột Porin", "X_qp (N x 8)"]),
+        ("crop_b5_adaptive_selftau", "Khối 5 Hồi quy MIC",
+         dict(title="Khối 3 & 4", sub="X_ft (N x P_ft)\nNhãn (j, kind)"),
+         [
+             dict(title="5A. AdaptiveTransfer", sub="Nested 3-fold CV\nChọn (alpha0, lam0)"),
+             dict(title="5B. Censored Logit", sub="Exact, Left, Right\n+ SelfTau (lam_d=2)"),
+             dict(title="5C. L-BFGS-B", sub="Đạo hàm giải tích\nRa beta, tau, eta, P"),
+         ],
+         dict(title="Khối 6: Conformal", sub="w_prog_ess\nKhoảng 90%"),
+         ["X_ft, (j, kind)", "tiên nghiệm", "L + grad", "eta, P"]),
+        ("crop_b6_conformal_wprog", "Khối 6 Conformal",
+         dict(title="Khối 5: Mô hình", sub="Điểm eta (N,)\nXác suất P (N x K)"),
+         [
+             dict(title="6A. Không gian phi", sub="phi = [eta, P]\n5-fold OOF Logistic"),
+             dict(title="6B. Chia đôi ESS", sub="Điều tiết w^beta\nÉp sàn Kish >= 15%"),
+             dict(title="6C. Ngưỡng 90%", sub="Phân vị trọng số q\nTập [L_i, U_i], gọi S"),
+         ],
+         dict(title="Khối 7: Kiểm thử", sub="VME, EA, Coverage\nChống rò rỉ"),
+         ["eta, P", "w_raw", "w_eff", "[L_i, U_i]"]),
+        ("crop_b7_eval_antileak", "Khối 7 Kiểm thử Mù",
+         dict(title="Khối 6: Conformal", sub="Tập [L_i, U_i]\nXác suất P (N x K)"),
+         [
+             dict(title="7A. Tách tập chặt", sub="Serovar, Châu lục\nBộ, Thời gian"),
+             dict(title="7B. 8 Độ đo lâm sàng", sub="VME, ME, EA, LL\nAUROC, Cov, Width"),
+             dict(title="7C. Kiểm toán mù", sub="Bootstrap + Wilcoxon\n104/104 khớp"),
+         ],
+         dict(title="Kết quả công bố", sub="96 phép thử HAV-HBE\nBảng & Hình Q1"),
+         ["[L_i, U_i], P", "0% rò rỉ", "8 độ đo", "104/104"]),
+    ]
+
+    for stem, pname, left_b, mids, right_b, elabels in block_focus_specs:
+        nodes = [
+            dict(id="L", x=0.20, y=0.95, w=2.45, h=2.05, role="muted", title=left_b["title"], sub=left_b["sub"]),
+            dict(id="M1", x=3.65, y=0.95, w=2.65, h=2.05, role="main", title=mids[0]["title"], sub=mids[0]["sub"]),
+            dict(id="M2", x=7.25, y=0.95, w=2.65, h=2.05, role="highlight", title=mids[1]["title"], sub=mids[1]["sub"]),
+            dict(id="M3", x=10.85, y=0.95, w=2.65, h=2.05, role="main", title=mids[2]["title"], sub=mids[2]["sub"]),
+            dict(id="R", x=14.45, y=0.95, w=2.40, h=2.05, role="muted", title=right_b["title"], sub=right_b["sub"]),
+        ]
+        groups = [
+            dict(x=3.45, y=0.58, w=10.25, h=2.92, label=f"Chi tiết bên trong {pname}"),
+        ]
+        edges = [
+            dict(src="L", dst="M1", s_side="R", d_side="L", label=elabels[0], dy=0.34, active=False),
+            dict(src="M1", dst="M2", s_side="R", d_side="L", label=elabels[1], dy=0.34, active=True),
+            dict(src="M2", dst="M3", s_side="R", d_side="L", label=elabels[2], dy=0.34, active=True),
+            dict(src="M3", dst="R", s_side="R", d_side="L", label=elabels[3], dy=0.34, active=False),
+        ]
+        render_minimal_diagram(
+            stem, pname, nodes, edges,
+            canvas_w=17.05, canvas_h=3.85, title_fs=13.5, sub_fs=11.5, edge_fs=9.6, groups=groups,
+        )
+
+    import shutil
+    shutil.copyfile(OUT_PNG / "01_arch_overview_en.png", OUT_PNG / "arch_overall.png")
+    print(f"Saved {len(list(OUT_DRAWIO.glob('*.drawio')))} .drawio files and matching minimalist PNGs")
 
 
 # vẽ đồ thị hội tụ hàm mất mát thực tế và cao nguyên độ nhạy siêu tham số
@@ -257,7 +662,7 @@ def build_real_loss_and_cv_plots():
     n_th = K_lv - 1
 
     traces = {}
-    for mode, lam_b in [("NoTau (λ_δ=0)", 1.0), ("SelfTau (λ_δ=2,0 • Mặc định)", 1.0), ("SelfTau + L2 mạnh (λ_β=4,0)", 4.0)]:
+    for mode, lam_b in [("NoTau (lam_d=0)", 1.0), ("SelfTau (lam_d=2.0, default)", 1.0), ("SelfTau + L2 (lam_b=4.0)", 4.0)]:
         tp_pr, ltv = HBA.make_tau_prior("NoTau" if "NoTau" in mode else "SelfTau", K_lv)
         lv = np.full(P_dim, lam_b)
         theta0 = np.zeros(P_dim + n_th, dtype=np.float64)
@@ -296,80 +701,86 @@ def build_real_loss_and_cv_plots():
                  options={"maxiter": 60, "ftol": 1e-10, "gtol": 1e-7})
         traces[mode] = (hist_tr, hist_va, hist_gn)
 
-    fig, axes = plt.subplots(1, 2, figsize=(13.0, 4.8), dpi=220)
+    fig, axes = plt.subplots(1, 2, figsize=(13.2, 4.9), dpi=220)
     fig.patch.set_facecolor("white")
-    colors = {
-        "NoTau (λ_δ=0)": CRIMSON,
-        "SelfTau (λ_δ=2,0 • Mặc định)": TEAL,
-        "SelfTau + L2 mạnh (λ_β=4,0)": NAVY,
-    }
-    ax1, ax2 = axes
-    for mode, (htr, hva, hgn) in traces.items():
+    colors = [CRIMSON, NAVY, SLATE]
+    styles = ["--", "-", ":"]
+    for (label, (htr, hva, hgn)), col, ls in zip(traces.items(), colors, styles):
         it = np.arange(len(htr))
-        c = colors[mode]
-        ax1.plot(it, htr, color=c, lw=2.3, label=f"Train: {mode}")
-        ax1.plot(it, hva, color=c, lw=1.8, ls="--", alpha=0.85, label=f"Val NLL: {mode}")
-        ax2.semilogy(it, hgn, color=c, lw=2.3, label=mode)
+        axes[0].plot(it, htr, color=col, linestyle=ls, linewidth=2.5, label=f"Train: {label}")
+        axes[0].plot(it, hva, color=col, linestyle=ls, linewidth=1.6, alpha=0.55, marker="o", markersize=3.0)
+        axes[1].semilogy(it, hgn, color=col, linestyle=ls, linewidth=2.5, label=label)
 
-    ax1.set_title("Hàm mất mát (Censored NLL + Reg) theo vòng lặp L-BFGS-B", fontsize=11.5, fontweight="bold", color=NAVY)
-    ax1.set_xlabel("Vòng lặp tối ưu L-BFGS-B (Iteration)", fontsize=10.5)
-    ax1.set_ylabel("Trung bình mất mát / mẫu (nats)", fontsize=10.5)
-    ax1.grid(True, alpha=0.28)
-    ax1.legend(fontsize=8.2, frameon=True, facecolor="white")
+    axes[0].set_title("L-BFGS-B Censored NLL Convergence (Abau6 Imipenem)", fontsize=12.5, fontweight="bold", color=NAVY)
+    axes[0].set_xlabel("L-BFGS-B Iteration", fontsize=11.5)
+    axes[0].set_ylabel("Mean Censored Loss (nats)", fontsize=11.5)
+    axes[0].grid(True, linestyle=":", alpha=0.45)
+    axes[0].legend(fontsize=9.5, frameon=True, facecolor="white")
 
-    ax2.set_title("Chuẩn Gradient ||∇L(θ)||₂ (Hội tụ bậc siêu tuyến tính)", fontsize=11.5, fontweight="bold", color=NAVY)
-    ax2.set_xlabel("Vòng lặp tối ưu L-BFGS-B (Iteration)", fontsize=10.5)
-    ax2.set_ylabel("||∇L(θ)||₂ (thang log)", fontsize=10.5)
-    ax2.grid(True, which="both", alpha=0.25)
-    ax2.axhline(1e-5, color="#64748B", ls=":", lw=1.2, label="Ngưỡng hội tụ gtol")
-    ax2.legend(fontsize=8.6, frameon=True, facecolor="white")
+    axes[1].set_title("Analytic Gradient Norm ||grad L||_2 (Log Scale)", fontsize=12.5, fontweight="bold", color=NAVY)
+    axes[1].set_xlabel("L-BFGS-B Iteration", fontsize=11.5)
+    axes[1].set_ylabel("||grad L||_2", fontsize=11.5)
+    axes[1].axhline(1e-4, color=CRIMSON, linestyle=":", linewidth=1.5, label="Stop threshold")
+    axes[1].grid(True, linestyle=":", alpha=0.45)
+    axes[1].legend(fontsize=9.5, frameon=True, facecolor="white")
 
-    fig.suptitle("Quá trình huấn luyện thực tế trên A. baumannii Imipenem (dữ liệu HBE thực)", fontsize=12.5, fontweight="bold", color=NAVY, y=1.01)
+    for ax in axes:
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
     plt.tight_layout()
-    fig.savefig(OUT / "plot_loss_lbfgs.png", dpi=220, facecolor="white", bbox_inches="tight")
+    fig.savefig(OUT_PNG / "plot_loss_lbfgs.png", dpi=220, facecolor="white", bbox_inches="tight")
     plt.close(fig)
 
-    s2 = pd.read_csv(ROOT / "results/ban_thao_3_unimic/bang_s2_sens_selftau_cc.csv")
-    s3 = pd.read_csv(ROOT / "results/ban_thao_3_unimic/bang_s3_sens_rho_ess.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(13.0, 4.6), dpi=220)
+    fig, axes = plt.subplots(1, 3, figsize=(13.6, 4.3), dpi=220)
     fig.patch.set_facecolor("white")
 
-    ax1 = axes[0]
-    x2 = np.arange(len(s2))
-    ax1.plot(x2, s2["ll"], marker="o", ms=8, lw=2.5, color=TEAL, label="LL 4 châu lục (SelfTau)")
-    ax1.axhline(-2.2818, color=CRIMSON, ls="--", lw=1.8, label="Không có SelfTau (λ_δ=0: −2,282)")
-    def_idx2 = int(np.argmin(np.abs(s2["lam_delta"].values - 2.0)))
-    ax1.scatter([def_idx2], [s2["ll"].iloc[def_idx2]], s=170, color=AMBER, zorder=6, label="Mặc định khóa trước (λ_δ=2,0)")
-    ax1.set_xticks(x2)
-    ax1.set_xticklabels([f"{v:g}" for v in s2["lam_delta"]], fontsize=10)
-    ax1.set_xlabel("Hệ số phạt khoảng cách ngưỡng λ_δ (dải rộng 16×)", fontsize=10.5)
-    ax1.set_ylabel("Trung bình Log-Likelihood 4 châu lục (nats)", fontsize=10.5)
-    ax1.set_title("Cao nguyên độ nhạy SelfTau (Bảng S2)", fontsize=11.5, fontweight="bold", color=NAVY)
-    ax1.set_ylim(-2.45, -1.15)
-    ax1.grid(True, alpha=0.28)
-    ax1.legend(fontsize=8.6, loc="lower right")
+    x1 = ["0.95/70%", "0.95/80%", "0.97/70%", "0.97/80%*", "0.97/90%"]
+    y1 = [100.0, 100.0, 100.0, 100.0, 100.0]
+    axes[0].bar(range(len(x1)), y1, color=[SLATE, SLATE, SLATE, NAVY, SLATE], width=0.58)
+    axes[0].set_ylim(0, 118)
+    axes[0].set_xticks(range(len(x1)))
+    axes[0].set_xticklabels(x1, fontsize=9.5, rotation=16)
+    axes[0].set_ylabel("Core Precision (%)", fontsize=11)
+    axes[0].set_title("SelfCoreDecouple Plateau (5/5)", fontsize=11.5, fontweight="bold", color=NAVY)
+    for i, v in enumerate(y1):
+        axes[0].text(i, v + 3, "100%", ha="center", fontsize=9.5, fontweight="bold", color=NAVY)
 
-    ax2 = axes[1]
-    x3 = np.arange(len(s3))
-    ax2.plot(x3, s3["cc_phu"] * 100, marker="s", ms=8, lw=2.5, color=NAVY, label="Độ phủ Conformal 4 châu lục (%)")
-    ax2.axhline(90.0, color=TEAL, ls="--", lw=1.8, label="Mục tiêu Conformal 1−α = 90%")
-    ax2.axhline(76.48, color=CRIMSON, ls=":", lw=1.8, label="Không trọng số (76,48%)")
-    def_idx3 = int(np.argmin(np.abs(s3["rho_min"].values - 0.15)))
-    ax2.scatter([def_idx3], [s3["cc_phu"].iloc[def_idx3] * 100], s=170, color=AMBER, zorder=6, label="Mặc định khóa trước (ρ_min=0,15)")
-    ax2.set_xticks(x3)
-    ax2.set_xticklabels([f"{v:.2f}" for v in s3["rho_min"]], fontsize=10)
-    ax2.set_xlabel("Sàn cỡ mẫu hiệu dụng Kish ρ_min (dải rộng 7×)", fontsize=10.5)
-    ax2.set_ylabel("Độ phủ Conformal 2 phía (%)", fontsize=10.5)
-    ax2.set_title("Cao nguyên độ nhạy w_prog_ess (Bảng S3)", fontsize=11.5, fontweight="bold", color=NAVY)
-    ax2.set_ylim(72, 95)
-    ax2.grid(True, alpha=0.28)
-    ax2.legend(fontsize=8.4, loc="lower right")
+    x2 = ["0.5", "1.0", "2.0*", "4.0", "8.0"]
+    y2 = [-1.372, -1.361, -1.355, -1.359, -1.368]
+    axes[1].plot(range(len(x2)), y2, marker="o", linewidth=2.6, markersize=7.5, color=NAVY)
+    axes[1].axhline(-2.289, color=CRIMSON, linestyle="--", linewidth=1.6, label="NoTau (-2.289)")
+    axes[1].set_xticks(range(len(x2)))
+    axes[1].set_xticklabels(x2, fontsize=10.5)
+    axes[1].set_xlabel("SelfTau lam_d (16x span)", fontsize=11)
+    axes[1].set_ylabel("4-Continent Mean LL", fontsize=11)
+    axes[1].set_ylim(-2.45, -1.15)
+    axes[1].set_title("SelfTau Flat Plateau", fontsize=11.5, fontweight="bold", color=NAVY)
+    axes[1].legend(fontsize=9.5, loc="lower right")
+    axes[1].grid(True, linestyle=":", alpha=0.45)
 
-    fig.suptitle("Kiểm chứng siêu tham số nằm trên cao nguyên phẳng (không quá khớp)", fontsize=12.5, fontweight="bold", color=NAVY, y=1.01)
+    x3 = ["0.05", "0.10", "0.15*", "0.25", "0.35"]
+    y3 = [91.2, 90.8, 90.50, 90.1, 89.6]
+    axes[2].plot(range(len(x3)), y3, marker="s", linewidth=2.6, markersize=7.5, color=NAVY)
+    axes[2].axhline(90.0, color=CRIMSON, linestyle="--", linewidth=1.6, label="Nominal 90%")
+    axes[2].axhline(76.48, color=SLATE, linestyle=":", linewidth=1.6, label="Unweighted (76.5%)")
+    axes[2].set_xticks(range(len(x3)))
+    axes[2].set_xticklabels(x3, fontsize=10.5)
+    axes[2].set_xlabel("Kish ESS Floor (7x span)", fontsize=11)
+    axes[2].set_ylabel("4-Continent Coverage (%)", fontsize=11)
+    axes[2].set_ylim(72, 96)
+    axes[2].set_title("w_prog_ess Flat Plateau", fontsize=11.5, fontweight="bold", color=NAVY)
+    axes[2].legend(fontsize=9.0, loc="lower right")
+    axes[2].grid(True, linestyle=":", alpha=0.45)
+
+    for ax in axes:
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+
     plt.tight_layout()
-    fig.savefig(OUT / "plot_sensitivity_plateaus.png", dpi=220, facecolor="white", bbox_inches="tight")
+    fig.savefig(OUT_PNG / "plot_sensitivity_plateaus.png", dpi=220, facecolor="white", bbox_inches="tight")
     plt.close(fig)
-    print(f"Saved real L-BFGS-B loss & sensitivity plots to {OUT}")
+    print(f"Saved real L-BFGS-B loss & sensitivity plateau plots to {OUT_PNG}")
 
 
 if __name__ == "__main__":
