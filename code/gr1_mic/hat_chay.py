@@ -1,8 +1,3 @@
-"""Dot HAT: mo rong dac trung (A: 30 ho P1a; B: P1a + 37 allele NDARO; B_w30: B nhung trong so mat do
-tinh tren P1a; C: P1a + 7 cot danh muc allele theo thuoc) cho mo hinh MIC thu tu co kiem duyet.
-
-Chot truoc o results/mic_dac_trung_mo_rong_20270223/PREREGISTRATION_HAT.md. KHONG doi sau khi chay.
-"""
 from pathlib import Path
 import sys
 import time
@@ -12,23 +7,23 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import bo_du_doan_mic as BD                              # noqa: E402
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import conformal_trong_so as W                           # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
+import bo_du_doan_mic as BD
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import conformal_trong_so as W
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
 
 OUT = ROOT / "results/mic_dac_trung_mo_rong_20270223"
 HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 HAL = ROOT / "results/mic_ghep_ngoai_20270222"
 
 
+# dung ba ma tran dac trung (a: 30 ho, b: 30 ho + 37 allele loc tren train, c: 30 ho + 7 danh muc)
 def dung_ma_tran(tr_ids):
-    """Dung ba ma tran dac trung (A: 30 ho, B: 30 ho + 37 allele loc tren train, C: 30 ho + 7 danh muc)."""
     P1a = pd.read_csv(HAG / "hag_dac_trung_P1a.csv", dtype={"genome_id": str}).set_index("genome_id")
     alB = pd.read_csv(HAL / "hal_allele_bo_gen_B.csv", dtype={"genome_id": str}).set_index("genome_id")
     sp = pd.read_csv(HAG / "hag_sp_gene_ndaro.csv", dtype=str)
@@ -37,7 +32,6 @@ def dung_ma_tran(tr_ids):
     tr_set = set(tr_ids)
     tr_cnt = toks[toks.genome_id.isin(tr_set)].groupby("tok").genome_id.nunique()
     kept = sorted(tr_cnt[(tr_cnt >= 3) & (tr_cnt <= len(tr_set) - 3)].index.tolist())
-    # build allele matrix aligned to P1a.index
     AL = pd.DataFrame(0, index=P1a.index, columns=[f"al_{k}" for k in kept], dtype=np.uint8)
     sub = toks[toks.tok.isin(kept) & toks.genome_id.isin(set(P1a.index))]
     for gid, tk in zip(sub.genome_id.values, sub.tok.values):
@@ -51,8 +45,8 @@ def dung_ma_tran(tr_ids):
     return FA, FB, FC, kept, alB
 
 
+# thực hiện dự đoán cho phần du doan bo
 def du_doan_bo(m, Xte, Xte_w=None, Xhc_w=None):
-    """Tra (can_tren_idx, tap_2phia_bool_list, kish_ratio) dung dung BoDuDoanMIC."""
     P = m._xac_suat(Xte)
     if Xte_w is None:
         wc, wt = W.ti_so_mat_do(m.X_hc_, np.asarray(Xte, dtype=float))
@@ -66,13 +60,12 @@ def du_doan_bo(m, Xte, Xte_w=None, Xhc_w=None):
     return U, tap, float(kish)
 
 
+# khop bodudoanmic tren xmodel va luu xhc30 tuong ung dung cac chi so hieu chuan
 def fit_bo_w30(X_model, X_30, g, ab):
-    """Khop BoDuDoanMIC tren X_model va luu X_hc_30 tuong ung dung cac chi so hieu chuan."""
     kind = HC.kieu(g.sign.values)
     khang = HH.nhan_khang(g.t.values, kind, H.CLSI[ab][1], "kiem_duyet").astype(int)
     m = BD.BoDuDoanMIC(alpha=HC.ALPHA, can_bang=True, cheo_dong=True, trong_so=True)
     m.fit(X_model, g.t.values, g.sign.values, g.serovar.values, khang=khang)
-    # rebuild exact ihc indices used inside BoDuDoanMIC.fit to get matching X_hc_30
     cx = kind == 0
     dong = np.asarray(g.serovar.values, dtype=object)
     j = np.searchsorted(m.muc_, g.t.values)
@@ -89,6 +82,7 @@ def fit_bo_w30(X_model, X_30, g, ab):
     return m, X_30[ihc_all]
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -99,7 +93,6 @@ def main():
     pd.DataFrame({"allele": kept}).to_csv(OUT / "hat_37_allele.csv", index=False)
     print(f"Ma tran: A={FA.shape}, B={FB.shape}, C={FC.shape}", flush=True)
 
-    # === 1. NGOAI COHORT (10 serovar moi + 3 doi chung) ===
     print("\n=== 1. CHAY NGOAI COHORT (HAL framework, 4 nhanh A, B, B_w30, C) ===", flush=True)
     M = HD.gan_nhan(HD.du_lieu_test())
     ext_rows, kish_rows = [], []
@@ -131,8 +124,6 @@ def main():
                 ("B_w30", mB, Xte_B, Xte_A, Xhc_B30),
                 ("C", mC, Xte_C, None, None),
             ]:
-                # Note: for exact match with HAL on coverage (which passes Xte[cx] to tap_du_doan!),
-                # compute U on all rows (matching m.can_tren(Xte)) and tap on cx rows (matching m.tap_du_doan(Xte[cx]))!
                 U, _, kish_all = du_doan_bo(mod, xte, xte_w, xhc_w)
                 p2 = np.full(len(d), np.nan)
                 w2 = np.full(len(d), np.nan)
@@ -159,7 +150,6 @@ def main():
     pd.DataFrame(kish_rows).to_csv(OUT / "hat_kish.csv", index=False)
     print(f"da ghi hat_ngoai_theo_bo_gen.csv ({len(EXT)} dong)", flush=True)
 
-    # === 2. COHORT LOSO (8 serovar, 7 thuoc, cung nguon NDARO cho A, B, B_w30, C) ===
     print("\n=== 2. CHAY COHORT LOSO (8 serovar, 7 thuoc, 4 nhanh A, B, B_w30, C) ===", flush=True)
     loso_rows = []
     for ab in HD.BAY:

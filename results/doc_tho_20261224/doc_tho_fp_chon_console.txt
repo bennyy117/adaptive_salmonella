@@ -1,5 +1,0 @@
-o bo sot ngoai o bo gen co allele: 29 o tren 20 bo gen
-{'AMP': 6, 'AUG': 1, 'AXO': 6, 'CHL': 1, 'FIS': 4, 'FOX': 1, 'TET': 10}
-o ma bo gen mang mot ho cua danh muc goc cho thuoc ay (tuc danh muc soat da bo ho ay): 0
-thu lai 0 HTTPError
-bo gen co luot doc Illumina: 19 tren 20 | thieu: ['149539.895']

@@ -1,9 +1,0 @@
-luot chay ENA: 11038
-  BV-BRC 100/11038: 0 ban ghi
-  BV-BRC 2100/11038: 567 ban ghi
-  BV-BRC 4100/11038: 1164 ban ghi
-  BV-BRC 6100/11038: 1501 ban ghi
-  BV-BRC 8100/11038: 2177 ban ghi
-  BV-BRC 10100/11038: 2659 ban ghi
-ban ghi BV-BRC khop so SRA: 2976
-XONG

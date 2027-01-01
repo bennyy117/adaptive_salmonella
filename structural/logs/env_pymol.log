@@ -1,6 +1,0 @@
-Channels:
- - conda-forge
- - defaults
-Platform: osx-arm64
-Collecting package metadata (repodata.json): ...working... done
-Solving environment: ...working... 

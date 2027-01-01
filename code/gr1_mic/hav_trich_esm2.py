@@ -1,14 +1,3 @@
-"""Buoc 0 dot HAV: trich xuat nhung tien huan luyen THUC TE (khong dung bat ky nhan MIC hay danh muc thuoc nao):
-  1. Protein Language Model: facebook/esm2_t12_35M_UR50D (480 chieu, ca mean-pool va per-residue)
-     cho 179 trinh tu protein RefSeq NDARO that VA 179 trinh tu xao tron AA (doi chung am nghiem ngat,
-     cung seed MD5 voi dot HAU).
-  2. Chemical Language Model: DeepChem/ChemBERTa-77M-MTR (384 chieu, ca mean-pool va per-token)
-     cho 22 SMILES khang sinh tu PubChem (cung tep drug_smiles.csv cua dot HAU).
-
-Luu kem SHA-256 provenance vao results/mic_esm2_homgraph_20270225/.
-Chi in phan bo do tuong dong cosine KHONG GIAM SAT tren 99 protein huan luyen de chon nguong
-truoc khi viet PREREGISTRATION_HAV.md (tuyet doi khong nhin nhan hay 48 protein moi).
-"""
 import hashlib
 import json
 import sys
@@ -22,7 +11,7 @@ from transformers import AutoModel, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hau_bpe as HB  # noqa: E402
+import hau_bpe as HB
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 OUT = ROOT / "results/mic_esm2_homgraph_20270225"
@@ -32,6 +21,7 @@ ESM_MODEL = "facebook/esm2_t12_35M_UR50D"
 CHEM_MODEL = "DeepChem/ChemBERTa-77M-MTR"
 
 
+# đọc tệp fasta thành từ điển ánh xạ mã protein sang chuỗi axit amin
 def read_fasta(path: Path):
     seqs = {}
     cur, buf = None, []
@@ -47,6 +37,7 @@ def read_fasta(path: Path):
     return seqs
 
 
+# trích xuất vector nhúng esm2 cho danh sách chuỗi protein
 @torch.no_grad()
 def encode_proteins_esm2(accs, seq_dict, model_name=ESM_MODEL, batch_size=8):
     print(f"Loading {model_name}...", flush=True)
@@ -63,13 +54,11 @@ def encode_proteins_esm2(accs, seq_dict, model_name=ESM_MODEL, batch_size=8):
     for start in range(0, len(accs), batch_size):
         chunk_ids = accs[start:start + batch_size]
         chunk_seqs = ["".join(HB.tokenize_protein_base(seq_dict[a])) for a in chunk_ids]
-        # ESM-2 uses RoPE so lengths > 1022 work cleanly without truncation
         enc = tok(chunk_seqs, return_tensors="pt", padding=True, truncation=False)
-        out = mod(**enc).last_hidden_state.cpu().numpy()  # (B, T, D)
+        out = mod(**enc).last_hidden_state.cpu().numpy()
         for bi, (acc, sq) in enumerate(zip(chunk_ids, chunk_seqs)):
             L = len(sq)
-            # Token 0 is <cls>, tokens 1..L are amino acids, token L+1 is <eos>
-            res = out[bi, 1:1 + L, :]  # (L, D)
+            res = out[bi, 1:1 + L, :]
             assert res.shape[0] == L, f"Length mismatch for {acc}: {res.shape[0]} vs {L}"
             idx = start + bi
             cls_embs[idx] = out[bi, 0, :]
@@ -80,6 +69,7 @@ def encode_proteins_esm2(accs, seq_dict, model_name=ESM_MODEL, batch_size=8):
     return means, cls_embs, res_dict
 
 
+# trích xuất vector nhúng chemberta cho danh sách thuốc smiles
 @torch.no_grad()
 def encode_drugs_chemberta(smi_df, model_name=CHEM_MODEL):
     print(f"Loading {model_name}...", flush=True)
@@ -96,10 +86,9 @@ def encode_drugs_chemberta(smi_df, model_name=CHEM_MODEL):
 
     for i, (dr, sm) in enumerate(zip(drugs, smiles)):
         enc = tok(sm, return_tensors="pt", truncation=True, max_length=512)
-        out = mod(**enc).last_hidden_state[0].cpu().numpy()  # (T, D)
+        out = mod(**enc).last_hidden_state[0].cpu().numpy()
         ids = enc["input_ids"][0].cpu().tolist()
         toks = tok.convert_ids_to_tokens(ids)
-        # Exclude special tokens [CLS] (first) and [SEP] (last)
         inner = out[1:-1] if len(out) > 2 else out
         inner_toks = toks[1:-1] if len(toks) > 2 else toks
         means[i] = inner.mean(axis=0)
@@ -109,6 +98,7 @@ def encode_drugs_chemberta(smi_df, model_name=CHEM_MODEL):
     return means, tok_dict, tok_str_dict
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
@@ -119,13 +109,11 @@ def main():
     smi_df = pd.read_csv(HAU / "drug_smiles.csv")
     accs = meta.source_id.tolist()
 
-    # Exact same deterministic MD5 shuffling as HAU
     shuf_seqs = {}
     for a in accs:
         sd = int(hashlib.md5(a.encode()).hexdigest()[:8], 16)
         shuf_seqs[a] = HB.shuffle_sequence(seqs[a], sd)
 
-    # 1. ESM-2 real + shuffled
     m_real, c_real, r_real = encode_proteins_esm2(accs, seqs)
     m_shuf, c_shuf, r_shuf = encode_proteins_esm2(accs, shuf_seqs)
 
@@ -136,13 +124,11 @@ def main():
     np.savez_compressed(OUT / "esm2_res_real.npz", **r_real)
     np.savez_compressed(OUT / "esm2_res_shuf.npz", **r_shuf)
 
-    # 2. ChemBERTa-77M-MTR
     ch_mean, ch_toks, ch_tok_strs = encode_drugs_chemberta(smi_df)
     np.save(OUT / "chemberta_mean.npy", ch_mean)
     np.savez_compressed(OUT / "chemberta_tok.npz", **ch_toks)
     (OUT / "chemberta_tok_strs.json").write_text(json.dumps(ch_tok_strs, indent=2), encoding="utf-8")
 
-    # 3. Unsupervised cosine similarity distribution on 99 TRAINING proteins ONLY (no unseen proteins, no labels!)
     tr_idx = meta.index[meta.n_train_1677 >= 1].tolist()
     X_tr = m_real[tr_idx].astype(np.float64)
     X_tr_n = X_tr / np.maximum(np.linalg.norm(X_tr, axis=1, keepdims=True), 1e-12)
@@ -155,7 +141,6 @@ def main():
     Cs_tr = Xs_tr_n @ Xs_tr_n.T
     vals_shuf = Cs_tr[iu]
 
-    # Also check centered cosine (after subtracting training mean embedding — standard for PLM anisotropy!)
     mu_tr = X_tr.mean(axis=0, keepdims=True)
     Xc_tr = X_tr - mu_tr
     Xc_tr_n = Xc_tr / np.maximum(np.linalg.norm(Xc_tr, axis=1, keepdims=True), 1e-12)
@@ -174,7 +159,6 @@ def main():
         print(f"  {lbl:14s}: med={qs[0]:.4f} q90={qs[1]:.4f} q95={qs[2]:.4f} "
               f"q98={qs[3]:.4f} q99={qs[4]:.4f} q995={qs[5]:.4f} max={v.max():.4f}")
 
-    # Check train-only nearest-neighbor centered cosine distribution (excluding self)
     np.fill_diagonal(Cc_tr, -1.0)
     nn_real = Cc_tr.max(axis=1)
     np.fill_diagonal(Csc_tr, -1.0)
@@ -184,7 +168,6 @@ def main():
     for thr in [0.40, 0.50, 0.60, 0.70, 0.80, 0.85, 0.90]:
         print(f"    centered_cos >= {thr:.2f}: real_edges={(vals_cent >= thr).sum():4d}  shuf_edges={(vals_shuf_cent >= thr).sum():4d}")
 
-    # Save provenance
     files = [
         "esm2_mean_real.npy", "esm2_cls_real.npy",
         "esm2_mean_shuf.npy", "esm2_cls_shuf.npy",

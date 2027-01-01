@@ -1,15 +1,3 @@
-"""Dot HAG, buoc 3a: lay gene khang thuoc (sp_gene, source NDARO) cua BV-BRC cho CA tap huan luyen
-lan tap kiem dinh, cung mot lan, cung mot nguon.
-
-Vi sao ca hai: ma tran X cua cohort den tu AMRFinderPlus 4.2.7 chay lai tai cho, con bo gen moi chi co
-chu giai cua BV-BRC. Huan luyen tren X roi thu tren chu giai BV-BRC la tao ra mot dich chuyen gia
-(sul 19,78 phan tram so voi 4,75). Nen dac trung cua CA HAI phia deu dung lai tu sp_gene.
-
-Chong cat cut: moi lo 40 bo gen hoi `numFound` truoc roi lay, doi chieu so ban ghi. Lo nao dat dung
-gioi han thi chia doi va lay lai.
-
-  /c/Python313/python.exe code/gr1_mic/hag_lay_gene.py
-"""
 from pathlib import Path
 import concurrent.futures as cf
 import sys
@@ -19,7 +7,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hag_lay as L                                     # noqa: E402
+import hag_lay as L
 
 OUT = L.OUT
 F = ["id", "genome_id", "feature_id", "patric_id", "gene", "product", "source", "source_id",
@@ -27,6 +15,7 @@ F = ["id", "genome_id", "feature_id", "patric_id", "gene", "product", "source", 
 GIOI = 25000
 
 
+# thực hiện xử lý cho hàm mot lo
 def mot_lo(b):
     q = f"and(in(genome_id,({','.join(b)})),eq(source,NDARO))"
     n = L.dem("sp_gene", q)
@@ -41,6 +30,7 @@ def mot_lo(b):
     return js
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t0 = time.time()

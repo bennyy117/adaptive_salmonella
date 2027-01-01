@@ -1,12 +1,3 @@
-"""Tinh lai DOC LAP moi con so dot HAL bao cao, chi tu cac tep CSV. In TAT CA KHOP neu moi so khop.
-
-Khong import ma nao cua du an: chi pandas va numpy. Nguong CLSI, nhan khang dung (hah_kha_thi.nhan_khang
-"kiem_duyet"), dinh nghia bon nhanh, cac dai luong va mười mot du doan viet lai tai day tu
-PREREGISTRATION_HAL.md. Gan allele kiem lai o muc ma tran (tu hal_ky_hieu.csv va ban ghi sp_gene), kappa
-tinh lai tu allele AMRFinderPlus (unified_raw_calls.csv va av_bang_allele.csv).
-
-  /c/Python313/python.exe results/mic_ghep_ngoai_20270222/verify_hal.py
-"""
 from pathlib import Path
 import json
 import re
@@ -36,14 +27,17 @@ LOI = []
 SO_VN = r"-?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\d+(?:,\d+)?"
 
 
+# thực hiện xử lý cho hàm dat
 def dat(ten, gt):
     SO[ten] = gt
 
 
+# đọc và nạp dữ liệu cho phần doc so
 def doc_so(s):
     return float(s.replace(".", "").replace(",", ".")), (len(s.split(",")[1]) if "," in s else 0)
 
 
+# thực hiện xử lý cho hàm khop
 def khop(gt, ky_vong):
     if isinstance(ky_vong, bool):
         return bool(gt) == ky_vong
@@ -53,6 +47,7 @@ def khop(gt, ky_vong):
     return str(gt) == str(ky_vong)
 
 
+# kiểm tra một điều kiện xác thực và ghi nhận kết quả khớp hay lệch
 def kiem(ten, ky_vong, in_ra=True):
     if ten not in SO:
         LOI.append(f"{ten}: khong duoc tinh lai")
@@ -66,12 +61,14 @@ def kiem(ten, ky_vong, in_ra=True):
     return ok
 
 
+# thực hiện xử lý cho hàm can
 def can(dk, mo_ta):
     if not dk:
         LOI.append(mo_ta)
     print(f"  {'dung' if dk else 'SAI '}  {mo_ta}")
 
 
+# thực hiện xử lý cho hàm kappa
 def kappa(a, b):
     a, b = np.asarray(a, int), np.asarray(b, int)
     po = float(np.mean(a == b))
@@ -80,6 +77,7 @@ def kappa(a, b):
     return float((po - pe) / (1 - pe)) if pe < 1 else np.nan
 
 
+# thực hiện xử lý cho hàm tach
 def tach(s):
     out = set()
     for tok in str(s if isinstance(s, str) else "").strip('"').split(","):
@@ -89,11 +87,13 @@ def tach(s):
     return out
 
 
+# thực hiện xử lý cho hàm nhan dung
 def nhan_dung(t, kind, r):
     lr = np.log2(r)
     return np.where(kind == 2, t + 1.0 >= lr, np.where(kind == 1, False, t >= lr)).astype(int)
 
 
+# thực hiện xử lý cho hàm do
 def do(d, ten):
     y = d.khang.values.astype(bool)
     dat(f"{ten}_n", len(d))
@@ -116,6 +116,7 @@ def do(d, ten):
     dat(f"{ten}_troi", bool(SO[f"{ten}_sot_so_ghep"] <= SO[f"{ten}_sot_so_R"] and mn / len(d) <= 0.02))
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -146,8 +147,6 @@ def main():
         dat(f"{bt}_khong_gan_ky_hieu", len(co))
         dat(f"{bt}_khong_gan_ky_hieu_ban_ghi", int(co.ban_ghi.sum()))
         dat(f"{bt}_khong_ky_hieu_ban_ghi", int(kg.ban_ghi.sum() - co.ban_ghi.sum()))
-    # ma tran tu bang ky hieu: moi ban ghi lay nhan nhu hal_allele (ky hieu, hoac '[san pham] ...')
-    # kiem ma tran B bang cach dung lai tu ban ghi va bang ky hieu
     tr = pd.read_csv(D / "hal_bo_gen_huan_luyen.csv", dtype=str).genome_id.tolist()
     rc = pd.read_csv(ROOT / "results/gr1_reannot_20261120/unified_raw_calls.csv", dtype=str)
     rc = rc[rc.cohort == "external"]
@@ -272,7 +271,6 @@ def main():
         jj = J[J.thuoc == ab]
         dat(f"R_doi_{MA[ab]}", int((jj.muc_tren_R != jj.muc_tren_R_hag).sum()))
         dat(f"R_doi_{MA[ab]}_dong", len(jj))
-    # HAG, nhan cu: bo sot R o nam thuoc khong doi
     Gm = G[(G.tap == "moi") & G.thuoc.isin(KHONG_DOI)].copy()
     Gm["S"] = Gm.thuoc.map(lambda a: CLSI[a][0])
     Gm["R"] = Gm.thuoc.map(lambda a: CLSI[a][1])
@@ -297,6 +295,7 @@ def main():
         if s_:
             gs.setdefault(gid, set()).add(s_)
 
+    # thực hiện xử lý cho hàm co
     def co(df, s_):
         return int(sum(s_ in gs.get(g, set()) for g in df.genome_id))
     yb = T.khang == 1

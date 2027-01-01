@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HBC + tinh khoang tin cay 95% Bootstrap & kiem dinh Wilcoxon hai phia."""
 import json
 import sys
 from pathlib import Path
@@ -12,6 +11,7 @@ HBB = ROOT / "results/mic_unimic_final_20270303"
 OUT = ROOT / "results/mic_q1_reviewer_proof_20270304"
 
 
+# thực hiện xử lý cho hàm boot ci diff
 def boot_ci_diff(a: np.ndarray, b: np.ndarray, B: int = 2000, seed: int = 2026):
     diff = np.asarray(a, dtype=np.float64) - np.asarray(b, dtype=np.float64)
     diff = diff[np.isfinite(diff)]
@@ -29,6 +29,7 @@ def boot_ci_diff(a: np.ndarray, b: np.ndarray, B: int = 2000, seed: int = 2026):
     return float(diff.mean()), float(lo), float(hi), pval
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -41,7 +42,6 @@ def main():
     ab_fs = pd.read_csv(OUT / "hbc_p2b_abau_fewshot.csv")
     temp = pd.read_csv(OUT / "hbc_p3_temporal_shift.csv")
 
-    # === 1A. SALMONELLA 10 UNSEEN SEROVARS: ML BASELINES vs UniMIC ===
     s_rows = []
     for arm, g in sal_c.groupby("arm", sort=False):
         nt, nr = int(g.n.sum()), int(g.n_R.sum())
@@ -65,14 +65,12 @@ def main():
     print("\n=== 1A. SALMONELLA 10 SEROVAR MOI (14.683 MIC) + POST-2012 SUBSET ===")
     print(T1A.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # Paired Wilcoxon across all 70 serovar x drug cells on Salmonella 10!
     piv_sal_ll = sal_c.pivot(index=["thuoc", "nhom"], columns="arm", values="ll")
     stat_rows = []
     for base in ["GBDT_Ordinal", "RF_Ordinal", "MLP_Ordinal", "GBDT_Kmer3"]:
         dm, lo, hi, pv = boot_ci_diff(piv_sal_ll["UniMIC_ZeroShot_SelfTau"].values, piv_sal_ll[base].values)
         stat_rows.append(dict(benchmark="Sal10_cells70_LL", baseline=base, diff_mean=dm, ci95_lo=lo, ci95_hi=hi, wilcoxon_p=pv))
 
-    # === 1B. CROSS-GENUS FEW-SHOT ML BASELINES (n=50, 100) ===
     t1b_rows = []
     for (sp, nl, m), g in cg_ml.groupby(["species", "n_lab", "method"], sort=False):
         t1b_rows.append(dict(
@@ -93,7 +91,6 @@ def main():
         dm, lo, hi, pv = boot_ci_diff(piv["UniMIC_SelfTau"].values, piv[base].values)
         stat_rows.append(dict(benchmark="CG_fewshot_n50_100_LL", baseline=base, diff_mean=dm, ci95_lo=lo, ci95_hi=hi, wilcoxon_p=pv))
 
-    # === 2. CROSS-ORDER Acinetobacter baumannii ===
     print("\n=== 2A. CROSS-ORDER ZERO-SHOT: Salmonella -> A. baumannii gentamicin (n=500, 0% labels) ===")
     print(ab_zs.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
@@ -118,7 +115,6 @@ def main():
         dm, lo, hi, pv = boot_ci_diff(piv["AdaptiveTransfer_SelfTau"].values, piv[base].values)
         stat_rows.append(dict(benchmark="Abau_n50_100_LL", baseline=base, diff_mean=dm, ci95_lo=lo, ci95_hi=hi, wilcoxon_p=pv))
 
-    # === 3. PROSPECTIVE TEMPORAL SHIFT ===
     t3_rows = []
     for (sp, m), g in temp.groupby(["species", "method"], sort=False):
         t3_rows.append(dict(
@@ -138,12 +134,17 @@ def main():
     print("\n=== 4. STATISTICAL TESTS (95% BOOTSTRAP CI + TWO-SIDED PAIRED WILCOXON) ===")
     print(STATS.to_string(index=False, float_format=lambda x: f"{x:.4e}" if abs(x) < 1e-3 and x != 0 else f"{x:.4f}"))
 
-    # === CHAM 10 DU DOAN HBC1..HBC10 ===
+    # thực hiện xử lý cho hàm s1
     def _s1(arm): return T1A[T1A.arm == arm].iloc[0]
+    # thực hiện xử lý cho hàm s1b
     def _s1b(sp, nl, m): return T1B[(T1B.species == sp) & (T1B.n_lab == nl) & (T1B.method == m)].iloc[0]
+    # thực hiện xử lý cho hàm s2a
     def _s2a(m): return ab_zs[ab_zs.method == m].iloc[0]
+    # thực hiện xử lý cho hàm s2b
     def _s2b(nl, m): return T2B[(T2B.n_lab == nl) & (T2B.method == m)].iloc[0]
+    # thực hiện xử lý cho hàm s3
     def _s3(sp, m): return T3[(T3.species == sp) & (T3.method == m)].iloc[0]
+    # thực hiện xử lý cho hàm pv
     def _pv(bm, b): return float(STATS[(STATS.benchmark == bm) & (STATS.baseline == b)].wilcoxon_p.iloc[0])
 
     u1, g1, r1, m1, k1 = _s1("UniMIC_ZeroShot_SelfTau"), _s1("GBDT_Ordinal"), _s1("RF_Ordinal"), _s1("MLP_Ordinal"), _s1("GBDT_Kmer3")

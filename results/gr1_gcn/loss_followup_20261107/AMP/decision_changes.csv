@@ -1,5 +1,0 @@
-drug,split,reference,n_disagreement,resistant_lost,resistant_gained,false_positive_removed,false_positive_added
-AMP,train,native_050,75,0,58,0,17
-AMP,train,native_train_prior,67,15,0,52,0
-AMP,val,native_050,9,0,7,0,2
-AMP,val,native_train_prior,9,3,0,6,0

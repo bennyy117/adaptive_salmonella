@@ -1,17 +1,3 @@
-"""Kiem doc lap dot HAM. In TAT CA KHOP neu moi con so khop.
-
-KHONG nhap ham_cham.py. Tinh lai tu dau, bang vong lap thuan:
-  1. nhan kham tu du lieu tho (dinh nghia viet lai tu chuoi dau kiem duyet), so ca khang tung o,
-     cu va moi, so voi cot n_khang cua sau tep theo o;
-  2. tai lap (D1) va phan khong dung nhan (D2), tung o, tung cot;
-  3. moi con so dau bai cu va moi, so voi ham_cu_moi.csv, ca cot dich_chuyen;
-  4. ket qua tung du doan, so voi ham_cham.csv va ledger_rows.csv;
-  5. khop lai tu dau mot o cua HY (sulfisoxazole, Heidelberg, nhanh 00 va 01, chia doi) va mot o
-     cua HO (sulfisoxazole, Saintpaul, nhanh cheo), so voi tep theo o moi;
-  6. moi con so ban tom tat trich dan (so_trich_tom_tat.csv).
-
-  /c/Python313/python.exe results/mic_nhan_dung_20270222/verify_ham.py > results/mic_nhan_dung_20270222/verify_ham.txt
-"""
 from pathlib import Path
 import hashlib
 import math
@@ -24,19 +10,21 @@ D = Path(__file__).resolve().parent
 ROOT = D.parents[1]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 LOI = []
-THUOC = {}   # (ten, dot, thuoc, cot) -> gia tri theo thuoc, tinh doc lap
-NHAN_THO = {}   # dem tu du lieu tho tren bay thuoc nghien cuu co nguong R
-TAI_LAP = {}    # so o cua D1 va D2, dem lai
+THUOC = {}
+NHAN_THO = {}
+TAI_LAP = {}
 NH = ["00", "01", "10", "11"]
 HS_NH = ["A", "B", "C", "D", "E"]
 
 
+# kiểm tra một điều kiện xác thực và ghi nhận kết quả khớp hay lệch
 def kiem(ten, dung, chi_tiet=""):
     if not dung:
         LOI.append(f"{ten}: {chi_tiet}")
         print(f"  LECH  {ten}  {chi_tiet}")
 
 
+# thực hiện xử lý cho hàm gan
 def gan(a, b, tol=1e-9):
     if (a is None or (isinstance(a, float) and math.isnan(a))) and \
        (b is None or (isinstance(b, float) and math.isnan(b))):
@@ -47,14 +35,13 @@ def gan(a, b, tol=1e-9):
         return False
 
 
+# thực hiện xử lý cho hàm la nan
 def la_nan(x):
     return x is None or (isinstance(x, float) and math.isnan(x))
 
 
-# ============================================================ 1. nhan tu du lieu tho
+# thực hiện xử lý cho hàm khang tho
 def khang_tho(t, sign, rmin, dung):
-    """Viet lai tu dinh nghia. Cu: t >= log2 R. Dung: chinh xac t >= log2 R; '> v' khang khi
-    muc nhan doi ke tiep (t + 1) >= log2 R; '<= v' khong bao gio chac khang."""
     r = math.log2(rmin)
     o = []
     for ti, si in zip(t, sign):
@@ -70,6 +57,7 @@ def khang_tho(t, sign, rmin, dung):
     return np.array(o)
 
 
+# thực hiện xử lý cho hàm buoc1
 def buoc1():
     print("=== 1. nhan tu du lieu tho ===")
     import chay_hc as H
@@ -126,9 +114,8 @@ def buoc1():
     return {ab: (c_ / n, m_ / n) for ab, (n, c_, m_) in tong.items()}
 
 
-# ============================================================ gop doc lap (vong lap)
+# thực hiện xử lý cho hàm tb co trong so
 def tb_co_trong_so(rows, c, w):
-    """Trung binh co trong so theo thuoc, bo o NaN o c hoac w."""
     tu, mau = {}, {}
     for r in rows:
         x, y = r.get(c), r.get(w)
@@ -139,11 +126,13 @@ def tb_co_trong_so(rows, c, w):
     return {k: tu[k] / mau[k] for k in tu if mau[k] != 0}
 
 
+# thực hiện xử lý cho hàm tb
 def tb(xs):
     xs = [x for x in xs if not la_nan(x)]
     return sum(xs) / len(xs) if xs else float("nan")
 
 
+# thực hiện xử lý cho hàm ho doc lap
 def ho_doc_lap(F, pb, ten="?"):
     rows = F.to_dict("records")
     dem = {}
@@ -180,6 +169,7 @@ def ho_doc_lap(F, pb, ten="?"):
     return s, vme
 
 
+# thực hiện xử lý cho hàm hs doc lap
 def hs_doc_lap(F, ten="?"):
     rows = F.to_dict("records")
     thuoc = sorted({r["thuoc"] for r in rows})
@@ -215,6 +205,7 @@ def hs_doc_lap(F, ten="?"):
     return s
 
 
+# thực hiện xử lý cho hàm hy doc lap
 def hy_doc_lap(F, ten="?"):
     rows = F.to_dict("records")
     giu = [r for r in rows if not (any(r[f"vd_{n}"] > 0.50 for n in NH)
@@ -267,6 +258,7 @@ def hy_doc_lap(F, ten="?"):
     return s, ket
 
 
+# thực hiện xử lý cho hàm xep hang
 def xep_hang(x):
     o = sorted(range(len(x)), key=lambda i: x[i])
     r = [0.0] * len(x)
@@ -275,20 +267,20 @@ def xep_hang(x):
     return r
 
 
+# thực hiện xử lý cho hàm gia tri tai 1
 def gia_tri_tai_1(x, y):
-    """Duong hoi quy binh phuong nho nhat y = a + b x, viet tay, tai x = 1."""
     mx, my = sum(x) / len(x), sum(y) / len(y)
     b = sum((u - mx) * (v - my) for u, v in zip(x, y)) / sum((u - mx) ** 2 for u in x)
     return my + b * (1.0 - mx)
 
 
+# thực hiện xử lý cho hàm thong ke 5a
 def thong_ke_5a(x, y):
-    """Duong thang, p hai phia (t voi n - 2 = 2 bac tu do, dang dong: p = 1 - |t| / sqrt(2 + t^2)),
-    va r khi bo tung diem. Chi dung cho bon diem."""
     assert len(x) == 4
     mx, my = sum(x) / 4, sum(y) / 4
     b = sum((u - mx) * (v - my) for u, v in zip(x, y)) / sum((u - mx) ** 2 for u in x)
 
+    # thực hiện xử lý cho hàm p2
     def p2(rr):
         t = rr * math.sqrt(2.0 / (1.0 - rr * rr))
         return 1.0 - abs(t) / math.sqrt(2.0 + t * t)
@@ -298,13 +290,14 @@ def thong_ke_5a(x, y):
             "r bo mot diem nho nhat": min(bo1), "r bo mot diem lon nhat": max(bo1)}
 
 
+# thực hiện xử lý cho hàm pearson
 def pearson(a, b):
     ma, mb = sum(a) / len(a), sum(b) / len(b)
     sab = sum((x - ma) * (y - mb) for x, y in zip(a, b))
     return sab / math.sqrt(sum((x - ma) ** 2 for x in a) * sum((y - mb) ** 2 for y in b))
 
 
-# ============================================================ 2-4
+# thực hiện xử lý cho hàm buoc2 4
 def buoc2_4(pb):
     print("=== 2. tai lap va phan khong dung nhan ===")
     cu = {"HO": pd.read_csv(ROOT / "results/mic_can_tren_20270203/ho_theo_o.csv"),
@@ -464,7 +457,7 @@ def buoc2_4(pb):
     return so, kq, ket
 
 
-# ============================================================ 5. khop lai tu dau
+# thực hiện xử lý cho hàm buoc5
 def buoc5():
     print("=== 5. khop lai tu dau hai o ===")
     import chay_hc as H
@@ -490,22 +483,22 @@ def buoc5():
     sero = g.serovar.values
     cx = kind == 0
 
-    def Fp(P):                                   # F(L-1), cot dau bang 0
+    # thực hiện xử lý cho hàm fp
+    def Fp(P):
         C = np.cumsum(P, axis=1)
         return np.hstack([np.zeros((len(P), 1)), C[:, :-1]])
 
+    # thực hiện xử lý cho hàm q tren
     def q_tren(s, a=0.10):
-        """Thong ke thu tu viet tay. Muc p = min(1, ceil((n+1)(1-a))/n); chi so 'higher' cua numpy
-        la ceil(p (n-1)), tuc thong ke thu tu thu ceil(p (n-1)) + 1, KHONG phai thu k = p n."""
         s = np.sort(s)
         n = len(s)
         p = min(1.0, math.ceil((n + 1) * (1 - a)) / n)
         return float(s[math.ceil(p * (n - 1))])
 
+    # thực hiện xử lý cho hàm u cua
     def U_cua(P, q):
         return (Fp(P) <= q + 1e-12).sum(axis=1) - 1
 
-    # --- HY, Heidelberg, nhanh 00 va 01 (chia doi chuan) ---
     cham = "Heidelberg"
     te = np.flatnonzero((sero == cham) & cx)
     te_all = np.flatnonzero(sero == cham)
@@ -529,7 +522,6 @@ def buoc5():
         _, _, Ph = TT.predict_grid(th, be, Xg[ihc], lv)
         _, _, Pt = TT.predict_grid(th, be, Xg[te], lv)
         _, _, Pa = TT.predict_grid(th, be, Xg[te_all], lv)
-        # do phu hai phia: diem 1 - khoi xac suat cua khoang quan sat (chinh xac: P(j))
         s2 = 1.0 - Ph[np.arange(len(ihc)), j[ihc]]
         q2 = q_tren(s2)
         tap = Pt >= 1.0 - q2
@@ -546,7 +538,6 @@ def buoc5():
         print(f"  HY {ab} {cham} {nhan}: phu {phu:.4f} rong {rong:.4f} chac {chac:.4f} bo sot {bo:.4f} "
               f"(tep {r[f'phu_{nhan}']:.4f} {r[f'rong_{nhan}']:.4f} {r[f'chac_{nhan}']:.4f} {r[f'bo_sot_{nhan}']:.4f})")
 
-    # --- HO, Saintpaul, nhanh cheo ---
     cham = "Saintpaul"
     te = sero == cham
     ite = np.flatnonzero(te)
@@ -576,7 +567,7 @@ def buoc5():
           f"{cn.mean():.4f} (tep {r.vme_cheo:.4f}, {r.ti_chac_nhay_cheo:.4f})")
 
 
-# ============================================================ 6. so trich trong ban tom tat
+# thực hiện xử lý cho hàm buoc6
 def buoc6(so):
     print("=== 6. so ban tom tat trich dan ===")
     p = D / "so_trich_tom_tat.csv"
@@ -629,7 +620,6 @@ def buoc6(so):
         kiem(f"trich co trong van ban {r.mo_ta}", r.gia_tri.replace(".", ",") in txt or r.gia_tri in txt,
              f"{r.gia_tri} khong thay trong SUMMARY_VI.md")
     print(f"  {len(S)} so trich da kiem")
-    # bang cu doi moi in trong ban tom tat: moi dong phai khop so tinh lai
     CM = pd.read_csv(D / "ham_cu_moi.csv").set_index(["ma", "con_so"])
     n_dong = 0
     for dong in txt.splitlines():

@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HBB tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -20,6 +19,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -29,6 +29,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     g0b = HBA_RUN.check_g0b_gradients_hba()
@@ -49,6 +50,7 @@ def main():
     check("No NaN in p1", not p1.ll.isna().any(), "")
     check("No NaN in p2_new", not (p2_new.ll.isna().any() or p2_new.phu.isna().any()), "")
 
+    # thực hiện xử lý cho hàm agg1
     def _agg1(sp, arm):
         g = p1[(p1.species == sp) & (p1.arm == arm)]
         c20 = g[g.n_cx >= 20]
@@ -70,6 +72,7 @@ def main():
         p2_new,
     ], ignore_index=True)
 
+    # thực hiện xử lý cho hàm f
     def _f(sp, nl, m):
         g = comb[(comb.species == sp) & (comb.n_lab == nl) & (comb.method == m)]
         return dict(

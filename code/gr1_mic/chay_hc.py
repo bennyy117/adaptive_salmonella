@@ -1,18 +1,3 @@
-"""Dot HC: du doan MIC khi phan lon so do bi kiem duyet, cham co tinh dong.
-
-Chot truoc o results/mic_kiem_duyet_20270124/PREREGISTRATION_HC.md. KHONG doi tep nay sau khi chay.
-
-Nam nhanh: B0 hang so (hop ly co kiem duyet), B1 bang tra theo ho gene (thuc hanh chuan),
-B2 hoi quy diem ngay tho (cach y van hien nay), B3 mo hinh XGBoost da trien khai cua BV BRC,
-M1 hoi quy Gauss co kiem duyet khoang. Chia: bo mot serovar. Sieu tham so chon ben trong tap huan luyen.
-
-Khoang that cua mot so do MIC tren day pha loang nhan doi, o thang log2 (t = log2 gia tri ghi):
-  ghi chinh xac v        -> (t-1, t]     (moc o v/2, khong moc o v)
-  ghi nho hon hoac bang v -> (-vo cuc, t]
-  ghi lon hon v           -> (t, +vo cuc)
-
-  /c/Python313/python.exe code/gr1_mic/chay_hc.py --out results/mic_kiem_duyet_20270124
-"""
 from pathlib import Path
 import argparse
 import json
@@ -25,7 +10,6 @@ from scipy.stats import norm
 
 ROOT = Path(__file__).resolve().parents[2]
 EPS = 1e-9
-# nguong CLSI dung trong du an: (S toi da, R toi thieu), mg/L
 CLSI = {"ampicillin": (8, 32), "amoxicillin/clavulanic acid": (8, 32), "ceftriaxone": (1, 4),
         "chloramphenicol": (8, 32), "sulfisoxazole": (256, 512), "cefoxitin": (8, 32),
         "tetracycline": (4, 16), "ciprofloxacin": (0.06, 1), "nalidixic acid": (16, 32),
@@ -33,27 +17,28 @@ CLSI = {"ampicillin": (8, 32), "amoxicillin/clavulanic acid": (8, 32), "ceftriax
 GRID = np.array([2.0 ** k for k in range(-10, 12)])
 
 
+# quy gia tri ve day nhan doi chuan: 0,015 va 0,015625 la cung mot nong do ghi hai kieu
 def snap(v):
-    """Quy gia tri ve day nhan doi chuan: 0,015 va 0,015625 la cung mot nong do ghi hai kieu."""
     return np.log2(GRID[np.argmin(np.abs(np.log2(GRID) - np.log2(v)))]) if v > 0 else np.nan
 
 
+# tra (lo, hi) o thang log2 theo dau kiem duyet
 def intervals(t, sign):
-    """Tra (lo, hi) o thang log2 theo dau kiem duyet."""
     lo = np.where(np.isin(sign, ["<=", "<"]), -np.inf, t - 1.0)
     hi = np.where(np.isin(sign, [">", ">="]), np.inf, t)
     return lo, hi
 
 
+# log hop ly gauss co kiem duyet khoang, tung quan sat
 def cens_ll(mu, sigma, lo, hi):
-    """Log hop ly Gauss co kiem duyet khoang, tung quan sat."""
     s = max(sigma, 1e-3)
     p = norm.cdf((hi - mu) / s) - norm.cdf((lo - mu) / s)
     return np.log(np.clip(p, 1e-12, None))
 
 
+# hang so uoc luong bang hop ly co kiem duyet
 def fit_const(lo, hi):
-    """Hang so uoc luong bang hop ly co kiem duyet."""
+    # thực hiện xử lý cho hàm nll
     def nll(th):
         return -cens_ll(th[0], np.exp(th[1]), lo, hi).sum()
     t0 = np.array([np.nanmedian(np.where(np.isfinite(hi), hi, lo)), np.log(1.0)])
@@ -62,11 +47,12 @@ def fit_const(lo, hi):
     return float(r.x[0]), float(np.exp(r.x[1]))
 
 
+# hoi quy tuyen tinh voi hop ly co kiem duyet, phat l2 tren he so (khong phat chan)
 def fit_cens_lin(X, lo, hi, lam):
-    """Hoi quy tuyen tinh voi hop ly co kiem duyet, phat L2 tren he so (khong phat chan)."""
     n, p = X.shape
     Xd = np.hstack([np.ones((n, 1)), X])
 
+    # thực hiện xử lý cho hàm nll
     def nll(th):
         b, ls = th[:p + 1], th[p + 1]
         mu = Xd @ b
@@ -77,8 +63,9 @@ def fit_cens_lin(X, lo, hi, lam):
     return r.x[:p + 1], float(np.exp(r.x[p + 1]))
 
 
+# uoc luong sigma bang hop ly co kiem duyet khi mu da co san (de cham cong bang moi nhanh)
 def sigma_for(mu, lo, hi):
-    """Uoc luong sigma bang hop ly co kiem duyet khi mu da co san (de cham cong bang moi nhanh)."""
+    # thực hiện xử lý cho hàm nll
     def nll(ls):
         return -cens_ll(mu, np.exp(ls[0]), lo, hi).sum()
     r = minimize(nll, np.array([np.log(1.0)]), method="Nelder-Mead",
@@ -86,6 +73,7 @@ def sigma_for(mu, lo, hi):
     return float(np.exp(r.x[0]))
 
 
+# thực hiện xử lý cho hàm load
 def load():
     raw = pd.read_csv(ROOT / "results/gr1_evidence_20261129/external_amr_raw.csv", dtype=str)
     raw["genome_id"] = raw.genome_id.astype(str)
@@ -107,6 +95,7 @@ def load():
     return lab, mach, X, sv
 
 
+# chạy quy trình chính của kịch bản
 def main(args):
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 250)
@@ -143,12 +132,10 @@ def main(args):
             ltr, htr = lo[tr], hi[tr]
             m0c, _ = fit_const(ltr, htr)
             pred["B0"][te] = m0c
-            # B1: bang tra theo ho so ho gene, trung vi MIC cua bo gen cung ho so trong tap huan luyen
             key_tr = ["".join(map(str, r.astype(int))) for r in Xtr]
             key_te = ["".join(map(str, r.astype(int))) for r in Xte]
             tab = pd.Series(t[tr]).groupby(pd.Series(key_tr)).median()
             pred["B1"][te] = [tab.get(k, m0c) for k in key_te]
-            # B2: hoi quy diem ngay tho, ridge, lambda chon ben trong tap huan luyen
             from sklearn.linear_model import Ridge
             from sklearn.model_selection import KFold
             best, bl = np.inf, 1.0
@@ -161,7 +148,6 @@ def main(args):
                 if np.mean(e) < best:
                     best, bl = np.mean(e), lam
             pred["B2"][te] = Ridge(alpha=bl).fit(Xtr, t[tr]).predict(Xte)
-            # M1: hoi quy co kiem duyet, lambda chon ben trong tap huan luyen bang log hop ly
             best, bl2 = -np.inf, 1.0
             for lam in [0.1, 1, 10, 100, 1000]:
                 e = []
@@ -175,7 +161,6 @@ def main(args):
             pred["M1"][te] = np.hstack([np.ones((te.sum(), 1)), Xte]) @ b
             per_fold.append(dict(thuoc=ab, serovar=s, n_te=int(te.sum()), n_tr=int(tr.sum()),
                                  lam_B2=bl, lam_M1=bl2))
-        # cham
         ok = np.isfinite(pred["B0"])
         for arm in ["B0", "B1", "B2", "B3", "M1"]:
             p = pred[arm]

@@ -1,0 +1,21 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+\begin{center}
+\Large{\textbf{ABSTRACT}}
+\end{center}
+\vspace{0.8cm}
+
+Genomic antimicrobial susceptibility prediction promises rapid therapeutic guidance and epidemiological surveillance, yet existing pipelines face five coupled failure modes when translated from near-clonal benchmarks (such as You et al., \textit{Engineering} 2025, trained on 1,167 \textit{Salmonella} Typhimurium isolates for binary S/R classification) into multi-hospital deployment: (1) loss of quantitative censored Minimum Inhibitory Concentration (\gls{MIC}) distributions and calibrated clinical uncertainty; (2) dependence on manually curated gene-to-drug mapping catalogs that fail on unseen resistance families; (3) false-positive collisions between intrinsic chromosomal core genes (e.g., \textit{E.\ coli} \texttt{blaEC}) and acquired plasmid determinants in protein embedding spaces; (4) degenerate ordinal cutpoint collapse caused by asymmetric commercial \gls{AST} panels across continents; and (5) covariate-shift coverage collapse across bacterial lineages, genera, orders, and collection years.
+
+Through ten consecutive preregistered, falsifiable experimental rounds (\texttt{HAV}--\texttt{HBE}; 96 prospective hypotheses: 64 passed, 32 failed versus 23.55 expected misses), this thesis introduces and validates \textbf{\texttt{UniMIC-ESM2}}, a drug-mapping catalog-free censored ordinal \gls{MIC} prediction framework uniting five analytically tractable modules and one modular chromosomal extension: (i) a frozen \texttt{ESM-2 150M} centered-cosine protein homology graph with degree-normalized max-pooling; (ii) source-free unsupervised core--accessory decoupling (\texttt{SelfCoreDecouple}); (iii) nested cross-validated empirical-Bayes transfer (\texttt{AdaptiveTransfer}); (iv) source-free two-fold dilution threshold-geometry regularization (\texttt{SelfTau}); (v) prognostic-score covariate-shift conformal calibration with an unsupervised Kish effective-sample-size floor (\texttt{w\_prog\_ess}); and (vi) an optional eight-feature unsupervised chromosomal \gls{QRDR}/\textit{Porin} extension.
+
+Evaluated blindly across \textbf{26,780 unique external laboratory broth-dilution MICs} spanning \textbf{4,503 deduplicated genomes, five bacterial genera, three bacterial orders} (\textit{Enterobacterales}, \textit{Moraxellales}, and \textit{Pseudomonadales}), and \textbf{669 RefSeq proteins}, \texttt{UniMIC-ESM2} achieves \textbf{2.12\% \gls{VME}} (46/2,172; 97.88\% resistant sensitivity and 83.05\% confident susceptible clearance), \textbf{0.9847 S/R AUROC}, \textbf{91.51\% two-sided coverage}, and record held-out log-likelihood (\textbf{$-0.9606$ nats}) across 10 unseen \textit{Salmonella} serovars---statistically outperforming both class-balanced and fair unweighted (\texttt{class\_weight=None}) \gls{GBDT}, Random Forest, \gls{MLP}, 3-mer \gls{GBDT}, and \texttt{GBDT\_on\_ESM2\_HomGraph} (two-sided paired Wilcoxon $p = 2.94\times 10^{-8}$ to $0.0213$) while cutting \gls{VME} 20-fold to 23-fold and transferring \textbf{4/5} strictly held-out gene families (0/5 for baselines). \texttt{SelfCoreDecouple} reaches \textbf{225/225 (100.0\%)} chromosomal core precision across four target genera and three orders with zero carbapenemase false positives. Across four real cross-continent deployments, \texttt{SelfTau} rescues narrow-panel cutpoint collapse ($-2.289 \rightarrow -1.355$ nats; $+11.85$ nats on EU$\rightarrow$NA nalidixic acid) and \texttt{w\_prog\_ess} restores coverage from \textbf{76.48\% to 90.50\%}. Adding the eight \gls{QRDR}/\textit{Porin} features gains \textbf{$+0.404$ nats} on prospective 2013--2022 \textit{E.\ coli} shift and achieves \textbf{0.00\%} ciprofloxacin \gls{VME}. Every claim is reproduced by a single automated audit script (\texttt{soat\_ban\_thao\_3.py}: \textbf{104/104 exact matches}) on standard laptop CPU hardware.
+
+\vspace{0.8cm}
+\begin{flushright}
+\begin{tabular}{@{}c@{}}
+Student\\
+\textbf{Nguyen Bich Loan}
+\end{tabular}
+\end{flushright}
+\end{document}

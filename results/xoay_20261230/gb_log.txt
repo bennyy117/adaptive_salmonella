@@ -1,6 +1,0 @@
-SRR3664707	ftp.sra.ebi.ac.uk/vol1/fastq/SRR366/007/SRR3664707/SRR3664707_1.fastq.gz	588394	569614	229
-SRR3664702	ftp.sra.ebi.ac.uk/vol1/fastq/SRR366/002/SRR3664702/SRR3664702_1.fastq.gz	523858	512325	156
-SRR3664706	ftp.sra.ebi.ac.uk/vol1/fastq/SRR366/006/SRR3664706/SRR3664706_1.fastq.gz	800000	699243	276
-== lan chay lai cho SRR3664703 sau khi tien trinh cu treo (khong dung CPU trong 20 giay)
-SRR3664703	ftp.sra.ebi.ac.uk/vol1/fastq/SRR366/003/SRR3664703/SRR3664703_1.fastq.gz	800000	695715	364
-XONG

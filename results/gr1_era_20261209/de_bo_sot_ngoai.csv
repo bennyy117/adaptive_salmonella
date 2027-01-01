@@ -1,6 +1,0 @@
-thuoc,R,ngan_sach,bo_sot,do_trung_vi,ti_trong_danh_muc,ho_hay_gap,lan,do_cua_ho_hay_gap,train_tv_ho_sot,train_tv_ho_cao,ho_cao
-AMP,526,523,60,1.0,0.85,tet,55,0.0,19.0,2.0,aac6Ib-cr ant aph arr blaCARB blaCMY blaCTX-M blaFOX blaOXA blaSHV blaTEM cmlA dfrA floR gyrB lnu mph msr
-AUG,53,52,1,1.0,1.0,aac,1,0.0,41.5,1.0,aac6Ib-cr arr blaCARB blaCMY blaFOX blaOXA dfrA floR gyrB mph msr
-AXO,177,173,19,1.0,0.6316,sul,15,0.0,6.0,1.0,aac ant arr blaCMY blaCTX-M blaFOX blaSHV ere floR gyrB mph msr
-CHL,99,105,6,1.0,0.6667,dfrA,5,0.0027,35.0,1.0,ant arr blaCTX-M blaFOX blaOXA blaSHV cat cmlA ere floR gyrB lnu mph msr oqx parC
-FOX,159,163,2,0.5,0.0,aac,1,1.0,36.0,1.0,aac ant blaCMY blaCTX-M blaFOX cmlA gyrB lnu mph msr

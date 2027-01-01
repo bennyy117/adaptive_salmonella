@@ -1,5 +1,0 @@
-space,hypothesis,claim,delta,lo,hi,p,passed
-family,P1 bao hoa,AP(tat ca) tru AP(700) < 0.02,0.002688334702998455,-0.0022451078222417943,0.008465927838049636,0.36225,True
-family,P2 da dang,AP(K=7) tru AP(K=1) >= 0.05 o N=200,0.020722143159679976,0.007862304831700778,0.03754509384811328,0.00265,False
-family,hoc tru luat,"mo hinh hoc tru luat tra catalog, 39 o",0.025501410740041502,0.001705935505372536,0.0545360553276879,0.0709,True
-family,P4 mat mat ra ngoai serovar,tran trong serovar tru AP ngoai serovar < 0.10,0.000901075862590515,-0.007211161453506667,0.010730150901749783,0.85605,True

@@ -1,5 +1,0 @@
-bo gen da tim bang cua so: 76
-nguong 0.3: lop khop 380, lech 0 (0.0000) | vi du lech: []
-nguong 0.5: lop khop 380, lech 0 (0.0000) | vi du lech: []
-nguong 0.7: lop khop 379, lech 1 (0.0026) | vi du lech: [('590.14888', 'BETA-LACTAM', 'chi cua so')]
-nguong 0.9: lop khop 379, lech 1 (0.0026) | vi du lech: [('590.14888', 'BETA-LACTAM', 'chi cua so')]

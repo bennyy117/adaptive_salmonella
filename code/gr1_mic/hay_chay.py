@@ -1,11 +1,3 @@
-"""Chay toan bo dot HAY (chot truoc tai results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md):
-  Phan 1: EvoCoreMask khong giam sat (p_core=0.80, cos_horiz=0.985, 0% nhan dich)
-          tren Salmonella 10 serovar moi, E. coli (2.944 obs) va K. pneumoniae (2.400 obs).
-  Phan 2: Duong cong thich nghi it nhan (n_lab in {0, 20, 50, 100, 200}, 5 splits phan tang)
-          tren E. coli (6 thuoc) & K. pneumoniae (4 thuoc):
-          ZeroShot_CoreMask vs Recalib_Only vs Thresh_Shift vs Transfer_FineTune
-          vs Scratch_ESM2_HomGraph vs Scratch_LinRaw.
-"""
 import json
 import sys
 import time
@@ -18,18 +10,18 @@ from scipy.optimize import minimize
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import haw_conformal as HWC
+import hax_chay as HAX_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAV = ROOT / "results/mic_esm2_homgraph_20270225"
@@ -41,17 +33,9 @@ OUT = ROOT / "results/mic_coremask_fewshot_20270228"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
-# =============================================================================
-# 1. UNSUPERVISED EVOLUTIONARY CORE-ORTHOLOG MASKING (ZERO TARGET LABELS!)
-# =============================================================================
-
+# phat hien protein loi noi tai phan ky theo loai (evocoremask) hoan toan khong giam sat: 1
 def compute_evocore_mask(E_all: np.ndarray, tr_prot_idx: np.ndarray, X_target_unlabeled: np.ndarray,
                          tau_hom: float = 0.85, cos_horiz: float = 0.985, p_core: float = 0.80):
-    """Phat hien protein loi noi tai phan ky theo loai (EvoCoreMask) HOAN TOAN KHONG GIAM SAT:
-      1. Chi xet protein u KHONG nam trong tap huan luyen tr_prot_idx VA phan ky (max_tr_cos < cos_horiz).
-      2. Gom cum tuong dong ESM-2 (>= tau_hom) trong nhom protein phan ky do.
-      3. Neu ti le hien dien cum trong tap bo gen dich khong nhan >= p_core -> danh dau masked=True.
-    """
     E = np.asarray(E_all, dtype=np.float64)
     mu = E[tr_prot_idx].mean(axis=0, keepdims=True)
     Ec = E - mu
@@ -60,7 +44,6 @@ def compute_evocore_mask(E_all: np.ndarray, tr_prot_idx: np.ndarray, X_target_un
     tr_set = set(int(i) for i in tr_prot_idx)
     Xt = (X_target_unlabeled > 0)
 
-    # Diverged unseen candidates present in target
     cands = []
     for u in range(len(E)):
         if u in tr_set or not Xt[:, u].any():
@@ -80,6 +63,7 @@ def compute_evocore_mask(E_all: np.ndarray, tr_prot_idx: np.ndarray, X_target_un
     return masked, details
 
 
+# thực hiện xử lý cho hàm apply masked homology
 def apply_masked_homology(X_bin_all: np.ndarray, A_hom: np.ndarray, inv_sqrt_deg: np.ndarray,
                           masked_prots: np.ndarray = None):
     if masked_prots is None or not np.any(masked_prots):
@@ -89,17 +73,14 @@ def apply_masked_homology(X_bin_all: np.ndarray, A_hom: np.ndarray, inv_sqrt_deg
     return HM.apply_homology_max_pool(X_bin_all, A_m, inv_sqrt_deg)
 
 
-# =============================================================================
-# 2. FEW-SHOT ADAPTATION MODELS (ANALYTIC GRADIENTS VERIFIED BY G0b < 1e-6)
-# =============================================================================
-
+# chi khop lai he so ty le s (quanh 1.0) va k-1 nguong thu tu taud (7-8 tham so)
 def fit_thresh_shift(eta_base, j, kind, w, K_levels, lam_s=0.5):
-    """Chi khop lai he so ty le s (quanh 1.0) va K-1 nguong thu tu tau_d (7-8 tham so)."""
     n_th = K_levels - 1
     theta0 = np.zeros(1 + n_th, dtype=np.float64)
     theta0[0] = 1.0
     theta0[1] = -1.0
 
+    # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
     def fg(th):
         s = th[0]
         tp = th[1:]
@@ -114,16 +95,15 @@ def fit_thresh_shift(eta_base, j, kind, w, K_levels, lam_s=0.5):
     return float(res.x[0]), res.x[1:]
 
 
+# khớp mô hình hồi quy thứ tự có kiểm duyệt neo về tiên nghiệm trọng số
 def fit_prior_anchored_ordinal(X_tr, j, kind, w, K_levels, beta_prior, lam_vec):
-    """Hoi quy logit tich luy co kiem duyet voi phat Gaussian neo quanh beta_prior:
-       loss = NLL(X @ beta, tau) + 0.5 * sum_k lam_vec[k] * (beta[k] - beta_prior[k])^2.
-    """
     P_dim = X_tr.shape[1]
     n_th = K_levels - 1
     theta0 = np.zeros(P_dim + n_th, dtype=np.float64)
     theta0[:P_dim] = beta_prior
     theta0[P_dim] = -1.0
 
+    # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
     def fg(th):
         beta = th[:P_dim]
         tp = th[P_dim:]
@@ -139,6 +119,7 @@ def fit_prior_anchored_ordinal(X_tr, j, kind, w, K_levels, beta_prior, lam_vec):
     return res.x[:P_dim], res.x[P_dim:]
 
 
+# kiểm tra tính đúng đắn cho phần check g0b gradients hay
 def check_g0b_gradients_hay():
     rng = np.random.default_rng(99)
     N, P, K_lv = 25, 8, 5
@@ -150,8 +131,8 @@ def check_g0b_gradients_hay():
     ww = rng.uniform(0.5, 2.5, size=N)
     eps = 1e-6
 
-    # 1. Thresh_Shift gradient check
     th1 = rng.normal(0.0, 0.3, size=1 + (K_lv - 1)); th1[0] = 1.2
+    # thực hiện xử lý cho hàm fg1
     def fg1(th):
         s, tp = th[0], th[1:]
         nll, de, dtp = HCA._censored_nll_and_grad(s * eta_b, jj, kd, tp, ww, K_lv)
@@ -161,10 +142,10 @@ def check_g0b_gradients_hay():
                     for i in range(len(th1))])
     e1 = float(np.max(np.abs(g1 - g1n) / np.maximum(1.0, np.abs(g1) + np.abs(g1n))))
 
-    # 2. Prior-anchored ordinal gradient check
     bp = rng.normal(0.0, 0.4, size=P)
     lv = np.r_[np.full(4, 2.0), np.full(4, 1.0)]
     th2 = rng.normal(0.0, 0.3, size=P + (K_lv - 1))
+    # thực hiện xử lý cho hàm fg2
     def fg2(th):
         b, tp = th[:P], th[P:]
         nll, de, dtp = HCA._censored_nll_and_grad(X @ b, jj, kd, tp, ww, K_lv)
@@ -178,8 +159,9 @@ def check_g0b_gradients_hay():
     return dict(thresh_shift=e1, prior_anchored=e2)
 
 
+# thực hiện xử lý cho hàm unweighted conformal eval
 def unweighted_conformal_eval(P_te, muc, log2_S, j_te, kind_te, khang_te, diem1, diem2, alpha=0.10):
-    """Hieu chuan conformal split/CV (khong trong so) tren diem lech dich (hoac fallback Salmonella)."""
+    # thực hiện xử lý cho hàm q
     def _q(s):
         n = len(s)
         return float(np.quantile(s, min(1.0, np.ceil((n + 1) * (1.0 - alpha)) / n), method="higher"))
@@ -206,8 +188,8 @@ def unweighted_conformal_eval(P_te, muc, log2_S, j_te, kind_te, khang_te, diem1,
     )
 
 
+# thực hiện xử lý cho hàm oof conformal scores
 def oof_conformal_scores(X_adapt, j_a, k_a, kh_a, K_lv, fit_pred_fn, fallback_d1, fallback_d2, seed=0):
-    """5-fold out-of-fold conformal scores tren n_lab mau dich (dung toan bo mau do chinh xac)."""
     n = len(j_a)
     rng = np.random.default_rng(seed)
     perm = rng.permutation(n)
@@ -235,6 +217,7 @@ def oof_conformal_scores(X_adapt, j_a, k_a, kh_a, K_lv, fit_pred_fn, fallback_d1
     return fallback_d1, fallback_d2
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
@@ -242,7 +225,6 @@ def main():
     g0b = check_g0b_gradients_hay()
     print(f"[G0b HAY PASS] { {k: f'{v:.2e}' for k, v in g0b.items()} }", flush=True)
 
-    # === NAP DU LIEU SALMONELLA + CROSS-GENUS ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -284,11 +266,7 @@ def main():
         drug_grids[ab] = muc
         coh_by_drug[ab] = (g, muc, j, kind, khang)
 
-    # =========================================================================
-    # PHAN 1: UNSUPERVISED EVOCOREMASK (n_lab = 0) ON SALMONELLA 10 + E. COLI + K. PNEUMONIAE
-    # =========================================================================
     print("\n=== PHAN 1: EvoCoreMask khong giam sat (n_lab = 0, p_core=0.80, cos_horiz=0.985) ===", flush=True)
-    # Fit Salmonella full models once per drug
     sal_models_150 = {}
     sal_models_35 = {}
     for ab in drugs:
@@ -297,6 +275,7 @@ def main():
         Xtr_362 = X362_df.loc[g.genome_id].values
         sv_all = g.serovar.values
 
+        # huấn luyện và khớp tham số mô hình cho phần fit sal
         def _fit_sal(E_mat, tau_v):
             tr_i = np.flatnonzero(Xtr_362.sum(axis=0) > 0)
             A_full, inv_full, _ = HM.fit_homology_operator_esm2(E_mat, tr_i, tau=tau_v)
@@ -329,8 +308,6 @@ def main():
         sal_models_150[ab] = _fit_sal(E150_r, 0.85)
         sal_models_35[ab] = _fit_sal(E35_r, 0.85)
 
-    # Compute unlabeled species-level EvoCoreMask ONCE per target species (purely unsupervised!)
-    # Note: tr_prot_idx for mask uses Salmonella cohort proteins present in training (tr_prots_99)
     tr_prots_99_idx = sal_meta.index[sal_meta.n_train_1677 >= 1].values
     target_gids_map = {
         "Salmonella_10": sorted(M_sal_moi.genome_id.unique()),
@@ -352,7 +329,6 @@ def main():
         print(f"  [EvoCoreMask {sp_nm:14s}] 150M masked={int(m150.sum()):2d} proteins, 35M masked={int(m35.sum()):2d}", flush=True)
 
     p1_rows = []
-    # Evaluate Raw vs EvoCoreMask on Salmonella_10 (per serovar x drug), E_coli, K_pneumoniae
     for sp_nm, df_eval, group_col, p1a_te, alB_te in [
         ("Salmonella_10", M_sal_moi, "nhom", p1a_sal, alB_sal),
         ("E_coli", M_cg[M_cg.species_tag == "E_coli"], "species_tag", p1a_cg, alB_cg),
@@ -404,9 +380,6 @@ def main():
     pd.DataFrame(p1_rows).to_csv(OUT / "hay_p1_coremask.csv", index=False)
     print(f"  [P1] Done ({time.time() - t_all:.1f}s)", flush=True)
 
-    # =========================================================================
-    # PHAN 2: FEW-SHOT ADAPTATION LEARNING CURVE (n_lab in {0, 20, 50, 100, 200}, 5 SEEDS)
-    # =========================================================================
     print("\n=== PHAN 2: Few-Shot Adaptation Curves (E. coli 6 drugs + K. pneumoniae 4 drugs, 5 splits) ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -436,7 +409,6 @@ def main():
 
             for sd in seeds:
                 rng = np.random.default_rng(1000 + sd * 37 + len(ab))
-                # Stratified 50/50 split on resistance label (guaranteeing clean held-out test set!)
                 idx_pos = np.flatnonzero(kh_all == 1)
                 idx_neg = np.flatnonzero(kh_all == 0)
                 rng.shuffle(idx_pos); rng.shuffle(idx_neg)
@@ -448,7 +420,6 @@ def main():
                 X_te_362 = X_all_362[test_idx]
                 j_te, k_te, kh_te = j_all[test_idx], kind_all[test_idx], kh_all[test_idx]
 
-                # Unsupervised EvoCoreMask computed STRICTLY on unlabeled pool_idx (0% test leakage G0c!)
                 mask_pool, _ = compute_evocore_mask(E150_r, tr_prots_99_idx, X_all_362[pool_idx], 0.85, 0.985, 0.80)
                 X_pool_salh = apply_masked_homology(X_all_362[pool_idx], fo["A"], fo["inv_d"], mask_pool)
                 X_te_salh = apply_masked_homology(X_te_362, fo["A"], fo["inv_d"], mask_pool)
@@ -457,7 +428,6 @@ def main():
                 P_pool_zs = HCA.predict_probs_from_eta(eta_pool_zs, fo["tp"], K_lv)
                 P_te_zs = HCA.predict_probs_from_eta(eta_te_zs, fo["tp"], K_lv)
 
-                # n_lab = 0 baseline: ZeroShot_CoreMask (w_prog_ess)
                 ev0 = HWC.eval_scheme_batch(
                     P_te_zs, eta_te_zs, muc, log2_S, j_te, k_te, kh_te, np.zeros_like(kh_te),
                     fo["diem1"], fo["diem2"],
@@ -472,18 +442,15 @@ def main():
                     phu=ev0["phu_mean"], rong=ev0["rong_mean"],
                 ))
 
-                # Nested stratified budgets n_lab in {20, 50, 100, 200}
                 for nb in budgets:
                     if nb > len(pool_idx):
                         continue
-                    # Stratified sample of size nb from pool_idx (preserving R rate!)
                     p_pos = [i for i in pool_idx if kh_all[i] == 1]
                     p_neg = [i for i in pool_idx if kh_all[i] == 0]
                     n_pos = int(round(nb * len(p_pos) / len(pool_idx)))
                     n_pos = max(min(n_pos, len(p_pos)), min(2, len(p_pos)))
                     n_neg = min(nb - n_pos, len(p_neg))
                     n_pos = min(nb - n_neg, len(p_pos))
-                    # Pool_idx was shuffled once per seed -> nested prefixes!
                     ad_idx = np.array(p_pos[:n_pos] + p_neg[:n_neg], dtype=int)
                     ad_pos_in_pool = {g_i: loc for loc, g_i in enumerate(pool_idx)}
                     ad_loc = np.array([ad_pos_in_pool[i] for i in ad_idx], dtype=int)
@@ -495,7 +462,6 @@ def main():
                     j_ad, k_ad, kh_ad = j_all[ad_idx], kind_all[ad_idx], kh_all[ad_idx]
                     w_ad = HAU_RUN.balanced_weights(kh_ad)
 
-                    # --- Method 1: Recalib_Only (frozen Salmonella model, target exact calibration) ---
                     cx_a = k_ad == 0
                     if cx_a.sum() >= 10:
                         d1_rec = O.khoi_duoi(P_ad_zs[cx_a], j_ad[cx_a])
@@ -511,7 +477,7 @@ def main():
                         phu=ev_rec["phu"], rong=ev_rec["rong"],
                     ))
 
-                    # --- Method 2: Thresh_Shift (refit scalar slope + K-1 thresholds on n_lab) ---
+                    # thực hiện xử lý cho hàm fp th
                     def _fp_th(tri, vai):
                         s_f, tp_f = fit_thresh_shift(eta_ad_zs[tri], j_ad[tri], k_ad[tri],
                                                      HAU_RUN.balanced_weights(kh_ad[tri]), K_lv)
@@ -529,7 +495,6 @@ def main():
                         phu=ev_th["phu"], rong=ev_th["rong"],
                     ))
 
-                    # Build target-specific novel-protein ESM2 homology block (ONLY proteins in X_ad_362 not in tr_sal_set!)
                     new_tr_i = np.array([i for i in np.flatnonzero(X_ad_362.sum(axis=0) > 0) if i not in tr_sal_set], dtype=int)
                     if len(new_tr_i) > 0:
                         A_new, inv_new, _ = HM.fit_homology_operator_esm2(E150_r, new_tr_i, tau=0.85)
@@ -544,7 +509,7 @@ def main():
                         beta_pr = fo["beta"].copy()
                         lam_ft = np.full(len(fo["beta"]), 2.0)
 
-                    # --- Method 3: Transfer_FineTune (Prior-Anchored ESM2 HomGraph) ---
+                    # thực hiện xử lý cho hàm fp ft
                     def _fp_ft(tri, vai):
                         be_f, tp_f = fit_prior_anchored_ordinal(
                             X_ad_ft[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]),
@@ -563,11 +528,11 @@ def main():
                         phu=ev_ft["phu"], rong=ev_ft["rong"],
                     ))
 
-                    # --- Method 4: Scratch_ESM2_HomGraph (NO Salmonella prior!) ---
                     ad_tr_i = np.flatnonzero(X_ad_362.sum(axis=0) > 0)
                     A_sc, inv_sc, _ = HM.fit_homology_operator_esm2(E150_r, ad_tr_i, tau=0.85)
                     X_ad_sc = HM.apply_homology_max_pool(X_ad_362, A_sc, inv_sc)
                     X_te_sc = HM.apply_homology_max_pool(X_te_362, A_sc, inv_sc)
+                    # thực hiện xử lý cho hàm fp sc
                     def _fp_sc(tri, vai):
                         be_f, tp_f = HAU_RUN.fit_linear_ordinal(
                             X_ad_sc[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv, lam=1.0)
@@ -585,9 +550,9 @@ def main():
                         phu=ev_sc["phu"], rong=ev_sc["rong"],
                     ))
 
-                    # --- Method 5: Scratch_LinRaw (discrete raw proteins, NO ESM-2, NO Salmonella prior!) ---
                     X_ad_lr = X_ad_362[:, ad_tr_i]
                     X_te_lr = X_te_362[:, ad_tr_i]
+                    # thực hiện xử lý cho hàm fp lr
                     def _fp_lr(tri, vai):
                         be_f, tp_f = HAU_RUN.fit_linear_ordinal(
                             X_ad_lr[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv, lam=1.0)

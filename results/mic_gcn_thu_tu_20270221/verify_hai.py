@@ -1,13 +1,3 @@
-"""Dot HAI: tinh lai DOC LAP moi con so bao cao, in TAT CA KHOP khi moi so khop.
-
-Doc lap nghia la: KHONG goi mo_hinh_thu_tu, chay_hi, chay_ho, conformal_trong_so, mo_hinh_tang_cuong,
-hai_mo_hinh hay cham_hai de tinh lai. Chi dung du lieu tho (qua chay_hc.load, la buoc doc tep) va
-cac du doan da luu tung bo gen (theta va eta cua moi lan khop, trong hai_du_doan_phan*.npz). Moi
-cong thuc (hop ly co kiem duyet, ma tran xac suat, diem lech, phan vi conformal, phan vi co trong so,
-can tren, ti so mat do, gop theo thuoc, cham du doan) duoc viet lai o day.
-
-  /c/Python313/python.exe results/mic_gcn_thu_tu_20270221/verify_hai.py
-"""
 from pathlib import Path
 import hashlib
 import json
@@ -23,7 +13,7 @@ from sklearn.model_selection import StratifiedKFold
 D = Path(__file__).resolve().parent
 ROOT = D.parents[1]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                     # noqa: E402  (chi de doc du lieu tho)
+import chay_hc as H
 
 NHANH = ["lin", "mlp", "gcn", "xao", "don"]
 HOC = ["mlp", "gcn", "xao", "don"]
@@ -32,9 +22,11 @@ LOI, SO_KIEM = [], [0]
 S_nhan_dung = {}
 
 
+# kiểm tra một điều kiện xác thực và ghi nhận kết quả khớp hay lệch
 def kiem(ten, duoc, can, tol=1e-9):
     SO_KIEM[0] += 1
 
+    # thực hiện xử lý cho hàm bang
     def bang(a, b):
         if isinstance(a, (list, tuple)):
             return len(a) == len(b) and all(bang(x, y) for x, y in zip(a, b))
@@ -58,8 +50,7 @@ def kiem(ten, duoc, can, tol=1e-9):
         LOI.append(f"{ten}: tinh lai {duoc!r}, bao cao {can!r}")
 
 
-# ------------------------------------------------------------------ cong thuc viet lai
-
+# thực hiện xử lý cho hàm xac suat
 def xac_suat(theta, eta):
     z = np.clip(theta[None, :] - eta[:, None], -30, 30)
     C = 1.0 / (1.0 + np.exp(-z))
@@ -69,6 +60,7 @@ def xac_suat(theta, eta):
     return P / P.sum(axis=1, keepdims=True)
 
 
+# in báo cáo tóm tắt cho phần log hop ly
 def log_hop_ly(theta, eta, j, kind):
     z = np.clip(theta[None, :] - eta[:, None], -30, 30)
     C = 1.0 / (1.0 + np.exp(-z))
@@ -79,21 +71,25 @@ def log_hop_ly(theta, eta, j, kind):
     return float(np.mean(np.log(np.maximum(p, 1e-12))))
 
 
+# thực hiện xử lý cho hàm khoi khoang
 def khoi_khoang(P, j, kind):
     C = np.cumsum(P, axis=1)[np.arange(len(j)), j]
     return np.select([kind == 1, kind == 2], [C, 1.0 - C], P[np.arange(len(j)), j])
 
 
+# thực hiện xử lý cho hàm duoi muc
 def duoi_muc(P):
     C = np.cumsum(P, axis=1)
     return np.concatenate([np.zeros((len(P), 1)), C[:, :-1]], axis=1)
 
 
+# thực hiện xử lý cho hàm phan vi conformal
 def phan_vi_conformal(s):
     n = len(s)
     return float(np.quantile(s, min(1.0, np.ceil((n + 1) * (1 - ALPHA)) / n), method="higher"))
 
 
+# thực hiện xử lý cho hàm phan vi trong so
 def phan_vi_trong_so(s, w, w_te):
     o = np.argsort(s, kind="mergesort")
     ss, ww = np.asarray(s)[o], np.asarray(w)[o]
@@ -104,10 +100,12 @@ def phan_vi_trong_so(s, w, w_te):
     return np.inf if k >= len(ss) else float(ss[k])
 
 
+# thực hiện xử lý cho hàm can tren muc
 def can_tren_muc(P, q):
     return (duoi_muc(P) <= q + 1e-12).sum(axis=1) - 1
 
 
+# thực hiện xử lý cho hàm ti so
 def ti_so(Xa, Xb):
     Z = np.vstack([Xa, Xb])
     y = np.r_[np.zeros(len(Xa)), np.ones(len(Xb))]
@@ -122,8 +120,7 @@ def ti_so(Xa, Xb):
     return r[:len(Xa)], r[len(Xa):]
 
 
-# ------------------------------------------------------------------ phan 1: tung o, tu du doan da luu
-
+# tính toán giá trị cho phần tinh lai o
 def tinh_lai_o(thuoc=None, thu_muc=None):
     thu_muc = thu_muc or D
     lab, _, X, sv = H.load()
@@ -242,8 +239,7 @@ def tinh_lai_o(thuoc=None, thu_muc=None):
     return pd.DataFrame(rows)
 
 
-# ------------------------------------------------------------------ phan 2: gop va cham, tu bang o
-
+# thực hiện xử lý cho hàm gop va cham
 def gop_va_cham(F, A):
     S = {}
     S["so_o"] = len(F)
@@ -259,6 +255,7 @@ def gop_va_cham(F, A):
                 S["G0_lech_ll"] = float(np.nanmax(np.abs(x - z)))
     S["G0"] = bool(ok and lech < 1e-6)
 
+    # thực hiện xử lý cho hàm tt
     def tt(c, w, m=None):
         g = F if m is None else F[m]
         g = g[g[c].notna() & g[w].notna()]
@@ -267,10 +264,12 @@ def gop_va_cham(F, A):
             s[a] = float((h[c] * h[w]).sum() / h[w].sum())
         return pd.Series(s, dtype=float)
 
+    # thực hiện xử lý cho hàm gp
     def gp(c, w):
         g = F[F[c].notna() & F[w].notna()]
         return float((g[c] * g[w]).sum() / g[w].sum()) if len(g) else float("nan")
 
+    # thực hiện xử lý cho hàm bo
     def bo(a, b, w=False):
         c = ["vd1w_", "vd2w_"] if w else ["vd1_", "vd2_"]
         m = np.ones(len(F), bool)
@@ -279,17 +278,18 @@ def gop_va_cham(F, A):
                 m &= ~(F[f"{x}{n}"].to_numpy(float) > 0.5)
         return pd.Series(m, index=F.index)
 
-    # tham chieu HAB, viet lai
     vA = np.zeros(len(A), bool)
     for c in A.columns:
         if c.startswith(("vd1_", "vd2_")):
             vA |= A[c].to_numpy(float) > 0.5
     GA = A[~vA]
 
+    # thực hiện xử lý cho hàm gpa
     def gpa(c, w):
         g = A[A[c].notna()]
         return float((g[c] * g[w]).sum() / g[w].sum())
 
+    # thực hiện xử lý cho hàm tta
     def tta(c, w):
         g = GA[GA[c].notna()]
         return pd.Series({a: float((h[c] * h[w]).sum() / h[w].sum()) for a, h in g.groupby("thuoc")})
@@ -361,12 +361,12 @@ def gop_va_cham(F, A):
     S["hinh5_doc"], S["hinh5_chan"] = float(b5), float(a5)
     for n in HOC:
         S[f"{n}.hinh5_du_bao"] = float(b5 * KQ[n]["ti_so_rong"] + a5)
-    # cham
     g, mm = KQ["gcn"], KQ["mlp"]
     kq = {}
     if not S["G0"]:
         kq = {f"HAI{i}": "khong_phai_phep_thu" for i in range(1, 11)}
     else:
+        # thực hiện xử lý cho hàm c
         def c(ma, co, dat):
             kq[ma] = "khong_phai_phep_thu" if not co else ("dat" if dat else "truot")
         c("HAI1", g["so_thuoc"] >= 8, g["dem_ll"] < 6)
@@ -394,13 +394,13 @@ def gop_va_cham(F, A):
     return S
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     F = pd.read_csv(D / "hai_theo_o.csv")
     A = pd.read_csv(ROOT / "results/mic_tang_cuong_20270216/hab_theo_o.csv")
 
-    # 0. ham hop ly torch van khop ban numpy (tinh lai tren tham so ngau nhien)
-    import hai_mo_hinh as HM                            # chi de kiem chinh ham torch
+    import hai_mo_hinh as HM
     rng = np.random.default_rng(7)
     lm = 0.0
     for _ in range(10):
@@ -411,10 +411,8 @@ def main():
         lm = max(lm, abs(log_hop_ly(th, Xr @ be, j, kd) - HM.loglik_torch(th, be, Xr, j, kd)))
     kiem("ham hop ly torch khop ban viet lai", lm, 0.0, 1e-6)
 
-    # 1. tung o
     R = tinh_lai_o()
     kiem("so o va thu tu o", [list(R.thuoc), list(R.cham)], [list(F.thuoc), list(F.cham)])
-    # nhan dung: so voi tep mo ta, roi gop
     global S_nhan_dung
     S_nhan_dung = {}
     ND = pd.read_csv(D / "hai_nhan_dung_theo_o.csv")
@@ -442,7 +440,6 @@ def main():
         so_cot += 1
     print(f"phan 1: tinh lai {len(R)} o x {so_cot} cot tu du doan da luu")
 
-    # 2. gop va cham
     S = gop_va_cham(F, A)
     B = json.loads((D / "hai_so_bao_cao.json").read_text(encoding="utf-8"))
     for k, v in B.items():
@@ -452,7 +449,6 @@ def main():
         kiem(f"so bao cao {k}", S[k], v, 1e-9)
     print(f"phan 2: so {len(B)} con so bao cao voi ban tinh lai")
 
-    # 3. chon lam tu bang chinh
     C = pd.concat([pd.read_csv(p) for p in sorted(D.glob("hai_chinh_phan*.csv"))], ignore_index=True)
     C["lln"] = C.ll * C.n_te
     G = C.groupby(["nhanh", "lam"]).apply(lambda d: d.lln.sum() / d.n_te.sum(), include_groups=False)
@@ -463,7 +459,6 @@ def main():
     J = json.loads((D / "hai_lam_chot.json").read_text(encoding="utf-8"))
     kiem("lam chot tu bang chinh", chon, J["lam"])
 
-    # 4. so cai
     L = pd.read_csv(D / "ledger_rows.csv", dtype=str)
     kiem("cot so cai", list(L.columns),
          ["round", "pred_id", "night", "confidence", "outcome", "prereg_file", "outcome_source", "note"])
@@ -474,7 +469,6 @@ def main():
     tin = {m.group(1): m.group(2) for m in re.finditer(r"\*\*(HAI\d+)\*\* \(tin (\d+)\)", pre)}
     kiem("do tin so cai khop chot truoc", dict(zip(L.pred_id, L.confidence)), tin)
 
-    # 4b. hai bang mo ta khong the viet lai doc lap (phai khop lai mang): CHAY LAI tat dinh roi so
     import tempfile
     import hai_hieu_ung
     import hai_hoi_tu
@@ -499,10 +493,10 @@ def main():
     thu = L.outcome != "khong_phai_phep_thu"
     du_bao_sai_thu = float((1 - L.c[thu] / 100).sum())
 
-    # 5. moi con so trong SUMMARY_VI.md phai co trong tap so tinh lai hoac trong danh sach hang
     tom = (D / "SUMMARY_VI.md").read_text(encoding="utf-8")
     tap = set()
 
+    # thực hiện xử lý cho hàm them
     def them(v):
         if isinstance(v, (bool, np.bool_, str)) or v is None:
             return
@@ -521,7 +515,6 @@ def main():
                 tap.add(f"{x:.{d}f}".replace(".", ","))
     for v in list(S.values()) + list(J["lam"].values()) + [J["ll_gop_tuyen_tinh"]]:
         them(v)
-    # bang theo thuoc: tinh lai tu bang o (da kiem tung o o phan 1), so voi tep, roi dua vao tap so
     TV = {}
     T = pd.read_csv(D / "hai_theo_thuoc.csv", index_col=0)
     for c in T.columns:
@@ -540,7 +533,7 @@ def main():
     for v in C.groupby(["nhanh", "lam", "thuoc"]).apply(
             lambda d: d.lln.sum() / d.n_te.sum(), include_groups=False).values:
         them(v)
-    for v in S_nhan_dung.values():                        # bo sot voi nhan dung, tinh lai o phan 1
+    for v in S_nhan_dung.values():
         them(v)
     them(du_bao_sai)
     them(du_bao_sai_thu)
@@ -556,7 +549,6 @@ def main():
         them(float(g.tb_lang_gieng.iloc[0] - g.tb_khong_lang_gieng.iloc[0]))
     HANG = set((D / "hang_so_tom_tat.txt").read_text(encoding="utf-8").split())
     so = re.findall(r"(?<![\w,.])-?\d+,\d+(?![\w,])", tom)
-    # doan tieng Anh trich dan (dong bat dau bang ">") dung dau cham thap phan
     for dong in tom.splitlines():
         if dong.lstrip().startswith(">"):
             so += [x.replace(".", ",") for x in re.findall(r"(?<![\w,.])-?\d+\.\d+(?!\w|\.\d)", dong)]
@@ -564,17 +556,19 @@ def main():
     kiem("so trong SUMMARY_VI.md deu tinh lai duoc", thieu, [])
     print(f"phan 5: {len(so)} con so thap phan trong SUMMARY_VI.md, {len(thieu)} khong tim thay")
 
-    # 5b. kiem THEO NGU CANH: dung lai tung dong bang va tung cau chua so tu ban tinh lai, doi co mat
+    # thực hiện xử lý cho hàm vn
     def vn(x, d=4, dau=True):
         s_ = f"{abs(x):.{d}f}".replace(".", ",")
         return ("\u2212" + s_) if (dau and x < 0) else s_
 
+    # thực hiện xử lý cho hàm en
     def en(x, d):
         return f"{x:.{d}f}"
     chu = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
     phang = re.sub(r"\s+", " ", tom.replace("> ", " "))
     HU = MO_TA["hai_hieu_ung.csv"]
 
+    # thực hiện xử lý cho hàm hu
     def hu(ab, nh, c="hieu_ung_co_che"):
         return float(HU[(HU.thuoc == ab) & (HU.nhanh == nh)][c].iloc[0])
     ten = {"amoxicillin/clavulanic acid": "amoxicillin/clavulanic"}
@@ -616,7 +610,7 @@ def main():
     for _, rr in L.iterrows():
         yc.append(f"| {rr.pred_id} | {rr.confidence} |")
         yc.append(f"| **{vi[rr.outcome]}** |")
-    g = lambda k: S[k]                                                        # noqa: E731
+    g = lambda k: S[k]
     xd = S["gcn_don.so_thuoc"] - S["gcn_don.dem"]
     T_ = TV
     cau = [

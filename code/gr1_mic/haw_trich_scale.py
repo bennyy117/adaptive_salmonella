@@ -1,10 +1,3 @@
-"""Buoc 0 dot HAW: trich xuat khong giam sat ESM-2 8M (esm2_t6_8M_UR50D, 320d)
-va ESM-2 150M (esm2_t30_150M_UR50D, 640d) cho 179 protein NDARO that VA 179 chuoi xao tron AA
-(cung seed MD5 voi HAU/HAV), luu kem SHA-256 provenance.
-
-Chi in phan bo cosine khong giam sat tren 99 protein huan luyen (khong nhin nhan hay 48 protein moi)
-truoc khi viet PREREGISTRATION_HAW.md.
-"""
 import hashlib
 import json
 import sys
@@ -18,13 +11,14 @@ from transformers import AutoModel, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hau_bpe as HB  # noqa: E402
+import hau_bpe as HB
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 OUT = ROOT / "results/mic_prog_scale_20270226"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# đọc tệp fasta thành từ điển ánh xạ mã protein sang chuỗi axit amin
 def read_fasta(path: Path):
     seqs = {}
     cur, buf = None, []
@@ -40,6 +34,7 @@ def read_fasta(path: Path):
     return seqs
 
 
+# trích xuất vector nhúng trung bình esm2 đóng băng cho danh sách protein
 @torch.no_grad()
 def encode_mean_esm2(accs, seq_dict, model_name, batch_size=8):
     print(f"Loading {model_name}...", flush=True)
@@ -62,7 +57,9 @@ def encode_mean_esm2(accs, seq_dict, model_name, batch_size=8):
     return means
 
 
+# in phân bố độ tương đồng cosine không giám sát trên tập protein huấn luyện
 def print_train99_cos(tag, E_real, E_shuf, tr_idx):
+    # tính phân bố độ tương đồng cosine tâm hóa trên các cặp protein
     def _cc(E):
         X = E[tr_idx].astype(np.float64)
         Xc = X - X.mean(axis=0, keepdims=True)
@@ -79,6 +76,7 @@ def print_train99_cos(tag, E_real, E_shuf, tr_idx):
         print(f"  thr>={thr:.2f}: real={(vr>=thr).sum():4d}  shuf={(vs>=thr).sum():4d}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()

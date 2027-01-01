@@ -1,18 +1,3 @@
-"""Kiem doc lap dot HAH. In TAT CA KHOP khi moi con so bao cao deu tinh lai duoc.
-
-Doc lap voi hah_cham.py o cho:
-  - lambda_hat tim bang QUET VET CAN qua moi ung vien (moi m hieu chuan, 0 va 1), kiem truc tiep bat
-    dang thuc (n/(n+1)) R_hat + 1/(n+1) <= alpha, khong dung cong thuc dong;
-  - nguong do phu tinh bang thong ke thu tu viet tay (chi so ceil(q (n-1)) tren mang da sap), khong
-    goi numpy.quantile;
-  - loi goi va be rong tinh lai tu ham phan phoi tich luy luu trong tep;
-  - moi con so tong hop tinh lai tu tung bo gen roi so voi hah_theo_o.csv, hah_tong.csv,
-    hah_theo_thuoc.csv, hah_cham.csv va cac con so trich trong SUMMARY_VI.md;
-  - khop lai hai mo hinh tu dau cho hai o de kiem chinh du doan tho;
-  - dem lai tap hieu chuan so voi phep dem kha thi.
-
-  /c/Python313/python.exe results/mic_kiem_soat_rui_ro_20270221/verify_hah.py
-"""
 from pathlib import Path
 import hashlib
 import math
@@ -29,6 +14,7 @@ TOL = 1e-12
 LOI = []
 
 
+# kiểm tra một điều kiện xác thực và ghi nhận kết quả khớp hay lệch
 def kiem(ten, a, b, tol=1e-9):
     ok = (isinstance(a, float) and isinstance(b, float) and np.isnan(a) and np.isnan(b)) or \
          (a == b if isinstance(a, (str, bool, np.bool_)) or isinstance(b, (str, bool, np.bool_))
@@ -38,20 +24,22 @@ def kiem(ten, a, b, tol=1e-9):
     return ok
 
 
+# thực hiện xử lý cho hàm ma
 def ma(col):
     return np.array([[float(x) for x in v.split(";")] for v in col])
 
 
+# thực hiện xử lý cho hàm lam quet
 def lam_quet(mR, n, a):
-    """Quet vet can: lambda nho nhat trong {0, 1, moi m} thoa bat dang thuc; khong co thi 1."""
     ung = np.unique(np.concatenate([[0.0, 1.0], mR]))
-    for lam in ung:                                     # tang dan
+    for lam in ung:
         dem = int(np.sum(mR > lam + TOL))
         if (n / (n + 1)) * (dem / n if n else 0.0) + 1.0 / (n + 1) <= a + 1e-12:
             return float(lam)
     return 1.0
 
 
+# thực hiện xử lý cho hàm q tay
 def q_tay(diem, a):
     d = np.sort(np.asarray(diem, dtype=float))
     n = len(d)
@@ -74,6 +62,7 @@ CHINH14 = ["nen", "khuyen_nghi", "phu_chia_10", "phu_chia_05", "phu_gop_10", "ph
            "crc_lop_chia_10", "crc_lop_chia_05", "crc_lop_gop_10", "crc_lop_gop_05"]
 
 
+# tính toán giá trị cho phần tinh lai
 def tinh_lai(duoi=""):
     meta = pd.read_csv(HERE / f"hah_luoi{duoi}.csv").set_index("thuoc")
     hc = pd.read_csv(HERE / f"hah_hieu_chuan{duoi}.csv", dtype=str, keep_default_na=False)
@@ -84,7 +73,7 @@ def tinh_lai(duoi=""):
     hc["m"] = hc.m.astype(float)
     te["rong_kn"] = te.rong_kn.astype(int)
     te["kn"] = te.chac_kn == "True"
-    rec = {}                                            # (thuoc, cham, nhanh) -> dict
+    rec = {}
     for (ab, cham), T in te.groupby(["thuoc", "cham"]):
         s = int(meta.loc[ab, "s"])
         y = T.y.values
@@ -117,7 +106,6 @@ def tinh_lai(duoi=""):
                 nR, c = len(mR), math.floor(a * (n + 1) - 1 + 1e-9)
             F = ma(col)
             K = F.shape[1]
-            # can tren theo dinh nghia: muc L lon nhat voi F(L-1) <= lam
             U = np.array([max(L for L in range(K) if (F[i, L - 1] if L else 0.0) <= lam + TOL)
                           for i in range(len(F))])
             goi = U <= s
@@ -128,6 +116,7 @@ def tinh_lai(duoi=""):
     return meta, hc, te, rec
 
 
+# thực hiện xử lý cho hàm gop
 def gop(rec, keys):
     d = [rec[k] for k in keys]
     nte = sum(x["n_te"] for x in d)
@@ -140,6 +129,7 @@ def gop(rec, keys):
                 chac=goi / nte if nte else np.nan, rong=rong / nte if nte else np.nan)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     meta, hc, te, rec = tinh_lai()
@@ -147,7 +137,6 @@ def main():
     O = [c for c in o_ds if all(rec[(c[0], c[1], n)]["co"] for n in CHINH14)]
     print(f"o: {len(o_ds)}, O_tat_ca: {len(O)}")
 
-    # --- 1. tung o, tung nhanh, so voi hah_theo_o.csv ---
     R = pd.read_csv(HERE / "hah_theo_o.csv")
     for _, r in R.iterrows():
         x = rec[(r.thuoc, r.cham, r.nhanh)]
@@ -161,10 +150,10 @@ def main():
             kiem(f"kha_thi {r.thuoc}/{r.cham}/{r.nhanh}", bool(x["kha_thi"]), str(r.kha_thi) == "True")
     print(f"1. tung o: {len(R)} dong da so")
 
+    # thực hiện xử lý cho hàm kha
     def kha(ten):
         return [c for c in O if rec[(c[0], c[1], ten)]["kha_thi"]]
 
-    # --- 2. bang tong ---
     TG = pd.read_csv(HERE / "hah_tong.csv")
     base, kn = gop(rec, [(a, b, "nen") for a, b in O]), gop(rec, [(a, b, "khuyen_nghi") for a, b in O])
     for _, r in TG.iterrows():
@@ -183,7 +172,6 @@ def main():
             kiem(f"tong {r.nhanh}/{r.tap_o}/{c}", float(v), float(r[c]))
     print(f"2. bang tong: {len(TG)} dong da so")
 
-    # --- 3. theo thuoc ---
     TT_ = pd.read_csv(HERE / "hah_theo_thuoc.csv")
     for _, r in TT_.iterrows():
         tap = O if r.tap_o == "O_tat_ca" else kha(r.nhanh)
@@ -193,7 +181,6 @@ def main():
             kiem(f"thuoc {r.thuoc}/{r.nhanh}/{r.tap_o}/{c}", float(g[c]), float(r[c]))
     print(f"3. theo thuoc: {len(TT_)} dong da so")
 
-    # --- 4. cham du doan ---
     CH = pd.read_csv(HERE / "hah_cham.csv").set_index("pred_id")
     kq = {}
     a1 = gop(rec, [(a, b, "crc_bien_chia_10") for a, b in O])
@@ -254,7 +241,6 @@ def main():
         kiem(f"cham {pid}", v, CH.loc[pid, "outcome"])
     print(f"4. cham: {kq}")
 
-    # --- 5. so cai ---
     L = pd.read_csv(HERE / "ledger_rows.csv", dtype=str)
     kiem("cot so cai", ",".join(L.columns),
          "round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note")
@@ -265,7 +251,6 @@ def main():
     kiem("so dong so cai", len(L), len(kq), 0)
     print(f"5. so cai: {len(L)} dong")
 
-    # --- 6. D1: khuyen_nghi so voi HAE ---
     hae = pd.read_csv(ROOT / "results/mic_co_che_bo_sot_20270219/hae_theo_ca.csv", dtype=str)
     hae = hae[hae.nhanh == "co_trong_so"]
     mg = hae.merge(te[["thuoc", "cham", "genome", "chac_kn", "y"]], on=["thuoc", "cham", "genome"])
@@ -274,7 +259,6 @@ def main():
     kiem("D1 lech nhan", int((mg.khang.astype(int) != mg.y).sum()), 0, 0)
     print(f"6. D1: {len(mg)} quan sat, lech {int((mg.goi_chac_nhay != mg.chac_kn).sum())}")
 
-    # --- 7. tap hieu chuan so voi phep dem kha thi ---
     KT = pd.read_csv(HERE / "kha_thi_hah.csv")
     KT = KT[(KT.nhan == "quy_uoc") & KT.o_hop_le]
     for _, r in KT.iterrows():
@@ -286,11 +270,10 @@ def main():
              int(r.gop_hc_R), 0)
     print(f"7. kha thi: {len(KT)} o da so")
 
-    # --- 8. khop lai tu dau hai o ---
-    import chay_hc as H                                  # noqa: E402
-    import chay_hi as I                                  # noqa: E402
-    import mo_hinh_thu_tu as TT                          # noqa: E402
-    import mo_hinh_thu_tu_w as TW                        # noqa: E402
+    import chay_hc as H
+    import chay_hi as I
+    import mo_hinh_thu_tu as TT
+    import mo_hinh_thu_tu_w as TW
     lab, _, X, sv = H.load()
     lab = lab[lab.genome_id.isin(X.index)].copy()
     lab["serovar"] = lab.genome_id.map(sv)
@@ -319,7 +302,6 @@ def main():
             kiem(f"refit {ab}/{cham}/{ten} lech lon nhat {d:.2e}", d <= 1e-9, True)
             print(f"8. khop lai {ab}/{cham}/{ten}: lech lon nhat {d:.2e}")
 
-    # dem nhan tu du lieu tho: ca "> v" ma 2v = R, tuc khang theo CLSI ma quy uoc goi la khong
     dem_nhan = {}
     for ab in ["sulfisoxazole", "cefoxitin"]:
         g = lab[lab.antibiotic == ab].drop_duplicates("genome_id")
@@ -330,7 +312,7 @@ def main():
         dem_nhan[(ab, "kiem_duyet")] = int(((g.t.values >= r_) | (phai & (g.t.values + 1 >= r_))).sum())
     print(f"8b. nhan: {dem_nhan}")
 
-    # --- 8c. rui ro hieu chuan so voi thu (hah_hieu_chuan_so_thu.csv) ---
+    # thực hiện xử lý cho hàm hc thu
     def hc_thu(ten, ab):
         sd = "gop" if "_gop_" in ten else "chia"
         tap = [c for c in kha(ten) if c[0] == ab]
@@ -350,7 +332,6 @@ def main():
             kiem(f"hc_thu {r.nhanh}/{r.thuoc}/{c}", float(x[c]), float(r[c]))
     print(f"8c. hieu chuan so voi thu: {len(HT)} dong da so")
 
-    # --- 8d. phan tich phu, nhan ton trong kiem duyet (hah_phu_kiem_duyet.csv) ---
     _, _, _, rec2 = tinh_lai("_kiem_duyet")
     o2 = sorted({(k[0], k[1]) for k in rec2})
     O2 = [c for c in o2 if all(rec2[(c[0], c[1], n)]["co"] for n in CHINH14)]
@@ -369,7 +350,6 @@ def main():
             kiem(f"phu {r.thuoc}/{r.nhanh}/{c}", float(v), float(r[c]))
     print(f"8d. phan tich phu: {len(P2)} dong da so, {len(O2)} o")
 
-    # --- 9. con so trich trong SUMMARY_VI.md ---
     dn = {ab: gop(rec, [(a, b, "nen") for a, b in O if a == ab]) for ab in sorted({c[0] for c in O})}
     d3 = float(np.mean([v["vme"] for v in dn.values() if v["n_te_R"] >= 5]))
     p = HERE / "so_trich_tom_tat.csv"

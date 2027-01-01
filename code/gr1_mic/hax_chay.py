@@ -1,8 +1,3 @@
-"""Chay toan bo dot HAX: Kiem dinh ngoai mu XUYEN CHI & XUYEN PHONG THI NGHIEM
-(Salmonella 8 serovar -> Escherichia coli 600 bo gen & Klebsiella pneumoniae 600 bo gen, 0% huan luyen lai).
-
-Chot truoc tai results/mic_cross_genus_20270227/PREREGISTRATION_HAX.md.
-"""
 import json
 import sys
 import time
@@ -15,20 +10,20 @@ from sklearn.metrics import roc_auc_score
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import bo_du_doan_mic as BD                              # noqa: E402
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_chay as HAV_RUN                               # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import mo_hinh_thu_tu as TT                              # noqa: E402
+import bo_du_doan_mic as BD
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_chay as HAV_RUN
+import hav_models as HM
+import haw_conformal as HWC
+import mo_hinh_thu_tu as TT
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAV = ROOT / "results/mic_esm2_homgraph_20270225"
@@ -38,8 +33,8 @@ HAL = ROOT / "results/mic_ghep_ngoai_20270222"
 OUT = ROOT / "results/mic_cross_genus_20270227"
 
 
+# ma tran nhi phan (ngenomes, 362) cho ca salmonella train lan e
 def build_combined_protein_matrix(sp_sal, sp_cg, sal_gids, cg_gids, all_accs):
-    """Ma tran nhi phan (n_genomes, 362) cho ca Salmonella train lan E. coli + K. pneumoniae."""
     acc_idx = {a: i for i, a in enumerate(all_accs)}
     gids_all = sorted(set(sal_gids) | set(cg_gids))
     gid_idx = {g: i for i, g in enumerate(gids_all)}
@@ -52,11 +47,11 @@ def build_combined_protein_matrix(sp_sal, sp_cg, sal_gids, cg_gids, all_accs):
     return pd.DataFrame(M, index=gids_all, columns=all_accs)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === 1. NAP DU LIEU HUAN LUYEN SALMONELLA (8 SEROVAR, 1.677 BO GEN) ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -66,7 +61,6 @@ def main():
     sal_seqs = HAU_RUN.read_fasta(HAU / "ndaro_179_proteins.fasta")
     smi_df = pd.read_csv(HAU / "drug_smiles.csv")
 
-    # === 2. NAP DU LIEU KIEM DINH XUYEN CHI (E. COLI + K. PNEUMONIAE, LOAI DISK DIFFUSION!) ===
     M_raw = pd.read_csv(OUT / "hax_mic_sach.csv", dtype={"genome_id": str})
     M_cg = M_raw[M_raw.laboratory_typing_method.fillna("") != "Disk diffusion"].copy().reset_index(drop=True)
     p1a_cg = pd.read_csv(OUT / "hax_dac_trung_P1a.csv", dtype={"genome_id": str}).set_index("genome_id")
@@ -75,7 +69,6 @@ def main():
     new_meta = pd.read_csv(OUT / "hax_new_proteins_meta.csv")
     new_seqs = HAU_RUN.read_fasta(OUT / "hax_new_proteins.fasta")
 
-    # === CONG G0a / G0b: KHONG RO RI & DU LIEU SACH ===
     cg_gids = sorted(M_cg.genome_id.unique())
     assert len(set(sal_gids) & set(cg_gids)) == 0, "Genome overlap between Salmonella and Cross-Genus!"
     sal_accs = sal_meta.source_id.tolist()
@@ -87,7 +80,6 @@ def main():
     print(f"[G0a/G0b PASS] sal_gids={len(sal_gids)}, cg_gids={len(cg_gids)} (0 overlap); "
           f"sal_prots={len(sal_accs)}, new_prots={len(new_accs)} (0 overlap); M_cg={len(M_cg)} clean dilution obs", flush=True)
 
-    # Combine protein embeddings: 179 Salmonella + 183 Brand-New Cross-Genus = 362 proteins
     all_accs = sal_accs + new_accs
     all_seqs = [sal_seqs[a] for a in sal_accs] + [new_seqs[a] for a in new_accs]
     E35_r = np.vstack([np.load(HAV / "esm2_mean_real.npy"), np.load(OUT / "hax_new_esm2_35m_real.npy")])
@@ -111,9 +103,6 @@ def main():
         drug_grids[ab] = muc
         coh_by_drug[ab] = (g, muc, j, kind, khang)
 
-    # =========================================================================
-    # PHAN 1: ZERO-SHOT XUYEN CHI TREN 183 PROTEIN HOAN TOAN MOI (1.281 CAP, 64 NHAN QUA)
-    # =========================================================================
     print("\n=== PHAN 1: Zero-Shot Xuyen Chi tren 183 protein moi (huan luyen thuan tren Salmonella) ===", flush=True)
     all_drug_names = smi_df.drug.tolist()
     study_drug_idx = [all_drug_names.index(ab) for ab in drugs]
@@ -131,7 +120,6 @@ def main():
             j=j, kind=kind, w=HAU_RUN.balanced_weights(khang), K_levels=len(muc),
         ))
 
-    # Residue PCA fit STRICTLY on Salmonella tr_prots_99_accs (0% cross-genus leakage!)
     sal_res_r = np.load(HAV / "esm2_res_real.npz")
     new_res_r = np.load(OUT / "hax_new_esm2_35m_res_real.npz")
     res_all_r = {a: sal_res_r[a] for a in sal_accs}
@@ -192,12 +180,11 @@ def main():
     pd.DataFrame(zs_rows).to_csv(OUT / "hax_p1_zeroshot_183.csv", index=False)
     pd.DataFrame(zs_score_rows).to_csv(OUT / "hax_p1_protein_scores_183.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2: DU DOAN MIC & CONFORMAL XUYEN CHI (E. COLI + K. PNEUMONIAE, 0% RETRAIN)
-    # =========================================================================
     print("\n=== PHAN 2: Kiem dinh ngoai mu Xuyen chi (E. coli 2.944 obs + K. pneumoniae 2.400 obs) ===", flush=True)
 
+    # huấn luyện và khớp tham số mô hình cho phần fit sal hom
     def fit_sal_hom(mode, E_mat, E_shuf, tau_spec, X_tr_362, j_tr, k_tr, kh_tr, sv_tr, K_lv):
+        # thực hiện xử lý cho hàm xform
         def _xform(Xtr_sub, Xev_list):
             tr_i = np.flatnonzero(Xtr_sub.sum(axis=0) > 0)
             if mode == "raw":
@@ -259,20 +246,17 @@ def main():
         Xtr_362 = X362_df.loc[g.genome_id].values
         sv_all = g.serovar.values
 
-        # Fit HAT_A on Salmonella
         mA = BD.BoDuDoanMIC(alpha=HC.ALPHA, can_bang=True, cheo_dong=True, trong_so=True)
         mA.fit(Xtr_30, g.t.values, g.sign.values, g.serovar.values, khang=khang_all)
         eta_hc_A = mA.X_hc_ @ mA.beta_
         _, _, P_hc_A = TT.predict_grid(mA.theta_, mA.beta_, mA.X_hc_, mA.muc_)
 
-        # Fit all 362-protein models strictly on Salmonella
         fitted = {}
         for mname, mkind, E_m, E_s, tau_s, _ in model_specs:
             if mkind == "hat_a":
                 continue
             fitted[mname] = fit_sal_hom(mkind, E_m, E_s, tau_s, Xtr_362, j_all, kind_all, khang_all, sv_all, K_lv)
 
-        # Evaluate blindly on E. coli and K. pneumoniae
         sub_ab = M_cg[M_cg.antibiotic == ab]
         for sp_tag, gsp in sub_ab.groupby("species_tag"):
             gids = gsp.genome_id.values
@@ -330,7 +314,6 @@ def main():
     pd.DataFrame(batch_rows).to_csv(OUT / "hax_p2_batches.csv", index=False)
     pd.concat(genome_rows, ignore_index=True).to_csv(OUT / "hax_p2_genomes.csv", index=False)
 
-    # Save diagnostic: top ESM-2 150M Salmonella neighbors for key brand-new E. coli / K. pneumo proteins!
     tr_i = tr_prots_99_idx
     mu = E150_r[tr_i].mean(axis=0, keepdims=True)
     Ec = E150_r - mu

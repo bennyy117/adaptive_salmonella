@@ -23,4 +23,21 @@ results/mic_cross_genus_20270227/hax_new_esm2_35m_res_real.npz
 results/mic_chrom_mut_20270306/
 results/mic_chromosomal_mut_20270306/
 
+# Local study notes, redundant archive zip, and LaTeX intermediate build artifacts
+results/ban_thao_3_unimic/HOC_BAI_UNIMIC_VI.html
+submission_final_unimic/*.zip
+submission_final_unimic/report_latex/main.pdf
+submission_final_unimic/report_latex/*.aux
+submission_final_unimic/report_latex/*.log
+submission_final_unimic/report_latex/*.bbl
+submission_final_unimic/report_latex/*.blg
+submission_final_unimic/report_latex/*.toc
+submission_final_unimic/report_latex/*.lof
+submission_final_unimic/report_latex/*.lot
+submission_final_unimic/report_latex/*.out
+submission_final_unimic/report_latex/*.glo
+submission_final_unimic/report_latex/*.run.xml
+submission_final_unimic/report_latex/*-blx.bib
+
+
 

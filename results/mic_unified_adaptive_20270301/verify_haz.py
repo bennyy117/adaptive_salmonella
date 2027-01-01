@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAZ tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -19,6 +18,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -28,6 +28,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     g0b = HAZ_RUN.check_g0b_gradients_haz()
@@ -47,6 +48,7 @@ def main():
     check("No NaN in p23 ll/phu/rong", not (p23.ll.isna().any() or p23.phu.isna().any() or p23.rong.isna().any()), "")
     check("No NaN in p4 ll/phu/rong", not (p4.ll.isna().any() or p4.phu.isna().any() or p4.rong.isna().any()), "")
 
+    # thực hiện xử lý cho hàm agg1
     def _agg1(sp, arm):
         g = p1[(p1.species == sp) & (p1.arm == arm)]
         c20 = g[g.n_cx >= 20]
@@ -71,6 +73,7 @@ def main():
         p23,
     ], ignore_index=True)
 
+    # thực hiện xử lý cho hàm agg2
     def _agg2(sp, nl, meth):
         g = comb[(comb.species == sp) & (comb.n_lab == nl) & (comb.method == meth)]
         return dict(
@@ -89,6 +92,7 @@ def main():
     kp_ng = float(sel50100[(sel50100.species == "K_pneumoniae") & (sel50100.thuoc != "gentamicin")].eff_lam.mean())
     kp_g = float(sel50100[(sel50100.species == "K_pneumoniae") & (sel50100.thuoc == "gentamicin")].eff_lam.mean())
 
+    # thực hiện xử lý cho hàm agg4
     def _agg4(meth):
         g = p4[p4.method == meth]
         dr = g.groupby(["species", "direction"]).apply(

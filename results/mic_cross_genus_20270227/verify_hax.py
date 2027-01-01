@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAX (xuyen chi E. coli & K. pneumoniae) tu tep CSV tho."""
 import json
 import sys
 from pathlib import Path
@@ -15,6 +14,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -24,6 +24,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     M_raw = pd.read_csv(OUT / "hax_mic_sach.csv", dtype={"genome_id": str})
@@ -35,7 +36,6 @@ def main():
     bat = pd.read_csv(OUT / "hax_p2_batches.csv")
     gen = pd.read_csv(OUT / "hax_p2_genomes.csv", dtype={"genome_id": str})
 
-    # 1. G0 integrity
     check("G0a: 0 protein overlap 179 vs 183", len(set(sal_meta.source_id) & set(new_meta.source_id)) == 0, "")
     check("G0b: all Lab Method & no Disk diffusion",
           (M_cg.evidence == "Laboratory Method").all() and (M_cg.laboratory_typing_method.fillna("") != "Disk diffusion").all(), "")
@@ -46,7 +46,6 @@ def main():
           (bat[bat.scheme == "w_prog_ess"].kish >= 0.15 - 1e-6).all(),
           float(bat[bat.scheme == "w_prog_ess"].kish.min()))
 
-    # 2. Independently recompute 183-protein cross-genus zero-shot AUROCs
     zs_re = {}
     for an, g in scores.groupby("arm"):
         check(f"{an}: 1281 unseen pairs, 64 causal", len(g) == 1281 and int(g.causal.sum()) == 64, len(g))
@@ -55,19 +54,19 @@ def main():
         rep_val = float(zs[zs.arm == an].zs_new183_auc.iloc[0])
         check(f"{an}: ZS183 AUROC matches", abs(auc - rep_val) < 1e-12, f"{auc} vs {rep_val}")
 
-    # 3. Independently verify batch totals match M_cg
     for (sp, mod, sch), g in bat.groupby(["species", "model", "scheme"]):
         exp_n = 2944 if sp == "E_coli" else 2400
         exp_r = 901 if sp == "E_coli" else 1580
         check(f"Totals ({sp}, {mod}, {sch})", int(g.n.sum()) == exp_n and int(g.n_R.sum()) == exp_r, "")
 
-    # 4. Independently recompute all 10 preregistered predictions HAX1..HAX10
+    # thực hiện xử lý cho hàm agg
     def _agg(sp, mod, sch):
         g = bat[(bat.species == sp) & (bat.model == mod) & (bat.scheme == sch)]
         c20 = g[g.n_cx >= 20]
         return dict(sot=int(g.n_sot.sum()), ghep_sot=int(g.n_ghep_sot.sum()),
                     phu=float(c20.phu_mean.mean()), chac=float(g.n_chac.sum() / g.n.sum()))
 
+    # thực hiện xử lý cho hàm c
     def _c(sp, ab, mod, sch):
         return bat[(bat.species == sp) & (bat.thuoc == ab) & (bat.model == mod) & (bat.scheme == sch)].iloc[0]
 

@@ -1,3 +1,0 @@
-drug,carrier_yet_susceptible,without_a_cephalosporinase,share_without_a_cephalosporinase,with_a_penicillinase,threshold,passes
-AXO,118,118,1.0,117,0.9,True
-FOX,120,117,0.975,118,0.9,True

@@ -1,22 +1,12 @@
-"""Cac mo hinh dot HAV voi dao ham giai tich chinh xac (kiem cong G0a < 1e-6):
-  1. MultiDrugBilinearOrdinal    : ESM2_Mean_ChemBERTa & ESM2_ShufSeq_ChemBERTa
-  2. MultiDrugResCrossAttnOrdinal: ESM2_ResCrossAttn & ESM2_ResCrossAttn_ShufSeq (tung vi tri AA)
-  3. NodeGateDualEmbGraphOrdinal : DualEmb + cong thang du rieng tung nut gamma_v khoi tao gan 0
-  4. HomologyGraphFeatures       : Do thi tuong dong trinh tu ESM-2 / 3-mer / ShufESM2 tren 179 protein
-"""
 import numpy as np
 from scipy.optimize import minimize
 
 from hau_cross_attn import _censored_nll_and_grad, _sigmoid, predict_probs_from_eta
 
 
-# =============================================================================
-# 1. MULTI-DRUG BILINEAR (ESM-2 MEAN x CHEMBERTA MEAN)
-# =============================================================================
-
 class MultiDrugBilinearOrdinal:
-    """s(d, p) = (u_d W_D) . (v_p W_P) / sqrt(h), eta_{i,d} = sum_{p in P_i} s(d, p)."""
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, d_drug: int, d_prot: int, h_dim: int = 12, lam: float = 1.0, seed: int = 42):
         self.d_drug = d_drug
         self.d_prot = d_prot
@@ -24,6 +14,7 @@ class MultiDrugBilinearOrdinal:
         self.lam = lam
         self.seed = seed
 
+    # tách vector tham số thành các ma trận trọng số và ngưỡng
     def _unpack(self, theta, n_th_list):
         i = 0
         sD = self.d_drug * self.h
@@ -35,12 +26,13 @@ class MultiDrugBilinearOrdinal:
             taus.append(theta[i:i + nt]); i += nt
         return WD, WP, taus
 
+    # tính giá trị hàm mất mát và đạo hàm giải tích
     def loss_and_grad(self, theta, U_drug, V_prot, datasets, n_th_list):
         WD, WP, taus = self._unpack(theta, n_th_list)
         inv_s = 1.0 / np.sqrt(self.h)
-        Q = U_drug @ WD                           # (D, h)
-        K = V_prot @ WP                           # (P, h)
-        S = (Q @ K.T) * inv_s                     # (D, P)
+        Q = U_drug @ WD
+        K = V_prot @ WP
+        S = (Q @ K.T) * inv_s
 
         total_nll = 0.0
         dS = np.zeros_like(S)
@@ -54,14 +46,15 @@ class MultiDrugBilinearOrdinal:
             dS[d] = ds["X_prot"].T @ d_eta_d
             d_taus.append(d_tp_d)
 
-        dQ = (dS @ K) * inv_s                     # (D, h)
-        dK = (dS.T @ Q) * inv_s                   # (P, h)
+        dQ = (dS @ K) * inv_s
+        dK = (dS.T @ Q) * inv_s
         dWD = U_drug.T @ dQ + self.lam * WD
         dWP = V_prot.T @ dK + self.lam * WP
         reg = 0.5 * self.lam * (float(np.sum(WD * WD)) + float(np.sum(WP * WP)))
         grad = np.concatenate([dWD.ravel(), dWP.ravel()] + d_taus)
         return total_nll + reg, grad
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, U_drug, V_prot, datasets, maxiter=300):
         n_th_list = [ds["K_levels"] - 1 for ds in datasets]
         rng = np.random.default_rng(self.seed)
@@ -84,25 +77,15 @@ class MultiDrugBilinearOrdinal:
         self.nit_ = int(res.nit)
         return self
 
+    # tính ma trận điểm tương tác giữa các cặp thuốc và protein
     def score_pairs(self, U_drug, V_prot):
         inv_s = 1.0 / np.sqrt(self.h)
         return ((U_drug @ self.WD_) @ (V_prot @ self.WP_).T) * inv_s
 
 
-# =============================================================================
-# 2. MULTI-DRUG PER-RESIDUE ESM-2 CROSS-ATTENTION (CHEMBERTA TOKENS -> ESM-2 RESIDUES)
-# =============================================================================
-
 class MultiDrugResCrossAttnOrdinal:
-    """Cross-Attention theo TUNG VI TRI AXIT AMIN tu nhung ngu canh ESM-2 va token ChemBERTa.
-      Q_d = U_d W_Q  (L_d, h)
-      K_p = H_p W_K  (L_p, h)
-      V_p = H_p W_V  (L_p, h)
-      alpha_{d,p}(a, b) = softmax_b( (Q_d[a] . K_p[b]) / sqrt(h) )
-      c_{d,p,a} = sum_b alpha_{d,p}(a, b) V_p[b]
-      s(d, p) = (1 / L_d) sum_a Q_d[a] . c_{d,p,a}
-    """
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, d_drug: int, d_prot: int, h_dim: int = 12, lam: float = 1.0, seed: int = 42):
         self.d_drug = d_drug
         self.d_prot = d_prot
@@ -110,6 +93,7 @@ class MultiDrugResCrossAttnOrdinal:
         self.lam = lam
         self.seed = seed
 
+    # tách vector tham số thành các ma trận trọng số và ngưỡng
     def _unpack(self, theta, n_th_list):
         i = 0
         sQ = self.d_drug * self.h
@@ -122,12 +106,13 @@ class MultiDrugResCrossAttnOrdinal:
             taus.append(theta[i:i + nt]); i += nt
         return WQ, WK, WV, taus
 
+    # lan truyền xuôi tính điểm tương tác thuốc và protein
     def _forward_scores(self, WQ, WK, WV, U_list, H_list, active_p_idx=None, need_cache=False):
         D = len(U_list)
         P = len(H_list)
         inv_s = 1.0 / np.sqrt(self.h)
-        Q_list = [U @ WQ for U in U_list]                     # list of (L_d, h)
-        Q_all = np.vstack(Q_list)                             # (L_d_tot, h)
+        Q_list = [U @ WQ for U in U_list]
+        Q_all = np.vstack(Q_list)
         d_slices = []
         off = 0
         for U in U_list:
@@ -143,20 +128,21 @@ class MultiDrugResCrossAttnOrdinal:
             Hp = H_list[p]
             if Hp.shape[0] == 0:
                 continue
-            Kp = Hp @ WK                                      # (L_p, h)
-            Vp = Hp @ WV                                      # (L_p, h)
-            logits = (Q_all @ Kp.T) * inv_s                   # (L_d_tot, L_p)
+            Kp = Hp @ WK
+            Vp = Hp @ WV
+            logits = (Q_all @ Kp.T) * inv_s
             logits -= logits.max(axis=1, keepdims=True)
             ex = np.exp(logits)
-            A = ex / ex.sum(axis=1, keepdims=True)            # (L_d_tot, L_p)
-            C = A @ Vp                                        # (L_d_tot, h)
-            dots = np.sum(Q_all * C, axis=1)                  # (L_d_tot,)
+            A = ex / ex.sum(axis=1, keepdims=True)
+            C = A @ Vp
+            dots = np.sum(Q_all * C, axis=1)
             for d, (s0, s1, inv_Ld) in enumerate(d_slices):
                 S[d, p] = float(dots[s0:s1].sum()) * inv_Ld
             if need_cache:
                 cache[p] = (Kp, Vp, A, C)
         return S, Q_all, d_slices, cache
 
+    # tính giá trị hàm mất mát và đạo hàm giải tích
     def loss_and_grad(self, theta, U_list, H_list, datasets, n_th_list, active_p_idx):
         WQ, WK, WV, taus = self._unpack(theta, n_th_list)
         S, Q_all, d_slices, cache = self._forward_scores(
@@ -187,20 +173,17 @@ class MultiDrugResCrossAttnOrdinal:
             if not np.any(g_col):
                 continue
             Kp, Vp, A, C = cache[p]
-            # Per-query-row scalar g_row[a] = dS[d(a), p] / L_{d(a)}
             g_row = np.empty((L_d_tot, 1), dtype=np.float64)
             for d, (s0, s1, inv_Ld) in enumerate(d_slices):
                 g_row[s0:s1, 0] = g_col[d] * inv_Ld
-            # Direct path: S = sum_a g_row[a] * (Q_all[a] . C[a])
             dQ_all += g_row * C
-            dC = g_row * Q_all                                # (L_d_tot, h)
-            # C = A @ Vp -> dVp = A.T @ dC, dA = dC @ Vp.T
-            dVp = A.T @ dC                                    # (L_p, h)
-            dA = dC @ Vp.T                                    # (L_d_tot, L_p)
+            dC = g_row * Q_all
+            dVp = A.T @ dC
+            dA = dC @ Vp.T
             dot_ad = np.sum(A * dA, axis=1, keepdims=True)
-            dLogits = A * (dA - dot_ad)                       # (L_d_tot, L_p)
+            dLogits = A * (dA - dot_ad)
             dQ_all += (dLogits @ Kp) * inv_s
-            dKp = (dLogits.T @ Q_all) * inv_s                 # (L_p, h)
+            dKp = (dLogits.T @ Q_all) * inv_s
 
             Hp = H_list[p]
             dWK += Hp.T @ dKp
@@ -216,9 +199,9 @@ class MultiDrugResCrossAttnOrdinal:
         grad = np.concatenate([dWQ.ravel(), dWK.ravel(), dWV.ravel()] + d_taus)
         return total_nll + reg, grad
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, U_list, H_list, datasets, maxiter=200):
         n_th_list = [ds["K_levels"] - 1 for ds in datasets]
-        # Only proteins present in at least one training observation participate (speed + G0b!)
         present = np.zeros(len(H_list), dtype=bool)
         for ds in datasets:
             present |= (ds["X_prot"].sum(axis=0) > 0)
@@ -246,10 +229,12 @@ class MultiDrugResCrossAttnOrdinal:
         self.nit_ = int(res.nit)
         return self
 
+    # tính ma trận điểm tương tác giữa các cặp thuốc và protein
     def score_pairs(self, U_list, H_list):
         S, _, _, _ = self._forward_scores(self.WQ_, self.WK_, self.WV_, U_list, H_list, None, False)
         return S
 
+    # tính bản đồ trọng số chú ý giữa token thuốc và từng axit amin
     def attention_map(self, U_d, H_p):
         inv_s = 1.0 / np.sqrt(self.h)
         Qd = U_d @ self.WQ_
@@ -258,22 +243,14 @@ class MultiDrugResCrossAttnOrdinal:
         logits = (Qd @ Kp.T) * inv_s
         logits -= logits.max(axis=1, keepdims=True)
         ex = np.exp(logits)
-        A = ex / ex.sum(axis=1, keepdims=True)                # (L_d, L_p)
+        A = ex / ex.sum(axis=1, keepdims=True)
         contrib = (A * (Qd @ Vp.T)) / U_d.shape[0]
         return A, contrib
 
 
-# =============================================================================
-# 3. PER-NODE GATED RESIDUAL DUAL-EMBEDDING GRAPH (FIXING floR SINGLE-GENE DILUTION)
-# =============================================================================
-
 class NodeGateDualEmbGraphOrdinal:
-    """Nang cap DualEmb_ResGCN cua dot HAU voi cong thang du RIENG TUNG NUT:
-      gamma_v = sigmoid(g_v), khoi tao g_v = g_init (-3.0 -> gamma_v ~ 0.047)
-      M(gamma) = diag(1 - gamma) + diag(gamma) @ A_off
-      Phat L2 keo g_v ve g_init de cac gene don doc khong bi hang xom plasmid pha loang.
-    """
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, N_nodes: int, D_prot: int, K_state: int = 8, H_dim: int = 16,
                  lam: float = 1.0, lam_gate: float = 0.5, g_init: float = -3.0, seed: int = 42):
         self.N = N_nodes
@@ -285,6 +262,7 @@ class NodeGateDualEmbGraphOrdinal:
         self.g_init = g_init
         self.seed = seed
 
+    # tách vector tham số thành các ma trận trọng số và ngưỡng
     def _unpack(self, theta, n_th):
         K, D, H, N = self.K, self.D, self.H, self.N
         i = 0
@@ -298,20 +276,22 @@ class NodeGateDualEmbGraphOrdinal:
         tau_p = theta[i:i + n_th]
         return e0, e1, W_st, W_pr, b, w_out, g_raw, tau_p
 
+    # thực hiện xử lý cho hàm forward unique
     def _forward_unique(self, X_u, Z_prot, A_off, params):
         e0, e1, W_st, W_pr, b, w_out, g_raw, _ = params
-        gamma = _sigmoid(g_raw)                               # (N,)
+        gamma = _sigmoid(g_raw)
         v0 = e0 @ W_st
         dv = (e1 - e0) @ W_st
-        base = (Z_prot @ W_pr) + v0[None, :]                  # (N, H)
-        F = base[None, :, :] + X_u[:, :, None] * dv[None, None, :]  # (U, N, H)
-        AF = np.einsum("ij,ujh->uih", A_off, F)               # (U, N, H)
+        base = (Z_prot @ W_pr) + v0[None, :]
+        F = base[None, :, :] + X_u[:, :, None] * dv[None, None, :]
+        AF = np.einsum("ij,ujh->uih", A_off, F)
         S = (1.0 - gamma)[None, :, None] * F + gamma[None, :, None] * AF + b[None, None, :]
         Y = np.tanh(S)
         inv_sN = 1.0 / np.sqrt(self.N)
         eta_u = np.einsum("unh,h->u", Y, w_out) * inv_sN
         return eta_u, F, AF, Y, gamma
 
+    # tính giá trị hàm mất mát và đạo hàm giải tích
     def loss_and_grad(self, theta, X_u, inv_idx, Z_prot, A_off, j, kind, w, K_levels):
         n_th = K_levels - 1
         params = self._unpack(theta, n_th)
@@ -329,11 +309,9 @@ class NodeGateDualEmbGraphOrdinal:
         G_S = ((d_eta_u * inv_sN)[:, None, None] * w_out[None, None, :]) * (1.0 - Y * Y)
         d_b = G_S.sum(axis=(0, 1))
 
-        # Backprop through S = (1-gamma)*F + gamma*(A_off @ F) + b
-        d_gamma = np.sum(G_S * (AF - F), axis=(0, 2))         # (N,)
+        d_gamma = np.sum(G_S * (AF - F), axis=(0, 2))
         d_g = d_gamma * gamma * (1.0 - gamma)
 
-        # G_F = (1-gamma)*G_S + A_off^T @ (gamma * G_S)
         G_F = (1.0 - gamma)[None, :, None] * G_S + np.einsum(
             "ji,ujh->uih", A_off, gamma[None, :, None] * G_S
         )
@@ -360,6 +338,7 @@ class NodeGateDualEmbGraphOrdinal:
         grad = np.concatenate([d_e0, d_e1, d_Wst.ravel(), d_Wpr.ravel(), d_b, d_wout, d_g, d_tp])
         return nll + reg, grad
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, X_train, Z_prot, A_off, j, kind, w, K_levels, maxiter=250):
         Xb = (X_train > 0).astype(np.float64)
         X_u, inv_idx = np.unique(Xb, axis=0, return_inverse=True)
@@ -392,42 +371,37 @@ class NodeGateDualEmbGraphOrdinal:
         self.converged_ = bool(res.success or res.nit >= 10)
         return self
 
+    # tính điểm rủi ro tuyến tính cho các mẫu đầu vào
     def predict_eta(self, X_test):
         Xb = (X_test > 0).astype(np.float64)
         X_u, inv_idx = np.unique(Xb, axis=0, return_inverse=True)
         eta_u, _, _, _, _ = self._forward_unique(X_u, self.Z_prot_, self.A_off_, self.params_)
         return eta_u[inv_idx]
 
+    # tính phân phối xác suất các mức mic cho các mẫu đầu vào
     def predict_probs(self, X_test):
         return predict_probs_from_eta(self.predict_eta(X_test), self.params_[7], self.K_levels_)
 
 
-# =============================================================================
-# 4. SEQUENCE-HOMOLOGY GRAPH AGGREGATION (ALL 179 PROTEINS -> TRAIN NODES, ZERO CATALOG)
-# =============================================================================
-
+# xây dựng toán tử đồ thị tương đồng protein từ nhúng esm2 trên tập huấn luyện
 def fit_homology_operator_esm2(E_all: np.ndarray, tr_prot_idx: np.ndarray, tau: float = 0.85):
-    """Xay toan tu do thi tuong dong ESM-2 (centered cosine fit THUAN tren tr_prot_idx).
-    Tra ve (A_hom [P_all, P_tr], deg_sqrt_inv [P_tr], n_train_edges).
-    """
     E = np.asarray(E_all, dtype=np.float64)
     mu = E[tr_prot_idx].mean(axis=0, keepdims=True)
     Ec = E - mu
     En = Ec / np.maximum(np.linalg.norm(Ec, axis=1, keepdims=True), 1e-12)
-    C = En @ En[tr_prot_idx].T                                # (P_all, P_tr)
+    C = En @ En[tr_prot_idx].T
     A = np.where(C >= tau, C, 0.0)
-    # Enforce exact 1.0 self-loop on every training node
     for col_i, p_i in enumerate(tr_prot_idx):
         A[p_i, col_i] = 1.0
-    A_tt = A[tr_prot_idx, :]                                  # (P_tr, P_tr)
+    A_tt = A[tr_prot_idx, :]
     deg = np.maximum(A_tt.sum(axis=1), 1.0)
     inv_sqrt_deg = 1.0 / np.sqrt(deg)
     n_edges = int(((A_tt > 0).sum() - len(tr_prot_idx)) // 2)
     return A, inv_sqrt_deg, n_edges
 
 
+# xây dựng toán tử đồ thị tương đồng protein từ đặc trưng 3-mer tf-idf
 def fit_homology_operator_kmer3(seqs_all, tr_prot_idx: np.ndarray, tau: float = 0.30):
-    """Xay toan tu do thi tuong dong 3-mer TF-IDF (fit THUAN tren tr_prot_idx)."""
     AA_SET = set("ACDEFGHIKLMNPQRSTVWY")
     clean = ["".join(c for c in s.strip().upper() if c in AA_SET) for s in seqs_all]
     vocab = {}
@@ -461,10 +435,8 @@ def fit_homology_operator_kmer3(seqs_all, tr_prot_idx: np.ndarray, tau: float = 
     return A, inv_sqrt_deg, n_edges
 
 
+# áp dụng phép gộp cực đại chuẩn hóa bậc trên đồ thị tương đồng protein
 def apply_homology_max_pool(X_bin_all: np.ndarray, A_hom: np.ndarray, inv_sqrt_deg: np.ndarray):
-    """Tinh X_tilde[i, v] = inv_sqrt_deg[v] * max_{u in P_i} A_hom[u, v].
-    Nhanh, vecto hoa qua cac profile duy nhat.
-    """
     Xb = (X_bin_all > 0)
     X_u, inv_idx = np.unique(Xb, axis=0, return_inverse=True)
     U, _ = X_u.shape
@@ -477,15 +449,11 @@ def apply_homology_max_pool(X_bin_all: np.ndarray, A_hom: np.ndarray, inv_sqrt_d
     return out_u[inv_idx]
 
 
-# =============================================================================
-# GATE G0a: ANALYTICAL GRADIENT CHECK FOR ALL THREE NEW MODELS (< 1e-6)
-# =============================================================================
-
+# kiểm tra tính đúng đắn cho phần check gradient g0a hav
 def check_gradient_g0a_hav():
     rng = np.random.default_rng(2026)
     errs = {}
 
-    # 1. MultiDrugBilinearOrdinal
     D_dr, P_pr, d_c, d_p, h = 3, 5, 4, 6, 3
     U_d = rng.normal(0.0, 1.0, size=(D_dr, d_c))
     V_p = rng.normal(0.0, 1.0, size=(P_pr, d_p))
@@ -512,7 +480,6 @@ def check_gradient_g0a_hav():
                      - m1.loss_and_grad(tm, U_d, V_p, datasets, n_th)[0]) / (2 * eps)
     errs["bilinear"] = float(np.max(np.abs(g1 - g1_num) / np.maximum(1.0, np.abs(g1) + np.abs(g1_num))))
 
-    # 2. MultiDrugResCrossAttnOrdinal
     U_list = [rng.normal(0.0, 1.0, size=(4 + d, d_c)) for d in range(D_dr)]
     H_list = [rng.normal(0.0, 1.0, size=(6 + p, d_p)) for p in range(P_pr)]
     m2 = MultiDrugResCrossAttnOrdinal(d_c, d_p, h_dim=h, lam=0.7)
@@ -527,7 +494,6 @@ def check_gradient_g0a_hav():
                      - m2.loss_and_grad(tm, U_list, H_list, datasets, n_th, act)[0]) / (2 * eps)
     errs["res_cross_attn"] = float(np.max(np.abs(g2 - g2_num) / np.maximum(1.0, np.abs(g2) + np.abs(g2_num))))
 
-    # 3. NodeGateDualEmbGraphOrdinal
     N_n, D_z, K_s, H_d, B, K_lv = 7, 5, 3, 4, 22, 5
     X = (rng.random((B, N_n)) < 0.35).astype(np.float64)
     X_u, inv = np.unique(X, axis=0, return_inverse=True)

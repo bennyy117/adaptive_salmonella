@@ -1,6 +1,0 @@
-thuoc,ho_diem_cao,R,spearman_tho,spearman_trong_nhom_co,spearman_trong_nhom_khong,n_co,n_khong,diem_tb_co,diem_tb_khong,ho_tb_co,ho_tb_khong
-AMP,aac6Ib-cr ant aph arr blaCARB blaCMY blaCTX-M blaFOX blaOXA blaSHV blaTEM cmlA dfrA floR gyrB lnu mph msr,526,-0.6729,-0.7519,-0.172,505,21,0.9084,0.0038,4.1149,3.3333
-AUG,aac6Ib-cr arr blaCARB blaCMY blaFOX blaOXA dfrA floR gyrB mph msr,53,-0.9538,-0.9538,,53,0,0.9953,,4.7358,
-AXO,aac ant arr blaCMY blaCTX-M blaFOX blaSHV ere floR gyrB mph msr,177,-0.7477,-0.8665,-0.3333,173,4,0.9854,0.0346,4.526,0.75
-CHL,ant arr blaCTX-M blaFOX blaOXA blaSHV cat cmlA ere floR gyrB lnu mph msr oqx parC,99,-0.7484,-0.871,,97,2,0.9695,0.0168,6.7113,0.5
-FOX,aac ant blaCMY blaCTX-M blaFOX cmlA gyrB lnu mph msr,159,-0.5945,-0.6435,,158,1,0.9937,0.0013,4.3671,0.0

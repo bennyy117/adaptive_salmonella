@@ -1,0 +1,38 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Summary of Achievements}
+\label{sec:ch6_summary}
+
+This thesis designed, formalized, implemented, and validated \textbf{\texttt{UniMIC-ESM2}}, a drug-mapping catalog-free censored ordinal \gls{MIC} prediction system that systematically closes the gap between near-clonal binary benchmarks (You et al., \textit{Engineering} 2025 \cite{you2025sarpllm}) and real-world multi-hospital genomic surveillance. Through ten consecutive preregistered, falsifiable experimental rounds (\texttt{HAV}--\texttt{HBE}; 96 hypotheses, 64 passed, 32 failed) audited automatically across 12 independent verification suites (\texttt{soat\_ban\_thao\_3.py}: \textbf{104/104 exact matches}), the project established five enduring findings:
+
+\begin{enumerate}[leftmargin=20pt]
+    \item \textbf{Frozen Protein Language Model Graphs Eliminate Manual Gene--Drug Catalogs:} \texttt{ESM-2 150M HomGraph} achieves \textbf{2.12\% \gls{VME}} (97.88\% resistant sensitivity, 83.05\% confident susceptible clearance), \textbf{0.9847 AUROC}, \textbf{91.51\% coverage}, and \textbf{$-0.9606$ nats \gls{LL}} on 10 unseen \textit{Salmonella} serovars while transferring \textbf{4/5} unseen gene families (\texttt{LOFO}) and cutting \gls{VME} 20--23$\times$ relative to fair unweighted tree ensembles.
+    \item \textbf{Unsupervised Core--Accessory Decoupling Scales Across Bacterial Orders:} \texttt{SelfCoreDecouple} achieves \textbf{225/225 (100.0\%)} chromosomal core precision across four target genera and three bacterial orders (\textit{E.\ coli}, \textit{K.\ pneumoniae}, \textit{A.\ baumannii}, \textit{P.\ aeruginosa}) with zero carbapenemase false positives, using zero labels.
+    \item \textbf{Source-Free Regularization Solves Geographic Panel Asymmetry:} \texttt{SelfTau} cures narrow-panel cutpoint explosion ($+11.85$ nats on EU$\rightarrow$NA nalidixic acid; 6/6 drugs under Vitek causal ablation), and \texttt{w\_prog\_ess} restores four-continent conformal coverage from \textbf{76.48\% to 90.50\%} on wide flat hyperparameter plateaus.
+    \item \textbf{Multi-Order and Chromosomal Point-Mutation Extensibility:} Evaluated blindly on \textbf{26,780 external broth-dilution MICs} across \textbf{4,503 genomes, 5 genera, 3 orders, and 669 RefSeq proteins}, \texttt{UniMIC-ESM2} ranks \textbf{\#1 in held-out \gls{LL}} on both 6-drug \gls{CRAB} \textit{A.\ baumannii} and 3rd-order \textit{P.\ aeruginosa}, while 8 label-blind \gls{QRDR}/\textit{Porin} features gain \textbf{$+0.404$ nats} on future 2013--2022 \textit{E.\ coli} shift and achieve \textbf{0.00\%} ciprofloxacin \gls{VME}.
+    \item \textbf{Accessible CPU Engineering and Zero-Leakage Reproducibility:} The entire training, calibration, and audit pipeline executes on standard laptop CPU hardware ($0.004$ seconds per antibiotic) without GPU fine-tuning.
+\end{enumerate}
+
+\section{Clinical Positioning and Recommended Deployment Protocol}
+\label{sec:ch6_clinical}
+
+In alignment with \gls{FDA} Class II guidance for standalone phenotypic \gls{AST} systems ($\text{VME} \leq 1.5\%$ and $\text{EA} \geq 90\%$ across all antimicrobials \cite{fda2009ast}), we transparently position \texttt{UniMIC-ESM2} as a \textbf{genomic surveillance and uncertainty-quantified clinical risk-triage decision support tool}, rather than a standalone replacement for hospital broth-dilution culture. For prospective hospital deployment, we recommend a three-step standard operating procedure:
+\begin{enumerate}[leftmargin=20pt]
+    \item Run unlabeled \texttt{SelfCoreDecouple} on local surveillance assemblies to decouple species-core loci automatically;
+    \item Perform periodic local recalibration whenever 50 newly phenotyped local isolates accumulate (restoring conformal coverage and adapting to emerging clones via \texttt{AdaptiveTransfer} + \texttt{SelfTau});
+    \item Route isolates with safe upper bound $U_{i,d} \leq S_{\max,d}$ to rapid risk-stratified reporting while automatically deferring isolates whose 90\% conformal set spans the clinical breakpoint to confirmatory phenotypic \gls{AST}.
+\end{enumerate}
+
+\section{Future Research Directions}
+\label{sec:ch6_future}
+
+Four promising directions naturally extend this research:
+\begin{enumerate}[leftmargin=20pt]
+    \item \textbf{Non-Coding Regulatory and Promoter Sequence Modeling:} Integrating upstream promoter sequence motifs (e.g., \textit{E.\ coli} \texttt{ampC} promoter, \texttt{ISAba1} upstream of \texttt{blaADC}/\texttt{blaOXA-51}, and \textit{P.\ aeruginosa} \texttt{oprD}/\texttt{mexR} regulatory lesions) to raise the biological predictability ceiling on non-fermenters.
+    \item \textbf{True Zero-Shot Novel Antibiotic Transfer:} Coupling the decoupled \texttt{ESM-2 150M} protein representation with chemical foundation models (\texttt{ChemBERTa-2}) on larger multi-drug panels (25--40 antibiotics) to predict \gls{MIC} distributions for newly approved $\beta$-lactam/$\beta$-lactamase inhibitor combinations.
+    \item \textbf{Long-Read Metagenomic Direct-from-Specimen Inference:} Evaluating \texttt{UniMIC-ESM2} under partial assembly fragmentation from rapid Oxford Nanopore clinical metagenomics to shorten time-to-triage below 6 hours.
+    \item \textbf{Prospective Multi-Center Hospital Validation:} Conducting a prospective paired clinical evaluation across Vietnamese and international tertiary hospitals under TRIPOD+AI reporting standards \cite{collins2024tripodai}.
+\end{enumerate}
+
+\end{document}

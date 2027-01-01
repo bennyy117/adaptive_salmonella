@@ -1,9 +1,3 @@
-"""Buoc 0 dot HBC: thu thap bo kiem dinh ngoai XUYEN BO (Cross-Order) cho tac nhan WHO Priority-1
-Acinetobacter baumannii (taxon 470, bo Moraxellales — ngoai han bo Enterobacterales!) tu BV-BRC + NCBI
-va trich xuat khong giam sat ESM-2 150M cho cac protein RefSeq moi chua co trong 362 protein cu.
-
-Khong khop hay danh gia bat ky mo hinh nao o buoc nay!
-"""
 import sys
 import time
 from pathlib import Path
@@ -14,18 +8,17 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hag_dem as HDEM                                   # noqa: E402
-import hag_lay as L                                      # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hau_bpe as HB                                     # noqa: E402
-import hax_lay_du_lieu as HAX_D                          # noqa: E402
+import hag_dem as HDEM
+import hag_lay as L
+import hah_kha_thi as HH
+import hau_bpe as HB
+import hax_lay_du_lieu as HAX_D
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAX = ROOT / "results/mic_cross_genus_20270227"
 OUT = ROOT / "results/mic_q1_reviewer_proof_20270304"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# CLSI M100 breakpoints for Acinetobacter spp.
 CLSI_AB = {
     "gentamicin": (4.0, 16.0),
     "ciprofloxacin": (1.0, 4.0),
@@ -34,6 +27,7 @@ AB_DRUGS = ["gentamicin", "ciprofloxacin"]
 MAX_AB_GENOMES = 500
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t0 = time.time()
@@ -49,12 +43,10 @@ def main():
         A.to_csv(f_raw, index=False)
         print(f"Saved {f_raw.name}: {len(A):,} rows", flush=True)
 
-    # Filter out Disk diffusion BEFORE selecting genomes
     A = A[A.laboratory_typing_method.fillna("") != "Disk diffusion"].copy()
     M, info = HDEM.lam_sach(A, AB_DRUGS)
     print(f"Cleaned A. baumannii: {info}", flush=True)
 
-    # Deterministic selection of up to 500 unique-BioSample genomes (preferring genomes with both drugs)
     g_cnt = M.groupby("genome_id").antibiotic.nunique().reset_index(name="n_drugs")
     cand = g_cnt.sort_values(["n_drugs", "genome_id"], ascending=[False, True])
     pool_gids = cand.head(800).genome_id.astype(str).tolist()
@@ -86,7 +78,6 @@ def main():
         print(f"  {ab:15s}: n={len(s):3d}, exact={int((s.kind==0).sum()):3d}, R={int(s.khang.sum()):3d}, "
               f"non-US={float((s.isolation_country!='USA').mean())*100:.1f}%", flush=True)
 
-    # Fetch NDARO sp_gene
     f_sp = OUT / "hbc_abau_sp_gene_ndaro.csv"
     if f_sp.exists():
         S_ab = pd.read_csv(f_sp, dtype=str)
@@ -97,7 +88,6 @@ def main():
         S_ab.to_csv(f_sp, index=False)
         print(f"Saved {f_sp.name}: {len(S_ab):,} hits across {S_ab.genome_id.nunique()} genomes", flush=True)
 
-    # Identify brand-new proteins unseen in existing 362 (Salmonella 179 + E. coli/K. pneumo 183)
     sal_meta = pd.read_csv(HAU / "ndaro_179_meta.csv")
     hax_meta = pd.read_csv(HAX / "hax_new_proteins_meta.csv")
     known_set = set(sal_meta.source_id.tolist() + hax_meta.source_id.tolist())

@@ -1,4 +1,3 @@
-"""Kiem chung doc lap dot HBE (16 phep kiem G0a/G0b/G0c + khop so cai & thong ke)."""
 import sys
 from pathlib import Path
 import pandas as pd
@@ -9,6 +8,7 @@ OUT = ROOT / "results/mic_q1_hbe_extensions_20270306"
 ok, bad = 0, 0
 
 
+# thực hiện xử lý cho hàm chk
 def chk(name, cond, detail=""):
     global ok, bad
     if cond:
@@ -18,6 +18,7 @@ def chk(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     for fn in [
@@ -66,7 +67,6 @@ def main():
         len(led) == 10 and int((led.outcome == "dat").sum()) == 8 and int((led.outcome == "truot").sum()) == 2,
         (len(led), int((led.outcome == "dat").sum()), int((led.outcome == "truot").sum())))
 
-    # G0a: Ban thao 2 unchanged
     d2 = pd.read_csv(ROOT / "results/du_doan_tat_ca.csv")
     d2_fin = d2[d2.outcome.isin(["dat", "truot"])]
     chk("G0a results/du_doan_tat_ca.csv frozen at [993, 311]",

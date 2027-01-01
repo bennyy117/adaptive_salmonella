@@ -1,16 +1,3 @@
-"""Buoc 0 dot HBE: Thu thap du lieu HOAN TOAN MU VOI MO HINH (0% khop mo hinh) cho 3 nang cap Q1:
-  Phan A (Diem yeu 2): Trich xuat khong giam sat dot bien diem QRDR (gyrA S83/D87, parC S80/E84)
-                       va dut gay/mat porin (OmpF/OmpK35, OmpC/OmpK36) cho 600 E. coli + 600 K. pneumoniae
-                       qua 4 ma ho PGFam pho quat (PGF_03272313, PGF_00057270, PGF_00027887, PGF_05544637).
-  Phan B (Diem yeu 3): Mo rong Acinetobacter baumannii (taxon 470, WHO Priority-1 CRAB) len 6 khang sinh
-                       chu luc (imipenem, meropenem, ceftazidime, tobramycin, amikacin, gentamicin),
-                       toi da 600 bo gen BioSample duy nhat (tang gap ~10x so doc chinh xac '='!).
-  Phan C (Diem yeu 1): Bo sung BO VI KHUAN THU 3 — Pseudomonas aeruginosa (taxon 287, bo Pseudomonadales)
-                       tren 6 khang sinh chong truc khuan mu xanh (meropenem, imipenem, ceftazidime,
-                       cefepime, amikacin, ciprofloxacin), toi da 500 bo gen BioSample duy nhat.
-  Phan D             : Lay NDARO sp_gene + NCBI RefSeq + trich nhung dong bang ESM-2 150M cho toan bo
-                       protein moi ngoai vu tru 492 protein cu (khong dung vao ket qua HAV..HBD).
-"""
 import re
 import sys
 import time
@@ -22,11 +9,11 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hag_dem as HDEM                                   # noqa: E402
-import hag_lay as L                                      # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hau_bpe as HB                                     # noqa: E402
-import hax_lay_du_lieu as HAX_D                          # noqa: E402
+import hag_dem as HDEM
+import hag_lay as L
+import hah_kha_thi as HH
+import hau_bpe as HB
+import hax_lay_du_lieu as HAX_D
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAX = ROOT / "results/mic_cross_genus_20270227"
@@ -34,7 +21,6 @@ HBC = ROOT / "results/mic_q1_reviewer_proof_20270304"
 OUT = ROOT / "results/mic_q1_hbe_extensions_20270306"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# CLSI M100 breakpoints (S_max, R_min) in mg/L
 CLSI_AB6 = {
     "imipenem": (2.0, 8.0),
     "meropenem": (2.0, 8.0),
@@ -63,6 +49,7 @@ PGF_MAP = {
 }
 
 
+# thu thập và trích xuất không giám sát tám đặc trưng qrdr và porin
 def fetch_qrdr_porin_features():
     f_out = OUT / "hbe_cg_qrdr_porin_features.csv"
     if f_out.exists():
@@ -96,7 +83,6 @@ def fetch_qrdr_porin_features():
     F["species"] = F.genome_id.map(sp_map)
     F.to_csv(OUT / "hbe_cg_pgf_raw.csv", index=False)
 
-    # Fetch unique protein sequences for gyrA & parC via feature_sequence
     qp_md5 = sorted(F[F.locus.isin(["gyrA", "parC"])].aa_sequence_md5.dropna().unique().tolist())
     print(f"  Fetching {len(qp_md5)} unique gyrA/parC AA sequences via feature_sequence...", flush=True)
     seq_map = {}
@@ -108,7 +94,6 @@ def fetch_qrdr_porin_features():
                 seq_map[r["md5"]] = r["sequence"]
     print(f"  Retrieved {len(seq_map)}/{len(qp_md5)} unique gyrA/parC sequences", flush=True)
 
-    # Unsupervised species median lengths for full-length porins (OmpF/OmpK35 & OmpC/OmpK36)
     med_len = {}
     for sp in meta.species.dropna().unique():
         for loc in ["ompF", "ompC"]:
@@ -116,9 +101,7 @@ def fetch_qrdr_porin_features():
             med_len[(sp, loc)] = float(s_len.median()) if len(s_len) else 360.0
     print(f"  Species median porin lengths (unlabeled): {med_len}", flush=True)
 
-    # Extract canonical QRDR residues directly from conserved motif HPHGD[X]...[Y]
-    # GyrA: HPHGD[S83][A/V][V/I]Y[D87] (offset +5 and +9 from 'HPHGD')
-    # ParC: HPHGD[S80][A][C/S]Y[E84]   (offset +5 and +9 from 'HPHGD')
+    # trích xuất đột biến điểm vùng qrdr từ motif bảo tồn của chuỗi protein
     def parse_qrdr(seq: str, wt1: str, wt2: str):
         if not seq:
             return 0, 0, 0
@@ -130,24 +113,20 @@ def fetch_qrdr_porin_features():
         m2 = int(r2 != wt2)
         return m1, m2, int(m1 and m2)
 
-    # Group per genome
     by_g = {g: sub for g, sub in F.groupby("genome_id")}
     feat_rows = []
     for g in gids:
         sp = sp_map.get(g, "")
         sub = by_g.get(g, pd.DataFrame(columns=F.columns))
 
-        # GyrA: take longest copy
         ga = sub[sub.locus == "gyrA"].sort_values("aa_length", ascending=False)
         ga_seq = seq_map.get(ga.aa_sequence_md5.iloc[0], "") if len(ga) else ""
         g83, g87, gdbl = parse_qrdr(ga_seq, "S", "D")
 
-        # ParC: take longest copy
         pc = sub[sub.locus == "parC"].sort_values("aa_length", ascending=False)
         pc_seq = seq_map.get(pc.aa_sequence_md5.iloc[0], "") if len(pc) else ""
         p80, p84, _ = parse_qrdr(pc_seq, "S", "E")
 
-        # Porins: truncated (<85% species median) or absent
         of_len = int(sub[sub.locus == "ompF"].aa_length.max()) if (sub.locus == "ompF").any() else 0
         oc_len = int(sub[sub.locus == "ompC"].aa_length.max()) if (sub.locus == "ompC").any() else 0
         of_trunc = int(of_len < 0.85 * med_len.get((sp, "ompF"), 350.0))
@@ -173,6 +152,7 @@ def fetch_qrdr_porin_features():
     return DF
 
 
+# đọc và nạp dữ liệu cho phần fetch taxon cohort
 def fetch_taxon_cohort(tag: str, taxon_id: int, drugs: list, clsi: dict, max_genomes: int):
     f_mic = OUT / f"hbe_{tag}_mic_sach.csv"
     f_meta = OUT / f"hbe_{tag}_genome_meta.csv"
@@ -196,7 +176,6 @@ def fetch_taxon_cohort(tag: str, taxon_id: int, drugs: list, clsi: dict, max_gen
     M, info = HDEM.lam_sach(A, drugs)
     print(f"  Cleaned {tag}: {info}", flush=True)
 
-    # Strictly blind selection: sort(-n_drugs, genome_id) with BioSample deduplication
     g_cnt = M.groupby("genome_id").antibiotic.nunique().reset_index(name="n_drugs")
     cand = g_cnt.sort_values(["n_drugs", "genome_id"], ascending=[False, True])
     pool_gids = cand.head(int(max_genomes * 1.8)).genome_id.astype(str).tolist()
@@ -237,21 +216,18 @@ def fetch_taxon_cohort(tag: str, taxon_id: int, drugs: list, clsi: dict, max_gen
     return M_sub, S_df
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t0 = time.time()
     torch.set_num_threads(min(4, torch.get_num_threads()))
 
-    # Part A: QRDR + Porin features for E. coli & K. pneumoniae
     fetch_qrdr_porin_features()
 
-    # Part B: Expanded 6-drug CRAB A. baumannii (600 unique BioSamples)
     _, S_ab6 = fetch_taxon_cohort("abau6", 470, AB6_DRUGS, CLSI_AB6, max_genomes=600)
 
-    # Part C: 3rd bacterial order — Pseudomonas aeruginosa (500 unique BioSamples)
     _, S_pa6 = fetch_taxon_cohort("paer6", 287, PA6_DRUGS, CLSI_PA6, max_genomes=500)
 
-    # Part D: Embed brand-new RefSeq proteins unseen in our existing 492-protein universe
     sal_meta = pd.read_csv(HAU / "ndaro_179_meta.csv")
     hax_meta = pd.read_csv(HAX / "hax_new_proteins_meta.csv")
     hbc_meta = pd.read_csv(HBC / "hbc_abau_new_proteins_meta.csv")

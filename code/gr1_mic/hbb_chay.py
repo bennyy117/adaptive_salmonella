@@ -1,8 +1,3 @@
-"""Chay toan bo dot HBB (chot truoc tai results/mic_unimic_final_20270303/PREREGISTRATION_HBB.md):
-  Phan 1: Dua SelfTau vao huan luyen goc Salmonella -> kiem dinh mu Salmonella 10 sv, E. coli, K. pneumo.
-  Phan 2: AdaptiveTransfer_SelfTau (Unw + ProgESS) tren n_lab in {20, 50, 100, 200}
-          + Scratch_ESM2_Decoupled_SelfTau tren n_lab in {100, 200} (dung 5 splits HAY/HAZ/HBA).
-"""
 import json
 import sys
 import time
@@ -14,20 +9,20 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
-import haz_chay as HAZ_RUN                               # noqa: E402
-import hba_chay as HBA_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import haw_conformal as HWC
+import hax_chay as HAX_RUN
+import haz_chay as HAZ_RUN
+import hba_chay as HBA_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -39,6 +34,7 @@ OUT = ROOT / "results/mic_unimic_final_20270303"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# huấn luyện và khớp tham số mô hình cho phần fit sal cohort models
 def fit_sal_cohort_models(lab, X362_df, E150_r, drugs, use_selftau: bool = False):
     models, grids, coh = {}, {}, {}
     for ab in drugs:
@@ -56,6 +52,7 @@ def fit_sal_cohort_models(lab, X362_df, E150_r, drugs, use_selftau: bool = False
         A_full, inv_full, _ = HM.fit_homology_operator_esm2(E150_r, tr_i, tau=0.85)
         tp_s, ltv_s = HBA_RUN.make_tau_prior("SelfTau" if use_selftau else "NoTau", K_lv)
 
+        # huấn luyện và khớp tham số mô hình cho phần fit one
         def _fit_one(Xm, jm, km, khm):
             if not use_selftau:
                 return HAU_RUN.fit_linear_ordinal(Xm, jm, km, HAU_RUN.balanced_weights(khm), K_lv, lam=1.0)
@@ -92,6 +89,7 @@ def fit_sal_cohort_models(lab, X362_df, E150_r, drugs, use_selftau: bool = False
     return models, grids, coh
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
@@ -99,7 +97,6 @@ def main():
     g0b = HBA_RUN.check_g0b_gradients_hba()
     print(f"[G0b HBB PASS] { {k: f'{v:.2e}' for k, v in g0b.items()} }", flush=True)
 
-    # === NAP DU LIEU ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -130,9 +127,6 @@ def main():
     sal_notau, drug_grids, coh_by_drug = fit_sal_cohort_models(lab, X362_df, E150_r, drugs, use_selftau=False)
     sal_selftau, _, _ = fit_sal_cohort_models(lab, X362_df, E150_r, drugs, use_selftau=True)
 
-    # =========================================================================
-    # PHAN 1: ZERO-SHOT UniMIC (SelfTau trong huan luyen Salmonella + SelfCoreDecouple + w_prog_ess)
-    # =========================================================================
     print("\n=== PHAN 1: Zero-Shot UniMIC (SelfTau tren Salmonella + SelfCoreDecouple) ===", flush=True)
     target_gids_map = {
         "Salmonella_10": sorted(M_sal_moi.genome_id.unique()),
@@ -189,10 +183,6 @@ def main():
     pd.DataFrame(p1_rows).to_csv(OUT / "hbb_p1_zeroshot.csv", index=False)
     print(f"  [P1] Done ({time.time() - t_all:.1f}s)", flush=True)
 
-    # =========================================================================
-    # PHAN 2: UniMIC (AdaptiveTransfer_SelfTau) + Scratch_ESM2_Decoupled_SelfTau
-    #         tren TOAN BO n_lab in {20, 50, 100, 200} (dung 5 splits HAY/HAZ/HBA)
-    # =========================================================================
     print("\n=== PHAN 2: UniMIC (AdaptiveTransfer_SelfTau) tren n_lab = 20, 50, 100, 200 ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -207,7 +197,6 @@ def main():
             t0 = time.time()
             sub = sp_df[sp_df.antibiotic == ab].reset_index(drop=True)
             muc = drug_grids[ab]; K_lv = len(muc); log2_S = float(np.log2(H.CLSI[ab][0]))
-            # Note: use sal_notau["beta"] as Salmonella prior to stay 100% comparable with HAZ/HBA Part 2!
             fo = sal_notau[ab]; tr_set = set(int(i) for i in fo["tr_i"])
             kind_all = sub.kind.values.astype(int)
             j_all = np.clip(np.searchsorted(muc, sub.t.values, side="left"), 0, K_lv - 1)
@@ -240,7 +229,6 @@ def main():
                     X_ad = X_all_362[ad_idx]; j_ad, k_ad, kh_ad = j_all[ad_idx], kind_all[ad_idx], kh_all[ad_idx]
                     w_ad = HAU_RUN.balanced_weights(kh_ad)
 
-                    # 1. UniMIC: AdaptiveTransfer_SelfTau (Unw & ProgESS)
                     ev_u, ev_e, _, _ = HBA_RUN.run_adaptive_tau_block(
                         X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                         muc, log2_S, fo, tr_set, E150_r, ic_pool, "SelfTau", seed=sd * 1000 + nb,
@@ -253,7 +241,6 @@ def main():
                             vme=ev_m["n_sot"] / max(ev_m["n_R"], 1), phu=ev_m["phu"], rong=ev_m["rong"],
                         ))
 
-                    # 2. Scratch_ESM2_Decoupled_SelfTau for n=100, 200 (and n=20 seed=0 for G0a check!)
                     if nb in (100, 200) or (nb == 20 and sd == 0):
                         ad_tr_i = np.flatnonzero(X_ad.sum(axis=0) > 0)
                         A_sc, inv_sc, _ = HAZ_RUN.fit_decoupled_homology_esm2(E150_r, ad_tr_i, ic_pool, tau_hom=0.85)
@@ -261,6 +248,7 @@ def main():
                         X_te_sc = HM.apply_homology_max_pool(X_te, A_sc, inv_sc)
                         bp_0 = np.zeros(X_ad_sc.shape[1]); lv_1 = np.ones(X_ad_sc.shape[1])
 
+                        # thực hiện xử lý cho hàm fp sc
                         def _fp_sc(tri, vai):
                             be_f, tp_f = HBA_RUN.fit_ordinal_with_tau_prior(
                                 X_ad_sc[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]),
@@ -286,7 +274,6 @@ def main():
             print(f"  [P2 UniMIC] {sp_nm:12s} | {ab:28s} ({time.time() - t0:.1f}s)", flush=True)
 
     df_p2 = pd.DataFrame(p2_rows)
-    # G0a check on n=20 seed=0 Scratch_SelfTau vs HBA
     hba_p23 = pd.read_csv(HBA / "hba_p23_fewshot_active.csv")
     chk = df_p2[(df_p2.n_lab == 20) & (df_p2.seed == 0) & (df_p2.method == "Scratch_ESM2_Decoupled_SelfTau")]
     ref = hba_p23[(hba_p23.n_lab == 20) & (hba_p23.seed == 0) & (hba_p23.method == "Scratch_ESM2_Decoupled_SelfTau")]
@@ -295,7 +282,6 @@ def main():
     assert max_g0a < 1e-10, f"G0a diff too large: {max_g0a}"
     print(f"[G0a HBB PASS] Scratch_SelfTau@20 seed=0 max_abs_diff={max_g0a:.2e}", flush=True)
 
-    # Save only clean rows (remove duplicate n=20 seed=0 Scratch_SelfTau already in HBA!)
     df_p2_clean = df_p2[~((df_p2.n_lab == 20) & (df_p2.method == "Scratch_ESM2_Decoupled_SelfTau"))].copy()
     df_p2_clean.to_csv(OUT / "hbb_p2_unimic_curves.csv", index=False)
 

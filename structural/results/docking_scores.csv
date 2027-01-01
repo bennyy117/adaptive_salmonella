@@ -1,7 +1,0 @@
-ligand,receptor,seed,top_affinity,pose_centroid_to_SANsite_A,pose_file
-SMX,wt,1,-6.408,4.66,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_wt_seed1.pdbqt
-SMX,wt,2,-6.36,1.59,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_wt_seed2.pdbqt
-SMX,wt,3,-6.349,1.59,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_wt_seed3.pdbqt
-SMX,mut,1,-6.388,4.67,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_mut_seed1.pdbqt
-SMX,mut,2,-6.323,1.57,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_mut_seed2.pdbqt
-SMX,mut,3,-6.333,1.57,/Users/nloan/Downloads/salmonella/structural/results/poses/smx_mut_seed3.pdbqt

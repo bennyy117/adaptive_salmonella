@@ -1,5 +1,0 @@
-ap_grouped va auc_mw so voi sklearn, 300 vi du ngau nhien co hoa: so lan lech = 0
-ap_expected so voi liet ke het hoan vi, 60 vi du nho: so lan lech = 0 | lech lon nhat 2.22e-16
-fn_tie_range so voi liet ke het, 200 vi du: so lan lech = 0
-wilson(218, 228) = [0.9212; 0.9760] (ban goc 0.9212; 0.9760)
-TAT CA KHOP

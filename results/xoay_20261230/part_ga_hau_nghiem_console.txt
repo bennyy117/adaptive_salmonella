@@ -1,4 +1,0 @@
-buoc 1 moi phia, lech: 22 ban ghi, khop 7, ky vong 5.02, ti so 1.39, p mot phia 0.1838
-buoc 1 moi phia, doi_chung: 88 ban ghi, khop 22, ky vong 17.71, ti so 1.24, p mot phia 0.1004
-buoc 2 moi phia, lech: 22 ban ghi, khop 11, ky vong 7.74, ti so 1.42, p mot phia 0.0356
-buoc 2 moi phia, doi_chung: 88 ban ghi, khop 33, ky vong 25.80, ti so 1.28, p mot phia 0.0132

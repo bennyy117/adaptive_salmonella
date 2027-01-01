@@ -1,9 +1,0 @@
-nhom_bo_gen,tap,n,khang,ti_le
-"tet cong aac, ke ca co floR",bay serovar huan luyen,150,6,0.04
-floR cong tet cong aac,bay serovar huan luyen,3,1,0.3333
-floR khong du ca tet lan aac,bay serovar huan luyen,57,56,0.9825
-tet cong aac khong floR,bay serovar huan luyen,147,5,0.034
-"tet cong aac, ke ca co floR",Infantis,42,29,0.6905
-floR cong tet cong aac,Infantis,32,29,0.9062
-floR khong du ca tet lan aac,Infantis,5,4,0.8
-tet cong aac khong floR,Infantis,10,0,0.0

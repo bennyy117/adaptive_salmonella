@@ -1,6 +1,0 @@
-genome,serovar,nam,mlst,nguon_nhan,n_ho,ho,gyrB
-590.14817,Saintpaul,2004,MLST.senterica_achtman_2.27,MIC,4,aadA ant blaTEM sul,0
-28901.8326,Newport,2014,MLST.senterica_achtman_2.118,kieu_hinh,0,(khong ho nao),0
-58712.82,Anatum,2009,MLST.senterica_achtman_2.64,kieu_hinh,1,dfrA,0
-58712.64,Anatum,2008,MLST.senterica_achtman_2.64,kieu_hinh,8,aac aadA aph blaTEM dfrA mph sul tet,0
-28901.24543,Infantis,2016,MLST.senterica_achtman_2.34,kieu_hinh,5,aph blaCTX-M blaTEM sul tet,0

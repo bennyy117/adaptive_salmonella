@@ -1,0 +1,202 @@
+\documentclass[a4paper,13pt,3p,twoside]{report}
+\usepackage{scrextend}
+\changefontsizes{13pt}
+\usepackage[utf8]{vietnam}
+\usepackage[top=2cm, bottom=2cm, left=3.5cm, right=2.5cm]{geometry}
+\usepackage{xurl}
+\usepackage{appendix}
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage{outlines}
+\usepackage{graphicx}
+\usepackage{fancybox}
+\usepackage{indentfirst}
+\usepackage{amsthm}
+\usepackage{latexsym}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{times}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{subfiles}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{chngcntr}
+\usepackage{pdflscape}
+\usepackage{afterpage}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage{capt-of}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{subcaption}
+
+\usepackage[nonumberlist, nopostdot, nogroupskip, acronym]{glossaries}
+\usepackage{glossary-superragged}
+\setglossarystyle{superraggedheaderborder}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{tocbasic}
+
+\usepackage[backend=bibtex,style=ieee]{biblatex}
+\addbibresource{reference.bib}
+
+\input{lstlisting}
+\input{glossary}
+
+\fancypagestyle{plain}{%
+\fancyhf{}
+\fancyfoot[RO,RE]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}}
+
+\setlength{\headheight}{15pt}
+
+\def \TITLE{UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents}
+\def \AUTHOR{Nguyen Bich Loan}
+
+\titleformat{\chapter}[hang]{\centering\bfseries}{CHAPTER \thechapter.\ }{0pt}{}[]
+\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
+
+\titleformat{\section}[hang]{\bfseries}{\thechapter.\arabic{section}\ \ \ \ }{0pt}{}[]
+\titlespacing{\section}{0pt}{\parskip}{0.5\parskip}
+
+\titleformat{\subsection}[hang]{\bfseries}{\thechapter.\arabic{section}.\arabic{subsection}\ \ \ \ }{0pt}{}[]
+\titlespacing{\subsection}{20pt}{\parskip}{0.5\parskip}
+
+\renewcommand\thesubsubsection{\alph{subsubsection}}
+\titleformat{\subsubsection}[hang]{\bfseries}{\alph{subsubsection}, \ }{0pt}{}[]
+\titlespacing{\subsubsection}{35pt}{\parskip}{0.5\parskip}
+
+\usepackage{hyperref}
+\hypersetup{pdfborder = {0 0 0}, pdftitle={\TITLE}, pdfauthor={\AUTHOR}}
+\usepackage[all]{hypcap}
+
+\graphicspath{{figures/}{../figures/}}
+\counterwithin{figure}{chapter}
+\counterwithin{table}{chapter}
+\counterwithin{equation}{chapter}
+
+\title{\bf \TITLE}
+\author{\AUTHOR}
+\setcounter{secnumdepth}{3}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}{Proposition}[chapter]
+\newtheorem{remark}{Remark}[chapter]
+\newtheorem{example}{Example}[chapter]
+
+\onehalfspacing
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{15pt}
+
+\begin{document}
+\subfile{Cover}
+\subfile{Cover2}
+
+\pagestyle{empty}
+\newpage
+\pagenumbering{gobble}
+\subfile{Chapter/0_2_Acknowledgment.tex}
+
+\newpage
+\pagenumbering{gobble}
+\subfile{Chapter/0_3_Abstract.tex}
+
+\newpage
+\pagenumbering{gobble}
+\renewcommand*\contentsname{TABLE OF CONTENTS}
+\titlecontents{chapter}[0.0cm]{\bfseries\vspace{0.25cm}}{{\bfseries{\scshape} CHAPTER \thecontentslabel.\ }}{}{\titlerule*[0.3pc]{.}\contentspage}
+\titlecontents{section}[0.0cm]{\vspace{0.18cm}}{\thecontentslabel \ }{}{\titlerule*[0.3pc]{.}\contentspage}
+\titlecontents{subsection}[0.8cm]{\vspace{0.12cm}}{\thecontentslabel \ }{}{\titlerule*[0.3pc]{.}\contentspage}
+
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\tableofcontents
+\thispagestyle{empty}
+\cleardoublepage
+
+\pagenumbering{roman}
+\renewcommand{\listfigurename}{LIST OF FIGURES}
+{\let\oldnumberline\numberline
+\renewcommand{\numberline}{Figure~\oldnumberline}
+\listoffigures}
+\newpage
+
+\renewcommand{\listtablename}{LIST OF TABLES}
+{\let\oldnumberline\numberline
+\renewcommand{\numberline}{Table~\oldnumberline}
+\listoftables}
+\newpage
+
+\glsaddall
+\renewcommand*{\acronymname}{LIST OF ABBREVIATIONS}
+\renewcommand*{\entryname}{Abbreviation}
+\renewcommand*{\descriptionname}{Definition}
+\printnoidxglossaries
+
+\renewcommand\appendixname{APPENDIX}
+\renewcommand\appendixpagename{APPENDIX}
+\renewcommand\appendixtocname{APPENDIX}
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+\renewcommand{\chaptername}{CHAPTER}
+
+\newpage
+\pagenumbering{arabic}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[RE, LO]{\small\leftmark}
+\fancyfoot[RE, LO]{\thepage}
+
+\chapter{INTRODUCTION}
+\label{ch:intro}
+\subfile{Chapter/1_Introduction}
+
+\newpage
+\chapter{LITERATURE REVIEW}
+\label{ch:lit}
+\subfile{Chapter/2_Literature_review}
+
+\newpage
+\chapter{METHODOLOGY AND SYSTEM ARCHITECTURE}
+\label{ch:method}
+\subfile{Chapter/3_Methodology}
+
+\newpage
+\chapter{THEORETICAL ANALYSIS AND ANTI-LEAKAGE GUARANTEES}
+\label{ch:theory}
+\subfile{Chapter/4_Theoretical_analysis}
+
+\newpage
+\chapter{IMPLEMENTATION AND NUMERICAL RESULTS}
+\label{ch:results}
+\subfile{Chapter/5_Numerical_results}
+
+\newpage
+\chapter{CONCLUSIONS AND FUTURE WORK}
+\label{ch:concl}
+\subfile{Chapter/6_Conclusions}
+
+\newpage
+\renewcommand\bibname{REFERENCES}
+\printbibliography
+\phantomsection\addcontentsline{toc}{chapter}{REFERENCES}
+
+\appendixpage
+\appendix
+\addappheadtotoc
+\titleformat{\chapter}[hang]{\centering\bfseries}{APPENDIX \thechapter.\ }{0pt}{}[]
+\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
+
+\chapter{PREREGISTERED 96-TEST LEDGER AND REPRODUCIBILITY AUDIT}
+\label{app:ledger}
+\subfile{Chapter/Appendix_A}
+
+\end{document}

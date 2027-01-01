@@ -1,8 +1,3 @@
-"""Kiem toan nhat quan toan bo Ban thao 2 (so lieu, bang, hinh, tu vung cam, so cai, gioi han tu).
-
-Chay sau khi ghep ban nop:
-  /usr/local/bin/python3.13 code/gr1_mic/soat_ban_thao_2.py
-"""
 from pathlib import Path
 import re
 import sys
@@ -17,6 +12,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -26,23 +22,21 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
 
-    # 1. Word limits on Abstract & Importance
     tt = (B2 / "TOM_TAT_BAI_EN.md").read_text(encoding="utf-8")
     ab = tt.split("## Abstract (limit 250 words)")[1].split("## Importance")[0].strip()
     im = tt.split("## Importance paragraph (150 words, limit 150)")[1].split("## Data statement")[0].strip()
     check("Abstract <= 250 words", len(ab.split()) <= 250, f"{len(ab.split())} words")
     check("Importance <= 150 words", len(im.split()) <= 150, f"{len(im.split())} words")
 
-    # 2. Check stale / contradictory strings across submission files
     sub_files = [
         "TOM_TAT_BAI_EN.md", "KET_QUA_GON_EN.md", "BAN_LUAN_EN.md",
         "PHUONG_PHAP_EN.md", "HINH_BANG_EN.md", "THU_GUI_TOA_SOAN_EN.md",
         "BAN_NOP_GHEP_EN.md",
     ]
-    # Hard banned strings (should NEVER appear in submission text under unified CLSI interval labels)
     hard_banned = [
         r"\b0\.323\b", r"\b32\.3\b", r"\b0\.331\b", r"\b0\.993\b",
         r"8\.7 times", r"\b0\.677\b", r"875 scored", r"after three attempts",
@@ -59,7 +53,6 @@ def main():
             m = re.findall(pat, txt)
             check(f"No stale '{pat}' in {fn}", len(m) == 0, f"found {m}")
 
-    # 3. Verify BAN_NOP_GHEP_EN.md cites every Figure & Table and has all 9 sections in order
     ghep = (B2 / "BAN_NOP_GHEP_EN.md").read_text(encoding="utf-8")
     for ref in [f"Figure {i}" for i in range(1, 9)] + [f"Table {i}" for i in range(1, 4)]:
         check(f"BAN_NOP_GHEP cites {ref}", ref in ghep, "missing")
@@ -70,7 +63,6 @@ def main():
     check("BAN_NOP_GHEP 9 sections in order",
           all(i >= 0 for i in idxs) and idxs == sorted(idxs), f"idxs={idxs}")
 
-    # 4. Verify Table 1 (bang_1.csv) matches HAM (CLSI interval label)
     B1 = pd.read_csv(B2 / "bang_1.csv").set_index("drug")
     HS = pd.read_csv(ROOT / "results/mic_nhan_dung_20270222/hs_theo_thuoc.csv", index_col=0)
     check("Table 1 sulfisoxazole resistant ~ 0.1451",
@@ -86,7 +78,6 @@ def main():
           abs(float(B1.loc["cefoxitin", "missed_baseline"]) - float(HS.loc["cefoxitin", "bo_sot_A"])) < 1e-9,
           "mismatch")
 
-    # 5. Verify Figure 1, 2, 4, 5A data CSVs match HAM & HAN
     F1 = pd.read_csv(B2 / "hinh_1_data.csv", index_col=0)
     check("Figure 1 has 6 drugs", len(F1) == 6, len(F1))
     check("Figure 1 includes sulfisoxazole", "sulfisoxazole" in F1.index, list(F1.index))
@@ -104,7 +95,6 @@ def main():
           abs(float(F5A.loc["gradient boosting", "gia_moi_don_vi"]) - 0.22893359) < 1e-5,
           F5A.loc["gradient boosting", "gia_moi_don_vi"])
 
-    # 6. Verify Ledger integrity
     SC = pd.read_csv(ROOT / "results/du_doan_tat_ca.csv")
     dups = SC.duplicated(["round", "pred_id"]).sum()
     check("Ledger no duplicate (round, pred_id)", dups == 0, f"dups={dups}")
@@ -127,7 +117,6 @@ def main():
           f"{n_real:,}" in tt or str(n_real) in tt,
           f"expected {n_real} in TOM_TAT_BAI_EN.md")
 
-    # 7. Verify HAS and HAT key results are present and consistent in BAN_NOP_GHEP_EN.md
     import json
     has_j = json.loads((ROOT / "results/mic_nhan_dung_con_lai_20270223/has_so_bao_cao.json").read_text())
     hat_j = json.loads((ROOT / "results/mic_dac_trung_mo_rong_20270223/hat_so_bao_cao.json").read_text())

@@ -1,10 +1,3 @@
-"""Tinh lai DOC LAP moi con so dot HAG bao cao, chi tu cac tep CSV. In TAT CA KHOP neu moi so khop.
-
-Khong import ma nao cua du an: chi pandas va numpy. Nguong CLSI, anh xa ho quyet dinh va quy tac tach
-sul, aadA viet lai tai day tu chot truoc va QUY_TAC_DAC_TRUNG_HAG.md.
-
-  /c/Python313/python.exe -I results/mic_kiem_dinh_ngoai_20270221/verify_hag.py
-"""
 from pathlib import Path
 import json
 import sys
@@ -35,10 +28,11 @@ HO_THUOC = {
 TIN = {"HAG1": 70, "HAG2": 80, "HAG3": 60, "HAG4": 55, "HAG5": 60, "HAG6": 80, "HAG7": 60,
        "HAG8": 65, "HAG9": 85, "HAG10": 65, "HAG11": 55, "HAG12": 60, "HAG13": 30}
 
-SO = {}          # moi con so tinh lai, ten -> gia tri
+SO = {}
 LOI = []
 
 
+# thực hiện xử lý cho hàm dat
 def dat(ten, gt):
     SO[ten] = gt
 
@@ -46,13 +40,13 @@ def dat(ten, gt):
 SO_VN = r"-?\d{1,3}(?:\.\d{3})+(?:,\d+)?|-?\d+(?:,\d+)?"
 
 
+# đọc và nạp dữ liệu cho phần doc so
 def doc_so(s):
-    """'11.764' -> (11764.0, 0); '0,9264' -> (0.9264, 4)."""
     return float(s.replace(".", "").replace(",", ".")), (len(s.split(",")[1]) if "," in s else 0)
 
 
+# kiểm tra một điều kiện xác thực và ghi nhận kết quả khớp hay lệch
 def kiem(ten, ky_vong):
-    """So bao cao ghi dung nhu trong SUMMARY_VI.md; sai so cho phep la nua don vi chu so cuoi."""
     import re
     if ten not in SO:
         LOI.append(f"{ten}: khong duoc tinh lai")
@@ -71,11 +65,13 @@ def kiem(ten, ky_vong):
     print(f"  {'khop' if ok else 'LECH'}  {ten}: bao cao {ky_vong}, tinh lai {gt}")
 
 
+# thực hiện xử lý cho hàm snap
 def snap(v):
     g = np.array([2.0 ** k for k in range(-10, 12)])
     return np.log2(g[np.argmin(np.abs(np.log2(g) - np.log2(v)))]) if v > 0 else np.nan
 
 
+# thực hiện xử lý cho hàm kappa
 def kappa(a, b):
     a, b = np.asarray(a, int), np.asarray(b, int)
     po = float(np.mean(a == b))
@@ -84,6 +80,7 @@ def kappa(a, b):
     return float((po - pe) / (1 - pe)) if pe < 1 else np.nan
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     thuoc = list(pd.read_csv(ROOT / "results/mic_phu_hop_20270128/hi_theo_thuoc.csv", index_col=0).index)
@@ -190,7 +187,6 @@ def main():
         dat(f"so_thuoc_qua_{c}", int(so))
     dat("mang_sul_X", round(float(X.loc[tr, "sul"].mean()), 4))
     dat("mang_aadA_X", round(float(X.loc[tr, "aadA"].mean()), 4))
-    # tach sul va aadA theo van ban, viet lai doc lap
     s = S.copy()
     s["txt"] = (s.gene.fillna("") + " " + s["product"].fillna("")).str.lower()
     sul = s[s.txt.str.contains("sulfonamide resistance") | s.gene.fillna("").str.lower().str.match(r"^sul\d")]
@@ -202,7 +198,6 @@ def main():
     dat("sul_tep_cu", round(float(od[["folP", "sul1", "sul2"]].drop(columns="folP").max(axis=1).mean()), 4))
     dat("mang_sul_X_toan_bo", round(float(X.sul.mean()), 4))
     dat("so_bo_gen_X", len(X))
-    # ti le mang ho o Typhimurium (bo gen test moi)
     mt = m[m.ok & (m.nhom2 == "Typhimurium") & ~m.nhom2.isin(TAM)].genome_id.unique()
     for h in ["blaCMY", "sul", "tet"]:
         dat(f"typh_mang_{h}", round(float(P["P1a"].loc[mt, h].mean()), 4))
@@ -241,6 +236,7 @@ def main():
     dat("o_tinh_lai_khop_tep_o", bool(ok))
     dat("so_dong_hag_theo_o", len(Tt))
 
+    # thực hiện xử lý cho hàm bang
     def bang(tap, nh):
         return O[(O.tap == tap) & (O.nhanh == nh)].set_index(["nhom", "thuoc"])
     R, Sx = bang("moi", "R"), bang("moi", "S")
@@ -286,7 +282,6 @@ def main():
     dat("HAG13", round(float(tn.iloc[0]), 4))
     dat("cao_nhat_nhom", tn.index[-1])
     dat("cao_nhat_gia_tri", round(float(tn.iloc[-1]), 4))
-    # mo ta
     dat("phu_gop_R", round((e.phu * e.n_te).sum() / e.n_te.sum(), 4))
     dat("phu_gop_S", round((es.phu * es.n_te).sum() / es.n_te.sum(), 4))
     dat("rong_R", round(e.rong.mean(), 4))
@@ -318,7 +313,6 @@ def main():
     dat("gen_bo_senft_khang", int(gm2.n_khang.sum()))
     dat("gen_khang_typh", int(gm.loc["Typhimurium"].n_khang.sum()))
     dat("reading_cefoxitin", round(float(e.loc[("Reading", "cefoxitin"), "phu"]), 4))
-    # bang theo nhom
     for nh_ in MOI:
         x = e.loc[nh_]
         xs = Sx.loc[nh_].loc[x.index]
@@ -343,7 +337,6 @@ def main():
     iii = e.loc["IIIa 18:z4,z23:-"]
     dat("IIIa_azi", round(float(iii.loc["azithromycin", "phu"]), 4))
     dat("IIIa_chl", round(float(iii.loc["chloramphenicol", "phu"]), 4))
-    # tap tron luoi, quan sat chinh xac cua o moi du dk
     bm = B[(B.tap == "moi") & (B.kind == 0)].merge(e.reset_index()[["nhom", "thuoc"]], on=["nhom", "thuoc"])
     tR = bm.rong_R == bm.so_muc
     dat("typh_tron_luoi", round(float(tR[bm.nhom == "Typhimurium"].mean()), 4))
@@ -351,7 +344,6 @@ def main():
     dat("tron_luoi_S", round(float((bm.rong_S == bm.so_muc).mean()), 4))
     dat("phu_R_khong_tron", round(float(bm.phu_R[~tR].mean()), 4))
     dat("phu_S_cung_qs", round(float(bm.phu_S[~tR].mean()), 4))
-    # ca khang theo co mang ho quyet dinh
     Fp = P[giu.cach.iloc[0]]
     bk = B[(B.tap == "moi") & B.thuoc.isin(CLSI)].copy()
     bk = bk[bk.t >= np.log2(bk.thuoc.map(lambda x: CLSI[x][1]))]
@@ -476,10 +468,7 @@ def main():
     t2 = re.sub(r"\d{1,2}:\d{2}", " ", t2)
     t2 = re.sub(r"\d{1,2}/\d{1,2}/\d{4}", " ", t2)
     toks = re.findall(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)(?![\w])", t2)
-    # doi chieu voi so TINH LAI (khong phai voi so bao cao), nen moi con so trong tep phai bang mot
-    # con so tinh lai o do chinh xac duoc in
     gia = [float(x) for x in SO.values() if not isinstance(x, (str, bool))]
-    # so cau truc: vach chot truoc, do tin, san, nguong CLSI, taxon, dem, va mot so cua de bai
     CAU_TRUC = {
         "0,88": "vach HAG1", "0,03": "vach HAG3", "0,85": "vach HAG4", "0,05": "vach HAG5",
         "0,10": "vach HAG7, HAG10", "0,70": "vach HAG8, HAG11", "0,80": "vach HAG4 va nguong kappa",

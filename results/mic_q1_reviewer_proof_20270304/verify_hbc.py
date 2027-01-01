@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HBC tu tep CSV tho va kiem dinh Wilcoxon/G0a."""
 import json
 import sys
 from pathlib import Path
@@ -15,6 +14,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -24,6 +24,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     rep = json.loads((OUT / "hbc_so_bao_cao.json").read_text(encoding="utf-8"))
@@ -41,6 +42,7 @@ def main():
     check("No NaN in ab_fs ll", not ab_fs.ll.isna().any(), "")
     check("No NaN in temp ll/phu", not (temp.ll.isna().any() or temp.phu.isna().any()), "")
 
+    # thực hiện xử lý cho hàm s1
     def _s1(arm):
         g = sal_c[sal_c.arm == arm]
         ga = sal_a[sal_a.arm == arm]
@@ -62,14 +64,17 @@ def main():
     piv_cg = cg_ml.pivot(index=["species", "thuoc", "seed", "n_lab"], columns="method", values="ll")
     p_cg = {b: float(wilcoxon(piv_cg["UniMIC_SelfTau"] - piv_cg[b]).pvalue) for b in ["GBDT_Ordinal", "RF_Ordinal"]}
 
+    # thực hiện xử lý cho hàm c1b
     def _c1b(sp, nl, m):
         g = cg_ml[(cg_ml.species == sp) & (cg_ml.n_lab == nl) & (cg_ml.method == m)]
         return dict(ll=float(g.groupby("seed").ll.mean().mean()), auroc=float(g.groupby("seed").auroc.mean().mean()))
 
+    # thực hiện xử lý cho hàm c2a
     def _c2a(m):
         r = ab_zs[ab_zs.method == m].iloc[0]
         return dict(ll=float(r.ll), auroc=float(r.auroc))
 
+    # thực hiện xử lý cho hàm c2b
     def _c2b(nl, m):
         g = ab_fs[(ab_fs.n_lab == nl) & (ab_fs.method == m)]
         return dict(
@@ -79,6 +84,7 @@ def main():
             auroc_gen=float(g[g.thuoc == "gentamicin"].auroc.mean()),
         )
 
+    # thực hiện xử lý cho hàm c3
     def _c3(sp, m):
         g = temp[(temp.species == sp) & (temp.method == m)]
         return dict(

@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HBA theo dung PREREGISTRATION_HBA.md + kiem cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -12,6 +11,7 @@ HAZ = ROOT / "results/mic_unified_adaptive_20270301"
 OUT = ROOT / "results/mic_tauprior_panel_20270302"
 
 
+# thực hiện xử lý cho hàm agg cross cont
 def agg_cross_cont(df):
     rows = []
     for (sp, dr, meth), g in df.groupby(["species", "direction", "method"], sort=False):
@@ -32,6 +32,7 @@ def agg_cross_cont(df):
     return T_dir, T_all
 
 
+# thực hiện xử lý cho hàm agg fewshot
 def agg_fewshot(df):
     rows = []
     for (sp, nl, meth), g in df.groupby(["species", "n_lab", "method"], sort=False):
@@ -47,6 +48,7 @@ def agg_fewshot(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -63,7 +65,6 @@ def main():
     print("=== CONG G0a (TAI LAP HAZ) & G0b (DAO HAM) ===")
     print("  G0a:", meta["g0a"], "| G0b:", meta["g0b"])
 
-    # --- PHAN 1: CROSS-CONTINENT ---
     haz_p4_ren = haz_p4.copy()
     haz_p4_ren["method"] = haz_p4_ren["method"].replace({
         "AdaptiveTransfer_Unw": "AdaptiveTransfer_NoTau_Unw",
@@ -86,7 +87,6 @@ def main():
     print("\n--- E. coli EU->NA nalidixic acid ---")
     print(nal_by_m.loc[[m for m in show_m if m in nal_by_m.index]].round(4).to_string())
 
-    # --- PHAN 2 & 3: FEW-SHOT & ACTIVE ---
     haz_p23_ren = haz_p23.copy()
     haz_p23_ren["method"] = haz_p23_ren["method"].replace({
         "AdaptiveTransfer": "AdaptiveTransfer_NoTau",
@@ -104,7 +104,6 @@ def main():
         print(T23[T23.species == sp].sort_values(["n_lab", "method"]).to_string(
             index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # --- PHAN 4: CAUSAL PANEL NARROWING ---
     p4_rows = []
     for meth, g in p4_nar.groupby("method", sort=False):
         p4_rows.append(dict(
@@ -123,16 +122,19 @@ def main():
     print(p4_nar.groupby(["thuoc", "method"]).ll.mean().unstack()[
         ["NarrowCard_NoTau_ProgESS", "NarrowCard_SelfTau_ProgESS", "NarrowCard_SalTau_ProgESS"]].round(4).to_string())
 
-    # === CHAM 10 DU DOAN HBA1..HBA10 ===
+    # thực hiện xử lý cho hàm d1
     def _d1(sp, dr, m):
         return T1_dir[(T1_dir.species == sp) & (T1_dir.direction == dr) & (T1_dir.method == m)].iloc[0]
 
+    # thực hiện xử lý cho hàm a1
     def _a1(m):
         return T1_all[T1_all.method == m].iloc[0]
 
+    # thực hiện xử lý cho hàm f2
     def _f2(sp, nl, m):
         return T23[(T23.species == sp) & (T23.n_lab == nl) & (T23.method == m)].iloc[0]
 
+    # thực hiện xử lý cho hàm a4
     def _a4(m):
         return T4_nar[T4_nar.method == m].iloc[0]
 

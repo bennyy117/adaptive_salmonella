@@ -1,17 +1,14 @@
-"""Buoc 0a dot HAX: dem kha thi chinh xac MIC do that (Laboratory Method, mg/L) cua
-Escherichia coli (taxon 562) va Klebsiella pneumoniae (taxon 573) tren BV-BRC cho 7 thuoc CLSI,
-cung phan bo nen tang xet nghiem / phuong phap / quoc gia (khong chay mo hinh nao).
-"""
 import sys
 import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hag_lay as L  # noqa: E402
-import hal_dem as HD  # noqa: E402
+import hag_lay as L
+import hal_dem as HD
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     drugs = list(HD.BAY)

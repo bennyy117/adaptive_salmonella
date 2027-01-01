@@ -1,9 +1,0 @@
-mo_hinh,chieu,cach,spearman_tb,spearman_min,ngan_sach,o_goi_chung_voi_V0,he_so_chan_V0_tb,he_so_chan_cach_tb,chenh_so_o_goi_khang_o_05
-L1,huan moi kiem cu,V1,0.6866,0.3561,388,382,0.0,0.0,-1
-L1,huan moi kiem cu,V2,0.7032,0.3612,388,383,0.0,0.0,2
-L1,huan cu kiem moi,V1,0.7275,0.3833,506,476,0.0,0.0,-2
-L1,huan cu kiem moi,V2,0.8306,0.5589,506,481,0.0,0.0,-10
-L2,huan moi kiem cu,V1,0.8453,0.7879,388,370,-0.04,-0.0382,-13
-L2,huan moi kiem cu,V2,0.8458,0.782,388,368,-0.04,-0.0383,-11
-L2,huan cu kiem moi,V1,0.8884,0.7102,506,477,-0.0285,-0.0211,-27
-L2,huan cu kiem moi,V2,0.8988,0.7179,506,479,-0.0285,-0.021,-20

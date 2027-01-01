@@ -1,21 +1,11 @@
-"""Mo hinh thu tu co kiem duyet, ban DOI HAM MUC TIEU, dung cho dot HS.
-
-KHONG sua `mo_hinh_thu_tu.py`: moi dot truoc va moi phep kiem trong verify.py con phu thuoc vao no.
-
-Hai thay doi, moi cai bat tat rieng:
-  trong so w      nhan vao log hop ly tung quan sat. Dat theo kieu "can bang" thi quan sat khang
-                  duoc keo len bang tong trong so voi quan sat nhay, y het class_weight cua sklearn.
-  phat lech kappa cong kappa nhan trung binh khoi xac suat nam DUOI muc that. Day la cai sinh ra
-                  ca bo sot: can tren mot phia tut xuong duoi muc that khi khoi duoi qua lon.
-"""
 import numpy as np
 from scipy.optimize import minimize
 
-from mo_hinh_thu_tu import _cum, predict_grid, loglik       # noqa: F401
+from mo_hinh_thu_tu import _cum, predict_grid, loglik
 
 
+# thực hiện xử lý cho hàm trong so can bang
 def trong_so_can_bang(y):
-    """w[i] = n / (2 * so quan sat cung lop), y het class_weight='balanced'."""
     y = np.asarray(y).astype(int)
     n, w = len(y), np.ones(len(y))
     for c in (0, 1):
@@ -25,16 +15,13 @@ def trong_so_can_bang(y):
     return w
 
 
+# khoi xac suat nam duoi muc that, tinh mem de toi uu duoc
 def _khoi_duoi_mem(Cf, Cp, j, kind):
-    """Khoi xac suat nam DUOI muc that, tinh mem de toi uu duoc.
-
-    Voi quan sat do chinh xac hoac kiem duyet trai, do la P(bac < j) = Cp[i, j].
-    Voi quan sat kiem duyet phai (muc that LON HON j), do la P(bac <= j) = Cf[i, j].
-    """
     i = np.arange(len(j))
     return np.where(kind == 2, Cf[i, j], Cp[i, j])
 
 
+# thực hiện xử lý cho hàm nll w
 def _nll_w(par, Xd, j, kind, K, lam, w, kappa):
     nth = K - 1
     d = np.concatenate([[par[0]], np.exp(np.clip(par[1:nth], -10, 10))])
@@ -53,11 +40,8 @@ def _nll_w(par, Xd, j, kind, K, lam, w, kappa):
     return v
 
 
+# huấn luyện và khớp tham số mô hình cho phần fit w
 def fit_w(X, j, kind, K, lam=1.0, w=None, kappa=0.0):
-    """Nhu `mo_hinh_thu_tu.fit` nhung co trong so va phat lech.
-
-    Voi w toan 1 va kappa 0 thi ham nay phai cho DUNG ket qua cua ban goc; dot HS kiem dieu do.
-    """
     n, p = X.shape
     nth = K - 1
     if w is None:

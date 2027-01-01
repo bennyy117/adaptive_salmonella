@@ -1,0 +1,119 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Exact Analytical Gradient Derivations and Verification Gates}
+\label{sec:ch4_grads}
+
+Reliable numerical optimization of censored ordinal models with hundreds of correlated genomic features requires exact analytical gradients rather than noisy numerical approximations. Let $S_{i,k} = \sigma(\tau_k - \eta_i)$ and $S'_{i,k} = S_{i,k}(1 - S_{i,k})$ for $k \in \{0, \dots, K-2\}$. Because $\frac{\partial S_{i,k}}{\partial \eta_i} = -S'_{i,k}$ and $\frac{\partial S_{i,k}}{\partial \tau_k} = +S'_{i,k}$, the derivative of the weighted censored negative log-likelihood $\ell_i = -w_i \ln p_i$ with respect to $\eta_i$ takes the closed form:
+\begin{equation}
+\label{eq:ch4_deta}
+\frac{\partial \ell_i}{\partial \eta_i} =
+\begin{cases}
+\dfrac{w_i}{p_i}\left(S'_{i, j_i} - S'_{i, j_i - 1}\right) & \text{if } k_i = 0 \text{ (exact)}, \\[8pt]
+\dfrac{w_i}{p_i} S'_{i, j_i} & \text{if } k_i = 1 \text{ (left-censored)}, \\[8pt]
+-\dfrac{w_i}{p_i} S'_{i, j_i} & \text{if } k_i = 2 \text{ (right-censored)},
+\end{cases}
+\end{equation}
+with boundary conventions $S'_{i,-1} = S'_{i, K-1} = 0$. Similarly, the cutpoint gradient accumulates sparse contributions over each observation's active boundary indices:
+\begin{equation}
+\label{eq:ch4_dtau}
+\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} = \sum_{i : k_i=0, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=0, j_i-1=k} \frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=1, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=2, j_i=k} \frac{w_i}{p_i} S'_{i,k}.
+\end{equation}
+Applying the chain rule through the cumulative softplus map $\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{softplus}(r_m)$ yields the exact gradient with respect to unconstrained parameters $\boldsymbol{\theta}_\tau$:
+\begin{equation}
+\label{eq:ch4_chain}
+\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_0} = \sum_{k=0}^{K-2} \frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k}, \qquad
+\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial r_m} = \sigma(r_m) \sum_{k=m}^{K-2} \frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} \quad (m = 1, \dots, K-2).
+\end{equation}
+Adding the exact quadratic regularization derivatives $\nabla_{\boldsymbol{\beta}} \mathcal{R}_{\text{transfer}} = \boldsymbol{\lambda}_\beta \odot (\boldsymbol{\beta} - \boldsymbol{\beta}_{\text{prior}})$ and $\nabla_{\boldsymbol{\theta}_\tau} \mathcal{R}_{\text{SelfTau}} = \boldsymbol{\lambda}_\tau \odot (\boldsymbol{\theta}_\tau - \boldsymbol{\theta}_{\tau,0})$ yields the full gradient vector passed to L-BFGS-B.
+
+\begin{proposition}[Automated Finite-Difference Verification — Gates \texttt{G0a}/\texttt{G0b}]
+Across every new objective implemented in Rounds \texttt{HAV}, \texttt{HAZ}, and \texttt{HBA} (\texttt{MultiDrugBilinearOrdinal}, \texttt{MultiDrugResCrossAttnOrdinal}, \texttt{NodeGateDualEmbGraphOrdinal}, \texttt{AdaptiveTransfer}, \texttt{SelfTau}, and \texttt{SalTau}), central finite differences with step $\varepsilon = 10^{-6}$ satisfy
+\begin{equation}
+\max_q \frac{\left|g^{\text{analytic}}_q - g^{\text{numeric}}_q\right|}{\max\left(1,\; |g^{\text{analytic}}_q| + |g^{\text{numeric}}_q|\right)} < 10^{-6},
+\end{equation}
+enforced automatically as a mandatory pre-execution gate before any scientific experiment is permitted to run.
+\end{proposition}
+
+\section{Cutpoint Degeneracy Under Asymmetric Commercial Panels and \texttt{SelfTau} Identifiability}
+\label{sec:ch4_selftau}
+
+Why do standard ordinal models suffer catastrophic $-13.85$ nats log-likelihood collapse when transferred from a narrow commercial \gls{AST} panel (e.g., European nalidixic acid left-censored at $\leq 4$ mg/L) to a wide target panel (North American panels resolving $1, 2, 4, 8, \dots$ mg/L)?
+
+\begin{theorem}[Cutpoint Boundary Collapse Under Unobserved Interior Bins]
+Suppose that in a training panel, no exact observation falls into bin $j^* \in \{1, \dots, K-2\}$ and no censoring boundary terminates at $j^* - 1$, while positive mass falls at $j^*$ via left-censoring ($\leq j^*$) or at higher bins. Then the unregularized censored negative log-likelihood $\mathcal{L}_{\text{NLL}}$ is strictly non-increasing as the spacing $\Delta_{j^*} = \tau_{j^*} - \tau_{j^*-1} = \operatorname{softplus}(r_{j^*}) \to 0^+$. Consequently, any L-BFGS-B trajectory drives $r_{j^*} \to -\infty$, forcing $\hat{P}(Y = j^* \mid \mathbf{x}) = \sigma(\tau_{j^*} - \eta) - \sigma(\tau_{j^*-1} - \eta) \to 0$ uniformly for all $\mathbf{x}$. On any target hospital whose panel resolves bin $j^*$, each exact observation at $j^*$ incurs $\ln \hat{P}(Y = j^*) \to -\infty$.
+\end{theorem}
+
+\begin{proof}[Proof Sketch]
+Inspecting Eq.~\eqref{eq:ch4_dtau}, if no observation has exact index $j^*$ or boundary index $j^*-1$, then $\tau_{j^*-1}$ appears in $\mathcal{L}_{\text{NLL}}$ only through observations with $j_i < j^*-1$ (pushing $\tau_{j^*-1}$ upward to maximize $S_{i, j_i}$ or minimize $1 - S_{i, j_i}$ only via monotonicity coupling) or not at all; meanwhile any exact mass in bin $j^*+1$ maximizes $S_{i, j^*+1} - S_{i, j^*}$ by shrinking $\tau_{j^*}$ downward toward $\tau_{j^*-1}$. Because $\operatorname{softplus}(r_{j^*})$ has zero penalty as $r_{j^*} \to -\infty$, the infimum is achieved on the degenerate boundary $\Delta_{j^*} = 0$.
+\end{proof}
+
+\begin{proposition}[Strict Positive Spacing Guarantee Under \texttt{SelfTau}]
+Under the \texttt{SelfTau} penalty $\frac{\lambda_\delta}{2}(r_m - \bar{r}_1)^2$ with $\lambda_\delta > 0$, any unobserved spacing parameter $r_m$ receives zero data gradient $\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial r_m} = 0$ and therefore achieves its exact unique minimizer at $r_m^* = \bar{r}_1 = \ln(e-1)$, yielding strictly positive spacing $\Delta_m^* = \operatorname{softplus}(\bar{r}_1) = 1.0$ logit per unobserved two-fold dilution bin. Thus every interior bin retains well-calibrated non-zero probability mass across arbitrary commercial \gls{AST} cards without requiring any source-species cutpoint template.
+\end{proposition}
+
+\section{Finite-Sample Coverage Guarantee and Kish \gls{ESS} Bisection Invariance}
+\label{sec:ch4_conformal}
+
+Let $\{(X_i, Y_i)\}_{i=1}^{n_{\text{cal}}} \stackrel{\text{i.i.d.}}{\sim} P_{\text{cal}}$ and let a test point $(X_{n+1}, Y_{n+1}) \sim P_{\text{test}}$ satisfy the covariate-shift assumption $P_{\text{test}}(Y \mid X) = P_{\text{cal}}(Y \mid X)$ with Radon--Nikodym derivative $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$. By Tibshirani et al.\ \cite{tibshirani2019conformal}, the weighted conformal prediction set $\mathcal{C}_{1-\alpha}(X_{n+1})$ using exact weights $w(X_i)$ guarantees:
+\begin{equation}
+\label{eq:ch4_tib}
+\mathbb{P}\!\left(Y_{n+1} \in \mathcal{C}_{1-\alpha}(X_{n+1})\right) \geq 1 - \alpha.
+\end{equation}
+When $w(x)$ is estimated empirically on a high-dimensional genomic matrix $\mathbf{X} \in \{0,1\}^{N \times 669}$, finite-sample estimation variance inflates $\max_i \hat{w}_i / \sum_c \hat{w}_c$, causing two pathologies: (i) the test point's own weight $\tilde{w}_{n+1} > \alpha$ forces $q_{1-\alpha} = +\infty$ (trivially useless full-ladder intervals), or (ii) $\text{ESS}(\hat{\mathbf{w}}_{\text{cal}}) \ll 10$ causes wild quantile variance and under-coverage.
+
+\begin{proposition}[Monotonicity and Exact Ratio Invariance of \texttt{dieu\_tiet\_ess}]
+For any non-constant positive calibration weight vector $\mathbf{w}_{\text{cal}} \in \mathbb{R}_+^{n_{\text{cal}}}$, define the tempered effective sample size ratio
+\begin{equation}
+g(\beta) = \frac{1}{n_{\text{cal}}} \frac{\left(\sum_{i=1}^{n_{\text{cal}}} w_i^\beta\right)^2}{\sum_{i=1}^{n_{\text{cal}}} w_i^{2\beta}}, \qquad \beta \in [0, 1].
+\end{equation}
+Then: (1) $g(0) = 1$, $g(1) = \text{ESS}(\mathbf{w}_{\text{cal}})/n_{\text{cal}}$, and $g(\beta)$ is continuous and strictly decreasing on $[0, 1]$; (2) whenever $g(1) < \rho_{\min} < 1$, there exists a unique root $\beta^* \in (0, 1)$ such that $g(\beta^*) = \rho_{\min}$, found to precision $2^{-60} < 10^{-18}$ by 60 bisection steps; and (3) shifting both calibration and test log-weights by the identical constant $c_0 = \beta^* \max_i \ln w_i$ prevents floating-point overflow while preserving exact relative weights:
+\begin{equation}
+\frac{\exp(\beta^* \ln w_c - c_0)}{\exp(\beta^* \ln w_t - c_0)} = \left(\frac{w_c}{w_t}\right)^{\beta^*}.
+\end{equation}
+\end{proposition}
+Moreover, because $\beta^*$ depends \textit{solely} on the unlabeled covariate distributions $(\boldsymbol{\Phi}_{\text{cal}}, \boldsymbol{\Phi}_{\text{te}})$ and never on any test label $Y_{n+1}$, tempering preserves zero test-label leakage while interpolating smoothly between full covariate-shift correction ($\beta = 1$) and uniform weighting ($\beta = 0$) whenever shift is extreme.
+
+\section{Formal Seven-Vector Anti-Data-Leakage Architecture}
+\label{sec:ch4_antileakage}
+
+Following the data-leakage framework of Ultralytics \cite{ultralytics2024leakage} and Kapoor \& Narayanan \cite{kapoor2023leakage}, Table~\ref{tab:antileakage} audits all seven potential leakage pathways in genomic \gls{AST} pipelines and documents the exact programmatic barrier enforcing zero leakage inside \texttt{UniMIC-ESM2}.
+
+\begin{table}[H]
+\centering
+\caption{Formal seven-vector anti-data-leakage audit of \texttt{UniMIC-ESM2} compared against typical genomic ML pitfalls.}
+\label{tab:antileakage}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{2.8cm}p{4.0cm}p{4.6cm}p{3.0cm}}
+\toprule
+\textbf{Leakage Vector} & \textbf{How Typical Pipelines Leak} & \textbf{Exact Barrier in \texttt{UniMIC-ESM2}} & \textbf{Automated Audit Check} \\
+\midrule
+1. Duplicate BioSamples & Same isolate sequenced twice appears in train \& test & Global BioSample deduplication prior to splitting across all 4,503 external genomes & \texttt{soat\_ban\_thao\_3.py}: 0 BioSample overlap \\
+\addlinespace
+2. Phylogenetic / Clonal Split & Random split within 1 serovar (e.g., You et al.\ 2025) & Strictly serovar-disjoint (10 unseen serovars), genus-disjoint, order-disjoint, and continent-disjoint splits & Explicit disjoint set assertions in \texttt{hav/hax/haz/hbe\_chay.py} \\
+\addlinespace
+3. Preprocessing / Graph Centering & Computing embedding mean $\boldsymbol{\mu}$ or $\chi^2$/CMIM over train+test & $\boldsymbol{\mu}_{\text{tr}}$ and $\mathbf{A}_{\text{hom}}$ fitted exclusively on \texttt{tr\_prot\_idx}; zero supervised feature filtering & Code audit in \texttt{hav\_models.py} lines 386--400 \\
+\addlinespace
+4. Hyperparameter / Transfer Tuning & Selecting $(\alpha_0, \lambda_0)$ or $(\lambda_\delta, \rho_{\min})$ on test set & $(\alpha_0, \lambda_0)$ tuned strictly inside nested 3-fold CV of $\mathbf{X}_{\text{ad}}$; fixed defaults locked in preregistrations & \texttt{select\_and\_fit\_adaptive\_tau} + Tables S1--S3 plateaus \\
+\addlinespace
+5. Unsupervised Target Leakage & Using target labels to prune genes or weight calibration & \texttt{SelfCoreDecouple} and \texttt{w\_prog\_ess} consume unlabeled target features only (0\% target MIC labels) & Function signatures accept \texttt{X\_unlab}/\texttt{phi\_te} only \\
+\addlinespace
+6. Conformal Calibration Leakage & Computing conformal scores in-sample on training points & Strictly held-out calibration split (source) or 5-fold out-of-fold (\texttt{oof\_conformal\_bundle\_safe}) inside $\mathbf{X}_{\text{ad}}$ & Verified in \texttt{hba\_chay.py} lines 164--192 \\
+\addlinespace
+7. Temporal Causality Leakage & Randomly mixing 2001--2022 isolates across splits & Strict chronological cutoffs: \textit{S.\ enterica} $\leq 2016 \rightarrow 2017$--2022; \textit{E.\ coli} $\leq 2012 \rightarrow 2013$--2022; \textit{K.\ pn.} $\leq 2010 \rightarrow 2011$--2016 & Temporal scripts in \texttt{hbc\_chay.py} \& \texttt{hbe\_chay.py} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Computational Complexity Analysis}
+\label{sec:ch4_complexity}
+
+Let $P = 669$ be the RefSeq protein universe, $d = 640$ the frozen \texttt{ESM-2 150M} embedding width, $U \leq N$ the number of unique binary protein profiles in a cohort, and $P_{\text{ft}}$ the active feature dimension.
+\begin{itemize}[leftmargin=20pt]
+    \item \textbf{One-time Embedding Extraction:} Encoding 669 unique RefSeq proteins with frozen \texttt{ESM-2 150M} runs once offline on CPU ($\sim 3$ minutes total) and is cached with SHA-256 provenance; new genomes carrying already-cached RefSeq proteins require \textbf{zero} transformer forward passes.
+    \item \textbf{Graph Construction and \texttt{SelfCoreDecouple}:} Matrix multiplication $\hat{\mathbf{E}}\hat{\mathbf{E}}^\top$ costs $\mathcal{O}(P^2 d) \approx 2.8 \times 10^8$ FLOPs ($< 15$ ms on laptop CPU). Deduplicated max-pooling via \texttt{np.unique} costs $\mathcal{O}(U \bar{p} P_{\text{tr}})$ where average protein count per isolate $\bar{p} \approx 6$--$12$.
+    \item \textbf{L-BFGS-B Ordinal Training and Inference:} Each gradient evaluation costs $\mathcal{O}(N_{\text{tr}}(P_{\text{ft}} + K))$, converging in 20--55 iterations ($\sim 0.004$ seconds per antibiotic on CPU). By contrast, fine-tuning Qwen2-7B via LoRA requires multi-GPU VRAM and orders of magnitude greater energy and latency.
+\end{itemize}
+
+\end{document}

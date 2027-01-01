@@ -1,3 +1,0 @@
-breakpoint,n,R,TP,FN,FP,TN,VME,bao_nham
-"Ban ghi goc, khang khi >32",381,116,111,5,20,245,0.0431,0.0755
-"NARMS, khang khi >=32",381,123,118,5,13,245,0.0407,0.0504

@@ -1,13 +1,13 @@
-"""Kiem tra tru luong MIC pha loang cua A. baumannii (470) va P. aeruginosa (287) qua hag_lay."""
 import sys
 import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import hag_lay as L  # noqa: E402
+import hag_lay as L
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     for nm, tid in [("A_baumannii (470)", 470), ("P_aeruginosa (287)", 287)]:

@@ -1,7 +1,0 @@
-du_doan,noi_dung,quan_sat,ket_qua
-AP1,so o bo sot sach cua V1 va cua V2 deu nam trong khoang 58 toi 64 (lech khong qua 3 o so voi 61),"V1 47 o, V2 48 o (V0 61)",TRUOT
-AP2,so o bo sot sach cua V1 nam trong khoang 46 toi 52,V1 36 o (V0 49),TRUOT
-AP3,"ti le bo sot sach cua V1 lech so voi V0 duoi 0,01","V0 0.1523, V1 0.1383, lech 0.01403 (7 o)",TRUOT
-AP4,so o bao nham sach cua V1 lech so voi V0 khong qua 2 o,"V0 31 o, V1 15 o, lech 16 o",TRUOT
-AP5,"AP sach gop lech duoi 0,005 giua V0 va moi cach lam sach, cho ca L1 lan L2",L1 V1 +0.01225; L1 V2 +0.00996; L2 V1 +0.01011; L2 V2 +0.01034,TRUOT
-AP6,lam sach giup (so o bo sot sach cua V1 khong lon hon cua V0),V1 69 o so voi V0 76 o (-7),dat

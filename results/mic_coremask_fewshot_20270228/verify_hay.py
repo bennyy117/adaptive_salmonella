@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAY tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -18,6 +17,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -27,9 +27,9 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    # 1. Independently re-verify G0b analytical gradients
     g0b = HAY_RUN.check_g0b_gradients_hay()
     for k, v in g0b.items():
         check(f"G0b HAY {k} grad < 1e-6", v < 1e-6, v)
@@ -43,7 +43,7 @@ def main():
     check("No NaN in p1 ll", not p1.ll.isna().any(), "")
     check("No NaN in p2 ll/phu/rong", not (p2.ll.isna().any() or p2.phu.isna().any() or p2.rong.isna().any()), "")
 
-    # 2. Independently verify G0a reproduction of HAW & HAX
+    # thực hiện xử lý cho hàm agg1
     def _agg1(sp, arm):
         g = p1[(p1.species == sp) & (p1.arm == arm)]
         c20 = g[g.n_cx >= 20]
@@ -63,10 +63,11 @@ def main():
     check("G0a E_coli sot == HAX (23)", ec_raw["sot"] == int(hax_ec["sot"]), ec_raw["sot"])
     check("G0a K_pneumo sot == HAX (634)", kp_raw["sot"] == int(hax_kp["sot"]), kp_raw["sot"])
 
-    # 3. Independently verify all 10 predictions HAY1..HAY10
+    # thực hiện xử lý cho hàm d1
     def _d1(ab, arm):
         return p1[(p1.species == "E_coli") & (p1.thuoc == ab) & (p1.arm == arm)].iloc[0]
 
+    # thực hiện xử lý cho hàm agg2
     def _agg2(sp, nl, meth):
         g = p2[(p2.species == sp) & (p2.n_lab == nl) & (p2.method == meth)]
         return dict(

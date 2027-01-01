@@ -1,9 +1,0 @@
-dem 33: 16 du doan, 12 phep thu that, 3 truot, 4 khong phai phep thu
-  do tin trung binh 60.6, ti le dat 0.7500, truot ky vong 4.7, Brier 0.2367
-dem 2 toi 33: 532 phep thu that, 168 truot, do tin trung binh 61.5, ti le dat 0.6842
-  tong du doan da cham 597, khong phai phep thu 65
-
-muoi phep chia: 7 phep co tu 10 bo gen don trong kho, 7 phep bo duoc blaHERA
-  trung vi o sai: chuan 53.0, sau khi soat 42.5
-
-FF: 11 tren 20 cap soat duoc, trung vi dem don 20.0, co mau can tu 40 toi 1770, trung vi 250

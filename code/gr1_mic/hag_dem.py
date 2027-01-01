@@ -1,18 +1,3 @@
-"""Dot HAG, buoc 2: dem kha thi TRUOC khi chot truoc. Khong khop mo hinh nao.
-
-Doc hai tep do hag_lay.py ghi, lam sach dung nhu chay_hc.load() lam voi cohort, roi dem theo
-serovar moi va theo thuoc nghien cuu: so bo gen co MIC (chinh xac hoac kiem duyet), so do chinh xac,
-so ca khang theo nguong CLSI (chi cac thuoc co nguong, giao voi muoi thuoc nghien cuu).
-
-Nhom serovar, quyet dinh truoc khi dem, ly do ghi canh tung dong:
-  Typhimurium, Typhimurium var. 5-, Typhimurium var. Copenhagen  -> Typhimurium (cung serovar, bien
-      the mat khang nguyen O5, khong phai dong khac)
-  I 4,5,12:i:-, I 4,[5],12:i:-, I 4,12:i:-                       -> I 4,[5],12:i:- (Typhimurium mot
-      pha; tach rieng vi giam sat goi rieng)
-  moi chuoi khac giu nguyen.
-
-  /c/Python313/python.exe code/gr1_mic/hag_dem.py
-"""
 from pathlib import Path
 import sys
 
@@ -21,7 +6,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                     # noqa: E402
+import chay_hc as H
 
 OUT = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 TAM = ["Heidelberg", "Saintpaul", "Enteritidis", "Kentucky", "Anatum", "Infantis", "Montevideo",
@@ -30,17 +15,14 @@ GOP = {"Typhimurium var. 5-": "Typhimurium", "Typhimurium var. Copenhagen": "Typ
        "I 4,5,12:i:-": "I 4,[5],12:i:-", "I 4,12:i:-": "I 4,[5],12:i:-"}
 
 
+# thực hiện xử lý cho hàm thuoc nghien cuu
 def thuoc_nghien_cuu():
     return list(pd.read_csv(ROOT / "results/mic_phu_hop_20270128/hi_theo_thuoc.csv",
                             index_col=0).index)
 
 
+# nhu chayhc.load(): laboratory method, so doc duoc, mg/l, quy ve day nhan doi
 def lam_sach(A, thuoc):
-    """Nhu chay_hc.load(): Laboratory Method, so doc duoc, mg/L, quy ve day nhan doi.
-
-    Khac mot cho, co chu y: cohort giu ban ghi DAU TIEN khi mot cap (bo gen, thuoc) co nhieu ban ghi.
-    O day cap nao co ban ghi MAU THUAN (khac dau hoac khac gia tri) thi BO ca cap, va dem lai.
-    """
     A = A.copy()
     A["v"] = pd.to_numeric(A.measurement_value, errors="coerce")
     n0 = len(A)
@@ -60,6 +42,7 @@ def lam_sach(A, thuoc):
     return A, info
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 250)
@@ -76,7 +59,6 @@ def main():
     G["nhom"] = G.serovar.map(lambda s: GOP.get(s, s))
     G["trong_cohort_raw"] = G.genome_id.isin(da_co)
     G["serovar_tam"] = G.nhom.isin(TAM)
-    # mot bo gen moi bio sample: giu genome_id nho nhat theo thu tu chuoi
     G = G.sort_values("genome_id")
     G["trung_biosample"] = G.biosample_accession.notna() & G.duplicated("biosample_accession")
     print(f"bo gen: {len(G)}; trong cohort raw: {int(G.trong_cohort_raw.sum())}; "
@@ -89,9 +71,7 @@ def main():
     M["khang"] = np.where(rmin.notna(), (M.t >= np.log2(rmin.astype(float))).astype(float), np.nan)
     M.to_csv(OUT / "hag_mic_sach.csv", index=False)
 
-    # tap moi: khong phai tam serovar, khong co trong cohort raw, khong trung biosample
     N = M[~M.serovar_tam & ~M.trong_cohort_raw & ~M.trung_biosample].copy()
-    # doi chung: tam serovar cu nhung bo gen CHUA tung o trong cohort
     C = M[M.serovar_tam & ~M.trong_cohort_raw & ~M.trung_biosample].copy()
     rows = []
     for ten, D in [("moi", N), ("doi_chung_serovar_cu", C)]:
@@ -102,7 +82,6 @@ def main():
                              co_clsi=ab in H.CLSI))
     K = pd.DataFrame(rows)
     K.to_csv(OUT / "hag_kha_thi.csv", index=False)
-    # tom theo nhom
     for ten in ["moi", "doi_chung_serovar_cu"]:
         k = K[K.tap == ten]
         s = k.groupby("nhom").agg(

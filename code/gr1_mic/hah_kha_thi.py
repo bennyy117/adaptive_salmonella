@@ -1,15 +1,3 @@
-"""Dot HAH, buoc 0: dem kha thi DUNG dai luong ma du doan noi toi, TRUOC khi chot truoc.
-
-Dai luong: so bo gen THAT SU KHANG nam trong tap hieu chuan, theo tung thuoc va tung serovar giu lai,
-duoi dung hai cach dung tap hieu chuan se chay (chia doi chuan va gop cheo dong), va duoi hai dinh
-nghia nhan khang:
-  quy_uoc     t >= log2(R), dung y nhu moi dot truoc (HAE, HS, HQ...). Nhan chinh.
-  kiem_duyet  ton trong kiem duyet: ghi "> v" thi MIC that >= 2v, nen khang khi t + 1 >= log2(R).
-
-Khong khop mo hinh nao, khong nhin ket qua nao. Chi dem.
-
-  /c/Python313/python.exe code/gr1_mic/hah_kha_thi.py
-"""
 from pathlib import Path
 import hashlib
 import sys
@@ -19,17 +7,19 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
+import chay_hc as H
+import chay_hi as I
 
 OUT = ROOT / "results/mic_kiem_soat_rui_ro_20270221"
 
 
+# thực hiện xử lý cho hàm kieu
 def kieu(sign):
     sign = np.asarray(sign, dtype=object)
     return np.where(np.isin(sign, ["<=", "<"]), 1, np.where(np.isin(sign, [">", ">="]), 2, 0))
 
 
+# thực hiện xử lý cho hàm nhan khang
 def nhan_khang(t, kind, rmin, dinh_nghia):
     r = np.log2(rmin)
     if dinh_nghia == "quy_uoc":
@@ -37,8 +27,8 @@ def nhan_khang(t, kind, rmin, dinh_nghia):
     return np.where(kind == 2, t + 1.0 >= r, np.where(kind == 1, False, t >= r)).astype(int)
 
 
+# tap hieu chuan chia doi chuan: max(40, 25%) cua moi bo gen huan luyen, hat md5
 def chia_doi(ab, cham, itr):
-    """Tap hieu chuan chia doi chuan: max(40, 25%) cua MOI bo gen huan luyen, hat MD5."""
     rng = np.random.default_rng(int(hashlib.md5(f"{ab}|{cham}".encode()).hexdigest()[:8], 16))
     k = max(40, int(0.25 * len(itr)))
     if k >= len(itr) - 80:
@@ -47,6 +37,7 @@ def chia_doi(ab, cham, itr):
     return ihc, np.setdiff1d(itr, ihc)
 
 
+# thực hiện xử lý cho hàm du lieu
 def du_lieu():
     lab, _, X, sv = H.load()
     lab = lab[lab.genome_id.isin(X.index)].copy()
@@ -56,6 +47,7 @@ def du_lieu():
     return lab, X, [a for a in H.CLSI if a in thuoc]
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)

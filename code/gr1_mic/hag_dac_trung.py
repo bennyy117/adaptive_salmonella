@@ -1,11 +1,3 @@
-"""Dot HAG, buoc 3b: dung 30 cot ho gene tu sp_gene NDARO, do dong thuan voi X tren tap huan luyen,
-chon cach dung va loai thuoc theo quy tac da chot o QUY_TAC_DAC_TRUNG_HAG.md (19:07 ngay 14/12/2026).
-
-Khong doc ket cuc nao cua bo gen serovar moi. Chi dung nhan MIC cua cohort tam serovar de biet bo gen
-nao thuoc tap huan luyen cua thuoc nao.
-
-  /c/Python313/python.exe code/gr1_mic/hag_dac_trung.py
-"""
 from pathlib import Path
 import re
 import sys
@@ -16,9 +8,9 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 sys.path.insert(0, str(ROOT / "code/seqgraph_pipeline"))
-import canon as C                                        # noqa: E402
-import chay_hc as H                                      # noqa: E402
-import hag_dem as D                                      # noqa: E402
+import canon as C
+import chay_hc as H
+import hag_dem as D
 
 OUT = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 HO_THUOC = {
@@ -36,8 +28,8 @@ HO_THUOC = {
 NGUONG_KAPPA = 0.80
 
 
+# thực hiện xử lý cho hàm ho p0
 def ho_P0(gene, product):
-    """Dung nhu external_fetch.fam + build_unified.family."""
     g = gene.strip() if isinstance(gene, str) else ""
     if not g:
         p = product if isinstance(product, str) else ""
@@ -53,8 +45,8 @@ def ho_P0(gene, product):
     return C.canon(g)
 
 
+# tach theo van ban san pham, roi van qua canon.canon
 def ho_P1(gene, product):
-    """Tach theo van ban san pham, roi van qua canon.canon."""
     g = gene.strip() if isinstance(gene, str) else ""
     p = product if isinstance(product, str) else ""
     s = f"{g} {p}".lower()
@@ -83,6 +75,7 @@ def ho_P1(gene, product):
     return ho_P0("", p)
 
 
+# thực hiện xử lý cho hàm ma tran
 def ma_tran(S, ham, cot, gids, loc=None):
     S = S if loc is None else S[loc(S)]
     f = [ham(g, p) for g, p in zip(S.gene, S["product"])]
@@ -95,6 +88,7 @@ def ma_tran(S, ham, cot, gids, loc=None):
     return M
 
 
+# thực hiện xử lý cho hàm kappa
 def kappa(a, b):
     a, b = np.asarray(a, int), np.asarray(b, int)
     po = float(np.mean(a == b))
@@ -103,6 +97,7 @@ def kappa(a, b):
     return float((po - pe) / (1 - pe)) if pe < 1 else np.nan
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 250)
@@ -122,7 +117,6 @@ def main():
     }
     for k, M in cach.items():
         M.to_csv(OUT / f"hag_dac_trung_{k}.csv")
-    # tap huan luyen thuc te: bo gen tam serovar, trong X, co MIC do that cua thuoc nghien cuu
     lab = lab[lab.genome_id.isin(X.index) & lab.antibiotic.isin(thuoc)].copy()
     lab["serovar"] = lab.genome_id.map(sv)
     lab = lab[lab.serovar.isin(D.TAM)]
@@ -157,7 +151,6 @@ def main():
     print("\n=== chi so cap thuoc ===")
     print(TH.pivot(index="thuoc", columns="cach", values=["mang_X", "mang_sp", "kappa", "qua"])
           .to_string())
-    # chon cach theo quy tac
     tom = []
     for k in cach:
         h = HO[(HO.cach == k) & (HO.mang_X >= 0.02)]

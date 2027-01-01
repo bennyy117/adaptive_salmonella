@@ -1,8 +1,3 @@
-"""Kiem chung doc lap cho dot HAT (mo rong dac trung sang muc allele va danh muc trong mo hinh).
-
-KHONG nhap hat_cham.py. Tinh lai toan bo bang moi, doi_chung, LOSO, Kish, cong G0, cac ket qua
-du doan, va khop lai tu dau 1 lo ngoai (gentamicin Senftenberg, nhanh B) de chac khong loi chay.
-"""
 from pathlib import Path
 import json
 import sys
@@ -18,6 +13,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, a, b, tol=1e-9):
     global ok_n, fail_n
     if isinstance(a, (bool, np.bool_)) or isinstance(b, (bool, np.bool_)):
@@ -34,6 +30,7 @@ def check(name, a, b, tol=1e-9):
         print(f"LECH {name}: tinh lai={a} | da bao={b}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     bao = json.loads((OUT / "hat_so_bao_cao.json").read_text(encoding="utf-8"))
@@ -43,7 +40,6 @@ def main():
     H = pd.read_csv(HAL / "hal_theo_bo_gen.csv", dtype={"genome_id": str})
     L = pd.read_csv(OUT / "ledger_rows.csv").set_index("pred_id")
 
-    # 1. G0 vs HAL
     k = ["tap", "nhom", "thuoc", "genome_id"]
     J = EXT.merge(H[k + ["muc_tren_R", "chac_R", "chac_ghep", "phu_R"]], on=k, how="left")
     check("G0 rows", len(J), 20684, 0)
@@ -53,7 +49,6 @@ def main():
     mp = J.phu_R.notna()
     check("G0 phu", int((np.abs(J.loc[mp, "phu_A"] - J.loc[mp, "phu_R"]) > 1e-12).sum()), 0, 0)
 
-    # 2. Verify all 3 summary tables independently
     for label, df, cell_col in [("moi", EXT[EXT.tap == "moi"], "nhom"),
                                 ("doi_chung", EXT[EXT.tap == "doi_chung"], "nhom"),
                                 ("loso", LOSO, "cham")]:
@@ -76,12 +71,10 @@ def main():
                     check(f"{label} {mode} n_cell", len(ps), rep[mode]["n_cell"], 0)
                     check(f"{label} {mode} phu_cell", float(np.mean(ps)), rep[mode]["phu_cell"], 1e-10)
 
-    # 3. Kish medians
     km = KISH[KISH.tap == "moi"]
     for nm in ["A", "B", "B_w30", "C"]:
         check(f"Kish {nm}", float(km[km.nhanh == nm].kish_ratio.median()), bao["kish_med"][nm], 1e-10)
 
-    # 4. Ledger verification
     MOI = EXT[EXT.tap == "moi"]
     gen_B = int(((MOI.thuoc == "gentamicin") & (MOI.chac_B == 1) & (MOI.khang == 1)).sum())
     sot_B = int(((MOI.chac_B == 1) & (MOI.khang == 1)).sum())

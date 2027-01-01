@@ -1,3 +1,0 @@
-hinh 1: xong
-hinh 2: xong | {('Correct calls', 'External'): 48, ('Correct calls', 'Internal'): 161, ('False alarms', 'External'): 66, ('False alarms', 'Internal'): 11, ('Missed cells', 'External'): 21, ('Missed cells', 'Internal'): 38, ('Negative controls', 'External'): 13, ('Negative controls', 'Internal'): 19}
-hinh 3: xong

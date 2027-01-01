@@ -1,0 +1,256 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Overview of the Seven-Block \texttt{UniMIC-ESM2} Architecture}
+\label{sec:ch3_overview}
+
+The complete end-to-end architecture of \texttt{UniMIC-ESM2} is organized into seven modular, analytically tractable processing blocks, illustrated in Figure~\ref{fig:arch_overall}. Unlike black-box fine-tuned LLMs, every intermediate representation is an explicitly typed vector or matrix with deterministic dimensions, enabling full interpretability, sub-second CPU inference ($0.004$ seconds per antibiotic), and automated finite-difference gradient verification.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{arch_overall.png}
+    \caption{End-to-end seven-block architecture of \texttt{UniMIC-ESM2}, annotating every intermediate vector/matrix dimension from raw \gls{BVBRC} whole-genome and broth-dilution \gls{MIC} tables to calibrated 90\% conformal prediction sets and blind anti-leakage evaluation.}
+    \label{fig:arch_overall}
+\end{figure}
+
+Table~\ref{tab:io_contracts} summarizes the exact input--output tensor contract of all seven blocks so that the mathematical specification in this chapter maps one-to-one onto the Python implementation analyzed in Chapter~\ref{ch:results} and the accompanying 85+ slide Vietnamese code walkthrough.
+
+\begin{table}[H]
+\centering
+\caption{Exact input--output tensor/matrix contracts across all seven blocks of \texttt{UniMIC-ESM2}.}
+\label{tab:io_contracts}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{1.2cm}p{2.9cm}p{3.6cm}p{3.6cm}p{3.2cm}}
+\toprule
+\textbf{Block} & \textbf{Module Name} & \textbf{Input Tensor / Format} & \textbf{Output Tensor / Format} & \textbf{Primary Code File} \\
+\midrule
+B1 & WGS/MIC Ingestion \& Hygiene & Raw BV-BRC JSON/CSV + RefSeq FASTA & $\mathbf{X}_{\text{raw}} \in \{0,1\}^{N \times 669}$, $\mathbf{j} \in \mathbb{Z}^N$, $\mathbf{k} \in \{0,1,2\}^N$ & \texttt{hax\_lay\_du\_lieu.py}, \texttt{hbe\_lay\_du\_lieu.py} \\
+\addlinespace
+B2 & \texttt{ESM-2 150M} HomGraph & FASTA sequences ($P=669$), train indices $\mathcal{I}_{\text{tr}}$ & $\mathbf{E} \in \mathbb{R}^{669 \times 640}$, $\mathbf{A}_{\text{hom}} \in \mathbb{R}^{669 \times P_{\text{tr}}}$, $\mathbf{d}^{-1/2} \in \mathbb{R}^{P_{\text{tr}}}$ & \texttt{haw\_trich\_scale.py}, \texttt{hav\_models.py} \\
+\addlinespace
+B3 & \texttt{SelfCoreDecouple} & $\mathbf{E} \in \mathbb{R}^{P \times 640}$, unlabeled $\mathbf{X}_{\text{unlab}} \in \{0,1\}^{N_{\text{u}} \times P}$ & $\mathbf{m}_{\text{core}} \in \{0,1\}^P$, $\mathbf{A}_{\text{dec}} \in \mathbb{R}^{P \times P_{\text{tr}}}$, $\tilde{\mathbf{X}} \in \mathbb{R}^{N \times P_{\text{ft}}}$ & \texttt{haz\_chay.py} \\
+\addlinespace
+B4 & Modular \texttt{QRDR/Porin} & 4 PGFam protein sequences (\textit{gyrA}, \textit{parC}, \textit{ompF}, \textit{ompC}) & $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ concatenated to $\mathbf{X}_{\text{ft}} \in \mathbb{R}^{N \times (P_{\text{ft}}+8)}$ & \texttt{hbe\_lay\_du\_lieu.py}, \texttt{hbe\_chay.py} \\
+\addlinespace
+B5 & Censored Ordinal + \texttt{AdaptiveTransfer} + \texttt{SelfTau} & $\mathbf{X}_{\text{tr}} \in \mathbb{R}^{N_{\text{tr}} \times P_{\text{ft}}}$, $(\mathbf{j},\mathbf{k},\mathbf{w})$, prior $\boldsymbol{\beta}_{\text{sal}}$ & $\hat{\boldsymbol{\beta}} \in \mathbb{R}^{P_{\text{ft}}}$, $\hat{\boldsymbol{\tau}} \in \mathbb{R}^{K-1}$, $\boldsymbol{\eta} \in \mathbb{R}^N$, $\hat{\mathbf{P}} \in [0,1]^{N \times K}$ & \texttt{hau\_cross\_attn.py}, \texttt{hba\_chay.py} \\
+\addlinespace
+B6 & Weighted Conformal (\texttt{w\_prog\_ess}) & Calibration scores $(s^{(1)}, s^{(2)})$, $\boldsymbol{\phi}_{\text{cal}}, \boldsymbol{\phi}_{\text{te}} \in \mathbb{R}^{N \times (K+1)}$ & Weights $\mathbf{w}^\beta$, upper bound $\mathbf{U} \in \mathbb{R}^N$, sets $\mathcal{C}_{0.90}$, confident S flag & \texttt{conformal\_trong\_so.py}, \texttt{haw\_conformal.py} \\
+\addlinespace
+B7 & Blind Evaluation \& Audit & Held-out ground truth $(\mathbf{j}_{\text{te}}, \mathbf{k}_{\text{te}}, y_{\text{R}})$ & VME, ME, EA, LL, AUROC, F1, Coverage, Width, Bootstrap/Wilcoxon & \texttt{hbd\_chay.py}, \texttt{hbe\_chay.py}, \texttt{soat\_ban\_thao\_3.py} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Block 1: Multi-Order Dataset Curation and Strict Data Hygiene}
+\label{sec:ch3_data}
+
+All experimental cohorts were extracted from \gls{BVBRC} \cite{olson2023bvbrc} under strict automated laboratory-method filtering rules designed to eliminate computational pseudo-labels and heterogeneous assay artifacts:
+\begin{itemize}[leftmargin=20pt]
+    \item \textbf{Assay Purity:} Strictly \texttt{evidence == "Laboratory Method"} (100.0\%), \texttt{measurement\_unit == "mg/L"} (100.0\%), and \textbf{0\% disk-diffusion} records.
+    \item \textbf{Deduplication:} Exactly one genome per unique NCBI \texttt{BioSample} accession across the entire 5-genus universe (\textbf{0 duplicate BioSamples}).
+    \item \textbf{Censoring Encoding:} Every measurement sign is parsed into a three-class indicator $k_i \in \{0, 1, 2\}$ where $k_i = 0$ denotes an exact dilution ($=$), $k_i = 1$ denotes left-censoring ($\leq$ or $<$), and $k_i = 2$ denotes right-censoring ($>$ or $\geq$), mapped to integer ladder index $j_i \in \{0, \dots, K_d - 1\}$ on the drug-specific $\log_2$ two-fold dilution grid $\mathcal{M}_d$. Right-censored endpoints at the upper boundary are clamped to $j_i \leq K_d - 2$ so that $P(Y_i > j_i) = 1 - \sigma(\tau_{j_i} - \eta_i)$ remains strictly well-defined.
+    \item \textbf{Protein Universe:} Standard automated \gls{NDARO} specialty-gene annotations link each genome to NCBI RefSeq protein accessions (\texttt{WP\_*}) without any manual gene-to-drug mapping table. Across all five genera and three bacterial orders, the deduplicated RefSeq protein universe comprises \textbf{669 unique proteins} (179 in \textit{Salmonella}, expanding to 362 with \textit{E.\ coli} and \textit{K.\ pneumoniae}, 492 with initial \textit{A.\ baumannii}, and 669 after adding 6-drug \gls{CRAB} \textit{A.\ baumannii} and \textit{P.\ aeruginosa}).
+\end{itemize}
+
+Table~\ref{tab:dataset_summary} provides the complete census of the training cohort and all blind external validation cohorts.
+
+\begin{table}[H]
+\centering
+\caption{Complete deduplicated multi-order dataset census (100\% Laboratory Method, 100\% mg/L, 0\% Disk Diffusion, 0 BioSample duplicates).}
+\label{tab:dataset_summary}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrl}
+\toprule
+\textbf{Cohort / Role} & \textbf{Bacterial Order} & \textbf{Genomes} & \textbf{Total MICs} & \textbf{Exact (`=')} & \textbf{Resistant (R)} & \textbf{Antibiotics \& Split Design} \\
+\midrule
+\textit{S.\ enterica} Source Train & \textit{Enterobacterales} & 1,677 & 16,650 & --- & --- & 10 drugs, source serovars (train + OOF cal) \\
+\midrule
+\textit{S.\ enterica} Blind External & \textit{Enterobacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 serovar overlap) \\
+\textit{E.\ coli} Cross-Genus & \textit{Enterobacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
+\textit{K.\ pneumoniae} Cross-Genus & \textit{Enterobacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non-US (EU/Am$\leftrightarrow$SEA) \\
+\textit{A.\ baumannii} CRAB (HBE) & \textit{Moraxellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
+\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudomonadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti-pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non-US) \\
+\midrule
+\textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 unique RefSeq proteins embedded in \texttt{ESM-2 150M}} \\
+\bottomrule
+\multicolumn{7}{l}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin/ciprofloxacin genomes from Round \texttt{HBC} across the unified 4,503-BioSample external archive.}
+\end{tabular}}
+\end{table}
+
+\section{Block 2: Frozen \texttt{ESM-2 150M} Protein Homology Graph}
+\label{sec:ch3_esm2}
+
+Each RefSeq protein sequence $s_u$ ($u \in \{1, \dots, P\}$, $P=669$) of amino-acid length $L_u$ is passed once through the frozen pretrained transformer \texttt{facebook/esm2\_t30\_150M\_UR50D} (30 layers, $d = 640$) under \texttt{torch.no\_grad()}. Excluding the special \texttt{<cls>} and \texttt{<eos>} tokens, residue representations $\mathbf{H}_u \in \mathbb{R}^{L_u \times 640}$ are mean-pooled to obtain the protein embedding $\mathbf{e}_u = \frac{1}{L_u} \sum_{\ell=1}^{L_u} \mathbf{H}_u[\ell, :] \in \mathbb{R}^{640}$, stacked into $\mathbf{E} \in \mathbb{R}^{P \times 640}$.
+
+To eliminate transformer embedding anisotropy strictly without test leakage, centering is computed \textit{exclusively} over the training-protein index set $\mathcal{I}_{\text{tr}}$ ($|\mathcal{I}_{\text{tr}}| = P_{\text{tr}}$):
+\begin{equation}
+\label{eq:ch3_centered_cos}
+\boldsymbol{\mu}_{\text{tr}} = \frac{1}{P_{\text{tr}}} \sum_{v \in \mathcal{I}_{\text{tr}}} \mathbf{e}_v, \qquad
+\hat{\mathbf{e}}_u = \frac{\mathbf{e}_u - \boldsymbol{\mu}_{\text{tr}}}{\max(\|\mathbf{e}_u - \boldsymbol{\mu}_{\text{tr}}\|_2, 10^{-12})}, \qquad
+C_{u,v} = \hat{\mathbf{e}}_u^\top \hat{\mathbf{e}}_v.
+\end{equation}
+Thresholding at $\tau_{\text{hom}} = 0.85$ (justified by unsupervised train-only null calibration where 99.5\% of amino-acid-shuffled pairs fall below 0.35) defines the homology propagation operator $\mathbf{A}_{\text{hom}} \in \mathbb{R}^{P \times P_{\text{tr}}}$ with exact unit self-loops on training nodes:
+\begin{equation}
+\label{eq:ch3_ahom}
+[\mathbf{A}_{\text{hom}}]_{u, v} =
+\begin{cases}
+1.0 & \text{if } u = \mathcal{I}_{\text{tr}}[v], \\
+C_{u, \mathcal{I}_{\text{tr}}[v]} & \text{if } C_{u, \mathcal{I}_{\text{tr}}[v]} \geq \tau_{\text{hom}}, \\
+0 & \text{otherwise.}
+\end{cases}
+\end{equation}
+Let $d_v = \max\left(\sum_{u \in \mathcal{I}_{\text{tr}}} [\mathbf{A}_{\text{hom}}]_{u,v},\, 1\right)$ be the training-node degree. For any genome $i$ carrying protein set $\mathcal{P}_i = \{u : X_{\text{raw}}[i, u] = 1\}$, Block 2 computes the degree-normalized \textbf{max-pooled} graph feature vector $\tilde{\mathbf{x}}_i \in \mathbb{R}^{P_{\text{tr}}}$:
+\begin{equation}
+\label{eq:ch3_maxpool}
+\tilde{x}_{i,v} = d_v^{-1/2} \max_{u \in \mathcal{P}_i} [\mathbf{A}_{\text{hom}}]_{u,v}, \qquad v = 1, \dots, P_{\text{tr}}.
+\end{equation}
+
+\begin{remark}[Why Max-Pooling Instead of Mean-Pooling?]
+In an allelic cluster containing 15 homologs, a resistant isolate typically carries only \textit{one} allele. Mean-pooling divides its activation by cluster size ($\approx 1/15$), diluting the resistance signal. Max-pooling preserves the full cosine activation of the closest present homolog (e.g., an unseen \texttt{cmlA1} protein activating the trained \texttt{floR} node at $0.950 \cdot d_v^{-1/2}$), enabling zero-shot transfer across unseen resistance gene families while $d_v^{-1/2}$ prevents large allelic clusters from dominating L2 regularization.
+\end{remark}
+
+\section{Block 3: Source-Free Unsupervised \texttt{SelfCoreDecouple}}
+\label{sec:ch3_selfcore}
+
+When projecting the \textit{Salmonella} homology graph onto a new genus such as \textit{E.\ coli}, an acute biological collision occurs: \textit{E.\ coli} carries chromosomal \texttt{blaEC} in 95.5\% of isolates (typically phenotypically silent in susceptible strains), yet \texttt{blaEC} shares centered cosine similarity $0.94$--$0.96 \geq \tau_{\text{hom}}$ with plasmid-borne \texttt{blaCMY-2}. Left uncorrected, every susceptible \textit{E.\ coli} isolate activates the \texttt{blaCMY-2} resistance weight, collapsing zero-shot cefoxitin confident calls to 5.2\% and amoxicillin/clavulanate calls to 0.3\%.
+
+\texttt{SelfCoreDecouple} resolves this collision using \textbf{zero phenotypic labels}, \textbf{zero source-species reference}, and \textbf{zero gene-name string matching}. Given an unlabeled binary protein matrix $\mathbf{X}_{\text{unlab}} \in \{0,1\}^{N_u \times P}$ from the target species, let $\mathcal{U}_{\text{pres}}$ denote all proteins observed at least once. We compute centered cosine similarities $\mathbf{C}^{\text{unlab}}$ across $\mathcal{U}_{\text{pres}}$ and form tight near-identical allelic neighborhoods $\mathcal{N}_{\text{tight}}(u) = \{w \in \mathcal{U}_{\text{pres}} : C^{\text{unlab}}_{u,w} \geq \tau_{\text{tight}}\}$ with $\tau_{\text{tight}} = 0.97$. Protein $u$ is classified as an intrinsic chromosomal core locus if the union prevalence of its tight neighborhood meets $p_{\text{core}} = 0.80$:
+\begin{equation}
+\label{eq:ch3_selfcore}
+m_{\text{core}}(u) = \mathbb{I}\!\left[\frac{1}{N_u} \sum_{i=1}^{N_u} \mathbb{I}\!\left(\exists\, w \in \mathcal{N}_{\text{tight}}(u) : X_{\text{unlab}}[i, w] = 1\right) \geq p_{\text{core}}\right].
+\end{equation}
+Finally, \texttt{SelfCoreDecouple} zeros all homology edges crossing between core and accessory classes while preserving self-loops and within-class edges:
+\begin{equation}
+\label{eq:ch3_decouple}
+[\mathbf{A}_{\text{dec}}]_{u, v} = [\mathbf{A}_{\text{hom}}]_{u, v} \cdot \mathbb{I}\!\left[m_{\text{core}}(u) = m_{\text{core}}(\mathcal{I}_{\text{tr}}[v])\right].
+\end{equation}
+Crucially, core proteins are \textit{never deleted} from the model: during target-species adaptation, they retain their own decoupled feature columns so that genuinely active chromosomal variants can still acquire non-zero weights if supported by target \gls{MIC} labels.
+
+\begin{algorithm}[H]
+\caption{Source-Free Unsupervised \texttt{SelfCoreDecouple}}
+\label{alg:selfcore}
+\KwIn{Protein embeddings $\mathbf{E} \in \mathbb{R}^{P \times 640}$, unlabeled target genome matrix $\mathbf{X}_{\text{unlab}} \in \{0,1\}^{N_u \times P}$, operator $\mathbf{A}_{\text{hom}} \in \mathbb{R}^{P \times P_{\text{tr}}}$, train indices $\mathcal{I}_{\text{tr}}$, fixed defaults $\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$.}
+\KwOut{Core mask $\mathbf{m}_{\text{core}} \in \{0,1\}^P$, decoupled operator $\mathbf{A}_{\text{dec}}$, degree scaling $\mathbf{d}_{\text{dec}}^{-1/2}$.}
+$\mathcal{U}_{\text{pres}} \leftarrow \{u \in \{1,\dots,P\} : \sum_{i=1}^{N_u} X_{\text{unlab}}[i,u] > 0\}$\;
+$\boldsymbol{\mu}_u \leftarrow \frac{1}{|\mathcal{U}_{\text{pres}}|} \sum_{u \in \mathcal{U}_{\text{pres}}} \mathbf{E}[u, :]$; \quad $\hat{\mathbf{E}} \leftarrow \text{row\_normalize}(\mathbf{E} - \boldsymbol{\mu}_u)$\;
+$\mathbf{C} \leftarrow \hat{\mathbf{E}}\hat{\mathbf{E}}^\top$\;
+Initialize $\mathbf{m}_{\text{core}} \leftarrow \mathbf{0}_P$\;
+\ForEach{$u \in \mathcal{U}_{\text{pres}}$}{
+    $\mathcal{N}_{\text{tight}}(u) \leftarrow \{w \in \mathcal{U}_{\text{pres}} : C_{u,w} \geq \tau_{\text{tight}}\}$\;
+    $\text{prev}(u) \leftarrow \frac{1}{N_u} \sum_{i=1}^{N_u} \max_{w \in \mathcal{N}_{\text{tight}}(u)} X_{\text{unlab}}[i, w]$\;
+    \If{$\text{prev}(u) \geq p_{\text{core}}$}{
+        $m_{\text{core}}[u] \leftarrow 1$\;
+    }
+}
+$\mathbf{M}_{\text{mismatch}}[u, v] \leftarrow \mathbb{I}(m_{\text{core}}[u] \neq m_{\text{core}}[\mathcal{I}_{\text{tr}}[v]])$\;
+$\mathbf{A}_{\text{dec}} \leftarrow \mathbf{A}_{\text{hom}} \odot (1 - \mathbf{M}_{\text{mismatch}})$\;
+Recompute $d_v \leftarrow \max(\sum_{u \in \mathcal{I}_{\text{tr}}} [\mathbf{A}_{\text{dec}}]_{u,v}, 1)$ if refitting; return $(\mathbf{m}_{\text{core}}, \mathbf{A}_{\text{dec}}, \mathbf{d}_{\text{dec}}^{-1/2})$\;
+\end{algorithm}
+
+\section{Block 4: Modular Unsupervised Chromosomal \texttt{QRDR/Porin} Extension}
+\label{sec:ch3_qrdr}
+
+Because single-residue substitutions in chromosomal housekeeping proteins (\textit{gyrA}, \textit{parC}) and outer-membrane channel truncations (\textit{ompF}/\textit{ompK35}, \textit{ompC}/\textit{ompK36}) operate outside acquired \gls{NDARO} protein presence, Round \texttt{HBE} introduces an orthogonal, 100\% label-blind 8-feature block $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ extracted directly from four universal \gls{BVBRC} global protein families (PGFams): \texttt{PGF\_03272313} (\textit{gyrA}), \texttt{PGF\_00057270} (\textit{parC}), \texttt{PGF\_00027887} (\textit{ompF}/\textit{ompK35}), and \texttt{PGF\_05544637} (\textit{ompC}/\textit{ompK36}).
+
+\begin{itemize}[leftmargin=20pt]
+    \item \textbf{Canonical \gls{QRDR} Motif Parsing (5 features):} Using the strictly conserved catalytic anchor motif \texttt{HPHGD[X1][A/V][V/I/C/S][Y/F][X2]}, residues at offset $+5$ and $+9$ yield binary mutation indicators for \texttt{gyrA\_S83} ($X_1 \neq \text{S}$), \texttt{gyrA\_D87} ($X_2 \neq \text{D}$), double mutation \texttt{gyrA\_dbl}, \texttt{parC\_S80} ($X_1 \neq \text{S}$), and \texttt{parC\_E84} ($X_2 \neq \text{E}$).
+    \item \textbf{Unsupervised Porin Truncation / Loss (3 features):} For each species $s$ and porin locus $\ell \in \{\text{ompF}, \text{ompC}\}$, the unlabeled species median intact length $L^{\text{med}}_{s,\ell}$ is computed over full copies ($>100$ aa). An isolate is flagged as truncated/lost if its longest copy satisfies $L_{i,\ell} < 0.85 \cdot L^{\text{med}}_{s,\ell}$, producing \texttt{ompF\_loss}, \texttt{ompC\_loss}, and \texttt{porin\_dual\_loss}.
+\end{itemize}
+These 8 columns are concatenated directly onto the decoupled homology representation, $\mathbf{X}_{\text{ft}} = [\tilde{\mathbf{X}}_{\text{sal}}, \tilde{\mathbf{X}}_{\text{new}}, \mathbf{X}_{\text{qp}}]$, without modifying any core module.
+
+\section{Block 5: Censored Cumulative-Logit Regression, \texttt{AdaptiveTransfer}, and \texttt{SelfTau}}
+\label{sec:ch3_ordinal}
+
+\subsection{Smooth Cutpoint Parameterization and Censored Likelihood}
+For an antibiotic with $K$ ordered $\log_2$ \gls{MIC} levels, we parameterize the $K-1$ strictly increasing cutpoints $\boldsymbol{\tau} = (\tau_0, \dots, \tau_{K-2})$ via an unconstrained vector $\boldsymbol{\theta}_\tau = (\tau_0, r_1, \dots, r_{K-2}) \in \mathbb{R}^{K-1}$:
+\begin{equation}
+\label{eq:ch3_softplus}
+\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{softplus}(r_m), \qquad \operatorname{softplus}(r) = \ln(1 + e^r) > 0.
+\end{equation}
+Given linear predictor $\eta_i = \mathbf{x}_i^\top \boldsymbol{\beta}$ and cumulative probabilities $S_{i,k} = \sigma(\tau_k - \eta_i)$ (with boundary conventions $S_{i,-1} = 0$, $S_{i,K-1} = 1$), the exact observation probability $p_i$ for all three laboratory censoring modes is:
+\begin{equation}
+\label{eq:ch3_censor_prob}
+p_i =
+\begin{cases}
+S_{i, j_i} - S_{i, j_i - 1} & \text{if } k_i = 0 \quad (\text{exact: } Y_i = j_i), \\
+S_{i, j_i} & \text{if } k_i = 1 \quad (\text{left-censored: } Y_i \leq j_i), \\
+1 - S_{i, j_i} & \text{if } k_i = 2 \quad (\text{right-censored: } Y_i > j_i).
+\end{cases}
+\end{equation}
+To prevent resistant minority classes from being overwhelmed by susceptible majorities (which causes \gls{VME} explosion in unweighted trees), each sample receives inverse-prevalence class-balanced weight $w_i = \frac{N}{2 N_{y_i}}$ based on its clinical S/R class $y_i \in \{0,1\}$, defining the weighted censored negative log-likelihood:
+\begin{equation}
+\label{eq:ch3_nll}
+\mathcal{L}_{\text{NLL}}(\boldsymbol{\beta}, \boldsymbol{\theta}_\tau) = -\sum_{i=1}^{N} w_i \ln \max(p_i, 10^{-15}).
+\end{equation}
+
+\subsection{Empirical-Bayes \texttt{AdaptiveTransfer} via Nested 3-Fold CV}
+When adapting from \textit{Salmonella} source weights $\hat{\boldsymbol{\beta}}_{\text{sal}} \in \mathbb{R}^{P_{\text{sal}}}$ to a target cohort with $N_{\text{ad}}$ labeled isolates and newly encountered proteins $\tilde{\mathbf{X}}_{\text{new}} \in \mathbb{R}^{N_{\text{ad}} \times P_{\text{new}}}$, we form the joint design matrix $\mathbf{X}_{\text{ft}} = [\tilde{\mathbf{X}}_{\text{sal}}, \tilde{\mathbf{X}}_{\text{new}}]$ and impose an anisotropic empirical-Bayes Gaussian prior on $\boldsymbol{\beta} = [\boldsymbol{\beta}_{\text{sal}}; \boldsymbol{\beta}_{\text{new}}]$:
+\begin{equation}
+\label{eq:ch3_adapt}
+\mathcal{R}_{\text{transfer}}(\boldsymbol{\beta}; \alpha_0, \lambda_0) = \frac{\lambda_0}{2} \|\boldsymbol{\beta}_{\text{sal}} - \alpha_0 \hat{\boldsymbol{\beta}}_{\text{sal}}\|_2^2 + \frac{1}{2} \|\boldsymbol{\beta}_{\text{new}}\|_2^2.
+\end{equation}
+The transfer pair $(\alpha_0, \lambda_0)$ is selected strictly inside $\mathbf{X}_{\text{ad}}$ via \textbf{nested 3-fold cross-validation} over the four-candidate grid $\mathcal{G} = \{(0.0, 1.0), (1.0, 0.5), (1.0, 2.0), (1.0, 8.0)\}$, maximizing inner-fold censored held-out log-likelihood. Selecting $(0.0, 1.0)$ automatically shuts off the \textit{Salmonella} prior whenever resistance mechanisms diverge (preventing negative transfer), whereas $(1.0, 8.0)$ strongly anchors shared mechanisms.
+
+\subsection{Source-Free Threshold-Geometry Regularization (\texttt{SelfTau})}
+To prevent unobserved panel bins from collapsing cutpoint spacings $\Delta_m = \operatorname{softplus}(r_m) \to 0$, \texttt{SelfTau} anchors every spacing parameter $r_m$ ($m \geq 1$) toward the universal unit two-fold dilution constant $\bar{r}_1 = \ln(e^1 - 1) \approx 0.54132$ (which satisfies $\operatorname{softplus}(\bar{r}_1) = 1.0$ logit per two-fold dilution), while leaving the baseline intercept $\tau_0$ almost completely free ($\lambda_{\tau_0} = 0.05$) so each species can shift its intrinsic baseline susceptibility freely:
+\begin{equation}
+\label{eq:ch3_selftau}
+\mathcal{R}_{\text{SelfTau}}(\boldsymbol{\theta}_\tau) = \frac{0.05}{2} \tau_0^2 + \frac{\lambda_\delta}{2} \sum_{m=1}^{K-2} (r_m - \bar{r}_1)^2, \qquad \lambda_\delta = 2.0.
+\end{equation}
+The complete convex-like smooth objective $\mathcal{J}(\boldsymbol{\beta}, \boldsymbol{\theta}_\tau) = \mathcal{L}_{\text{NLL}} + \mathcal{R}_{\text{transfer}} + \mathcal{R}_{\text{SelfTau}}$ is minimized using L-BFGS-B \cite{byrd1995lbfgsb} with exact analytical gradients verified to relative error $<10^{-6}$ (Chapter~\ref{ch:theory}).
+
+\section{Block 6: Prognostic-Score Weighted Conformal Calibration (\texttt{w\_prog\_ess})}
+\label{sec:ch3_conformal}
+
+Using strictly held-out calibration records (or 5-fold out-of-fold [\gls{OOF}] predictions inside $\mathbf{X}_{\text{ad}}$ during target adaptation), we compute two nonconformity scores on every exact calibration observation $(i, j_i)$:
+\begin{align}
+\label{eq:ch3_scores}
+s^{(1)}_i &= \sum_{k > j_i} \hat{P}_{i,k} \quad \text{(one-sided upper-tail mass, bounding VME)}, \\
+s^{(2)}_i &= 1 - \hat{P}_{i, j_i} \quad \text{(two-sided density nonconformity, yielding } \mathcal{C}_{1-\alpha}\text{)}.
+\end{align}
+To correct covariate shift without high-dimensional weight collapse and using \textbf{zero target labels}, Block 6 maps calibration and test samples into the compact $(K+1)$-dimensional \textit{prognostic feature space}:
+\begin{equation}
+\label{eq:ch3_prog}
+\boldsymbol{\phi}_i = \left[\eta_i,\; \hat{P}_{i,0},\; \hat{P}_{i,1},\; \dots,\; \hat{P}_{i,K-1}\right] \in \mathbb{R}^{K+1}.
+\end{equation}
+After symmetric Z-score standardization over the pooled unlabeled matrix $[\boldsymbol{\Phi}_{\text{cal}}; \boldsymbol{\Phi}_{\text{te}}]$, a 5-fold stratified logistic domain classifier estimates out-of-fold membership probability $\hat{d}(\boldsymbol{\phi}) = \hat{\mathbb{P}}(\text{test} \mid \boldsymbol{\phi})$, giving raw density-ratio weights $w_i = \frac{\hat{d}(\boldsymbol{\phi}_i)}{1 - \hat{d}(\boldsymbol{\phi}_i)} \cdot \frac{n_{\text{cal}}}{n_{\text{te}}}$.
+
+Next, Algorithm~\ref{alg:wprogess} applies \textbf{60-step bisection} to find the unique largest tempering exponent $\beta \in (0, 1]$ such that the Kish effective sample size ratio satisfies $\text{ESS}(\mathbf{w}_{\text{cal}}^\beta) / n_{\text{cal}} \geq \rho_{\min} = 0.15$. For each test isolate $t$, the weighted conformal quantile $q_{1-\alpha}(t)$ is the $(1-\alpha)$-quantile of the empirical distribution putting mass $\tilde{w}_i = w_i^\beta / (\sum_c w_c^\beta + w_t^\beta)$ on $s_i$ and mass $\tilde{w}_t = w_t^\beta / (\sum_c w_c^\beta + w_t^\beta)$ at $+\infty$.
+
+\begin{algorithm}[H]
+\caption{Unsupervised Kish \gls{ESS}-Floored Weighted Conformal Calibration (\texttt{w\_prog\_ess})}
+\label{alg:wprogess}
+\KwIn{Calibration scores $\{s^{(1)}_c, s^{(2)}_c\}_{c=1}^{n_{\text{cal}}}$, prognostic matrices $\boldsymbol{\Phi}_{\text{cal}}, \boldsymbol{\Phi}_{\text{te}}$, floor $\rho_{\min} = 0.15$, miscoverage $\alpha = 0.10$.}
+\KwOut{One-sided safe upper bounds $\{U_t\}$, two-sided 90\% prediction sets $\{\mathcal{C}_{0.90}(t)\}$, confident S calls.}
+Standardize $\mathbf{Z} = [\boldsymbol{\Phi}_{\text{cal}}; \boldsymbol{\Phi}_{\text{te}}]$ symmetrically; fit 5-fold OOF Logistic domain classifier $\hat{d}$\;
+Compute raw density ratios $w_c, w_t \leftarrow \frac{\hat{d}}{1-\hat{d}} \cdot \frac{n_{\text{cal}}}{n_{\text{te}}}$\;
+\eIf{$\text{ESS}(\mathbf{w}_{\text{cal}}) / n_{\text{cal}} \geq \rho_{\min}$}{
+    $\beta \leftarrow 1.0$\;
+}{
+    Bisect $\beta \in [0, 1]$ for 60 steps until $\text{ESS}(\mathbf{w}_{\text{cal}}^\beta)/n_{\text{cal}} = \rho_{\min}$ (tolerance $< 10^{-6}$)\;
+}
+Shift log-weights by $c_0 = \beta \max_c \ln w_c$; set $w_c^{(\beta)} \leftarrow \exp(\beta \ln w_c - c_0)$, $w_t^{(\beta)} \leftarrow \exp(\beta \ln w_t - c_0)$\;
+\ForEach{test isolate $t = 1, \dots, n_{\text{te}}$}{
+    $q_1(t) \leftarrow \text{WeightedQuantile}(\{s^{(1)}_c\}, \mathbf{w}_{\text{cal}}^{(\beta)}, w_t^{(\beta)}, 1 - \alpha)$\;
+    $U_t \leftarrow \min\{k : \sum_{m > k} \hat{P}_{t,m} \leq q_1(t)\}$; \quad $\text{Confident\_S}_t \leftarrow \mathbb{I}(\mathcal{M}[U_t] \leq \log_2 S_{\max})$\;
+    $q_2(t) \leftarrow \text{WeightedQuantile}(\{s^{(2)}_c\}, \mathbf{w}_{\text{cal}}^{(\beta)}, w_t^{(\beta)}, 1 - \alpha)$\;
+    $\mathcal{C}_{0.90}(t) \leftarrow \{k : \hat{P}_{t,k} \geq 1 - q_2(t)\}$\;
+}
+\end{algorithm}
+
+\section{Concrete End-to-End Numerical Tensor Walkthrough}
+\label{sec:ch3_walkthrough}
+
+To make the data flow completely concrete, consider a real clinical isolate from our blind external \textit{E.\ coli} cohort (isolate \texttt{562.12961}, evaluated on cefoxitin with $\log_2$ \gls{MIC} grid $\mathcal{M}_{\text{FOX}} = \{0, 1, 2, 3, 4, 5, 6\}$ representing $1$ to $64$ mg/L, $K = 7$, \gls{CLSI} susceptible breakpoint $S_{\max} = 8$ mg/L $\Leftrightarrow \log_2 S_{\max} = 3$):
+\begin{enumerate}[leftmargin=20pt]
+    \item \textbf{Block 1 Output:} Binary row vector $\mathbf{X}_{\text{raw}}[i, :] \in \{0,1\}^{669}$ has value $1$ at RefSeq \texttt{WP\_000246032.1} (\texttt{blaEC-15}, chromosomal AmpC) and $0$ at plasmid \texttt{WP\_000018329.1} (\texttt{blaCMY-2}).
+    \item \textbf{Block 2 Output:} Frozen \texttt{ESM-2 150M} assigns centered cosine $0.954 \geq 0.85$ between \texttt{blaEC-15} and \texttt{blaCMY-2}; without decoupling, $[\mathbf{A}_{\text{hom}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.954$, injecting a false high resistance signal into the \texttt{blaCMY-2} column.
+    \item \textbf{Block 3 Output:} Over 600 unlabeled \textit{E.\ coli} genomes, the tight cluster ($\cos \geq 0.97$) around \texttt{blaEC-15} spans 10 alleles covering $95.5\% \geq 80\%$ of genomes, setting $m_{\text{core}}(\text{blaEC-15}) = 1$, whereas plasmid \texttt{blaCMY-2} has prevalence $8.2\% < 80\%$, giving $m_{\text{core}}(\text{blaCMY-2}) = 0$. \texttt{SelfCoreDecouple} sets $[\mathbf{A}_{\text{dec}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.0$, cleanly blocking false propagation.
+    \item \textbf{Block 4 Output:} Automated motif parsing of \texttt{PGF\_03272313} (\textit{gyrA}) finds wild-type \texttt{HPHGDSAVYD} $\Rightarrow (\texttt{gyrA\_S83}, \texttt{gyrA\_D87}) = (0, 0)$, and intact porins ($L_{\text{ompF}} = 362$ aa, $L_{\text{ompC}} = 367$ aa), yielding $\mathbf{X}_{\text{qp}}[i, :] = [0,0,0,0,0,0,0,0] \in \{0,1\}^8$.
+    \item \textbf{Block 5 Output:} The linear predictor evaluates $\eta_i = \tilde{\mathbf{x}}_i^\top \hat{\boldsymbol{\beta}} \approx -0.18$, and with \texttt{SelfTau}-regularized cutpoints $\hat{\boldsymbol{\tau}} \in \mathbb{R}^6$, outputs $\hat{\mathbf{P}}_i = [0.04, 0.28, 0.49, 0.14, 0.03, 0.01, 0.01] \in \Delta^6$ (peaking at $4$ mg/L).
+    \item \textbf{Block 6 Output:} With weighted conformal threshold $q_1(i) = 0.08$, the upper tail mass above index $3$ ($8$ mg/L) is $0.05 \leq 0.08$, yielding safe upper bound $U_i = 3$ ($8$ mg/L $\leq S_{\max}$ $\Rightarrow$ \textbf{Confident Susceptible call}) and 90\% two-sided set $\mathcal{C}_{0.90}(i) = \{2, 4, 8\}$ mg/L (width 3 dilutions), containing the true laboratory \gls{MIC} of $4$ mg/L.
+\end{enumerate}
+
+\end{document}

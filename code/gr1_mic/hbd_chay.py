@@ -1,9 +1,3 @@
-"""Chay toan bo dot HBD (chot truoc tai results/mic_q1_fair_sensitivity_20270305/PREREGISTRATION_HBD.md):
-  Phan 1: Doi chung ML hieu chuan cong bang (class_weight=None -> khong bop meo xac suat nguong cuc bien!)
-          + GBDT_on_ESM2_HomGraph (tach bach Bieu dien ESM-2 vs Bo phan loai SelfTau)
-          tren Salmonella 10 sv, E. coli / K. pneumoniae (n=50, 100), va A. baumannii (n=0, 100).
-  Phan 2: Phan tich do nhay sieu tham so (SelfCoreDecouple 5 diem, SelfTau 6 diem, w_prog_ess 5 diem).
-"""
 import json
 import sys
 import time
@@ -21,18 +15,18 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import haz_chay as HAZ_RUN                               # noqa: E402
-import hba_chay as HBA_RUN                               # noqa: E402
-import hbb_chay as HBB_RUN                               # noqa: E402
-import hbc_chay as HBC_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hal_dem as HD
+import hau_cross_attn as HCA
+import hav_models as HM
+import haw_conformal as HWC
+import haz_chay as HAZ_RUN
+import hba_chay as HBA_RUN
+import hbb_chay as HBB_RUN
+import hbc_chay as HBC_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -43,9 +37,9 @@ OUT = ROOT / "results/mic_q1_fair_sensitivity_20270305"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# doi chung ml hieu chuan cong bang: classweight=none de khong bop meo xac suat nguong cuc bien!
 def fit_predict_ml_fair(kind_ml: str, X_tr: np.ndarray, j_tr: np.ndarray, k_tr: np.ndarray,
                         K_lv: int, X_te: np.ndarray, seed: int = 0):
-    """Doi chung ML hieu chuan CONG BANG: class_weight=None de khong bop meo xac suat nguong cuc bien!"""
     n_th = K_lv - 1
     N_te = len(X_te)
     S_raw = np.zeros((N_te, n_th), dtype=np.float64)
@@ -93,9 +87,11 @@ def fit_predict_ml_fair(kind_ml: str, X_tr: np.ndarray, j_tr: np.ndarray, k_tr: 
     return eta, P
 
 
+# đánh giá hiệu năng và tính độ đo cho phần eval fair ml fewshot
 def eval_fair_ml_fewshot(kind_ml, X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                          muc, log2_S, log2_R, fb_d1, fb_d2, fb_eta, fb_P, seed=0):
     K_lv = len(muc)
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         return fit_predict_ml_fair(kind_ml, X_ad[tri], j_ad[tri], k_ad[tri], K_lv, X_ad[vai], seed=seed + len(tri))
     d1, d2, et_hc, P_hc = HBA_RUN.oof_conformal_bundle_safe(
@@ -107,10 +103,10 @@ def eval_fair_ml_fewshot(kind_ml, X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_
     return ev
 
 
+# chay adaptivetransfer voi selftau tuy bien lamdelta, tra ve ket qua cho nhieu muc rhomin
 def run_adaptive_custom_lam(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                             muc, log2_S, fo_sal, tr_sal_set, E_mat, is_core,
                             lam_delta: float, rho_list=(0.15,), seed: int = 0):
-    """Chay AdaptiveTransfer voi SelfTau tuy bien lam_delta, tra ve ket qua cho nhieu muc rho_min."""
     K_lv = len(muc)
     n_th = K_lv - 1
     if lam_delta <= 0.0:
@@ -131,6 +127,7 @@ def run_adaptive_custom_lam(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
         X_ad_ft, X_te_ft = X_ad_s, X_te_s
     n_sc = X_ad_s.shape[1]
 
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         bf, tf, _, _ = HBA_RUN.select_and_fit_adaptive_tau(
             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -151,11 +148,11 @@ def run_adaptive_custom_lam(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
     return out
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === NAP DU LIEU 4 CHI (492 PROTEINS) ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -189,9 +186,6 @@ def main():
     sal_notau, drug_grids, coh_by_drug = HBB_RUN.fit_sal_cohort_models(lab, X492_df, E150_492, drugs, use_selftau=False)
     sal_selftau, _, _ = HBB_RUN.fit_sal_cohort_models(lab, X492_df, E150_492, drugs, use_selftau=True)
 
-    # =========================================================================
-    # PHAN 1A: FAIR UNWEIGHTED ML + GBDT_on_ESM2_HomGraph ON SALMONELLA 10 SV
-    # =========================================================================
     print("\n=== PHAN 1A: Fair ML Baselines + GBDT_on_ESM2_HomGraph (Salmonella 10 sv) ===", flush=True)
     ic_sal10 = HAZ_RUN.compute_self_core_mask(E150_492, X492_df.loc[sorted(M_sal_moi.genome_id.unique())].values, 0.97, 0.80)
     sal_rows, sal_auc_rows = [], []
@@ -269,9 +263,6 @@ def main():
     pd.DataFrame(sal_rows).to_csv(OUT / "hbd_p1a_sal10_fair_cells.csv", index=False)
     pd.DataFrame(sal_auc_rows).to_csv(OUT / "hbd_p1a_sal10_fair_auc.csv", index=False)
 
-    # =========================================================================
-    # PHAN 1B: FAIR ML + GBDT_on_ESM2_HomGraph ON E. COLI & K. PNEUMONIAE (n=50, 100)
-    # =========================================================================
     print("\n=== PHAN 1B: Fair ML + GBDT_on_ESM2_HomGraph (E. coli & K. pneumo, n=50, 100) ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -336,14 +327,10 @@ def main():
             print(f"  [P1B Fair] {sp_nm:12s} | {ab:28s} ({time.time() - t0:.1f}s)", flush=True)
     pd.DataFrame(p1b_rows).to_csv(OUT / "hbd_p1b_cg_fair_ml.csv", index=False)
 
-    # =========================================================================
-    # PHAN 1C: FAIR ML ON A. BAUMANNII (ZERO-SHOT GEN + FEW-SHOT n=100 GEN+CIP)
-    # =========================================================================
     print("\n=== PHAN 1C: Fair ML on Cross-Order A. baumannii (n=0 GEN, n=100 GEN+CIP) ===", flush=True)
     CLSI_AB = {"gentamicin": (4.0, 16.0), "ciprofloxacin": (1.0, 4.0)}
     AB_GRIDS = {"gentamicin": drug_grids["gentamicin"], "ciprofloxacin": np.array([-2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0])}
 
-    # Zero-shot GEN
     sub_g = M_ab[M_ab.antibiotic == "gentamicin"].reset_index(drop=True)
     muc_g = AB_GRIDS["gentamicin"]; K_g = len(muc_g); ls_g, lr_g = np.log2(4.0), np.log2(16.0)
     k_g = sub_g.kind.values.astype(int); j_g = np.clip(np.searchsorted(muc_g, sub_g.t.values, side="left"), 0, K_g - 1); j_g = np.where(k_g == 2, np.minimum(j_g, K_g - 2), j_g); kh_g = sub_g.khang.values.astype(int)
@@ -355,7 +342,6 @@ def main():
     pd.DataFrame([dict(method="GBDT_Fair", ll=ev_gb["ll"], ea=ev_gb["ea"], vme=ev_gb["n_sot"]/max(ev_gb["n_R"],1),
                        phu=ev_gb["phu"], auroc=auc_gb, f1=f1_gb)]).to_csv(OUT / "hbd_p1c_abau_zs_fair.csv", index=False)
 
-    # Few-shot @100 GEN + CIP
     ab_fair_rows = []
     for ab in ["gentamicin", "ciprofloxacin"]:
         sub = M_ab[M_ab.antibiotic == ab].reset_index(drop=True)
@@ -399,9 +385,6 @@ def main():
                 ))
     pd.DataFrame(ab_fair_rows).to_csv(OUT / "hbd_p1c_abau_fs100_fair.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2A: HYPERPARAMETER SENSITIVITY — SelfCoreDecouple (5 GRID POINTS)
-    # =========================================================================
     print("\n=== PHAN 2A: Sensitivity — SelfCoreDecouple (tau_tight, p_core) ===", flush=True)
     core_grid = [(0.95, 0.80), (0.97, 0.70), (0.97, 0.80), (0.97, 0.90), (0.98, 0.80)]
     s_core_rows = []
@@ -413,7 +396,6 @@ def main():
         ic_s = HAZ_RUN.compute_self_core_mask(E150_492, X492_df.loc[sal_gids_10].values, tt, pc)
         ic_e = HAZ_RUN.compute_self_core_mask(E150_492, X492_df.loc[ec_gids].values, tt, pc)
 
-        # Evaluate Salmonella 10 sv (all 7 drugs)
         sal_sot, sal_n, sal_nR, sal_covs = 0, 0, 0, []
         for ab in drugs:
             fo = sal_selftau[ab]; muc = drug_grids[ab]; K_lv = len(muc); ls = float(np.log2(H.CLSI[ab][0]))
@@ -428,7 +410,6 @@ def main():
                 if ev["n_cx"] >= 20:
                     sal_covs.append(ev["phu"])
 
-        # Evaluate E. coli zero-shot (7 drugs)
         ec_lls, ec_covs = [], []
         fox_chac, aug_chac = np.nan, np.nan
         for ab in drugs:
@@ -458,15 +439,10 @@ def main():
         print(f"  SelfCore ({tt:.2f}, {pc:.2f}): Sal sot={sal_sot}, EC FOX={fox_chac:.3f}, AUG={aug_chac:.3f}, LL={np.mean(ec_lls):.3f}", flush=True)
     pd.DataFrame(s_core_rows).to_csv(OUT / "hbd_p2a_sens_selfcore.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2B & 2C: SENSITIVITY — SelfTau (lam_delta) & w_prog_ess (rho_min)
-    #               ON 4 CONTINENTS (5 SEEDS) + FEW-SHOT n=20 + SALMONELLA rho_min
-    # =========================================================================
     print("\n=== PHAN 2B/2C: Sensitivity — SelfTau (lam_delta) & w_prog_ess (rho_min) ===", flush=True)
     lam_grid = [0.0, 0.5, 1.0, 2.0, 4.0, 8.0]
     rho_grid = [0.05, 0.10, 0.15, 0.25, 0.35]
 
-    # Salmonella rho_min sensitivity (fast, ~3s!)
     sal_rho_rows = []
     for rm in rho_grid:
         sot_r, cov_r = 0, []
@@ -484,7 +460,6 @@ def main():
         sal_rho_rows.append(dict(rho_min=rm, sal10_sot=sot_r, sal10_cov62=float(np.mean(cov_r))))
     pd.DataFrame(sal_rho_rows).to_csv(OUT / "hbd_p2c_sens_sal_rho.csv", index=False)
 
-    # Cross-continent sensitivity over lam_delta (6 values) + rho_min (at default lam_delta=2.0)
     M_cg_reg = M_cg.copy()
     M_cg_reg["reg"] = np.where(
         M_cg_reg.species_tag == "E_coli",
@@ -546,7 +521,6 @@ def main():
     pd.DataFrame(cc_sens_rows).to_csv(OUT / "hbd_p2b_sens_cc_lam.csv", index=False)
     pd.DataFrame(cc_rho_rows).to_csv(OUT / "hbd_p2c_sens_cc_rho.csv", index=False)
 
-    # Few-shot n=20 lam_delta sensitivity (E. coli 6 drugs + K. pneumoniae 4 drugs, 5 splits)
     fs20_rows = []
     for sp_nm, sp_drugs in eval_tasks:
         t0 = time.time()

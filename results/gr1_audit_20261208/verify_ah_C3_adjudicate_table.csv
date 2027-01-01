@@ -1,8 +1,0 @@
-thuoc,bi_chan,tran,thap_nhat_R,n_khong_gene,khong_gene_o_tran,khong_gene_o_muc_R_thap_nhat,gia_tri_khong_gene,n_co_gene,co_gene_o_tran,co_gene_o_muc_R_thap_nhat,moi_o_R_o_tran
-AMP,True,32.0,32.0,12,12,12,32x12,187,187,187,199/199
-AUG,True,32.0,32.0,1,1,1,32x1,66,66,66,71/71
-AXO,False,64.0,4.0,1,0,0,16x1,70,3,2,3/71
-CHL,True,32.0,32.0,3,3,3,32x3,112,112,112,115/115
-FIS,True,256.0,256.0,7,7,7,256x7,200,200,200,207/207
-FOX,True,32.0,32.0,1,1,1,32x1,62,62,62,63/63
-TET,False,32.0,16.0,9,9,0,32x9,186,182,4,191/195

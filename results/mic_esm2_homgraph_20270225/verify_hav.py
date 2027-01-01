@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAV tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -18,6 +17,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -27,14 +27,13 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    # 1. Independently re-verify G0a analytical gradients for all 3 new HAV models
     errs = HM.check_gradient_g0a_hav()
     for k, v in errs.items():
         check(f"G0a HAV {k} grad < 1e-6", v < 1e-6, v)
 
-    # 2. Load raw files
     rep = json.loads((OUT / "hav_so_bao_cao.json").read_text(encoding="utf-8"))
     hau_rep = json.loads((HAU / "hau_so_bao_cao.json").read_text(encoding="utf-8"))
     meta_p = pd.read_csv(HAU / "ndaro_179_meta.csv")
@@ -50,7 +49,6 @@ def main():
     p3_dil = pd.read_csv(OUT / "hav_p3_dilution.csv")
     cmy_attn = json.loads((OUT / "hav_p1_cmy_attention.json").read_text(encoding="utf-8"))
 
-    # Basic integrity checks
     for nm, df in [("p1_loso", p1_loso), ("p1_ext", p1_ext), ("p2_loso", p2_loso),
                    ("p2_ext", p2_ext), ("p3_loso", p3_loso), ("p3_ext", p3_ext), ("p3_ctrl", p3_ctrl)]:
         check(f"No NaN ll in {nm}", not df["ll"].isna().any(), nm)
@@ -64,7 +62,6 @@ def main():
     check("p3_ctrl: 6001 obs & 502 R per arm",
           all(int(g.n.sum()) == 6001 and int(g.n_R.sum()) == 502 for _, g in p3_ctrl.groupby("arm")), "ctrl3")
 
-    # 3. Independently recompute zero-shot 48 unseen proteins AUROC & all-179 drug-mean AUROC
     unseen_ids = set(meta_p[(meta_p.n_train_1677 == 0) & (meta_p.n_unseen10 > 0)].source_id)
     zs_re = {}
     for an, g in scores.groupby("arm"):
@@ -75,12 +72,13 @@ def main():
         check(f"{an}: ZS_all48 matches JSON",
               abs(auc_u - rep["meta"]["p1_zeroshot"][an]["zs_all48_auc"]) < 1e-12, auc_u)
 
-    # 4. Independently recompute P2 & P3 summary metrics and verify JSON
+    # thực hiện xử lý cho hàm recomp loso ll
     def recomp_loso_ll(df):
         return {an: float(g.groupby("thuoc").apply(
             lambda x: np.average(x.ll, weights=x.n), include_groups=False).mean())
                 for an, g in df.groupby("arm")}
 
+    # thực hiện xử lý cho hàm recomp ext all
     def recomp_ext_all(df):
         out = {}
         for an, g in df.groupby("arm"):
@@ -116,7 +114,6 @@ def main():
         check(f"p3_tab {an} ext_chac", abs(r["chac"] - e3[an]["chac"]) < 1e-12, "")
         check(f"p3_tab {an} ext_kish", abs(r["kish_med"] - e3[an]["kish"]) < 1e-12, "")
 
-    # 5. Independently verify all 10 preregistered predictions HAV1..HAV10
     hau_zs = hau_rep["meta"]["p1_zeroshot"]
     hau_p2 = {r["arm"]: r for r in hau_rep["p2_tab"]}
     cmy_map = {x["drug"]: x for x in cmy_attn}

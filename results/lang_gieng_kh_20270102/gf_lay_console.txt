@@ -1,4 +1,0 @@
-bo gen cohort trong du an: 458 | co o sai (ngoai bo xoay): 7 | doi chung: 100
-ban ghi ngoai cohort trong cac cua so can khang sinh do: 788
-dong khang sinh do: 15120
-XONG

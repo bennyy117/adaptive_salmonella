@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAU tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -18,6 +17,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -27,9 +27,9 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    # 1. Independently re-verify G0a analytical gradients
     rel_ca, diff_ca = HCA.check_gradient_g0a()
     errs_dg = HDG.check_gradient_g0a()
     check("G0a BPE-CrossAttn grad < 1e-6", rel_ca < 1e-6, rel_ca)
@@ -37,7 +37,6 @@ def main():
     for m, e in errs_dg.items():
         check(f"G0a DualEmb {m} grad < 1e-6", e < 1e-6, e)
 
-    # 2. Load raw CSVs & report JSON
     rep = json.loads((OUT / "hau_so_bao_cao.json").read_text(encoding="utf-8"))
     meta_p = pd.read_csv(OUT / "ndaro_179_meta.csv")
     scores = pd.read_csv(OUT / "hau_p1_protein_scores.csv")
@@ -57,7 +56,6 @@ def main():
           all(int(g.n.sum()) == 14683 and int(g.n_R.sum()) == 2172 for _, g in p2_ext.groupby("arm")),
           "obs/R mismatch p2")
 
-    # 3. Independently recompute zero-shot 48 unseen proteins AUROC and all-179 per-drug AUROC
     unseen_ids = set(meta_p[(meta_p.n_train_1677 == 0) & (meta_p.n_unseen10 > 0)].source_id)
     check("48 unseen proteins count", len(unseen_ids) == 48, len(unseen_ids))
 
@@ -80,7 +78,7 @@ def main():
               abs(all179_re[an] - rep["meta"]["p1_zeroshot"][an]["all179_mean_drug_auc"]) < 1e-12,
               f"{all179_re[an]} vs {rep['meta']['p1_zeroshot'][an]['all179_mean_drug_auc']}")
 
-    # 4. Independently recompute LOSO & EXT summary tables and verify every cell against JSON
+    # thực hiện xử lý cho hàm recomp loso
     def recomp_loso(df):
         out = {}
         for an, g in df.groupby("arm"):
@@ -88,6 +86,7 @@ def main():
             out[an] = float(dll.mean())
         return out
 
+    # thực hiện xử lý cho hàm recomp ext
     def recomp_ext(df):
         out = {}
         for an, g in df.groupby("arm"):
@@ -114,7 +113,6 @@ def main():
         check(f"p2_tab {an} ext_sot", int(r["sot"]) == e2[an][1], "")
         check(f"p2_tab {an} ext_chac", abs(r["chac"] - e2[an][2]) < 1e-12, "")
 
-    # 5. Independently verify all 8 preregistered predictions HAU1..HAU8
     expected = {
         "HAU1": (zs_re["BPE_CrossAttn"] >= 0.70) and (zs_re["BPE_CrossAttn"] - zs_re["ShufSeq_CrossAttn"] >= 0.10),
         "HAU2": zs_re["BPE_CrossAttn"] > zs_re["Kmer3_CrossAttn"],

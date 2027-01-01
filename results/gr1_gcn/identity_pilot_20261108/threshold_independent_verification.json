@@ -1,9 +1,0 @@
-{
-  "status": "passed",
-  "metric_cases_recomputed": 8,
-  "prediction_instances_checked": 3732,
-  "threshold_fit_only_from_train": true,
-  "source_probabilities_unchanged": true,
-  "test_prediction_instances": 0,
-  "verifier_sha256": "2330db5e59a8600f0c01757d44d6cdcfae89d2be345649680802e36e8833359d"
-}

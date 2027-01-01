@@ -1,10 +1,3 @@
-"""Kiem toan tu dong Ban thao 3 (UniMIC-ESM2, chuan Q1 Top-10% — tich hop 9 dot HAV..HBD):
-  1. Kiem ton tai & khop 100% bang_1..5, bang_4b, bang_5b, bang_s1..s3, hinh_1..6 (.png/.pdf/.csv),
-     MANUSCRIPT_3_UNIMIC_Q1.docx, SUPPLEMENTARY_INFO_UNIMIC_Q1.docx,
-     COVER_LETTER_ENGINEERING_EN.md, REVIEWER_RESPONSE_PREP_EN.md.
-  2. Tong hop so cai chot truoc 9 dot HAV..HBD (86 phep thu falsifiable: 56 dat, 30 truot).
-  3. Chay toan bo 11 bo kiem chung doc lap cua kho du an (soat_ban_thao_2 + verify_hau..hbd).
-"""
 import subprocess
 import sys
 from pathlib import Path
@@ -30,6 +23,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -39,6 +33,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -102,7 +97,6 @@ def main():
     check("Table3 4-dir UniMIC SelfTau ProgESS cov == 0.9050", abs(float(r_cc_self.phu) - 0.9050) < 1e-3, r_cc_self.phu)
     check("Table3 4-dir UniMIC SelfTau ProgESS VME == 0.0676", abs(float(r_cc_self.vme) - 0.0676) < 1e-3, r_cc_self.vme)
 
-    # Check Table 4 (HBC): ML baselines, A. baumannii cross-order, Temporal shift & Wilcoxon
     r_s_ml = t4[(t4.regime == "Sal10_ZeroShot") & (t4.method == "UniMIC_ZeroShot_SelfTau")].iloc[0]
     check("Table4 Sal10 UniMIC SR AUROC == 0.9847", abs(float(r_s_ml.auroc) - 0.9847) < 1e-3, r_s_ml.auroc)
     r_ab_zs = t4[(t4.regime == "Abau_CrossOrder_ZS_GEN") & (t4.method == "UniMIC_ZeroShot_SelfTau")].iloc[0]
@@ -113,7 +107,6 @@ def main():
     check("Table4b Wilcoxon p(CG vs GBDT) < 1e-15",
           float(st[(st.benchmark == "CG_fewshot_n50_100_LL") & (st.baseline == "GBDT_Ordinal")].wilcoxon_p.iloc[0]) < 1e-15, "")
 
-    # Check Table 5 & S1-S3 (HBD): Fair unweighted ML, GBDT_on_ESM2_HomGraph & Sensitivity Plateaus
     r_gb_fair = t5[(t5.regime == "Sal10_ZeroShot_Fair") & (t5.method == "GBDT_Fair")].iloc[0]
     r_gb_esm2 = t5[(t5.regime == "Sal10_ZeroShot_Fair") & (t5.method == "GBDT_on_ESM2_HomGraph")].iloc[0]
     check("Table5 Sal10 GBDT_Fair VME ~ 0.4936", abs(float(r_gb_fair.vme) - 0.4936) < 1e-3, r_gb_fair.vme)
@@ -136,7 +129,6 @@ def main():
           bool(((s3.cc_phu >= 0.900) & (s3.cc_phu <= 0.910)).all()), list(s3.cc_phu))
     check("TableS3 w_prog_ess Sal10 sot=46 all 5/5", bool((s3.sal10_sot == 46).all()), list(s3.sal10_sot))
 
-    # Check Table 6 & 6b (HBE): QRDR/Porin + 6-drug CRAB A. baumannii + 3rd-order P. aeruginosa
     t6 = pd.read_csv(B3 / "bang_6_hbe_extensions.csv")
     st6 = pd.read_csv(B3 / "bang_6b_hbe_wilcoxon.csv")
     check("Table6 HBE E.coli temporal QRDR LL > -1.10",
@@ -158,7 +150,6 @@ def main():
     check("Cumulative HAV..HBE hits == 64, misses == 32", n_dat == 64 and n_tru == 32, (n_dat, n_tru))
     all_l.to_csv(B3 / "so_cai_tong_hop_HAV_HBE.csv", index=False)
 
-    # Editorial & Q1 formatting integrity checks directly on MANUSCRIPT_3_UNIMIC_Q1.docx
     import re
     from docx import Document
     doc = Document(B3 / "MANUSCRIPT_3_UNIMIC_Q1.docx")

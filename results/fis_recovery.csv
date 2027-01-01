@@ -1,5 +1,0 @@
-feature,sens,spec,F1
-original_sul,0.0,1.0,0.0
-recovered_DHPSge3,0.691,0.987,0.784
-LOSO_mech_F1,0.763,0.258,VME
-LOSO_mech+rec_F1,0.81,0.216,VME

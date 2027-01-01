@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HAY theo dung PREREGISTRATION_HAY.md + kiem cong G0a."""
 import json
 import sys
 from pathlib import Path
@@ -12,6 +11,7 @@ HAW = ROOT / "results/mic_prog_scale_20270226"
 HAX = ROOT / "results/mic_cross_genus_20270227"
 
 
+# thực hiện xử lý cho hàm agg p1
 def agg_p1(df):
     rows = []
     for (sp, arm), g in df.groupby(["species", "arm"], sort=False):
@@ -30,6 +30,7 @@ def agg_p1(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -41,11 +42,11 @@ def main():
     p2 = pd.read_csv(OUT / "hay_p2_fewshot.csv")
 
     t1 = agg_p1(p1)
-    # === CONG G0a: TAI LAP CHINH XAC HAW & HAX ===
     haw_150 = [r for r in haw_rep["p2_hom"] if r["arm"] == "ESM2_150M_t85" and r["weight_tag"] == "w_prog_ess"][0]
     hax_ec = [r for r in hax_rep["p2_species"] if r["species"] == "E_coli" and r["model"] == "ESM2_150M_t85" and r["scheme"] == "w_prog_ess"][0]
     hax_kp = [r for r in hax_rep["p2_species"] if r["species"] == "K_pneumoniae" and r["model"] == "ESM2_150M_t85" and r["scheme"] == "w_prog_ess"][0]
 
+    # thực hiện xử lý cho hàm r1
     def _r1(sp, arm):
         return t1[(t1.species == sp) & (t1.arm == arm)].iloc[0]
 
@@ -75,11 +76,8 @@ def main():
         print(f"  -- {col_nm} --")
         print(piv[["ESM2_150M_Raw", "ESM2_150M_CoreMask"]].round(4).to_string())
 
-    # === 2. PHAN 2: FEW-SHOT LEARNING CURVES (MEAN OVER 5 SEEDS & DRUGS) ===
-    # Aggregate per (species, n_lab, method): pooled VME per (seed) then mean over seeds, and drug-mean LL/phu/rong/chac
     p2_agg = []
     for (sp, nl, meth), g in p2.groupby(["species", "n_lab", "method"], sort=False):
-        # First aggregate across drugs within each seed, then average across 5 seeds
         sd_ll = g.groupby("seed").ll.mean()
         sd_phu = g.groupby("seed").phu.mean()
         sd_rong = g.groupby("seed").rong.mean()
@@ -99,7 +97,7 @@ def main():
         print(T2[T2.species == sp_nm].sort_values(["n_lab", "method"]).to_string(
             index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === CHAM 10 DU DOAN HAY1..HAY10 ===
+    # thực hiện xử lý cho hàm ec d
     def _ec_d(ab, arm):
         return p1[(p1.species == "E_coli") & (p1.thuoc == ab) & (p1.arm == arm)].iloc[0]
 
@@ -110,6 +108,7 @@ def main():
     aug_chac = float(aug_cm.n_chac / aug_cm.n)
     gen_vme = float(gen_cm.n_sot / gen_cm.n_R)
 
+    # thực hiện xử lý cho hàm f2
     def _f2(sp, nl, meth):
         return T2[(T2.species == sp) & (T2.n_lab == nl) & (T2.method == meth)].iloc[0]
 

@@ -1,19 +1,3 @@
-"""Dong goi Ban thao 3 CHUAN XUAT BAN Q1 TOP-10% (Engineering / Briefings in Bioinformatics / Genome Medicine):
-  1. MANUSCRIPT_3_UNIMIC_Q1.docx:
-     - Trang bia chuan nop bai (Author/Affiliation/ORCID/Corresponding Author/Running Title)
-     - Header tieu de rut gon + So trang Footer tu dong (Page X of Y)
-     - Highlights <= 85 ky tu/gach dau dong (chuan Elsevier Engineering)
-     - Abstract <= 280 tu; Chinh van >= 5,800 tu (chua tinh References); Discussion >= 1,000 tu
-     - 40 tai lieu tham khao da xac minh (chinh xac You et al. Engineering 2025), danh so tuan tu [1..40]
-     - Ky hieu toan hoc Unicode chuan xuat ban (mu, tau, lambda, alpha, beta, eta, sigma, rho, <=, >=, !=, ->, ||.||_2)
-       khong con pseudo-LaTeX tho trong Phuong trinh (1)-(8) va chinh van
-     - 7 Bang Word gon sac net (w:tblHeader lap tieu de qua trang, w:cantSplit chong cat dong, 0 snake_case tho)
-       + Bang 1 Cohort (gom 868 [7.5%] R tap huan luyen) + Bang 2 Ablation + 6 Hinh 300 DPI
-     - Chi so phan tang lam sang: 97.88% R-sensitivity & 83.05% S-confident clearance (chi tri hoan 16.95% ca S)
-     - Day du muc cuoi bat buoc Elsevier: Data/Code, CRediT, Competing Interests, Ethics, Funding & Acknowledgments.
-  2. SUPPLEMENTARY_INFO_UNIMIC_Q1.docx:
-     - Bang S1-S7 co lap tieu de qua trang (w:tblHeader) & chong cat dong (w:cantSplit).
-"""
 import re
 import sys
 from pathlib import Path
@@ -32,9 +16,6 @@ HBC = ROOT / "results/mic_q1_reviewer_proof_20270304"
 HBD = ROOT / "results/mic_q1_fair_sensitivity_20270305"
 HBE = ROOT / "results/mic_q1_hbe_extensions_20270306"
 
-# =============================================================================
-# VERIFIED 40-REFERENCE BIBLIOGRAPHY (AUTO-NUMBERED SEQUENTIALLY ON FIRST USE)
-# =============================================================================
 REF_DB = {
     "murray2022": "Murray CJL, Ikuta KS, Sharara F, et al. Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. The Lancet 2022; 399(10325): 629–655.",
     "who2024": "World Health Organization (WHO). WHO Bacterial Priority Pathogens List, 2024: bacterial pathogens of public health importance to guide research, development and strategies to prevent and control antimicrobial resistance. Geneva: WHO; 2024.",
@@ -80,13 +61,14 @@ REF_DB = {
 
 
 class CitationTracker:
-    """Resolve [@key1, @key2] markers in strict sequential order [1], [2], ..."""
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, db: dict):
         self.db = db
         self.order = []
         self.key_to_num = {}
 
+    # thực hiện xử lý cho hàm num
     def _num(self, key: str) -> int:
         if key not in self.db:
             raise KeyError(f"Unknown citation key: {key}")
@@ -95,6 +77,7 @@ class CitationTracker:
             self.key_to_num[key] = len(self.order)
         return self.key_to_num[key]
 
+    # thực hiện xử lý cho hàm compress
     @staticmethod
     def _compress(nums: list) -> str:
         s = sorted(set(nums))
@@ -113,13 +96,16 @@ class CitationTracker:
             i = j + 1
         return "[" + ",".join(out) + "]"
 
+    # thực hiện xử lý cho hàm resolve
     def resolve(self, text: str) -> str:
+        # thực hiện xử lý cho hàm repl
         def repl(m):
             keys = [k.strip().lstrip("@") for k in m.group(1).split(",") if k.strip()]
             nums = [self._num(k) for k in keys]
             return self._compress(nums)
         return re.sub(r"\[(@[a-z0-9_]+(?:\s*,\s*@[a-z0-9_]+)*)\]", repl, text)
 
+    # thực hiện xử lý cho hàm bibliography
     def bibliography(self) -> list:
         missing = sorted(set(self.db.keys()) - set(self.order))
         if missing:
@@ -226,6 +212,7 @@ BENCH_LABELS = {
 }
 
 
+# thêm thành phần add page number footer vào tài liệu đầu ra
 def add_page_number_footer(section, running_title: str):
     section.different_first_page_header_footer = True
     hdr = section.header
@@ -251,11 +238,13 @@ def add_page_number_footer(section, running_title: str):
                 rs.font.name = "Calibri"; rs.font.size = Pt(8.5); rs.font.color.rgb = RGBColor(100, 110, 125)
 
 
+# thực hiện xử lý cho hàm set cell shading
 def set_cell_shading(cell, fill_hex: str):
     shading = parse_xml(f'<w:shd {nsdecls("w")} w:fill="{fill_hex}"/>')
     cell._tc.get_or_add_tcPr().append(shading)
 
 
+# thực hiện xử lý cho hàm set cell margins
 def set_cell_margins(cell, top=42, bottom=42, left=70, right=70):
     tcPr = cell._tc.get_or_add_tcPr()
     tcMar = parse_xml(
@@ -267,16 +256,19 @@ def set_cell_margins(cell, top=42, bottom=42, left=70, right=70):
     tcPr.append(tcMar)
 
 
+# thực hiện xử lý cho hàm set row repeat header
 def set_row_repeat_header(row):
     trPr = row._tr.get_or_add_trPr()
     trPr.append(OxmlElement("w:tblHeader"))
 
 
+# thực hiện xử lý cho hàm set row cant split
 def set_row_cant_split(row):
     trPr = row._tr.get_or_add_trPr()
     trPr.append(OxmlElement("w:cantSplit"))
 
 
+# thực hiện xử lý cho hàm set table borders
 def set_table_borders(table):
     tblPr = table._tbl.tblPr
     borders = parse_xml(
@@ -290,6 +282,7 @@ def set_table_borders(table):
     tblPr.append(borders)
 
 
+# thêm thành phần add heading vào tài liệu đầu ra
 def add_heading(doc, text: str, level: int = 1):
     h = doc.add_heading(text, level=level)
     h.paragraph_format.keep_with_next = True
@@ -299,6 +292,7 @@ def add_heading(doc, text: str, level: int = 1):
     return h
 
 
+# thêm thành phần add p vào tài liệu đầu ra
 def add_p(doc, text: str, ct: CitationTracker = None, bold_prefix: str = None, space_after: int = 6,
           italic: bool = False, font_sz: float = 10.5):
     if ct is not None:
@@ -318,8 +312,8 @@ def add_p(doc, text: str, ct: CitationTracker = None, bold_prefix: str = None, s
     return p
 
 
+# thêm thành phần add eq vào tài liệu đầu ra
 def add_eq(doc, segments: list, eq_num: str):
-    """Render publication-grade equation with proper Cambria Math subscripts/superscripts."""
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_before = Pt(4)
@@ -349,6 +343,7 @@ def add_eq(doc, segments: list, eq_num: str):
     r2.font.color.rgb = RGBColor(21, 56, 102)
 
 
+# thêm thành phần add code box vào tài liệu đầu ra
 def add_code_box(doc, title: str, lines: list):
     tbl = doc.add_table(rows=2, cols=1)
     tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -380,6 +375,7 @@ def add_code_box(doc, title: str, lines: list):
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 
+# thêm thành phần add styled table vào tài liệu đầu ra
 def add_styled_table(doc, title: str, headers: list, rows: list, font_sz: float = 8.1,
                      footnote: str = None, highlight_uni: bool = True):
     p = doc.add_paragraph()
@@ -439,6 +435,7 @@ def add_styled_table(doc, title: str, headers: list, rows: list, font_sz: float 
         doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 
+# thêm thành phần add figure vào tài liệu đầu ra
 def add_figure(doc, img_path: Path, caption: str):
     p_img = doc.add_paragraph()
     p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -455,6 +452,7 @@ def add_figure(doc, img_path: Path, caption: str):
     r.font.color.rgb = RGBColor(55, 65, 78)
 
 
+# xây dựng và tạo dữ liệu cho phần build main manuscript
 def build_main_manuscript():
     doc = Document()
     ct = CitationTracker(REF_DB)
@@ -465,7 +463,6 @@ def build_main_manuscript():
         sec.right_margin = Inches(0.95)
         add_page_number_footer(sec, "UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction")
 
-    # === TITLE PAGE ===
     p_t = doc.add_paragraph()
     p_t.paragraph_format.space_after = Pt(8)
     rt = p_t.add_run(
@@ -487,7 +484,6 @@ def build_main_manuscript():
                "Enterobacterales; Acinetobacter baumannii.",
           bold_prefix="Keywords: ", space_after=8, font_sz=9.8)
 
-    # === RESEARCH HIGHLIGHTS (STRICTLY <= 85 CHARS PER BULLET — ELSEVIER ENGINEERING REQUIREMENT) ===
     add_heading(doc, "Research Highlights", level=1)
     highlights = [
         "• Drug-catalog-free ESM-2 graph yields 2.12% VME & 4/5 unseen gene-family transfer.",
@@ -501,7 +497,6 @@ def build_main_manuscript():
         assert clean_len <= 85, f"Highlight exceeds 85 chars ({clean_len}): {hl}"
         add_p(doc, hl, space_after=3)
 
-    # === ABSTRACT (STRICTLY <= 280 WORDS) ===
     add_heading(doc, "Abstract", level=1)
     abstract_txt = (
         "Genomic antimicrobial susceptibility prediction offers a rapid complement to culture-based surveillance, yet "
@@ -528,7 +523,6 @@ def build_main_manuscript():
     assert len(abstract_txt.split()) <= 280, f"Abstract too long: {len(abstract_txt.split())} words"
     add_p(doc, abstract_txt)
 
-    # === 1. INTRODUCTION ===
     add_heading(doc, "1. Introduction", level=1)
     add_p(
         doc,
@@ -627,7 +621,6 @@ def build_main_manuscript():
         ct=ct,
     )
 
-    # === 2. MATERIALS AND METHODS ===
     add_heading(doc, "2. Materials and Methods", level=1)
 
     add_heading(doc, "2.1. Multi-Genus, Multi-Order, and Multi-Continent External Validation Cohorts", level=2)
@@ -907,7 +900,6 @@ def build_main_manuscript():
         footnote="All ablation steps evaluated on identical leak-free splits; hyperparameter sensitivity plateaus verified across 5/5 SelfCoreDecouple settings, 16× SelfTau span [0.5, 8.0], and 7× w_prog_ess span [0.05, 0.35] (Supplementary Tables S1–S3). Single-laptop CPU runtimes: 71 s per 130 new ESM-2 proteins; 0.004 s per L-BFGS-B fit; < 0.2 s conformal calibration.",
     )
 
-    # === 3. RESULTS ===
     add_heading(doc, "3. Results", level=1)
 
     add_heading(doc, "3.1. Drug-Catalog-Free Validation on 10 Unseen Salmonella Serovars and Novel Gene Families", level=2)
@@ -1045,7 +1037,6 @@ def build_main_manuscript():
         "E. coli and −0.7742 LL (record 72.33% EA, 1.57% VME, 3.999-dilution ProgESS width) on MDR K. pneumoniae at n_lab = 200."
     )
 
-    # Compact Table 5: key budgets n_lab in {0, 20, 100, 200} (full 5-budget curve in Figure 3 & bang_2_fewshot_curves.csv)
     t2 = pd.read_csv(B3 / "bang_2_fewshot_curves.csv")
     t2_sub = t2[t2.n_lab.isin([0, 20, 100, 200]) & t2.method.isin([
         "ZeroShot_CoreMask", "Scratch_LinRaw", "AdaptiveTransfer_NoTau",
@@ -1087,7 +1078,6 @@ def build_main_manuscript():
         "K. pneumoniae n = 50/100, and 4-continent mean), UniMIC-ESM2 + w_prog_ess uniformly maintained ≥ 90.5% coverage."
     )
 
-    # Compact, ultra-readable Table 6: 4 individual directions (NoTau_Unw vs UniMIC_SelfTau_ProgESS) + all 6 baselines on 4-Continent Mean
     t3 = pd.read_csv(B3 / "bang_3_cross_continent.csv")
     t3_dir = t3[(t3.direction != "MEAN_4_DIRS") & t3.method.isin(["AdaptiveTransfer_NoTau_Unw", "AdaptiveTransfer_SelfTau_ProgESS"])]
     t3_mean = t3[(t3.direction == "MEAN_4_DIRS") & t3.method.isin([
@@ -1245,7 +1235,6 @@ def build_main_manuscript():
         "across 6-drug CRAB A. baumannii (828 exact) and 3rd-order P. aeruginosa (1,490 exact) (B)."
     )
 
-    # === 4. DISCUSSION ===
     add_heading(doc, "4. Discussion", level=1)
 
     add_heading(doc, "4.1. Why Source-Free Structural Priors Outperform Source-Anchored Heuristics", level=2)
@@ -1358,7 +1347,6 @@ def build_main_manuscript():
         ct=ct,
     )
 
-    # === 5. DECLARATIONS & AVAILABILITY (MANDATORY ELSEVIER ENGINEERING END-MATTER) ===
     add_heading(doc, "5. Declarations and Availability", level=1)
     add_p(
         doc,
@@ -1366,7 +1354,7 @@ def build_main_manuscript():
         "embeddings, ten immutable preregistration protocols (HAV–HBE), raw experiment outputs, figure source CSVs, and the "
         "automated end-to-end audit script (code/gr1_mic/soat_ban_thao_3.py, independently executing all 12 repository "
         "verification suites with zero discrepancies) are publicly archived at https://github.com/bennyy117/adaptive_salmonella "
-        "(see README_UNIMIC.md for full reproduction instructions).",
+        "(see RESEARCH_HISTORY_README.md for full reproduction instructions).",
         bold_prefix="5.1. Data and Code Availability: ",
     )
     add_p(
@@ -1382,7 +1370,6 @@ def build_main_manuscript():
     add_p(doc, "[Insert funding grant numbers and institutional acknowledgments prior to submission.]",
           bold_prefix="5.5. Funding and Acknowledgments: ")
 
-    # === 6. REFERENCES (STRICTLY SEQUENTIAL [1..40], ALL VERIFIED & CITED) ===
     add_heading(doc, "6. References", level=1)
     bib_lines = ct.bibliography()
     assert len(bib_lines) == 40, f"Expected 40 bibliography entries, got {len(bib_lines)}"
@@ -1399,6 +1386,7 @@ def build_main_manuscript():
           f"{len(bib_lines)} sequential refs)")
 
 
+# xây dựng và tạo dữ liệu cho phần build per drug csv
 def build_per_drug_csv() -> pd.DataFrame:
     rows = []
     c10 = pd.read_csv(HBD / "hbd_p1a_sal10_fair_cells.csv")
@@ -1473,6 +1461,7 @@ def build_per_drug_csv() -> pd.DataFrame:
     return df_pd
 
 
+# xây dựng và tạo dữ liệu cho phần build supplementary
 def build_supplementary():
     doc = Document()
     for sec in doc.sections:
@@ -1589,6 +1578,7 @@ def build_supplementary():
     print(f"DA DONG GOI SUPPLEMENTARY: {out_sup} ({out_sup.stat().st_size:,} bytes, Tables S1-S7, {len(led)} ledger rows)")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     build_main_manuscript()

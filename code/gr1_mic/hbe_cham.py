@@ -1,6 +1,3 @@
-"""Cham 10 du doan chot truoc dot HBE (results/mic_q1_hbe_extensions_20270306/PREREGISTRATION_HBE.md)
-va ghi ledger_rows.csv (KHONG cham results/du_doan_tat_ca.csv de giu nguyen Ban thao 2).
-"""
 import sys
 from pathlib import Path
 import pandas as pd
@@ -9,6 +6,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results/mic_q1_hbe_extensions_20270306"
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p1a = pd.read_csv(OUT / "hbe_p1a_qrdr_porin_fewshot.csv")
@@ -20,7 +18,6 @@ def main():
     sp_ab = pd.read_csv(OUT / "hbe_abau6_sp_gene_ndaro.csv", dtype=str)
     sp_pa = pd.read_csv(OUT / "hbe_paer6_sp_gene_ndaro.csv", dtype=str)
 
-    # HBE1: E. coli CIP EA gain >= +0.08 AND CIP+NAL mean LL gain >= +0.15
     ec_q = p1a[(p1a.species == "E_coli") & (p1a.thuoc == "ciprofloxacin")]
     ea_cip_u = float(ec_q[ec_q.method == "UniMIC_QRDR_Porin"].ea.mean())
     ea_cip_c = float(ec_q[ec_q.method == "UniMIC_CDS_Only"].ea.mean())
@@ -29,7 +26,6 @@ def main():
     ll_qn_c = float(ec_qn[ec_qn.method == "UniMIC_CDS_Only"].ll.mean())
     hbe1 = ((ea_cip_u - ea_cip_c) >= 0.08) and ((ll_qn_u - ll_qn_c) >= 0.15)
 
-    # HBE2: LL_qrdr > LL_cds & LL_qrdr > LL_gbdt_qrdr on BOTH EC & KP
     m1a = p1a.groupby(["species", "method"]).ll.mean()
     hbe2 = (
         m1a[("E_coli", "UniMIC_QRDR_Porin")] > m1a[("E_coli", "UniMIC_CDS_Only")]
@@ -38,14 +34,12 @@ def main():
         and m1a[("K_pneumoniae", "UniMIC_QRDR_Porin")] > m1a[("K_pneumoniae", "GBDT_Fair_QRDR_Porin")]
     )
 
-    # HBE3: Temporal shift improvement
     m1b = p1b.groupby(["species", "method"])[["ll", "ea"]].mean()
     dll_ec_t = float(m1b.loc[("E_coli", "UniMIC_QRDR_Porin_ProgESS"), "ll"] - m1b.loc[("E_coli", "UniMIC_CDS_ProgESS"), "ll"])
     dea_ec_t = float(m1b.loc[("E_coli", "UniMIC_QRDR_Porin_ProgESS"), "ea"] - m1b.loc[("E_coli", "UniMIC_CDS_ProgESS"), "ea"])
     dll_kp_t = float(m1b.loc[("K_pneumoniae", "UniMIC_QRDR_Porin_ProgESS"), "ll"] - m1b.loc[("K_pneumoniae", "UniMIC_CDS_ProgESS"), "ll"])
     hbe3 = ((dll_ec_t > 0.03) or (dea_ec_t > 0.02)) and (dll_kp_t >= -0.03)
 
-    # HBE4: SelfCoreDecouple detects intrinsic core on Abau6 & Paer6 with 0 acquired carbapenemase FP
     n_c_ab = int((sc.cohort == "abau6").sum())
     n_c_pa = int((sc.cohort == "paer6").sum())
     ab_core_ids = set(sc[sc.cohort == "abau6"].source_id)
@@ -55,8 +49,8 @@ def main():
     fp_pa = int(sp_pa[(sp_pa.source_id.isin(pa_core_ids)) & (sp_pa["product"].fillna("").str.contains(pat_acq, case=False) | sp_pa.gene.fillna("").str.contains(pat_acq, case=False))].source_id.nunique())
     hbe4 = (n_c_ab >= 1) and (n_c_pa >= 2) and (fp_ab == 0) and (fp_pa == 0)
 
-    # HBE5: Abau6 UniMIC_SelfTau #1 LL & p < 0.05 vs GBDT_Fair, GBDT_on_ESM2, NoTau
     ab_m = p2.groupby("method")[["ll", "auroc", "phu", "vme"]].mean()
+    # thực hiện xử lý cho hàm p
     def _p(bm, bs):
         return float(st[(st.benchmark == bm) & (st.baseline == bs)].wilcoxon_p.iloc[0])
     hbe5 = (
@@ -66,30 +60,25 @@ def main():
         and _p("Abau6_CRAB_LL", "NoTau") < 0.05
     )
 
-    # HBE6: Abau6 p(RF_Fair) < 0.05 AND AUROC >= 0.85 AND cov >= 0.87
     p_ab_rf = _p("Abau6_CRAB_LL", "RF_Fair")
     auc_ab = float(ab_m.loc["UniMIC_SelfTau", "auroc"])
     cov_ab = float(ab_m.loc["UniMIC_SelfTau", "phu"])
     hbe6 = (p_ab_rf < 0.05) and (auc_ab >= 0.85) and (cov_ab >= 0.87)
 
-    # HBE7: Abau6 carbapenems (IMP + MEM) AUROC >= 0.88 AND VME <= 0.08
     ab_carb = p2[(p2.method == "UniMIC_SelfTau") & (p2.thuoc.isin(["imipenem", "meropenem"]))]
     auc_carb = float(ab_carb.auroc.mean())
     vme_carb = float(ab_carb.vme.mean())
     hbe7 = (auc_carb >= 0.88) and (vme_carb <= 0.08)
 
-    # HBE8: Paer6 UniMIC_SelfTau #1 LL & p < 0.05 vs >= 4/5 baselines
     pa_m = p3.groupby("method")[["ll", "auroc", "phu", "vme"]].mean()
     n_sig_pa = sum(_p("Paer6_Order3_LL", b) < 0.05 for b in ["NoTau", "Scratch_LinRaw", "GBDT_Fair", "RF_Fair", "GBDT_on_ESM2_HomGraph"])
     hbe8 = (pa_m.ll.idxmax() == "UniMIC_SelfTau") and (n_sig_pa >= 4)
 
-    # HBE9: Paer6 cov in [0.87, 0.94] AND beats NoTau on >= 5/6 drugs
     cov_pa = float(pa_m.loc["UniMIC_SelfTau", "phu"])
     pa_d = p3.groupby(["thuoc", "method"]).ll.mean().unstack()
     n_win_nt = int((pa_d["UniMIC_SelfTau"] > pa_d["NoTau"]).sum())
     hbe9 = (0.87 <= cov_pa <= 0.94) and (n_win_nt >= 5)
 
-    # HBE10: AUROC_pa6 < AUROC_ab6 (honest biological ceiling)
     auc_pa = float(pa_m.loc["UniMIC_SelfTau", "auroc"])
     hbe10 = auc_pa < auc_ab
 

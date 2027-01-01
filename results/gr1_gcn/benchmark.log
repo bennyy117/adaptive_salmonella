@@ -1,3 +1,0 @@
-/Users/nloan/Downloads/salmonella/code/gr1_gcn/train.py:85: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:55.)
-  adjacency = torch.sparse_csr_tensor(torch.cat(csr), torch.cat(col), torch.cat(value),
-{"seconds_per_train_batch": 0.1540555477142334, "estimated_seconds_per_epoch": 4.0054442405700685, "parameters": 25345, "nodes": 23732, "adjacency_nonzero": 1141200}

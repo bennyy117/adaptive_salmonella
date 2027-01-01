@@ -1,5 +1,0 @@
-comparison,model,against,mean_delta_ap_tie_aware,drugs_clear_of_zero,drugs_with_fewer_true_positives,total_tp,total_tp_against,passes_rule_57
-E1,G3_wide_attn,P0_panel,-0.01761705174945598,0,1,546,529,False
-E2,G1_attn,G0_mean,0.0028924955501394177,2,0,546,539,False
-E3,G2_wide,P0_panel,-0.006918633532447283,0,1,531,529,False
-E4,A1_shuffle,G3_wide_attn,0.014833076383803956,0,2,557,546,False

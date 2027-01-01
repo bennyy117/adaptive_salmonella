@@ -1,4 +1,0 @@
-group,n,mean_copies,median,pct_ge2,pct_ge3
-A_unexplained_FIS_R,55,3.75,4,1.0,0.691
-B_FIS_S_noSul(neg),100,1.92,2,0.91,0.01
-C_FIS_R_withSul(pos),100,5.7,6,0.93,0.91

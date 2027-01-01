@@ -1,6 +1,3 @@
-"""Sinh 3 bang tong hop CSV va 4 hinh cong bo do phan giai cao (2400x1400 PNG, 2x supersampled)
-cho Ban thao 3 (UniMIC-ESM2) tu chinh cac tep CSV da kiem chung doc lap cua dot HAV..HBB.
-"""
 import json
 import sys
 from pathlib import Path
@@ -23,7 +20,6 @@ HBE = ROOT / "results/mic_q1_hbe_extensions_20270306"
 OUT = ROOT / "results/ban_thao_3_unimic"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# Clean Nature/Science colorblind-safe palette
 C_NAVY = (21, 56, 102)
 C_TEAL = (0, 134, 125)
 C_CORAL = (214, 76, 48)
@@ -37,6 +33,7 @@ C_SUB = (88, 98, 110)
 C_WHITE = (255, 255, 255)
 
 
+# đọc và nạp dữ liệu cho phần load font
 def load_font(size: int, bold: bool = False):
     candidates = (
         ["C:/Windows/Fonts/segoeuib.ttf", "C:/Windows/Fonts/arialbd.ttf", "C:/Windows/Fonts/calibrib.ttf"]
@@ -49,6 +46,7 @@ def load_font(size: int, bold: bool = False):
     return ImageFont.load_default()
 
 
+# vẽ biểu đồ và hình minh họa cho phần draw dashed hline
 def draw_dashed_hline(draw, x0, x1, y, color, width=4, dash=18, gap=12):
     x = x0
     while x < x1:
@@ -56,30 +54,29 @@ def draw_dashed_hline(draw, x0, x1, y, color, width=4, dash=18, gap=12):
         x += dash + gap
 
 
+# vẽ biểu đồ và hình minh họa cho phần draw text center
 def draw_text_center(draw, x, y, txt, font, fill):
     bb = draw.textbbox((0, 0), txt, font=font)
     w, h = bb[2] - bb[0], bb[3] - bb[1]
     draw.text((x - w / 2, y - h / 2), txt, font=font, fill=fill)
 
 
+# vẽ biểu đồ và hình minh họa cho phần draw text right
 def draw_text_right(draw, x, y, txt, font, fill):
     bb = draw.textbbox((0, 0), txt, font=font)
     w, h = bb[2] - bb[0], bb[3] - bb[1]
     draw.text((x - w, y - h / 2), txt, font=font, fill=fill)
 
 
+# lưu kết quả đầu ra cho phần save hi res
 def save_hi_res(img_2x: Image.Image, stem: str):
     w, h = img_2x.size
     final = img_2x.resize((w // 2, h // 2), Image.Resampling.LANCZOS)
     final.save(OUT / f"{stem}.png", dpi=(300, 300))
-    # Also save crisp PDF wrapper via Pillow for direct manuscript compilation
     final.convert("RGB").save(OUT / f"{stem}.pdf", resolution=300.0)
 
 
-# =============================================================================
-# BUILD TABLES 1, 2, 3 (EXACT FROM VERIFIED JSON/CSVs)
-# =============================================================================
-
+# xây dựng và tạo dữ liệu cho phần build tables
 def build_tables():
     haw_rep = json.loads((HAW / "haw_so_bao_cao.json").read_text(encoding="utf-8"))
     hax_rep = json.loads((HAX / "hax_so_bao_cao.json").read_text(encoding="utf-8"))
@@ -87,13 +84,15 @@ def build_tables():
     hbb_rep = json.loads((HBB / "hbb_so_bao_cao.json").read_text(encoding="utf-8"))
     hav_rep = json.loads((HAV / "hav_so_bao_cao.json").read_text(encoding="utf-8"))
 
-    # --- Table 1: Salmonella 10 Unseen Serovars (14,683 obs, 2,172 R) + LOFO ---
+    # thực hiện xử lý cho hàm haw hom
     def _haw_hom(arm, wt):
         return [r for r in haw_rep["p2_hom"] if r["arm"] == arm and r["weight_tag"] == wt][0]
 
+    # thực hiện xử lý cho hàm haw hat
     def _haw_hat(mod, sch):
         return [r for r in haw_rep["p1_ext"] if r["model"] == mod and r["scheme"] == sch][0]
 
+    # thực hiện xử lý cho hàm hav ext
     def _hav_ext(arm):
         return [r for r in hav_rep["p3_tab"] if r["arm"] == arm][0]
 
@@ -138,7 +137,6 @@ def build_tables():
     ])
     t1.to_csv(OUT / "bang_1_salmonella_catalog_free.csv", index=False)
 
-    # --- Table 2: Complete Few-Shot Curve (n_lab = 0, 20, 50, 100, 200) ---
     t2_all = pd.DataFrame(hbb_rep["p2_curves"])
     keep_m = ["ZeroShot_CoreMask", "Scratch_LinRaw", "Scratch_ESM2_Decoupled_NoTau",
               "Scratch_ESM2_Decoupled_SelfTau", "AdaptiveTransfer_NoTau",
@@ -146,7 +144,6 @@ def build_tables():
     t2 = t2_all[t2_all.method.isin(keep_m)].sort_values(["species", "n_lab", "method"])
     t2.to_csv(OUT / "bang_2_fewshot_curves.csv", index=False)
 
-    # --- Table 3: Real Cross-Continent Hospital Deployment (4 Directions + Mean) ---
     t3_dir = pd.DataFrame(hba_rep["p1_dir"])
     t3_all = pd.DataFrame(hba_rep["p1_all"])
     keep_c = ["ZeroShot_SelfDecouple", "Scratch_LinRaw", "AdaptiveTransfer_NoTau_Unw",
@@ -159,7 +156,6 @@ def build_tables():
     t3 = pd.concat([t3_d, t3_a[t3_d.columns]], ignore_index=True)
     t3.to_csv(OUT / "bang_3_cross_continent.csv", index=False)
 
-    # --- Table 4: Community ML Baselines, Cross-Order A. baumannii, Temporal Shift & Stats ---
     hbc_rep = json.loads((HBC / "hbc_so_bao_cao.json").read_text(encoding="utf-8"))
     t4_rows = []
     for r in hbc_rep["t1a_sal10"]:
@@ -183,7 +179,6 @@ def build_tables():
     t4.to_csv(OUT / "bang_4_ml_crossorder_temporal.csv", index=False)
     pd.DataFrame(hbc_rep["stats"]).to_csv(OUT / "bang_4b_bootstrap_wilcoxon.csv", index=False)
 
-    # --- Table 5: Fair Unweighted ML Baselines + Sensitivity Plateaus (HBD) ---
     hbd_rep = json.loads((HBD / "hbd_so_bao_cao.json").read_text(encoding="utf-8"))
     t5_rows = []
     for r in hbd_rep["t1a"]:
@@ -205,7 +200,6 @@ def build_tables():
     pd.DataFrame(hbd_rep["sens_cc_lam"]).to_csv(OUT / "bang_s2_sens_selftau_cc.csv", index=False)
     pd.DataFrame(hbd_rep["sens_rho"]).to_csv(OUT / "bang_s3_sens_rho_ess.csv", index=False)
 
-    # --- Table 6: Round HBE Modular QRDR/Porin + 6-Drug CRAB A. baumannii + 3rd-Order P. aeruginosa ---
     p1a = pd.read_csv(HBE / "hbe_p1a_qrdr_porin_fewshot.csv")
     p1b = pd.read_csv(HBE / "hbe_p1b_qrdr_porin_temporal.csv")
     p2 = pd.read_csv(HBE / "hbe_p2_abau6_crab.csv")
@@ -232,12 +226,9 @@ def build_tables():
     return t1, t2, t3, t4, t6, haw_rep, hax_rep, hba_rep, hbb_rep, hbc_rep, hbd_rep
 
 
-# =============================================================================
-# FIGURE 1: SALMONELLA CATALOG-FREE PARETO + LOFO FAMILY TRANSFER (2 PANELS)
-# =============================================================================
-
+# vẽ biểu đồ và hình minh họa cho phần draw fig1
 def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
-    W, H = 4800, 2400  # 2x supersample -> final 2400x1200
+    W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
     d = ImageDraw.Draw(img)
     f_title = load_font(76, bold=True)
@@ -249,7 +240,6 @@ def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
     d.text((120, 60), "Figure 1. Catalog-Free ESM-2 Homology Graph Matches Manual Catalogs & Transfers Novel Gene Families",
            font=f_title, fill=C_TEXT)
 
-    # --- Panel A: Misses on 10 Unseen Salmonella Serovars (2,172 R) ---
     d.text((120, 210), "A. Blind 10 Unseen Salmonella Serovars (14,683 MICs; 2,172 R)", font=f_sub, fill=C_NAVY)
     px0, py0, px1, py1 = 860, 340, 2260, 2100
     items_a = [
@@ -282,7 +272,6 @@ def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
     d.line([(px0, py0), (px0, py1)], fill=C_TEXT, width=5)
     d.line([(px0, py1), (px1, py1)], fill=C_TEXT, width=5)
 
-    # --- Panel B: Strict Leave-One-Family-Out (LOFO) Zero-Shot Shift Δ_R ---
     d.text((2520, 210), "B. Strict Leave-One-Family-Out (LOFO) Zero-Shot Shift (Δ_R)", font=f_sub, fill=C_NAVY)
     lofo_df = pd.read_csv(HAW / "haw_p3_lofo.csv")
     fams = [
@@ -300,6 +289,7 @@ def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
     bx0, by0, bx1, by1 = 2640, 410, 4640, 1980
     ymin, ymax = -0.5, 9.6
 
+    # thực hiện xử lý cho hàm y
     def _y(v):
         return by1 - (v - ymin) / (ymax - ymin) * (by1 - by0)
 
@@ -329,7 +319,6 @@ def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
     d.line([(bx0, by1), (bx1, by1)], fill=C_TEXT, width=5)
     draw_text_center(d, (bx0 + bx1) / 2, by1 + 135, "Held-Out Resistance Gene Family (0% training instances)", f_ax, C_TEXT)
 
-    # Legend Panel B
     lx = 2720
     ly = 310
     for ak, albl, col in arms_b:
@@ -341,10 +330,7 @@ def draw_fig1(t1: pd.DataFrame, haw_rep: dict):
     save_hi_res(img, "hinh_1_salmonella_lofo")
 
 
-# =============================================================================
-# FIGURE 2: CROSS-GENUS SelfCoreDecouple RESCUE (ZERO-SHOT + SCRATCH E. COLI)
-# =============================================================================
-
+# vẽ biểu đồ và hình minh họa cho phần draw fig2
 def draw_fig2():
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -358,10 +344,10 @@ def draw_fig2():
     d.text((120, 60), "Figure 2. Source-Free Core-Accessory Decoupling (SelfCoreDecouple) Cures blaEC Collision Across Regimes",
            font=f_title, fill=C_TEXT)
 
-    # --- Panel A: E. coli Zero-Shot (n=0) Calls & Coverage on FOX, AUG, Overall ---
     d.text((120, 210), "A. Blind Zero-Shot E. coli (0% Labels): Raw ESM-2 vs SelfCoreDecouple", font=f_sub, fill=C_NAVY)
     p1_haz = pd.read_csv(HAZ / "haz_p1_zeroshot.csv")
     ec_p1 = p1_haz[p1_haz.species == "E_coli"]
+    # thực hiện xử lý cho hàm ec m
     def _ec_m(ab, arm):
         r = ec_p1[(ec_p1.thuoc == ab) & (ec_p1.arm == arm)].iloc[0]
         return float(r.n_chac / r.n) * 100.0, float(r.phu_mean) * 100.0
@@ -385,6 +371,7 @@ def draw_fig2():
         ("6-Drug\nCoverage", ec_r_cov, ec_u_cov),
     ]
     ax0, ay0, ax1, ay1 = 240, 380, 2240, 1980
+    # thực hiện xử lý cho hàm ya
     def _ya(v): return ay1 - (v / 100.0) * (ay1 - ay0)
     for gv in [0, 20, 40, 60, 80, 100]:
         gy = _ya(gv)
@@ -409,7 +396,6 @@ def draw_fig2():
     d.rectangle([300, 305, 340, 338], fill=C_CORAL); d.text((356, 298), "Raw ESM-2 (blaEC collision)", font=f_tk, fill=C_TEXT)
     d.rectangle([1060, 305, 1100, 338], fill=C_TEAL); d.text((1116, 298), "SelfCoreDecouple (+SelfTau for 6-Drug cov)", font=f_tk, fill=C_TEXT)
 
-    # --- Panel B: From-Scratch E. coli @ n_lab=100 EA across 6 drugs ---
     d.text((2520, 210), "B. From-Scratch E. coli (n_lab = 100): Essential Agreement (±1 dil)", font=f_sub, fill=C_NAVY)
     hay_p2 = pd.read_csv(HAY / "hay_p2_fewshot.csv")
     haz_p23 = pd.read_csv(HAZ / "haz_p23_fewshot_active.csv")
@@ -426,6 +412,7 @@ def draw_fig2():
                ("AdaptiveTransfer", "AdaptiveTransfer", C_NAVY)]
 
     bx0, by0, bx1, by1 = 2640, 380, 4660, 1980
+    # thực hiện xử lý cho hàm yb
     def _yb(v): return by1 - ((v - 40.0) / 65.0) * (by1 - by0)
     for gv in [40, 50, 60, 70, 80, 90, 100]:
         gy = _yb(gv)
@@ -457,10 +444,7 @@ def draw_fig2():
     save_hi_res(img, "hinh_2_selfcore_decouple")
 
 
-# =============================================================================
-# FIGURE 3: FEW-SHOT LEARNING CURVES (E. COLI & K. PNEUMONIAE, n = 0 -> 200)
-# =============================================================================
-
+# vẽ biểu đồ và hình minh họa cho phần draw fig3
 def draw_fig3(t2: pd.DataFrame):
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -491,7 +475,9 @@ def draw_fig3(t2: pd.DataFrame):
         by0, by1 = 420, 1980
         d.text((bx0 - 100, 210), title, font=f_sub, fill=C_NAVY)
 
+        # thực hiện xử lý cho hàm x
         def _x(nl): return bx0 + (xs_pos[nl] / 4.0) * (bx1 - bx0)
+        # thực hiện xử lý cho hàm y
         def _y(v): return by1 - (v - ymin) / (ymax - ymin) * (by1 - by0)
 
         for gv in np.arange(np.ceil(ymin * 2) / 2, ymax + 0.01, 0.5):
@@ -503,7 +489,6 @@ def draw_fig3(t2: pd.DataFrame):
             d.line([(gx, by0), (gx, by1)], fill=C_GRID, width=3)
             draw_text_center(d, gx, by1 + 52, str(nl), f_lb, C_TEXT)
 
-        # Zero-shot dot
         zs_v = float(t2[(t2.species == sp) & (t2.n_lab == 0) & (t2.method == "ZeroShot_CoreMask")].ll.iloc[0])
         draw_dashed_hline(d, bx0, bx1, _y(zs_v), C_CORAL, width=4, dash=18, gap=14)
         d.text((bx1 - 540, _y(zs_v) - 48), f"Zero-Shot (n=0): {zs_v:.2f}", font=load_font(36, True), fill=C_CORAL)
@@ -525,7 +510,6 @@ def draw_fig3(t2: pd.DataFrame):
             for (px, py) in pts:
                 d.ellipse([px - r_pt, py - r_pt, px + r_pt, py + r_pt], fill=col, outline=C_WHITE, width=3)
 
-        # Annotate UniMIC key points
         for nl_a, dy_a in [(20, -48), (100, -48), (200, -48)]:
             v = float(t2[(t2.species == sp) & (t2.n_lab == nl_a) & (t2.method == "AdaptiveTransfer_SelfTau")].ll.iloc[0])
             draw_text_center(d, _x(nl_a), _y(v) + dy_a, f"{v:.2f}", load_font(36, True), C_TEAL)
@@ -535,7 +519,6 @@ def draw_fig3(t2: pd.DataFrame):
         draw_text_center(d, (bx0 + bx1) / 2, by1 + 130, "Target-Species Labeled Isolates (n_lab)", f_ax, C_TEXT)
     d.text((60, 1140), "Held-Out\nCensored\nLL (nats)", font=f_ax, fill=C_TEXT)
 
-    # Shared Legend at top
     lx, ly = 180, 320
     for m_key, m_lbl, col, _ in curves:
         d.line([(lx, ly), (lx + 64, ly)], fill=col, width=10)
@@ -547,10 +530,7 @@ def draw_fig3(t2: pd.DataFrame):
     save_hi_res(img, "hinh_3_fewshot_curves")
 
 
-# =============================================================================
-# FIGURE 4: REAL CROSS-CONTINENT HOSPITAL SHIFT (LL RESCUE + COVERAGE RESCUE)
-# =============================================================================
-
+# vẽ biểu đồ và hình minh họa cho phần draw fig4
 def draw_fig4(t3: pd.DataFrame):
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -573,7 +553,6 @@ def draw_fig4(t3: pd.DataFrame):
     ]
     f4_rows = []
 
-    # --- Panel A: Held-Out Censored LL (higher / closer to 0 is better) ---
     d.text((120, 210), "A. Blind Cross-Continent Log-Likelihood (SelfTau cures narrow-panel collapse)", font=f_sub, fill=C_NAVY)
     meths_a = [("ZeroShot_SelfDecouple", "Zero-Shot (n=0)", C_SLATE),
                ("AdaptiveTransfer_NoTau_ProgESS", "Adaptive (NoTau)", C_CORAL),
@@ -581,6 +560,7 @@ def draw_fig4(t3: pd.DataFrame):
                ("AdaptiveTransfer_SelfTau_ProgESS", "UniMIC (SelfTau)", C_TEAL)]
     ax0, ay0, ax1, ay1 = 260, 390, 2260, 1960
     ymin_a, ymax_a = -4.2, -0.5
+    # thực hiện xử lý cho hàm ya
     def _ya(v): return ay1 - (v - ymin_a) / (ymax_a - ymin_a) * (ay1 - ay0)
     for gv in [-4.0, -3.5, -3.0, -2.5, -2.0, -1.5, -1.0]:
         gy = _ya(gv)
@@ -597,7 +577,6 @@ def draw_fig4(t3: pd.DataFrame):
             val = float(t3[(t3.species == sp) & (t3.direction == dk) & (t3.method == mk)].ll.iloc[0])
             f4_rows.append(dict(panel="A_LL", direction=dk, method=mlbl, val=val))
             xm = xc + (mi - 1.5) * (bw + 8)
-            # Draw bar downward from top (or upward from bottom -4.2) -> upward from -4.2 makes higher=taller!
             d.rectangle([xm - bw / 2, _ya(val), xm + bw / 2, ay1], fill=col)
             if mk in ("AdaptiveTransfer_NoTau_ProgESS", "AdaptiveTransfer_SelfTau_ProgESS"):
                 draw_text_center(d, xm, _ya(val) - 26, f"{val:.2f}", load_font(30, True), col)
@@ -609,13 +588,13 @@ def draw_fig4(t3: pd.DataFrame):
         d.text((lx + 44, ly - 22), mlbl, font=load_font(34, False), fill=C_TEXT)
         lx += 500
 
-    # --- Panel B: Two-Sided Coverage (%) — Unweighted Collapse vs w_prog_ess Rescue ---
     d.text((2520, 210), "B. Two-Sided Conformal Coverage (90% Nominal Target)", font=f_sub, fill=C_NAVY)
     meths_b = [("ZeroShot_SelfDecouple", "Zero-Shot (n=0)", C_SLATE),
                ("AdaptiveTransfer_NoTau_Unw", "Adaptive Unweighted", C_CORAL),
                ("AdaptiveTransfer_SelfTau_Unw", "UniMIC Unweighted", C_AMBER),
                ("AdaptiveTransfer_SelfTau_ProgESS", "UniMIC + w_prog_ess", C_TEAL)]
     bx0, by0, bx1, by1 = 2640, 390, 4660, 1960
+    # thực hiện xử lý cho hàm yb
     def _yb(v): return by1 - ((v - 50.0) / 52.0) * (by1 - by0)
     for gv in [50, 60, 70, 80, 90, 100]:
         gy = _yb(gv)
@@ -649,6 +628,7 @@ def draw_fig4(t3: pd.DataFrame):
     save_hi_res(img, "hinh_4_cross_continent")
 
 
+# vẽ biểu đồ và hình minh họa cho phần draw fig5
 def draw_fig5(hbc_rep: dict):
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -661,7 +641,6 @@ def draw_fig5(hbc_rep: dict):
     d.text((120, 60), "Figure 5. Community ML Baselines, Cross-Order A. baumannii Transfer & Prospective Temporal Shift",
            font=f_title, fill=C_TEXT)
 
-    # --- Panel A: Held-Out Censored LL vs GBDT / RF / MLP across 4 Genera (2 Orders) ---
     d.text((120, 210), "A. Censored LL vs Community ML Baselines Across 4 Genera (2 Bacterial Orders)", font=f_sub, fill=C_NAVY)
     t1a = {r["arm"]: r for r in hbc_rep["t1a_sal10"]}
     t1b = {(r["species"], r["n_lab"], r["method"]): r for r in hbc_rep["t1b_cg_ml"]}
@@ -675,6 +654,7 @@ def draw_fig5(hbc_rep: dict):
     ]
     ax0, ay0, ax1, ay1 = 260, 390, 2280, 1960
     ymin_a, ymax_a = -2.8, -0.3
+    # thực hiện xử lý cho hàm ya
     def _ya(v): return ay1 - (v - ymin_a) / (ymax_a - ymin_a) * (ay1 - ay0)
     for gv in [-2.5, -2.0, -1.5, -1.0, -0.5]:
         gy = _ya(gv)
@@ -704,12 +684,10 @@ def draw_fig5(hbc_rep: dict):
         d.text((lx + 42, ly - 22), ml, font=load_font(32, ml.startswith("UniMIC")), fill=C_TEXT)
         lx += 545 if "GBDT" in ml else (480 if "UniMIC" in ml else 420)
 
-    # --- Panel B: Cross-Order A. baumannii Zero-Shot AUROC & Prospective Temporal Shift LL ---
     d.text((2520, 210), "B. Cross-Order Zero-Shot AUROC (Moraxellales) & Future-Year Shift", font=f_sub, fill=C_NAVY)
     t2a = {r["method"]: r for r in hbc_rep["t2a_abau_zs"]}
     t3 = {(r["species"], r["method"]): r for r in hbc_rep["t3_temporal"]}
 
-    # Sub-block left (AUROC % on Sal10, E. coli@100, K. pneumo@100, A. baumannii ZS GEN, A. baumannii@100)
     aucs = [
         ("Sal 10 sv\n(n=0)", t1a["GBDT_Ordinal"]["sr_auroc"] * 100, t1a["UniMIC_ZeroShot_SelfTau"]["sr_auroc"] * 100),
         ("E. coli\n(n=100)", t1b[("E_coli", 100, "GBDT_Ordinal")]["auroc"] * 100, t1b[("E_coli", 100, "UniMIC_SelfTau")]["auroc"] * 100),
@@ -718,6 +696,7 @@ def draw_fig5(hbc_rep: dict):
         ("A. baumannii\n(n=100)", t2b[(100, "GBDT_Ordinal")]["auroc"] * 100, t2b[(100, "AdaptiveTransfer_SelfTau")]["auroc"] * 100),
     ]
     bx0, by0, bx1, by1 = 2640, 390, 4660, 1960
+    # thực hiện xử lý cho hàm yb
     def _yb(v): return by1 - ((v - 60.0) / 43.0) * (by1 - by0)
     for gv in [60, 70, 80, 90, 100]:
         gy = _yb(gv)
@@ -742,7 +721,6 @@ def draw_fig5(hbc_rep: dict):
     d.rectangle([2720, 312, 2758, 342], fill=C_CORAL); d.text((2774, 304), "GBDT_Ordinal (S/R AUROC %)", font=f_tk, fill=C_TEXT)
     d.rectangle([3600, 312, 3638, 342], fill=C_TEAL); d.text((3654, 304), "UniMIC-ESM2 (S/R AUROC %)", font=load_font(38, True), fill=C_TEXT)
 
-    # Subtle callout box for Prospective Temporal Shift inside top-right? Put clean subtitle footer!
     ec_t = t3[("E_coli", "AdaptiveTransfer_SelfTau_ProgESS")]; ec_gb = t3[("E_coli", "GBDT_Ordinal")]
     kp_t = t3[("K_pneumoniae", "AdaptiveTransfer_SelfTau_ProgESS")]; kp_gb = t3[("K_pneumoniae", "GBDT_Ordinal")]
     d.text((2560, 2125),
@@ -756,6 +734,7 @@ def draw_fig5(hbc_rep: dict):
     save_hi_res(img, "hinh_5_q1_ml_abau_temporal")
 
 
+# vẽ biểu đồ và hình minh họa cho phần draw fig6
 def draw_fig6(hbd_rep: dict):
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -769,7 +748,6 @@ def draw_fig6(hbd_rep: dict):
     d.text((120, 60), "Figure 6. Fair-Calibrated ML Decomposition (LL vs VME) and Hyperparameter Sensitivity Plateaus",
            font=f_title, fill=C_TEXT)
 
-    # --- Panel A: Salmonella 10 sv Fair ML (class_weight=None) vs UniMIC: LL and VME (%) ---
     d.text((120, 210), "A. Fair Unweighted ML & Representation Decomposition (Sal 10 sv)", font=f_sub, fill=C_NAVY)
     t1a = {r["arm"]: r for r in hbd_rep["t1a"]}
     items_a = [
@@ -780,7 +758,7 @@ def draw_fig6(hbd_rep: dict):
         ("UniMIC-ESM2\n(SelfTau)", t1a["UniMIC_ZeroShot_SelfTau"]["ll"], t1a["UniMIC_ZeroShot_SelfTau"]["vme"] * 100, C_TEAL),
     ]
     ax0, ay0, ax1, ay1 = 260, 410, 2240, 1940
-    # Dual visual: VME bars (0..55%) + LL annotation badges above!
+    # thực hiện xử lý cho hàm ya
     def _ya(v): return ay1 - (v / 56.0) * (ay1 - ay0)
     for gv in [0, 10, 20, 30, 40, 50]:
         gy = _ya(gv)
@@ -805,16 +783,16 @@ def draw_fig6(hbd_rep: dict):
     d.text((130, 310), "Unweighted GBDT/RF suffer 49% VME; UniMIC wins BOTH LL (p<=0.02) & VME (2.1%, dashed=3% ref)",
            font=load_font(33, True), fill=C_NAVY)
 
-    # --- Panel B: Sensitivity Plateaus for SelfTau (lam_delta) & w_prog_ess (rho_min) ---
     d.text((2520, 210), "B. Hyperparameter Sensitivity Plateaus (4-Continent Mean)", font=f_sub, fill=C_NAVY)
     s_lam = pd.DataFrame(hbd_rep["sens_cc_lam"])
     s_rho = pd.DataFrame(hbd_rep["sens_rho"])
 
-    # Upper sub-panel: SelfTau lam_delta -> 4-Continent LL (y: -2.45..-1.20)
     bx0, by0, bx1, by1 = 2660, 360, 4640, 1080
     lams = s_lam.lam_delta.tolist()
     lls = s_lam.ll.tolist()
+    # thực hiện xử lý cho hàm xl
     def _xl(i): return bx0 + (i / (len(lams) - 1)) * (bx1 - bx0)
+    # thực hiện xử lý cho hàm yl
     def _yl(v): return by1 - (v - (-2.45)) / (1.25) * (by1 - by0)
     for gv in [-2.4, -2.0, -1.6, -1.2]:
         gy = _yl(gv)
@@ -834,12 +812,13 @@ def draw_fig6(hbd_rep: dict):
     draw_text_center(d, (bx0 + bx1) / 2, by1 + 100, "SelfTau Spacing Regularization λ_δ (0 = NoTau; *default 2.0)", load_font(38, True), C_TEXT)
     d.text((2540, 295), "4-Continent Mean LL (nats) — flat plateau across 16× span [0.5, 8.0]", font=load_font(34, True), fill=C_TEAL)
 
-    # Lower sub-panel: w_prog_ess rho_min -> 4-Continent Coverage (%) & Salmonella Coverage (%)
     cx0, cy0, cx1, cy1 = 2660, 1340, 4640, 1980
     rhos = s_rho.rho_min.tolist()
     cc_c = (s_rho.cc_phu * 100.0).tolist()
     sal_c = (s_rho.sal10_cov62 * 100.0).tolist()
+    # thực hiện xử lý cho hàm xr
     def _xr(i): return cx0 + (i / (len(rhos) - 1)) * (cx1 - cx0)
+    # thực hiện xử lý cho hàm yr
     def _yr(v): return cy1 - (v - 74.0) / 22.0 * (cy1 - cy0)
     for gv in [75, 80, 85, 90, 95]:
         gy = _yr(gv)
@@ -870,10 +849,7 @@ def draw_fig6(hbd_rep: dict):
     save_hi_res(img, "hinh_6_fair_ml_sensitivity")
 
 
-# =============================================================================
-# FIGURE 7 (HBE): MODULAR QRDR/PORIN GAINS + 6-DRUG CRAB ABAU & 3RD-ORDER PAER
-# =============================================================================
-
+# vẽ biểu đồ và hình minh họa cho phần draw fig7
 def draw_fig7(t6: pd.DataFrame):
     W, H = 4800, 2400
     img = Image.new("RGB", (W, H), C_WHITE)
@@ -889,7 +865,6 @@ def draw_fig7(t6: pd.DataFrame):
 
     f7_rows = []
 
-    # --- Panel A: Modular QRDR/Porin Extension (Few-Shot @100 & Prospective Temporal Shift) ---
     d.text((120, 200), "A. Modular QRDR (gyrA/parC) + Porin Gain (Held-Out LL)", font=f_sub, fill=C_NAVY)
     groups_a = [
         ("E. coli\n@100", "QRDR_E_coli_n100", "UniMIC_CDS_Only", "UniMIC_QRDR_Porin", "GBDT_Fair_QRDR_Porin", "p=1.4e-5"),
@@ -899,6 +874,7 @@ def draw_fig7(t6: pd.DataFrame):
     ]
     ax0, ay0, ax1, ay1 = 260, 410, 2260, 1950
     ymin_a, ymax_a = -1.75, -0.55
+    # thực hiện xử lý cho hàm ya
     def _ya(v): return ay1 - (v - ymin_a) / (ymax_a - ymin_a) * (ay1 - ay0)
     for gv in [-1.6, -1.4, -1.2, -1.0, -0.8, -0.6]:
         gy = _ya(gv)
@@ -938,7 +914,6 @@ def draw_fig7(t6: pd.DataFrame):
     d.text((130, 2110), "E. coli temporal (2013-22): EA 80.0%->84.3%, VME 12.6%->11.1%, AUROC 0.894->0.931; E. coli CIP VME=0.0%",
            font=load_font(33, True), fill=C_NAVY)
 
-    # --- Panel B: Multi-Order 6-Drug CRAB A. baumannii (828 exact) & 3rd-Order P. aeruginosa (1,490 exact) ---
     d.text((2500, 200), "B. Expanded CRAB A. baumannii (6 Drugs) & 3rd-Order P. aeruginosa", font=f_sub, fill=C_NAVY)
     groups_b = [
         ("A. baumannii CRAB\n(Order 2; 6 drugs, 828 exact)", "Abau6_CRAB_n100", "Cov 89.9% | AUROC 0.902"),
@@ -953,6 +928,7 @@ def draw_fig7(t6: pd.DataFrame):
     ]
     bx0, by0, bx1, by1 = 2640, 410, 4680, 1950
     ymin_b, ymax_b = -2.55, -0.65
+    # thực hiện xử lý cho hàm yb
     def _yb(v): return by1 - (v - ymin_b) / (ymax_b - ymin_b) * (by1 - by0)
     for gv in [-2.4, -2.0, -1.6, -1.2, -0.8]:
         gy = _yb(gv)
@@ -989,6 +965,7 @@ def draw_fig7(t6: pd.DataFrame):
     save_hi_res(img, "hinh_7_qrdr_crab_paer")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t1, t2, t3, t4, t6, haw_rep, hax_rep, hba_rep, hbb_rep, hbc_rep, hbd_rep = build_tables()

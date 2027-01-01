@@ -1,7 +1,0 @@
-AMP: blaACC blaCARB blaCMY blaCTX-M blaDHA blaHERA blaKPC blaNDM blaOXA blaSHV blaTEM blaVIM
-AUG: blaACC blaCMY blaDHA blaKPC blaNDM blaVIM
-AXO: blaACC blaCMY blaCTX-M blaDHA blaFOX blaKPC blaNDM blaSHV blaVIM
-CHL: cat cmlA floR
-FIS: sul
-FOX: blaACC blaCMY blaDHA blaFOX blaKPC blaNDM blaVIM
-TET: tet

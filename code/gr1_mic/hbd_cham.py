@@ -1,4 +1,3 @@
-"""Cham 8 du doan chot truoc dot HBD (Fair ML baselines + Hyperparameter Sensitivity Plateaus)."""
 import json
 import sys
 from pathlib import Path
@@ -14,6 +13,7 @@ HBC = ROOT / "results/mic_q1_reviewer_proof_20270304"
 OUT = ROOT / "results/mic_q1_fair_sensitivity_20270305"
 
 
+# thực hiện xử lý cho hàm boot ci diff
 def boot_ci_diff(a, b, B=2000, seed=2026):
     diff = np.asarray(a, dtype=np.float64) - np.asarray(b, dtype=np.float64)
     diff = diff[np.isfinite(diff)]
@@ -25,6 +25,7 @@ def boot_ci_diff(a, b, B=2000, seed=2026):
     return float(diff.mean()), float(lo), float(hi), pv
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -44,7 +45,6 @@ def main():
     hbc_ab_zs = pd.read_csv(HBC / "hbc_p2a_abau_zeroshot_gen.csv")
     hbc_ab_fs = pd.read_csv(HBC / "hbc_p2b_abau_fewshot.csv")
 
-    # === 1A. SALMONELLA 10 SV FAIR ML ===
     rows_1a = []
     for arm, g in sal_c.groupby("arm", sort=False):
         nt, nr = int(g.n.sum()), int(g.n_R.sum())
@@ -60,7 +60,6 @@ def main():
     print("=== 1A. SALMONELLA 10 SV — FAIR UNWEIGHTED ML + GBDT_on_ESM2_HomGraph ===")
     print(T1A.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === 1B. CROSS-GENUS FEW-SHOT FAIR ML ===
     uni_cg = hbc_cg[hbc_cg.method == "UniMIC_SelfTau"][["species", "thuoc", "seed", "n_lab", "method", "n_test", "n_R", "ll", "ea", "vme", "phu", "rong", "auroc", "f1"]]
     cg_comb = pd.concat([uni_cg, cg_f], ignore_index=True)
     rows_1b = []
@@ -78,7 +77,6 @@ def main():
     print("\n=== 1B. CROSS-GENUS FEW-SHOT FAIR ML vs UniMIC (n=50, 100) ===")
     print(T1B.sort_values(["species", "n_lab", "method"]).to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === 1C. A. BAUMANNII FAIR ML ===
     ab_zs_c = pd.concat([hbc_ab_zs[hbc_ab_zs.method == "UniMIC_ZeroShot_SelfTau"][["method", "ll", "ea", "vme", "phu", "auroc", "f1"]], ab_zsf], ignore_index=True)
     print("\n=== 1C. A. BAUMANNII ZERO-SHOT GEN (FAIR) ===")
     print(ab_zs_c.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
@@ -89,7 +87,6 @@ def main():
     print("\n=== 1C. A. BAUMANNII @100 (GEN+CIP, FAIR) ===")
     print(T1C.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === STATISTICAL TESTS (FAIR) ===
     stat_rows = []
     piv_sal = sal_c.pivot(index=["thuoc", "nhom"], columns="arm", values="ll")
     for b in ["GBDT_Fair", "RF_Fair", "MLP_Fair", "GBDT_Kmer3_Fair", "GBDT_on_ESM2_HomGraph"]:
@@ -111,11 +108,9 @@ def main():
     print("\n=== FAIR BOOTSTRAP 95% CI & WILCOXON TESTS ===")
     print(STATS.to_string(index=False, float_format=lambda x: f"{x:.4e}" if abs(x) < 1e-3 and x != 0 else f"{x:.4f}"))
 
-    # === 2. HYPERPARAMETER SENSITIVITY PLATEAUS ===
     print("\n=== 2A. SENSITIVITY: SelfCoreDecouple (tau_tight, p_core) ===")
     print(s_core.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # Aggregate 4-continent lam_delta
     cc_l_dir = s_cc_l.groupby(["species", "direction", "lam_delta"]).apply(
         lambda x: pd.Series(dict(
             ll=x.groupby("seed").ll.mean().mean(), ea=x.groupby("seed").ea.mean().mean(),
@@ -144,9 +139,11 @@ def main():
     print("\n=== 2C. SENSITIVITY: w_prog_ess rho_min (4-Continent + Salmonella 10 sv) ===")
     print(T_rho.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === CHAM 8 DU DOAN HBD1..HBD8 ===
+    # thực hiện xử lý cho hàm a1
     def _a1(arm): return T1A[T1A.arm == arm].iloc[0]
+    # thực hiện xử lý cho hàm b1
     def _b1(sp, nl, m): return T1B[(T1B.species == sp) & (T1B.n_lab == nl) & (T1B.method == m)].iloc[0]
+    # thực hiện xử lý cho hàm pv
     def _pv(bm, b): return float(STATS[(STATS.benchmark == bm) & (STATS.baseline == b)].wilcoxon_p.iloc[0])
 
     u1, gf, rf, mf, kf, ge = _a1("UniMIC_ZeroShot_SelfTau"), _a1("GBDT_Fair"), _a1("RF_Fair"), _a1("MLP_Fair"), _a1("GBDT_Kmer3_Fair"), _a1("GBDT_on_ESM2_HomGraph")

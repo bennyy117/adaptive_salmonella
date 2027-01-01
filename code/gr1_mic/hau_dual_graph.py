@@ -1,29 +1,15 @@
-"""Y tuong 2 dot HAU: Do thi du N gene cho moi chung voi khoi tao nut hai thanh phan
-  h^(0)_{i,v} = [ e_state(x_{i,v}) || z_prot(v) ]
-trong do e_0, e_1 in R^K dung chung cho MOI nut, z_prot(v) in R^D ma hoa protein (iFeature + BPE + 3-mer;
-san sang nhan ma tran [N, D] bat ky nhu ESM-2 / ProtT5 / AlphaFold2-DSSP / EGNN).
-
-Ho tro 5 bien the long nhau voi dao ham giai tich chinh xac (kiem G0a < 1e-5):
-  - NoGraph  : M = I_N (khong lan truyen canh, kiem rieng bieu dien hai thanh phan)
-  - GCN      : M = A_tilde (do thi dong xuat hien NPMI > 0.30, co self-loop nhu dot HAI)
-  - ResGCN   : M(gamma) = (1 - gamma) * I_N + gamma * A_off (cong thang du hoc duoc gamma in (0, 1))
-  - ShufGraph: ResGCN tren do thi xao canh giu nguyen bac nut
-  - ShufProt : NoGraph voi vector z_prot bi xao tron giua cac nut
-"""
 import numpy as np
 from scipy.optimize import minimize
 
 from hau_cross_attn import _censored_nll_and_grad, _sigmoid, predict_probs_from_eta
 
 
+# xay dung do thi dong xuat hien npmi thuan tren tap huan luyen
 def build_cooccurrence_graph(X_train: np.ndarray, npmi_min: float = 0.30, min_co: int = 5):
-    """Xay dung do thi dong xuat hien NPMI thuan tren tap huan luyen.
-    Tra ve (A_gcn_with_self_loops, A_off_row_norm, adj_binary_off).
-    """
     N_obs, N_nodes = X_train.shape
     Xb = (X_train > 0).astype(np.float64)
-    co = Xb.T @ Xb                         # (N, N)
-    cnt = np.diag(co)                      # (N,)
+    co = Xb.T @ Xb
+    cnt = np.diag(co)
     p_i = np.maximum(cnt / N_obs, 1e-12)
     p_ij = co / N_obs
     adj = np.zeros((N_nodes, N_nodes), dtype=np.float64)
@@ -38,15 +24,14 @@ def build_cooccurrence_graph(X_train: np.ndarray, npmi_min: float = 0.30, min_co
     return normalize_graphs(adj)
 
 
+# thực hiện xử lý cho hàm normalize graphs
 def normalize_graphs(adj: np.ndarray):
     N = adj.shape[0]
-    # GCN symmetric normalized with self-loops: D^{-1/2} (A + I) D^{-1/2}
     A_sl = adj + np.eye(N, dtype=np.float64)
     deg_sl = A_sl.sum(axis=1)
     inv_sqrt = np.where(deg_sl > 0, 1.0 / np.sqrt(deg_sl), 0.0)
     A_gcn = (inv_sqrt[:, None] * A_sl) * inv_sqrt[None, :]
 
-    # Neighbor-only symmetric normalized (for ResGCN)
     deg = adj.sum(axis=1)
     inv_s = np.zeros_like(deg)
     nz = deg > 0
@@ -55,8 +40,8 @@ def normalize_graphs(adj: np.ndarray):
     return A_gcn, A_off, adj
 
 
+# thực hiện xử lý cho hàm rewire degree preserving
 def rewire_degree_preserving(adj: np.ndarray, seed: int = 7, n_swaps_factor: int = 10):
-    """Xao canh bao toan dung bac cua tung nut (Maslov-Sneppen double-edge swap)."""
     rng = np.random.default_rng(seed)
     A = adj.copy()
     edges = [(i, j) for i in range(A.shape[0]) for j in range(i + 1, A.shape[0]) if A[i, j] > 0]
@@ -89,8 +74,8 @@ def rewire_degree_preserving(adj: np.ndarray, seed: int = 7, n_swaps_factor: int
 
 
 class DualEmbGraphOrdinal:
-    """Mo hinh do thi N nut voi vector khoi tao [e_state(0/1) || z_prot(v)] cho MIC thu tu co kiem duyet."""
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, N_nodes: int, D_prot: int, K_state: int = 8, H_dim: int = 16,
                  mode: str = "resgcn", lam: float = 1.0, seed: int = 42):
         assert mode in ("nograph", "gcn", "resgcn")
@@ -102,6 +87,7 @@ class DualEmbGraphOrdinal:
         self.lam = lam
         self.seed = seed
 
+    # tách vector tham số thành các ma trận trọng số và ngưỡng
     def _unpack(self, theta, n_th):
         K, D, H = self.K, self.D, self.H
         i = 0
@@ -118,6 +104,7 @@ class DualEmbGraphOrdinal:
         tau_p = theta[i:i + n_th]
         return e0, e1, W_st, W_pr, b, w_out, g_raw, tau_p
 
+    # thực hiện xử lý cho hàm m
     def _M(self, A_mat, g_raw):
         if self.mode == "nograph":
             return np.eye(self.N, dtype=np.float64)
@@ -126,26 +113,25 @@ class DualEmbGraphOrdinal:
         gamma = float(_sigmoid(np.array([g_raw]))[0])
         return (1.0 - gamma) * np.eye(self.N, dtype=np.float64) + gamma * A_mat
 
+    # thực hiện xử lý cho hàm forward unique
     def _forward_unique(self, X_u, Z_prot, A_mat, params):
         e0, e1, W_st, W_pr, b, w_out, g_raw, _ = params
         M = self._M(A_mat, g_raw)
-        # F[u, v, h] = ((1-x)*e0 + x*e1)@W_st + Z_prot[v]@W_pr
-        v0 = e0 @ W_st                                  # (H,)
-        dv = (e1 - e0) @ W_st                           # (H,)
-        zp = Z_prot @ W_pr                              # (N, H)
-        base = zp + v0[None, :]                         # (N, H)
-        # Broadcast to (U, N, H)
+        v0 = e0 @ W_st
+        dv = (e1 - e0) @ W_st
+        zp = Z_prot @ W_pr
+        base = zp + v0[None, :]
         F = base[None, :, :] + X_u[:, :, None] * dv[None, None, :]
-        # Propagate along graph M: S[u] = M @ F[u] + b
         if self.mode == "nograph":
             S = F + b[None, None, :]
         else:
             S = np.einsum("ij,ujh->uih", M, F) + b[None, None, :]
-        Y = np.tanh(S)                                  # (U, N, H)
+        Y = np.tanh(S)
         inv_sN = 1.0 / np.sqrt(self.N)
         eta_u = np.einsum("unh,h->u", Y, w_out) * inv_sN
         return eta_u, F, S, Y, M
 
+    # tính giá trị hàm mất mát và đạo hàm giải tích
     def loss_and_grad(self, theta, X_u, inv_idx, Z_prot, A_mat, j, kind, w, K_levels):
         n_th = K_levels - 1
         params = self._unpack(theta, n_th)
@@ -155,15 +141,11 @@ class DualEmbGraphOrdinal:
         eta = eta_u[inv_idx]
         nll, d_eta, d_tp = _censored_nll_and_grad(eta, j, kind, tau_p, w, K_levels)
 
-        # Accumulate d_eta back onto unique profiles
         d_eta_u = np.zeros(len(X_u), dtype=np.float64)
         np.add.at(d_eta_u, inv_idx, d_eta)
 
         inv_sN = 1.0 / np.sqrt(self.N)
-        # dL/dw_out = sum_{u,v} d_eta_u[u] * inv_sN * Y[u, v, :]
         d_wout = np.einsum("u,unh->h", d_eta_u, Y) * inv_sN
-        # dL/dY = (d_eta_u * inv_sN)[:, None, None] * w_out[None, None, :]
-        # dL/dS = dL/dY * (1 - Y^2)
         G_S = ((d_eta_u * inv_sN)[:, None, None] * w_out[None, None, :]) * (1.0 - Y * Y)
         d_b = G_S.sum(axis=(0, 1))
 
@@ -171,28 +153,23 @@ class DualEmbGraphOrdinal:
             G_F = G_S
             d_g = None
         else:
-            G_F = np.einsum("ij,uih->ujh", M, G_S)      # M^T @ G_S (note M is symmetric)
+            G_F = np.einsum("ij,uih->ujh", M, G_S)
             if self.mode == "resgcn":
                 gamma = float(_sigmoid(np.array([g_raw]))[0])
-                # dM/dgamma = A_mat - I_N
                 diff_F = np.einsum("ij,ujh->uih", A_mat - np.eye(self.N), F)
                 d_gamma = float(np.sum(G_S * diff_F))
                 d_g = np.array([d_gamma * gamma * (1.0 - gamma)], dtype=np.float64)
             else:
                 d_g = None
 
-        # Backprop G_F -> e0, e1, W_st, W_pr
-        # A0[h] = sum_{u,v} (1 - X_u[u,v]) * G_F[u,v,h]
-        # A1[h] = sum_{u,v} X_u[u,v] * G_F[u,v,h]
         A1 = np.einsum("un,unh->h", X_u, G_F)
         A0 = G_F.sum(axis=(0, 1)) - A1
         d_e0 = W_st @ A0
         d_e1 = W_st @ A1
         d_Wst = np.outer(e0, A0) + np.outer(e1, A1)
-        G_Z = G_F.sum(axis=0)                           # (N, H)
+        G_Z = G_F.sum(axis=0)
         d_Wpr = Z_prot.T @ G_Z
 
-        # L2 regularization on neural weights (not thresholds or residual gate bias)
         reg = 0.5 * self.lam * (
             np.sum(e0 * e0) + np.sum(e1 * e1)
             + np.sum(W_st * W_st) + np.sum(W_pr * W_pr)
@@ -210,6 +187,7 @@ class DualEmbGraphOrdinal:
         parts.append(d_tp)
         return nll + reg, np.concatenate(parts)
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, X_train, Z_prot, A_mat, j, kind, w, K_levels, maxiter=250):
         Xb = (X_train > 0).astype(np.float64)
         X_u, inv_idx = np.unique(Xb, axis=0, return_inverse=True)
@@ -224,7 +202,7 @@ class DualEmbGraphOrdinal:
         tp = np.zeros(n_th, dtype=np.float64); tp[0] = -1.0
         parts = [e0, e1, W_st.ravel(), W_pr.ravel(), b, w_out]
         if self.mode == "resgcn":
-            parts.append(np.array([0.0]))               # start gamma = 0.5
+            parts.append(np.array([0.0]))
         parts.append(tp)
         theta0 = np.concatenate(parts)
 
@@ -246,19 +224,21 @@ class DualEmbGraphOrdinal:
         self.converged_ = bool(res.success or res.nit >= 10)
         return self
 
+    # tính điểm rủi ro tuyến tính cho các mẫu đầu vào
     def predict_eta(self, X_test):
         Xb = (X_test > 0).astype(np.float64)
         X_u, inv_idx = np.unique(Xb, axis=0, return_inverse=True)
         eta_u, _, _, _, _ = self._forward_unique(X_u, self.Z_prot_, self.A_mat_, self.params_)
         return eta_u[inv_idx]
 
+    # tính phân phối xác suất các mức mic cho các mẫu đầu vào
     def predict_probs(self, X_test):
         eta = self.predict_eta(X_test)
         return predict_probs_from_eta(eta, self.params_[7], self.K_levels_)
 
 
+# cong g0a: kiem dao ham giai tich cho ca 3 che do (nograph, gcn, resgcn) < 1e-5
 def check_gradient_g0a():
-    """Cong G0a: kiem dao ham giai tich cho ca 3 che do (nograph, gcn, resgcn) < 1e-5."""
     rng = np.random.default_rng(321)
     N, D, K, H, B, K_lv = 7, 5, 3, 4, 24, 5
     X = (rng.random((B, N)) < 0.35).astype(np.float64)

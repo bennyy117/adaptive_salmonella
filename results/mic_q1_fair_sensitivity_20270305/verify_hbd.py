@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HBD tu tep CSV tho va cong G0a."""
 import json
 import sys
 from pathlib import Path
@@ -16,6 +15,7 @@ OUT = ROOT / "results/mic_q1_fair_sensitivity_20270305"
 ok_n, fail_n = 0, 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -25,6 +25,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     hba_rep = json.loads((HBA / "hba_so_bao_cao.json").read_text(encoding="utf-8"))
@@ -46,6 +47,7 @@ def main():
 
     check("No NaN in sal_c/cg_f/s_cc_l", not (sal_c.ll.isna().any() or cg_f.ll.isna().any() or s_cc_l.ll.isna().any()), "")
 
+    # thực hiện xử lý cho hàm a1
     def _a1(arm):
         g = sal_c[sal_c.arm == arm]; ga = sal_a[sal_a.arm == arm]
         dll = float(g.groupby("thuoc").apply(lambda x: np.average(x.ll, weights=x.n), include_groups=False).mean())
@@ -68,6 +70,7 @@ def main():
     cg_c = pd.concat([uni_cg, cg_f[["species", "thuoc", "seed", "n_lab", "method", "ll"]]], ignore_index=True)
     piv_cg = cg_c.pivot(index=["species", "thuoc", "seed", "n_lab"], columns="method", values="ll")
 
+    # thực hiện xử lý cho hàm b1
     def _b1(sp, nl, m):
         g = cg_c[(cg_c.species == sp) & (cg_c.n_lab == nl) & (cg_c.method == m)]
         return float(g.groupby("seed").ll.mean().mean())

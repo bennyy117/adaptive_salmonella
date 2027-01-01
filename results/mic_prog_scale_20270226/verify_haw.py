@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HAW tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -18,6 +17,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -27,9 +27,9 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    # 1. Independently re-verify G0b ESS bisection accuracy
     g0b = HWC.check_g0b_ess()
     check("G0b ESS bisection < 1e-6", g0b["err"] < 1e-6, g0b["err"])
     check("G0b ESS ratio invariance < 1e-9", g0b["ratio_err"] < 1e-9, g0b["ratio_err"])
@@ -48,7 +48,6 @@ def main():
     p3_lofo = pd.read_csv(OUT / "haw_p3_lofo.csv")
     p4_sd = pd.read_csv(OUT / "haw_p4_seed_audit.csv")
 
-    # 2. Row & total count integrity
     check("p1_ext: 14683 obs, 2172 R, 62 cells per (model, scheme)",
           all(int(g.n.sum()) == 14683 and int(g.n_R.sum()) == 2172 and int((g.n_cx >= 20).sum()) == 62
               for _, g in p1_ext.groupby(["model", "scheme"])), "p1_ext")
@@ -62,10 +61,10 @@ def main():
     check("p4_sd: 3 seeds converged", len(p4_sd) == 3 and (p4_sd.converged == 1).all(), len(p4_sd))
     check("p3_lofo: 5 cases x 7 models = 35 rows", len(p3_lofo) == 35, len(p3_lofo))
 
-    # 3. G0a exact reproduction against HAT & HAV saved reports
     hat_m = {r["nhanh"]: r for r in hat_rep["moi"]}
     hav_p3 = {r["arm"]: r for r in hav_rep["p3_tab"]}
 
+    # thực hiện xử lý cho hàm agg g
     def _agg_g(df, keys):
         out = {}
         for k, g in df.groupby(keys):
@@ -91,12 +90,10 @@ def main():
     check("G0a ESM2_Hom179 w30_ref sot == 48", e1[("ESM2_Hom179", "w30_ref")]["sot"] == int(hav_p3["ESM2_HomGraph_w30"]["sot"]), "")
     check("G0a ESM2_Hom179 w30_ref phu == HAV", abs(e1[("ESM2_Hom179", "w30_ref")]["phu"] - float(hav_p3["ESM2_HomGraph_w30"]["phu_cell"])) < 1e-12, "")
 
-    # 4. Verify all ESS-floor arms respect Kish >= 0.15 (within 1e-6)
     for (m, s), g in p1_ext.groupby(["model", "scheme"]):
         if s.endswith("_ess"):
             check(f"ESS floor respected for ({m}, {s})", (g.kish >= 0.15 - 1e-6).all(), float(g.kish.min()))
 
-    # 5. Independently recompute all 10 preregistered predictions HAW1..HAW10
     h_pe = e1[("ESM2_Hom179", "w_prog_ess")]
     h_un = e1[("ESM2_Hom179", "w_unweighted")]
     a_raw = e1[("HAT_A", "w_raw")]

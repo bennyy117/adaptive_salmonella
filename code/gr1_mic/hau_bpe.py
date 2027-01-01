@@ -1,8 +1,3 @@
-"""Bo tach tu BPE (Sennrich 2016) cho trinh tu protein & SMILES thuoc,
-bo tach 3-mer co dinh, doi chung xao tron trinh tu, va bo dac trung hoa ly kieu iFeature.
-
-Tat ca fit BPE / SVD / chuan hoa deu chay THUAN tren tap huan luyen (khong ro ri).
-"""
 from collections import Counter
 import re
 
@@ -11,7 +6,6 @@ import numpy as np
 AA20 = "ACDEFGHIKLMNPQRSTVWY"
 AA_SET = set(AA20)
 
-# Bang tinh chat hoa ly chuan (Kyte-Doolittle, khoi luong, nhom CTDC theo iFeature / Dubchak)
 KD_HYDRO = {
     "A": 1.8, "R": -4.5, "N": -3.5, "D": -3.5, "C": 2.5,
     "Q": -3.5, "E": -3.5, "G": -0.4, "H": -3.2, "I": 4.5,
@@ -24,42 +18,44 @@ AA_MW = {
     "L": 131.2, "K": 146.2, "M": 149.2, "F": 165.2, "P": 115.1,
     "S": 105.1, "T": 119.1, "W": 204.2, "Y": 181.2, "V": 117.1,
 }
-# 7 nhom CTDC chuan (moi nhom chia 20 axit amin thanh 3 lop -> 21 dac trung CTDC)
 CTDC_GROUPS = [
-    ("RKEDQN", "GASTPHY", "CLVIMFW"),          # hydrophobicity (PRAM900101)
-    ("GASTPDC", "NVEQIL", "MHKFRYW"),          # normalized van der Waals volume
-    ("LIFWCMVY", "PATGS", "HQRKNED"),          # polarity
-    ("GASDT", "CPNVEQIL", "KMHFRYW"),          # polarizability
-    ("KR", "ANCQGHILMFPSTWYV", "DE"),          # charge
-    ("EALMQKRH", "VIYCWFT", "GNPSD"),          # secondary structure propensity
-    ("ALFCGIVW", "RKQEND", "MPSTHY"),          # solvent accessibility
+    ("RKEDQN", "GASTPHY", "CLVIMFW"),
+    ("GASTPDC", "NVEQIL", "MHKFRYW"),
+    ("LIFWCMVY", "PATGS", "HQRKNED"),
+    ("GASDT", "CPNVEQIL", "KMHFRYW"),
+    ("KR", "ANCQGHILMFPSTWYV", "DE"),
+    ("EALMQKRH", "VIYCWFT", "GNPSD"),
+    ("ALFCGIVW", "RKQEND", "MPSTHY"),
 ]
 
-# Regex tach nguyen tu/ky hieu co so cua SMILES (giu nguyen Cl, Br, [N+], [O-], ...)
 SMILES_ATOM_RE = re.compile(r"(\[[^\]]+\]|Br|Cl|Si|Se|@@|@|==|!=|%\d\d|.)")
 
 
+# thực hiện xử lý cho hàm tokenize smiles base
 def tokenize_smiles_base(smiles: str):
     return SMILES_ATOM_RE.findall(smiles.strip())
 
 
+# thực hiện xử lý cho hàm tokenize protein base
 def tokenize_protein_base(seq: str):
     return [c for c in seq.strip().upper() if c in AA_SET]
 
 
 class BPETokenizer:
-    """Byte-Pair Encoding chinh xac theo Sennrich et al. (2016)."""
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, target_vocab_size: int = 128, mode: str = "protein"):
         self.target_vocab_size = target_vocab_size
         self.mode = mode
-        self.merges = []       # list of (tok_a, tok_b) -> merged_tok
-        self.vocab = {}        # tok -> id
+        self.merges = []
+        self.vocab = {}
         self.id_to_tok = []
 
+    # thực hiện xử lý cho hàm base
     def _base(self, s: str):
         return tokenize_protein_base(s) if self.mode == "protein" else tokenize_smiles_base(s)
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, sequences):
         corpus = [self._base(s) for s in sequences if s]
         base_syms = sorted({tok for seq in corpus for tok in seq})
@@ -72,7 +68,6 @@ class BPETokenizer:
                     pairs[(a, b)] += 1
             if not pairs:
                 break
-            # deterministic tie-break: (-freq, pair)
             best_pair, best_freq = min(pairs.items(), key=lambda kv: (-kv[1], kv[0]))
             if best_freq < 2:
                 break
@@ -80,7 +75,6 @@ class BPETokenizer:
             self.merges.append((best_pair[0], best_pair[1], merged))
             if merged not in cur_vocab:
                 cur_vocab.append(merged)
-            # apply merge in-place
             a0, b0 = best_pair
             new_corpus = []
             for seq in corpus:
@@ -99,8 +93,8 @@ class BPETokenizer:
         self.vocab = {t: i for i, t in enumerate(self.id_to_tok)}
         return self
 
+    # tra ve (tokenids, tokens, spans) voi spans la (startidx, endidx) tren chuoi co so
     def encode_with_spans(self, s: str):
-        """Tra ve (token_ids, tokens, spans) voi spans la (start_idx, end_idx) tren chuoi co so."""
         seq = self._base(s)
         spans = [(i, i + 1) for i in range(len(seq))]
         for a0, b0, merged in self.merges:
@@ -119,19 +113,21 @@ class BPETokenizer:
         ids = np.array([self.vocab.get(t, 0) for t in seq], dtype=np.int32)
         return ids, seq, spans
 
+    # thực hiện xử lý cho hàm encode
     def encode(self, s: str):
         return self.encode_with_spans(s)[0]
 
 
 class KmerTokenizer:
-    """Bo tach k-mer co dinh (doi chung voi BPE)."""
 
+    # khởi tạo tham số và trạng thái ban đầu của đối tượng
     def __init__(self, k: int = 3, max_vocab: int = 512):
         self.k = k
         self.max_vocab = max_vocab
         self.vocab = {}
         self.id_to_tok = []
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, sequences):
         cnt = Counter()
         for s in sequences:
@@ -143,6 +139,7 @@ class KmerTokenizer:
         self.vocab = {t: i for i, t in enumerate(self.id_to_tok)}
         return self
 
+    # thực hiện xử lý cho hàm encode with spans
     def encode_with_spans(self, s: str):
         aa = "".join(tokenize_protein_base(s))
         toks = [aa[i:i + self.k] for i in range(max(0, len(aa) - self.k + 1))]
@@ -150,22 +147,21 @@ class KmerTokenizer:
         ids = np.array([self.vocab.get(t, 0) for t in toks], dtype=np.int32)
         return ids, toks, spans
 
+    # thực hiện xử lý cho hàm encode
     def encode(self, s: str):
         return self.encode_with_spans(s)[0]
 
 
+# xao tron thu tu axit amin giu nguyen do dai va thanh phan aa
 def shuffle_sequence(seq: str, seed: int) -> str:
-    """Xao tron thu tu axit amin giu nguyen do dai va thanh phan AA."""
     rng = np.random.default_rng(seed)
     arr = np.array(list(seq))
     rng.shuffle(arr)
     return "".join(arr.tolist())
 
 
+# thực hiện xử lý cho hàm ifeature physicochemical
 def ifeature_physicochemical(seq: str) -> np.ndarray:
-    """46 dac trung hoa ly chuan kieu iFeature:
-    20 AAC + 21 CTDC (7 nhom x 3 lop) + [log_len, mean_mw, gravy, aromaticity, net_charge_pH7].
-    """
     aa = tokenize_protein_base(seq)
     n = max(len(aa), 1)
     cnt = Counter(aa)
@@ -183,12 +179,14 @@ def ifeature_physicochemical(seq: str) -> np.ndarray:
     return np.array(aac + ctdc + [log_len, mean_mw, gravy, arom, net_chg], dtype=np.float64)
 
 
+# tao ma tran dac trung protein zprot [nall, d] (fit chuan hoa & svd thuan tren trainseqs)
 def build_protein_embeddings(train_seqs, all_seqs, bpe_prot: BPETokenizer,
                              kmer_tok: KmerTokenizer, n_bpe_svd: int = 16, n_kmer_svd: int = 16):
-    """Tao ma tran dac trung protein Z_prot [N_all, D] (fit chuan hoa & SVD THUAN tren train_seqs)."""
+    # thực hiện xử lý cho hàm ifeat mat
     def _ifeat_mat(seqs):
         return np.vstack([ifeature_physicochemical(s) for s in seqs])
 
+    # thực hiện xử lý cho hàm bow mat
     def _bow_mat(seqs, tok, v_size):
         M = np.zeros((len(seqs), v_size), dtype=np.float64)
         for i, s in enumerate(seqs):
@@ -198,7 +196,6 @@ def build_protein_embeddings(train_seqs, all_seqs, bpe_prot: BPETokenizer,
                 M[i] = bc / len(ids)
         return M
 
-    # 1. iFeature physicochemical (46 dims)
     F_tr = _ifeat_mat(train_seqs)
     F_al = _ifeat_mat(all_seqs)
     mu_f = F_tr.mean(axis=0)
@@ -206,7 +203,7 @@ def build_protein_embeddings(train_seqs, all_seqs, bpe_prot: BPETokenizer,
     F_tr_z = (F_tr - mu_f) / sd_f
     F_al_z = (F_al - mu_f) / sd_f
 
-    # 2. Protein BPE TF-IDF -> truncated SVD (fit on train_seqs)
+    # thực hiện xử lý cho hàm svd proj
     def _svd_proj(tr_M, al_M, k):
         df = (tr_M > 0).sum(axis=0)
         idf = np.log((len(tr_M) + 1.0) / (df + 1.0)) + 1.0
@@ -230,7 +227,5 @@ def build_protein_embeddings(train_seqs, all_seqs, bpe_prot: BPETokenizer,
     K_al = _bow_mat(all_seqs, kmer_tok, len(kmer_tok.id_to_tok))
     K_al_z = _svd_proj(K_tr, K_al, n_kmer_svd)
 
-    # Return concatenated [iFeature(46) || BPE_SVD(16) || Kmer3_SVD(16)] = 78 dims
     Z = np.hstack([F_al_z, B_al_z, K_al_z])
-    # Scale to unit RMS per feature block so no block dominates
     return Z / np.sqrt(Z.shape[1])

@@ -1,23 +1,16 @@
-"""Hieu chuan Conformal tren khong gian tien luong (Prognostic-Score) va
-dieu tiet san co mau hieu dung Kish khong giam sat (Unsupervised ESS-Floor Tempering),
-cung ham chon nguong tuong dong tu dong theo phan bo rong xao tron (tau_null).
-"""
 import sys
 from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import chay_ho as O                                      # noqa: E402
-import conformal_trong_so as W                           # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
+import chay_ho as O
+import conformal_trong_so as W
+import hau_chay as HAU_RUN
 
 
+# tìm số mũ làm dịu trọng số bằng chia đôi để giữ sàn cỡ mẫu hiệu dụng kish
 def dieu_tiet_ess(w_hc: np.ndarray, w_te: np.ndarray, rho_min: float = 0.15):
-    """Tim so mu beta in (0, 1] bang chia doi chinh xac sao cho Kish(w_hc^beta)/n_hc >= rho_min.
-    Hoan toan KHONG DUNG NHAN TEST (chi dua tren phan bo trong so hieu chuan).
-    Tra ve (w_hc_new, w_te_new, beta, kish_ratio_new).
-    """
     wc = np.maximum(np.asarray(w_hc, dtype=np.float64), 1e-12)
     wt = np.maximum(np.asarray(w_te, dtype=np.float64), 1e-12)
     n = len(wc)
@@ -30,6 +23,7 @@ def dieu_tiet_ess(w_hc: np.ndarray, w_te: np.ndarray, rho_min: float = 0.15):
     log_wc = np.log(wc)
     log_wt = np.log(wt)
 
+    # tính tỷ lệ cỡ mẫu hiệu dụng kish ứng với hệ số mũ beta
     def _ratio(beta):
         lw = beta * log_wc
         lw -= lw.max()
@@ -44,7 +38,6 @@ def dieu_tiet_ess(w_hc: np.ndarray, w_te: np.ndarray, rho_min: float = 0.15):
         else:
             hi = mid
     beta = lo
-    # Shift both wc and wt by same constant max(log_wc) to avoid overflow while preserving exact ratios!
     scale = beta * log_wc.max()
     wc_b = np.exp(beta * log_wc - scale)
     wt_b = np.exp(beta * log_wt - scale)
@@ -52,9 +45,8 @@ def dieu_tiet_ess(w_hc: np.ndarray, w_te: np.ndarray, rho_min: float = 0.15):
     return wc_b, wt_b, float(beta), float(r_new)
 
 
+# ước lượng tỉ số mật độ sau khi chuẩn hóa z-score đối xứng hai tập
 def ti_so_mat_do_chuan_hoa(Xhc, Xte, C=1.0, seed=0):
-    """Uoc luong ti so mat do tren khong gian da chuan hoa doi xung (Z-score chung tren [Xhc; Xte]),
-    giu nguyen tinh bat bien hoan vi giua tap hieu chuan va tap test."""
     Xhc = np.asarray(Xhc, dtype=np.float64)
     Xte = np.asarray(Xte, dtype=np.float64)
     Z = np.vstack([Xhc, Xte])
@@ -64,13 +56,13 @@ def ti_so_mat_do_chuan_hoa(Xhc, Xte, C=1.0, seed=0):
     return W.ti_so_mat_do((Xhc - mu) / sd, (Xte - mu) / sd, C=C, seed=seed)
 
 
+# ghép điểm rủi ro và phân phối xác suất thành đặc trưng tiên lượng thấp chiều
 def prog_features(eta, P):
-    """Dac trung tien luong rieng theo thuoc: [eta, P_0..P_{K-1}] (khong dung P1a hay danh muc)."""
     return np.hstack([np.asarray(eta, dtype=np.float64)[:, None], np.asarray(P, dtype=np.float64)])
 
 
+# tính trọng số conformal theo chế độ lựa chọn
 def compute_weights_scheme(scheme: str, Xhc_raw, Xte_raw, phi_hc, phi_te, rho_min: float = 0.15):
-    """Tinh (w_hc, w_te, beta, kish_ratio) cho 5 che do trong so conformal."""
     n_hc, n_te = len(Xhc_raw), len(Xte_raw)
     if scheme == "w_unweighted":
         return np.ones(n_hc), np.ones(n_te), 0.0, 1.0
@@ -89,10 +81,10 @@ def compute_weights_scheme(scheme: str, Xhc_raw, Xte_raw, phi_hc, phi_te, rho_mi
     raise ValueError(f"Unknown scheme: {scheme}")
 
 
+# đánh giá một lô dự đoán mic theo chế độ hiệu chuẩn conformal đã chọn
 def eval_scheme_batch(P_te, eta_te, muc, log2_S, j_te, kind_te, khang_te, mang_te,
                       diem1, diem2, Xhc_raw, Xte_raw, P_hc, eta_hc,
                       scheme: str, rho_min: float = 0.15, alpha: float = 0.10):
-    """Danh gia 1 lo (serovar x thuoc) theo dung chuan BoDuDoanMIC / HAT voi che do trong so `scheme`."""
     phi_hc = prog_features(eta_hc, P_hc)
     phi_te = prog_features(eta_te, P_te)
     wc, wt, beta, kish = compute_weights_scheme(scheme, Xhc_raw, Xte_raw, phi_hc, phi_te, rho_min=rho_min)
@@ -127,9 +119,8 @@ def eval_scheme_batch(P_te, eta_te, muc, log2_S, j_te, kind_te, khang_te, mang_t
     )
 
 
+# tính ngưỡng tương đồng tự động từ phân bố protein xáo trộn axit amin
 def auto_null_threshold(E_shuf: np.ndarray, tr_prot_idx: np.ndarray, q: float = 0.995):
-    """Tinh nguong tuong dong tu dong tau_null = phan vi q cua cosine tam hoa tren cac protein xao AA
-    trong tap huan luyen (100% khong giam sat, khong chinh tay, khong ro ri G0c)."""
     X = np.asarray(E_shuf[tr_prot_idx], dtype=np.float64)
     Xc = X - X.mean(axis=0, keepdims=True)
     Xn = Xc / np.maximum(np.linalg.norm(Xc, axis=1, keepdims=True), 1e-12)
@@ -138,10 +129,9 @@ def auto_null_threshold(E_shuf: np.ndarray, tr_prot_idx: np.ndarray, q: float = 
     return float(np.quantile(C[iu], q))
 
 
+# cong g0b: kiem chia doi dieutietess chinh xac < 1e-6
 def check_g0b_ess():
-    """Cong G0b: kiem chia doi dieu_tiet_ess chinh xac < 1e-6."""
     rng = np.random.default_rng(7)
-    # Collapsed weights (Kish ~ 0.01)
     w_hc = np.exp(rng.normal(0.0, 3.5, size=200))
     w_te = np.exp(rng.normal(0.0, 3.5, size=30))
     r_before = W.co_hieu_dung(w_hc) / len(w_hc)
@@ -149,10 +139,8 @@ def check_g0b_ess():
     wc, wt, beta, r_after = dieu_tiet_ess(w_hc, w_te, rho_min=0.15)
     err1 = abs(r_after - 0.15)
     assert err1 < 1e-6, f"ESS bisection error {err1}"
-    # Check ratio invariance wc[i]/wt[j] == (w_hc[i]/w_te[j])^beta
     ratio_err = abs((wc[0] / wt[0]) / ((w_hc[0] / w_te[0]) ** beta) - 1.0)
     assert ratio_err < 1e-9, f"Ratio invariance error {ratio_err}"
-    # Already healthy weights -> beta == 1.0 unchanged
     w_ok = np.exp(rng.normal(0.0, 0.2, size=200))
     _, _, beta_ok, _ = dieu_tiet_ess(w_ok, w_te, rho_min=0.15)
     assert beta_ok == 1.0

@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HAV theo dung PREREGISTRATION_HAV.md va xuat bang tong hop + ledger_rows.csv."""
 import json
 import sys
 from pathlib import Path
@@ -12,6 +11,7 @@ HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAT = ROOT / "results/mic_dac_trung_mo_rong_20270223"
 
 
+# thực hiện xử lý cho hàm agg loso
 def agg_loso(df):
     rows = []
     for an, g in df.groupby("arm", sort=False):
@@ -37,6 +37,7 @@ def agg_loso(df):
     return pd.DataFrame(rows).set_index("arm")
 
 
+# thực hiện xử lý cho hàm agg ext
 def agg_ext(df):
     rows = []
     for an, g in df.groupby("arm", sort=False):
@@ -67,6 +68,7 @@ def agg_ext(df):
     return pd.DataFrame(rows).set_index("arm")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -89,7 +91,6 @@ def main():
     print("=== CONG G0a (DAO HAM GIAI TICH HAV) ===")
     print(" ", meta["g0a"])
 
-    # --- PHAN 1 ---
     print("\n=== 1. PHAN 1: ESM-2 (35M) + CHEMBERTA-77M ZERO-SHOT 48 PROTEIN MOI & DINH VI 179 PROTEIN ===")
     zs = meta["p1_zeroshot"]
     for an in ["ESM2_Mean_ChemBERTa", "ESM2_ShufSeq_ChemBERTa", "ESM2_ResCrossAttn", "ESM2_ResCrossAttn_ShufSeq"]:
@@ -113,7 +114,6 @@ def main():
     print("\n=== 1B. PHAN 1 HIEU NANG MIC (LOSO & EXT10) ===")
     print(p1_tab.to_string(float_format=lambda x: f"{x:.4f}"))
 
-    # --- PHAN 2 ---
     t2_loso = agg_loso(p2_loso)
     t2_ext = agg_ext(p2_ext)
     p2_tab = t2_loso[["loso_ll_drug", "loso_ea", "gamma_mean"]].join(
@@ -123,7 +123,6 @@ def main():
     print("\n=== 2B. PHAN 2 PHA LOANG DON GENE (floR & sul2) ===")
     print(p2_dil.pivot(index="arm", columns="gene", values="single_gene_eta").to_string(float_format=lambda x: f"{x:.4f}"))
 
-    # --- PHAN 3 ---
     t3_loso = agg_loso(p3_loso)
     t3_ext = agg_ext(p3_ext)
     t3_ctrl = agg_ext(p3_ctrl)
@@ -140,14 +139,12 @@ def main():
     print("\n=== 3C. PHAN 3 HIEU UNG DON GENE & DONG DANG HIEM/CHUA THAY ===")
     print(p3_dil.pivot(index="arm", columns="gene", values="single_gene_eta").to_string(float_format=lambda x: f"{x:.4f}"))
 
-    # Per-drug breakdown for ESM2_HomGraph_w30, ESM2_HomGraph_wpca, Lin179_Raw_w30, Kmer3_HomGraph_w30
     print("\n=== 3D. PHAN 3 EXT10 THEO THUOC (BO SOT / n_R) ===")
     td = p3_ext.pivot_table(index="thuoc", columns="arm", values="n_sot", aggfunc="sum")
     td["n_R"] = p3_ext[p3_ext.arm == "ESM2_HomGraph_w30"].groupby("thuoc").n_R.sum()
     print(td[["n_R", "Lin179_Raw_w30", "ShufESM2_HomGraph_w30", "Kmer3_HomGraph_w30",
               "ESM2_HomGraph_w30", "ESM2_HomGraph_wpca"]].to_string())
 
-    # === CHAM 10 DU DOAN CHOT TRUOC HAV1..HAV10 ===
     hau_p2 = {r["arm"]: r for r in hau_rep["p2_tab"]}
     hau_bpe_zs = float(hau_zs["BPE_CrossAttn"]["zs_all48_auc"])
     hau_km_zs = float(hau_zs["Kmer3_CrossAttn"]["zs_all48_auc"])

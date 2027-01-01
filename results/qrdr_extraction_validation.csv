@@ -1,3 +1,0 @@
-gene,n_with_seq,concordance,both_mut,my_only,bvbrc_only,neither,sens_vs_bvbrc,spec_vs_bvbrc,cohen_kappa
-gyrA,2436,0.932,76,163,2,2195,0.974,0.931,0.453
-parC,2427,0.97,1,72,0,2354,1.0,0.97,0.026

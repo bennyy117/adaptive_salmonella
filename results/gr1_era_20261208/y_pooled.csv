@@ -1,3 +1,0 @@
-thoi_ky,R,FN_nn,FN_kt,FP_kt,FN_than_nn,FN_than_kt,ap_nn,ap_kt,auc_nn,auc_kt,bo_sot_nn,bo_sot_kt,khoang_cach_nguong_05,bo_sot_than_nn,bo_sot_than_kt,khoang_cach_nguong_than
-cu,413,61,109,19,52,64,0.9328,0.891,0.9743,0.9566,0.1477,0.2639,0.1162,0.1259,0.155,0.0291
-moi,508,83,84,87,85,90,0.9366,0.9113,0.9828,0.9712,0.1634,0.1654,0.002,0.1673,0.1772,0.0099

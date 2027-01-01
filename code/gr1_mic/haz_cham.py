@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HAZ theo dung PREREGISTRATION_HAZ.md + kiem cong G0a."""
 import json
 import sys
 from pathlib import Path
@@ -13,6 +12,7 @@ HAY = ROOT / "results/mic_coremask_fewshot_20270228"
 OUT = ROOT / "results/mic_unified_adaptive_20270301"
 
 
+# thực hiện xử lý cho hàm agg p1
 def agg_p1(df):
     rows = []
     for (sp, arm), g in df.groupby(["species", "arm"], sort=False):
@@ -30,6 +30,7 @@ def agg_p1(df):
     return pd.DataFrame(rows)
 
 
+# thực hiện xử lý cho hàm agg fewshot
 def agg_fewshot(df):
     rows = []
     for (sp, nl, meth), g in df.groupby(["species", "n_lab", "method"], sort=False):
@@ -47,6 +48,7 @@ def agg_fewshot(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -65,6 +67,7 @@ def main():
     hax_ec = [r for r in hax_rep["p2_species"] if r["species"] == "E_coli" and r["model"] == "ESM2_150M_t85" and r["scheme"] == "w_prog_ess"][0]
     hax_kp = [r for r in hax_rep["p2_species"] if r["species"] == "K_pneumoniae" and r["model"] == "ESM2_150M_t85" and r["scheme"] == "w_prog_ess"][0]
 
+    # thực hiện xử lý cho hàm r1
     def _r1(sp, arm):
         return t1[(t1.species == sp) & (t1.arm == arm)].iloc[0]
 
@@ -92,7 +95,6 @@ def main():
     print(f"  E. coli SelfDecouple: FOX chac={fox_sd_chac:.4f} cov={ec_fox_sd.phu_mean:.4f} LL={ec_fox_sd.ll:.4f}; "
           f"AUG chac={aug_sd_chac:.4f} cov={ec_aug_sd.phu_mean:.4f} LL={ec_aug_sd.ll:.4f}")
 
-    # Combine HAY baselines + HAZ new methods on the EXACT SAME 5 splits!
     comb = pd.concat([
         hay_p2[hay_p2.method.isin(["Transfer_FineTune", "Scratch_ESM2_HomGraph", "Scratch_LinRaw"])],
         p23,
@@ -112,7 +114,6 @@ def main():
     sel50100 = sel[sel.n_lab.isin([50, 100])]
     print(sel50100.groupby(["species", "thuoc"])[["alpha0", "eff_lam"]].mean().round(3).to_string())
 
-    # === 4. PHAN 4: CROSS-CONTINENT HOSPITAL DEPLOYMENT ===
     p4_dir_rows = []
     for (sp, dr, meth), g in p4.groupby(["species", "direction", "method"], sort=False):
         sd_ll = g.groupby("seed").ll.mean()
@@ -137,7 +138,7 @@ def main():
     print("\n--- Trung binh 4 huong xuyen luc dia ---")
     print(T4_all.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === CHAM 10 DU DOAN HAZ1..HAZ10 ===
+    # thực hiện xử lý cho hàm f
     def _f(sp, nl, meth):
         return T23[(T23.species == sp) & (T23.n_lab == nl) & (T23.method == meth)].iloc[0]
 

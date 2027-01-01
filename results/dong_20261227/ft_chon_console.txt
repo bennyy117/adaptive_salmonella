@@ -1,8 +1,0 @@
-Anatum: Z 2, Q 40 (tren 145), P 40 (tren 193)
-Enteritidis: Z 5, Q 40 (tren 50), P 40 (tren 239)
-Heidelberg: Z 1, Q 40 (tren 207), P 3 (tren 3)
-Infantis: Z 1, Q 40 (tren 85), P 40 (tren 130)
-Newport: Z 2, Q 40 (tren 71), P 40 (tren 82)
-Saintpaul: Z 2, Q 40 (tren 279), P 40 (tren 51)
-tong bo gen: 456
-nhiem sac the LT2: 4857450 base | 4787534 k-mer chinh tac khac nhau | mau 200000

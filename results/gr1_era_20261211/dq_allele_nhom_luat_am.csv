@@ -1,8 +1,0 @@
-thuoc,n_noi,R_noi,n_ngoai,R_ngoai,C,auc_cv_noi,auc_ngoai,bat_duoc,allele_manh_nhat,so_allele_khac_khong
-AMP,978,12,1598,11,10.0,0.5176,0.419,0.0,tet(A),3.0
-AUG,1033,5,376,1,3.0,0.8995,0.5133,0.0,blaCARB-2,2.0
-AXO,1097,1,1634,8,,,,,,
-CHL,1044,3,1994,2,0.01,0.5,0.5,0.0,(khong he so nao),0.0
-FIS,962,7,1453,11,0.01,0.5,0.5,0.0,(khong he so nao),0.0
-FOX,1097,1,1634,2,,,,,,
-TET,973,9,1245,19,10.0,0.513,0.4504,0.0,sul1,2.0

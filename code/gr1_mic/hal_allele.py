@@ -1,13 +1,3 @@
-"""Dot HAL, buoc 1: gan allele (va thuoc) cho moi bo gen tu sp_gene NDARO cua BV-BRC.
-
-Theo dung results/mic_ghep_ngoai_20270222/QUY_TAC_ALLELE_HAL.md (viet 20:59, truoc khi do dong thuan).
-Hai bien the A (dung chu loi dan) va B (A cong hai mo rong cho cach BV-BRC dat ten). Do kappa theo thuoc
-so voi allele AMRFinderPlus tren bo gen huan luyen cua cohort, chon bien the, loai thuoc kappa < 0,80.
-Chi dem dac trung: khong doc nhan khang, khong doc ket qua nao.
-
-  OMP_NUM_THREADS=3 MKL_NUM_THREADS=3 /c/Python313/python.exe code/gr1_mic/hal_allele.py \
-      > results/mic_ghep_ngoai_20270222/hal_allele.txt
-"""
 from collections import Counter
 from pathlib import Path
 import re
@@ -32,7 +22,6 @@ TEP_GOI = [ROOT / "results/gr1_reannot_20261120/amrfinder_full_calls.tsv",
 
 QRDR_TEN = {"gyrA", "gyrB", "parC", "parE"}
 QRDR_SP = ["DNA gyrase subunit A", "DNA gyrase subunit B", "DNA topoisomerase IV subunit A"]
-# bang co dinh cac menh de san pham co trong du lieu, theo thu tu; menh de dau tien khop thi dung
 SAN_PHAM = [
     ("Sulfonamide resistance protein", ["sul"]),
     ("AAC(3)-II,III,IV,VI,VIII,IX,X", ["aac(3)-II", "aac(3)-IV", "aac(3)-VI", "aac(3)-VIII",
@@ -54,12 +43,13 @@ SAN_PHAM = [
 ]
 
 
+# thực hiện xử lý cho hàm goc
 def goc(sym):
     return re.sub(r"-?\d+$", "", sym)
 
 
+# chep nguyen ham thuoc cua code/gr1catalog/partav.py, nhan bo ba (class, subclass, ten)
 def thuoc_bo_ba(trip):
-    """Chep nguyen ham `thuoc` cua code/gr1_catalog/part_av.py, nhan bo ba (Class, Subclass, ten)."""
     c, sc, name = (str(x).upper() for x in trip)
     out = set()
     bl = "BETA-LACTAM" in c
@@ -95,6 +85,7 @@ def thuoc_bo_ba(trip):
     return out
 
 
+# thực hiện xử lý cho hàm bang
 def bang():
     calls = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in TEP_GOI], ignore_index=True)
     tab = {}
@@ -110,8 +101,8 @@ def bang():
 TAB, ACC, CAT = bang()
 
 
+# thực hiện xử lý cho hàm gan a
 def gan_A(sym):
-    """Tra (tap thuoc hoac None, cach gan)."""
     if not sym:
         return None, "khong ky hieu"
     if sym in CAT:
@@ -130,6 +121,7 @@ def gan_A(sym):
     return None, "khong gan"
 
 
+# thực hiện xử lý cho hàm gan b
 def gan_B(sym, product):
     th, cach = gan_A(sym)
     if th is not None:
@@ -151,12 +143,14 @@ def gan_B(sym, product):
     return None, cach
 
 
+# thực hiện xử lý cho hàm ky hieu
 def ky_hieu(sp):
     s = sp.source_id.map(ACC)
     g = sp.gene.fillna("")
     return s.where(s.notna(), g.where(g != "", None))
 
 
+# thực hiện xử lý cho hàm ma tran
 def ma_tran(sp, gids, cot_thuoc):
     M = pd.DataFrame(0, index=pd.Index(gids, name="genome_id"), columns=BAY, dtype=np.uint8)
     for gid, th in zip(sp.genome_id, sp[cot_thuoc]):
@@ -166,6 +160,7 @@ def ma_tran(sp, gids, cot_thuoc):
     return M
 
 
+# thực hiện xử lý cho hàm tach
 def tach(s):
     out = set()
     for tok in str(s if isinstance(s, str) else "").strip('"').split(","):
@@ -175,6 +170,7 @@ def tach(s):
     return out
 
 
+# thực hiện xử lý cho hàm amrfinder
 def amrfinder(gids):
     rc = pd.read_csv(ROOT / "results/gr1_reannot_20261120/unified_raw_calls.csv", dtype=str)
     rc = rc[rc.cohort == "external"]
@@ -189,6 +185,7 @@ def amrfinder(gids):
     return M.loc[sorted(co)]
 
 
+# thực hiện xử lý cho hàm kappa
 def kappa(a, b):
     a, b = np.asarray(a, float), np.asarray(b, float)
     po = np.mean(a == b)
@@ -196,6 +193,7 @@ def kappa(a, b):
     return float((po - pe) / (1 - pe)) if pe < 1 else np.nan
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)
@@ -211,7 +209,6 @@ def main():
                      np.where(sp.gene.fillna("") != "", "truong gene", "khong co"))
     print("\nnguon ky hieu (ban ghi):", dict(Counter(nguon)))
 
-    # bang ky hieu: moi (ky hieu hoac san pham khi khong ky hieu) mot dong
     sp["nhan"] = sp.ky_hieu.where(sp.ky_hieu.notna(), "[san pham] " + sp["product"].fillna(""))
     rows = []
     for (nhan, cA, cB), g in sp.groupby(["nhan", "cach_A", "cach_B"], dropna=False):
@@ -241,7 +238,6 @@ def main():
     MA_.to_csv(OUT / "hal_allele_bo_gen_A.csv")
     MB_.to_csv(OUT / "hal_allele_bo_gen_B.csv")
 
-    # bo gen huan luyen cua cohort, dung tap cua dot HAG
     import hag_chay as HC
     lab, _ = HC.huan_luyen(None)
     lab = lab[lab.antibiotic.isin(MA)]

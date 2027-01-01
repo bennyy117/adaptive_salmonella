@@ -1,11 +1,3 @@
-"""Chay toan bo dot HBA (chot truoc tai results/mic_tauprior_panel_20270302/PREREGISTRATION_HBA.md):
-  Phan 1: Giai cuu chuyen giao xuyen luc dia thuc te (4 huong, n_lab <= 100, 5 seeds):
-          NoTau (G0a=HAZ) vs SelfTau (khong loai nguon) vs SalTau (neo hinh hoc Salmonella).
-  Phan 2: Giai cuu nghich ly cuc it nhan (n_lab in {20, 50, 100}, 5 splits = HAY/HAZ):
-          AdaptiveTransfer_SalTau & Scratch_ESM2_Decoupled_SelfTau.
-  Phan 3: Tai kiem tra chon mau chu dong khong nhan (Active_Hybrid + SalTau + w_prog_ess, n=20, 50).
-  Phan 4: Thi nghiem cat bo nhan qua thu hep panel (NA rong -> the lam sang kieu Vitek -> EU nguyen ven).
-"""
 import json
 import sys
 import time
@@ -18,17 +10,17 @@ from scipy.optimize import minimize
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
-import haz_chay as HAZ_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import hax_chay as HAX_RUN
+import haz_chay as HAZ_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -38,13 +30,10 @@ HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 OUT = ROOT / "results/mic_tauprior_panel_20270302"
 OUT.mkdir(parents=True, exist_ok=True)
 
-R_BAR_UNIT = float(np.log(np.expm1(1.0)))  # softplus(R_BAR_UNIT) == 1.0
+R_BAR_UNIT = float(np.log(np.expm1(1.0)))
 
 
-# =============================================================================
-# 1. THRESHOLD-GEOMETRY PRIOR ANCHORED ORDINAL REGRESSION (G0b < 1e-6)
-# =============================================================================
-
+# tạo vector tiên nghiệm và trọng số phạt cho khoảng cách các ngưỡng mic
 def make_tau_prior(mode: str, K_levels: int, tp_sal: np.ndarray = None):
     n_th = K_levels - 1
     if mode == "NoTau":
@@ -60,9 +49,9 @@ def make_tau_prior(mode: str, K_levels: int, tp_sal: np.ndarray = None):
     raise ValueError(f"Unknown tau mode: {mode}")
 
 
+# khớp mô hình hồi quy thứ tự có kiểm duyệt kèm phạt neo trọng số và ngưỡng
 def fit_ordinal_with_tau_prior(X_tr, j, kind, w, K_levels, beta_prior, lam_vec,
                                tp_prior=None, lam_tau_vec=None):
-    """Hoi quy logit tich luy co kiem duyet voi phat neo ca beta lan hinh hoc nguong tau_params."""
     P_dim = X_tr.shape[1]
     n_th = K_levels - 1
     theta0 = np.zeros(P_dim + n_th, dtype=np.float64)
@@ -72,6 +61,7 @@ def fit_ordinal_with_tau_prior(X_tr, j, kind, w, K_levels, beta_prior, lam_vec,
     else:
         theta0[P_dim] = -1.0
 
+    # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
     def fg(th):
         beta = th[:P_dim]
         tp = th[P_dim:]
@@ -93,6 +83,7 @@ def fit_ordinal_with_tau_prior(X_tr, j, kind, w, K_levels, beta_prior, lam_vec,
     return res.x[:P_dim], res.x[P_dim:]
 
 
+# kiểm tra tính đúng đắn cho phần check g0b gradients hba
 def check_g0b_gradients_hba():
     rng = np.random.default_rng(2028)
     N, P, K_lv = 24, 8, 6
@@ -110,6 +101,7 @@ def check_g0b_gradients_hba():
         tpp, ltv = make_tau_prior(mode, K_lv, tp_sal)
         th = rng.normal(0.0, 0.3, size=P + (K_lv - 1))
 
+        # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
         def fg(t):
             b, tp = t[:P], t[P:]
             nll, de, dtp = HCA._censored_nll_and_grad(X @ b, jj, kd, tp, ww, K_lv)
@@ -126,10 +118,10 @@ def check_g0b_gradients_hba():
     return errs
 
 
+# chọn hệ số chuyển giao bằng kiểm định chéo lồng rồi khớp mô hình thích nghi
 def select_and_fit_adaptive_tau(X_tr, j_tr, k_tr, kh_tr, K_lv,
                                 n_sal_cols: int, beta_sal_prior: np.ndarray,
                                 tp_prior=None, lam_tau_vec=None, seed: int = 0):
-    """Chon (alpha0, lam0) qua inner 3-fold CV thuan trong X_tr (ho tro ca panel chi co 2 lop kiem duyet!)."""
     n = len(j_tr)
     n_new = X_tr.shape[1] - n_sal_cols
     rng = np.random.default_rng(seed)
@@ -169,6 +161,7 @@ def select_and_fit_adaptive_tau(X_tr, j_tr, k_tr, kh_tr, K_lv,
     return be_f, tp_f, float(a0_b), float(l0_b)
 
 
+# tính gói điểm hiệu chuẩn conformal ngoài mẫu năm fold an toàn
 def oof_conformal_bundle_safe(j_a, k_a, K_lv, fit_pred_eta_P_fn,
                               fb_d1, fb_d2, fb_eta, fb_P, seed: int = 0):
     n = len(j_a)
@@ -199,6 +192,7 @@ def oof_conformal_bundle_safe(j_a, k_a, K_lv, fit_pred_eta_P_fn,
     return fb_d1, fb_d2, fb_eta, fb_P
 
 
+# chạy khối chuyển giao thích nghi kèm điều chuẩn khoảng cách ngưỡng
 def run_adaptive_tau_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
                            j_te, k_te, kh_te, muc, log2_S,
                            fo_sal, tr_sal_set, E150_r, is_core,
@@ -221,6 +215,7 @@ def run_adaptive_tau_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
 
     n_sal_cols = X_ad_salh.shape[1]
 
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         be_f, tp_f, _, _ = select_and_fit_adaptive_tau(
             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -244,10 +239,8 @@ def run_adaptive_tau_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
     return ev_unw, ev_ess, a0_s, l0_s
 
 
+# kiem duyet nhan tao theo the lam sang kieu vitek: moi mic <= smax thanh kiem duyet trai (<= smax); moi
 def apply_narrow_vitek_censoring(j_orig: np.ndarray, k_orig: np.ndarray, muc: np.ndarray, ab: str):
-    """Kiem duyet nhan tao theo the lam sang kieu Vitek:
-       moi MIC <= S_max thanh kiem duyet trai (<= S_max); moi MIC >= R_min thanh kiem duyet phai (> muc[j_R-1]).
-    """
     K_lv = len(muc)
     smax, rmin = H.CLSI[ab]
     j_S = int(np.clip(np.searchsorted(muc, np.log2(smax), side="left"), 0, K_lv - 1))
@@ -255,18 +248,17 @@ def apply_narrow_vitek_censoring(j_orig: np.ndarray, k_orig: np.ndarray, muc: np
     j_c = j_orig.copy()
     k_c = k_orig.copy()
 
-    # Susceptible (exact or left-censored at/below j_S) -> left-censored at j_S
     m_lo = (j_orig <= j_S) & (k_orig != 2)
     j_c[m_lo] = j_S
     k_c[m_lo] = 1
 
-    # Resistant (exact at/above j_R, or right-censored > j_R-1) -> right-censored at j_R - 1
     m_hi = ((k_orig == 0) & (j_orig >= j_R)) | ((k_orig == 2) & (j_orig >= j_R - 1))
     j_c[m_hi] = min(j_R - 1, K_lv - 2)
     k_c[m_hi] = 2
     return j_c, k_c
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
@@ -274,7 +266,6 @@ def main():
     g0b = check_g0b_gradients_hba()
     print(f"[G0b HBA PASS] { {k: f'{v:.2e}' for k, v in g0b.items()} }", flush=True)
 
-    # === NAP DU LIEU ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -340,9 +331,6 @@ def main():
     )
     haz_p4 = pd.read_csv(HAZ / "haz_p4_cross_continent.csv")
 
-    # =========================================================================
-    # CONG G0a: KIEM TAI LAP CHINH XAC NoTau == HAZ (NA->EU FOX & SEA->EUAm FOX)
-    # =========================================================================
     g0a_diffs = {}
     for sp_nm, dir_tag, src_reg, tgt_reg, ab in [
         ("E_coli", "NA->EU", "NorthAmerica", "Europe_Other", "cefoxitin"),
@@ -373,9 +361,6 @@ def main():
 
     seeds = [0, 1, 2, 3, 4]
 
-    # =========================================================================
-    # PHAN 1: CHUYEN GIAO XUYEN LUC DIA THUC TE (SelfTau & SalTau, 4 HUONG)
-    # =========================================================================
     print("\n=== PHAN 1: Chuyen giao xuyen luc dia voi SelfTau & SalTau (4 huong, 5 seeds) ===", flush=True)
     directions = [
         ("E_coli", "NA->EU", "NorthAmerica", "Europe_Other",
@@ -425,9 +410,6 @@ def main():
         print(f"  [P1 CrossCont] {sp_nm:12s} | {dir_tag:10s} ({time.time() - t0:.1f}s)", flush=True)
     pd.DataFrame(p1_rows).to_csv(OUT / "hba_p1_cross_continent.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2 & 3: FEW-SHOT (n=20, 50, 100) + ACTIVE (n=20, 50) VOI SalTau & SelfTau
-    # =========================================================================
     print("\n=== PHAN 2 & 3: Few-Shot (20, 50, 100) + Active (20, 50) voi SalTau & SelfTau ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -473,7 +455,6 @@ def main():
                     X_ad = X_all_362[ad_idx]; j_ad, k_ad, kh_ad = j_all[ad_idx], kind_all[ad_idx], kh_all[ad_idx]
                     w_ad = HAU_RUN.balanced_weights(kh_ad)
 
-                    # 1. AdaptiveTransfer_SalTau (Random)
                     ev_u, ev_e, _, _ = run_adaptive_tau_block(
                         X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                         muc, log2_S, fo, tr_set, E150_r, ic_pool, "SalTau", seed=sd * 1000 + nb,
@@ -486,7 +467,6 @@ def main():
                             vme=ev_m["n_sot"] / max(ev_m["n_R"], 1), phu=ev_m["phu"], rong=ev_m["rong"],
                         ))
 
-                    # 2. Scratch_ESM2_Decoupled_SelfTau (n=20, 50)
                     if nb in (20, 50):
                         ad_tr_i = np.flatnonzero(X_ad.sum(axis=0) > 0)
                         A_sc, inv_sc, _ = HAZ_RUN.fit_decoupled_homology_esm2(E150_r, ad_tr_i, ic_pool, tau_hom=0.85)
@@ -494,6 +474,7 @@ def main():
                         X_te_sc = HM.apply_homology_max_pool(X_te, A_sc, inv_sc)
                         bp_0 = np.zeros(X_ad_sc.shape[1]); lv_1 = np.ones(X_ad_sc.shape[1])
 
+                        # thực hiện xử lý cho hàm fp sc
                         def _fp_sc(tri, vai):
                             be_f, tp_f = fit_ordinal_with_tau_prior(
                                 X_ad_sc[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]),
@@ -517,7 +498,6 @@ def main():
                             vme=ev_sc["n_sot"] / max(ev_sc["n_R"], 1), phu=ev_sc["phu"], rong=ev_sc["rong"],
                         ))
 
-                        # 3. PHAN 3: Active_Hybrid + SalTau
                         act_loc = HAZ_RUN.select_active_hybrid(X_pool, eta_pool_zs, ic_pool, nb)
                         act_idx = pool_idx[act_loc]
                         ev_au, ev_ae, _, _ = run_adaptive_tau_block(
@@ -535,9 +515,6 @@ def main():
             print(f"  [P2/3] {sp_nm:12s} | {ab:28s} ({time.time() - t0:.1f}s)", flush=True)
     pd.DataFrame(p23_rows).to_csv(OUT / "hba_p23_fewshot_active.csv", index=False)
 
-    # =========================================================================
-    # PHAN 4: CAT BO NHAN QUA — THU HEP PANEL BAC MY (VITEK CARD) -> CHAU AU
-    # =========================================================================
     print("\n=== PHAN 4: Cat bo nhan qua thu hep panel (NA Vitek-narrow -> EU full, 6 thuoc E. coli) ===", flush=True)
     ec_df = M_cg_reg[M_cg_reg.species_tag == "E_coli"]
     ic_ec = HAZ_RUN.compute_self_core_mask(E150_r, X362_df.loc[sorted(ec_df.genome_id.unique())].values, 0.97, 0.80)
@@ -554,7 +531,6 @@ def main():
         k_s = sub_s.kind.values.astype(int); j_s = np.clip(np.searchsorted(muc, sub_s.t.values, side="left"), 0, K_lv - 1); j_s = np.where(k_s == 2, np.minimum(j_s, K_lv - 2), j_s); kh_s = sub_s.khang.values.astype(int)
         k_t = sub_t.kind.values.astype(int); j_t = np.clip(np.searchsorted(muc, sub_t.t.values, side="left"), 0, K_lv - 1); j_t = np.where(k_t == 2, np.minimum(j_t, K_lv - 2), j_t); kh_t = sub_t.khang.values.astype(int)
 
-        # Apply controlled causal Vitek-style clinical breakpoint censoring to source training MICs!
         j_s_nar, k_s_nar = apply_narrow_vitek_censoring(j_s, k_s, muc, ab)
         nb = min(100, len(sub_s))
 

@@ -1,4 +1,3 @@
-"""Kiem chung doc lap toan bo ket qua dot HBA tu tep CSV tho va cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -18,6 +17,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, cond, detail=""):
     global ok_n, fail_n
     if cond:
@@ -27,6 +27,7 @@ def check(name, cond, detail=""):
         print(f"LECH {name}: {detail}")
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     g0b = HBA_RUN.check_g0b_gradients_hba()
@@ -62,10 +63,12 @@ def main():
     })
     p23_c = pd.concat([hay_p2[hay_p2.method == "ZeroShot_CoreMask"], haz_p23, p23_new], ignore_index=True)
 
+    # thực hiện xử lý cho hàm d1
     def _d1(sp, dr, m):
         g = p1_c[(p1_c.species == sp) & (p1_c.direction == dr) & (p1_c.method == m)]
         return dict(ll=float(g.groupby("seed").ll.mean().mean()), ea=float(g.groupby("seed").ea.mean().mean()))
 
+    # thực hiện xử lý cho hàm a1
     def _a1(m):
         g = p1_c[p1_c.method == m]
         dr = g.groupby(["species", "direction"]).apply(
@@ -78,6 +81,7 @@ def main():
         )
         return dict(ll=float(dr.ll.mean()), ea=float(dr.ea.mean()), phu=float(dr.phu.mean()), vme=float(dr.vme.mean()))
 
+    # thực hiện xử lý cho hàm f2
     def _f2(sp, nl, m):
         g = p23_c[(p23_c.species == sp) & (p23_c.n_lab == nl) & (p23_c.method == m)]
         return dict(
@@ -87,6 +91,7 @@ def main():
             vme=float(g.groupby("seed").apply(lambda x: x.n_sot.sum() / x.n_R.sum(), include_groups=False).mean()),
         )
 
+    # thực hiện xử lý cho hàm a4
     def _a4(m):
         g = p4_nar[p4_nar.method == m]
         return dict(ll=float(g.groupby("seed").ll.mean().mean()), ea=float(g.groupby("seed").ea.mean().mean()))

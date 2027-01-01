@@ -1,19 +1,3 @@
-"""Buoc 0 dot HAX: thu thap bo du lieu kiem dinh ngoai XUYEN CHI (Cross-Genus) va XUYEN PHONG THI NGHIEM
-tu BV-BRC API + NCBI RefSeq + trich xuat khong giam sat ESM-2 (35M & 150M):
-  - Escherichia coli (taxon 562)
-  - Klebsiella pneumoniae (taxon 573)
-
-Ky luat nghiem ngat (giong HAG/HAL/HAV/HAW):
-  1. Chi lay `evidence = "Laboratory Method"` va `measurement_unit = "mg/L"` (loai 100% du doan XGBoost).
-  2. Lam sach theo dung quy tac `hag_dem.lam_sach` (bo cap mau thuan, loai trung biosample).
-  3. Chon toi da 600 bo gen moi loai uu tien bo gen co nhieu thuoc CLSI nhat (`sort(-n_drugs, genome_id)`),
-     HOAN TOAN MU voi nhan khang hay danh sach gene!
-  4. Lay `sp_gene` (NDARO, doi chieu `numFound`), dung lai `P1a` (30 ho) va `alB` (danh muc allele) bang
-     DUNG ham cua HAG/HAL, tai toan bo trinh tu protein RefSeq moi tu NCBI E-utilities, va trich xuat
-     khong giam sat ESM-2 35M (mean + per-residue) & ESM-2 150M (mean) cho ca chuoi that lan chuoi xao AA.
-
-Khong khop hay danh gia bat ky mo hinh nao o buoc nay!
-"""
 import concurrent.futures as cf
 import hashlib
 import json
@@ -29,16 +13,16 @@ from transformers import AutoModel, AutoTokenizer
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                      # noqa: E402
-import hag_dac_trung as HDT                              # noqa: E402
-import hag_dem as HDEM                                   # noqa: E402
-import hag_lay as L                                      # noqa: E402
-import hag_lay_gene as LG                                # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_bpe as HB                                     # noqa: E402
-import hau_tai_du_lieu as HTD                            # noqa: E402
+import chay_hc as H
+import hag_dac_trung as HDT
+import hag_dem as HDEM
+import hag_lay as L
+import hag_lay_gene as LG
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_bpe as HB
+import hau_tai_du_lieu as HTD
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAV = ROOT / "results/mic_esm2_homgraph_20270225"
@@ -51,6 +35,7 @@ DRUGS = list(HD.BAY)
 MAX_GENOMES_PER_SPECIES = 600
 
 
+# đọc và nạp dữ liệu cho phần fetch amr for taxon
 def fetch_amr_for_taxon(tid: int, drugs):
     sel = "select(" + ",".join(L.F_AMR) + ")"
     rows = []
@@ -82,6 +67,7 @@ def fetch_amr_for_taxon(tid: int, drugs):
     return A
 
 
+# đọc và nạp dữ liệu cho phần fetch sp gene batched
 def fetch_sp_gene_batched(gids):
     lo = [gids[i:i + 40] for i in range(0, len(gids), 40)]
     rows = []
@@ -99,8 +85,8 @@ def fetch_sp_gene_batched(gids):
     return S
 
 
+# tai trinh tu protein refseq tu ncbi e-utilities theo lo 50, bo qua an toan neu co id bi xoa
 def fetch_ncbi_proteins_safe(accs):
-    """Tai trinh tu protein RefSeq tu NCBI E-utilities theo lo 50, bo qua an toan neu co ID bi xoa."""
     seqs = {}
     for i in range(0, len(accs), 50):
         chunk = accs[i:i + 50]
@@ -127,6 +113,7 @@ def fetch_ncbi_proteins_safe(accs):
     return seqs
 
 
+# thực hiện xử lý cho hàm encode esm2 subset
 @torch.no_grad()
 def encode_esm2_subset(accs, seq_dict, model_name, batch_size, need_res=False):
     print(f"Encoding {len(accs)} new proteins with {model_name} (need_res={need_res})...", flush=True)
@@ -140,7 +127,6 @@ def encode_esm2_subset(accs, seq_dict, model_name, batch_size, need_res=False):
     for start in range(0, len(accs), batch_size):
         chunk_ids = accs[start:start + batch_size]
         chunk_seqs = ["".join(HB.tokenize_protein_base(seq_dict[a])) for a in chunk_ids]
-        # Guard against ultra-long (>2000aa) hypothetical fusions if any by windowing
         non_empty = [s if len(s) > 0 else "M" for s in chunk_seqs]
         enc = tok(non_empty, return_tensors="pt", padding=True, truncation=True, max_length=1500)
         out = mod(**enc).last_hidden_state.cpu().numpy()
@@ -155,12 +141,12 @@ def encode_esm2_subset(accs, seq_dict, model_name, batch_size, need_res=False):
     return means, res_dict
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
     torch.set_num_threads(min(4, torch.get_num_threads()))
 
-    # 1. Fetch & clean AMR MICs for E. coli (562) and K. pneumoniae (573)
     raw_all, clean_all, meta_all = [], [], []
     selected_gids = []
     for sp_tag, tid, min_drugs in [("E_coli", 562, 4), ("K_pneumoniae", 573, 3)]:
@@ -177,10 +163,8 @@ def main():
         M, info = HDEM.lam_sach(A, DRUGS)
         print(f"  Cleaned {sp_tag}: {info}", flush=True)
 
-        # Deterministic selection of up to 600 multi-drug genomes BEFORE fetching genome meta/genes
         g_cnt = M.groupby("genome_id").antibiotic.nunique().reset_index(name="n_drugs")
         cand = g_cnt[g_cnt.n_drugs >= min_drugs].sort_values(["n_drugs", "genome_id"], ascending=[False, True])
-        # Fetch metadata for top 900 candidates so after deduplicating BioSamples we get clean <= 600 unique BioSamples
         pool_gids = cand.head(900).genome_id.astype(str).tolist()
         G, thieu = L.lay_genome(pool_gids)
         G["genome_id"] = G.genome_id.astype(str)
@@ -213,7 +197,6 @@ def main():
     M_cg.to_csv(OUT / "hax_mic_sach.csv", index=False)
     G_cg.to_csv(OUT / "hax_genome_meta.csv", index=False)
 
-    # 2. Fetch NDARO sp_gene for all selected cross-genus genomes
     print(f"\n=== Fetching NDARO sp_gene for {len(selected_gids)} cross-genus genomes ===", flush=True)
     f_sp = OUT / "hax_sp_gene_ndaro.csv"
     if f_sp.exists():
@@ -224,14 +207,12 @@ def main():
         S_cg.to_csv(f_sp, index=False)
         print(f"  Saved {f_sp.name}: {len(S_cg):,} hits across {S_cg.genome_id.nunique()} genomes", flush=True)
 
-    # 3. Rebuild 30-family P1a matrix (exact HAG ho_P1) and alB allele indicators (exact HAL)
     p1a_sal = pd.read_csv(HAG / "hag_dac_trung_P1a.csv", dtype={"genome_id": str}).set_index("genome_id")
     cols_30 = list(p1a_sal.columns)
     assert len(cols_30) == 30
     P1a_cg = HDT.ma_tran(S_cg, HDT.ho_P1, cols_30, sorted(set(selected_gids)))
     P1a_cg.to_csv(OUT / "hax_dac_trung_P1a.csv")
 
-    # Build allele catalog alB_cg using exact HAL variant B rules!
     S_cg_copy = S_cg.copy()
     S_cg_copy["kh"] = HA.ky_hieu(S_cg_copy)
     rB = [HA.gan_B(s if isinstance(s, str) else "", p)
@@ -240,7 +221,6 @@ def main():
     alB_cg = HA.ma_tran(S_cg_copy, sorted(set(selected_gids)), "thuoc_B")
     alB_cg.to_csv(OUT / "hax_allele_bo_gen_B.csv")
 
-    # 4. Identify ALL unique RefSeq proteins (Salmonella 179 + NEW cross-genus accessions) & fetch FASTA
     sal_meta = pd.read_csv(HAU / "ndaro_179_meta.csv")
     sal_accs = sal_meta.source_id.tolist()
     sal_set = set(sal_accs)
@@ -277,7 +257,6 @@ def main():
     missing_new = [a for a in new_accs if a not in set(valid_new_accs)]
     print(f"  Valid new sequences: {len(valid_new_accs)} (missing/empty: {len(missing_new)})", flush=True)
 
-    # Save metadata for new proteins
     ec_gids = set(G_cg[G_cg.species_tag == "E_coli"].genome_id)
     kp_gids = set(G_cg[G_cg.species_tag == "K_pneumoniae"].genome_id)
     new_meta_rows = []
@@ -294,7 +273,6 @@ def main():
         ))
     pd.DataFrame(new_meta_rows).to_csv(OUT / "hax_new_proteins_meta.csv", index=False)
 
-    # 5. Unsupervised ESM-2 (35M mean+res, 150M mean) encoding for ALL valid new proteins (real + MD5 AA-shuffled)
     shuf_new_seqs = {}
     for a in valid_new_accs:
         sd = int(hashlib.md5(a.encode()).hexdigest()[:8], 16)
@@ -311,7 +289,6 @@ def main():
         np.save(OUT / "hax_new_esm2_150m_shuf.npy", m150_s)
         np.savez_compressed(OUT / "hax_new_esm2_35m_res_real.npz", **r35_r)
 
-    # 6. Print clean feasibility & provenance summary (ZERO model evaluations!)
     print("\n=== FEASIBILITY SUMMARY (CROSS-GENUS & CROSS-LAB) ===")
     for sp_tag, sub in M_cg.groupby("species_tag"):
         print(f"\n--- {sp_tag}: {sub.genome_id.nunique()} genomes, {len(sub):,} obs, "

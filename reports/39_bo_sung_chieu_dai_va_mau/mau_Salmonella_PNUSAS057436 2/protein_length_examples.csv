@@ -1,4 +1,0 @@
-node_index,string_protein_id,preferred_name,degree,mean_incident_string_combined_score,reference_protein_length_aa
-0,99287.STM0009,yaaH,21,249.4762,188
-3,99287.STM0046,ileS,87,245.60919,944
-4,99287.STM0051,rihC,15,360.46667,306

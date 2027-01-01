@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HAW theo dung PREREGISTRATION_HAW.md + kiem cong G0a/G0b."""
 import json
 import sys
 from pathlib import Path
@@ -12,6 +11,7 @@ HAT = ROOT / "results/mic_dac_trung_mo_rong_20270223"
 HAV = ROOT / "results/mic_esm2_homgraph_20270225"
 
 
+# thực hiện xử lý cho hàm agg p1
 def agg_p1(df):
     rows = []
     for (mod, sch), g in df.groupby(["model", "scheme"], sort=False):
@@ -41,6 +41,7 @@ def agg_p1(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -63,7 +64,6 @@ def main():
     t1_loso = agg_p1(p1_loso)
     t1_ctrl = agg_p1(p1_ctrl)
 
-    # === CONG G0a: TAI LAP CHINH XAC HAT_A, HAT_B, HAV ESM2_HomGraph_w30 ===
     hat_m = {r["nhanh"]: r for r in hat_rep["moi"]}
     hav_p3 = {r["arm"]: r for r in hav_rep["p3_tab"]}
     r_A = t1_ext[(t1_ext.model == "HAT_A") & (t1_ext.scheme == "w_raw")].iloc[0]
@@ -135,7 +135,7 @@ def main():
     print(p4_sd[["seed", "zs_all48", "zs_homolog", "zs_novelfold", "all179_mean_drug_auc",
                  "cmy_aug_enrich", "cmy_cef_enrich"]].to_string(index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === CHAM 10 DU DOAN CHOT TRUOC HAW1..HAW10 ===
+    # thực hiện xử lý cho hàm p1
     def _p1(mod, sch):
         return t1_ext[(t1_ext.model == mod) & (t1_ext.scheme == sch)].iloc[0]
 

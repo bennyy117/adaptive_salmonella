@@ -1,9 +1,3 @@
-"""Giai phau sinh hoc sau cho ket qua dot HAY:
-  1. Danh sach protein bi EvoCoreMask che o E. coli (11) va K. pneumoniae (59).
-  2. Giai phau 22 ca sot cefoxitin & 13 ca sot amox-clav o E. coli sau EvoCoreMask.
-  3. Bang chi tiet theo tung thuoc cua Phan 2 (LL, EA, VME, width).
-  4. Top trong so protein moi hoc duoc trong Transfer_FineTune @ n_lab=200 tren K. pneumoniae & E. coli.
-"""
 import json
 import sys
 from pathlib import Path
@@ -14,15 +8,15 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
-import hay_chay as HAY_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import hag_chay as HC
+import hah_kha_thi as HH
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import hax_chay as HAX_RUN
+import hay_chay as HAY_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -31,6 +25,7 @@ HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 OUT = ROOT / "results/mic_coremask_fewshot_20270228"
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 220)
@@ -69,7 +64,6 @@ def main():
         print(f"\n--- {sp} @ n_lab=200 (Width) ---")
         print(p2[(p2.species == sp) & (p2.n_lab == 200)].groupby(["thuoc", "method"]).rong.mean().unstack()[cols].round(3).to_string())
 
-    # === 4. GIAI PHAU CA SOT E. COLI FOX/AUG & TRONG SO MOI HOC DUOC O K. PNEUMONIAE ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -121,7 +115,6 @@ def main():
             cnt = int(X_kp[:, new_i[ii]].sum())
             print(f"    +{be_new[ii]:.2f} | n={cnt:3d} | {acc:16s} | {str(r['ky_hieu']):12s} | {str(r['product'])[:55]}")
 
-    # === 5. KIEM TRA E. COLI FOX-R BI SOT SAU EVOCOREMASK ===
     print("\n=== 5. E. COLI FOX-R: SO SANH PROTEIN GIUA CHUNG CO blaCMY/DHA vs KHONG CO ===")
     ec_fox = M_cg[(M_cg.species_tag == "E_coli") & (M_cg.antibiotic == "cefoxitin") & (M_cg.khang == 1)]
     sp_ec_fox = sp_cg[sp_cg.genome_id.isin(ec_fox.genome_id)]

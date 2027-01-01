@@ -1,0 +1,104 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+
+\section{Molecular Mechanisms of Antimicrobial Resistance in Gram-Negative Pathogens}
+\label{sec:ch2_bio}
+
+Accurate genomic prediction of quantitative \gls{MIC} values requires aligning model representations with the underlying molecular biology of bacterial resistance. Across Gram-negative pathogens spanning \textit{Enterobacterales} (\textit{S.\ enterica}, \textit{E.\ coli}, \textit{K.\ pneumoniae}), \textit{Moraxellales} (\textit{A.\ baumannii}), and \textit{Pseudomonadales} (\textit{P.\ aeruginosa}), resistance phenotypes arise from four distinct genetic architectures that behave very differently under cross-species transfer:
+
+\begin{enumerate}[leftmargin=20pt]
+    \item \textbf{Acquired Mobile Resistance Genes (Plasmid / Accessory Resistome):} Enzymatic inactivation and target-bypass genes carried on conjugative plasmids, transposons, and integrons dominate multidrug resistance across hospital outbreaks. Key examples include extended-spectrum and AmpC $\beta$-lactamases (\texttt{blaCMY-2}, \texttt{blaCTX-M}, \texttt{blaTEM}), carbapenemases (\texttt{blaKPC}, \texttt{blaNDM-1}, \texttt{blaOXA-48}, \texttt{blaOXA-23}), aminoglycoside-modifying enzymes (\texttt{aac(3)-IV}, \texttt{aph(3')-Ia}, \texttt{aadA}), phenicol exporters (\texttt{floR}, \texttt{cmlA}), tetracycline efflux pumps (\texttt{tet(A)}, \texttt{tet(B)}), and sulfonamide dihydropteroate synthases (\texttt{sul1}, \texttt{sul2}). Because plasmids transfer horizontally across genus and even order boundaries, a protein-level homology representation can recognize both known alleles and newly diverged homologs in unseen species.
+    \item \textbf{Intrinsic Chromosomal Core Orthologs:} Nearly every Gram-negative species encodes constitutive or weakly expressed chromosomal $\beta$-lactamases and efflux genes present in 90\%--99\% of isolates regardless of clinical susceptibility \cite{jacoby2009ampc}. Canonical examples include chromosomal \texttt{blaEC} in \textit{E.\ coli} (present in 95.5\% of isolates, sharing 94\%--96\% \texttt{ESM-2} cosine similarity with plasmid-borne \texttt{blaCMY-2}), \texttt{blaSHV}/\texttt{blaOKP}/\texttt{blaLEN} and \texttt{oqxAB} in \textit{K.\ pneumoniae}, \texttt{blaADC} and \texttt{blaOXA-51}-like loci in \textit{A.\ baumannii}, and \texttt{blaPDC} and \texttt{blaOXA-50}-like loci in \textit{P.\ aeruginosa}. Unless hyper-expressed via upstream promoter mutations or insertion sequences (such as \texttt{ISAba1}), these intrinsic core genes remain phenotypically silent---yet they severely confound naive protein-similarity transfer across species.
+    \item \textbf{Chromosomal Target-Site Point Mutations (\gls{QRDR}):} High-level fluoroquinolone resistance (e.g., ciprofloxacin and nalidixic acid) frequently arises not from acquired genes, but from single-amino-acid substitutions within the Quinolone Resistance-Determining Region (\gls{QRDR}) of DNA gyrase subunit A (\textit{gyrA}, canonical positions S83 and D87) and topoisomerase IV subunit A (\textit{parC}, positions S80 and E84) \cite{hooper2015mechanisms}. Because a single amino-acid change alters $<0.2\%$ of an 875-residue protein sequence, whole-protein mean embeddings alone cannot resolve single-residue \gls{QRDR} substitutions, motivating explicit modular sequence-motif extraction.
+    \item \textbf{Outer-Membrane Permeability Barriers (\textit{Porins}) and Regulatory Efflux (\textit{non-CDS}):} Loss-of-function truncation or deletion of general outer-membrane diffusion channels---such as \texttt{OmpF}/\texttt{OmpK35} and \texttt{OmpC}/\texttt{OmpK36} in \textit{Enterobacterales}, or \texttt{OprD} in \textit{P.\ aeruginosa}---restricts intracellular entry of $\beta$-lactams and carbapenems \cite{pages2008porins}. In \textit{P.\ aeruginosa}, complex regulatory derepression of chromosomal \texttt{AmpC} and tripartite efflux pumps (\texttt{MexAB-OprM}, \texttt{MexXY}) further creates resistance phenotypes driven by non-coding promoter or regulator variants beyond acquired protein presence \cite{lister2009paeruginosa}.
+\end{enumerate}
+
+Understanding this four-part biological taxonomy explains both why \texttt{UniMIC-ESM2} requires source-free core--accessory decoupling (\texttt{SelfCoreDecouple}) plus modular \gls{QRDR}/\textit{Porin} features, and why \textit{P.\ aeruginosa} naturally exhibits a lower coding-sequence (\gls{CDS}) predictability ceiling than \textit{A.\ baumannii} \gls{CRAB}.
+
+\section{Evolution of Genomic Antimicrobial Susceptibility Prediction}
+\label{sec:ch2_ast_review}
+
+Computational approaches to predicting phenotypic \gls{AST} from \gls{WGS} data have progressed through four major generations, summarized comparatively in Table~\ref{tab:lit_comparison}.
+
+\begin{table}[H]
+\centering
+\caption{Comparative synthesis of genomic \gls{AST} prediction paradigms against \texttt{UniMIC-ESM2}.}
+\label{tab:lit_comparison}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{2.7cm}p{2.6cm}p{2.4cm}p{2.4cm}p{2.6cm}p{2.4cm}}
+\toprule
+\textbf{Paradigm / Representative Work} & \textbf{Input Representation} & \textbf{Prediction Target} & \textbf{Unseen Gene Transfer} & \textbf{Uncertainty / Shift Control} & \textbf{Key Limitation} \\
+\midrule
+Rule Catalogs (ResFinder 4.0 \cite{bortolaia2020resfinder}, CARD \cite{alcock2023card}) & Curated allele-to-drug lookup tables & Binary S/R rules & Fails on novel families & None & Manual curation lag; ignores MIC ladder \\
+\addlinespace
+$k$-mer / Tree Ensembles (Nguyen et al.\ \cite{nguyen2019using}, Drouin et al.\ \cite{drouin2019interpretable}) & DNA $k$-mers or gene presence + XGBoost/RF & Point MIC or binary S/R & 0/5 unseen families (\texttt{LOFO}) & Point prediction only & Lineage confounding; VME explosion if unweighted \\
+\addlinespace
+Pan-Genome / Core-SNP ML (Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Hicks et al.\ \cite{hicks2019evaluation}) & Accessory gene matrix + population structure & Binary S/R & Limited to seen clusters & Calibration rarely under shift & Sensitive to cohort shift and rare classes \\
+\addlinespace
+LLM + Quantum Oversampling (\gls{SARPLLM}, You et al.\ 2025 \cite{you2025sarpllm}) & $\chi^2$+CMIM selected genes + QSMOTEN + Qwen2/LoRA & Binary S/R (5 drugs, 1 serovar) & Not evaluated & None & Heavy GPU; global selection leakage risk; no MIC \\
+\addlinespace
+\textbf{\texttt{UniMIC-ESM2} (This Thesis)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross-order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4-continent cov)} & \textbf{Non-CDS promoter/efflux ceiling (transparently bounded)} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Rule-Based Catalogs and Database Curation}
+Tools such as \texttt{AMRFinderPlus} \cite{feldgarden2021amrfinderplus}, \texttt{ResFinder 4.0} \cite{bortolaia2020resfinder}, and \texttt{CARD} \cite{alcock2023card} achieve high specificity for well-characterized determinants by matching assembled open reading frames (\gls{ORF}s) against curated databases. However, rule-based systems suffer from two structural limitations: they produce brittle binary calls that discard quantitative \gls{MIC} shifts (e.g., stepwise \gls{MIC} elevation from additive mechanisms), and they require continuous expert curation whenever novel allele families emerge. Importantly, in \texttt{UniMIC-ESM2}, we distinguish strictly between \textit{automated ORF/RefSeq protein sequence extraction} (which merely identifies which protein sequences exist in a genome) and \textit{manual gene-to-drug mapping catalogs} (which encode human-curated rules mapping specific gene families to specific drugs). Our framework eliminates 100\% of manual gene-to-drug mapping tables while retaining standard automated RefSeq/\gls{NDARO} protein annotation.
+
+\subsection{Machine Learning on $k$-mers and Accessory Genomes}
+Large-scale supervised \gls{MIC} modeling was pioneered by Nguyen et al.\ \cite{nguyen2019using}, who trained XGBoost models on 10-mer DNA counts from 5,278 nontyphoidal \textit{Salmonella} genomes to predict broth-dilution \gls{MIC}s within $\pm 1$ two-fold dilution. Subsequent studies by Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Drouin et al.\ \cite{drouin2019interpretable}, and Hicks et al.\ \cite{hicks2019evaluation} demonstrated that accessory gene presence captures dominant resistance signals but also revealed critical vulnerabilities:
+\begin{itemize}[leftmargin=20pt]
+    \item Treating censored endpoints ($\leq 0.25$ or $> 32$ mg/L) as exact numeric regression targets introduces systematic bias that worsens whenever two hospitals use commercial \gls{AST} cards with different dilution ranges.
+    \item Standard multi-threshold binary ensembles (\gls{GBDT}, Random Forest, \gls{MLP}) face an acute calibration--safety dilemma: applying \texttt{class\_weight="balanced"} severely distorts predicted probabilities (degrading censored log-likelihood by $>1.5$ nats), whereas removing class weighting (\texttt{class\_weight=None}) improves likelihood at the cost of catastrophic \gls{VME} explosion (41.7\%--49.4\% missed resistant isolates on imbalanced cohorts).
+    \item Discrete gene or $k$-mer features assign zero similarity to diverged homologs from held-out resistance families, yielding 0/5 unseen-family transfer in \texttt{LOFO} evaluations.
+\end{itemize}
+
+\subsection{Language-Model Approaches and the You et al.\ (2025) Benchmark}
+In 2025, You et al.\ \cite{you2025sarpllm} published \gls{SARPLLM} in \textit{Engineering}, converting tabular gene presence indicators from 1,167 \textit{Salmonella} Typhimurium genomes into natural-language prompts for a LoRA-adapted Qwen2 model, preceded by $\chi^2$+CMIM feature filtering and quantum-inspired synthetic minority oversampling (QSMOTEN). While innovative as a proof of concept for prompt-based tabular classification, natural-language LLMs do not natively encode evolutionary protein structure, cannot handle censored ordinal likelihoods without bespoke statistical heads, require heavy GPU fine-tuning, and were not audited under serovar-disjoint, species-disjoint, continent-disjoint, or temporal splits.
+
+\section{Protein Language Models and Evolutionary Representations}
+\label{sec:ch2_plm}
+
+Protein Language Models (\gls{PLM}s) trained via masked language modeling on tens of millions of evolutionary sequences (UniRef50) learn latent representations that capture secondary structure, active-site geometry, and biochemical function without explicit structural supervision. In particular, the \texttt{ESM-2} family developed by Lin et al.\ \cite{lin2023esm2} ranges from 8M parameters (6 layers, $d=320$) through 35M (12 layers, $d=480$) to 150M parameters (30 layers, $d=640$, model \texttt{facebook/esm2\_t30\_150M\_UR50D}) and employs Rotary Position Embeddings (RoPE), enabling arbitrary protein sequence lengths without truncation.
+
+A well-documented geometric property of pretrained transformer embeddings is \textit{representation anisotropy}: raw embeddings cluster within a narrow cone in $\mathbb{R}^d$, inflating raw cosine similarity even between unrelated proteins. Subtracting the unsupervised training-set mean vector $\boldsymbol{\mu}_{\text{tr}}$ prior to $\ell_2$-normalization (\textit{centered cosine similarity}) restores isotropy, sharply separating true homologous resistance enzymes ($\cos \geq 0.85$) from amino-acid-shuffled null sequences (99.5th percentile $< 0.35$). Simultaneously, chemical foundation models such as \texttt{ChemBERTa-2} \cite{ahmad2022chemberta2} embed antibiotic SMILES strings into $\mathbb{R}^{384}$, supporting cross-attention analyses and future zero-shot drug extensions.
+
+\section{Censored Ordinal Regression and Weighted Conformal Prediction}
+\label{sec:ch2_stats}
+
+\subsection{Cumulative-Logit Models for Censored Dilution Ladders}
+Because \gls{MIC} values occupy a discrete ordered ladder $\mathcal{M}_d = \{0, 1, \dots, K-1\}$ (indexing $\log_2$ two-fold dilutions) and commercial \gls{AST} instruments produce exact ($=$), left-censored ($\leq$), and right-censored ($>$) readouts, the natural statistical formulation is the proportional-odds cumulative-logit model of McCullagh \cite{mccullagh1980regression}:
+\begin{equation}
+\label{eq:ch2_cumlogit}
+\mathbb{P}(Y_i \leq k \mid \mathbf{x}_i) = \sigma(\tau_k - \eta_i), \qquad \tau_0 < \tau_1 < \dots < \tau_{K-2},
+\end{equation}
+where $\sigma(z) = (1 + e^{-z})^{-1}$ is the logistic sigmoid, $\eta_i = \mathbf{x}_i^\top \boldsymbol{\beta}$ is the linear risk score, and strict monotonicity of cutpoints $\boldsymbol{\tau}$ is enforced via smooth unconstrained softplus increments. Unlike naive numeric regression or binary classification, the exact censored log-likelihood incorporates all three observation types without discarding a single clinical isolate. However, when a hospital's commercial \gls{AST} panel leaves lower or upper bins completely unobserved, unregularized maximum likelihood drives the corresponding cutpoint gaps to zero or infinity---the precise failure mechanism resolved by our source-free \texttt{SelfTau} prior in Chapter~\ref{ch:method}.
+
+\subsection{Distribution-Free Conformal Prediction Under Covariate Shift}
+Conformal prediction \cite{vovk2005algorithmic, angelopoulos2023conformal} converts any point or probabilistic predictor into finite-sample prediction sets with guaranteed marginal coverage $\geq 1 - \alpha$ under exchangeability of calibration and test points, requiring zero parametric assumptions on the data distribution. Under real hospital deployment across serovars, continents, or species, exchangeability breaks due to \textit{covariate shift}: $P_{\text{test}}(X) \neq P_{\text{cal}}(X)$ while $P(Y \mid X)$ remains approximately invariant. Tibshirani et al.\ \cite{tibshirani2019conformal} established that weighting each calibration nonconformity score by the density ratio $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$ restores exact finite-sample coverage.
+
+In high-dimensional genomics ($P \gg 100$ genes), direct density-ratio estimation collapses because a handful of calibration genomes receive nearly all probability mass, driving the Kish Effective Sample Size \cite{kish1965survey}
+\begin{equation}
+\label{eq:ch2_kish}
+\text{ESS}(\mathbf{w}) = \frac{\left(\sum_{i=1}^{n_{\text{cal}}} w_i\right)^2}{\sum_{i=1}^{n_{\text{cal}}} w_i^2}
+\end{equation}
+toward 1 and inducing high-variance or degenerate infinite prediction intervals. Our \texttt{w\_prog\_ess} mechanism resolves this directly by estimating density ratios in a compact $(K+1)$-dimensional prognostic space $\boldsymbol{\phi}(x) = [\eta(x), \hat{P}(x)]$ and applying unsupervised bisection tempering $w_i^\beta$ to enforce $\text{ESS}(\mathbf{w}^\beta)/n_{\text{cal}} \geq \rho_{\min} = 0.15$.
+
+\section{Data Leakage and Reproducibility Standards in Biomedical AI}
+\label{sec:ch2_leakage}
+
+Recent meta-analyses by Kapoor and Narayanan \cite{kapoor2023leakage}, along with community guidelines such as DOME-ML \cite{walsh2021dome}, TRIPOD+AI \cite{collins2024tripodai}, and practical anti-leakage engineering references \cite{ultralytics2024leakage}, highlight that data leakage is the single leading cause of unreproducible claims in machine-learning-based science. In bacterial genomics, leakage manifests in seven distinct forms:
+\begin{enumerate}[leftmargin=20pt]
+    \item \textbf{Duplicate BioSample Leakage:} Identical bacterial isolates deposited under multiple assembly accessions appearing in both training and test splits.
+    \item \textbf{Population-Structure / Clonal Leakage:} Random train/test splitting within a single serovar or hospital outbreak, allowing models to memorize clonal backgrounds rather than causal resistance determinants \cite{earle2016identifying}.
+    \item \textbf{Global Preprocessing / Feature-Selection Leakage:} Running supervised feature selection (e.g., $\chi^2$, CMIM) or standardization statistics over the combined dataset before splitting.
+    \item \textbf{Hyperparameter Selection on Test Sets:} Tuning regularization weights or transfer priors by inspecting held-out test metrics instead of strictly nested inner cross-validation.
+    \item \textbf{Label Leakage in Domain Adaptation / Unsupervised Filtering:} Using target-domain phenotypic labels when estimating covariate-shift weights or intrinsic gene masks.
+    \item \textbf{Temporal Leakage:} Training on future isolates to evaluate past outbreaks, reversing real-world epidemiological causality.
+    \item \textbf{Conformal Calibration Leakage:} Computing conformal nonconformity scores in-sample on training points rather than on held-out calibration folds (\gls{OOF} conformal), causing severe under-coverage on unseen data.
+\end{enumerate}
+
+Every architectural and experimental decision in \texttt{UniMIC-ESM2} is engineered explicitly to seal all seven leakage vectors, as formally audited in Chapter~\ref{ch:theory}.
+
+\end{document}

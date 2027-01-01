@@ -1,9 +1,3 @@
-"""Chay toan bo dot HAU (Y tuong 1: BPE + Cross-Attention thuoc-protein;
-Y tuong 2: Do thi du 66 gene voi nhung hai thanh phan [e_state(0/1) || z_prot(v)]).
-
-Chot truoc tai results/mic_bpe_graph_20270224/PREREGISTRATION_HAU.md.
-Khong ro ri tap test (G0b): BPE, SVD, chuan hoa va do thi dong xuat hien fit thuan tren train.
-"""
 import hashlib
 import json
 import sys
@@ -18,22 +12,23 @@ from sklearn.metrics import roc_auc_score
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import conformal_trong_so as W                           # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_bpe as HB                                     # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hau_dual_graph as HDG                             # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import conformal_trong_so as W
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_bpe as HB
+import hau_cross_attn as HCA
+import hau_dual_graph as HDG
 
 OUT = ROOT / "results/mic_bpe_graph_20270224"
 HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 HAL = ROOT / "results/mic_ghep_ngoai_20270222"
 
 
+# đọc tệp fasta thành từ điển ánh xạ mã protein sang chuỗi axit amin
 def read_fasta(path: Path):
     seqs = {}
     cur, buf = None, []
@@ -49,8 +44,8 @@ def read_fasta(path: Path):
     return seqs
 
 
+# anh xa tinh nhan qua protein -> nhom thuoc tu chu giai ncbi (chi dung de cham, khong dung luc fit)
 def prot_causal_drugs(prod, kh):
-    """Anh xa tinh nhan qua protein -> nhom thuoc tu chu giai NCBI (chi dung DE CHAM, KHONG dung luc fit)."""
     p = (str(prod) + " " + str(kh)).lower()
     ds = set()
     if any(w in p for w in ["class c", "cmy", "fox", "dha", "ampc", "carbapenem", "kpc", "ndm"]):
@@ -66,8 +61,8 @@ def prot_causal_drugs(prod, kh):
     return ds
 
 
+# tính trọng số cân bằng hai lớp kháng và nhạy
 def balanced_weights(khang):
-    """Trong so can bang lop (tinh thuan trong tap huan luyen, giong bo_du_doan_mic)."""
     k = np.asarray(khang, dtype=int)
     n1 = int(k.sum())
     n0 = len(k) - n1
@@ -77,8 +72,8 @@ def balanced_weights(khang):
     return w.astype(np.float64)
 
 
+# tính trung bình log hợp lý có kiểm duyệt trên tập đánh giá
 def censored_ll_eval(P, j, kind):
-    """Log-likelihood co kiem duyet trung binh tren moi quan sat (0=exact, 1=left<=, 2=right>)."""
     N, K = P.shape
     S = np.cumsum(P, axis=1)
     p = np.empty(N, dtype=np.float64)
@@ -96,6 +91,7 @@ def censored_ll_eval(P, j, kind):
     return float(np.mean(np.log(np.maximum(p, 1e-15))))
 
 
+# tính tỷ lệ đồng thuận thiết yếu trong sai số một bậc pha loãng
 def essential_agreement(P, j, kind):
     cx = kind == 0
     if not cx.any():
@@ -104,8 +100,8 @@ def essential_agreement(P, j, kind):
     return float(np.mean(np.abs(pred - j[cx]) <= 1))
 
 
+# thực hiện xử lý cho hàm conformal upper calls
 def conformal_upper_calls(P_te, muc, log2_S, cal_scores, w_hc, w_te, alpha=0.10):
-    """Can tren conformal mot phia co trong so (chuan Tibshirani 2019 / bo_du_doan_mic)."""
     F = np.cumsum(P_te, axis=1)
     F_prev = np.hstack([np.zeros((len(P_te), 1)), F[:, :-1]])
     K = len(muc)
@@ -121,13 +117,14 @@ def conformal_upper_calls(P_te, muc, log2_S, cal_scores, w_hc, w_te, alpha=0.10)
     return (mt <= log2_S).astype(int), mt
 
 
+# mo hinh tuyen tinh co kiem duyet chuan (cung ham muc tieu va phat l2=1.0)
 def fit_linear_ordinal(X_tr, j, kind, w, K_levels, lam=1.0):
-    """Mo hinh tuyen tinh co kiem duyet chuan (cung ham muc tieu va phat L2=1.0)."""
     P_dim = X_tr.shape[1]
     n_th = K_levels - 1
     theta0 = np.zeros(P_dim + n_th, dtype=np.float64)
     theta0[P_dim] = -1.0
 
+    # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
     def fg(th):
         beta = th[:P_dim]
         tp = th[P_dim:]
@@ -142,8 +139,8 @@ def fit_linear_ordinal(X_tr, j, kind, w, K_levels, lam=1.0):
     return res.x[:P_dim], res.x[P_dim:]
 
 
+# xây dựng và tạo dữ liệu cho phần build genome protein matrix
 def build_genome_protein_matrix(sp, genome_ids, accs):
-    """Ma tran nhi phan (len(genome_ids), len(accs)) tu hag_sp_gene_ndaro.csv."""
     acc_idx = {a: i for i, a in enumerate(accs)}
     gid_idx = {g: i for i, g in enumerate(genome_ids)}
     M = np.zeros((len(genome_ids), len(accs)), dtype=np.float64)
@@ -154,17 +151,16 @@ def build_genome_protein_matrix(sp, genome_ids, accs):
     return M
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_start = time.time()
 
-    # === 0. CONG G0a: KIEM DAO HAM GIAI TICH TRUOC KHI CHAY ===
     rel_ca, diff_ca = HCA.check_gradient_g0a()
     errs_dg = HDG.check_gradient_g0a()
     print(f"[G0a] BPE-CrossAttn grad_err={rel_ca:.2e} fast_diff={diff_ca:.2e}", flush=True)
     print(f"[G0a] DualEmbGraph grad_errs={ {k: f'{v:.2e}' for k, v in errs_dg.items()} }", flush=True)
 
-    # === 1. DOC DU LIEU ===
     seqs = read_fasta(OUT / "ndaro_179_proteins.fasta")
     meta = pd.read_csv(OUT / "ndaro_179_meta.csv")
     smi_df = pd.read_csv(OUT / "drug_smiles.csv")
@@ -175,29 +171,25 @@ def main():
     accs = meta.source_id.tolist()
     meta["causal_drugs"] = [sorted(prot_causal_drugs(r["product"], r["ky_hieu"])) for _, r in meta.iterrows()]
 
-    # Cohort huan luyen (1.677 bo gen, 8 serovar) va du lieu ngoai (10 serovar moi + 3 doi chung)
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     M_ext = HD.gan_nhan(HD.du_lieu_test())
     M_ext["genome_id"] = M_ext.genome_id.astype(str)
     M_moi = M_ext[M_ext.tap == "moi"].copy()
 
-    drugs = list(HD.BAY)  # 7 thuoc co diem gay CLSI
+    drugs = list(HD.BAY)
     all_gids = sorted(set(lab.genome_id) | set(M_ext.genome_id))
     X179_df = pd.DataFrame(build_genome_protein_matrix(sp, all_gids, accs), index=all_gids, columns=accs)
 
-    # Chon N=66 protein huan luyen (n_train_1677 >= 3) cho Y tuong 2 — thuan tren tap huan luyen
     tr_prots_99 = meta[meta.n_train_1677 >= 1].source_id.tolist()
     nodes_66 = meta[meta.n_train_1677 >= 3].source_id.tolist()
     unseen_48 = meta[(meta.n_train_1677 == 0) & (meta.n_unseen10 > 0)].source_id.tolist()
     print(f"Prots: total={len(accs)}, train>=1={len(tr_prots_99)}, nodes>=3={len(nodes_66)}, unseen48={len(unseen_48)}", flush=True)
 
-    # === 2. FIT BPE TOKENIZER (THUAN TREN TRAIN — G0b) ===
     bpe_drug = HB.BPETokenizer(target_vocab_size=64, mode="smiles").fit(smi_df.smiles.tolist())
     bpe_prot = HB.BPETokenizer(target_vocab_size=128, mode="protein").fit([seqs[a] for a in tr_prots_99])
     kmer_prot = HB.KmerTokenizer(k=3, max_vocab=256).fit([seqs[a] for a in tr_prots_99])
 
-    # Xao tron trinh tu dinh danh (co dinh theo md5(source_id))
     shuf_seqs = {}
     for a in accs:
         sd = int(hashlib.md5(a.encode()).hexdigest()[:8], 16)
@@ -209,7 +201,6 @@ def main():
     print("Top 15 learned drug SMILES BPE merges:", [m[2] for m in bpe_drug.merges[:15]], flush=True)
     print("Top 15 learned protein BPE merges:", [m[2] for m in bpe_prot.merges[:15]], flush=True)
 
-    # Ma hoa 7 thuoc & 179 protein
     smi_map = dict(zip(smi_df.drug, smi_df.smiles))
     drug_ids_raw = [bpe_drug.encode(smi_map[ab]) for ab in drugs]
     drug_toks = HCA.compress_tokens(drug_ids_raw)
@@ -218,7 +209,6 @@ def main():
     prot_toks_kmer = HCA.compress_tokens([kmer_prot.encode(seqs[a]) for a in accs])
     prot_toks_shuf = HCA.compress_tokens([bpe_shuf.encode(shuf_seqs[a]) for a in accs])
 
-    # Luoi muc dilution co dinh theo tung thuoc tren cohort (dung chuan chay_hi.luoi!)
     drug_grids = {}
     coh_by_drug = {}
     for ab in drugs:
@@ -230,11 +220,9 @@ def main():
         drug_grids[ab] = muc
         coh_by_drug[ab] = (g, muc, j, kind, khang)
 
-    # =========================================================================
-    # PHAN 1: Y TUONG 1 — DA THUOC BPE + CROSS-ATTENTION THUOC-PROTEIN
-    # =========================================================================
     print("\n=== PHAN 1: Y TUONG 1 (BPE-CrossAttn vs Kmer3-CrossAttn vs ShufSeq-CrossAttn) ===", flush=True)
 
+    # xây dựng và tạo dữ liệu cho phần make multidrug datasets
     def make_multidrug_datasets(hold_serovar=None):
         ds_tr, ds_te = [], []
         for ab in drugs:
@@ -262,7 +250,6 @@ def main():
 
     serovars = sorted(lab.serovar.unique().tolist())
     p1_loso_rows = []
-    # Luu diem hieu chuan cheo dong (mot phia) de ap dung conformal tren 10 serovar moi cho BPE_CrossAttn
     cal_p1 = {arm[0]: {ab: ([], []) for ab in drugs} for arm in arms_p1}
 
     for sv in serovars:
@@ -282,7 +269,6 @@ def main():
                 ea = essential_agreement(P_te, te["j"], te["kind"])
                 p1_loso_rows.append(dict(arm=name, serovar=sv, thuoc=ab, n=len(te["j"]),
                                          ll=ll, ea=ea, converged=int(mod.converged_)))
-                # Luu diem lech mot phia F(j-1) tren cac quan sat doc chinh xac cua serovar sv
                 cx = te["kind"] == 0
                 if cx.sum() >= 20:
                     F = np.cumsum(P_te[cx], axis=1)
@@ -295,14 +281,12 @@ def main():
     p1_loso_df = pd.DataFrame(p1_loso_rows)
     p1_loso_df.to_csv(OUT / "hau_p1_loso.csv", index=False)
 
-    # Full cohort fit -> Zero-shot 48 protein moi + 179 protein AUROC + External 10 serovar + Attention map
     ds_full, _ = make_multidrug_datasets(hold_serovar=None)
     p1_full_models = {}
     p1_scores_rows = []
     p1_ext_rows = []
 
     idx_unseen48 = [i for i, a in enumerate(accs) if a in set(unseen_48)]
-    # Phan loai 17 protein nhan qua moi thanh "tuong dong bien the" vs "ho moi (0 mau trong ho)"
     novel_fold_syms = {"armA", "catA1", "catA2", "gyrB"}
     unseen_hom_idx = [i for i in idx_unseen48 if str(meta.iloc[i].ky_hieu) not in novel_fold_syms]
     unseen_nov_idx = [i for i in idx_unseen48 if str(meta.iloc[i].ky_hieu) in novel_fold_syms]
@@ -313,9 +297,8 @@ def main():
         mod = HCA.MultiDrugBPECrossAttn(len(bpe_drug.id_to_tok), v_p, h_dim=12, lam=1.0, seed=42)
         mod.fit(drug_toks, p_toks, ds_full, maxiter=300)
         p1_full_models[name] = mod
-        S = mod.score_pairs(drug_toks, p_toks)  # (7, 179)
+        S = mod.score_pairs(drug_toks, p_toks)
 
-        # Save all (drug, protein) scores
         for d_i, ab in enumerate(drugs):
             ma = HA.MA[ab]
             for p_i, acc in enumerate(accs):
@@ -328,7 +311,6 @@ def main():
                     causal=y_c, score=float(S[d_i, p_i]),
                 ))
 
-        # 1. Zero-shot AUROC on 48 unseen proteins x 7 drugs = 336 pairs
         y_zs, s_zs = [], []
         y_hom, s_hom = [], []
         y_nov, s_nov = [], []
@@ -360,7 +342,6 @@ def main():
             converged=bool(mod.converged_),
         )
 
-        # 2. External 10 unseen serovars evaluation (LL, EA, conformal calls/misses)
         for d_i, ab in enumerate(drugs):
             ma = HA.MA[ab]
             muc = drug_grids[ab]
@@ -399,8 +380,6 @@ def main():
     p1_ext_df = pd.DataFrame(p1_ext_rows)
     p1_ext_df.to_csv(OUT / "hau_p1_ext10.csv", index=False)
 
-    # 3. Trich xuat ban do Cross-Attention muc token (Y tuong 1) cho 4 cap co che kinh dien
-    # + kiem do tap trung chu y vao motif hoat dong cua beta-lactamase lop C (blaCMY-2: S.SK, Y.N, KTG)
     mod_bpe = p1_full_models["BPE_CrossAttn"]
     attn_examples = []
     target_pairs = [
@@ -415,7 +394,6 @@ def main():
         d_ids, d_toks, _ = bpe_drug.encode_with_spans(smi_map[ab])
         p_ids, p_toks, p_spans = bpe_prot.encode_with_spans(seqs[acc])
         A, contrib = mod_bpe.attention_map(d_ids, p_ids)
-        # Top-6 positive-contribution (drug_tok, prot_tok) pairs
         flat_idx = np.argsort(contrib.ravel())[::-1][:8]
         top_pairs = []
         seen_p = set()
@@ -433,7 +411,6 @@ def main():
             ))
             if len(top_pairs) >= 6:
                 break
-        # Check Class C catalytic motif overlap for blaCMY-2 (SVSK, YAN, KTG)
         motif_info = None
         if acc == "WP_000976514.1":
             seq_cmy = seqs[acc]
@@ -442,8 +419,7 @@ def main():
                 pos = seq_cmy.find(m)
                 if pos >= 0:
                     motifs.append((m, pos, pos + len(m)))
-            # Marginal attention mass on protein positions (mean across drug tokens)
-            marg = A.mean(axis=0)  # (L_p,)
+            marg = A.mean(axis=0)
             in_win = np.zeros(len(p_spans), dtype=bool)
             for _, ms, me in motifs:
                 for bi, (ps, pe) in enumerate(p_spans):
@@ -465,12 +441,8 @@ def main():
         ))
     (OUT / "hau_p1_attention_examples.json").write_text(json.dumps(attn_examples, indent=2), encoding="utf-8")
 
-    # =========================================================================
-    # PHAN 2: Y TUONG 2 — DO THI DU 66 GENE VOI NHUNG HAI THANH PHAN
-    # =========================================================================
     print("\n=== PHAN 2: Y TUONG 2 (Do thi du 66 gene: Lin66, NoGraph, GCN, ResGCN, ShufGraph, ShufProt) ===", flush=True)
 
-    # Xay dung dac trung protein Z_66 (46 iFeature + 16 BPE_SVD + 16 Kmer3_SVD = 78 dims), fit thuan tren train
     train_seqs_99 = [seqs[a] for a in tr_prots_99]
     node_seqs_66 = [seqs[a] for a in nodes_66]
     Z66_real = HB.build_protein_embeddings(train_seqs_99, node_seqs_66, bpe_prot, kmer_prot, 16, 16)
@@ -497,7 +469,6 @@ def main():
         log2_S = float(np.log2(smax))
         X66_all = X66_df.loc[g.genome_id.values].values
 
-        # Calib storage per arm for external 10 serovars conformal
         arm_names_p2 = ["Lin66", "DualEmb_NoGraph", "DualEmb_GCN", "DualEmb_ResGCN",
                         "DualEmb_ShufGraph", "DualEmb_ShufProt"]
         cal_p2 = {an: ([], []) for an in arm_names_p2}
@@ -511,11 +482,9 @@ def main():
             j_tr, j_te = j_all[m_tr], j_all[m_te]
             k_tr, k_te = kind_all[m_tr], kind_all[m_te]
             w_tr = balanced_weights(khang_all[m_tr])
-            # Do thi dong xuat hien va do thi xao canh tinh THUAN tren fold huan luyen (G0b)
             A_gcn, A_off, adj_raw = HDG.build_cooccurrence_graph(X_tr, npmi_min=0.30, min_co=5)
             _, A_shuf_off, _ = HDG.rewire_degree_preserving(adj_raw, seed=101 + len(sv))
 
-            # Fit 6 nhanh
             beta_l, tp_l = fit_linear_ordinal(X_tr, j_tr, k_tr, w_tr, K_lv, lam=1.0)
             P_lin = HCA.predict_probs_from_eta(X_te @ beta_l, tp_l, K_lv)
 
@@ -554,7 +523,6 @@ def main():
                     cal_p2[an][0].append(sc_1)
                     cal_p2[an][1].append(p1a_df.loc[gids_te[cx]].values)
 
-        # Full cohort fit -> External 10 unseen serovars + single-gene dilution check (floR / sul2)
         w_full = balanced_weights(khang_all)
         A_gcn_f, A_off_f, adj_f = HDG.build_cooccurrence_graph(X66_all, npmi_min=0.30, min_co=5)
         _, A_shuf_f, _ = HDG.rewire_degree_preserving(adj_f, seed=777)
@@ -571,7 +539,6 @@ def main():
         f_sp = HDG.DualEmbGraphOrdinal(len(nodes_66), Z66_shuf.shape[1], 8, 16, "nograph", 1.0, 42).fit(
             X66_all, Z66_shuf, np.eye(len(nodes_66)), j_all, kind_all, w_full, K_lv, maxiter=250)
 
-        # Single-gene effect diagnostic: eta(only gene g) - eta(all zeros)
         if ab in ("chloramphenicol", "sulfisoxazole"):
             gi = idx_flor if ab == "chloramphenicol" else idx_sul2
             x0 = np.zeros((1, len(nodes_66)))
@@ -627,7 +594,6 @@ def main():
     pd.DataFrame(p2_ext_rows).to_csv(OUT / "hau_p2_ext10.csv", index=False)
     pd.DataFrame(p2_dilute_rows).to_csv(OUT / "hau_p2_dilution.csv", index=False)
 
-    # Save meta summary json for scorer & verifier
     meta_out = dict(
         g0a=dict(bpe_grad_err=rel_ca, bpe_fast_diff=diff_ca, dual_grad_errs=errs_dg),
         vocab=dict(

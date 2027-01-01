@@ -1,12 +1,3 @@
-"""Chay toan bo dot HAZ (chot truoc tai results/mic_unified_adaptive_20270301/PREREGISTRATION_HAZ.md):
-  Phan 1: SelfCoreDecouple khong can loai nguon (tau_tight=0.97, p_core=0.80)
-          tren zero-shot (Salmonella 10 sv, E. coli, K. pneumoniae) & Scratch_ESM2_Decoupled.
-  Phan 2: AdaptiveTransfer (Empirical-Bayes inner 3-fold CV chon (alpha0, lam0) trong 4 ung vien)
-          tren cung 5 splits phan tang cua HAY (n_lab in {20, 50, 100, 200}).
-  Phan 3: Chon mau chu dong khong nhan (Active_Hybrid) + khu lech dich phan bo (w_prog_ess)
-          tai n_lab in {20, 50} (5 splits).
-  Phan 4: Kiem dinh chuyen giao xuyen luc dia thuc te (4 huong: NA<->EU E. coli; EU/Am<->SEA K. pneumo).
-"""
 import json
 import sys
 import time
@@ -18,19 +9,19 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
-import hay_chay as HAY_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import haw_conformal as HWC
+import hax_chay as HAX_RUN
+import hay_chay as HAY_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -44,15 +35,9 @@ OUT.mkdir(parents=True, exist_ok=True)
 TRANSFER_CANDS = [(0.0, 1.0), (1.0, 0.5), (1.0, 2.0), (1.0, 8.0)]
 
 
-# =============================================================================
-# 1. SOURCE-FREE UNSUPERVISED CORE-ACCESSORY DECOUPLING (SelfCoreDecouple)
-# =============================================================================
-
+# phát hiện mặt nạ protein lõi nhiễm sắc thể không giám sát trên loài đích
 def compute_self_core_mask(E_all: np.ndarray, X_unlab: np.ndarray,
                            tau_tight: float = 0.97, p_core: float = 0.80) -> np.ndarray:
-    """Phat hien tap protein loi chat (is_core) HOAN TOAN KHONG CAN LOAI NGUON, KHONG NHAN, KHONG TEN GENE:
-       u in is_core <=> cum alen chat (cos >= tau_tight) co tan suat hien dien >= p_core trong X_unlab.
-    """
     E = np.asarray(E_all, dtype=np.float64)
     Xb = (X_unlab > 0)
     is_core = np.zeros(len(E), dtype=bool)
@@ -69,15 +54,13 @@ def compute_self_core_mask(E_all: np.ndarray, X_unlab: np.ndarray,
     return is_core
 
 
+# cắt các cạnh tương đồng chéo giữa cụm gene lõi và cụm phụ kiện
 def decouple_homology_operator(A_hom: np.ndarray, tr_prot_idx: np.ndarray,
                                is_core: np.ndarray, recompute_deg: bool = True,
                                inv_d_orig: np.ndarray = None):
-    """Cat moi canh tuong dong giua loi (is_core=True) va phu kien (is_core=False).
-       Giu nguyen canh tu than va moi canh cung nhom (loi-loi, phu kien-phu kien).
-    """
     A_new = A_hom.copy()
-    core_col = is_core[tr_prot_idx]                          # (P_tr,)
-    mismatch = is_core[:, None] != core_col[None, :]         # (P_all, P_tr)
+    core_col = is_core[tr_prot_idx]
+    mismatch = is_core[:, None] != core_col[None, :]
     n_cut = int((A_new[mismatch] > 0).sum())
     A_new[mismatch] = 0.0
     if recompute_deg:
@@ -89,18 +72,15 @@ def decouple_homology_operator(A_hom: np.ndarray, tr_prot_idx: np.ndarray,
     return A_new, inv_d, n_cut
 
 
+# xây dựng toán tử đồ thị esm2 đã tách cạnh lõi và phụ kiện
 def fit_decoupled_homology_esm2(E_all: np.ndarray, tr_prot_idx: np.ndarray,
                                 is_core: np.ndarray, tau_hom: float = 0.85):
     A, inv_d, _ = HM.fit_homology_operator_esm2(E_all, tr_prot_idx, tau=tau_hom)
     return decouple_homology_operator(A, tr_prot_idx, is_core, recompute_deg=True)
 
 
-# =============================================================================
-# 2. ADAPTIVE EMPIRICAL-BAYES TRANSFER (INNER-CV SELECTION + NESTED OOF CONFORMAL)
-# =============================================================================
-
+# kiem dao ham giai tich cho ham muc tieu adaptivetransfer voi ca alpha0=0 va alpha0=1
 def check_g0b_gradients_haz():
-    """Kiem dao ham giai tich cho ham muc tieu AdaptiveTransfer voi ca alpha0=0 va alpha0=1."""
     rng = np.random.default_rng(2027)
     N, P, K_lv = 24, 9, 5
     X = rng.normal(0.0, 0.5, size=(N, P))
@@ -116,6 +96,7 @@ def check_g0b_gradients_haz():
         lv = np.r_[np.full(5, l0), np.full(4, 1.0)]
         th = rng.normal(0.0, 0.3, size=P + (K_lv - 1))
 
+        # tính giá trị hàm mục tiêu và đạo hàm giải tích cho bộ tối ưu
         def fg(t):
             b, tp = t[:P], t[P:]
             nll, de, dtp = HCA._censored_nll_and_grad(X @ b, jj, kd, tp, ww, K_lv)
@@ -130,10 +111,10 @@ def check_g0b_gradients_haz():
     return errs
 
 
+# chọn hệ số chuyển giao bằng kiểm định chéo lồng bên trong tập huấn luyện
 def select_and_fit_adaptive_transfer(X_tr, j_tr, k_tr, kh_tr, K_lv,
                                      n_sal_cols: int, beta_sal_prior: np.ndarray,
                                      seed: int = 0):
-    """Chon (alpha0, lam0) qua inner 3-fold CV thuan trong X_tr (0% ro ri!), roi khop tren full X_tr."""
     n = len(j_tr)
     n_new = X_tr.shape[1] - n_sal_cols
     rng = np.random.default_rng(seed)
@@ -171,9 +152,9 @@ def select_and_fit_adaptive_transfer(X_tr, j_tr, k_tr, kh_tr, K_lv,
     return be_f, tp_f, float(a0_b), float(l0_b)
 
 
+# thực hiện xử lý cho hàm oof conformal bundle
 def oof_conformal_bundle(j_a, k_a, K_lv, fit_pred_eta_P_fn,
                          fb_d1, fb_d2, fb_eta, fb_P, seed: int = 0):
-    """5-fold out-of-fold conformal scores + prognostic features (eta_oof, P_oof) cho ca Unweighted va w_prog_ess."""
     n = len(j_a)
     rng = np.random.default_rng(seed)
     perm = rng.permutation(n)
@@ -202,6 +183,7 @@ def oof_conformal_bundle(j_a, k_a, K_lv, fit_pred_eta_P_fn,
     return fb_d1, fb_d2, fb_eta, fb_P
 
 
+# đánh giá dự đoán trên tập kiểm thử với gói hiệu chuẩn conformal cho trước
 def eval_with_bundle(P_te, eta_te, muc, log2_S, j_te, k_te, kh_te,
                      d1, d2, eta_hc, P_hc, scheme: str = "w_unweighted",
                      rho_min: float = 0.15, alpha: float = 0.10):
@@ -219,16 +201,9 @@ def eval_with_bundle(P_te, eta_te, muc, log2_S, j_te, k_te, kh_te,
     )
 
 
-# =============================================================================
-# 3. ZERO-LABEL ACTIVE ISOLATE SELECTION (0% MIC LABELS!)
-# =============================================================================
-
+# chon nb chung tu pool hoan toan khong dung nhan mic: 50% phan tang theo diem rui ro zero-shot etazs (chon
 def select_active_hybrid(X_pool_362: np.ndarray, eta_pool_zs: np.ndarray,
                          is_core_pool: np.ndarray, nb: int) -> np.ndarray:
-    """Chon nb chung tu pool HOAN TOAN KHONG DUNG NHAN MIC:
-       50% phan tang theo diem rui ro zero-shot eta_zs (chon chung giau phu kien nhat moi khoang)
-       + 50% tham lam phu toi da cac protein phu kien moi voi trong so suy giam w_p *= 0.5.
-    """
     N = len(X_pool_362)
     nb = min(nb, N)
     n_strat = nb // 2
@@ -238,7 +213,6 @@ def select_active_hybrid(X_pool_362: np.ndarray, eta_pool_zs: np.ndarray,
     X_acc = (X_pool_362[:, acc_cols] > 0).astype(np.float64)
     acc_cnt = X_acc.sum(axis=1)
 
-    # Step A: prognostic-stratified coverage
     order = np.argsort(eta_pool_zs, kind="mergesort")
     chunks = np.array_split(order, max(n_strat, 1))
     chosen = []
@@ -250,7 +224,6 @@ def select_active_hybrid(X_pool_362: np.ndarray, eta_pool_zs: np.ndarray,
         chosen.append(best_i)
         chosen_set.add(best_i)
 
-    # Step B: greedy facility-location cover on accessory proteins
     if len(acc_cols) > 0:
         w_p = 1.0 / np.sqrt(np.maximum(X_acc.sum(axis=0), 1.0))
         for idx in chosen:
@@ -273,10 +246,10 @@ def select_active_hybrid(X_pool_362: np.ndarray, eta_pool_zs: np.ndarray,
     return np.array(chosen[:nb], dtype=int)
 
 
+# chay tron ven adaptivetransfer voi selfcoredecouple cho 1 cap (ad, te), tra ve ca unw lan progess
 def run_adaptive_transfer_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
                                 j_te, k_te, kh_te, muc, log2_S,
                                 fo_sal, tr_sal_set, E150_r, is_core, seed: int):
-    """Chay tron ven AdaptiveTransfer voi SelfCoreDecouple cho 1 cap (ad, te), tra ve ca Unw lan ProgESS."""
     K_lv = len(muc)
     A_sal_d, _, _ = decouple_homology_operator(fo_sal["A"], fo_sal["tr_i"], is_core,
                                                recompute_deg=False, inv_d_orig=fo_sal["inv_d"])
@@ -293,6 +266,7 @@ def run_adaptive_transfer_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
 
     n_sal_cols = X_ad_salh.shape[1]
 
+    # thực hiện xử lý cho hàm fp adapt
     def _fp_adapt(tri, vai):
         be_f, tp_f, _, _ = select_and_fit_adaptive_transfer(
             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -316,6 +290,7 @@ def run_adaptive_transfer_block(X_ad_362, X_te_362, j_ad, k_ad, kh_ad,
     return ev_unw, ev_ess, a0_sel, l0_sel
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
@@ -323,7 +298,6 @@ def main():
     g0b = check_g0b_gradients_haz()
     print(f"[G0b HAZ PASS] { {k: f'{v:.2e}' for k, v in g0b.items()} }", flush=True)
 
-    # === NAP DU LIEU ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -394,9 +368,6 @@ def main():
             ihc_all=ihc_all, eta_hc=eta_hc, P_hc=P_hc,
         )
 
-    # =========================================================================
-    # PHAN 1: ZERO-SHOT SelfCoreDecouple (SOURCE-FREE, n_lab = 0)
-    # =========================================================================
     print("\n=== PHAN 1: Zero-Shot SelfCoreDecouple (tau_tight=0.97, p_core=0.80) ===", flush=True)
     target_gids_map = {
         "Salmonella_10": sorted(M_sal_moi.genome_id.unique()),
@@ -407,7 +378,6 @@ def main():
     for sp_nm, gids_sp in target_gids_map.items():
         ic = compute_self_core_mask(E150_r, X362_df.loc[gids_sp].values, 0.97, 0.80)
         self_core_map[sp_nm] = ic
-        # Count total decoupled edges against Salmonella drug-union operator (using gentamicin full tr_i as ref)
         ref_cuts = [decouple_homology_operator(sal_models_150[ab]["A"], sal_models_150[ab]["tr_i"], ic, False, sal_models_150[ab]["inv_d"])[2] for ab in drugs]
         core_report[sp_nm] = dict(n_core=int(ic.sum()), max_sal_edges_cut=int(max(ref_cuts)), sum_sal_edges_cut=int(sum(ref_cuts)))
         print(f"  [SelfCore {sp_nm:14s}] n_core={int(ic.sum()):2d}, max_edges_cut_sal={max(ref_cuts):3d}", flush=True)
@@ -459,9 +429,6 @@ def main():
     pd.DataFrame(p1_rows).to_csv(OUT / "haz_p1_zeroshot.csv", index=False)
     print(f"  [P1] Done ({time.time() - t_all:.1f}s)", flush=True)
 
-    # =========================================================================
-    # PHAN 2 & 3: Scratch_ESM2_Decoupled, AdaptiveTransfer, Active_Hybrid (5 SPLITS = HAY!)
-    # =========================================================================
     print("\n=== PHAN 2 & 3: Few-Shot AdaptiveTransfer + Scratch_Decoupled + Active_Hybrid ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -490,7 +457,6 @@ def main():
             X_all_362 = X362_df.loc[sub.genome_id.values].values
 
             for sd in seeds:
-                # IDENTICAL stratified 50/50 split RNG to HAY (G0a reproducibility!)
                 rng = np.random.default_rng(1000 + sd * 37 + len(ab))
                 idx_pos = np.flatnonzero(kh_all == 1)
                 idx_neg = np.flatnonzero(kh_all == 0)
@@ -504,7 +470,6 @@ def main():
                 X_te_362 = X_all_362[test_idx]
                 j_te, k_te, kh_te = j_all[test_idx], kind_all[test_idx], kh_all[test_idx]
 
-                # SelfCoreDecouple STRICTLY on unlabeled pool_idx (0% test leakage G0c!)
                 is_core_pool = compute_self_core_mask(E150_r, X_pool_362, 0.97, 0.80)
                 A_sal_d, _, _ = decouple_homology_operator(fo["A"], fo["tr_i"], is_core_pool, False, fo["inv_d"])
                 eta_pool_zs = HM.apply_homology_max_pool(X_pool_362, A_sal_d, fo["inv_d"]) @ fo["beta"]
@@ -523,12 +488,12 @@ def main():
                     j_ad, k_ad, kh_ad = j_all[ad_idx], kind_all[ad_idx], kh_all[ad_idx]
                     w_ad = HAU_RUN.balanced_weights(kh_ad)
 
-                    # 1. Scratch_ESM2_Decoupled (SelfCoreDecouple fixes HAY10!)
                     ad_tr_i = np.flatnonzero(X_ad_362.sum(axis=0) > 0)
                     A_sc, inv_sc, _ = fit_decoupled_homology_esm2(E150_r, ad_tr_i, is_core_pool, tau_hom=0.85)
                     X_ad_sc = HM.apply_homology_max_pool(X_ad_362, A_sc, inv_sc)
                     X_te_sc = HM.apply_homology_max_pool(X_te_362, A_sc, inv_sc)
 
+                    # thực hiện xử lý cho hàm fp sc
                     def _fp_sc(tri, vai):
                         be_f, tp_f = HAU_RUN.fit_linear_ordinal(
                             X_ad_sc[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv, lam=1.0)
@@ -549,7 +514,6 @@ def main():
                         phu=ev_sc["phu"], rong=ev_sc["rong"],
                     ))
 
-                    # 2. AdaptiveTransfer (Random sampling, inner-CV alpha0/lam0, SelfCoreDecouple)
                     ev_at_u, ev_at_e, a0_s, l0_s = run_adaptive_transfer_block(
                         X_ad_362, X_te_362, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                         muc, log2_S, fo, tr_sal_set, E150_r, is_core_pool, seed=sd * 1000 + nb,
@@ -565,7 +529,6 @@ def main():
                             phu=ev_m["phu"], rong=ev_m["rong"],
                         ))
 
-                    # 3. PHAN 3: Zero-Label Active Selection (Active_Hybrid) at nb in {20, 50}
                     if nb in (20, 50):
                         act_loc = select_active_hybrid(X_pool_362, eta_pool_zs, is_core_pool, nb)
                         act_idx = pool_idx[act_loc]
@@ -587,9 +550,6 @@ def main():
     pd.DataFrame(p2_rows).to_csv(OUT / "haz_p23_fewshot_active.csv", index=False)
     pd.DataFrame(sel_rows).to_csv(OUT / "haz_adaptive_selected_lambda.csv", index=False)
 
-    # =========================================================================
-    # PHAN 4: REAL CROSS-CONTINENT HOSPITAL DEPLOYMENT (4 DIRECTIONS, 5 SEEDS)
-    # =========================================================================
     print("\n=== PHAN 4: Chuyen giao xuyen luc dia thuc te (4 huong, n_lab <= 100) ===", flush=True)
     M_cg_reg = M_cg.copy()
     M_cg_reg["reg"] = np.where(
@@ -611,7 +571,6 @@ def main():
     for sp_nm, dir_tag, src_reg, tgt_reg, sp_drugs in directions:
         t0 = time.time()
         sp_df = M_cg_reg[M_cg_reg.species_tag == sp_nm]
-        # Unsupervised SelfCoreDecouple on unlabeled species genomes (0% target MIC labels!)
         is_core_sp = compute_self_core_mask(E150_r, X362_df.loc[sorted(sp_df.genome_id.unique())].values, 0.97, 0.80)
 
         for ab in sp_drugs:
@@ -635,7 +594,6 @@ def main():
             j_t = np.where(k_t == 2, np.minimum(j_t, K_lv - 2), j_t)
             kh_t = sub_t.khang.values.astype(int)
 
-            # Arm 0: ZeroShot_SelfDecouple (0% target & 0% source continent labels)
             A_sal_d, _, _ = decouple_homology_operator(fo["A"], fo["tr_i"], is_core_sp, False, fo["inv_d"])
             eta_zs = HM.apply_homology_max_pool(X_tgt, A_sal_d, fo["inv_d"]) @ fo["beta"]
             P_zs = HCA.predict_probs_from_eta(eta_zs, fo["tp"], K_lv)
@@ -651,7 +609,6 @@ def main():
                     vme=ev_zs["n_sot"] / max(ev_zs["n_R"], 1), phu=ev_zs["phu"], rong=ev_zs["rong"],
                 ))
 
-                # Stratified sample of size nb from source continent
                 rng = np.random.default_rng(7000 + sd * 53 + len(ab) + len(dir_tag))
                 p_pos = np.flatnonzero(kh_s == 1); rng.shuffle(p_pos)
                 p_neg = np.flatnonzero(kh_s == 0); rng.shuffle(p_neg)
@@ -664,10 +621,10 @@ def main():
                 X_ad, j_a, k_a, kh_a = X_src[ad_i], j_s[ad_i], k_s[ad_i], kh_s[ad_i]
                 w_a = HAU_RUN.balanced_weights(kh_a)
 
-                # Arm 1: Scratch_LinRaw (source continent only, unweighted conformal)
                 ad_cols = np.flatnonzero(X_ad.sum(axis=0) > 0)
                 X_ad_lr, X_te_lr = X_ad[:, ad_cols], X_tgt[:, ad_cols]
 
+                # thực hiện xử lý cho hàm fp lr
                 def _fp_lr(tri, vai):
                     be_f, tp_f = HAU_RUN.fit_linear_ordinal(
                         X_ad_lr[tri], j_a[tri], k_a[tri], HAU_RUN.balanced_weights(kh_a[tri]), K_lv, lam=1.0)
@@ -687,7 +644,6 @@ def main():
                     vme=ev_lr["n_sot"] / max(ev_lr["n_R"], 1), phu=ev_lr["phu"], rong=ev_lr["rong"],
                 ))
 
-                # Arms 2 & 3: AdaptiveTransfer_Unw & AdaptiveTransfer_ProgESS
                 ev_u, ev_e, _, _ = run_adaptive_transfer_block(
                     X_ad, X_tgt, j_a, k_a, kh_a, j_t, k_t, kh_t,
                     muc, log2_S, fo, tr_sal_set, E150_r, is_core_sp, seed=sd * 2000 + len(ab),

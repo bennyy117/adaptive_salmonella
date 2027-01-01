@@ -1,15 +1,3 @@
-"""Dot HAL, buoc 2: dem kha thi DUNG dai luong, TRUOC khi chot truoc. Khong khop mo hinh nao.
-
-Nhan khang dung: hah_kha_thi.nhan_khang(t, kind, rmin, "kiem_duyet").
-Mang allele: hal_allele_bo_gen_B.csv (bien the B, chon theo QUY_TAC_ALLELE_HAL.md).
-Tap test giong het dot HAG: hag_mic_sach.csv, bo bo gen trong cohort goc va bo gen trung biosample,
-10 nhom serovar moi va 3 nhom doi chung.
-
-Con so cua quy tac allele MOT MINH (bo sot, dam quyet) duoc xac dinh hoan toan boi phep dem nay, nen
-KHONG phai phep thu.
-
-  /c/Python313/python.exe code/gr1_mic/hal_dem.py > results/mic_ghep_ngoai_20270222/hal_dem.txt
-"""
 from pathlib import Path
 import sys
 
@@ -18,16 +6,17 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as AL                                  # noqa: E402
+import chay_hc as H
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as AL
 
 OUT = ROOT / "results/mic_ghep_ngoai_20270222"
 HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
-BAY = [a for a in H.CLSI if a in AL.MA]                  # bay thuoc nghien cuu co nguong CLSI
+BAY = [a for a in H.CLSI if a in AL.MA]
 
 
+# thực hiện xử lý cho hàm du lieu test
 def du_lieu_test():
     M = pd.read_csv(HAG / "hag_mic_sach.csv", dtype={"genome_id": str, "sign": str})
     for c in ["trong_cohort_raw", "trung_biosample", "serovar_tam"]:
@@ -42,6 +31,7 @@ def du_lieu_test():
     return M
 
 
+# thực hiện xử lý cho hàm gan nhan
 def gan_nhan(M):
     M = M.copy()
     rmin = M.antibiotic.map(lambda a: H.CLSI[a][1]).values
@@ -55,6 +45,7 @@ def gan_nhan(M):
     return M
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 250)
@@ -95,7 +86,6 @@ def main():
     print("\n=== o do phu kha thi (>= 20 quan sat do chinh xac), bay thuoc ===")
     C = Mm[Mm.kind == 0].groupby(["nhom", "antibiotic"]).size()
     print(f"o hop le {int((C >= 20).sum())}, quan sat do chinh xac trong o hop le {int(C[C >= 20].sum())}")
-    # tap huan luyen cohort voi nhan dung
     lab, _ = HC.huan_luyen(None)
     print("\n=== tap huan luyen cohort (8 serovar), nhan dung va cu ===")
     for ab in BAY:

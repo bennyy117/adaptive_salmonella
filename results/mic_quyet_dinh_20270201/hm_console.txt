@@ -1,9 +1,0 @@
-  nalidixic acid               (86s)
-  amoxicillin/clavulanic acid  (13s)
-  chloramphenicol              (54s)
-  ciprofloxacin                (14s)
-  gentamicin                   (34s)
-  cefoxitin                    (32s)
-  sulfisoxazole                (22s)
-
-da ghi C:\Users\naryl\Downloads\salmonella\salmonella\results\mic_quyet_dinh_20270201\hm_theo_o.csv  (51 o)

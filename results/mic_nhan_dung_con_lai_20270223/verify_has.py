@@ -1,9 +1,3 @@
-"""Kiem chung doc lap cho dot HAS (HAD, quet LOSO, HU nhan dung CLSI) VA pilot WL (CRC dong xau nhat).
-
-KHONG nhap has_cham.py, wl_crc.py hay hah_cham.py. Viet lai toan bo phep tinh nhan khang, gop theo
-nhom, Spearman/Pearson, chan nghiem suy bien, va tinh lai toan bo bang WL tu tep tho cua HAH.
-Dong thoi khop lai tu dau hai o (HAD sulfisoxazole, HU sulfisoxazole) de chac khong co loi chay.
-"""
 from pathlib import Path
 import json
 import sys
@@ -21,6 +15,7 @@ ok_n = 0
 fail_n = 0
 
 
+# kiểm tra một điều kiện đối chiếu và cập nhật bộ đếm kết quả
 def check(name, a, b, tol=1e-9):
     global ok_n, fail_n
     if isinstance(a, (bool, np.bool_)) or isinstance(b, (bool, np.bool_)):
@@ -37,10 +32,10 @@ def check(name, a, b, tol=1e-9):
         print(f"LECH {name}: tinh lai={a} | da bao={b}")
 
 
+# kiểm tra tính đúng đắn cho phần verify has
 def verify_has():
     bao = json.loads((OUT / "has_so_bao_cao.json").read_text(encoding="utf-8"))
 
-    # 1. HAD
     D = pd.read_csv(OUT / "has_had_theo_o.csv")
     G_raw_cells = D.groupby(["thuoc", "cham"]).ngroups
     check("HAD n_raw", G_raw_cells, bao["had"]["n_raw"], 0)
@@ -76,7 +71,6 @@ def verify_has():
     check("HAD gap_05_10", tab[0.5]["bo_sot"] - tab[1.0]["bo_sot"], bao["had"]["gap_05_10"], 1e-10)
     check("HAD ratio_20_05", gv[3] / gv[0], bao["had"]["ratio_20_05"], 1e-10)
 
-    # 2. QUET LOSO
     Q = pd.read_csv(OUT / "has_quet_theo_o.csv")
     check("QUET n_raw", Q.groupby(["thuoc", "cham"]).ngroups, bao["quet"]["n_raw"], 0)
     badq = set(zip(Q[Q.vd > 0.50].thuoc, Q[Q.vd > 0.50].cham))
@@ -100,7 +94,6 @@ def verify_has():
         check(f"QUET ts={ts} bo_sot", qtab[ts]["bo_sot"], row["bo_sot"], 1e-10)
         check(f"QUET ts={ts} ti_so_rong", qtab[ts]["rong"] / rq0, row["ti_so_rong"], 1e-10)
 
-    # 3. HU
     U = pd.read_csv(OUT / "has_hu_theo_o.csv")
     for row in bao["hu"]["table"]:
         ab = row["thuoc"]
@@ -118,7 +111,6 @@ def verify_has():
     check("HU sul folds", len(sul), bao["hu"]["sul_folds"], 0)
     check("HU sul zero_hc", int((sul.n_hc_khang == 0).sum()), bao["hu"]["sul_zero_hc"], 0)
 
-    # 4. Ledger rows match scoring rules
     L = pd.read_csv(OUT / "ledger_rows.csv").set_index("pred_id")
     check("L HAS1", L.loc["HAS1", "outcome"], "dat" if bao["had"]["rho"] >= 0.999 else "truot")
     mono = all(gv[i] < gv[i + 1] for i in range(3))
@@ -131,7 +123,6 @@ def verify_has():
     check("L HAS8", L.loc["HAS8", "outcome"],
           "dat" if (bao["hu"]["n_suy_b"] == 9 and bao["hu"]["sul_zero_hc"] == 8) else "truot")
 
-    # 5. Refit 1 HAD sulfisoxazole cell & 1 HU sulfisoxazole cell from scratch
     sys.path.insert(0, str(ROOT / "code/gr1_mic"))
     import chay_hc as H
     import chay_hi as I
@@ -150,13 +141,11 @@ def verify_has():
     K = len(lv)
     cx = kind == 0
     sero = g.serovar.values
-    # independent interval resistance label: exact t >= log2(R) OR right-censored (t+1) >= log2(R)
     rlog = np.log2(512.0)
     y = np.where(kind == 1, 0, np.where(kind == 2, (t + 1.0 >= rlog - 1e-9).astype(int),
                                         (t >= rlog - 1e-9).astype(int)))
     check("sul total R", int(y.sum()), 227, 0)
     smax = int(np.searchsorted(lv, np.log2(256.0)))
-    # refit HAD sulfisoxazole Anatum+Heidelberg at ts=1.0
     te_all = np.isin(sero, ["Anatum", "Heidelberg"])
     ite, ite_all = np.flatnonzero(te_all & cx), np.flatnonzero(te_all)
     kho = np.flatnonzero((~te_all) & cx)
@@ -174,15 +163,14 @@ def verify_has():
     check("refit HAD sul Anatum+Heidelberg ts=1.0 chac", float(cn.mean()), row_ref.chac, 1e-10)
 
 
+# doc lap tinh lai toan bo pilot wl tu cac tep hah tho, khong nhap wlcrc hay hahcham
 def verify_wl():
-    """Doc lap tinh lai toan bo pilot WL tu cac tep HAH tho, khong nhap wl_crc hay hah_cham."""
     QU = ["amoxicillin/clavulanic acid", "chloramphenicol", "gentamicin", "nalidixic acid"]
     KD = ["cefoxitin", "sulfisoxazole"]
     WL_SAVED = pd.read_csv(WL_DIR / "wl_theo_o.csv")
 
+    # thực hiện xử lý cho hàm lam crc indep
     def lam_crc_indep(mR, n, a):
-        # smallest lam s.t. (n/(n+1))*(count(mR > lam)/n) + 1/(n+1) <= a
-        # <=> count(mR > lam) <= floor((n+1)*a - 1)
         c = int(np.floor((n + 1) * a - 1.0 + 1e-12))
         if c < 0:
             return None, c
@@ -230,14 +218,12 @@ def verify_wl():
 
     R = pd.DataFrame(recomp)
     check("WL rows", len(R), len(WL_SAVED), 0)
-    # compare every row
     R1 = R.sort_values(["thuoc", "cham", "alpha", "nhanh"]).reset_index(drop=True)
     S1 = WL_SAVED.sort_values(["thuoc", "cham", "alpha", "nhanh"]).reset_index(drop=True)
     for col in ("n_te", "n_R", "kha_thi", "n_goi", "n_bo_sot", "lam"):
         for i in range(len(R1)):
             check(f"WL row {i} {col}", R1.loc[i, col], S1.loc[i, col], 1e-10)
 
-    # verify headline summary numbers reported in WL SUMMARY_VI.md (alpha=0.05, 46 common feasible cells)
     D05 = R[(R.alpha == 0.05) & R.kha_thi]
     common = set(zip(D05[D05.nhanh == "P"].thuoc, D05[D05.nhanh == "P"].cham)) & \
              set(zip(D05[D05.nhanh == "WL"].thuoc, D05[D05.nhanh == "WL"].cham))
@@ -258,6 +244,7 @@ def verify_wl():
     check("WL a=0.05 KN chac", round(kn.n_goi.sum() / kn.n_te.sum(), 4), 0.8086, 1e-4)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     verify_has()

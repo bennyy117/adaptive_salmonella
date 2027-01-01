@@ -1,8 +1,0 @@
-bo_gen_z,khang,bioproject,lang_gieng_co_ban_ghi,da_tim_gene,q,p,giai_thich,chi_tiet
-590.12350,AMP,PRJNA292666,3,3,0.156,0.39878841600000003,True,"[('590.12346', '-2', 'floR tet(A) blaCMY sul2', 'RRRRRRR')]"
-590.14838,AMP AXO FIS FOX TET,PRJNA183851,4,4,0.027,0.10291436770120199,True,"[('590.14791', '-2', 'tet(A) blaCMY sul2', 'RRRSRRR'), ('590.14855', '1', 'tet(A) blaCMY sul2', 'RRRSRRR')]"
-590.15276,AXO,PRJNA284276,4,4,0.066,0.2376049241068129,True,"[('590.15326', '2', 'tet(A) blaCMY sul2', 'RRRSSRS')]"
-590.16068,FIS TET,PRJNA183847,3,3,0.118,0.31304701811520463,True,"[('590.16085', '1', 'sul1 tet(A)', 'SSSSRSR')]"
-590.16138,FIS TET,PRJNA183847,3,3,0.118,0.31304701811520463,True,"[('590.16133', '-1', 'tet(A) sul2', 'SSSSRSR')]"
-590.13676,TET,PRJNA183847,3,3,0.422,0.8064667812530626,True,"[('590.17787', '-2', 'tet(A) tet(B)', 'SSSSSSR'), ('590.13692', '1', 'tet(B)', 'SSSSSSR')]"
-590.15818,TET,PRJNA292666,4,4,0.772,0.997297663744,True,"[('590.15795', '-2', 'tet(A) sul2', 'SSSSRSR'), ('590.15805', '-1', 'sul1 tet(M) tet(A) blaCMY', 'RRRSRRR'), ('590.15833', '1', 'tet(A) sul2', 'SSSSRSR'), ('590.15846', '2', 'sul1 tet(A)', 'SSSSRSR')]"

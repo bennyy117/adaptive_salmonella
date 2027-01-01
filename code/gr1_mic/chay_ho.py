@@ -1,13 +1,3 @@
-"""Dot HO: mot CAN TREN co bao dam cho MIC, thay vi mot vung hai phia.
-
-Dot HN cho thay thuoc do theo khoang gan nhu RONG: voi quan sat chan tren, tap thoa tieu chi mot cach
-tam thuong o 96,8% so ca, vi tap hay chua muc cao nhat cua luoi. Loi ay nam o HINH DANG cua tap.
-
-Doi hinh dang thi mat luon cho hong: thay vi mot vung, tra ve mot CAN TREN U. Can tren khong the thoa
-tam thuong, vi neu no bang muc cao nhat thi no VO DUNG, va chuyen vo dung ay dem duoc.
-
-  /c/Python313/python.exe code/gr1_mic/chay_ho.py --out results/mic_can_tren_20270203
-"""
 from pathlib import Path
 import argparse
 import hashlib
@@ -19,42 +9,37 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import chay_hc as H                                     # noqa: E402
-import chay_hi as I                                     # noqa: E402
-import mo_hinh_thu_tu as TT                             # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import mo_hinh_thu_tu as TT
 
 ALPHA = 0.10
 
 
+# thực hiện xử lý cho hàm nguong
 def nguong(s):
     n = len(s)
     return float(np.quantile(s, min(1.0, np.ceil((n + 1) * (1 - ALPHA)) / n), method="higher"))
 
 
+# thực hiện xử lý cho hàm f truoc
 def _F_truoc(P):
-    """Fm[:, L] = F(L-1), tuc khoi xac suat o muc DUOI L. Fm[:, 0] = 0."""
     C = np.cumsum(P, axis=1)
     return np.hstack([np.zeros((len(P), 1)), C[:, :-1]])
 
 
+# tính khối xác suất đuôi trên cho điểm không tương hợp một phía
 def khoi_duoi(P, j):
-    """Diem lech cho CAN TREN: khoi xac suat o muc duoi j, tuc F(j-1).
-
-    LUU Y, day la cho em da lam sai lan dau: em lay khoi xac suat o muc TREN j roi lay phan vi
-    tren. Lam the thi bao dam quay nguoc chieu, cho P(muc that >= U) chu khong phai P(muc that
-    <= U), va do phu do duoc chi 0,61 thay vi 0,90. Suy lai tren giay:
-      U = max{L : F(L-1) <= q}, nen  (muc that j <= U)  <=>  F(j-1) <= q,
-      ma conformal bao dam P(diem lech <= q) >= 1 - alpha. Vay diem lech phai la F(j-1).
-    """
     return _F_truoc(P)[np.arange(len(j)), j]
 
 
+# tìm mức mic cận trên an toàn từ phân phối xác suất và ngưỡng conformal
 def can_tren(P, q):
-    """Muc U lon nhat sao cho F(U-1) khong qua q."""
-    dat = _F_truoc(P) <= q + 1e-12                      # dung mot doan dau, vi F(L-1) khong giam
+    dat = _F_truoc(P) <= q + 1e-12
     return dat.sum(axis=1) - 1
 
 
+# chạy quy trình chính của kịch bản
 def main(args):
     sys.stdout.reconfigure(encoding="utf-8")
     out = Path(args.out)
@@ -105,7 +90,6 @@ def main(args):
             _, _, Pte = TT.predict_grid(thB, beB, Xg[te], lv)
             ite = np.flatnonzero(te)
             jt, kt, kht = j[ite], kind[ite], khang[ite]
-            # conformal chuan, de so
             rng = np.random.default_rng(
                 int(hashlib.md5(f"{ab}|{cham}".encode()).hexdigest()[:8], 16))
             kho = np.flatnonzero((sero != cham) & cx)
@@ -132,13 +116,11 @@ def main(args):
                 r[f"phu_khang_{nhan}"] = float(phu[kht].mean()) if kht.sum() >= 5 else np.nan
                 r[f"U_tb_{nhan}"] = float(np.mean(lv[U]))
                 if smax is not None:
-                    cn = lv[U] <= np.log2(smax)          # can tren duoi nguong nhay
+                    cn = lv[U] <= np.log2(smax)
                     r[f"ti_chac_nhay_{nhan}"] = float(cn.mean())
                     r[f"sai_chac_nhay_{nhan}"] = (float((t[ite][cn] > np.log2(smax)).mean())
                                                   if cn.sum() >= 20 else np.nan)
                     r[f"n_chac_nhay_{nhan}"] = int(cn.sum())
-                    # con so LAM SANG: bao nhieu ca THAT SU KHANG bi goi la chac nhay.
-                    # "sai_chac_nhay" o tren gom ca trung gian, nen khong thay the duoc.
                     r[f"vme_{nhan}"] = (float((cn & kht).sum() / kht.sum())
                                         if kht.sum() >= 5 else np.nan)
                     r[f"n_vme_{nhan}"] = int((cn & kht).sum())

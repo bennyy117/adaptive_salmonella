@@ -1,22 +1,3 @@
-"""Dot HAG: kiem dinh ngoai, mu, chot truoc, duong ong MIC khuyen nghi tren serovar NGOAI tam serovar.
-
-Chot truoc o results/mic_kiem_dinh_ngoai_20270221/PREREGISTRATION_HAG.md. KHONG doi tep nay sau khi chay.
-
-Hai nhanh, cung luoi muc, cung dac trung (sp_gene NDARO, cach P1a), huan luyen tren CA tam serovar:
-  R  duong ong khuyen nghi, dung nguyen `BoDuDoanMIC` (hop ly can bang lop neu thuoc co nguong CLSI,
-     gop diem lech cheo dong, hieu chuan lai bang ti so mat do), mot lan khop moi thuoc, roi ap cho
-     tung serovar moi nhu mot lo bo gen.
-  S  chia doi chuan: tap hieu chuan max(40, 25%) quan sat do chinh xac rut ngau nhien, hat giong tu
-     MD5 cua "thuoc|HAG", mo hinh trien khai la mo hinh khop tren phan con lai, khong trong so.
-
-Hai dan so test, dung nhu dot HY:
-  do phu hai phia       chi quan sat DO CHINH XAC
-  bo sot, dam quyet     TOAN BO quan sat (ca kiem duyet), vi ca khang hay nam o quan sat kiem duyet
-
-  /c/Python313/python.exe code/gr1_mic/hag_chay.py --nhanh chinh
-  /c/Python313/python.exe code/gr1_mic/hag_chay.py --nhanh kiem_x      (kiem cai dat tren X)
-  /c/Python313/python.exe code/gr1_mic/hag_chay.py --nhanh loso_sp     (bo mot serovar, dac trung sp)
-"""
 from pathlib import Path
 import argparse
 import hashlib
@@ -28,12 +9,12 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
-import bo_du_doan_mic as BD                              # noqa: E402
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_dem as D                                      # noqa: E402
-import mo_hinh_thu_tu as TT                              # noqa: E402
+import bo_du_doan_mic as BD
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_dem as D
+import mo_hinh_thu_tu as TT
 
 OUT = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
 MOI = ["Typhimurium", "Hadar", "Reading", "Schwarzengrund", "Derby", "I 4,[5],12:i:-", "Agona",
@@ -42,8 +23,8 @@ DOI_CHUNG = ["Kentucky", "Heidelberg", "Enteritidis"]
 ALPHA = 0.10
 
 
+# huấn luyện và khớp tham số mô hình cho phần huan luyen
 def huan_luyen(F):
-    """Tap huan luyen dung nhu ban thao: load(), trong X, serovar tam."""
     lab, _, X, sv = H.load()
     lab = lab[lab.genome_id.isin(X.index)].copy()
     lab["serovar"] = lab.genome_id.map(sv)
@@ -51,12 +32,13 @@ def huan_luyen(F):
     return lab, X
 
 
+# thực hiện xử lý cho hàm kieu
 def kieu(sign):
     return np.where(np.isin(sign, ["<=", "<"]), 1, np.where(np.isin(sign, [">", ">="]), 2, 0))
 
 
+# chi so (hieu chuan, khop) cua chia doi chuan, hat giong md5 nhu ban thao
 def chia_chuan(t, kind, ab, nhan="HAG"):
-    """Chi so (hieu chuan, khop) cua chia doi chuan, hat giong MD5 nhu ban thao."""
     rng = np.random.default_rng(int(hashlib.md5(f"{ab}|{nhan}".encode()).hexdigest()[:8], 16))
     kho = np.flatnonzero(kind == 0)
     nk = max(40, int(0.25 * len(kho)))
@@ -66,8 +48,8 @@ def chia_chuan(t, kind, ab, nhan="HAG"):
 
 
 class ChiaChuan:
-    """Nhanh S: chia doi chuan, mo hinh khong trong so, nguong numpy 'higher' nhu O.nguong."""
 
+    # huấn luyện mô hình trên tập dữ liệu đầu vào
     def fit(self, Xtr, t, sign, ab, nhan="HAG"):
         kind = kieu(sign)
         self.muc_ = I.luoi(t, kind)
@@ -80,17 +62,19 @@ class ChiaChuan:
         self.q1_ = O.nguong(O.khoi_duoi(P, j[ihc]))
         return self
 
+    # thực hiện xử lý cho hàm tap du doan
     def tap_du_doan(self, X):
         _, _, P = TT.predict_grid(self.theta_, self.beta_, X, self.muc_)
         return P >= 1.0 - self.q2_
 
+    # tìm mức mic cận trên an toàn từ phân phối xác suất và ngưỡng conformal
     def can_tren(self, X):
         _, _, P = TT.predict_grid(self.theta_, self.beta_, X, self.muc_)
         return O.can_tren(P, self.q1_)
 
 
+# đánh giá hiệu năng và tính độ đo cho phần cham o
 def cham_o(m, Xte, t, sign, ab):
-    """Mot o (lo bo gen x thuoc). Tra dict cac dai luong; nan khi khong tinh duoc."""
     kind = kieu(sign)
     mu = m.muc_
     K = len(mu)
@@ -118,6 +102,7 @@ def cham_o(m, Xte, t, sign, ab):
     return r
 
 
+# huấn luyện và khớp tham số mô hình cho phần khop r
 def khop_R(Xtr, g, ab):
     khang = None
     if ab in H.CLSI:
@@ -126,6 +111,7 @@ def khop_R(Xtr, g, ab):
     return m.fit(Xtr, g.t.values, g.sign.values, g.serovar.values, khang=khang)
 
 
+# thực hiện xử lý cho hàm chinh
 def chinh(args):
     lab, _ = huan_luyen(None)
     giu = pd.read_csv(OUT / "hag_thuoc_giu.csv")
@@ -154,7 +140,6 @@ def chinh(args):
             for nh, m in [("R", mR), ("S", mS)]:
                 r = cham_o(m, Xte, d.t.values, d.sign.fillna("=").values, ab)
                 rows.append(dict(tap=tap, nhom=s, thuoc=ab, nhanh=nh, so_muc=len(m.muc_), **r))
-            # tung bo gen, de tinh lai doc lap
             UR, US = mR.can_tren(Xte), mS.can_tren(Xte)
             kind = kieu(d.sign.fillna("=").values)
             cx = kind == 0
@@ -182,8 +167,8 @@ def chinh(args):
     print(f"da ghi hag_theo_o.csv ({len(T)} dong) va hag_theo_bo_gen.csv", flush=True)
 
 
+# thực hiện xử lý cho hàm loso
 def loso(args, dac_trung):
-    """Bo mot serovar trong cohort, nhanh R, de co moc so sanh cung dac trung."""
     lab, X = huan_luyen(None)
     giu = pd.read_csv(OUT / "hag_thuoc_giu.csv")
     THUOC = list(giu[giu.giu].thuoc) if args.thuoc is None else [args.thuoc]
@@ -215,6 +200,7 @@ def loso(args, dac_trung):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()

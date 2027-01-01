@@ -1,17 +1,3 @@
-"""Dot HAG, buoc 1: lay MIC do that cua Salmonella (taxon 590) tu BV-BRC, kem serovar tung bo gen.
-
-Chi de DEM KHA THI truoc khi chot truoc. Khong tinh ket qua nao cua mo hinh.
-
-Hai bay da biet, xu ly ngay tai day:
-  1. `genome_amr` tron MIC do that voi du doan XGBoost cua chinh BV-BRC. Loc
-     `evidence = Laboratory Method` NGAY TRONG CAU TRUY VAN, va giu cot `evidence` trong tep ghi ra
-     de buoc sau kiem lai duoc.
-  2. Mot lan doc HTTP rong co the cat cut du lieu ma khong bao loi. Nen: hoi `numFound` truoc,
-     phan trang co `sort(+id)` de thu tu on dinh, roi doi chieu so ban ghi DUY NHAT voi `numFound`.
-     Lech la dung, khong ghi tep.
-
-  /c/Python313/python.exe code/gr1_mic/hag_lay.py
-"""
 from pathlib import Path
 import concurrent.futures as cf
 import json
@@ -39,8 +25,8 @@ F_GEN = ["genome_id", "genome_name", "taxon_id", "species", "serovar", "mlst", "
 TRANG = 25000
 
 
+# gửi truy vấn lấy dữ liệu tới giao diện lập trình bv-brc
 def post(ep, body, headers=HJ, tries=6):
-    """POST co thu lai. Het luot thi NEM LOI, khong bao gio tra ve rong de che."""
     last = None
     for t in range(tries):
         try:
@@ -48,24 +34,27 @@ def post(ep, body, headers=HJ, tries=6):
             if r.status_code == 200:
                 return r.json()
             last = f"HTTP {r.status_code}: {r.text[:120]}"
-        except Exception as e:                            # noqa: BLE001
+        except Exception as e:
             last = f"{type(e).__name__}: {str(e)[:120]}"
         print(f"    thu lai {t + 1} {ep}: {last}", flush=True)
         time.sleep(3 + 5 * t)
     raise RuntimeError(f"het luot thu: {ep} {body[:100]} ({last})")
 
 
+# thực hiện xử lý cho hàm dem
 def dem(ep, q):
     js = post(ep, q + "&limit(1)", headers=HS)
     return int(js["response"]["numFound"])
 
 
+# đọc và nạp dữ liệu cho phần lay amr
 def lay_amr():
     n = dem("genome_amr", Q_AMR)
     print(f"genome_amr numFound = {n}", flush=True)
     sel = "select(" + ",".join(F_AMR) + ")"
     offs = list(range(0, n, TRANG))
 
+    # thực hiện xử lý cho hàm trang
     def trang(off):
         js = post("genome_amr", f"{Q_AMR}&{sel}&sort(+id)&limit({TRANG},{off})")
         print(f"  trang {off}: {len(js)} dong", flush=True)
@@ -92,10 +81,12 @@ def lay_amr():
     return A, n
 
 
+# đọc và nạp dữ liệu cho phần lay genome
 def lay_genome(gids):
     sel = "select(" + ",".join(F_GEN) + ")"
     lo = [gids[i:i + 40] for i in range(0, len(gids), 40)]
 
+    # thực hiện xử lý cho hàm mot
     def mot(b):
         js = post("genome", f"in(genome_id,({','.join(b)}))&{sel}&limit(100)")
         return b, js
@@ -116,6 +107,7 @@ def lay_genome(gids):
     return G, thieu
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)

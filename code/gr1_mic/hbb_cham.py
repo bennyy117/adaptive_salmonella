@@ -1,4 +1,3 @@
-"""Cham 8 du doan chot truoc cua dot HBB (UniMIC-ESM2) + bang tong hop cat bo toan he thong."""
 import json
 import sys
 from pathlib import Path
@@ -14,6 +13,7 @@ HBA = ROOT / "results/mic_tauprior_panel_20270302"
 OUT = ROOT / "results/mic_unimic_final_20270303"
 
 
+# thực hiện xử lý cho hàm agg p1
 def agg_p1(df):
     rows = []
     for (sp, arm), g in df.groupby(["species", "arm"], sort=False):
@@ -30,6 +30,7 @@ def agg_p1(df):
     return pd.DataFrame(rows)
 
 
+# thực hiện xử lý cho hàm agg fs
 def agg_fs(df):
     rows = []
     for (sp, nl, meth), g in df.groupby(["species", "n_lab", "method"], sort=False):
@@ -45,6 +46,7 @@ def agg_fs(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -72,7 +74,6 @@ def main():
     print(t1[["species", "arm", "chac", "sot", "vme", "phu_cell", "rong_cell", "ll"]].to_string(
         index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # Combine complete few-shot curves across HAY + HAZ + HBA + HBB (IDENTICAL 5 splits!)
     haz_r = haz_p23[haz_p23.method.isin(["AdaptiveTransfer", "Scratch_ESM2_Decoupled"])].copy()
     haz_r["method"] = haz_r["method"].replace({
         "AdaptiveTransfer": "AdaptiveTransfer_NoTau",
@@ -90,7 +91,7 @@ def main():
         print(T2[T2.species == sp].sort_values(["n_lab", "method"]).to_string(
             index=False, float_format=lambda x: f"{x:.4f}"))
 
-    # === CHAM 8 DU DOAN HBB1..HBB8 ===
+    # thực hiện xử lý cho hàm f
     def _f(sp, nl, m):
         return T2[(T2.species == sp) & (T2.n_lab == nl) & (T2.method == m)].iloc[0]
 

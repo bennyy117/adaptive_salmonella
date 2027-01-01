@@ -1,13 +1,3 @@
-"""Chay toan bo dot HBE (chot truoc tai results/mic_q1_hbe_extensions_20270306/PREREGISTRATION_HBE.md):
-  Phan 1A: Mo rong mo-dun QRDR (gyrA/parC) + Porin (OmpF/OmpC) tren E. coli (6 thuoc) & K. pneumoniae (4 thuoc)
-           tai n_lab = 100 (dung 5 splits goc HAY/HBB/HBC/HBD): UniMIC_CDS vs UniMIC_QRDR_Porin vs GBDT_Fair+QRDR_Porin.
-  Phan 1B: Mo rong QRDR/Porin tren truot thoi gian thuc te (E. coli <=2012->2013-22; K. pneumo <=2010->2011-16).
-  Phan 2 : Mo rong WHO Priority-1 CRAB Acinetobacter baumannii len 6 khang sinh (imipenem, meropenem,
-           ceftazidime, tobramycin, amikacin, gentamicin; 600 bo gen, 3.170 MIC, 828 doc chinh xac, 30 cap).
-  Phan 3 : Bo vi khuan thu 3 — Pseudomonas aeruginosa (bo Pseudomonadales, 500 bo gen, 3.000 MIC, 1.490 doc chinh xac)
-           tren 6 khang sinh (meropenem, imipenem, ceftazidime, cefepime, amikacin, ciprofloxacin, 30 cap).
-  Phan 4 : Thong ke Bootstrap CI 95% (B=2.000) & Wilcoxon ghep cap hai phia tren toan bo cap thuoc-split.
-"""
 import sys
 import time
 import warnings
@@ -22,17 +12,17 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haz_chay as HAZ_RUN                               # noqa: E402
-import hba_chay as HBA_RUN                               # noqa: E402
-import hbb_chay as HBB_RUN                               # noqa: E402
-import hbc_chay as HBC_RUN                               # noqa: E402
-import hbd_chay as HBD_RUN                               # noqa: E402
+import chay_hc as H
+import hag_chay as HC
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import haz_chay as HAZ_RUN
+import hba_chay as HBA_RUN
+import hbb_chay as HBB_RUN
+import hbc_chay as HBC_RUN
+import hbd_chay as HBD_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -62,6 +52,7 @@ CLSI_PA6 = {
 }
 
 
+# tính khoảng tin cậy bootstrap 95 phần trăm và kiểm định wilcoxon ghép cặp
 def bootstrap_wilcoxon(a: np.ndarray, b: np.ndarray, n_boot: int = 2000, seed: int = 42):
     d = np.asarray(a, dtype=np.float64) - np.asarray(b, dtype=np.float64)
     d = d[np.isfinite(d)]
@@ -78,6 +69,7 @@ def bootstrap_wilcoxon(a: np.ndarray, b: np.ndarray, n_boot: int = 2000, seed: i
                 ci95_lo=lo, ci95_hi=hi, wilcoxon_p=p_val)
 
 
+# xây dựng ma trận nhị phân hiện diện protein cho danh sách bộ gen
 def build_protein_matrix(sp_dfs: list, gids_all: list, all_accs: list) -> pd.DataFrame:
     idx_map = {a: i for i, a in enumerate(all_accs)}
     g2r = {g: i for i, g in enumerate(gids_all)}
@@ -89,16 +81,17 @@ def build_protein_matrix(sp_dfs: list, gids_all: list, all_accs: list) -> pd.Dat
     return pd.DataFrame(X, index=gids_all, columns=all_accs)
 
 
+# tạo lưới mức nồng độ log2 mic tăng đều một bậc từ dữ liệu quan sát
 def make_grid_from_obs(t_vals: np.ndarray) -> np.ndarray:
     lo = float(np.floor(np.min(t_vals)))
     hi = float(np.ceil(np.max(t_vals))) + 1.0
     return np.arange(lo, hi + 0.5, 1.0, dtype=np.float64)
 
 
+# chạy chuyển giao thích nghi kèm khối đặc trưng bổ sung qrdr và porin
 def run_adaptive_with_extra(X_ad, X_te, X_ad_ex, X_te_ex, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                             muc, log2_S, log2_R, fo_sal, tr_sal_set, E_mat, is_core,
                             scheme="w_unweighted", seed=0):
-    """AdaptiveTransfer + SelfTau voi khoi dac trung bo sung (QRDR/Porin) gan thang vao dau tuyen tinh cong."""
     K_lv = len(muc)
     tp_pr, ltv = HBA_RUN.make_tau_prior("SelfTau", K_lv)
     A_sal_d, _, _ = HAZ_RUN.decouple_homology_operator(fo_sal["A"], fo_sal["tr_i"], is_core, False, fo_sal["inv_d"])
@@ -120,6 +113,7 @@ def run_adaptive_with_extra(X_ad, X_te, X_ad_ex, X_te_ex, j_ad, k_ad, kh_ad, j_t
     X_te_ft = np.hstack(blocks_te)
     n_sc = X_ad_s.shape[1]
 
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         bf, tf, _, _ = HBA_RUN.select_and_fit_adaptive_tau(
             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -139,11 +133,9 @@ def run_adaptive_with_extra(X_ad, X_te, X_ad_ex, X_te_ex, j_ad, k_ad, kh_ad, j_t
     return ev, bf
 
 
+# đánh giá hiệu năng và tính độ đo cho phần eval inspecies esm2 ordinal
 def eval_inspecies_esm2_ordinal(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                                 muc, log2_S, log2_R, E_mat, is_core, tau_mode: str, seed: int = 0):
-    """UniMIC-ESM2 tren khang sinh moi (khong co trong 7 thuoc Salmonella):
-       ESM-2 150M HomGraph (SelfCoreDecouple) + SelfTau (hoac NoTau) + 5-fold OOF Conformal.
-    """
     K_lv = len(muc)
     tp_pr, ltv = HBA_RUN.make_tau_prior(tau_mode, K_lv)
     act = np.flatnonzero(X_ad.sum(axis=0) > 0)
@@ -156,6 +148,7 @@ def eval_inspecies_esm2_ordinal(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te
     bp = np.zeros(P_dim, dtype=np.float64)
     lv = np.ones(P_dim, dtype=np.float64)
 
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         bf, tf = HBA_RUN.fit_ordinal_with_tau_prior(
             X_ad_h[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv,
@@ -178,6 +171,7 @@ def eval_inspecies_esm2_ordinal(X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te
     return ev, X_ad_h, X_te_h
 
 
+# chạy quy trình thực nghiệm cho phần run new order benchmark
 def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dict,
                             X669_df: pd.DataFrame, E150_669: np.ndarray,
                             sal_notau: dict, acc_meta_map: dict, seeds=(0, 1, 2, 3, 4)):
@@ -240,7 +234,6 @@ def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dic
 
             fb_d1 = np.array([0.5]); fb_d2 = np.array([0.5]); fb_et = np.array([0.0]); fb_P = np.full((1, K_lv), 1.0 / K_lv)
 
-            # 1. UniMIC_SelfTau & NoTau
             if has_sal:
                 for m_nm, t_mode in [("UniMIC_SelfTau", "SelfTau"), ("NoTau", "NoTau")]:
                     tp_pr, ltv = HBA_RUN.make_tau_prior(t_mode, K_lv)
@@ -256,6 +249,7 @@ def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dic
                         X_ad_ft, X_te_ft = X_ad_s, X_te_s
                     n_sc = X_ad_s.shape[1]
 
+                    # thực hiện xử lý cho hàm fp ad
                     def _fp_ad(tri, vai):
                         bf, tf, _, _ = HBA_RUN.select_and_fit_adaptive_tau(
                             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -287,7 +281,7 @@ def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dic
                                  n_R=ev_nt["n_R"], ll=ev_nt["ll"], ea=ev_nt["ea"], vme=ev_nt["n_sot"]/max(ev_nt["n_R"],1),
                                  phu=ev_nt["phu"], rong=ev_nt["rong"], auroc=ev_nt["auroc"], f1=ev_nt["f1"]))
 
-            # 2. Scratch_LinRaw
+            # thực hiện xử lý cho hàm fp lr
             def _fp_lr(tri, vai):
                 bl, tl = HAU_RUN.fit_linear_ordinal(X_ad_r[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv, lam=1.0)
                 et = X_ad_r[vai] @ bl
@@ -301,7 +295,6 @@ def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dic
                              n_R=ev_lr["n_R"], ll=ev_lr["ll"], ea=ev_lr["ea"], vme=ev_lr["n_sot"]/max(ev_lr["n_R"],1),
                              phu=ev_lr["phu"], rong=ev_lr["rong"], auroc=auc_lr, f1=f1_lr))
 
-            # 3. Fair unweighted community ML baselines (GBDT_Fair, RF_Fair, GBDT_on_ESM2_HomGraph)
             for m_nm, k_ml, Xa, Xt in [
                 ("GBDT_Fair", "GBDT", X_ad_r, X_te_r),
                 ("RF_Fair", "RF", X_ad_r, X_te_r),
@@ -319,11 +312,11 @@ def run_new_order_benchmark(tag: str, M_sp: pd.DataFrame, drugs: list, clsi: dic
     return pd.DataFrame(rows), pd.DataFrame(core_rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === 0. NAP TOAN BO DU LIEU 5 CHI, 3 BO (669 PROTEINS) ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -364,13 +357,9 @@ def main():
     gids_all = sorted(set(sal_gids) | set(M_cg.genome_id.unique()) | set(M_ab6.genome_id.unique()) | set(M_pa6.genome_id.unique()))
     X669_df = build_protein_matrix([sp_sal, sp_cg, sp_ab_old, sp_ab6, sp_pa6], gids_all, all_669_accs)
 
-    # Fit Salmonella source models once (exact same grids & weights via HBB_RUN)
     sal_notau, drug_grids, _ = HBB_RUN.fit_sal_cohort_models(lab, X669_df, E150_669, list(HD.BAY), use_selftau=False)
     print(f"Fitted Salmonella source priors for 7 drugs ({time.time() - t_all:.1f}s)", flush=True)
 
-    # =========================================================================
-    # PHAN 1A: QRDR/PORIN MODULAR EXTENSION ON E. COLI & K. PNEUMONIAE @100
-    # =========================================================================
     print("\n=== PHAN 1A: Modular QRDR/Porin Extension on E. coli (6 drugs) & K. pneumoniae (4 drugs) @100 ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -414,7 +403,6 @@ def main():
                 X_ad, X_qp_ad = X_all[ad_idx], X_qp_all[ad_idx]
                 j_ad, k_ad, kh_ad = j_all[ad_idx], k_all[ad_idx], kh_all[ad_idx]
 
-                # 1. UniMIC CDS-only vs UniMIC + QRDR/Porin
                 for m_nm, ex_a, ex_t in [
                     ("UniMIC_CDS_Only", None, None),
                     ("UniMIC_QRDR_Porin", X_qp_ad, X_qp_te),
@@ -430,7 +418,6 @@ def main():
                         auroc=ev["auroc"], f1=ev["f1"],
                     ))
 
-                # 2. Fair GBDT + QRDR/Porin & RF_Fair + QRDR/Porin
                 act_cols = np.flatnonzero(X_ad.sum(axis=0) > 0)
                 Xa_gb = np.hstack([X_ad[:, act_cols], X_qp_ad])
                 Xt_gb = np.hstack([X_te[:, act_cols], X_qp_te])
@@ -448,9 +435,6 @@ def main():
     df_p1a = pd.DataFrame(p1a_rows)
     df_p1a.to_csv(OUT / "hbe_p1a_qrdr_porin_fewshot.csv", index=False)
 
-    # =========================================================================
-    # PHAN 1B: QRDR/PORIN ON PROSPECTIVE TEMPORAL SHIFT (E. coli & K. pneumoniae)
-    # =========================================================================
     print("\n=== PHAN 1B: QRDR/Porin on Prospective Temporal Shift ===", flush=True)
     temp_specs = [
         ("E_coli", 2012, ["cefoxitin", "chloramphenicol", "ciprofloxacin", "gentamicin", "nalidixic acid"]),
@@ -498,27 +482,17 @@ def main():
     df_p1b = pd.DataFrame(p1b_rows)
     df_p1b.to_csv(OUT / "hbe_p1b_qrdr_porin_temporal.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2: EXPANDED 6-DRUG WHO PRIORITY-1 CRAB A. BAUMANNII (30 DRUG-SEEDS)
-    # =========================================================================
     df_ab6, core_ab6 = run_new_order_benchmark(
         "abau6", M_ab6, list(CLSI_AB6.keys()), CLSI_AB6, X669_df, E150_669, sal_notau, acc_meta_map, seeds)
     df_ab6.to_csv(OUT / "hbe_p2_abau6_crab.csv", index=False)
 
-    # =========================================================================
-    # PHAN 3: 3RD BACTERIAL ORDER — P. AERUGINOSA 6 DRUGS (30 DRUG-SEEDS)
-    # =========================================================================
     df_pa6, core_pa6 = run_new_order_benchmark(
         "paer6", M_pa6, list(CLSI_PA6.keys()), CLSI_PA6, X669_df, E150_669, sal_notau, acc_meta_map, seeds)
     df_pa6.to_csv(OUT / "hbe_p3_paer6_order3.csv", index=False)
 
     pd.concat([core_ab6, core_pa6], ignore_index=True).to_csv(OUT / "hbe_selfcore_new_orders.csv", index=False)
 
-    # =========================================================================
-    # PHAN 4: BOOTSTRAP 95% CIs & TWO-SIDED PAIRED WILCOXON TESTS
-    # =========================================================================
     stat_rows = []
-    # P1A QRDR/Porin vs CDS-only & GBDT_Fair_QRDR_Porin
     for sp_nm in ["E_coli", "K_pneumoniae"]:
         s = df_p1a[df_p1a.species == sp_nm]
         u_q = s[s.method == "UniMIC_QRDR_Porin"].set_index(["thuoc", "seed"])["ll"]
@@ -528,7 +502,6 @@ def main():
             st = bootstrap_wilcoxon(u_q.loc[idx].values, b_s.loc[idx].values)
             stat_rows.append(dict(benchmark=f"QRDR_{sp_nm}_LL", baseline=base, **st))
 
-    # P2 Abau6 & P3 Paer6 (30 pairs each!)
     for tag, df_ord in [("Abau6_CRAB_LL", df_ab6), ("Paer6_Order3_LL", df_pa6)]:
         u_s = df_ord[df_ord.method == "UniMIC_SelfTau"].set_index(["thuoc", "seed"])["ll"]
         for base in ["NoTau", "Scratch_LinRaw", "GBDT_Fair", "RF_Fair", "GBDT_on_ESM2_HomGraph"]:

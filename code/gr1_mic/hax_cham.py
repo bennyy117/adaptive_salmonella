@@ -1,4 +1,3 @@
-"""Cham 10 du doan chot truoc cua dot HAX theo dung PREREGISTRATION_HAX.md + phan tang xuyen quoc gia/lab."""
 import json
 import sys
 from pathlib import Path
@@ -10,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results/mic_cross_genus_20270227"
 
 
+# thực hiện xử lý cho hàm agg species
 def agg_species(df):
     rows = []
     for (sp, mod, sch), g in df.groupby(["species", "model", "scheme"], sort=False):
@@ -30,6 +30,7 @@ def agg_species(df):
     return pd.DataFrame(rows)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     pd.set_option("display.width", 260)
@@ -94,8 +95,8 @@ def main():
     for item in nb:
         print(f"  {item['source_id']} ({item['ky_hieu'] or item['product'][:26]}, ec={item['n_ecoli']}, kp={item['n_kpneumo']}): {item['top_sal_neighbors_150m']}")
 
-    # === CHAM 10 DU DOAN CHOT TRUOC HAX1..HAX10 ===
     zs_m = zs.set_index("arm")["zs_new183_auc"].to_dict()
+    # thực hiện xử lý cho hàm sp
     def _sp(sp_tag, mod, sch):
         return t_sp[(t_sp.species == sp_tag) & (t_sp.model == mod) & (t_sp.scheme == sch)].iloc[0]
 
@@ -110,7 +111,7 @@ def main():
     kp_km = _sp("K_pneumoniae", "Kmer3_HomGraph", "w_prog_ess")
     kp_a = _sp("K_pneumoniae", "HAT_A", "w_prog_ess")
 
-    # Per-drug helpers
+    # thực hiện xử lý cho hàm cell
     def _cell(sp_tag, ab, mod, sch):
         return bat[(bat.species == sp_tag) & (bat.thuoc == ab) & (bat.model == mod) & (bat.scheme == sch)].iloc[0]
 
@@ -120,14 +121,12 @@ def main():
     ec_fox_lin = _cell("E_coli", "cefoxitin", "Lin179_Raw", "w_prog_ess")
     kp_gen_150 = _cell("K_pneumoniae", "gentamicin", "ESM2_150M_t85", "w_prog_ess")
 
-    # Combined 10 coverage cells for ESM2_150M_t85 w_prog_ess vs w_unweighted
     b150_pe = bat[(bat.model == "ESM2_150M_t85") & (bat.scheme == "w_prog_ess")]
     b150_un = bat[(bat.model == "ESM2_150M_t85") & (bat.scheme == "w_unweighted")]
     cov10_pe = float(b150_pe[b150_pe.n_cx >= 20].phu_mean.mean())
     cov10_un = float(b150_un[b150_un.n_cx >= 20].phu_mean.mean())
     kish12_med = float(b150_pe.kish.median())
 
-    # E. coli US vs Non-US VME
     ec_g = g150[g150.species == "E_coli"]
     us_d = ec_g[ec_g.is_us == "USA"]
     nus_d = ec_g[ec_g.is_us == "Non-USA"]

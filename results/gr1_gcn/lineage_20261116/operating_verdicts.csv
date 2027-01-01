@@ -1,9 +1,0 @@
-scheme,config,drugs_with_more_true_positives,drugs_with_lower_f1,total_tp,total_tp_baseline,total_fp,total_fp_baseline,auroc_identical_to_baseline,passes_rule_43
-L150v,C1_prevalence,5,3,571,529,147,10,True,False
-L150v,C2_tuned,2,1,542,529,13,10,True,False
-L150v,C3_platt,2,2,542,529,13,10,False,False
-L150v,C4_isotonic,2,2,539,529,13,10,False,False
-R150,C1_prevalence,4,5,566,556,101,10,True,False
-R150,C2_tuned,0,2,556,556,13,10,True,False
-R150,C3_platt,3,2,563,556,19,10,False,False
-R150,C4_isotonic,3,2,560,556,25,10,False,False

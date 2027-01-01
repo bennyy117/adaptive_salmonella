@@ -1,4 +1,0 @@
-00:31:36 590.15405 luot SRR4019217: bat dau lan 1
-01:02:13 590.15405: xong, 539958 doc dung, chuan mdsAB 0.0862
-01:02:13 590.16351: da co
-01:02:13 XONG

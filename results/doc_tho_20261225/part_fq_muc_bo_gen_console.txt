@@ -1,3 +1,0 @@
-bo gen bao nham noi bo co gene duoi mot ban sao: 3 tren 7 | bo gen goi dung noi bo: 3 tren 40 | Fisher mot phia p 0.0348
-o goi dung duoi mot ban sao theo bo gen: {'GCA_005482435.1_PDT000447591.1': 1, 'GCA_008485865.1_PDT000210808.2': 2, 'GCA_011623685.1_PDT000624713.1': 6}
-o duoi mot ban sao theo loai va cohort, so bo gen: {('bao nham', 'ngoai'): 3, ('bao nham', 'noi'): 3, ('goi dung', 'ngoai'): 1, ('goi dung', 'noi'): 3}

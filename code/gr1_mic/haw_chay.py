@@ -1,12 +1,3 @@
-"""Chay toan bo dot HAW (chot truoc tai results/mic_prog_scale_20270226/PREREGISTRATION_HAW.md):
-  Phan 1: Prognostic-Score & ESS-Floor Weighted Conformal (w_unweighted, w_raw, w_raw_ess, w_prog, w_prog_ess)
-          tren HAT_A (30 ho), HAT_B (67 allele), ESM2_HomGraph_179 (35M), va ghep giao khong danh muc
-          ESM2_HomGraph ∩ ESM2_ResCrossAttn!
-  Phan 2: Dinh luat ty le ESM-2 (8M -> 35M -> 150M + ShufSeq) tren HomGraph_179 (tau=0.85 & tau_null)
-          va Zero-Shot 48 protein moi (ESM2_Mean_ChemBERTa).
-  Phan 3: Chuyen giao cheo ho nghiem ngat Leave-One-Family-Out (LOFO, 5 ho khang bi an hoan toan).
-  Phan 4: Kiem toan da hat giong (seeds = {42, 7, 123}) cho do giau chu y tui xuc tac blaCMY-2.
-"""
 import json
 import sys
 import time
@@ -19,21 +10,21 @@ from sklearn.metrics import roc_auc_score
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import bo_du_doan_mic as BD                              # noqa: E402
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hat_chay as HAT_RUN                               # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_chay as HAV_RUN                               # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import mo_hinh_thu_tu as TT                              # noqa: E402
+import bo_du_doan_mic as BD
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hat_chay as HAT_RUN
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_chay as HAV_RUN
+import hav_models as HM
+import haw_conformal as HWC
+import mo_hinh_thu_tu as TT
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAV = ROOT / "results/mic_esm2_homgraph_20270225"
@@ -44,15 +35,14 @@ OUT = ROOT / "results/mic_prog_scale_20270226"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === CONG G0b: KIEM CHIA DOI ESS ===
     g0b = HWC.check_g0b_ess()
     print(f"[G0b ESS] PASS: err={g0b['err']:.2e} ratio_err={g0b['ratio_err']:.2e}", flush=True)
 
-    # === NAP DU LIEU ===
     meta = pd.read_csv(HAU / "ndaro_179_meta.csv")
     seqs = HAU_RUN.read_fasta(HAU / "ndaro_179_proteins.fasta")
     smi_df = pd.read_csv(HAU / "drug_smiles.csv")
@@ -107,9 +97,9 @@ def main():
         drug_grids[ab] = muc
         coh_by_drug[ab] = (g, muc, j, kind, khang)
 
-    # Helper: fit linear ordinal model with cross-lineage scores for any static matrix OR ESM2-HomGraph
+    # huấn luyện và khớp tham số mô hình cho phần fit homgraph cl
     def fit_homgraph_cl(E_mat, E_shuf_for_null, tau, X_tr_179, j_tr, k_tr, kh_tr, sv_tr, K_lv, use_pca_raw=True):
-        """Fit cross-lineage conformal scores + full model for ESM2_HomGraph (with tau fixed or 'auto_null')."""
+        # thực hiện xử lý cho hàm xform
         def _xform(Xtr_sub, Xev_list):
             tr_i = np.flatnonzero(Xtr_sub.sum(axis=0) > 0)
             t_use = HWC.auto_null_threshold(E_shuf_for_null, tr_i, q=0.995) if tau == "auto_null" else float(tau)
@@ -150,8 +140,8 @@ def main():
                     eta_hc=eta_hc, P_hc=P_hc, Xhc_pca=Xhc_pca, pca_params=pca_params,
                     n_edges=n_edges, tau_used=tau_used, xform=_xform)
 
+    # huấn luyện và khớp tham số mô hình cho phần fit static bo
     def fit_static_bo(X_mat, g_df, ab):
-        """Fit exact BoDuDoanMIC (matching HAT_A / HAT_B bit-for-bit!) and return full P_hc, eta_hc."""
         kind = HC.kieu(g_df.sign.values)
         khang = HH.nhan_khang(g_df.t.values, kind, H.CLSI[ab][1], "kiem_duyet").astype(int)
         m = BD.BoDuDoanMIC(alpha=HC.ALPHA, can_bang=True, cheo_dong=True, trong_so=True)
@@ -160,13 +150,9 @@ def main():
         _, _, P_hc = TT.predict_grid(m.theta_, m.beta_, m.X_hc_, m.muc_)
         return m, eta_hc, P_hc
 
-    # =========================================================================
-    # PHAN 1: PROGNOSTIC-SCORE & ESS-STABILIZED WEIGHTED CONFORMAL (5 SCHEMES x 3 MODELS)
-    # =========================================================================
     print("\n=== PHAN 1: Prognostic-Score & ESS-Floor Weighted Conformal (HAT_A, HAT_B, ESM2_HomGraph_179) ===", flush=True)
     schemes = ["w_unweighted", "w_raw", "w_raw_ess", "w_prog", "w_prog_ess"]
     p1_ext_rows, p1_ctrl_rows, p1_loso_rows = [], [], []
-    # Store per-genome calls for ESM2_HomGraph_179 (w30 & w_prog_ess) to intersect with ESM2_ResCrossAttn in HAW5
     hom_moi_calls = {}
 
     for ab in drugs:
@@ -181,7 +167,6 @@ def main():
         sv_all = g.serovar.values
         mang_all = alB.loc[g.genome_id, ma].values.astype(int)
 
-        # Full fits on 8-serovar cohort -> 10 unseen serovars + 3 control serovars
         mA, eta_hc_A, P_hc_A = fit_static_bo(Xtr_A, g, ab)
         mB, eta_hc_B, P_hc_B = fit_static_bo(Xtr_B, g, ab)
         fH = fit_homgraph_cl(E35_r, E35_s, 0.85, Xtr_179, j_all, kind_all, khang_all, sv_all, K_lv, use_pca_raw=True)
@@ -200,13 +185,10 @@ def main():
                 Xte_B = FB.loc[gids].values
                 Xte_179 = X179_df.loc[gids].values
 
-                # A predictions
                 eta_te_A = Xte_A @ mA.beta_
                 P_te_A = mA._xac_suat(Xte_A)
-                # B predictions
                 eta_te_B = Xte_B @ mB.beta_
                 P_te_B = mB._xac_suat(Xte_B)
-                # ESM2_HomGraph_179 predictions
                 _, [Xte_h], _, _ = fH["xform"](Xtr_179, [Xte_179])
                 eta_te_H = Xte_h @ fH["beta"]
                 P_te_H = HCA.predict_probs_from_eta(eta_te_H, fH["tp"], K_lv)
@@ -235,7 +217,6 @@ def main():
                         if tap_name == "moi" and mname == "ESM2_Hom179" and sch == "w_prog_ess":
                             hom_moi_calls[("w_prog_ess", ab, sv)] = (gids, kh_te, mg_te, ev["chac"])
 
-                # Also compute ESM2_Hom179 with w30 (for exact G0a match against HAV & HAW5 conjunction)
                 ev_w30 = HWC.eval_scheme_batch(
                     P_te_H, eta_te_H, muc, log2_S, j_te, kind_te, kh_te, mg_te,
                     fH["diem1"], fH["diem2"], Xhc_H30, Xte_A, fH["P_hc"], fH["eta_hc"],
@@ -252,7 +233,6 @@ def main():
                 if tap_name == "moi":
                     hom_moi_calls[("w30", ab, sv)] = (gids, kh_te, mg_te, ev_w30["chac"])
 
-        # Cohort LOSO for w_raw, w_prog, w_prog_ess, w_unweighted on HAT_A, HAT_B, ESM2_Hom179
         for sv in serovars:
             te_m = (sv_all == sv)
             tr_g = g[~te_m].reset_index(drop=True)
@@ -299,13 +279,11 @@ def main():
     pd.DataFrame(p1_ctrl_rows).to_csv(OUT / "haw_p1_ctrl3.csv", index=False)
     pd.DataFrame(p1_loso_rows).to_csv(OUT / "haw_p1_loso.csv", index=False)
 
-    # =========================================================================
-    # PHAN 1B + PHAN 4: ESM2_ResCrossAttn (CONJUNCTION HAW5 + 3-SEED AUDIT HAW10)
-    # =========================================================================
     print("\n=== PHAN 1B & 4: ESM2_ResCrossAttn (Conjunction HAW5 + 3-Seed Audit HAW10) ===", flush=True)
     all_drug_names = smi_df.drug.tolist()
     U_tok_list_7 = HAV_RUN.fit_drug_token_pca(chem_toks_22, all_drug_names, drugs, n_comp=12)
 
+    # xây dựng và tạo dữ liệu cho phần make p1 ds
     def make_p1_ds(hold_serovar=None):
         ds_tr, ds_te = [], []
         for ab in drugs:
@@ -321,8 +299,7 @@ def main():
                               khang=khang[m_te], K_levels=K_lv, gids=g.genome_id.values[m_te]))
         return ds_tr, ds_te
 
-    # Fit 8 LOSO folds for seed=42 to get exact cross-lineage calibration scores for ESM2_ResCrossAttn
-    cal_ca = {ab: ([], [], [], []) for ab in drugs}  # sc1, sc2, Xhc_30, ihc_gids
+    cal_ca = {ab: ([], [], [], []) for ab in drugs}
     for sv in serovars:
         t0 = time.time()
         ds_tr, ds_te = make_p1_ds(hold_serovar=sv)
@@ -344,7 +321,6 @@ def main():
                 cal_ca[ab][3].append(te["gids"][cx])
         print(f"  [ResCA LOSO s42] hold={sv:14s} ({time.time() - t0:.1f}s)", flush=True)
 
-    # Full-cohort fits for 3 independent seeds: 42, 7, 123 (Part 4 audit + seed=42 conjunction!)
     ds_full, _ = make_p1_ds(hold_serovar=None)
     H_real_full = HAV_RUN.fit_residue_pca_proj(esm_res_real, accs, tr_prots_99_accs, n_comp=32)
     cmy_acc = "WP_000976514.1"
@@ -362,7 +338,6 @@ def main():
         t0 = time.time()
         mod = HM.MultiDrugResCrossAttnOrdinal(12, 32, 12, 1.0, sd).fit(U_tok_list_7, H_real_full, ds_full, maxiter=250)
         S = mod.score_pairs(U_tok_list_7, H_real_full)
-        # Zero-shot 48 & all-179 AUROC
         y_zs, s_zs, y_hom, s_hom, y_nov, s_nov = [], [], [], [], [], []
         per_d = []
         for d_i, ab in enumerate(drugs):
@@ -377,7 +352,6 @@ def main():
                     y_hom.append(yc); s_hom.append(S[d_i, p_i])
                 if p_i in unseen_nov_idx or yc == 0:
                     y_nov.append(yc); s_nov.append(S[d_i, p_i])
-        # blaCMY-2 enrichment for amox-clav and cefoxitin
         enr_map, top10_map = {}, {}
         for ab_c in ["amoxicillin/clavulanic acid", "cefoxitin"]:
             d_i = drugs.index(ab_c)
@@ -399,7 +373,6 @@ def main():
         print(f"  [ResCA FULL seed={sd:3d}] ZS48={seed_audit_rows[-1]['zs_all48']:.4f} "
               f"cmy_aug={enr_map['amoxicillin/clavulanic acid']:.3f}x cmy_cef={enr_map['cefoxitin']:.3f}x ({time.time()-t0:.1f}s)", flush=True)
 
-        # For seed=42, evaluate Ext10 under w30 AND w_prog_ess and compute catalog-free conjunction with ESM2_Hom179!
         if sd == 42:
             for d_i, ab in enumerate(drugs):
                 ma = HA.MA[ab]
@@ -446,11 +419,7 @@ def main():
     pd.DataFrame(seed_audit_rows).to_csv(OUT / "haw_p4_seed_audit.csv", index=False)
     pd.DataFrame(conj_rows).to_csv(OUT / "haw_p1b_conjunction.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2: DINH LUAT TY LE ESM-2 (8M -> 35M -> 150M + ShufSeq + tau_null)
-    # =========================================================================
     print("\n=== PHAN 2: Dinh luat ty le ESM-2 (8M -> 35M -> 150M) ===", flush=True)
-    # 2A. Zero-shot 48 unseen proteins with ESM2_Mean_ChemBERTa across 8M, 35M, 150M (+ ShufSeq)
     U_drug_all22, _, _, _ = HAV_RUN.fit_pca_proj(chem_mean_22, chem_mean_22, n_comp=12)
     study_drug_idx = [all_drug_names.index(ab) for ab in drugs]
     U_drug_7 = U_drug_all22[study_drug_idx]
@@ -489,7 +458,6 @@ def main():
               f"all179={p2_zs_rows[-1]['all179_mean_drug_auc']:.4f}", flush=True)
     pd.DataFrame(p2_zs_rows).to_csv(OUT / "haw_p2_zeroshot_scale.csv", index=False)
 
-    # 2B. HomGraph_179 scaling across 8M, 35M, 150M (tau=0.85 & auto tau_null) + ShufSeq controls (w30 & w_prog_ess)
     scale_specs = [
         ("ESM2_8M_t85", E8_r, E8_s, 0.85),
         ("ESM2_8M_tnull", E8_r, E8_s, "auto_null"),
@@ -517,7 +485,6 @@ def main():
         for sname, E_mat, E_sh_null, tau_spec in scale_specs:
             fH = fit_homgraph_cl(E_mat, E_sh_null, tau_spec, Xtr_179, j_all, kind_all, khang_all, sv_all, K_lv, use_pca_raw=False)
             Xhc_30 = Xtr_A[fH["ihc_all"]]
-            # Single-gene dilution check for floR & sul2
             if ab in ("chloramphenicol", "sulfisoxazole"):
                 pi = idx_flor179 if ab == "chloramphenicol" else idx_sul2179
                 x0 = np.zeros((1, 179)); x1 = np.zeros((1, 179)); x1[0, pi] = 1.0
@@ -557,11 +524,7 @@ def main():
     pd.DataFrame(p2_hom_ext_rows).to_csv(OUT / "haw_p2_hom_scale_ext10.csv", index=False)
     pd.DataFrame(p2_hom_dil_rows).to_csv(OUT / "haw_p2_hom_scale_dilution.csv", index=False)
 
-    # =========================================================================
-    # PHAN 3: LEAVE-ONE-FAMILY-OUT (LOFO) STRICT CROSS-FAMILY TRANSFER (5 FAMILIES)
-    # =========================================================================
     print("\n=== PHAN 3: Leave-One-Family-Out (LOFO, 5 ho khang bi an hoan toan) ===", flush=True)
-    # Identify all protein indices belonging to each of the 5 held-out families
     lofo_cases = [
         ("cmlA_from_floR", "chloramphenicol",
          meta[meta["product"].fillna("").str.contains("CmlA", case=False)].source_id.tolist(),
@@ -591,7 +554,6 @@ def main():
         Xtr = X179_df.loc[g.genome_id].values.copy()
         hold_idx = [accs.index(a) for a in hold_accs if a in accs]
         probe_idx = accs.index(probe_acc)
-        # Strictly remove ALL genomes carrying the held-out family from training (AND zero out those columns!)
         has_hold = Xtr[:, hold_idx].sum(axis=1) > 0
         keep = ~has_hold
         X_sub = Xtr[keep].copy()

@@ -1,4 +1,0 @@
-dem 35: 8 du doan, 7 phep thu that, 1 truot, tin tb 57.1, truot ky vong 3.0
-dem 2 toi 35: 625 du doan da cham, 66 khong phai phep thu, 559 phep thu that, 176 truot
-verify: 989 phep kiem ok, 0 sai
-bo gen nhom A ngoai lo 2015 va 2016: [{'specimen_id': '2019AM-3554', 'do_tre': '0', 'mau_cho_trong_2_so': '2019AM-3555', 'thuoc_bo_sot': 'AMP AUG AXO CHL FIS FOX TET'}]

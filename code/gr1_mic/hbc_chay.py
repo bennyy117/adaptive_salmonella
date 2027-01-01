@@ -1,12 +1,3 @@
-"""Chay toan bo dot HBC (chot truoc tai results/mic_q1_reviewer_proof_20270304/PREREGISTRATION_HBC.md):
-  Phan 1A: Doi chung ML cong dong (GBDT_Ordinal, RF_Ordinal, MLP_Ordinal, GBDT_Kmer3)
-           vs UniMIC-ESM2 tren 10 serovar Salmonella moi (14.683 MIC) + nhom >= 2013 (Phan 3A).
-  Phan 1B: Doi chung ML cong dong vs UniMIC-ESM2 tren E. coli (6 thuoc) & K. pneumoniae (4 thuoc)
-           tai n_lab in {50, 100} (dung 5 splits HAY/HAZ/HBA/HBB), kem AUROC & F1 nhi phan S/R.
-  Phan 2 : Kiem dinh xuyen bo (Cross-Order) WHO Priority-1 Acinetobacter baumannii (taxon 470,
-           500 bo gen, 1.000 MIC pha loang, 130 protein moi): zero-shot GEN + few-shot n=20, 50, 100.
-  Phan 3 : Kiem dinh truot thoi gian thuc te (E. coli <=2012 -> 2013-2022; K. pneumo <=2010 -> 2011-2016).
-"""
 import json
 import sys
 import time
@@ -25,21 +16,21 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
-import haw_conformal as HWC                              # noqa: E402
-import hax_chay as HAX_RUN                               # noqa: E402
-import haz_chay as HAZ_RUN                               # noqa: E402
-import hba_chay as HBA_RUN                               # noqa: E402
-import hbb_chay as HBB_RUN                               # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hav_models as HM
+import haw_conformal as HWC
+import hax_chay as HAX_RUN
+import haz_chay as HAZ_RUN
+import hba_chay as HBA_RUN
+import hbb_chay as HBB_RUN
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAW = ROOT / "results/mic_prog_scale_20270226"
@@ -51,10 +42,7 @@ OUT = ROOT / "results/mic_q1_reviewer_proof_20270304"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
-# =============================================================================
-# 1. CUMULATIVE CENSORED-ORDINAL ML BASELINES (GBDT, RF, MLP) + S/R METRICS
-# =============================================================================
-
+# tính các chỉ số phân loại nhạy kháng gồm auroc và f1
 def compute_sr_metrics(P_te: np.ndarray, muc: np.ndarray, log2_R: float, kh_te: np.ndarray):
     mask_r = muc >= log2_R - 1e-9
     if mask_r.any():
@@ -70,20 +58,14 @@ def compute_sr_metrics(P_te: np.ndarray, muc: np.ndarray, log2_R: float, kh_te: 
     return auroc, f1, p_R
 
 
+# to hop k-1 bo phan loai nhi phan uoc luong p(y > m) tren dung tap quan sat tuong thich kiem duyet
 def fit_predict_ml_ordinal(kind_ml: str, X_tr: np.ndarray, j_tr: np.ndarray, k_tr: np.ndarray,
                            K_lv: int, X_te: np.ndarray, seed: int = 0):
-    """To hop K-1 bo phan loai nhi phan uoc luong P(Y > m) tren dung tap quan sat tuong thich
-       kiem duyet trai/phai tai nguong m, ep don dieu tich luy & chuan hoa (G0b: P >= 1e-6, sum=1).
-    """
     n_th = K_lv - 1
     N_te = len(X_te)
     S_raw = np.zeros((N_te, n_th), dtype=np.float64)
 
     for m in range(n_th):
-        # Compatible observations at cutpoint m:
-        # exact (k==0): known (y=1 if j>m else 0)
-        # left-censored (k==1, Y<=j): known y=0 if j<=m
-        # right-censored (k==2, Y>j): known y=1 if j>=m
         known = (k_tr == 0) | ((k_tr == 1) & (j_tr <= m)) | ((k_tr == 2) & (j_tr >= m))
         if not known.any():
             S_raw[:, m] = (m + 1.0) / K_lv
@@ -120,7 +102,6 @@ def fit_predict_ml_ordinal(kind_ml: str, X_tr: np.ndarray, j_tr: np.ndarray, k_t
         p_gt = clf.predict_proba(X_te)[:, 1]
         S_raw[:, m] = np.clip(1.0 - p_gt, 1e-5, 1.0 - 1e-5)
 
-    # Enforce monotonic cumulative CDF S_0 <= S_1 <= ... <= S_{K-2}
     S = np.maximum.accumulate(S_raw, axis=1)
     P = np.empty((N_te, K_lv), dtype=np.float64)
     P[:, 0] = S[:, 0]
@@ -134,9 +115,9 @@ def fit_predict_ml_ordinal(kind_ml: str, X_tr: np.ndarray, j_tr: np.ndarray, k_t
     return eta, P
 
 
+# dac trung 3-mer chuoi protein nen truncatedsvd fit thuan tren xtrbin (0% ro ri g0c!)
 def build_kmer3_genome_features(fasta_path: Path, accs: list, X_tr_bin: np.ndarray, X_te_bin: np.ndarray,
                                 n_comp: int = 48):
-    """Dac trung 3-mer chuoi protein nen TruncatedSVD fit THUAN tren X_tr_bin (0% ro ri G0c!)."""
     seqs = {}
     cur, buf = None, []
     for ln in fasta_path.read_text(encoding="utf-8").splitlines():
@@ -168,7 +149,6 @@ def build_kmer3_genome_features(fasta_path: Path, accs: list, X_tr_bin: np.ndarr
             if idx is not None:
                 M_p[r, idx] += 1.0
         M_p[r] /= L
-    # Pool per genome by sum of present protein 3-mer profiles, then SVD strictly on training genomes!
     G_tr = X_tr_bin.astype(np.float32) @ M_p
     G_te = X_te_bin.astype(np.float32) @ M_p
     k_c = min(n_comp, G_tr.shape[1] - 1, G_tr.shape[0] - 1)
@@ -176,10 +156,12 @@ def build_kmer3_genome_features(fasta_path: Path, accs: list, X_tr_bin: np.ndarr
     return svd.fit_transform(G_tr), svd.transform(G_te)
 
 
+# đánh giá hiệu năng và tính độ đo cho phần eval ml fewshot
 def eval_ml_fewshot(kind_ml, X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
                     muc, log2_S, log2_R, fb_d1, fb_d2, fb_eta, fb_P,
                     scheme="w_unweighted", seed=0):
     K_lv = len(muc)
+    # huấn luyện trên tập con và trả về điểm rủi ro cùng xác suất kiểm định
     def _fp(tri, vai):
         return fit_predict_ml_ordinal(kind_ml, X_ad[tri], j_ad[tri], k_ad[tri], K_lv, X_ad[vai], seed=seed + len(tri))
     d1, d2, et_hc, P_hc = HBA_RUN.oof_conformal_bundle_safe(
@@ -192,6 +174,7 @@ def eval_ml_fewshot(kind_ml, X_ad, X_te, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
     return ev
 
 
+# xây dựng và tạo dữ liệu cho phần build 492 protein matrix
 def build_492_protein_matrix(sp_sal, sp_cg, sp_ab, gids_all, all_492_accs):
     idx_map = {a: i for i, a in enumerate(all_492_accs)}
     g2r = {g: i for i, g in enumerate(gids_all)}
@@ -203,11 +186,11 @@ def build_492_protein_matrix(sp_sal, sp_cg, sp_ab, gids_all, all_492_accs):
     return pd.DataFrame(X, index=gids_all, columns=all_492_accs)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === NAP TOAN BO DU LIEU 4 CHI (492 PROTEINS) ===
     lab, _ = HC.huan_luyen(None)
     lab["genome_id"] = lab.genome_id.astype(str)
     sal_gids = sorted(lab.genome_id.unique())
@@ -243,19 +226,14 @@ def main():
     X492_df = build_492_protein_matrix(sp_sal, sp_cg, sp_ab, gids_all, all_492_accs)
     drugs = list(HD.BAY)
 
-    # Fit Salmonella cohort models (NoTau for transfer prior compat with HBB + SelfTau for UniMIC ZeroShot)
     sal_notau, drug_grids, coh_by_drug = HBB_RUN.fit_sal_cohort_models(lab, X492_df, E150_492, drugs, use_selftau=False)
     sal_selftau, _, _ = HBB_RUN.fit_sal_cohort_models(lab, X492_df, E150_492, drugs, use_selftau=True)
 
-    # =========================================================================
-    # PHAN 1A & 3A: 10 SEROVAR SALMONELLA MOI (ML BASELINES vs UniMIC) + >=2013
-    # =========================================================================
     print("\n=== PHAN 1A: 10 serovar Salmonella moi (GBDT/RF/MLP/Kmer3 vs UniMIC) ===", flush=True)
     sal_cell_rows = []
-    sal_obs_rows = []  # keep obs-level predictions for post-2012 subset & exact S/R AUROC
+    sal_obs_rows = []
     ic_sal10 = HAZ_RUN.compute_self_core_mask(E150_492, X492_df.loc[sorted(M_sal_moi.genome_id.unique())].values, 0.97, 0.80)
 
-    # Fit Salmonella-trained ML models per drug (once!) + LOSO OOF conformal scores
     sal_ml_models = {}
     for ab in drugs:
         t0 = time.time()
@@ -267,16 +245,13 @@ def main():
         sv_all = g.serovar.values
         cx = kind_all == 0
 
-        # 3-mer features for GBDT_Kmer3 (fit strictly on training genomes!)
         G_tr_km, G_te_km = build_kmer3_genome_features(HAU / "ndaro_179_proteins.fasta", sal_accs, Xtr_179, Xte_179, n_comp=48)
 
-        # Evaluate UniMIC_ZeroShot_SelfTau + Lin179_Raw + 4 ML baselines
         fo_u = sal_selftau[ab]
         A_dec, _, _ = HAZ_RUN.decouple_homology_operator(fo_u["A"], fo_u["tr_i"], ic_sal10, False, fo_u["inv_d"])
         eta_te_u = HM.apply_homology_max_pool(X492_df.loc[sub_ab.genome_id.values].values, A_dec, fo_u["inv_d"]) @ fo_u["beta"]
         P_te_u = HCA.predict_probs_from_eta(eta_te_u, fo_u["tp"], K_lv)
 
-        # Fit 4 ML models + Lin179_Raw
         arm_bundles = {"UniMIC_ZeroShot_SelfTau": (eta_te_u, P_te_u, fo_u["diem1"], fo_u["diem2"], fo_u["eta_hc"], fo_u["P_hc"])}
         for ml_nm, kind_ml, Xm_tr, Xm_te in [
             ("GBDT_Ordinal", "GBDT", Xtr_179, Xte_179),
@@ -297,10 +272,8 @@ def main():
             et_te, P_te = fit_predict_ml_ordinal(kind_ml, Xm_tr, j_all, kind_all, K_lv, Xm_te, seed=99)
             arm_bundles[ml_nm] = (et_te, P_te, np.concatenate(d1_l), np.concatenate(d2_l), np.concatenate(et_l), np.vstack(P_l))
             if ab == "gentamicin" and ml_nm == "GBDT_Ordinal":
-                # Save Salmonella GBDT training bundle for A. baumannii zero-shot!
                 sal_ml_models["GBDT_GEN"] = (Xm_tr, j_all, kind_all, K_lv, np.concatenate(d1_l), np.concatenate(d2_l), np.concatenate(et_l), np.vstack(P_l))
 
-        # Evaluate per serovar cell with w_prog_ess
         k_te_all = sub_ab.kind.values.astype(int)
         j_te_all = np.clip(np.searchsorted(muc, sub_ab.t.values, side="left"), 0, K_lv - 1)
         j_te_all = np.where(k_te_all == 2, np.minimum(j_te_all, K_lv - 2), j_te_all)
@@ -321,7 +294,6 @@ def main():
                     ll=ev["ll"], ea=ev["ea"], n_chac=ev["n_chac"], n_sot=ev["n_sot"],
                     phu_mean=ev["phu_mean"], rong_mean=ev["rong_mean"], auroc=auroc, f1=f1,
                 ))
-                # Record per-observation flags for post-2012 subset and drug-level AUROC
                 for loc_i, glob_i in enumerate(ii):
                     sal_obs_rows.append(dict(
                         thuoc=ab, arm=arm_nm, year=yrs_all[glob_i],
@@ -335,7 +307,6 @@ def main():
         print(f"  [P1A Sal10] {ab:28s} ({time.time() - t0:.1f}s)", flush=True)
 
     pd.DataFrame(sal_cell_rows).to_csv(OUT / "hbc_p1a_sal10_ml_cells.csv", index=False)
-    # Compact drug-level AUROC + post-2012 summary
     obs_df = pd.DataFrame(sal_obs_rows)
     sal_drug_auc = []
     for (arm_nm, ab), g in obs_df.groupby(["arm", "thuoc"]):
@@ -350,9 +321,6 @@ def main():
         ))
     pd.DataFrame(sal_drug_auc).to_csv(OUT / "hbc_p1a_sal10_auc_post12.csv", index=False)
 
-    # =========================================================================
-    # PHAN 1B: CROSS-GENUS FEW-SHOT ML BASELINES (n=50, 100, 5 SPLITS) + AUROC
-    # =========================================================================
     print("\n=== PHAN 1B: Cross-Genus Few-Shot ML Baselines vs UniMIC (n=50, 100) ===", flush=True)
     eval_tasks = [
         ("E_coli", ["amoxicillin/clavulanic acid", "cefoxitin", "chloramphenicol",
@@ -396,7 +364,6 @@ def main():
                     X_ad = X_all_492[ad_idx]; j_ad, k_ad, kh_ad = j_all[ad_idx], kind_all[ad_idx], kh_all[ad_idx]
                     act_cols = np.flatnonzero(X_ad.sum(axis=0) > 0)
 
-                    # 1. UniMIC (AdaptiveTransfer_SelfTau) with AUROC & F1!
                     tp_pr, ltv = HBA_RUN.make_tau_prior("SelfTau", K_lv)
                     A_sal_d, _, _ = HAZ_RUN.decouple_homology_operator(fo["A"], fo["tr_i"], ic_pool, False, fo["inv_d"])
                     X_ad_s = HM.apply_homology_max_pool(X_ad, A_sal_d, fo["inv_d"])
@@ -410,6 +377,7 @@ def main():
                         X_ad_ft, X_te_ft = X_ad_s, X_te_s
                     n_sc = X_ad_s.shape[1]
 
+                    # thực hiện xử lý cho hàm fp u
                     def _fp_u(tri, vai):
                         bf, tf, _, _ = HBA_RUN.select_and_fit_adaptive_tau(
                             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -431,7 +399,6 @@ def main():
                         phu=ev_u["phu"], rong=ev_u["rong"], auroc=auc_u, f1=f1_u,
                     ))
 
-                    # 2. GBDT_Ordinal, RF_Ordinal, MLP_Ordinal on raw active proteins
                     X_ad_raw, X_te_raw = X_ad[:, act_cols], X_te[:, act_cols]
                     for m_nm, k_ml in [("GBDT_Ordinal", "GBDT"), ("RF_Ordinal", "RF"), ("MLP_Ordinal", "MLP")]:
                         ev_m = eval_ml_fewshot(k_ml, X_ad_raw, X_te_raw, j_ad, k_ad, kh_ad, j_te, k_te, kh_te,
@@ -446,9 +413,6 @@ def main():
             print(f"  [P1B ML] {sp_nm:12s} | {ab:28s} ({time.time() - t0:.1f}s)", flush=True)
     pd.DataFrame(p1b_rows).to_csv(OUT / "hbc_p1b_cg_ml_fewshot.csv", index=False)
 
-    # =========================================================================
-    # PHAN 2: CROSS-ORDER WHO PRIORITY-1 Acinetobacter baumannii (taxon 470)
-    # =========================================================================
     print("\n=== PHAN 2: Cross-Order Acinetobacter baumannii (Moraxellales, 500 genomes, 1,000 MICs) ===", flush=True)
     CLSI_AB = {"gentamicin": (4.0, 16.0), "ciprofloxacin": (1.0, 4.0)}
     AB_GRIDS = {
@@ -458,7 +422,6 @@ def main():
     ic_ab_all = HAZ_RUN.compute_self_core_mask(E150_492, X492_df.loc[sorted(M_ab.genome_id.unique())].values, 0.97, 0.80)
     print(f"  [SelfCore A. baumannii] n_core={int(ic_ab_all.sum())} proteins", flush=True)
 
-    # 2A: Zero-shot gentamicin (Salmonella -> A. baumannii, 0% A. baumannii labels!)
     ab_zs_rows = []
     sub_gen = M_ab[M_ab.antibiotic == "gentamicin"].reset_index(drop=True)
     muc_g = AB_GRIDS["gentamicin"]; K_g = len(muc_g); ls_g, lr_g = np.log2(4.0), np.log2(16.0)
@@ -469,7 +432,6 @@ def main():
     X_ab_g492 = X492_df.loc[sub_gen.genome_id.values].values
     X_ab_g179 = X492_df.loc[sub_gen.genome_id.values, sal_accs].values
 
-    # UniMIC ZeroShot
     fo_g = sal_selftau["gentamicin"]
     A_dec_g, _, _ = HAZ_RUN.decouple_homology_operator(fo_g["A"], fo_g["tr_i"], ic_ab_all, False, fo_g["inv_d"])
     et_u = HM.apply_homology_max_pool(X_ab_g492, A_dec_g, fo_g["inv_d"]) @ fo_g["beta"]
@@ -480,7 +442,6 @@ def main():
                            ll=ev_u["ll"], ea=ev_u["ea"], chac=ev_u["chac"], vme=ev_u["n_sot"]/max(ev_u["n_R"],1),
                            phu=ev_u["phu"], rong=ev_u["rong"], auroc=auc_u, f1=f1_u))
 
-    # Lin179_Raw trained on Salmonella
     g_sal_g, _, j_sg, k_sg, kh_sg = coh_by_drug["gentamicin"]
     Xtr_sg = X492_df.loc[g_sal_g.genome_id, sal_accs].values
     ti_sg = np.flatnonzero(Xtr_sg.sum(axis=0) > 0)
@@ -493,7 +454,6 @@ def main():
                            ll=ev_l["ll"], ea=ev_l["ea"], chac=ev_l["chac"], vme=ev_l["n_sot"]/max(ev_l["n_R"],1),
                            phu=ev_l["phu"], rong=ev_l["rong"], auroc=auc_l, f1=f1_l))
 
-    # GBDT_Ordinal trained on Salmonella
     Xm_tr_g, j_mg, k_mg, K_mg, d1_mg, d2_mg, et_mg, P_mg = sal_ml_models["GBDT_GEN"]
     et_gb, P_gb = fit_predict_ml_ordinal("GBDT", Xm_tr_g, j_mg, k_mg, K_mg, X_ab_g179, seed=99)
     ev_gb = HAZ_RUN.eval_with_bundle(P_gb, et_gb, muc_g, ls_g, j_g, k_g, kh_g, d1_mg, d2_mg, et_mg, P_mg, "w_prog_ess")
@@ -503,7 +463,6 @@ def main():
                            phu=ev_gb["phu"], rong=ev_gb["rong"], auroc=auc_gb, f1=f1_gb))
     pd.DataFrame(ab_zs_rows).to_csv(OUT / "hbc_p2a_abau_zeroshot_gen.csv", index=False)
 
-    # 2B: Few-shot A. baumannii (n_lab in {20, 50, 100}, 5 stratified splits, GEN + CIP)
     ab_fs_rows = []
     for ab in ["gentamicin", "ciprofloxacin"]:
         t0 = time.time()
@@ -537,12 +496,10 @@ def main():
                 X_ad = X_all[ad_idx]; j_ad, k_ad, kh_ad = j_all[ad_idx], k_all[ad_idx], kh_all[ad_idx]
                 act_cols = np.flatnonzero(X_ad.sum(axis=0) > 0)
 
-                # Dummy fallback for CIP if K_lv differs from Salmonella CIP (use fo_g or unweighted fallback)
                 fb_d1, fb_d2, fb_et, fb_P = fo["diem1"], fo["diem2"], fo["eta_hc"], fo["P_hc"]
                 if fb_P.shape[1] != K_lv:
                     fb_P = np.full((len(fb_d1), K_lv), 1.0 / K_lv)
 
-                # 1. AdaptiveTransfer NoTau & SelfTau
                 for t_mode in ["NoTau", "SelfTau"]:
                     tp_pr, ltv = HBA_RUN.make_tau_prior(t_mode, K_lv)
                     A_sal_d, _, _ = HAZ_RUN.decouple_homology_operator(fo["A"], fo["tr_i"], ic_pool, False, fo["inv_d"])
@@ -557,6 +514,7 @@ def main():
                         X_ad_ft, X_te_ft = X_ad_s, X_te_s
                     n_sc = X_ad_s.shape[1]
 
+                    # thực hiện xử lý cho hàm fp ab
                     def _fp_ab(tri, vai):
                         bf, tf, _, _ = HBA_RUN.select_and_fit_adaptive_tau(
                             X_ad_ft[tri], j_ad[tri], k_ad[tri], kh_ad[tri], K_lv,
@@ -580,8 +538,8 @@ def main():
                             phu=ev_m["phu"], rong=ev_m["rong"], auroc=auc_m, f1=f1_m,
                         ))
 
-                # 2. Scratch_LinRaw, GBDT_Ordinal, RF_Ordinal
                 X_ad_raw, X_te_raw = X_ad[:, act_cols], X_te[:, act_cols]
+                # thực hiện xử lý cho hàm fp lr
                 def _fp_lr(tri, vai):
                     bl, tl = HAU_RUN.fit_linear_ordinal(X_ad_raw[tri], j_ad[tri], k_ad[tri], HAU_RUN.balanced_weights(kh_ad[tri]), K_lv, lam=1.0)
                     et = X_ad_raw[vai] @ bl
@@ -609,9 +567,6 @@ def main():
         print(f"  [P2B A. baumannii] {ab:16s} ({time.time() - t0:.1f}s)", flush=True)
     pd.DataFrame(ab_fs_rows).to_csv(OUT / "hbc_p2b_abau_fewshot.csv", index=False)
 
-    # =========================================================================
-    # PHAN 3B: PROSPECTIVE TEMPORAL SHIFT (E. coli <=2012->2013-22; K. pneumo <=2010->2011-16)
-    # =========================================================================
     print("\n=== PHAN 3B: Prospective Temporal Shift (E. coli & K. pneumoniae) ===", flush=True)
     temp_specs = [
         ("E_coli", 2012, ["cefoxitin", "chloramphenicol", "ciprofloxacin", "gentamicin", "nalidixic acid"]),
@@ -632,7 +587,6 @@ def main():
             k_s = sub_s.kind.values.astype(int); j_s = np.clip(np.searchsorted(muc, sub_s.t.values, side="left"), 0, K_lv - 1); j_s = np.where(k_s == 2, np.minimum(j_s, K_lv - 2), j_s); kh_s = sub_s.khang.values.astype(int)
             k_t = sub_t.kind.values.astype(int); j_t = np.clip(np.searchsorted(muc, sub_t.t.values, side="left"), 0, K_lv - 1); j_t = np.where(k_t == 2, np.minimum(j_t, K_lv - 2), j_t); kh_t = sub_t.khang.values.astype(int)
 
-            # ZeroShot_SelfDecouple on future isolates
             fo_u = sal_selftau[ab]
             A_sd, _, _ = HAZ_RUN.decouple_homology_operator(fo_u["A"], fo_u["tr_i"], ic_sp, False, fo_u["inv_d"])
             et_zs = HM.apply_homology_max_pool(X_t, A_sd, fo_u["inv_d"]) @ fo_u["beta"]
@@ -656,8 +610,8 @@ def main():
                 X_a, j_a, k_a, kh_a = X_s[ai], j_s[ai], k_s[ai], kh_s[ai]
                 act_c = np.flatnonzero(X_a.sum(axis=0) > 0)
 
-                # Scratch_LinRaw & GBDT_Ordinal
                 X_alr, X_tlr = X_a[:, act_c], X_t[:, act_c]
+                # thực hiện xử lý cho hàm fp lr
                 def _fp_lr(tri, vai):
                     bl, tl = HAU_RUN.fit_linear_ordinal(X_alr[tri], j_a[tri], k_a[tri], HAU_RUN.balanced_weights(kh_a[tri]), K_lv, lam=1.0)
                     et = X_alr[vai] @ bl
@@ -683,13 +637,11 @@ def main():
                     auroc=ev_gb["auroc"], f1=ev_gb["f1"],
                 ))
 
-                # AdaptiveTransfer NoTau vs SelfTau (ProgESS)
                 for t_mode in ["NoTau", "SelfTau"]:
                     _, ev_e, _, _ = HBA_RUN.run_adaptive_tau_block(
                         X_a, X_t, j_a, k_a, kh_a, j_t, k_t, kh_t, muc, log2_S,
                         fo, tr_set, E150_492, ic_sp, t_mode, seed=sd * 4000 + len(ab),
                     )
-                    # Recompute AUROC cleanly on the full model prediction
                     p3_rows.append(dict(
                         species=sp_nm, thuoc=ab, seed=sd, n_lab=nb, method=f"AdaptiveTransfer_{t_mode}_ProgESS",
                         n_test=len(sub_t), n_R=ev_e["n_R"], ll=ev_e["ll"], ea=ev_e["ea"], chac=ev_e["chac"],

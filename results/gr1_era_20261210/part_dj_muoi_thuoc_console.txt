@@ -1,8 +1,0 @@
-bay thuoc chinh: ['AMP', 'AUG', 'AXO', 'CHL', 'FIS', 'FOX', 'TET']
-ba thuoc con lai: ['CIP', 'NAL', 'GEN']
-bo sot, muoi thuoc: trung vi 46, khoang 95 phan tram 46 toi 58, bien do 12
-bao nham, muoi thuoc: trung vi 66, khoang 95 phan tram 47 toi 66, bien do 19
-bo sot, rieng CIP NAL GEN: trung vi 8, khoang 95 phan tram 8 toi 20, bien do 12
-bao nham, rieng CIP NAL GEN: trung vi 55, khoang 95 phan tram 36 toi 55, bien do 19
-
-=> doc: neu bien do o muoi thuoc lon hon 0 con bay thuoc chinh bang 0 thi cho khong vung nam tron o ba thuoc kia.

@@ -1,11 +1,3 @@
-"""Chay toan bo dot HAV (chot truoc tai results/mic_esm2_homgraph_20270225/PREREGISTRATION_HAV.md):
-  Phan 1: ESM-2 (35M) + ChemBERTa-77M-MTR (Bilinear & Per-Residue Cross-Attention + ShufSeq controls)
-  Phan 2: NodeGate-ResGCN (sua pha loang floR) & nang cap z_prot -> ESM-2 tren N=66 nut
-  Phan 3: Do thi tuong dong trinh tu ESM-2 tren TOAN BO 179 protein (khong can danh muc)
-          + Conformal co trong so (w30 va w_esm_pca 100% khong danh muc) vs Kmer3 / ShufESM2 / Lin179.
-
-Cong G0a (dao ham giai tich < 1e-6) va G0b (khong ro ri PCA/tam hoa/do thi) duoc bat buoc nghiem ngat.
-"""
 import hashlib
 import json
 import sys
@@ -19,18 +11,18 @@ from sklearn.metrics import roc_auc_score
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code/gr1_mic"))
 
-import chay_hc as H                                      # noqa: E402
-import chay_hi as I                                      # noqa: E402
-import chay_ho as O                                      # noqa: E402
-import conformal_trong_so as W                           # noqa: E402
-import hag_chay as HC                                    # noqa: E402
-import hah_kha_thi as HH                                 # noqa: E402
-import hal_allele as HA                                  # noqa: E402
-import hal_dem as HD                                     # noqa: E402
-import hau_chay as HAU_RUN                               # noqa: E402
-import hau_cross_attn as HCA                             # noqa: E402
-import hau_dual_graph as HDG                             # noqa: E402
-import hav_models as HM                                  # noqa: E402
+import chay_hc as H
+import chay_hi as I
+import chay_ho as O
+import conformal_trong_so as W
+import hag_chay as HC
+import hah_kha_thi as HH
+import hal_allele as HA
+import hal_dem as HD
+import hau_chay as HAU_RUN
+import hau_cross_attn as HCA
+import hau_dual_graph as HDG
+import hav_models as HM
 
 HAU = ROOT / "results/mic_bpe_graph_20270224"
 HAG = ROOT / "results/mic_kiem_dinh_ngoai_20270221"
@@ -39,8 +31,8 @@ OUT = ROOT / "results/mic_esm2_homgraph_20270225"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+# fit pca + chuan hoa z-score thuan tren xtr (khong ro ri g0b)
 def fit_pca_proj(X_tr, X_all, n_comp):
-    """Fit PCA + chuan hoa Z-score THUAN tren X_tr (khong ro ri G0b)."""
     X_tr = np.asarray(X_tr, dtype=np.float64)
     X_all = np.asarray(X_all, dtype=np.float64)
     mu = X_tr.mean(axis=0, keepdims=True)
@@ -48,23 +40,22 @@ def fit_pca_proj(X_tr, X_all, n_comp):
     Xc_all = X_all - mu
     _, _, Vt = np.linalg.svd(Xc_tr, full_matrices=False)
     k = min(n_comp, Vt.shape[0])
-    V_k = Vt[:k].T                                       # (D, k)
+    V_k = Vt[:k].T
     P_tr = Xc_tr @ V_k
     sd = np.where(P_tr.std(axis=0) > 1e-8, P_tr.std(axis=0), 1.0)
     P_all = (Xc_all @ V_k) / sd[None, :]
     return P_all, mu, V_k, sd
 
 
+# fit pca tung vi tri axit amin thuan tren traccs (khong ro ri 48 protein moi)
 def fit_residue_pca_proj(res_dict, accs, tr_accs, n_comp=32):
-    """Fit PCA tung vi tri axit amin THUAN tren tr_accs (khong ro ri 48 protein moi)."""
     tr_mat = np.vstack([res_dict[a].astype(np.float64) for a in tr_accs])
     mu = tr_mat.mean(axis=0, keepdims=True)
-    # Covariance in D=480 is tiny (480x480) -> exact eigendecomposition in milliseconds!
     Xc = tr_mat - mu
     cov = (Xc.T @ Xc) / max(len(Xc) - 1, 1)
     eigvals, eigvecs = np.linalg.eigh(cov)
     idx = np.argsort(eigvals)[::-1][:n_comp]
-    V_k = eigvecs[:, idx]                                # (480, n_comp)
+    V_k = eigvecs[:, idx]
     sd = np.sqrt(np.maximum(eigvals[idx], 1e-12))
     out_list = []
     for a in accs:
@@ -73,8 +64,8 @@ def fit_residue_pca_proj(res_dict, accs, tr_accs, n_comp=32):
     return out_list
 
 
+# huấn luyện và khớp tham số mô hình cho phần fit drug token pca
 def fit_drug_token_pca(tok_dict, all_drugs, study_drugs, n_comp=12):
-    """Fit PCA tren token ChemBERTa cua 22 khang sinh PubChem."""
     all_mat = np.vstack([tok_dict[d].astype(np.float64) for d in all_drugs])
     mu = all_mat.mean(axis=0, keepdims=True)
     Xc = all_mat - mu
@@ -86,12 +77,9 @@ def fit_drug_token_pca(tok_dict, all_drugs, study_drugs, n_comp=12):
     return [((tok_dict[d].astype(np.float64) - mu) @ V_k) / sd[None, :] for d in study_drugs]
 
 
+# tinh dung chuan bodudoanmic / hat: - can tren 1 phia + kish ess tren toan bo batch - tap 2 phia (do phu
 def eval_conformal_batch(P_te, muc, log2_S, j_te, kind_te, khang_te, mang_te,
                          diem1, diem2, Xhc_w, Xte_w, alpha=0.10):
-    """Tinh dung chuan BoDuDoanMIC / HAT:
-      - Can tren 1 phia + Kish ESS tren toan bo batch
-      - Tap 2 phia (do phu, be rong) tren tap exact (kind == 0)
-    """
     K = len(muc)
     wc, wt = W.ti_so_mat_do(Xhc_w, Xte_w)
     kish = float(W.co_hieu_dung(wc) / len(wc)) if len(wc) else np.nan
@@ -124,15 +112,14 @@ def eval_conformal_batch(P_te, muc, log2_S, j_te, kind_te, khang_te, mang_te,
     )
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     t_all = time.time()
 
-    # === 0. CONG G0a: KIEM DAO HAM GIAI TICH TRUOC KHI CHAY ===
     g0a = HM.check_gradient_g0a_hav()
     print(f"[G0a HAV] PASS: { {k: f'{v:.2e}' for k, v in g0a.items()} }", flush=True)
 
-    # === 1. NAP DU LIEU ===
     meta = pd.read_csv(HAU / "ndaro_179_meta.csv")
     seqs = HAU_RUN.read_fasta(HAU / "ndaro_179_proteins.fasta")
     smi_df = pd.read_csv(HAU / "drug_smiles.csv")
@@ -141,11 +128,11 @@ def main():
     alB = pd.read_csv(HAL / "hal_allele_bo_gen_B.csv", dtype={"genome_id": str}).set_index("genome_id")
     Z66_ifeat = np.load(HAU / "hau_Z66_real.npy")
 
-    esm_mean_real = np.load(OUT / "esm2_mean_real.npy")       # (179, 480)
-    esm_mean_shuf = np.load(OUT / "esm2_mean_shuf.npy")       # (179, 480)
+    esm_mean_real = np.load(OUT / "esm2_mean_real.npy")
+    esm_mean_shuf = np.load(OUT / "esm2_mean_shuf.npy")
     esm_res_real = np.load(OUT / "esm2_res_real.npz")
     esm_res_shuf = np.load(OUT / "esm2_res_shuf.npz")
-    chem_mean_22 = np.load(OUT / "chemberta_mean.npy")        # (22, 384)
+    chem_mean_22 = np.load(OUT / "chemberta_mean.npy")
     chem_toks_22 = np.load(OUT / "chemberta_tok.npz")
     chem_tok_strs = json.loads((OUT / "chemberta_tok_strs.json").read_text(encoding="utf-8"))
 
@@ -186,17 +173,14 @@ def main():
         drug_grids[ab] = muc
         coh_by_drug[ab] = (g, muc, j, kind, khang)
 
-    # =========================================================================
-    # PHAN 1: ESM-2 (35M) + CHEMBERTA-77M-MTR (BILINEAR & PER-RESIDUE CROSS-ATTN)
-    # =========================================================================
     print("\n=== PHAN 1: ESM-2 (35M) + ChemBERTa-77M-MTR ===", flush=True)
-    # Drug PCA (12 dims) fit on 22 PubChem antibiotics (no MIC labels!)
     all_drug_names = smi_df.drug.tolist()
     study_drug_idx = [all_drug_names.index(ab) for ab in drugs]
     U_drug_all22, _, _, _ = fit_pca_proj(chem_mean_22, chem_mean_22, n_comp=12)
-    U_drug_7 = U_drug_all22[study_drug_idx]                   # (7, 12)
+    U_drug_7 = U_drug_all22[study_drug_idx]
     U_tok_list_7 = fit_drug_token_pca(chem_toks_22, all_drug_names, drugs, n_comp=12)
 
+    # xây dựng và tạo dữ liệu cho phần make p1 datasets
     def make_p1_datasets(hold_serovar=None):
         ds_tr, ds_te = [], []
         for ab in drugs:
@@ -228,7 +212,6 @@ def main():
     for sv in serovars:
         t0 = time.time()
         ds_tr, ds_te = make_p1_datasets(hold_serovar=sv)
-        # Fold-specific training proteins (G0b!)
         pres = np.zeros(len(accs), dtype=bool)
         for ds in ds_tr:
             pres |= (ds["X_prot"].sum(axis=0) > 0)
@@ -279,7 +262,6 @@ def main():
 
     pd.DataFrame(p1_loso_rows).to_csv(OUT / "hav_p1_loso.csv", index=False)
 
-    # Full-cohort P1 fit (PCA strictly on tr_prots_99!)
     ds_full, _ = make_p1_datasets(hold_serovar=None)
     V_real_full, _, _, _ = fit_pca_proj(esm_mean_real[tr_prots_99_idx], esm_mean_real, n_comp=32)
     V_shuf_full, _, _, _ = fit_pca_proj(esm_mean_shuf[tr_prots_99_idx], esm_mean_shuf, n_comp=32)
@@ -344,7 +326,6 @@ def main():
             per_drug_auc=per_drug_auc,
             converged=bool(mod.converged_),
         )
-        # External 10 unseen serovars
         for d_i, ab in enumerate(drugs):
             ma = HA.MA[ab]
             muc = drug_grids[ab]
@@ -378,7 +359,6 @@ def main():
     pd.DataFrame(p1_scores_rows).to_csv(OUT / "hav_p1_protein_scores.csv", index=False)
     pd.DataFrame(p1_ext_rows).to_csv(OUT / "hav_p1_ext10.csv", index=False)
 
-    # Active-site localization check on blaCMY-2 (SVSK, YAN, KTG ± 5aa) for ESM2_ResCrossAttn
     cmy_acc = "WP_000976514.1"
     cmy_idx = accs.index(cmy_acc)
     seq_cmy = seqs[cmy_acc]
@@ -396,7 +376,7 @@ def main():
     for ab in ["cefoxitin", "amoxicillin/clavulanic acid", "chloramphenicol", "sulfisoxazole", "gentamicin"]:
         d_i = drugs.index(ab)
         A_map, contrib = mod_res_real.attention_map(U_tok_list_7[d_i], H_real_full[cmy_idx])
-        marg = A_map.mean(axis=0)                             # (L_p,)
+        marg = A_map.mean(axis=0)
         top_pos = np.argsort(marg)[::-1][:10]
         top_res = [dict(aa_1idx=int(b) + 1, aa=seq_cmy[b], attn=round(float(marg[b]), 5),
                         in_motif_win=bool(in_win[b])) for b in top_pos]
@@ -413,11 +393,7 @@ def main():
         print(f"  [CMY-2 Active Site] {ac['drug']:28s}: mass={ac['window_attn_mass']:.4f} "
               f"vs bg={ac['window_aa_frac']:.4f} -> enrichment={ac['enrichment']:.3f}x", flush=True)
 
-    # =========================================================================
-    # PHAN 2: NODE-GATED RESGCN & ESM-2 z_prot ON N = 66 NODES
-    # =========================================================================
     print("\n=== PHAN 2: NodeGate-ResGCN & ESM-2 z_prot tren N=66 nut ===", flush=True)
-    # Build Z66_ESM2 and Z66_ESM2Shuf fit strictly on tr_prots_99 (unit RMS scaling like HAU)
     Z66_esm2 = V_real_full[nodes_66_idx] / np.sqrt(V_real_full.shape[1])
     Z66_esm2_shuf = V_shuf_full[nodes_66_idx] / np.sqrt(V_shuf_full.shape[1])
     X66_df = X179_df[nodes_66]
@@ -448,7 +424,6 @@ def main():
             w_tr = HAU_RUN.balanced_weights(khang_all[m_tr])
             _, A_off, adj_raw = HDG.build_cooccurrence_graph(X_tr, npmi_min=0.30, min_co=5)
 
-            # Fold-strict PCA for ESM2 (G0b)
             pres_f = (X179_df.loc[g.genome_id.values[m_tr]].values.sum(axis=0) > 0)
             f_tr_idx = np.flatnonzero(pres_f)
             Vf_r, _, _, _ = fit_pca_proj(esm_mean_real[f_tr_idx], esm_mean_real, n_comp=32)
@@ -485,7 +460,6 @@ def main():
                     cal_p2[an][1].append(1.0 - I.khoi_quan_sat(P_te[cx], j_te[cx], k_te[cx]))
                     cal_p2[an][2].append(p1a_df.loc[gids_te[cx]].values)
 
-        # Full cohort fit
         w_full = HAU_RUN.balanced_weights(khang_all)
         _, A_off_f, _ = HDG.build_cooccurrence_graph(X66_all, npmi_min=0.30, min_co=5)
         f_ng_if = HM.NodeGateDualEmbGraphOrdinal(66, Z66_ifeat.shape[1], 8, 16, 1.0, 0.5, -3.0, 42).fit(
@@ -542,13 +516,10 @@ def main():
     pd.DataFrame(p2_ext_rows).to_csv(OUT / "hav_p2_ext10.csv", index=False)
     pd.DataFrame(p2_dil_rows).to_csv(OUT / "hav_p2_dilution.csv", index=False)
 
-    # =========================================================================
-    # PHAN 3: CATALOG-FREE ALL-179 SEQUENCE-HOMOLOGY GRAPH + WEIGHTED CONFORMAL
-    # =========================================================================
     print("\n=== PHAN 3: Do thi tuong dong trinh tu 179 protein (ESM2 / Kmer3 / ShufESM2 / Lin179) ===", flush=True)
 
+    # fit toan tu do thi tuong dong thuan tren tap huan luyen xtr179 (g0b) roi bien doi xtr va xevallist
     def transform_179(mode, X_tr_179, X_eval_list):
-        """Fit toan tu do thi tuong dong THUAN tren tap huan luyen X_tr_179 (G0b) roi bien doi X_tr va X_eval_list."""
         tr_idx = np.flatnonzero(X_tr_179.sum(axis=0) > 0)
         if mode == "Lin179_Raw":
             return X_tr_179[:, tr_idx], [Xe[:, tr_idx] for Xe in X_eval_list], 0, tr_idx
@@ -564,10 +535,8 @@ def main():
         Xev_h = [HM.apply_homology_max_pool(Xe, A, inv_d) for Xe in X_eval_list]
         return Xtr_h, Xev_h, ne, tr_idx
 
+    # chuan bodudoanmic: tinh diem hieu chuan cheo dong (toithieudong=10) va khop full mo hinh
     def fit_cross_lineage_p3(mode, X_tr_179, X_tr_30, j_tr, k_tr, kh_tr, sv_tr, K_lv, use_pca_w=False):
-        """Chuan BoDuDoanMIC: tinh diem hieu chuan cheo dong (toi_thieu_dong=10) va khop full mo hinh.
-        Moi fold con deu refit toan tu tuong dong tren ipt (0% ro ri G0b!).
-        """
         cx = k_tr == 0
         d1_list, d2_list, ihc_list = [], [], []
         for d_sv in sorted(set(sv_tr)):
@@ -586,12 +555,10 @@ def main():
         diem2 = np.concatenate(d2_list)
         ihc_all = np.concatenate(ihc_list)
 
-        # Full model on X_tr_179
         Xtr_h, _, n_edges, tr_idx = transform_179(mode, X_tr_179, [])
         w_tr = HAU_RUN.balanced_weights(kh_tr)
         beta, tp = HAU_RUN.fit_linear_ordinal(Xtr_h, j_tr, k_tr, w_tr, K_lv, lam=1.0)
 
-        # Weighting representation (30-family P1a OR unsupervised PCA-16 of Xtr_h fit ONLY on Xtr_h!)
         pca_params = None
         if use_pca_w:
             Z_tr_pca, mu_p, Vk_p, sd_p = fit_pca_proj(Xtr_h, Xtr_h, n_comp=16)
@@ -602,6 +569,7 @@ def main():
         return dict(beta=beta, tp=tp, diem1=diem1, diem2=diem2, Xhc_w=Xhc_w,
                     pca_params=pca_params, n_edges=n_edges, tr_idx=tr_idx)
 
+    # thực hiện dự đoán cho phần predict p3 batch
     def predict_p3_batch(mode, fit_obj, X_tr_179, X_te_179, X_te_30, muc, log2_S,
                          j_te, kind_te, khang_te, mang_te, K_lv):
         _, [Xte_h], _, _ = transform_179(mode, X_tr_179, [X_te_179])
@@ -626,9 +594,9 @@ def main():
 
     idx_flor179 = accs.index(meta[meta.ky_hieu == "floR"].sort_values("n_train_1677", ascending=False).iloc[0].source_id)
     idx_sul2179 = accs.index(meta[meta.ky_hieu == "sul2"].sort_values("n_train_1677", ascending=False).iloc[0].source_id)
-    idx_flor_rare = accs.index("WP_001747811.1")              # floR isoform with n_train=1, n_unseen10=37!
-    idx_sul2_rare = accs.index("WP_001043265.1")              # sul2 isoform with n_train=1, n_unseen10=79!
-    idx_cmy_unseen = accs.index("WP_065102238.1")             # blaCMY isoform with n_train=0, n_unseen10=1!
+    idx_flor_rare = accs.index("WP_001747811.1")
+    idx_sul2_rare = accs.index("WP_001043265.1")
+    idx_cmy_unseen = accs.index("WP_065102238.1")
 
     p3_loso_rows, p3_ext_rows, p3_dc_rows, p3_dil_rows, p3_genome_rows = [], [], [], [], []
 
@@ -643,7 +611,6 @@ def main():
         mang_all = alB.loc[g.genome_id.values, ma].values.astype(int)
         sv_all = g.serovar.values
 
-        # 3A. Cohort LOSO (exact same folds as HAT!)
         for sv in serovars:
             m_te = (sv_all == sv)
             m_tr = ~m_te
@@ -666,13 +633,12 @@ def main():
                     phu_mean=ev["phu_mean"], rong_mean=ev["rong_mean"], kish=ev["kish"],
                 ))
 
-        # 3B. Full cohort fit -> External 10 unseen serovars + 3 control serovars + single-gene / rare-isoform diagnostics
         for arm_name, mode, use_pca in p3_specs:
             fobj = fit_cross_lineage_p3(
                 mode, X179_all, X30_all, j_all, kind_all, khang_all, sv_all, K_lv, use_pca_w=use_pca,
             )
-            # Single-gene & rare/unseen-isoform transfer diagnostics (no plasmid co-travelers!)
             if not use_pca:
+                # thực hiện xử lý cho hàm single eta
                 def single_eta(p_idx):
                     x0 = np.zeros((1, 179))
                     x1 = np.zeros((1, 179)); x1[0, p_idx] = 1.0
@@ -705,7 +671,6 @@ def main():
                         n_ghep_chac=ev["n_ghep_chac"], n_ghep_sot=ev["n_ghep_sot"],
                         phu_mean=ev["phu_mean"], rong_mean=ev["rong_mean"], kish=ev["kish"],
                     ))
-                    # Save per-genome predictions for ESM2_HomGraph_w30 & wpca on moi for deep error dissection
                     if tap_name == "moi" and arm_name in ("ESM2_HomGraph_w30", "ESM2_HomGraph_wpca", "Lin179_Raw_w30"):
                         p3_genome_rows.append(pd.DataFrame(dict(
                             arm=arm_name, thuoc=ab, serovar=sv, genome_id=gids,

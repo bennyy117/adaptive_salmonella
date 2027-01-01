@@ -1,8 +1,3 @@
-"""Buoc 0 dot HAU: tai 179 trinh tu protein RefSeq (NDARO) tu NCBI E-utilities
-va SMILES chuan cua 20 khang sinh tu PubChem REST API, luu kem SHA-256 provenance.
-
-Khong doc nhan MIC hay ket qua nao o buoc nay.
-"""
 import hashlib
 import json
 import sys
@@ -20,8 +15,6 @@ import hal_allele as HA
 OUT = ROOT / "results/mic_bpe_graph_20270224"
 OUT.mkdir(parents=True, exist_ok=True)
 
-# 10 thuoc nghien cuu (tach amoxicillin/clavulanic acid thanh 2 thanh phan de ghep SMILES '.')
-# cong 10 khang sinh cung/can lop de huan luyen tu vung BPE hoa hoc phong phu hon.
 DRUGS = [
     ("amoxicillin", "amoxicillin", True),
     ("clavulanic acid", "clavulanic acid", True),
@@ -34,7 +27,6 @@ DRUGS = [
     ("azithromycin", "azithromycin", True),
     ("streptomycin", "streptomycin", True),
     ("ceftiofur", "ceftiofur", True),
-    # 10 khang sinh bo sung cho tu vung BPE hoa hoc (khong dung trong nhan MIC 7 thuoc)
     ("ampicillin", "ampicillin", False),
     ("ceftriaxone", "ceftriaxone", False),
     ("cefotaxime", "cefotaxime", False),
@@ -48,6 +40,7 @@ DRUGS = [
 ]
 
 
+# thực hiện xử lý cho hàm http get
 def http_get(url, tries=4, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": "adaptive_salmonella_research/1.0"})
     for k in range(tries):
@@ -60,6 +53,7 @@ def http_get(url, tries=4, timeout=30):
             time.sleep(1.5 * (k + 1))
 
 
+# đọc và nạp dữ liệu cho phần fetch ncbi proteins
 def fetch_ncbi_proteins(accs):
     seqs = {}
     batch = 50
@@ -88,6 +82,7 @@ def fetch_ncbi_proteins(accs):
     return seqs
 
 
+# đọc và nạp dữ liệu cho phần fetch pubchem smiles
 def fetch_pubchem_smiles():
     rows = []
     for name, query, is_study in DRUGS:
@@ -110,7 +105,6 @@ def fetch_pubchem_smiles():
         ))
         time.sleep(0.25)
     df = pd.DataFrame(rows)
-    # Them dong hop chat amoxicillin/clavulanic acid (ghep bang dau '.' theo chuan SMILES)
     s_amx = df.loc[df.drug == "amoxicillin", "smiles"].iloc[0]
     s_cla = df.loc[df.drug == "clavulanic acid", "smiles"].iloc[0]
     comb = pd.DataFrame([dict(
@@ -122,6 +116,7 @@ def fetch_pubchem_smiles():
     return pd.concat([df, comb], ignore_index=True)
 
 
+# chạy quy trình chính của kịch bản
 def main():
     sp = pd.read_csv(
         ROOT / "results/mic_kiem_dinh_ngoai_20270221/hag_sp_gene_ndaro.csv",
@@ -154,7 +149,6 @@ def main():
                 if a in seqs:
                     fh.write(f">{a}\n{seqs[a]}\n")
 
-    # Luu bang meta cho tung protein accession (khong dung nhan MIC)
     ext = pd.read_csv(ROOT / "results/mic_ghep_ngoai_20270222/hal_theo_bo_gen.csv",
                       dtype={"genome_id": str})
     import hag_chay as HC
