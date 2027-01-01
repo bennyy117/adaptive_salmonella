@@ -60,7 +60,7 @@ Slide này chứng minh các siêu tham số mặc định không hề bị ch�
 
 Bước sang phần kết quả thực nghiệm. Trước hết, trên 10 serovar Salmonella hoàn toàn chưa thấy với 14.683 mẫu MIC, UniMIC-ESM2 không dùng bảng tra gen thuốc đạt tỉ lệ VME chỉ 2,12%, tức 46 ca sót trên 2.172 ca kháng, tương ứng độ nhạy ca kháng 97,88% đồng thời vẫn loại trừ chắc chắn 83,05% ca nhạy cảm. Độ phủ Conformal đạt 91,51%, AUROC đạt 0,9847 và log-likelihood đạt -0,9606 nats. Đặc biệt ở bài kiểm tra che hoàn toàn cả họ gen LOFO, mô hình chuyển giao thành công 4 trên 5 họ gen trong khi 3-mer và mô hình rời rạc chỉ đạt 0 trên 5.
 
-## Slide 15: Result 1B: Fair Unweighted ML Decomposition (Round HBD)
+## Slide 15: Result 1B: Fair Unweighted ML Decomposition
 
 Để đối chứng công bằng nhất với các mô hình học máy cổ điển, chúng em loại bỏ hoàn toàn trọng số lớp gây lệch xác suất trên GBDT, Random Forest và MLP, thậm chí đưa chính đặc trưng đồ thị ESM-2 của chúng em vào cho GBDT. Kết quả tách bạch rất rõ: đồ thị ESM-2 tự nó giúp GBDT tăng 7,1 điểm phần trăm AUROC. Tuy nhiên, nếu thiếu mô hình hồi quy kiểm duyệt và cận trên Conformal, các mô hình cây không trọng số bị vọt VME lên tới 41,7% đến 49,4%, bỏ sót khoảng 1.000 ca kháng thuốc. UniMIC-ESM2 vừa giảm VME từ 20 đến 23 lần, vừa thắng có ý nghĩa thống kê toàn bộ 5 đối thủ về log-likelihood.
 
@@ -74,7 +74,7 @@ Khi chuyển sang các chi vi khuẩn khác là E. coli và K. pneumoniae, SelfC
 
 ## Slide 18: Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin
 
-Trong đợt kiểm thử mở rộng HBE, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo thời gian. Với nhánh QRDR và Porin trên E. coli tương lai giai đoạn 2013 đến 2022, mọi độ đo đều tăng đồng loạt: log-likelihood tăng +0,404 nats, EA tăng lên 84,3% và VME ciprofloxacin giảm về đúng 0,00%. Trên bộ vi khuẩn thứ hai A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT.
+Ở thử nghiệm mở rộng đa bộ vi khuẩn và theo thời gian, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo thời gian. Với nhánh QRDR và Porin trên E. coli tương lai giai đoạn 2013 đến 2022, mọi độ đo đều tăng đồng loạt: log-likelihood tăng +0,404 nats, EA tăng lên 84,3% và VME ciprofloxacin giảm về đúng 0,00%. Trên bộ vi khuẩn thứ hai A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT.
 
 ## Slide 19: Statistical Verification: Paired Bootstrap & Wilcoxon Tests
 

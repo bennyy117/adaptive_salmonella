@@ -29,7 +29,7 @@ Applying the chain rule through $\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{
 Finally, adding the quadratic penalty derivatives $\nabla_{\boldsymbol{\beta}} \mathcal{R}_{\text{transfer}} = \boldsymbol{\lambda}_\beta \odot (\boldsymbol{\beta} - \boldsymbol{\beta}_{\text{prior}})$ and $\nabla_{\boldsymbol{\theta}_\tau} \mathcal{R}_{\text{SelfTau}} = \boldsymbol{\lambda}_\tau \odot (\boldsymbol{\theta}_\tau - \boldsymbol{\theta}_{\tau,0})$ produces the complete gradient passed to L-BFGS-B.
 
 \begin{proposition}[Automated Finite Difference Gates \texttt{G0a} and \texttt{G0b}]
-For every new loss function written in Rounds \texttt{HAV}, \texttt{HAZ}, and \texttt{HBA} (\texttt{MultiDrugBilinearOrdinal}, \texttt{MultiDrugResCrossAttnOrdinal}, \texttt{NodeGateDualEmbGraphOrdinal}, \texttt{AdaptiveTransfer}, \texttt{SelfTau}, and \texttt{SalTau}), central finite differences with step $\varepsilon = 10^{-6}$ satisfy
+For every custom loss function implemented in this project (\texttt{MultiDrugBilinearOrdinal}, \texttt{MultiDrugResCrossAttnOrdinal}, \texttt{NodeGateDualEmbGraphOrdinal}, \texttt{AdaptiveTransfer}, \texttt{SelfTau}, and \texttt{SalTau}), central finite differences with step $\varepsilon = 10^{-6}$ satisfy
 \begin{equation}
 \max_q \frac{\left|g^{\text{analytic}}_q - g^{\text{numeric}}_q\right|}{\max\left(1,\; |g^{\text{analytic}}_q| + |g^{\text{numeric}}_q|\right)} < 10^{-6}.
 \end{equation}

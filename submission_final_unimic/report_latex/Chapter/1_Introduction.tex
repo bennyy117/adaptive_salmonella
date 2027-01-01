@@ -54,20 +54,18 @@ This study starts from a recent published benchmark: the \gls{SARPLLM} platform 
     \item \textbf{High GPU cost and lack of preregistered auditing:} Fine tuning a multi billion parameter LLM with LoRA requires dedicated GPUs, offers limited biological transparency, and was not evaluated with locked preregistered hypotheses or an automated audit script.
 \end{enumerate}
 
-\section{Preregistered Ten Round Research Workflow}
+\section{Preregistered Experimental Workflow}
 \label{sec:ch1_objectives}
 
-To avoid cherry picking results or overfitting hyperparameters after seeing test scores, all experiments in this project followed a strict preregistered workflow across ten consecutive rounds (from \texttt{HAV} to \texttt{HBE}). Before running any code in a round, we wrote and locked a \texttt{PREREGISTRATION\_*.md} file stating the exact hypotheses, automated gradient checks (\texttt{G0a} and \texttt{G0b}), prior confidence probabilities, and pass or fail thresholds.
+To avoid cherry picking results or overfitting hyperparameters after seeing test scores, all experiments in this project followed a strict preregistered workflow across ten consecutive evaluation phases. Before running any code in a phase, we wrote and locked a preregistration protocol stating the exact hypotheses, automated gradient checks (\texttt{G0a} and \texttt{G0b}), prior confidence probabilities, and pass or fail thresholds.
 
-Across all ten rounds, 96 falsifiable predictions were scored prospectively. Out of those 96 tests, 64 passed and 32 failed, compared to an expected miss count of 23.55 calculated from our prior probabilities. Rather than hiding failed tests, every failure revealed a concrete technical issue that guided the next round:
+Across all ten phases, 96 falsifiable predictions were scored prospectively. Out of those 96 tests, 64 passed and 32 failed, compared to an expected miss count of 23.55 calculated from our prior probabilities. Rather than hiding failed tests, every failure revealed a concrete technical issue that guided the next design improvement:
 \begin{itemize}[leftmargin=20pt]
-    \item Round \texttt{HAV} showed that a frozen \texttt{ESM-2} homology graph transfers 4 out of 5 unseen resistance families (versus 0 out of 5 for 3-mer and discrete baselines), whereas residue level cross attention was unstable across random seeds on \texttt{blaCMY-2}.
-    \item Round \texttt{HAW} introduced prognostic weighted conformal calibration with a Kish \gls{ESS} floor (\texttt{w\_prog\_ess}) and scaled the frozen encoder to \texttt{ESM-2 150M}.
-    \item Round \texttt{HAX} tested blind transfer to \textit{E.\ coli} and \textit{K.\ pneumoniae} and discovered that native chromosomal \texttt{blaEC} in \textit{E.\ coli} collided with plasmid \texttt{blaCMY-2}.
-    \item Rounds \texttt{HAY} and \texttt{HAZ} solved this collision with source free unsupervised \texttt{SelfCoreDecouple} and solved negative transfer on \textit{K.\ pneumoniae} with nested cross validated \texttt{AdaptiveTransfer}.
-    \item Rounds \texttt{HBA} and \texttt{HBB} diagnosed cutpoint collapse on narrow commercial test cards across four continents and proved that source free \texttt{SelfTau} beats both \texttt{NoTau} and \textit{Salmonella} anchored \texttt{SalTau}, verified directly with a synthetic Vitek censoring test.
-    \item Rounds \texttt{HBC} and \texttt{HBD} validated transfer to \textit{A.\ baumannii}, temporal splits from 2001 to 2022, fair unweighted machine learning baselines (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}), and wide flat hyperparameter plateaus.
-    \item Round \texttt{HBE} added the optional eight feature unsupervised \gls{QRDR} and porin extension, expanded \textit{A.\ baumannii} \gls{CRAB} to 6 drugs (828 exact MICs), and added a third bacterial order (\textit{Pseudomonas aeruginosa}, 1,490 exact MICs).
+    \item \textbf{Unseen gene family transfer:} A frozen \texttt{ESM-2} homology graph transferred 4 out of 5 held out resistance families (versus 0 out of 5 for 3-mer and discrete baselines), whereas residue level cross attention proved unstable across random seeds on \texttt{blaCMY-2}.
+    \item \textbf{Scaling and conformal stability:} Scaling the frozen encoder to \texttt{ESM-2 150M} and adding prognostic weighted conformal calibration with a Kish \gls{ESS} floor (\texttt{w\_prog\_ess}) eliminated high dimensional weight collapse.
+    \item \textbf{Cross genus core collision and repair:} Blind testing on \textit{E.\ coli} and \textit{K.\ pneumoniae} revealed that native chromosomal \texttt{blaEC} collided with plasmid \texttt{blaCMY-2}, which we solved with source free unsupervised \texttt{SelfCoreDecouple} and nested cross validated \texttt{AdaptiveTransfer}.
+    \item \textbf{Cross continent panel shift:} Real four continent evaluations exposed cutpoint collapse on narrow commercial test cards, which we solved with source free \texttt{SelfTau} and verified causally via a synthetic Vitek censoring experiment.
+    \item \textbf{Multi order, temporal, and fair ML validation:} Extended benchmarks validated cross order transfer to \textit{A.\ baumannii} (6 drug \gls{CRAB}) and \textit{P.\ aeruginosa} (Order 3), chronological splits from 2001 to 2022, fair unweighted machine learning baselines (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}), wide hyperparameter plateaus, and the optional eight feature unsupervised \gls{QRDR} and porin extension.
 \end{itemize}
 
 \section{Summary of Core Contributions}

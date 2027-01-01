@@ -153,21 +153,21 @@ def ti_so_mat_do_chuan_hoa(Xhc, Xte, C=1.0, seed=0):
 \section{Training Convergence and Hyperparameter Sensitivity Plateaus}
 \label{sec:ch5_optim}
 
-Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out validation censored \gls{NLL}, and $\ell_2$ gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$ recorded on the real \texttt{HBE} \textit{A.\ baumannii} imipenem cohort. Because the objective is smooth and well regularized by \texttt{SelfTau} and L2 shrinkage, L-BFGS-B converges cleanly within 15 to 35 iterations with no overfitting gap between training and validation loss.
+Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out validation censored \gls{NLL}, and $\ell_2$ gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$ recorded on the real \textit{A.\ baumannii} imipenem cohort. Because the objective is smooth and well regularized by \texttt{SelfTau} and L2 shrinkage, L-BFGS-B converges cleanly within 15 to 35 iterations with no overfitting gap between training and validation loss.
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_loss_lbfgs.png}
-    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
+    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem: (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
     \label{fig:loss_lbfgs}
 \end{figure}
 
-To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$, $\lambda_\delta = 2.0$, $\rho_{\min} = 0.15$) are not brittle, Round \texttt{HBD} varied each hyperparameter across a wide range (Tables~\ref{tab:s1} to~\ref{tab:s3} and Figure~\ref{fig:plateaus}). All five \texttt{SelfCoreDecouple} settings give identical numbers to four decimal places. Across a 16 fold range of $\lambda_\delta \in [0.5, 8.0]$, \texttt{SelfTau} keeps four continent \gls{LL} steady between $-1.381$ and $-1.342$. Similarly, across a 7 fold range of $\rho_{\min} \in [0.05, 0.35]$, \texttt{w\_prog\_ess} keeps four continent coverage stable between 90.27\% and 90.58\%.
+To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$, $\lambda_\delta = 2.0$, $\rho_{\min} = 0.15$) are not brittle, our sensitivity study varied each hyperparameter across a wide range (Tables~\ref{tab:s1} to~\ref{tab:s3} and Figure~\ref{fig:plateaus}). All five \texttt{SelfCoreDecouple} settings give identical numbers to four decimal places. Across a 16 fold range of $\lambda_\delta \in [0.5, 8.0]$, \texttt{SelfTau} keeps four continent \gls{LL} steady between $-1.381$ and $-1.342$. Similarly, across a 7 fold range of $\rho_{\min} \in [0.05, 0.35]$, \texttt{w\_prog\_ess} keeps four continent coverage stable between 90.27\% and 90.58\%.
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_sensitivity_plateaus.png}
-    \caption[Hyperparameter sensitivity plateaus from Round HBD]{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
+    \caption[Hyperparameter sensitivity plateaus]{Hyperparameter sensitivity plateaus: locked default values sit safely inside broad, flat stability regions.}
     \label{fig:plateaus}
 \end{figure}
 
@@ -239,7 +239,7 @@ Next, in the Leave One Family Out (\texttt{LOFO}) test, we removed entire resist
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_1_lo_trinh_hieu_nang.png}
-    \caption{Ten round preregistered progression (\texttt{HAV} to \texttt{HBE}) and catalog free performance across 10 unseen \textit{Salmonella} serovars and \texttt{LOFO} unseen gene family transfer.}
+    \caption[Catalog free performance across unseen Salmonella serovars and LOFO transfer]{Catalog free performance across 10 unseen \textit{Salmonella} serovars and \texttt{LOFO} unseen gene family transfer across ten preregistered experimental phases.}
     \label{fig:hinh1}
 \end{figure}
 
@@ -266,7 +266,7 @@ UniMIC-ESM2 ZeroShot (SelfTau) & 0\% Catalog-Free & 71.1\% & 46 (2.12\%) & 91.51
 \end{tabular}
 \end{table}
 
-To make the machine learning comparison completely fair, Round \texttt{HBD} also tested unweighted baselines (\texttt{class\_weight=None}) for \gls{GBDT}, Random Forest, and \gls{MLP}, and even passed our exact \texttt{ESM-2 150M HomGraph} features into \gls{GBDT} (\texttt{GBDT\_on\_ESM2\_HomGraph}). Tables~\ref{tab:exp1_fair} and~\ref{tab:exp1_fair_wilc} and Figure~\ref{fig:hinh6} show two clear findings:
+To make the machine learning comparison completely fair, we also tested unweighted baselines (\texttt{class\_weight=None}) for \gls{GBDT}, Random Forest, and \gls{MLP}, and even passed our exact \texttt{ESM-2 150M HomGraph} features into \gls{GBDT} (\texttt{GBDT\_on\_ESM2\_HomGraph}). Tables~\ref{tab:exp1_fair} and~\ref{tab:exp1_fair_wilc} and Figure~\ref{fig:hinh6} show two clear findings:
 \begin{itemize}[leftmargin=20pt]
     \item Giving our \texttt{ESM-2 HomGraph} features to fair \gls{GBDT} raises its S/R AUROC by $+7.1$ percentage points (from 0.912 to 0.982), confirming the value of the protein graph representation by itself.
     \item However, without our censored ordinal likelihood, \texttt{SelfTau}, and conformal upper bounds, unweighted tree models suffer 41.7\% to 49.4\% \gls{VME} (906 to 1,073 missed resistant isolates) on \textit{Salmonella}. Meanwhile, \texttt{UniMIC-ESM2} achieves 2.12\% \gls{VME} (20 to 23 times lower) while still beating all five fair ML baselines on held out \gls{LL} across \textit{Salmonella} ($p = 2.94 \times 10^{-8}$ to $0.0213$), cross genus adaptation (16 out of 16 wins against \texttt{GBDT\_on\_ESM2}, $p = 2.41 \times 10^{-17}$), and \textit{A.\ baumannii} ($p = 0.0020$).
@@ -275,14 +275,14 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_6_fair_ml_sensitivity.png}
-    \caption[Fair unweighted ML comparison and sensitivity plateaus (Round HBD)]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
+    \caption[Fair unweighted ML comparison and sensitivity plateaus]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus.}
     \label{fig:hinh6}
 \end{figure}
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
-\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\caption[Fair unweighted ML comparison across three cohorts]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii}.}
 \label{tab:exp1_fair} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
@@ -451,13 +451,13 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
 \begin{itemize}[leftmargin=20pt]
     \item \texttt{SelfTau} improves EU to NA nalidixic acid by $+11.85$ nats (from $-13.85$ to $-1.995$) and raises the four continent average \gls{LL} from $-2.289$ to $-1.355$ nats. It even outperforms \textit{Salmonella} anchored \texttt{SalTau} ($-1.465$ nats, 87.6\% coverage) because it avoids source species cutpoint bias.
     \item \texttt{w\_prog\_ess} lifts four continent two sided conformal coverage from 76.48\% to 90.50\% (nalidixic acid from 16.3\% to 99.9\%).
-    \item In Round \texttt{HBA}'s synthetic Vitek card causal experiment, we narrowed wide North American panels to commercial Vitek censoring limits while keeping the exact same genomes and true labels. \texttt{SelfTau} won on 6 out of 6 drugs and increased Essential Agreement by $+8.6$ percentage points, confirming a direct causal effect.
+    \item In our synthetic Vitek card causal experiment, we narrowed wide North American panels to commercial Vitek censoring limits while keeping the exact same genomes and true labels. \texttt{SelfTau} won on 6 out of 6 drugs and increased Essential Agreement by $+8.6$ percentage points, confirming a direct causal effect.
 \end{itemize}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_4_cross_continent_selftau.png}
-    \caption{Four real continental deployments and the synthetic Vitek panel causal test (Rounds \texttt{HBA} and \texttt{HBB}).}
+    \caption{Four real continental deployments and the synthetic Vitek panel causal test.}
     \label{fig:hinh4}
 \end{figure}
 
@@ -515,32 +515,32 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
 \section{Experiment 5: Multi Order Generalization, Temporal Shift, and Modular \texttt{QRDR/Porin}}
 \label{sec:ch5_exp5}
 
-To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales} and handles both chromosomal point mutations and multi year drift, Rounds \texttt{HBC} and \texttt{HBE} ran three extended benchmarks (Tables~\ref{tab:exp5_hbe} and~\ref{tab:exp5_wilc}, Figures~\ref{fig:hinh5} and~\ref{fig:hinh7}):
+To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales} and handles both chromosomal point mutations and multi year drift, we ran three extended multi order and temporal benchmarks (Tables~\ref{tab:exp5_hbe} and~\ref{tab:exp5_wilc}, Figures~\ref{fig:hinh5} and~\ref{fig:hinh7}):
 
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Modular unsupervised \texttt{QRDR/Porin} extension:} Biological checks confirm that a single \texttt{gyrA\_S83} mutation enriches ciprofloxacin resistance 149 times in \textit{E.\ coli} (from 0.5\% to 74.5\%) and reaches 99.8\% (452 out of 453) in \textit{K.\ pneumoniae}. Appending the eight unsupervised \gls{QRDR} and porin columns improves few shot \gls{LL} on both \textit{E.\ coli} (from $-0.9983$ to $-0.9621$, 26 out of 30 wins, $p=1.40\times 10^{-5}$; ciprofloxacin \gls{VME} $= 0.00\%$, AUROC $= 0.9922$) and \textit{K.\ pneumoniae} (from $-0.8275$ to $-0.7814$, 15 out of 20 wins, $p=7.30\times 10^{-3}$). On future temporal shift (\textit{E.\ coli} $\leq 2012$ predicting 2013 to 2022), \texttt{QRDR/Porin} improves every metric at once: $+0.404$ nats \gls{LL} (from $-1.467$ to $-1.063$), $+4.34$ percentage points \gls{EA} (from 80.0\% to 84.3\%), $+3.70$ percentage points AUROC (from 0.894 to 0.931), and lower \gls{VME} (from 12.6\% to 11.1\%). On future \textit{K.\ pneumoniae} (2011 to 2016), \gls{LL} rises $+0.102$ nats and \gls{EA} climbs from 69.5\% to 73.2\%.
-    \item \textbf{Expanded 6 drug \gls{WHO} Priority 1 \gls{CRAB} \textit{A.\ baumannii} (Order 2, \textit{Moraxellales}):} A model trained purely on \textit{Salmonella} reaches 0.9197 zero shot S/R AUROC on \textit{A.\ baumannii} gentamicin. Across the expanded 6 drug \gls{CRAB} dataset (600 BioSamples, 3,170 MICs, 828 exact reads, 9.2 times larger than Round \texttt{HBC}), \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-0.9061$), beating \texttt{GBDT\_Fair} (26 out of 30, $p=4.71\times 10^{-7}$), \texttt{GBDT\_on\_ESM2\_HomGraph} (29 out of 30, $p=1.64\times 10^{-7}$), and \texttt{NoTau} (21 out of 30, $p=2.02\times 10^{-3}$). It reaches 89.86\% coverage, 2.00\% \gls{VME}, 0.9018 overall AUROC, and 0.9045 carbapenem (IMP and MEM) AUROC (3.37\% \gls{VME}).
-    \item \textbf{Third bacterial order, \textit{Pseudomonas aeruginosa} (Order 3, \textit{Pseudomonadales}):} Across 500 BioSamples (3,000 MICs, 1,490 exact reads, 78.8\% non US) and 6 anti pseudomonal drugs, \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-1.4327$), beating \texttt{GBDT\_Fair} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{GBDT\_on\_ESM2} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{NoTau} 6 out of 6 drugs ($p=6.91\times 10^{-7}$), and \texttt{Scratch\_LinRaw} 25 out of 30 ($p=4.42\times 10^{-6}$). It also ranks first in AUROC (0.7548) while keeping 91.12\% conformal coverage (4.54\% \gls{VME}). As predicted before running the experiment in hypothesis \texttt{HBE10}, \textit{P.\ aeruginosa} AUROC (0.755) is lower than \textit{A.\ baumannii} (0.902) because \textit{P.\ aeruginosa} relies heavily on non \gls{NDARO} regulatory mechanisms such as \texttt{oprD} loss and \texttt{Mex} efflux derepression.
+    \item \textbf{Expanded 6 drug \gls{WHO} Priority 1 \gls{CRAB} \textit{A.\ baumannii} (Order 2, \textit{Moraxellales}):} A model trained purely on \textit{Salmonella} reaches 0.9197 zero shot S/R AUROC on \textit{A.\ baumannii} gentamicin. Across the expanded 6 drug \gls{CRAB} dataset (600 BioSamples, 3,170 MICs, 828 exact reads, 9.2 times larger than our initial two drug pilot), \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-0.9061$), beating \texttt{GBDT\_Fair} (26 out of 30, $p=4.71\times 10^{-7}$), \texttt{GBDT\_on\_ESM2\_HomGraph} (29 out of 30, $p=1.64\times 10^{-7}$), and \texttt{NoTau} (21 out of 30, $p=2.02\times 10^{-3}$). It reaches 89.86\% coverage, 2.00\% \gls{VME}, 0.9018 overall AUROC, and 0.9045 carbapenem (IMP and MEM) AUROC (3.37\% \gls{VME}).
+    \item \textbf{Third bacterial order, \textit{Pseudomonas aeruginosa} (Order 3, \textit{Pseudomonadales}):} Across 500 BioSamples (3,000 MICs, 1,490 exact reads, 78.8\% non US) and 6 anti pseudomonal drugs, \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-1.4327$), beating \texttt{GBDT\_Fair} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{GBDT\_on\_ESM2} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{NoTau} 6 out of 6 drugs ($p=6.91\times 10^{-7}$), and \texttt{Scratch\_LinRaw} 25 out of 30 ($p=4.42\times 10^{-6}$). It also ranks first in AUROC (0.7548) while keeping 91.12\% conformal coverage (4.54\% \gls{VME}). As hypothesized prior to testing, \textit{P.\ aeruginosa} AUROC (0.755) is lower than \textit{A.\ baumannii} (0.902) because \textit{P.\ aeruginosa} relies heavily on non \gls{NDARO} regulatory mechanisms such as \texttt{oprD} loss and \texttt{Mex} efflux derepression.
 \end{enumerate}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_5_ml_crossorder_temporal.png}
-    \caption[Cross order transfer, ML comparison, and temporal splits (Round HBC)]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
+    \caption[Cross order transfer, ML comparison, and temporal splits]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae}.}
     \label{fig:hinh5}
 \end{figure}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_7_hbe_extensions.png}
-    \caption[Round HBE results: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
+    \caption[Extended benchmarks: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Extended benchmarks: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
     \label{fig:hinh7}
 \end{figure}
 
 {\footnotesize
 \setlength{\tabcolsep}{2.6pt}
 \begin{longtable}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
-\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
+\caption[Extended multi order and QRDR/Porin benchmarks]{Extended benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
 \label{tab:exp5_hbe} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
@@ -585,7 +585,7 @@ Paer6\_Order3\_n100 & Scratch\_LinRaw & -1.6369 & 58.61\% & 5.61\% & 92.83\% & 0
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}L{2.6cm}L{3.1cm}cccc@{}}
-\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests on extended benchmarks]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests on the extended \gls{QRDR}/porin, \gls{CRAB}, and \textit{P.\ aeruginosa} benchmarks.}
 \label{tab:exp5_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
@@ -624,8 +624,8 @@ Paer6\_Order3\_LL & GBDT\_on\_ESM2\_HomGraph & 30/30 & +0.9539 & [+0.8125, +1.10
 
 In line with our preregistered ledger (64 passed and 32 failed out of 96 hypotheses), we report four real negative results and limits clearly:
 \begin{enumerate}[leftmargin=20pt]
-    \item \textbf{Residue attention instability:} In Round \texttt{HAV}, active site attention enrichment for \texttt{MultiDrugResCrossAttnOrdinal} on \texttt{blaCMY-2} swung across three random seeds ($3.17\times$, $0.32\times$, and $0.93\times$). This shows that attention weights should not be treated as proof of biochemical binding.
-    \item \textbf{Active learning tail bias:} Hybrid unlabeled active sampling (\texttt{Active\_Hybrid} in Rounds \texttt{HAZ} and \texttt{HBA}) hurt tail log likelihood compared to stratified random sampling by skewing the calibration set.
+    \item \textbf{Residue attention instability:} Active site attention enrichment for \texttt{MultiDrugResCrossAttnOrdinal} on \texttt{blaCMY-2} swung across three random seeds ($3.17\times$, $0.32\times$, and $0.93\times$). This shows that attention weights should not be treated as proof of biochemical binding.
+    \item \textbf{Active learning tail bias:} Hybrid unlabeled active sampling (\texttt{Active\_Hybrid}) hurt tail log likelihood compared to stratified random sampling by skewing the calibration set.
     \item \textbf{Extreme sequence divergence and \texttt{RF\_Fair} tie on \texttt{Abau6}:} The distant sulfonamide gene \texttt{sul3} ($\cos < 0.85$ to \texttt{sul1} and \texttt{sul2}) did not transfer zero shot. On \texttt{Abau6} (where 5 out of 6 drugs lack a \textit{Salmonella} prior), \texttt{UniMIC\_SelfTau} tied \texttt{RF\_Fair} statistically on \gls{LL} ($-0.9061$ versus $-0.9151$, $p = 0.792$) and had lower point \gls{EA} (59.9\% versus 73.1\%) because class balanced weights favor calibrated tails and low \gls{VME} over majority mode accuracy.
     \item \textbf{Non CDS biological ceiling and multi year drift:} Promoter changes (such as \texttt{ampC} hyper expression in \textit{E.\ coli}) and regulatory efflux shifts in \textit{P.\ aeruginosa} limit what coding sequence models can predict. In addition, multi year clonal turnover lowered unadapted \textit{K.\ pneumoniae} 2011 to 2016 coverage to 83.1\%, which shows why periodic local recalibration is necessary.
 \end{enumerate}

@@ -806,7 +806,7 @@ Hanoi, 2026\\
 
 Predicting antibiotic susceptibility directly from bacterial genome sequences can help hospitals choose effective treatments much faster than standard culture tests. However, many existing machine learning pipelines are built for narrow settings. For example, the baseline study by You et al.\ (\textit{Engineering}, 2025) trained a large language model on 1,167 isolates of a single \textit{Salmonella} serovar to predict only binary Susceptible or Resistant labels. When such pipelines move to real hospitals, they run into five main problems. First, binary labels lose the quantitative Minimum Inhibitory Concentration (\gls{MIC}) scale and ignore censored laboratory measurements. Second, manual gene to drug tables fail when a new resistance gene family appears. Third, protein similarity models confuse harmless native chromosomal genes (such as \texttt{blaEC} in \textit{E.\ coli}) with dangerous plasmid genes. Fourth, different hospitals use commercial test cards with different concentration ranges, which causes standard ordinal models to collapse across continents. Fifth, population shifts across bacterial lineages, species, and years break prediction coverage.
 
-To solve these five problems in a clear and reproducible way, this project develops and evaluates \texttt{UniMIC-ESM2} across ten consecutive preregistered experimental rounds (from \texttt{HAV} to \texttt{HBE}). In total, 96 prospective hypotheses were locked before running code, with 64 passed and 32 failed compared to 23.55 expected misses. The system combines five core modules and one optional extension: (1) a frozen \texttt{ESM-2 150M} protein homology graph with degree normalized max pooling that uses no manual gene to drug catalog; (2) an unsupervised core and accessory decoupling filter (\texttt{SelfCoreDecouple}) that needs zero target labels; (3) an empirical Bayes transfer module (\texttt{AdaptiveTransfer}) tuned with nested 3 fold cross validation; (4) a source free spacing prior (\texttt{SelfTau}) for censored ordinal cutpoints; (5) prognostic weighted conformal calibration with a Kish effective sample size floor (\texttt{w\_prog\_ess}); and (6) an optional eight feature unsupervised chromosomal \gls{QRDR} and porin extension.
+To solve these five problems in a clear and reproducible way, this project develops and evaluates \texttt{UniMIC-ESM2} across ten consecutive preregistered experimental phases. In total, 96 prospective hypotheses were locked before running code, with 64 passed and 32 failed compared to 23.55 expected misses. The system combines five core modules and one optional extension: (1) a frozen \texttt{ESM-2 150M} protein homology graph with degree normalized max pooling that uses no manual gene to drug catalog; (2) an unsupervised core and accessory decoupling filter (\texttt{SelfCoreDecouple}) that needs zero target labels; (3) an empirical Bayes transfer module (\texttt{AdaptiveTransfer}) tuned with nested 3 fold cross validation; (4) a source free spacing prior (\texttt{SelfTau}) for censored ordinal cutpoints; (5) prognostic weighted conformal calibration with a Kish effective sample size floor (\texttt{w\_prog\_ess}); and (6) an optional eight feature unsupervised chromosomal \gls{QRDR} and porin extension.
 
 We tested \texttt{UniMIC-ESM2} blindly on 26,780 external laboratory broth dilution MIC records covering 4,503 deduplicated genomes, five bacterial genera, three bacterial orders (\textit{Enterobacterales}, \textit{Moraxellales}, and \textit{Pseudomonadales}), and 669 RefSeq proteins. On 10 unseen \textit{Salmonella} serovars, the model reaches 2.12\% Very Major Error (46 misses out of 2,172 resistant cases, or 97.88\% resistant sensitivity while clearing 83.05\% of susceptible cases), 0.9847 AUROC, 91.51\% conformal coverage, and $-0.9606$ nats log likelihood. It reduces Very Major Error by 20 to 23 times compared to unweighted tree models, outperforms all five fair machine learning baselines on log likelihood ($p = 2.94\times 10^{-8}$ to $0.0213$), and transfers 4 out of 5 held out resistance gene families where baseline models score 0 out of 5. Across four target genera and three bacterial orders, \texttt{SelfCoreDecouple} reaches 225 out of 225 (100.0\%) core precision with zero carbapenemase false positives. Across four real continental shifts, \texttt{SelfTau} lifts mean log likelihood from $-2.289$ to $-1.355$ nats (gaining $+11.85$ nats on nalidixic acid), and \texttt{w\_prog\_ess} restores coverage from 76.48\% to 90.50\%. Adding the eight \gls{QRDR} and porin features adds $+0.404$ nats on future \textit{E.\ coli} isolates from 2013 to 2022 and reaches 0.00\% ciprofloxacin Very Major Error. Every number in this report is checked automatically by a single CPU script (\texttt{soat\_ban\_thao\_3.py}, 104 out of 104 exact matches) in about 20 seconds.
 
@@ -877,20 +877,18 @@ This study starts from a recent published benchmark: the \gls{SARPLLM} platform 
     \item \textbf{High GPU cost and lack of preregistered auditing:} Fine tuning a multi billion parameter LLM with LoRA requires dedicated GPUs, offers limited biological transparency, and was not evaluated with locked preregistered hypotheses or an automated audit script.
 \end{enumerate}
 
-\section{Preregistered Ten Round Research Workflow}
+\section{Preregistered Experimental Workflow}
 \label{sec:ch1_objectives}
 
-To avoid cherry picking results or overfitting hyperparameters after seeing test scores, all experiments in this project followed a strict preregistered workflow across ten consecutive rounds (from \texttt{HAV} to \texttt{HBE}). Before running any code in a round, we wrote and locked a \texttt{PREREGISTRATION\_*.md} file stating the exact hypotheses, automated gradient checks (\texttt{G0a} and \texttt{G0b}), prior confidence probabilities, and pass or fail thresholds.
+To avoid cherry picking results or overfitting hyperparameters after seeing test scores, all experiments in this project followed a strict preregistered workflow across ten consecutive evaluation phases. Before running any code in a phase, we wrote and locked a preregistration protocol stating the exact hypotheses, automated gradient checks (\texttt{G0a} and \texttt{G0b}), prior confidence probabilities, and pass or fail thresholds.
 
-Across all ten rounds, 96 falsifiable predictions were scored prospectively. Out of those 96 tests, 64 passed and 32 failed, compared to an expected miss count of 23.55 calculated from our prior probabilities. Rather than hiding failed tests, every failure revealed a concrete technical issue that guided the next round:
+Across all ten phases, 96 falsifiable predictions were scored prospectively. Out of those 96 tests, 64 passed and 32 failed, compared to an expected miss count of 23.55 calculated from our prior probabilities. Rather than hiding failed tests, every failure revealed a concrete technical issue that guided the next design improvement:
 \begin{itemize}[leftmargin=20pt]
-    \item Round \texttt{HAV} showed that a frozen \texttt{ESM-2} homology graph transfers 4 out of 5 unseen resistance families (versus 0 out of 5 for 3-mer and discrete baselines), whereas residue level cross attention was unstable across random seeds on \texttt{blaCMY-2}.
-    \item Round \texttt{HAW} introduced prognostic weighted conformal calibration with a Kish \gls{ESS} floor (\texttt{w\_prog\_ess}) and scaled the frozen encoder to \texttt{ESM-2 150M}.
-    \item Round \texttt{HAX} tested blind transfer to \textit{E.\ coli} and \textit{K.\ pneumoniae} and discovered that native chromosomal \texttt{blaEC} in \textit{E.\ coli} collided with plasmid \texttt{blaCMY-2}.
-    \item Rounds \texttt{HAY} and \texttt{HAZ} solved this collision with source free unsupervised \texttt{SelfCoreDecouple} and solved negative transfer on \textit{K.\ pneumoniae} with nested cross validated \texttt{AdaptiveTransfer}.
-    \item Rounds \texttt{HBA} and \texttt{HBB} diagnosed cutpoint collapse on narrow commercial test cards across four continents and proved that source free \texttt{SelfTau} beats both \texttt{NoTau} and \textit{Salmonella} anchored \texttt{SalTau}, verified directly with a synthetic Vitek censoring test.
-    \item Rounds \texttt{HBC} and \texttt{HBD} validated transfer to \textit{A.\ baumannii}, temporal splits from 2001 to 2022, fair unweighted machine learning baselines (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}), and wide flat hyperparameter plateaus.
-    \item Round \texttt{HBE} added the optional eight feature unsupervised \gls{QRDR} and porin extension, expanded \textit{A.\ baumannii} \gls{CRAB} to 6 drugs (828 exact MICs), and added a third bacterial order (\textit{Pseudomonas aeruginosa}, 1,490 exact MICs).
+    \item \textbf{Unseen gene family transfer:} A frozen \texttt{ESM-2} homology graph transferred 4 out of 5 held out resistance families (versus 0 out of 5 for 3-mer and discrete baselines), whereas residue level cross attention proved unstable across random seeds on \texttt{blaCMY-2}.
+    \item \textbf{Scaling and conformal stability:} Scaling the frozen encoder to \texttt{ESM-2 150M} and adding prognostic weighted conformal calibration with a Kish \gls{ESS} floor (\texttt{w\_prog\_ess}) eliminated high dimensional weight collapse.
+    \item \textbf{Cross genus core collision and repair:} Blind testing on \textit{E.\ coli} and \textit{K.\ pneumoniae} revealed that native chromosomal \texttt{blaEC} collided with plasmid \texttt{blaCMY-2}, which we solved with source free unsupervised \texttt{SelfCoreDecouple} and nested cross validated \texttt{AdaptiveTransfer}.
+    \item \textbf{Cross continent panel shift:} Real four continent evaluations exposed cutpoint collapse on narrow commercial test cards, which we solved with source free \texttt{SelfTau} and verified causally via a synthetic Vitek censoring experiment.
+    \item \textbf{Multi order, temporal, and fair ML validation:} Extended benchmarks validated cross order transfer to \textit{A.\ baumannii} (6 drug \gls{CRAB}) and \textit{P.\ aeruginosa} (Order 3), chronological splits from 2001 to 2022, fair unweighted machine learning baselines (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}), wide hyperparameter plateaus, and the optional eight feature unsupervised \gls{QRDR} and porin extension.
 \end{itemize}
 
 \section{Summary of Core Contributions}
@@ -1111,12 +1109,12 @@ Table~\ref{tab:dataset_summary} lists the complete sample counts across the sour
 \textit{S.\ enterica} Blind External & \textit{Entero\-bacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 overlap) \\
 \textit{E.\ coli} Cross Genus & \textit{Entero\-bacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
 \textit{K.\ pneumoniae} Cross Genus & \textit{Entero\-bacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
-\textit{A.\ baumannii} CRAB (HBE) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
-\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
+\textit{A.\ baumannii} CRAB (Order 2) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
+\textit{P.\ aeruginosa} (Order 3) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
 \midrule
 \textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 RefSeq proteins in \texttt{ESM-2 150M}} \\
 \bottomrule
-\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
+\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes in the unified 4,503 BioSample archive.}
 \end{tabular}
 \end{table}
 
@@ -1193,7 +1191,7 @@ Recompute $d_v \leftarrow \max(\sum_{u \in \mathcal{I}_{\text{tr}}} [\mathbf{A}_
 \section{Block 4: Optional Unsupervised \texttt{QRDR/Porin} Extension}
 \label{sec:ch3_qrdr}
 
-Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together with truncations of outer membrane porins (\textit{ompF}/\textit{ompK35} and \textit{ompC}/\textit{ompK36}), are not captured by acquired \gls{NDARO} gene presence. Round \texttt{HBE} therefore adds an optional, fully unsupervised eight feature matrix $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ extracted from four standard \gls{BVBRC} protein families (PGFams): \texttt{PGF\_03272313} (\textit{gyrA}), \texttt{PGF\_00057270} (\textit{parC}), \texttt{PGF\_00027887} (\textit{ompF}/\textit{ompK35}), and \texttt{PGF\_05544637} (\textit{ompC}/\textit{ompK36}).
+Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together with truncations of outer membrane porins (\textit{ompF}/\textit{ompK35} and \textit{ompC}/\textit{ompK36}), are not captured by acquired \gls{NDARO} gene presence. We therefore include an optional, fully unsupervised eight feature matrix $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ extracted from four standard \gls{BVBRC} protein families (PGFams): \texttt{PGF\_03272313} (\textit{gyrA}), \texttt{PGF\_00057270} (\textit{parC}), \texttt{PGF\_00027887} (\textit{ompF}/\textit{ompK35}), and \texttt{PGF\_05544637} (\textit{ompC}/\textit{ompK36}).
 
 \begin{itemize}[leftmargin=20pt]
     \item \textbf{QRDR motif parsing (5 binary features):} We locate the conserved catalytic motif \texttt{HPHGD[X1][A/V][V/I/C/S][Y/F][X2]} and check the residues at offsets $+5$ and $+9$. Any change away from the wild type residue sets binary indicators for \texttt{gyrA\_S83} ($X_1 \neq \text{S}$), \texttt{gyrA\_D87} ($X_2 \neq \text{D}$), double mutation \texttt{gyrA\_dbl}, \texttt{parC\_S80} ($X_1 \neq \text{S}$), and \texttt{parC\_E84} ($X_2 \neq \text{E}$).
@@ -1329,7 +1327,7 @@ Applying the chain rule through $\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{
 Finally, adding the quadratic penalty derivatives $\nabla_{\boldsymbol{\beta}} \mathcal{R}_{\text{transfer}} = \boldsymbol{\lambda}_\beta \odot (\boldsymbol{\beta} - \boldsymbol{\beta}_{\text{prior}})$ and $\nabla_{\boldsymbol{\theta}_\tau} \mathcal{R}_{\text{SelfTau}} = \boldsymbol{\lambda}_\tau \odot (\boldsymbol{\theta}_\tau - \boldsymbol{\theta}_{\tau,0})$ produces the complete gradient passed to L-BFGS-B.
 
 \begin{proposition}[Automated Finite Difference Gates \texttt{G0a} and \texttt{G0b}]
-For every new loss function written in Rounds \texttt{HAV}, \texttt{HAZ}, and \texttt{HBA} (\texttt{MultiDrugBilinearOrdinal}, \texttt{MultiDrugResCrossAttnOrdinal}, \texttt{NodeGateDualEmbGraphOrdinal}, \texttt{AdaptiveTransfer}, \texttt{SelfTau}, and \texttt{SalTau}), central finite differences with step $\varepsilon = 10^{-6}$ satisfy
+For every custom loss function implemented in this project (\texttt{MultiDrugBilinearOrdinal}, \texttt{MultiDrugResCrossAttnOrdinal}, \texttt{NodeGateDualEmbGraphOrdinal}, \texttt{AdaptiveTransfer}, \texttt{SelfTau}, and \texttt{SalTau}), central finite differences with step $\varepsilon = 10^{-6}$ satisfy
 \begin{equation}
 \max_q \frac{\left|g^{\text{analytic}}_q - g^{\text{numeric}}_q\right|}{\max\left(1,\; |g^{\text{analytic}}_q| + |g^{\text{numeric}}_q|\right)} < 10^{-6}.
 \end{equation}
@@ -1448,21 +1446,21 @@ All data cleaning, modeling, conformal calibration, and audit scripts are writte
 \section{Training Convergence and Hyperparameter Sensitivity Plateaus}
 \label{sec:ch5_optim}
 
-Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out validation censored \gls{NLL}, and $\ell_2$ gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$ recorded on the real \texttt{HBE} \textit{A.\ baumannii} imipenem cohort. Because the objective is smooth and well regularized by \texttt{SelfTau} and L2 shrinkage, L-BFGS-B converges cleanly within 15 to 35 iterations with no overfitting gap between training and validation loss.
+Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out validation censored \gls{NLL}, and $\ell_2$ gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$ recorded on the real \textit{A.\ baumannii} imipenem cohort. Because the objective is smooth and well regularized by \texttt{SelfTau} and L2 shrinkage, L-BFGS-B converges cleanly within 15 to 35 iterations with no overfitting gap between training and validation loss.
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_loss_lbfgs.png}
-    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
+    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem: (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
     \label{fig:loss_lbfgs}
 \end{figure}
 
-To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$, $\lambda_\delta = 2.0$, $\rho_{\min} = 0.15$) are not brittle, Round \texttt{HBD} varied each hyperparameter across a wide range (Tables~\ref{tab:s1} to~\ref{tab:s3} and Figure~\ref{fig:plateaus}). All five \texttt{SelfCoreDecouple} settings give identical numbers to four decimal places. Across a 16 fold range of $\lambda_\delta \in [0.5, 8.0]$, \texttt{SelfTau} keeps four continent \gls{LL} steady between $-1.381$ and $-1.342$. Similarly, across a 7 fold range of $\rho_{\min} \in [0.05, 0.35]$, \texttt{w\_prog\_ess} keeps four continent coverage stable between 90.27\% and 90.58\%.
+To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$, $\lambda_\delta = 2.0$, $\rho_{\min} = 0.15$) are not brittle, our sensitivity study varied each hyperparameter across a wide range (Tables~\ref{tab:s1} to~\ref{tab:s3} and Figure~\ref{fig:plateaus}). All five \texttt{SelfCoreDecouple} settings give identical numbers to four decimal places. Across a 16 fold range of $\lambda_\delta \in [0.5, 8.0]$, \texttt{SelfTau} keeps four continent \gls{LL} steady between $-1.381$ and $-1.342$. Similarly, across a 7 fold range of $\rho_{\min} \in [0.05, 0.35]$, \texttt{w\_prog\_ess} keeps four continent coverage stable between 90.27\% and 90.58\%.
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_sensitivity_plateaus.png}
-    \caption[Hyperparameter sensitivity plateaus from Round HBD]{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
+    \caption[Hyperparameter sensitivity plateaus]{Hyperparameter sensitivity plateaus: locked default values sit safely inside broad, flat stability regions.}
     \label{fig:plateaus}
 \end{figure}
 
@@ -1521,7 +1519,7 @@ Next, in the Leave One Family Out (\texttt{LOFO}) test, we removed entire resist
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_1_lo_trinh_hieu_nang.png}
-    \caption{Ten round preregistered progression (\texttt{HAV} to \texttt{HBE}) and catalog free performance across 10 unseen \textit{Salmonella} serovars and \texttt{LOFO} unseen gene family transfer.}
+    \caption[Catalog free performance across unseen Salmonella serovars and LOFO transfer]{Catalog free performance across 10 unseen \textit{Salmonella} serovars and \texttt{LOFO} unseen gene family transfer across ten preregistered experimental phases.}
     \label{fig:hinh1}
 \end{figure}
 
@@ -1540,7 +1538,7 @@ Next, in the Leave One Family Out (\texttt{LOFO}) test, we removed entire resist
 \end{tabular}
 \end{table}
 
-To make the machine learning comparison completely fair, Round \texttt{HBD} also tested unweighted baselines (\texttt{class\_weight=None}) for \gls{GBDT}, Random Forest, and \gls{MLP}, and even passed our exact \texttt{ESM-2 150M HomGraph} features into \gls{GBDT} (\texttt{GBDT\_on\_ESM2\_HomGraph}). Tables~\ref{tab:exp1_fair} and~\ref{tab:exp1_fair_wilc} and Figure~\ref{fig:hinh6} show two clear findings:
+To make the machine learning comparison completely fair, we also tested unweighted baselines (\texttt{class\_weight=None}) for \gls{GBDT}, Random Forest, and \gls{MLP}, and even passed our exact \texttt{ESM-2 150M HomGraph} features into \gls{GBDT} (\texttt{GBDT\_on\_ESM2\_HomGraph}). Tables~\ref{tab:exp1_fair} and~\ref{tab:exp1_fair_wilc} and Figure~\ref{fig:hinh6} show two clear findings:
 \begin{itemize}[leftmargin=20pt]
     \item Giving our \texttt{ESM-2 HomGraph} features to fair \gls{GBDT} raises its S/R AUROC by $+7.1$ percentage points (from 0.912 to 0.982), confirming the value of the protein graph representation by itself.
     \item However, without our censored ordinal likelihood, \texttt{SelfTau}, and conformal upper bounds, unweighted tree models suffer 41.7\% to 49.4\% \gls{VME} (906 to 1,073 missed resistant isolates) on \textit{Salmonella}. Meanwhile, \texttt{UniMIC-ESM2} achieves 2.12\% \gls{VME} (20 to 23 times lower) while still beating all five fair ML baselines on held out \gls{LL} across \textit{Salmonella} ($p = 2.94 \times 10^{-8}$ to $0.0213$), cross genus adaptation (16 out of 16 wins against \texttt{GBDT\_on\_ESM2}, $p = 2.41 \times 10^{-17}$), and \textit{A.\ baumannii} ($p = 0.0020$).
@@ -1549,14 +1547,14 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_6_fair_ml_sensitivity.png}
-    \caption[Fair unweighted ML comparison and sensitivity plateaus (Round HBD)]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
+    \caption[Fair unweighted ML comparison and sensitivity plateaus]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus.}
     \label{fig:hinh6}
 \end{figure}
 
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
-\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\caption[Fair unweighted ML comparison across three cohorts]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii}.}
 \label{tab:exp1_fair} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
@@ -1660,13 +1658,13 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
 \begin{itemize}[leftmargin=20pt]
     \item \texttt{SelfTau} improves EU to NA nalidixic acid by $+11.85$ nats (from $-13.85$ to $-1.995$) and raises the four continent average \gls{LL} from $-2.289$ to $-1.355$ nats. It even outperforms \textit{Salmonella} anchored \texttt{SalTau} ($-1.465$ nats, 87.6\% coverage) because it avoids source species cutpoint bias.
     \item \texttt{w\_prog\_ess} lifts four continent two sided conformal coverage from 76.48\% to 90.50\% (nalidixic acid from 16.3\% to 99.9\%).
-    \item In Round \texttt{HBA}'s synthetic Vitek card causal experiment, we narrowed wide North American panels to commercial Vitek censoring limits while keeping the exact same genomes and true labels. \texttt{SelfTau} won on 6 out of 6 drugs and increased Essential Agreement by $+8.6$ percentage points, confirming a direct causal effect.
+    \item In our synthetic Vitek card causal experiment, we narrowed wide North American panels to commercial Vitek censoring limits while keeping the exact same genomes and true labels. \texttt{SelfTau} won on 6 out of 6 drugs and increased Essential Agreement by $+8.6$ percentage points, confirming a direct causal effect.
 \end{itemize}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_4_cross_continent_selftau.png}
-    \caption{Four real continental deployments and the synthetic Vitek panel causal test (Rounds \texttt{HBA} and \texttt{HBB}).}
+    \caption{Four real continental deployments and the synthetic Vitek panel causal test.}
     \label{fig:hinh4}
 \end{figure}
 
@@ -1695,32 +1693,32 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
 \section{Experiment 5: Multi Order Generalization, Temporal Shift, and Modular \texttt{QRDR/Porin}}
 \label{sec:ch5_exp5}
 
-To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales} and handles both chromosomal point mutations and multi year drift, Rounds \texttt{HBC} and \texttt{HBE} ran three extended benchmarks (Tables~\ref{tab:exp5_hbe} and~\ref{tab:exp5_wilc}, Figures~\ref{fig:hinh5} and~\ref{fig:hinh7}):
+To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales} and handles both chromosomal point mutations and multi year drift, we ran three extended multi order and temporal benchmarks (Tables~\ref{tab:exp5_hbe} and~\ref{tab:exp5_wilc}, Figures~\ref{fig:hinh5} and~\ref{fig:hinh7}):
 
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Modular unsupervised \texttt{QRDR/Porin} extension:} Biological checks confirm that a single \texttt{gyrA\_S83} mutation enriches ciprofloxacin resistance 149 times in \textit{E.\ coli} (from 0.5\% to 74.5\%) and reaches 99.8\% (452 out of 453) in \textit{K.\ pneumoniae}. Appending the eight unsupervised \gls{QRDR} and porin columns improves few shot \gls{LL} on both \textit{E.\ coli} (from $-0.9983$ to $-0.9621$, 26 out of 30 wins, $p=1.40\times 10^{-5}$; ciprofloxacin \gls{VME} $= 0.00\%$, AUROC $= 0.9922$) and \textit{K.\ pneumoniae} (from $-0.8275$ to $-0.7814$, 15 out of 20 wins, $p=7.30\times 10^{-3}$). On future temporal shift (\textit{E.\ coli} $\leq 2012$ predicting 2013 to 2022), \texttt{QRDR/Porin} improves every metric at once: $+0.404$ nats \gls{LL} (from $-1.467$ to $-1.063$), $+4.34$ percentage points \gls{EA} (from 80.0\% to 84.3\%), $+3.70$ percentage points AUROC (from 0.894 to 0.931), and lower \gls{VME} (from 12.6\% to 11.1\%). On future \textit{K.\ pneumoniae} (2011 to 2016), \gls{LL} rises $+0.102$ nats and \gls{EA} climbs from 69.5\% to 73.2\%.
-    \item \textbf{Expanded 6 drug \gls{WHO} Priority 1 \gls{CRAB} \textit{A.\ baumannii} (Order 2, \textit{Moraxellales}):} A model trained purely on \textit{Salmonella} reaches 0.9197 zero shot S/R AUROC on \textit{A.\ baumannii} gentamicin. Across the expanded 6 drug \gls{CRAB} dataset (600 BioSamples, 3,170 MICs, 828 exact reads, 9.2 times larger than Round \texttt{HBC}), \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-0.9061$), beating \texttt{GBDT\_Fair} (26 out of 30, $p=4.71\times 10^{-7}$), \texttt{GBDT\_on\_ESM2\_HomGraph} (29 out of 30, $p=1.64\times 10^{-7}$), and \texttt{NoTau} (21 out of 30, $p=2.02\times 10^{-3}$). It reaches 89.86\% coverage, 2.00\% \gls{VME}, 0.9018 overall AUROC, and 0.9045 carbapenem (IMP and MEM) AUROC (3.37\% \gls{VME}).
-    \item \textbf{Third bacterial order, \textit{Pseudomonas aeruginosa} (Order 3, \textit{Pseudomonadales}):} Across 500 BioSamples (3,000 MICs, 1,490 exact reads, 78.8\% non US) and 6 anti pseudomonal drugs, \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-1.4327$), beating \texttt{GBDT\_Fair} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{GBDT\_on\_ESM2} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{NoTau} 6 out of 6 drugs ($p=6.91\times 10^{-7}$), and \texttt{Scratch\_LinRaw} 25 out of 30 ($p=4.42\times 10^{-6}$). It also ranks first in AUROC (0.7548) while keeping 91.12\% conformal coverage (4.54\% \gls{VME}). As predicted before running the experiment in hypothesis \texttt{HBE10}, \textit{P.\ aeruginosa} AUROC (0.755) is lower than \textit{A.\ baumannii} (0.902) because \textit{P.\ aeruginosa} relies heavily on non \gls{NDARO} regulatory mechanisms such as \texttt{oprD} loss and \texttt{Mex} efflux derepression.
+    \item \textbf{Expanded 6 drug \gls{WHO} Priority 1 \gls{CRAB} \textit{A.\ baumannii} (Order 2, \textit{Moraxellales}):} A model trained purely on \textit{Salmonella} reaches 0.9197 zero shot S/R AUROC on \textit{A.\ baumannii} gentamicin. Across the expanded 6 drug \gls{CRAB} dataset (600 BioSamples, 3,170 MICs, 828 exact reads, 9.2 times larger than our initial two drug pilot), \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-0.9061$), beating \texttt{GBDT\_Fair} (26 out of 30, $p=4.71\times 10^{-7}$), \texttt{GBDT\_on\_ESM2\_HomGraph} (29 out of 30, $p=1.64\times 10^{-7}$), and \texttt{NoTau} (21 out of 30, $p=2.02\times 10^{-3}$). It reaches 89.86\% coverage, 2.00\% \gls{VME}, 0.9018 overall AUROC, and 0.9045 carbapenem (IMP and MEM) AUROC (3.37\% \gls{VME}).
+    \item \textbf{Third bacterial order, \textit{Pseudomonas aeruginosa} (Order 3, \textit{Pseudomonadales}):} Across 500 BioSamples (3,000 MICs, 1,490 exact reads, 78.8\% non US) and 6 anti pseudomonal drugs, \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-1.4327$), beating \texttt{GBDT\_Fair} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{GBDT\_on\_ESM2} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{NoTau} 6 out of 6 drugs ($p=6.91\times 10^{-7}$), and \texttt{Scratch\_LinRaw} 25 out of 30 ($p=4.42\times 10^{-6}$). It also ranks first in AUROC (0.7548) while keeping 91.12\% conformal coverage (4.54\% \gls{VME}). As hypothesized prior to testing, \textit{P.\ aeruginosa} AUROC (0.755) is lower than \textit{A.\ baumannii} (0.902) because \textit{P.\ aeruginosa} relies heavily on non \gls{NDARO} regulatory mechanisms such as \texttt{oprD} loss and \texttt{Mex} efflux derepression.
 \end{enumerate}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_5_ml_crossorder_temporal.png}
-    \caption[Cross order transfer, ML comparison, and temporal splits (Round HBC)]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
+    \caption[Cross order transfer, ML comparison, and temporal splits]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae}.}
     \label{fig:hinh5}
 \end{figure}
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_7_hbe_extensions.png}
-    \caption[Round HBE results: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
+    \caption[Extended benchmarks: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Extended benchmarks: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
     \label{fig:hinh7}
 \end{figure}
 
 {\footnotesize
 \setlength{\tabcolsep}{2.6pt}
 \begin{longtable}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
-\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
+\caption[Extended multi order and QRDR/Porin benchmarks]{Extended benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
 \label{tab:exp5_hbe} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
@@ -1742,7 +1740,7 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
 {\footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{@{}L{2.6cm}L{3.1cm}cccc@{}}
-\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests on extended benchmarks]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests on the extended \gls{QRDR}/porin, \gls{CRAB}, and \textit{P.\ aeruginosa} benchmarks.}
 \label{tab:exp5_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
@@ -1766,8 +1764,8 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
 
 In line with our preregistered ledger (64 passed and 32 failed out of 96 hypotheses), we report four real negative results and limits clearly:
 \begin{enumerate}[leftmargin=20pt]
-    \item \textbf{Residue attention instability:} In Round \texttt{HAV}, active site attention enrichment for \texttt{MultiDrugResCrossAttnOrdinal} on \texttt{blaCMY-2} swung across three random seeds ($3.17\times$, $0.32\times$, and $0.93\times$). This shows that attention weights should not be treated as proof of biochemical binding.
-    \item \textbf{Active learning tail bias:} Hybrid unlabeled active sampling (\texttt{Active\_Hybrid} in Rounds \texttt{HAZ} and \texttt{HBA}) hurt tail log likelihood compared to stratified random sampling by skewing the calibration set.
+    \item \textbf{Residue attention instability:} Active site attention enrichment for \texttt{MultiDrugResCrossAttnOrdinal} on \texttt{blaCMY-2} swung across three random seeds ($3.17\times$, $0.32\times$, and $0.93\times$). This shows that attention weights should not be treated as proof of biochemical binding.
+    \item \textbf{Active learning tail bias:} Hybrid unlabeled active sampling (\texttt{Active\_Hybrid}) hurt tail log likelihood compared to stratified random sampling by skewing the calibration set.
     \item \textbf{Extreme sequence divergence and \texttt{RF\_Fair} tie on \texttt{Abau6}:} The distant sulfonamide gene \texttt{sul3} ($\cos < 0.85$ to \texttt{sul1} and \texttt{sul2}) did not transfer zero shot. On \texttt{Abau6} (where 5 out of 6 drugs lack a \textit{Salmonella} prior), \texttt{UniMIC\_SelfTau} tied \texttt{RF\_Fair} statistically on \gls{LL} ($-0.9061$ versus $-0.9151$, $p = 0.792$) and had lower point \gls{EA} (59.9\% versus 73.1\%) because class balanced weights favor calibrated tails and low \gls{VME} over majority mode accuracy.
     \item \textbf{Non CDS biological ceiling and multi year drift:} Promoter changes (such as \texttt{ampC} hyper expression in \textit{E.\ coli}) and regulatory efflux shifts in \textit{P.\ aeruginosa} limit what coding sequence models can predict. In addition, multi year clonal turnover lowered unadapted \textit{K.\ pneumoniae} 2011 to 2016 coverage to 83.1\%, which shows why periodic local recalibration is necessary.
 \end{enumerate}
@@ -1782,7 +1780,7 @@ In line with our preregistered ledger (64 passed and 32 failed out of 96 hypothe
 \section{Summary of Achievements}
 \label{sec:ch6_summary}
 
-This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-ESM2}, a catalog free censored ordinal \gls{MIC} prediction system designed to bridge the gap between single serovar binary benchmarks (You et al., \textit{Engineering} 2025 \cite{you2025sarpllm}) and real hospital genomic surveillance. Across ten consecutive preregistered rounds (from \texttt{HAV} to \texttt{HBE}, 96 hypotheses with 64 passed and 32 failed) and 12 automated verification scripts (\texttt{soat\_ban\_thao\_3.py}, 104 out of 104 exact matches), five main conclusions stand out:
+This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-ESM2}, a catalog free censored ordinal \gls{MIC} prediction system designed to bridge the gap between single serovar binary benchmarks (You et al., \textit{Engineering} 2025 \cite{you2025sarpllm}) and real hospital genomic surveillance. Across ten consecutive preregistered experimental phases (96 prospective hypotheses with 64 passed and 32 failed) and 12 automated verification scripts (\texttt{soat\_ban\_thao\_3.py}, 104 out of 104 exact matches), five main conclusions stand out:
 
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Frozen protein graphs remove manual gene to drug tables:} \texttt{ESM-2 150M HomGraph} achieves 2.12\% \gls{VME} (97.88\% resistant sensitivity and 83.05\% confident susceptible clearance), 0.9847 AUROC, 91.51\% coverage, and $-0.9606$ nats \gls{LL} on 10 unseen \textit{Salmonella} serovars. It transfers 4 out of 5 unseen gene families (\texttt{LOFO}) and cuts \gls{VME} by 20 to 23 times relative to fair unweighted trees.
@@ -1820,33 +1818,33 @@ Four clear directions can extend this project further:
     app_a = r"""\documentclass[../main.tex]{subfiles}
 \begin{document}
 
-\section{Summary of the Ten Preregistered Experimental Rounds (\texttt{HAV} to \texttt{HBE})}
+\section{Summary of the Ten Preregistered Experimental Phases}
 \label{sec:app_rounds}
 
-Every major hypothesis in this project was locked in an immutable \texttt{PREREGISTRATION\_*.md} file before running code and scored automatically by dedicated round scripts (\texttt{hav\_cham.py} through \texttt{hbe\_cham.py}). Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
+Every major hypothesis in this project was locked in an immutable preregistration file before running code and scored automatically by dedicated verification scripts. Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
 
 \begin{table}[!htbp]
 \centering
-\caption{Complete ten round preregistered hypothesis ledger (\texttt{HAV} to \texttt{HBE}: 96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
+\caption[Complete ten phase preregistered hypothesis ledger]{Complete ten phase preregistered hypothesis ledger (96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
 \label{tab:app_rounds}
 \footnotesize
 \setlength{\tabcolsep}{2.8pt}
 \begin{tabular}{@{}L{1.3cm}L{3.25cm}cL{2.05cm}L{4.65cm}@{}}
 \toprule
-\textbf{Round} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
+\textbf{Phase} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
 \midrule
-\texttt{HAV} & \texttt{ESM-2} HomGraph, LOFO, ResCrossAttn & 8 / 12 & \texttt{hav\_cham.py} & 4/5 unseen gene family transfer (0/5 baselines); residue attention unstable across seeds \\
-\texttt{HAW} & \texttt{ESM-2 150M} scaling + \texttt{w\_prog\_ess} & 7 / 10 & \texttt{haw\_cham.py} & 2.12\% VME on 10 \textit{Salmonella} serovars; \texttt{w\_prog\_ess} fixes Kish ESS collapse \\
-\texttt{HAX} & Blind external \textit{E.\ coli} \& \textit{K.\ pn.} & 6 / 10 & \texttt{hax\_cham.py} & Discovered \texttt{blaEC} and \texttt{blaCMY-2} chromosomal core collision \\
-\texttt{HAY} & Core masking + few shot adaptation & 6 / 9 & \texttt{hay\_cham.py} & Rescued \textit{E.\ coli} FOX 15$\times$ \& AUG 195$\times$; exposed negative transfer on \textit{K.\ pn.} \\
-\texttt{HAZ} & \texttt{SelfCoreDecouple} + \texttt{AdaptiveTransfer} & 7 / 10 & \texttt{haz\_cham.py} & 100\% unsupervised core separation; nested CV shuts off prior 90\% on \textit{K.\ pn.} FOX \\
-\texttt{HBA} & \texttt{SelfTau} + 4 continents + Vitek test & 6 / 10 & \texttt{hba\_cham.py} & $+11.85$ nats EU$\rightarrow$NA NAL; 6/6 Vitek wins; \texttt{SelfTau} beats \texttt{SalTau} \\
-\texttt{HBB} & Full \texttt{SelfTau} + \texttt{w\_prog\_ess} unification & 4 / 6 & \texttt{hbb\_cham.py} & 4 continent coverage $76.5\% \rightarrow 90.5\%$; $\geq 90.5\%$ across all 6 core regimes \\
-\texttt{HBC} & Cross order \textit{A.\ baumannii} + temporal + ML & 6 / 9 & \texttt{hbc\_cham.py} & 0.9197 zero shot cross order AUROC; first on 3 genus temporal splits \\
-\texttt{HBD} & Fair unweighted ML + sensitivity plateaus & 6 / 10 & \texttt{hbd\_cham.py} & 20 to 23$\times$ lower VME vs.\ fair trees; flat 16$\times$/7$\times$ sensitivity plateaus \\
-\texttt{HBE} & \texttt{QRDR/Porin} + 6 drug CRAB + \textit{P.\ aeruginosa} & 8 / 10 & \texttt{hbe\_cham.py} & $+0.404$ nats temporal \textit{E.\ coli}; 225/225 core precision across 3 orders; first in LL on Order 2 \& 3 \\
+Phase 1 & \texttt{ESM-2} HomGraph, LOFO, ResCrossAttn & 8 / 12 & \texttt{hav\_cham.py} & 4/5 unseen gene family transfer (0/5 baselines); residue attention unstable across seeds \\
+Phase 2 & \texttt{ESM-2 150M} scaling + \texttt{w\_prog\_ess} & 7 / 10 & \texttt{haw\_cham.py} & 2.12\% VME on 10 \textit{Salmonella} serovars; \texttt{w\_prog\_ess} fixes Kish ESS collapse \\
+Phase 3 & Blind external \textit{E.\ coli} \& \textit{K.\ pn.} & 6 / 10 & \texttt{hax\_cham.py} & Discovered \texttt{blaEC} and \texttt{blaCMY-2} chromosomal core collision \\
+Phase 4 & Core masking + few shot adaptation & 6 / 9 & \texttt{hay\_cham.py} & Rescued \textit{E.\ coli} FOX 15$\times$ \& AUG 195$\times$; exposed negative transfer on \textit{K.\ pn.} \\
+Phase 5 & \texttt{SelfCoreDecouple} + \texttt{AdaptiveTransfer} & 7 / 10 & \texttt{haz\_cham.py} & 100\% unsupervised core separation; nested CV shuts off prior 90\% on \textit{K.\ pn.} FOX \\
+Phase 6 & \texttt{SelfTau} + 4 continents + Vitek test & 6 / 10 & \texttt{hba\_cham.py} & $+11.85$ nats EU$\rightarrow$NA NAL; 6/6 Vitek wins; \texttt{SelfTau} beats \texttt{SalTau} \\
+Phase 7 & Full \texttt{SelfTau} + \texttt{w\_prog\_ess} unification & 4 / 6 & \texttt{hbb\_cham.py} & 4 continent coverage $76.5\% \rightarrow 90.5\%$; $\geq 90.5\%$ across all 6 core regimes \\
+Phase 8 & Cross order \textit{A.\ baumannii} + temporal + ML & 6 / 9 & \texttt{hbc\_cham.py} & 0.9197 zero shot cross order AUROC; first on 3 genus temporal splits \\
+Phase 9 & Fair unweighted ML + sensitivity plateaus & 6 / 10 & \texttt{hbd\_cham.py} & 20 to 23$\times$ lower VME vs.\ fair trees; flat 16$\times$/7$\times$ sensitivity plateaus \\
+Phase 10 & \texttt{QRDR/Porin} + 6 drug CRAB + \textit{P.\ aeruginosa} & 8 / 10 & \texttt{hbe\_cham.py} & $+0.404$ nats temporal \textit{E.\ coli}; 225/225 core precision across 3 orders; first in LL on Order 2 \& 3 \\
 \midrule
-\textbf{Total} & \textbf{10 Consecutive Preregistered Rounds} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
+\textbf{Total} & \textbf{10 Preregistered Phases} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
 \bottomrule
 \end{tabular}
 \end{table}

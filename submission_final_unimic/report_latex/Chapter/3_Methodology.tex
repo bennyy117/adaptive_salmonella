@@ -86,12 +86,12 @@ Table~\ref{tab:dataset_summary} lists the complete sample counts across the sour
 \textit{S.\ enterica} Blind External & \textit{Entero\-bacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 overlap) \\
 \textit{E.\ coli} Cross Genus & \textit{Entero\-bacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
 \textit{K.\ pneumoniae} Cross Genus & \textit{Entero\-bacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
-\textit{A.\ baumannii} CRAB (HBE) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
-\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
+\textit{A.\ baumannii} CRAB (Order 2) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
+\textit{P.\ aeruginosa} (Order 3) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
 \midrule
 \textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 RefSeq proteins in \texttt{ESM-2 150M}} \\
 \bottomrule
-\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
+\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes in the unified 4,503 BioSample archive.}
 \end{tabular}
 \end{table}
 
@@ -168,7 +168,7 @@ Recompute $d_v \leftarrow \max(\sum_{u \in \mathcal{I}_{\text{tr}}} [\mathbf{A}_
 \section{Block 4: Optional Unsupervised \texttt{QRDR/Porin} Extension}
 \label{sec:ch3_qrdr}
 
-Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together with truncations of outer membrane porins (\textit{ompF}/\textit{ompK35} and \textit{ompC}/\textit{ompK36}), are not captured by acquired \gls{NDARO} gene presence. Round \texttt{HBE} therefore adds an optional, fully unsupervised eight feature matrix $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ extracted from four standard \gls{BVBRC} protein families (PGFams): \texttt{PGF\_03272313} (\textit{gyrA}), \texttt{PGF\_00057270} (\textit{parC}), \texttt{PGF\_00027887} (\textit{ompF}/\textit{ompK35}), and \texttt{PGF\_05544637} (\textit{ompC}/\textit{ompK36}).
+Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together with truncations of outer membrane porins (\textit{ompF}/\textit{ompK35} and \textit{ompC}/\textit{ompK36}), are not captured by acquired \gls{NDARO} gene presence. We therefore include an optional, fully unsupervised eight feature matrix $\mathbf{X}_{\text{qp}} \in \{0,1\}^{N \times 8}$ extracted from four standard \gls{BVBRC} protein families (PGFams): \texttt{PGF\_03272313} (\textit{gyrA}), \texttt{PGF\_00057270} (\textit{parC}), \texttt{PGF\_00027887} (\textit{ompF}/\textit{ompK35}), and \texttt{PGF\_05544637} (\textit{ompC}/\textit{ompK36}).
 
 \begin{itemize}[leftmargin=20pt]
     \item \textbf{QRDR motif parsing (5 binary features):} We locate the conserved catalytic motif \texttt{HPHGD[X1][A/V][V/I/C/S][Y/F][X2]} and check the residues at offsets $+5$ and $+9$. Any change away from the wild type residue sets binary indicators for \texttt{gyrA\_S83} ($X_1 \neq \text{S}$), \texttt{gyrA\_D87} ($X_2 \neq \text{D}$), double mutation \texttt{gyrA\_dbl}, \texttt{parC\_S80} ($X_1 \neq \text{S}$), and \texttt{parC\_E84} ($X_2 \neq \text{E}$).

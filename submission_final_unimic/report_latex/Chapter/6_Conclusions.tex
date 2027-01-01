@@ -4,7 +4,7 @@
 \section{Summary of Achievements}
 \label{sec:ch6_summary}
 
-This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-ESM2}, a catalog free censored ordinal \gls{MIC} prediction system designed to bridge the gap between single serovar binary benchmarks (You et al., \textit{Engineering} 2025 \cite{you2025sarpllm}) and real hospital genomic surveillance. Across ten consecutive preregistered rounds (from \texttt{HAV} to \texttt{HBE}, 96 hypotheses with 64 passed and 32 failed) and 12 automated verification scripts (\texttt{soat\_ban\_thao\_3.py}, 104 out of 104 exact matches), five main conclusions stand out:
+This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-ESM2}, a catalog free censored ordinal \gls{MIC} prediction system designed to bridge the gap between single serovar binary benchmarks (You et al., \textit{Engineering} 2025 \cite{you2025sarpllm}) and real hospital genomic surveillance. Across ten consecutive preregistered experimental phases (96 prospective hypotheses with 64 passed and 32 failed) and 12 automated verification scripts (\texttt{soat\_ban\_thao\_3.py}, 104 out of 104 exact matches), five main conclusions stand out:
 
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Frozen protein graphs remove manual gene to drug tables:} \texttt{ESM-2 150M HomGraph} achieves 2.12\% \gls{VME} (97.88\% resistant sensitivity and 83.05\% confident susceptible clearance), 0.9847 AUROC, 91.51\% coverage, and $-0.9606$ nats \gls{LL} on 10 unseen \textit{Salmonella} serovars. It transfers 4 out of 5 unseen gene families (\texttt{LOFO}) and cuts \gls{VME} by 20 to 23 times relative to fair unweighted trees.

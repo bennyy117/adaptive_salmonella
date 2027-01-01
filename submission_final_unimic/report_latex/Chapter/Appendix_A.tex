@@ -1,33 +1,33 @@
 \documentclass[../main.tex]{subfiles}
 \begin{document}
 
-\section{Summary of the Ten Preregistered Experimental Rounds (\texttt{HAV} to \texttt{HBE})}
+\section{Summary of the Ten Preregistered Experimental Phases}
 \label{sec:app_rounds}
 
-Every major hypothesis in this project was locked in an immutable \texttt{PREREGISTRATION\_*.md} file before running code and scored automatically by dedicated round scripts (\texttt{hav\_cham.py} through \texttt{hbe\_cham.py}). Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
+Every major hypothesis in this project was locked in an immutable preregistration file before running code and scored automatically by dedicated verification scripts. Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
 
 \begin{table}[!htbp]
 \centering
-\caption{Complete ten round preregistered hypothesis ledger (\texttt{HAV} to \texttt{HBE}: 96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
+\caption[Complete ten phase preregistered hypothesis ledger]{Complete ten phase preregistered hypothesis ledger (96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
 \label{tab:app_rounds}
 \footnotesize
 \setlength{\tabcolsep}{2.8pt}
 \begin{tabular}{@{}L{1.3cm}L{3.25cm}cL{2.05cm}L{4.65cm}@{}}
 \toprule
-\textbf{Round} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
+\textbf{Phase} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
 \midrule
-\texttt{HAV} & \texttt{ESM-2} HomGraph, LOFO, ResCrossAttn & 8 / 12 & \texttt{hav\_cham.py} & 4/5 unseen gene family transfer (0/5 baselines); residue attention unstable across seeds \\
-\texttt{HAW} & \texttt{ESM-2 150M} scaling + \texttt{w\_prog\_ess} & 7 / 10 & \texttt{haw\_cham.py} & 2.12\% VME on 10 \textit{Salmonella} serovars; \texttt{w\_prog\_ess} fixes Kish ESS collapse \\
-\texttt{HAX} & Blind external \textit{E.\ coli} \& \textit{K.\ pn.} & 6 / 10 & \texttt{hax\_cham.py} & Discovered \texttt{blaEC} and \texttt{blaCMY-2} chromosomal core collision \\
-\texttt{HAY} & Core masking + few shot adaptation & 6 / 9 & \texttt{hay\_cham.py} & Rescued \textit{E.\ coli} FOX 15$\times$ \& AUG 195$\times$; exposed negative transfer on \textit{K.\ pn.} \\
-\texttt{HAZ} & \texttt{SelfCoreDecouple} + \texttt{AdaptiveTransfer} & 7 / 10 & \texttt{haz\_cham.py} & 100\% unsupervised core separation; nested CV shuts off prior 90\% on \textit{K.\ pn.} FOX \\
-\texttt{HBA} & \texttt{SelfTau} + 4 continents + Vitek test & 6 / 10 & \texttt{hba\_cham.py} & $+11.85$ nats EU$\rightarrow$NA NAL; 6/6 Vitek wins; \texttt{SelfTau} beats \texttt{SalTau} \\
-\texttt{HBB} & Full \texttt{SelfTau} + \texttt{w\_prog\_ess} unification & 4 / 6 & \texttt{hbb\_cham.py} & 4 continent coverage $76.5\% \rightarrow 90.5\%$; $\geq 90.5\%$ across all 6 core regimes \\
-\texttt{HBC} & Cross order \textit{A.\ baumannii} + temporal + ML & 6 / 9 & \texttt{hbc\_cham.py} & 0.9197 zero shot cross order AUROC; first on 3 genus temporal splits \\
-\texttt{HBD} & Fair unweighted ML + sensitivity plateaus & 6 / 10 & \texttt{hbd\_cham.py} & 20 to 23$\times$ lower VME vs.\ fair trees; flat 16$\times$/7$\times$ sensitivity plateaus \\
-\texttt{HBE} & \texttt{QRDR/Porin} + 6 drug CRAB + \textit{P.\ aeruginosa} & 8 / 10 & \texttt{hbe\_cham.py} & $+0.404$ nats temporal \textit{E.\ coli}; 225/225 core precision across 3 orders; first in LL on Order 2 \& 3 \\
+Phase 1 & \texttt{ESM-2} HomGraph, LOFO, ResCrossAttn & 8 / 12 & \texttt{hav\_cham.py} & 4/5 unseen gene family transfer (0/5 baselines); residue attention unstable across seeds \\
+Phase 2 & \texttt{ESM-2 150M} scaling + \texttt{w\_prog\_ess} & 7 / 10 & \texttt{haw\_cham.py} & 2.12\% VME on 10 \textit{Salmonella} serovars; \texttt{w\_prog\_ess} fixes Kish ESS collapse \\
+Phase 3 & Blind external \textit{E.\ coli} \& \textit{K.\ pn.} & 6 / 10 & \texttt{hax\_cham.py} & Discovered \texttt{blaEC} and \texttt{blaCMY-2} chromosomal core collision \\
+Phase 4 & Core masking + few shot adaptation & 6 / 9 & \texttt{hay\_cham.py} & Rescued \textit{E.\ coli} FOX 15$\times$ \& AUG 195$\times$; exposed negative transfer on \textit{K.\ pn.} \\
+Phase 5 & \texttt{SelfCoreDecouple} + \texttt{AdaptiveTransfer} & 7 / 10 & \texttt{haz\_cham.py} & 100\% unsupervised core separation; nested CV shuts off prior 90\% on \textit{K.\ pn.} FOX \\
+Phase 6 & \texttt{SelfTau} + 4 continents + Vitek test & 6 / 10 & \texttt{hba\_cham.py} & $+11.85$ nats EU$\rightarrow$NA NAL; 6/6 Vitek wins; \texttt{SelfTau} beats \texttt{SalTau} \\
+Phase 7 & Full \texttt{SelfTau} + \texttt{w\_prog\_ess} unification & 4 / 6 & \texttt{hbb\_cham.py} & 4 continent coverage $76.5\% \rightarrow 90.5\%$; $\geq 90.5\%$ across all 6 core regimes \\
+Phase 8 & Cross order \textit{A.\ baumannii} + temporal + ML & 6 / 9 & \texttt{hbc\_cham.py} & 0.9197 zero shot cross order AUROC; first on 3 genus temporal splits \\
+Phase 9 & Fair unweighted ML + sensitivity plateaus & 6 / 10 & \texttt{hbd\_cham.py} & 20 to 23$\times$ lower VME vs.\ fair trees; flat 16$\times$/7$\times$ sensitivity plateaus \\
+Phase 10 & \texttt{QRDR/Porin} + 6 drug CRAB + \textit{P.\ aeruginosa} & 8 / 10 & \texttt{hbe\_cham.py} & $+0.404$ nats temporal \textit{E.\ coli}; 225/225 core precision across 3 orders; first in LL on Order 2 \& 3 \\
 \midrule
-\textbf{Total} & \textbf{10 Consecutive Preregistered Rounds} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
+\textbf{Total} & \textbf{10 Preregistered Phases} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
 \bottomrule
 \end{tabular}
 \end{table}

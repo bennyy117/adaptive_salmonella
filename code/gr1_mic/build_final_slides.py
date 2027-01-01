@@ -272,7 +272,7 @@ def build_deck():
     add_bullets(sl, 0.45, 3.15, 12.4, 3.4, [
         ("Problem", "Culture AST takes 24 to 72 hours; binary ML drops censored MICs and fails across hospitals."),
         ("Method", "5 core modules (ESM-2 graph, SelfCoreDecouple, AdaptiveTransfer, SelfTau, Conformal) + QRDR/Porin."),
-        ("Rigor", "10 preregistered rounds (HAV to HBE): 96 locked tests (64 passed, 32 failed vs 23.55 expected)."),
+        ("Rigor", "10 preregistered experimental phases: 96 locked tests (64 passed, 32 failed vs 23.55 expected)."),
         ("Positioning", "Honest clinical triage & surveillance tool (defer uncertain cases to culture AST)."),
     ], font_pt=20, space_after=12)
 
@@ -402,7 +402,7 @@ def build_deck():
         "• 60-step bisection enforces Kish ESS >= 15%.",
         "• Restores 4-continent coverage: 76.5% -> 90.5%.",
     ], accent=NAVY, font_pt=23)
-    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Modular QRDR & Porin (HBE)", [
+    add_panel(sl, 6.80, 1.15, 6.05, 5.25, "Modular QRDR & Porin Extension", [
         "• 8 unsupervised features: gyrA, parC, OmpF/C.",
         "• gyrA_S83 enriches CIP-R 149x in E. coli.",
         "• Future E. coli (2013 to 2022): +0.404 nats LL.",
@@ -466,7 +466,7 @@ def build_deck():
     ], accent=NAVY, font_pt=21, v_center=True)
 
     sl = add_slide(
-        prs, "Result 1B: Fair Unweighted ML Decomposition (Round HBD)", notes_list,
+        prs, "Result 1B: Fair Unweighted ML Decomposition", notes_list,
         "Để đối chứng công bằng nhất với các mô hình học máy cổ điển, chúng em loại bỏ hoàn toàn trọng số lớp gây lệch xác suất "
         "trên GBDT, Random Forest và MLP, thậm chí đưa chính đặc trưng đồ thị ESM-2 của chúng em vào cho GBDT. Kết quả tách bạch "
         "rất rõ: đồ thị ESM-2 tự nó giúp GBDT tăng 7,1 điểm phần trăm AUROC. Tuy nhiên, nếu thiếu mô hình hồi quy kiểm duyệt và "
@@ -510,7 +510,7 @@ def build_deck():
 
     sl = add_slide(
         prs, "Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin", notes_list,
-        "Trong đợt kiểm thử mở rộng HBE, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo "
+        "Ở thử nghiệm mở rộng đa bộ vi khuẩn và theo thời gian, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo "
         "thời gian. Với nhánh QRDR và Porin trên E. coli tương lai giai đoạn 2013 đến 2022, mọi độ đo đều tăng đồng loạt: "
         "log-likelihood tăng +0,404 nats, EA tăng lên 84,3% và VME ciprofloxacin giảm về đúng 0,00%. Trên bộ vi khuẩn thứ hai "
         "A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi "
