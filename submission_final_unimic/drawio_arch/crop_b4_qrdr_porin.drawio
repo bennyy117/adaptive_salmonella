@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-01-01T00:00:00.000Z" agent="UniMIC-ESM2" version="24.0.0">
+  <diagram id="diag1" name="Khối 4 QRDR Porin">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1364" pageHeight="308" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;Khối 1: Bộ gen&lt;/b&gt;&lt;br/&gt;4 họ PGFam&lt;br/&gt;gyrA, parC, Omp" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;fontColor=#64748B;fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="16" y="68" width="196" height="164" as="geometry" /></mxCell>
+        <mxCell id="3" value="&lt;b&gt;4A. Quét motif QRDR&lt;/b&gt;&lt;br/&gt;gyrA S83, D87&lt;br/&gt;parC S80, E84" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#003366;strokeWidth=2;fontColor=#0F172A;fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="292" y="68" width="212" height="164" as="geometry" /></mxCell>
+        <mxCell id="4" value="&lt;b&gt;4B. Kiểm tra Porin&lt;/b&gt;&lt;br/&gt;Thiếu hoặc cụt &amp;lt; 80%&lt;br/&gt;OmpF/OmpK35, OmpC" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#B81D24;strokeWidth=2.5;fontColor=#0F172A;fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="580" y="68" width="212" height="164" as="geometry" /></mxCell>
+        <mxCell id="5" value="&lt;b&gt;4C. Nối ma trận&lt;/b&gt;&lt;br/&gt;X_qp (N x 8) nhị phân&lt;br/&gt;X_ft = [X_tilde, X_qp]" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#003366;strokeWidth=2;fontColor=#0F172A;fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="868" y="68" width="212" height="164" as="geometry" /></mxCell>
+        <mxCell id="6" value="&lt;b&gt;Khối 5: Hồi quy&lt;/b&gt;&lt;br/&gt;Hồi quy kiểm duyệt&lt;br/&gt;L-BFGS-B" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1.5;fontColor=#64748B;fontFamily=Calibri;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1156" y="68" width="192" height="164" as="geometry" /></mxCell>
+        <mxCell id="7" value="chuỗi protein" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Calibri;fontSize=13;fontColor=#334155;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="8" value="4 cột QRDR" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#003366;strokeWidth=2;endArrow=block;endFill=1;fontFamily=Calibri;fontSize=13;fontColor=#334155;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="9" value="4 cột Porin" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#003366;strokeWidth=2;endArrow=block;endFill=1;fontFamily=Calibri;fontSize=13;fontColor=#334155;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="10" value="X_qp (N x 8)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#94A3B8;strokeWidth=1.2;endArrow=block;endFill=1;fontFamily=Calibri;fontSize=13;fontColor=#334155;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
