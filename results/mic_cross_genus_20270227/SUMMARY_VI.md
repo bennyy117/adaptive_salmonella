@@ -5,7 +5,7 @@ Chạy ngày 29/12/2026 trên bộ dữ liệu độc lập tải trực tiếp 
 - **Kiểm định mù *Escherichia coli* (taxon `562`):** `600` bộ gen, **`2.944` quan sát MIC pha loãng** (`1.668` đo chính xác, `6` thuốc `>= 20` exact, `901` R; **`68,1%` ngoài Mỹ**: Canada, Anh, Đức, Đan Mạch, Zimbabwe; trộn chuẩn CLSI + EUCAST).
 - **Kiểm định mù *Klebsiella pneumoniae* (taxon `573`):** `600` bộ gen, **`2.400` quan sát MIC pha loãng** (`935` đo chính xác, `4` thuốc `>= 20` exact, `1.580` R tỷ lệ kháng MDR `44%–88%`; **`97,3%` ngoài Mỹ**: Việt Nam `1.092`, Anh `752`, Thái Lan `296`, Ý `104`, Hy Lạp `84`; đa phương pháp MIC / Agar dilution / Broth dilution / VITEK 2; chủ yếu EUCAST).
 - **Chốt trước:** [PREREGISTRATION_HAX.md](PREREGISTRATION_HAX.md).
-- **Mã nguồn:** `code/gr1_mic/{hax_kha_thi,hax_lay_du_lieu,hax_chay,hax_cham}.py`.
+- **Mã nguồn:** `code/gr2_mic/{hax_kha_thi,hax_lay_du_lieu,hax_chay,hax_cham}.py`.
 - **Kiểm chứng độc lập:** `verify_hax.py` → `verify_hax.txt`: **`49/49` phép kiểm khớp (`0` lệch, `TAT CA KHOP`)**.
 - **Chấm dự đoán chốt trước:** **`7/10` đạt, `3/10` trượt (dự báo trượt đúng `3,00` — sai số hiệu chuẩn `0,00`!)**.
 

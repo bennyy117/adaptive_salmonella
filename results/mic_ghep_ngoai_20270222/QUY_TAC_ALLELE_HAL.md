@@ -6,8 +6,8 @@ Không sửa sau khi `hal_dong_thuan.csv` tồn tại.
 ## Vấn đề phải giải trước
 
 Lời dặn của phiên điều phối: lấy allele từ "ký hiệu phần tử NDARO" của `sp_gene` BV-BRC, khớp với cột
-`allele` của `results/gr1_catalog_20261208/av_bang_allele.csv`, ký hiệu không có trong bảng thì dùng quy tắc
-gốc họ (`goc`) của `code/gr1_catalog/part_av.py`, và báo bao nhiêu ký hiệu không gán được.
+`allele` của `results/gr2_catalog_20261208/av_bang_allele.csv`, ký hiệu không có trong bảng thì dùng quy tắc
+gốc họ (`goc`) của `code/gr2_catalog/part_av.py`, và báo bao nhiêu ký hiệu không gán được.
 
 Đã đếm (chỉ đếm dữ liệu đặc trưng, chưa nhìn nhãn hay kết quả nào): trong 39.397 bản ghi NDARO của
 `hag_sp_gene_ndaro.csv`, **36.809 bản ghi để trống trường `gene`**, chỉ có 28 ký hiệu khác nhau. Nhưng mỗi

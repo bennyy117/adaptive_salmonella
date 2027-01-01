@@ -1,8 +1,8 @@
 # Figure and table legends (working draft, written 12:33 on 14/12/2026)
 
-Figures are drawn by `code/gr1_mic/hinh_bai2.py` (Anaconda Python; matplotlib). Each figure is
+Figures are drawn by `code/gr2_mic/hinh_bai2.py` (Anaconda Python; matplotlib). Each figure is
 accompanied by a CSV of the plotted values, named `hinh_N_data.csv`. Table 1 is `bang_1.csv`, built by
-`code/gr1_mic/bang_1_bai2.py`.
+`code/gr2_mic/bang_1_bai2.py`.
 
 ## Table 1
 

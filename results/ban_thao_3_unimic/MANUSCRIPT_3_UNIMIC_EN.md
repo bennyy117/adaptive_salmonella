@@ -1,7 +1,7 @@
 # UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents
 
 **Submission Package:** [`results/ban_thao_3_unimic/`](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/ban_thao_3_unimic) ([`MANUSCRIPT_3_UNIMIC_Q1.docx`](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/ban_thao_3_unimic/MANUSCRIPT_3_UNIMIC_Q1.docx), [`SUPPLEMENTARY_INFO_UNIMIC_Q1.docx`](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/ban_thao_3_unimic/SUPPLEMENTARY_INFO_UNIMIC_Q1.docx), 7 figures, 8 main tables + Tables S1–S7, Cover Letter, Reviewer Response Prep)  
-**Automated Audit Script:** [`code/gr1_mic/soat_ban_thao_3.py`](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/soat_ban_thao_3.py) (independently verifies every table, figure CSV, all **96 preregistered predictions across 10 rounds `HAV–HBE` [64 passed, 32 failed]**, and all **12 repository verification suites** with zero discrepancies).
+**Automated Audit Script:** [`code/gr2_mic/soat_ban_thao_3.py`](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/soat_ban_thao_3.py) (independently verifies every table, figure CSV, all **96 preregistered predictions across 10 rounds `HAV–HBE` [64 passed, 32 failed]**, and all **12 repository verification suites** with zero discrepancies).
 
 ---
 

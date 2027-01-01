@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện:** 29/12/2026
 - **Tệp chốt trước:** [PREREGISTRATION_HBB.md](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_unimic_final_20270303/PREREGISTRATION_HBB.md) (khóa trước khi chạy)
-- **Mã nguồn:** [hbb_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hbb_chay.py), [hbb_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hbb_cham.py)
+- **Mã nguồn:** [hbb_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hbb_chay.py), [hbb_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hbb_cham.py)
 - **Kiểm chứng độc lập:** [verify_hbb.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_unimic_final_20270303/verify_hbb.py) — **`15/15` `TAT CA KHOP`** (`G0a sal_sot_diff = 0`, `hba_diff = 2,22e-16`, `G0b <= 3,59e-8`).
 
 ## 1. Kết quả nổi bật (`6/8` đạt, `2/8` trượt; dự báo trượt `1,55`)

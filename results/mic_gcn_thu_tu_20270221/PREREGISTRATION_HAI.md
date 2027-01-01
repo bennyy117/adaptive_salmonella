@@ -6,7 +6,7 @@ phat hien TRUOC khi co ket qua, ghi ngay trong tep kem gio va ly do.
 ## Vi sao dot nay ton tai
 
 Ban thao thu hai ghi rang bieu dien hoc tren do thi chua duoc thu va la "lan thu tu nhien nhat tiep
-theo cho mot mo hinh nen manh hon". GR1 cua anh la mot GCN, nen day la cau hoi kien truc anh van hoi.
+theo cho mot mo hinh nen manh hon". GR2 cua anh la mot GCN, nen day la cau hoi kien truc anh van hoi.
 Ba lan truoc da thu lam mo hinh nen manh hon: lam giau dac trung (HZ), bo ti le odds (HAA), tang cuong
 gradient tren chinh ham hop ly (HAB). Theo quy tac da chot, ca ba khong "manh hon deu": tang cuong chi
 nang log hop ly giu lai tren 4 trong 10 thuoc. Dot nay hoi lan thu tu, bang dung thuoc do ay.
@@ -17,7 +17,7 @@ va k mer thang khi chia ngau nhien nhung thua khi bo mot serovar (`results/loso_
 
 ## Da lam truoc khi viet tep nay (khong cham nhan cua muoi thuoc nghien cuu)
 
-- **Ham hop ly viet lai bang torch** (`code/gr1_mic/hai_mo_hinh.py`), float64, so voi
+- **Ham hop ly viet lai bang torch** (`code/gr2_mic/hai_mo_hinh.py`), float64, so voi
   `mo_hinh_thu_tu.loglik` tren cung tham so: 20 bo tham so ngau nhien (K 3 toi 9, ca ba kieu kiem
   duyet) va hai thuoc ngoai nghien cuu voi tham so tu chinh `TT.fit`: lech lon nhat 8,9 nhan 10 mu
   am 16. Bo toi uu torch (L-BFGS, tim buoc Wolfe manh) tren mo hinh tuyen tinh dat muc tieu phat cua
@@ -31,7 +31,7 @@ va k mer thang khi chia ngau nhien nhung thua khi bo mot serovar (`results/loso_
   xac dinh tren **23 o** (it nhat 5 ca khang), tong **574 ca khang**, o nam thuoc; doi 0,01 trong ti
   le bo sot gop la khoang 6 ca. Mot o day du (5 nhanh, khoang 9 lan khop moi nhanh, ca hai cach hieu
   chuan) mat khoang 2 phut tren mot luong; 74 o chia ba tien trinh khoang mot gio.
-- **Chon do phat lam** (`code/gr1_mic/hai_chinh.py`, `hai_chot_lam.py`) tren BON THUOC NGOAI nghien
+- **Chon do phat lam** (`code/gr2_mic/hai_chinh.py`, `hai_chot_lam.py`) tren BON THUOC NGOAI nghien
   cuu: ampicillin, tetracycline, ceftriaxone, trimethoprim/sulfamethoxazole. Cung bo gen va cung 30
   ho gene nhung nhan khong thuoc bai. Bo mot serovar, tieu chi log hop ly co kiem duyet giu lai gop
   tren moi o; hoa trong 1e-4 thi lay lam lon hon. Luoi 0,01 / 0,03 / 0,1 / 0,3 / 1 / 3 / 10.
@@ -65,7 +65,7 @@ Them mot lan khop chinh thu hai cua gcn voi hat giong khac, chi de do nhieu khoi
 
 ## Cach chon o va hai cach hieu chuan
 
-Cach chon o, chia 75/25 va hat giong giu NGUYEN nhu `code/gr1_mic/chay_hab.py`.
+Cach chon o, chia 75/25 va hat giong giu NGUYEN nhu `code/gr2_mic/chay_hab.py`.
 
 - **P1 (giong HAB, de dat canh diem tang cuong tren Hinh 5)**: tap hai phia bang conformal chia doi
   chuan 75/25 trong tap huan luyen; can tren mot phia bang gop diem lech cheo dong, nguong khong trong
@@ -125,7 +125,7 @@ Tong so lan sai du bao: 3,80 tren 10.
 Phan tich phu MO TA, khong cham: (a) ti le bo sot voi nhan khang DUNG theo CLSI (phien HAH chi ra quy
 uoc `t >= log2(R)` goi sai ca "> v" khi 2v = R: sulfisoxazole 227 ca, cefoxitin 10 ca); dot nay giu
 quy uoc cu cho moi phep cham de so duoc voi HAB, va tinh lai bang nhan dung tu du doan da luu
-(`code/gr1_mic/hai_nhan_dung.py`). (b) Cung cac phep so voi tuyen tinh cho mlp, xao, don, in day du.
+(`code/gr2_mic/hai_nhan_dung.py`). (b) Cung cac phep so voi tuyen tinh cho mlp, xao, don, in day du.
 (c) So o va thuoc ma moi nhanh hoc hon tang cuong.
 
 ## Quy tac rong

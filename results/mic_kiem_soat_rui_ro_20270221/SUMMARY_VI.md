@@ -255,6 +255,6 @@ Hai chữ "đạt" cần nói kèm. HAH5 đạt nhờ **2 ca** trên 509, nên �
 - `cham_hah.txt`, `hah_cham.csv`, `ledger_rows.csv`.
 - `verify_hah.py`: tính lại độc lập mọi con số, kể cả mọi con số trích trong tệp này
   (`so_trich_tom_tat.csv`), và khớp lại hai mô hình từ đầu. In `TAT CA KHOP`.
-- Mã: `code/gr1_mic/hah_kha_thi.py`, `hah_chay.py`, `hah_cham.py`, `hah_so_cai.py`.
+- Mã: `code/gr2_mic/hah_kha_thi.py`, `hah_chay.py`, `hah_cham.py`, `hah_so_cai.py`.
 
 Bản cuối ghi lúc 19:40 ngày 14/12/2026, sau khi `verify_hah.py` in `TAT CA KHOP` lúc 19:40 (`verify_hah.txt`).

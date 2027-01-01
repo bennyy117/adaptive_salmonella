@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+sys.path.insert(0, str(ROOT / "code/gr2_mic"))
 import hba_chay as HBA_RUN
 
 HAW = ROOT / "results/mic_prog_scale_20270226"

@@ -135,7 +135,7 @@ xuất hiện; lần sau ngưỡng phải ghi số cũ đủ chữ số kèm m�
 - `han_cu_va_dung.csv`: **bảng số cũ và số nhãn đúng** cạnh nhau, mọi đại lượng.
 - `han_theo_o.csv` (51 ô, ba nhánh, cả hai nhãn) và `han_du_doan_phan*.npz` (ma trận xác suất, điểm lệch).
 - `hy_quy_uoc.csv`, `hy_kiem_duyet.csv`, `hy_kiem_duyet_theo_thuoc.csv`, `hy_*_du_doan_phan*.npz`.
-- Mã: `code/gr1_mic/han_chay.py`, `han_hy.py`, `han_cham.py`, `han_so_cai.py`.
+- Mã: `code/gr2_mic/han_chay.py`, `han_hy.py`, `han_cham.py`, `han_so_cai.py`.
 
 ## Kiểm chứng
 

@@ -108,7 +108,7 @@ xao 0,3619, **gcn 0,3865**. GCN khớp quá nhiều nhất.
 
 ## Vì sao đồ thị làm hại: hiệu ứng của cơ chế bị loang
 
-Mô tả, viết sau chốt trước, không chấm (`hieu_ung_hai.txt`, `code/gr1_mic/hai_hieu_ung.py`). Khớp mỗi
+Mô tả, viết sau chốt trước, không chấm (`hieu_ung_hai.txt`, `code/gr2_mic/hai_hieu_ung.py`). Khớp mỗi
 nhánh trên toàn bộ bộ gen của một thuốc rồi đo hiệu ứng đơn của họ có hệ số tuyến tính lớn nhất, tức
 eta khi bộ gen chỉ mang họ ấy trừ eta khi không mang gì. Xếp theo số láng giềng của họ ấy trên đồ thị
 thật:
@@ -270,7 +270,7 @@ class weighting reaches" ở chloramphenicol nay có thêm MLP cùng đạt 0,04
 - `cham_hai.txt` chấm theo chốt trước; `hai_so_bao_cao.json` mọi con số báo cáo; `ledger_rows.csv` sổ cái.
 - Phân tích phụ: `nhan_dung_hai.txt` và `hai_nhan_dung_theo_o.csv`; `hieu_ung_hai.txt` và
   `hai_hieu_ung.csv`; `hoi_tu_hai.txt` và `hai_hoi_tu.csv`.
-- Mã: `code/gr1_mic/hai_mo_hinh.py` (hàm hợp lý torch, đồ thị, xáo giữ bậc, ba mô hình),
+- Mã: `code/gr2_mic/hai_mo_hinh.py` (hàm hợp lý torch, đồ thị, xáo giữ bậc, ba mô hình),
   `hai_kiem.py`, `hai_chinh.py`, `hai_chot_lam.py`, `hai_chay.py`, `cham_hai.py`, `hai_so_cai.py`,
   `hai_nhan_dung.py`, `hai_hieu_ung.py`, `hai_hoi_tu.py`.
 

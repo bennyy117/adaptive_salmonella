@@ -1,6 +1,6 @@
 # Pilot WL: CRC theo dòng xấu nhất — kết quả (23:35 ngày 14/12/2026)
 
-Mã `code/gr1_mic/wl_crc.py`, console `wl_console.txt`, theo ô `wl_theo_o.csv`. Chốt trước `PREREGISTRATION_WL.md` (viết trước khi chạy). Dùng lại dự đoán thô của HAH, 46–48 ô, 6 thuốc, nhãn đúng CLSI. **Đã có verify độc lập** (27/12/2026): toàn bộ `wl_theo_o.csv` và các con số tóm tắt ở mức a=0,05 và a=0,10 được tính lại độc lập từ tệp thô của HAH trong `results/mic_nhan_dung_con_lai_20270223/verify_has.py` (2.180 phép kiểm, 0 lệch, `TAT CA KHOP`).
+Mã `code/gr2_mic/wl_crc.py`, console `wl_console.txt`, theo ô `wl_theo_o.csv`. Chốt trước `PREREGISTRATION_WL.md` (viết trước khi chạy). Dùng lại dự đoán thô của HAH, 46–48 ô, 6 thuốc, nhãn đúng CLSI. **Đã có verify độc lập** (27/12/2026): toàn bộ `wl_theo_o.csv` và các con số tóm tắt ở mức a=0,05 và a=0,10 được tính lại độc lập từ tệp thô của HAH trong `results/mic_nhan_dung_con_lai_20270223/verify_has.py` (2.180 phép kiểm, 0 lệch, `TAT CA KHOP`).
 
 ## Một dòng
 Lấy lambda theo dòng xấu nhất **giảm** VME của CRC gộp khoảng 31% (0,1285 → 0,0884 ở a=0,05; 0,1651 → 0,1074 ở a=0,10) và tốn 2,8 điểm lời gọi chắc, nhưng **vẫn không giữ được mức đặt** và vẫn kém xa đường ống khuyến nghị (VME 0,020).

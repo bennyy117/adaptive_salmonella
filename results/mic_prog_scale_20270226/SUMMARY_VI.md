@@ -3,7 +3,7 @@
 Chạy ngày 29/12/2026 trên dữ liệu *Salmonella* BV-BRC thật (`1.677` bộ gen 8 serovar LOSO + `2.120` bộ gen 10 serovar mới `14.683` quan sát / `2.172` R + `3` serovar đối chứng `6.001` quan sát / `502` R; `179/179` protein NDARO; `7` thuốc CLSI, nhãn kháng khoảng `kiem_duyet`).
 
 - **Chốt trước:** [PREREGISTRATION_HAW.md](PREREGISTRATION_HAW.md) (viết trước mọi lần khớp mô hình).
-- **Mã nguồn:** `code/gr1_mic/{haw_trich_scale,haw_conformal,haw_chay,haw_cham}.py`.
+- **Mã nguồn:** `code/gr2_mic/{haw_trich_scale,haw_conformal,haw_chay,haw_cham}.py`.
 - **Cổng G0a (tái lập tuyệt đối mốc HAT & HAV):** `hat_A_sot_diff = 0`, `hat_B_sot_diff = 0`, `hav_H_sot_diff = 0`, sai khác độ phủ 62 ô `<= 2,22e-16`.
 - **Cổng G0b (chia đôi sàn Kish ESS):** `err = 0,00e+00`, `ratio_err = 0,00e+00`.
 - **Kiểm chứng độc lập:** `verify_haw.py` → `verify_haw.txt`: **`31/31` phép kiểm khớp (`0` lệch, `TAT CA KHOP`)**.

@@ -7,7 +7,7 @@ import pandas as pd
 from sklearn.metrics import roc_auc_score
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+sys.path.insert(0, str(ROOT / "code/gr2_mic"))
 import hau_cross_attn as HCA
 import hau_dual_graph as HDG
 

@@ -131,8 +131,8 @@ def main():
     dat("sp_ban_ghi", len(sp))
     dat("sp_gene_trong", int(sp.gene.isna().sum()))
     dat("sp_ky_hieu_gene", int(sp.gene.dropna().nunique()))
-    tep = [ROOT / "results/gr1_reannot_20261120/amrfinder_full_calls.tsv",
-           ROOT / "results/gr1_reannot_20261120/amrfinder_calls.tsv",
+    tep = [ROOT / "results/gr2_reannot_20261120/amrfinder_full_calls.tsv",
+           ROOT / "results/gr2_reannot_20261120/amrfinder_calls.tsv",
            ROOT / "results/fis_amrfinderplus2026_calls.tsv"]
     acc = set(pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in tep]).loc[:, "Closest reference accession"].dropna())
     dat("sp_ban_ghi_ma_gap", int(sp.source_id.isin(acc).sum()))
@@ -148,9 +148,9 @@ def main():
         dat(f"{bt}_khong_gan_ky_hieu_ban_ghi", int(co.ban_ghi.sum()))
         dat(f"{bt}_khong_ky_hieu_ban_ghi", int(kg.ban_ghi.sum() - co.ban_ghi.sum()))
     tr = pd.read_csv(D / "hal_bo_gen_huan_luyen.csv", dtype=str).genome_id.tolist()
-    rc = pd.read_csv(ROOT / "results/gr1_reannot_20261120/unified_raw_calls.csv", dtype=str)
+    rc = pd.read_csv(ROOT / "results/gr2_reannot_20261120/unified_raw_calls.csv", dtype=str)
     rc = rc[rc.cohort == "external"]
-    Bc = pd.read_csv(ROOT / "results/gr1_catalog_20261208/av_bang_allele.csv", dtype=str)
+    Bc = pd.read_csv(ROOT / "results/gr2_catalog_20261208/av_bang_allele.csv", dtype=str)
     cat = {a: set(str(t).split()) if isinstance(t, str) else set() for a, t in zip(Bc.allele, Bc.thuoc)}
     am = {}
     for k, s in zip(rc.key.astype(str), rc.AMR_genotypes):

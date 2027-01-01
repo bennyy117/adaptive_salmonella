@@ -6,7 +6,7 @@ Viết từ 21:02 đến 21:03 ngày 14/12/2026 (giờ máy; lệnh `date` chạ
 
 Đợt HAH phát hiện nhãn kháng của dự án, `t >= log2(R)`, gọi một quan sát kiểm duyệt phải "> R/2" là không kháng, trong khi theo CLSI nó kháng. Đợt này chạy lại ba đợt lõi mà bản thảo dựa vào (HO, HS, HY), chỉ đổi nhãn kháng sang `nhan_khang(t, kind, rmin, "kiem_duyet")`, rồi đặt từng con số đầu bài cũ cạnh con số mới.
 
-Mã: `code/gr1_mic/ham_ho.py`, `ham_hs.py`, `ham_hy.py`, sao chép nguyên văn `chay_ho.py`, `chay_hs.py`, `chay_hy.py`. `diff` chỉ cho thấy bốn chỗ khác: một dòng nhãn, một dòng import, thư mục ra mặc định và lời đầu tệp. Trọng số lớp vẫn tính lại từ nhãn trong từng tập con, đúng như bản gốc. Phép chấm dùng lại đúng các phép gộp của `cham_ho.py`, `cham_hs.py`, `cham_hy.py`, `hinh_bai2.py` và `hinh5_bai2.py`.
+Mã: `code/gr2_mic/ham_ho.py`, `ham_hs.py`, `ham_hy.py`, sao chép nguyên văn `chay_ho.py`, `chay_hs.py`, `chay_hy.py`. `diff` chỉ cho thấy bốn chỗ khác: một dòng nhãn, một dòng import, thư mục ra mặc định và lời đầu tệp. Trọng số lớp vẫn tính lại từ nhãn trong từng tập con, đúng như bản gốc. Phép chấm dùng lại đúng các phép gộp của `cham_ho.py`, `cham_hs.py`, `cham_hy.py`, `hinh_bai2.py` và `hinh5_bai2.py`.
 
 ## Phép đếm khả thi (đã chạy, không khớp mô hình)
 

@@ -112,7 +112,7 @@ tập huấn luyện (am 0,083) cũng không với số vòng đã giữ (am 0,1
 
 ## 12. "Làm sao tin con số nào trong bài này?"
 
-**Mỗi con số có một phép tính lại độc lập.** `code/gr1_catalog/verify.py` kết hợp các bộ kiểm chứng
+**Mỗi con số có một phép tính lại độc lập.** `code/gr2_catalog/verify.py` kết hợp các bộ kiểm chứng
 độc lập cho từng đợt mới (`verify_hag/hah/hal/ham/han/has/hat.py`) và bộ kiểm toán nhất quán văn bản
 `soat_ban_thao_2.py` kiểm lại từng bảng, từng hình và từng con số từ tệp nguồn. Mỗi đợt có chốt trước
 ghi số dự đoán, độ tin, quy tắc rỗng và quy tắc đọc, viết **trước** khi chạy. Sổ cái tích luỹ **993

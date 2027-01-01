@@ -4,9 +4,9 @@
 \section{Software Implementation of Core \texttt{UniMIC-ESM2} Modules}
 \label{sec:ch5_impl}
 
-All data cleaning, modeling, conformal calibration, and audit scripts are written in modular Python 3.13 using \texttt{NumPy}, \texttt{SciPy}, \texttt{pandas}, \texttt{scikit-learn}, and \texttt{PyTorch}/\texttt{transformers} (used only once offline for frozen \texttt{ESM-2 150M} embeddings). The source code lives under \texttt{code/gr1\_mic/} at \url{https://github.com/bennyy117/adaptive_salmonella}. Full line by line explanations of every block appear in the companion Vietnamese code walkthrough slides. Below we include the three core production functions for \texttt{SelfCoreDecouple}, \texttt{SelfTau} L-BFGS-B fitting, and Kish \gls{ESS} bisection.
+All data cleaning, modeling, conformal calibration, and audit scripts are written in modular Python 3.13 using \texttt{NumPy}, \texttt{SciPy}, \texttt{pandas}, \texttt{scikit-learn}, and \texttt{PyTorch}/\texttt{transformers} (used only once offline for frozen \texttt{ESM-2 150M} embeddings). The source code lives under \texttt{code/gr2\_mic/} at \url{https://github.com/bennyy117/adaptive_salmonella}. Full line by line explanations of every block appear in the companion Vietnamese code walkthrough slides. Below we include the three core production functions for \texttt{SelfCoreDecouple}, \texttt{SelfTau} L-BFGS-B fitting, and Kish \gls{ESS} bisection.
 
-\begin{lstlisting}[caption={Source free unsupervised core and accessory decoupling (\texttt{code/gr1\_mic/haz\_chay.py}).},label=lst:selfcore]
+\begin{lstlisting}[caption={Source free unsupervised core and accessory decoupling (\texttt{code/gr2\_mic/haz\_chay.py}).},label=lst:selfcore]
 # phat hien mat na protein loi nhiem sac the khong giam sat tren loai dich
 def compute_self_core_mask(E_all: np.ndarray, X_unlab: np.ndarray,
                            tau_tight: float = 0.97, p_core: float = 0.80) -> np.ndarray:
@@ -51,7 +51,7 @@ def fit_decoupled_homology_esm2(E_all: np.ndarray, tr_prot_idx: np.ndarray,
     return decouple_homology_operator(A, tr_prot_idx, is_core, recompute_deg=True)
 \end{lstlisting}
 
-\begin{lstlisting}[caption={\texttt{SelfTau} spacing prior and L-BFGS-B optimizer (\texttt{code/gr1\_mic/hba\_chay.py}).},label=lst:selftau]
+\begin{lstlisting}[caption={\texttt{SelfTau} spacing prior and L-BFGS-B optimizer (\texttt{code/gr2\_mic/hba\_chay.py}).},label=lst:selftau]
 # tao vector tien nghiem va trong so phat cho khoang cach cac nguong mic
 def make_tau_prior(mode: str, K_levels: int, tp_sal: np.ndarray = None):
     n_th = K_levels - 1
@@ -102,7 +102,7 @@ def fit_ordinal_with_tau_prior(X_tr, j, kind, w, K_levels, beta_prior, lam_vec,
     return res.x[:P_dim], res.x[P_dim:]
 \end{lstlisting}
 
-\begin{lstlisting}[caption={Unsupervised Kish \gls{ESS} bisection tempering and prognostic weighting (\texttt{code/gr1\_mic/haw\_conformal.py}).},label=lst:ess]
+\begin{lstlisting}[caption={Unsupervised Kish \gls{ESS} bisection tempering and prognostic weighting (\texttt{code/gr2\_mic/haw\_conformal.py}).},label=lst:ess]
 # tim so mu lam diu trong so bang chia doi de giu san co mau hieu dung kish
 def dieu_tiet_ess(w_hc: np.ndarray, w_te: np.ndarray, rho_min: float = 0.15):
     wc = np.maximum(np.asarray(w_hc, dtype=np.float64), 1e-12)

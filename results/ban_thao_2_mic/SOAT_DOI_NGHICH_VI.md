@@ -195,7 +195,7 @@ quyết.
 
 **24. Chỗ nặng thứ năm, và là lỗi của chính các đợt chiều nay chứ không phải của bản thảo cũ.**
 Đợt HAE, đợt HAF và nhánh quy tắc gene dùng bản đồ `FAM_DRUG`, mà dự án **đã đính chính từ 08/12** ở
-dòng đầu của `gr1_reannot_20261120/SUMMARY_VI.md`. Bản đồ ấy gán `aph` (gene streptomycin) cho
+dòng đầu của `gr2_reannot_20261120/SUMMARY_VI.md`. Bản đồ ấy gán `aph` (gene streptomycin) cho
 gentamicin và bỏ `ant(2'')-Ia`. Hậu quả: 22 ca gentamicin bị xếp nhầm vào nhóm thiếu cơ chế (21 ca mang
 `ant(2'')-Ia`, 17 ca là Saintpaul), cộng một ca amox clav mang `blaFOX-5`, sinh ra cả một kết luận giả ("Saintpaul là tầng yếu nhất"), và làm quy tắc gene trông yếu
 hơn hẳn thực tế (48 xét nghiệm thay vì 178). Đã làm lại ở đợt HAJ bằng danh mục allele đúng, và bản

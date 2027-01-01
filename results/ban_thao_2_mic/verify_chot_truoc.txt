@@ -6210,7 +6210,7 @@ ok   CK lam sau, (a) nam 2022, p mot phia: tinh lai 0.0012 | da bao 0.0012
 ok   CK2, (e) nam 2021, so o bat dong: tinh lai 7 | da bao 7
 ========================= dem thu hai muoi: CN
 ok   CN, ban chuan hoa, trung binh dien tich ROC tap kiem: tinh lai 0.8969 | da bao 0.8969
-ok   CN1, ban chuan hoa, trong dong k150: tinh lai 0.6605 | da bao 0.6605C:\Users\naryl\Downloads\salmonella\salmonella\code\gr1_catalog\verify.py:2443: RuntimeWarning: overflow encountered in exp
+ok   CN1, ban chuan hoa, trong dong k150: tinh lai 0.6605 | da bao 0.6605C:\Users\naryl\Downloads\salmonella\salmonella\code\gr2_catalog\verify.py:2443: RuntimeWarning: overflow encountered in exp
   v22.append(float(1 / (1 + np.exp(-(z22 @ sd22["head.3.weight"].T + sd22["head.3.bias"])[0]))))
 
 ok   CN2, ban chuan hoa, eta binh phuong trung binh: tinh lai 0.9248 | da bao 0.9248
@@ -6893,12 +6893,12 @@ ok   soat 10: khoi sul1 cach cuoi contig 0 base: tinh lai 2 | da bao 2
 ok   GR: ban ghi cua PRJNA183847: tinh lai 349 | da bao 349
 ok   GR: ban ghi trai trong du an: tinh lai 21 | da bao 21
 ok   GR: bo gen da quet gene: tinh lai 349 | da bao 349
-ok   GR: ket qua da ghi: tinh lai {'GR1': 'DAT', 'GR2': 'TRUOT', 'GR3': 'DAT', 'GR4': 'KHONG PHAI PHEP THU'} | da bao {'GR1': 'DAT', 'GR2': 'TRUOT', 'GR3': 'DAT', 'GR4': 'KHONG PHAI PHEP THU'}
+ok   GR: ket qua da ghi: tinh lai {'GR2': 'DAT', 'GR2': 'TRUOT', 'GR3': 'DAT', 'GR4': 'KHONG PHAI PHEP THU'} | da bao {'GR2': 'DAT', 'GR2': 'TRUOT', 'GR3': 'DAT', 'GR4': 'KHONG PHAI PHEP THU'}
 ok   GR2: so ban ghi trai hop mot ban ghi gan do: tinh lai 2 | da bao 2
 ok   GR2: duoi nguong 15 phan tram: tinh lai True | da bao True
 ok   GR2: hai ca va khoang lech: tinh lai [('590.13919', -1), ('590.14660', 9)] | da bao [('590.13919', -1), ('590.14660', 9)]
-ok   GR1: ti le trai co o sai: tinh lai True | da bao True
-ok   GR1: ti le khop co o sai: tinh lai True | da bao True
+ok   GR2: ti le trai co o sai: tinh lai True | da bao True
+ok   GR2: ti le khop co o sai: tinh lai True | da bao True
 ok   GR3: doi chung khong ca nao: tinh lai True | da bao True
 ok   GQ: so ung vien: tinh lai 9 | da bao 9
 ok   GQ1: BioSample doc duoc serovar: tinh lai 9 | da bao 9

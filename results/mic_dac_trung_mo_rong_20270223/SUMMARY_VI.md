@@ -1,6 +1,6 @@
 # Đợt HAT: mở rộng đặc trưng sang mức allele và đưa danh mục vào trong mô hình cho MIC thứ tự có kiểm duyệt
 
-Chạy ngày 27/12/2026 trên macOS (`/usr/local/bin/python3.13`), chốt trước tại [PREREGISTRATION_HAT.md](PREREGISTRATION_HAT.md) trước mọi lần khớp mô hình. Mã chạy: `code/gr1_mic/hat_chay.py`, chấm điểm: `code/gr1_mic/hat_cham.py` → `cham_hat.txt`, kiểm chứng độc lập: `verify_hat.py` → `verify_hat.txt` (**95/95 phép kiểm khớp, 0 lệch, `TAT CA KHOP`**).
+Chạy ngày 27/12/2026 trên macOS (`/usr/local/bin/python3.13`), chốt trước tại [PREREGISTRATION_HAT.md](PREREGISTRATION_HAT.md) trước mọi lần khớp mô hình. Mã chạy: `code/gr2_mic/hat_chay.py`, chấm điểm: `code/gr2_mic/hat_cham.py` → `cham_hat.txt`, kiểm chứng độc lập: `verify_hat.py` → `verify_hat.txt` (**95/95 phép kiểm khớp, 0 lệch, `TAT CA KHOP`**).
 
 ## Cổng nhất quán (G0)
 

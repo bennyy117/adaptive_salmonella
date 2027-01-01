@@ -200,7 +200,7 @@ Trong `results/mic_nhan_dung_20270222/`:
 - `so_trich_tom_tat.csv` (số trích trong bản này)
 - `verify_ham.py` và `verify_ham.txt`
 
-Mã trong `code/gr1_mic/`: `ham_kha_thi.py`, `ham_ho.py`, `ham_hs.py`, `ham_hy.py`, `ham_cham.py`, `ham_bang_md.py`, `ham_so_cai.py`.
+Mã trong `code/gr2_mic/`: `ham_kha_thi.py`, `ham_ho.py`, `ham_hs.py`, `ham_hy.py`, `ham_cham.py`, `ham_bang_md.py`, `ham_so_cai.py`.
 
 ## Kiểm
 

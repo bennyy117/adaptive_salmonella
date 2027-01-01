@@ -23,7 +23,7 @@ em đặt độ tin dè dặt khi dự đoán tính chất của dữ liệu đ�
 Theo đúng quy tắc đọc, trước khi đọc bất kỳ số nào em đã truy gốc nguyên nhân cả ba cổng G1–G3 báo vượt
 ngưỡng `1e-9` khi so với tệp chạy trên Windows:
 
-1. **Không phải lỗi mã.** `diff -u code/gr1_mic/chay_had.py code/gr1_mic/has_chay.py` xác nhận chỉ đổi
+1. **Không phải lỗi mã.** `diff -u code/gr2_mic/chay_had.py code/gr2_mic/has_chay.py` xác nhận chỉ đổi
    duy nhất dòng nhãn `y = nhan_khang(t, kind, rm, "kiem_duyet")`.
 2. **G3 (`HU`, 8 thuốc không đổi nhãn, 64 ô):** **Mọi** chỉ số kết cục (`phu_A/B/C`, `vo_dung_A/B/C`,
    `ti_chac_A/B/C`, `bo_sot_A/B/C`) khớp bản Windows tới **`0,000e+00`**. Chỉ duy nhất cột `q_bien` lệch
@@ -121,4 +121,4 @@ vì thế nay đã có kiểm chứng độc lập đầy đủ.
 - `has_had_theo_o.csv`, `has_had_gop.csv`, `has_quet_theo_o.csv`, `has_quet_gop.csv`, `has_hu_theo_o.csv`,
   `has_hu_theo_thuoc.csv`.
 - `verify_has.py`, `verify_has.txt` (**2.180 phép kiểm, TAT CA KHOP**).
-- Mã: `code/gr1_mic/has_chay.py`, `code/gr1_mic/has_cham.py`.
+- Mã: `code/gr2_mic/has_chay.py`, `code/gr2_mic/has_cham.py`.

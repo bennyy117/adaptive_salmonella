@@ -28,13 +28,13 @@ adaptive_salmonella/
 ├── requirements_unimic.txt            # Python dependencies
 ├── data/                              # External metadata
 ├── code/
-│   ├── gr1_mic/                       # 59 core UniMIC-ESM2 scripts (cleaned: 1 lowercase Vietnamese comment/function)
+│   ├── gr2_mic/                       # 59 core UniMIC-ESM2 scripts (cleaned: 1 lowercase Vietnamese comment/function)
 │   └── seqgraph_pipeline/canon.py     # Gene-name canonicalizer used by hag_dac_trung.py
 ├── results/
 │   ├── ban_thao_3_unimic/             # Q1 Manuscript 3 DOCX, Supplementary Info, 7 figures, tables, study guide
 │   ├── ban_thao_2_mic/                # Manuscript 2 artifacts (verified by soat_ban_thao_2.py)
 │   ├── du_doan_tat_ca.csv             # Immutable Manuscript 2 ledger [993, 311]
-│   └── mic_* / gr1_* / seqgraph_data  # Clean cohorts, preregistrations & 11 independent verify_ha*.py suites
+│   └── mic_* / gr2_* / seqgraph_data  # Clean cohorts, preregistrations & 11 independent verify_ha*.py suites
 └── submission_final_unimic/           # Final HUST SoICT GR2 report (PDF + LaTeX) & slides (PPTX + PDF)
 ```
 
@@ -45,7 +45,7 @@ adaptive_salmonella/
 Install dependencies (`pip install -r requirements_unimic.txt`) and run the single-command automated audit (~20 seconds on a standard laptop CPU):
 
 ```bash
-python code/gr1_mic/soat_ban_thao_3.py
+python code/gr2_mic/soat_ban_thao_3.py
 ```
 
 Expected output:

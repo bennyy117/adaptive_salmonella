@@ -1,6 +1,6 @@
 # Thư mục bản thảo thứ hai: đọc theo thứ tự này
 
-> **Cập nhật 27/12/2026 (thống nhất hoàn chỉnh toàn bản thảo).** Toàn bộ văn bản nộp (`TOM_TAT_BAI_EN.md`, `KET_QUA_GON_EN.md` — **13 mục**, `BAN_LUAN_EN.md`, `PHUONG_PHAP_EN.md`, `HINH_BANG_EN.md`, `THU_GUI_TOA_SOAN_EN.md`), bảng 1 (`bang_1.csv`) và bản ghép (`BAN_NOP_GHEP_EN.md`) đã được đồng bộ hoàn toàn sang **nhãn kháng khoảng CLSI** (gộp đầy đủ các đợt `HAG`–`HAR`, pilot `WL`, `HAS` 135 ô & Mondrian 6 thuốc, và `HAT` mở rộng đặc trưng mức allele & danh mục trong mô hình). Sổ cái tích luỹ hiện có **993 phép thử thật (682 đạt, 311 sai)**; toàn bộ bản thảo qua bộ kiểm toán nhất quán tự động `code/gr1_mic/soat_ban_thao_2.py` (`0` lỗi). Cấu hình khuyến nghị vẫn là **ghép quy tắc danh mục allele với đường ống tuyến tính 30 họ** (`13/868` bỏ sót trong cohort, `41/2.172` trên 10 serovar mới); phương án `C + quy tắc` (7 cột danh mục trong mô hình + chốt chặn tầng quyết định) được báo cáo như điểm vận hành sắc hơn (`42/2.172` ở `0,711` gọi chắc).
+> **Cập nhật 27/12/2026 (thống nhất hoàn chỉnh toàn bản thảo).** Toàn bộ văn bản nộp (`TOM_TAT_BAI_EN.md`, `KET_QUA_GON_EN.md` — **13 mục**, `BAN_LUAN_EN.md`, `PHUONG_PHAP_EN.md`, `HINH_BANG_EN.md`, `THU_GUI_TOA_SOAN_EN.md`), bảng 1 (`bang_1.csv`) và bản ghép (`BAN_NOP_GHEP_EN.md`) đã được đồng bộ hoàn toàn sang **nhãn kháng khoảng CLSI** (gộp đầy đủ các đợt `HAG`–`HAR`, pilot `WL`, `HAS` 135 ô & Mondrian 6 thuốc, và `HAT` mở rộng đặc trưng mức allele & danh mục trong mô hình). Sổ cái tích luỹ hiện có **993 phép thử thật (682 đạt, 311 sai)**; toàn bộ bản thảo qua bộ kiểm toán nhất quán tự động `code/gr2_mic/soat_ban_thao_2.py` (`0` lỗi). Cấu hình khuyến nghị vẫn là **ghép quy tắc danh mục allele với đường ống tuyến tính 30 họ** (`13/868` bỏ sót trong cohort, `41/2.172` trên 10 serovar mới); phương án `C + quy tắc` (7 cột danh mục trong mô hình + chốt chặn tầng quyết định) được báo cáo như điểm vận hành sắc hơn (`42/2.172` ở `0,711` gọi chắc).
 >
 > *(Ghi chú cũ tối 14/12/2026 về đợt HAJ/HAK giữ nguyên bên dưới để theo dõi lịch sử.)*
 >
@@ -15,7 +15,7 @@
 
 Viết 11:28 ngày 14/12/2026. Tệp tiếng Anh là bản nháp để nộp; tệp tiếng Việt là để anh đọc nhanh.
 Mọi con số trong bản nháp tiếng Anh đều truy được về một tệp trong `results/` và đã được
-`code/gr1_catalog/verify.py` tính lại độc lập.
+`code/gr2_catalog/verify.py` tính lại độc lập.
 
 **Đây là bài THỨ HAI, khác hẳn bài ở `results/ban_thao_q1/`.** Bài một là bài phân tích phần dư và đã
 đóng sau 13 lần soát. Bài này là bài phương pháp, hỏi: khi một mô hình dự đoán MIC trả về một tập mức
@@ -58,8 +58,8 @@ pha loãng, tập ấy có đáng tin không, và tin được ở đâu.
 18. `PHAN_BIEN_DU_KIEN_VI.md` — mười hai câu phản biện dự kiến và bài đang trả lời tới đâu, kèm **ba
     chỗ yếu thật** xếp theo mức nghiêm trọng. Đọc cái này trước khi nộp.
 
-Mỗi hình kèm một tệp số liệu `hinh_N_data.csv`. Vẽ bằng `code/gr1_mic/hinh_bai2.py`, chạy bằng Python
-của Anaconda vì chỉ nó có matplotlib. Bảng 1 dựng bằng `code/gr1_mic/bang_1_bai2.py`.
+Mỗi hình kèm một tệp số liệu `hinh_N_data.csv`. Vẽ bằng `code/gr2_mic/hinh_bai2.py`, chạy bằng Python
+của Anaconda vì chỉ nó có matplotlib. Bảng 1 dựng bằng `code/gr2_mic/bang_1_bai2.py`.
 
 Tệp có đuôi `_LOI_RO_TRONG_SO` là bản cũ giữ lại để đối chiếu, sinh ra trước khi em vá một chỗ rò
 trong cách tính trọng số lớp. Không dùng chúng.
@@ -87,7 +87,7 @@ lên 13.260. Bản Kết quả dài (5.233 chữ) không tính vào, nó là v�
 
 ## Bảng 1
 
-`bang_1.csv`, dựng bằng `code/gr1_mic/bang_1_bai2.py`. Mỗi thuốc một dòng: số bộ gen, số mức lưới,
+`bang_1.csv`, dựng bằng `code/gr2_mic/bang_1_bai2.py`. Mỗi thuốc một dòng: số bộ gen, số mức lưới,
 tỉ lệ kiểm duyệt, độ phổ biến kháng thuốc, độ đồng thuận thiết yếu, độ phủ của chia đôi chuẩn và của
 cách tốt nhất, số mức, rồi tỉ lệ bỏ sót trước và sau khi đổi hàm mục tiêu.
 
@@ -97,7 +97,7 @@ Bảng này một mình đã nói được vì sao mười thuốc không gộp 
 
 ## Bản cài đặt tham chiếu
 
-`code/gr1_mic/bo_du_doan_mic.py` gom ba mảnh của phương pháp được khuyến nghị thành **một giao diện**
+`code/gr2_mic/bo_du_doan_mic.py` gom ba mảnh của phương pháp được khuyến nghị thành **một giao diện**
 cho người khác dùng lại:
 
 ```
@@ -194,7 +194,7 @@ chỉ xem ba. Mọi con số trong deck đọc thẳng từ tệp kết quả, n
 
 `BAN_NOP_GHEP_EN.md` là **một tệp duy nhất** theo đúng thứ tự tạp chí: tiêu đề, Abstract, Importance,
 Introduction, Results, Discussion, Limitations, Materials and Methods, Data availability, chú thích
-hình và bảng. Dựng bằng `code/gr1_mic/ghep_ban_nop.py`.
+hình và bảng. Dựng bằng `code/gr2_mic/ghep_ban_nop.py`.
 
 Mỗi hình có **hai bản**: `.png` ở 300 dpi để xem nhanh, và `.pdf` **vector** để nộp. Tạp chí thường
 đòi vector cho hình đường nét, nên bản PDF mới là bản gửi đi.

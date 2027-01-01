@@ -258,7 +258,7 @@ sulfisoxazole và cefoxitin.
 | `hag_chan_doan.txt`, `hag_chan_doan.csv`, `hag_chan_doan_phu.csv` | chẩn đoán hậu nghiệm, tắt từng mảnh |
 | `verify_hag.py`, `so_bao_cao.json`, `verify_hag.txt` | kiểm độc lập mọi con số trong tệp này |
 
-Mã: `code/gr1_mic/hag_lay.py`, `hag_dem.py`, `hag_lay_gene.py`, `hag_dac_trung.py`, `hag_chay.py`,
+Mã: `code/gr2_mic/hag_lay.py`, `hag_dem.py`, `hag_lay_gene.py`, `hag_dac_trung.py`, `hag_chay.py`,
 `hag_cham.py`, `hag_chan_doan.py`.
 
 ## Ghi chú về các lần chạy

@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện:** 29/12/2026
 - **Tệp chốt trước:** [PREREGISTRATION_HAZ.md](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_unified_adaptive_20270301/PREREGISTRATION_HAZ.md) (khóa trước khi chạy, không sửa đổi)
-- **Mã nguồn:** [haz_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/haz_chay.py), [haz_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/haz_cham.py)
+- **Mã nguồn:** [haz_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/haz_chay.py), [haz_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/haz_cham.py)
 - **Kiểm chứng độc lập:** [verify_haz.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_unified_adaptive_20270301/verify_haz.py) — **`19/19` phép kiểm `TAT CA KHOP`** (`0` sai lệch).
 - **Cổng kỹ thuật:**
   - **G0a (tái lập `HAW`/`HAX`/`HAY`):** `sal_sot_diff = 0` (`46`), `ec_sot_diff = 0` (`23`), `kp_sot_diff = 0` (`634`).

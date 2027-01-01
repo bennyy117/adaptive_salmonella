@@ -123,7 +123,7 @@ def verify_has():
     check("L HAS8", L.loc["HAS8", "outcome"],
           "dat" if (bao["hu"]["n_suy_b"] == 9 and bao["hu"]["sul_zero_hc"] == 8) else "truot")
 
-    sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+    sys.path.insert(0, str(ROOT / "code/gr2_mic"))
     import chay_hc as H
     import chay_hi as I
     import chay_ho as O
@@ -163,7 +163,7 @@ def verify_has():
     check("refit HAD sul Anatum+Heidelberg ts=1.0 chac", float(cn.mean()), row_ref.chac, 1e-10)
 
 
-# doc lap tinh lai toan bo pilot wl tu cac tep hah tho, khong nhap wlcrc hay hahcham
+# kiểm tra tính đúng đắn cho phần verify wl
 def verify_wl():
     QU = ["amoxicillin/clavulanic acid", "chloramphenicol", "gentamicin", "nalidixic acid"]
     KD = ["cefoxitin", "sulfisoxazole"]

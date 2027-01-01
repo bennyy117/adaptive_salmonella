@@ -3,7 +3,7 @@
 Chạy ngày 29/12/2026 trên dữ liệu *Salmonella* BV-BRC thật (`1.677` bộ gen huấn luyện 8 serovar LOSO + `2.120` bộ gen 10 serovar mới `14.683` quan sát / `2.172` R + `3` serovar đối chứng `6.001` quan sát / `502` R; `179/179` protein RefSeq NDARO thật; `22` SMILES kháng sinh PubChem; `7` thuốc CLSI, nhãn kháng khoảng `kiem_duyet`).
 
 - **Chốt trước:** [PREREGISTRATION_HAV.md](PREREGISTRATION_HAV.md) (viết trước mọi lần khớp mô hình).
-- **Mã nguồn:** `code/gr1_mic/{hav_trich_esm2,hav_models,hav_chay,hav_cham}.py`.
+- **Mã nguồn:** `code/gr2_mic/{hav_trich_esm2,hav_models,hav_chay,hav_cham}.py`.
 - **Cổng kiểm kỹ thuật G0a:** Đạo hàm giải tích khớp sai phân hữu hạn trung tâm tới `1,06e-08` (`MultiDrugBilinearOrdinal`), `1,42e-08` (`MultiDrugResCrossAttnOrdinal`), và `7,15e-09` (`NodeGateDualEmbGraphOrdinal`) — đều `< 1e-6`.
 - **Cổng không rò rỉ G0b:** Mọi vector tâm hoá ESM-2, PCA protein (mean và từng residue), 3-mer TF-IDF, cạnh đồ thị đồng xuất hiện/tương đồng, và PCA trọng số mật độ đều được fit **thuần trên tập huấn luyện của từng fold**.
 - **Kiểm chứng độc lập:** `verify_hav.py` → `verify_hav.txt`: **`78/78` phép kiểm khớp (`0` lệch, `TAT CA KHOP`)**.

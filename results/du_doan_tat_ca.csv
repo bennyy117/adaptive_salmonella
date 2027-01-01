@@ -1,660 +1,660 @@
 round,pred_id,night,confidence,outcome,prereg_file,outcome_source,note
-E,E1,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:63,"gần như chắc trước khi chạy; đêm 07/12, ngoài nhật ký 20 đêm"
-E,E2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:64,"đêm 07/12, ngoài nhật ký 20 đêm"
-E,E3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:65,"đêm 07/12, ngoài nhật ký 20 đêm"
-E,E4,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:66,"đêm 07/12, ngoài nhật ký 20 đêm; độ tin chỉ ghi bằng chữ: thấp"
-E,E5,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:67,"đêm 07/12, ngoài nhật ký 20 đêm"
-F,F1,,,truot,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:68,"đêm 07/12, ngoài nhật ký 20 đêm"
-F,F2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:69,"đêm 07/12, ngoài nhật ký 20 đêm"
-F,F3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:70,"đêm 07/12, ngoài nhật ký 20 đêm"
-F,F4,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:71,"đêm 07/12, ngoài nhật ký 20 đêm"
-G,G1,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:72,"đêm 07/12, ngoài nhật ký 20 đêm"
-G,G2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:73,"đêm 07/12, ngoài nhật ký 20 đêm"
-G,G3,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:74,"đêm 07/12, ngoài nhật ký 20 đêm"
-H,H1,,,truot,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:75,"sai chiều; đêm 07/12, ngoài nhật ký 20 đêm"
-H,H2,,,dat,results/gr1_transfer_20261207/PREREGISTRATION.md,results/gr1_transfer_20261207/SUMMARY_VI.md:76,"đêm 07/12, ngoài nhật ký 20 đêm"
-J,J1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:202,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
-J,J2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:203,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
-J,J3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:204,gần như chắc trước khi chạy (không khai là không phải phép thử)
-J,J4,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:205,
-K,K1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:206,
-K,K2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:207,
-K,K3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:208,
-L,L1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:209,
-L,L2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:210,
-M,M1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:211,
-M,M2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:212,
-N,N1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION.md,results/gr1_catalog_20261208/SUMMARY_VI.md:213,
-P,P1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:214,độ tin chỉ ghi bằng chữ: cao
-P,P2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:215,độ tin chỉ ghi bằng chữ: vừa
-P,P3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:216,độ tin chỉ ghi bằng chữ: vừa
-P,P4,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:217,độ tin chỉ ghi bằng chữ: vừa
-P,P5,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION.md,results/gr1_era_20261208/SUMMARY_VI.md:218,"sau thừa nhận chấm bằng thống kê sai (đếm thuốc), vẫn giữ trượt theo ngưỡng đã chốt; độ tin chỉ ghi bằng chữ: vừa"
-R,R1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:288,
-R,R2,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:289,
-R,R3,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_R.md,results/gr1_era_20261208/SUMMARY_VI.md:290,đạt ở K300 nhưng phép chốt là K150 nên trượt
-T,T1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:324,
-T,T2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:324,
-T,T3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_T.md,results/gr1_era_20261208/SUMMARY_VI.md:329,
-U,U1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:393,
-U,U2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:394,
-U,U3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_U.md,results/gr1_era_20261208/SUMMARY_VI.md:395,
-V,V1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_V.md,results/gr1_catalog_20261208/SUMMARY_VI.md:297,kiểm toán: 42 tới 64 phần trăm tùy quy ước phá hòa
-V,V2,1.0,,truot,results/gr1_catalog_20261208/PREREGISTRATION_V.md,results/gr1_catalog_20261208/SUMMARY_VI.md:301,
-W,W1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:458,độ tin chỉ ghi bằng chữ: vừa
-W,W2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
-W,W3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
-W,W4,1.0,,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_W.md,results/gr1_era_20261208/SUMMARY_VI.md:461,"suy biến (trung vị Jaccard bằng 0), không tính là đạt; độ tin chỉ ghi bằng chữ: vừa"
-X,X1,1.0,,truot,code/gr1_era/part_w4.py,results/gr1_era_20261208/SUMMARY_VI.md:470 ; results/gr1_era_20261208/part_w4_console.txt:22,"chốt trong code/gr1_era/part_w4.py, không có PREREGISTRATION_X.md"
-X,X2,1.0,,truot,code/gr1_era/part_w4.py,results/gr1_era_20261208/SUMMARY_VI.md:39 ; results/DEM_20261208_VI.md:41,chốt trong part_w4.py; ghi đạt rồi đêm 14 (đợt BQ) chấm lại là trượt vì lỗi mã
-Y,Y1,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:511,
-Y,Y2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:513,
-Y,Y3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_Y.md,results/gr1_era_20261208/SUMMARY_VI.md:515,
-Z,Z1,1.0,,dat,code/gr1_era/part_z.py,results/gr1_era_20261208/part_z_console.txt:8,chốt trong code/gr1_era/part_z.py; chỉ console ghi chấm
-Z,Z2,1.0,,truot,code/gr1_era/part_z.py,results/gr1_era_20261208/part_z_console.txt:10,chốt trong code/gr1_era/part_z.py; chỉ console ghi chấm
-AA,AA1,1.0,,truot,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:556,
-AA,AA2,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:569,
-AA,AA3,1.0,,dat,results/gr1_era_20261208/PREREGISTRATION_AA.md,results/gr1_era_20261208/SUMMARY_VI.md:572,
-AB,AB1,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: thấp
-AB,AB2,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: vừa
-AB,AB3,1.0,,dat,results/gr1_catalog_20261208/PREREGISTRATION_AB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: cao
-AC,AC1,2.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:847,kiểm toán: sát ngưỡng khi dùng 100 hạt
-AC,AC2,2.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:849,kiểm toán: sát ngưỡng khi dùng 100 hạt
-AC,AC3,2.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:850,
-AC,AC4,2.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:851,
-AC,AC5,2.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:879,
-AC,AC6,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:874,
-AC,AC7,2.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_AC.md,results/gr1_era_20261208/SUMMARY_VI.md:885,
-AD,AD1,2.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:690,kiểm toán: so hai thiết kế khác nhau; cùng thiết kế thì G3 mất ít nhất bằng; không chấm lại
-AD,AD2,2.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:703,
-AD,AD3,2.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:692,
-AD,AD4,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:695,
-AD,AD5,2.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AD.md,results/gr1_era_20261208/SUMMARY_VI.md:698,
-AE,AE1,2.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:359,
-AE,AE2,2.0,40.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:369,
-AE,AE3,2.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:381,
-AE,AE4,2.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:388,
-AE,AE5,2.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:385,
-AE,AE6,2.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:372,chấm lại là trượt ở đêm 20: bản kiểm toán đêm năm (KIEM_TOAN_VI.md:76) nói theo quy ước phá hòa của dự án thì trượt
-AF,AF1,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:795,
-AF,AF2,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:799,
-AF,AF3,2.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:813,
-AF,AF4,2.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:813,
-AF,AF5,2.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_AF.md,results/gr1_era_20261208/SUMMARY_VI.md:817,kiểm toán: cả 19 ô là một ô LOSO (AMP Infantis); không chấm lại
-AG,AG1,2.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:762,
-AG,AG2,2.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:739,
-AG,AG3,2.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:736,
-AG,AG4,2.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:742,
-AG,AG5,2.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AG.md,results/gr1_era_20261208/SUMMARY_VI.md:743,
-AH,AH1,3.0,70.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
-AH,AH2,3.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
-AH,AH3,3.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AH,AH4,3.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,
-AH,AH5,3.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AH,AH6,3.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AH,AH7,3.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AH,AH8,3.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AH,AH9,3.0,80.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AH,AH10,3.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AI,AI1,3.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:925,
-AI,AI2,3.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:933,kiểm toán: tỉ số AUC trên AP vô nghĩa ở thiết kế này; vẫn đếm trượt
-AI,AI3,3.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:919,
-AI,AI4,3.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:938,
-AI,AI5,3.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AI.md,results/gr1_era_20261208/SUMMARY_VI.md:895,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AJ,AJ1,3.0,70.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
-AJ,AJ2,3.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
-AJ,AJ3,3.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
-AJ,AJ4,3.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/gr1_era_20261208/SUMMARY_VI.md:1016,kiểm toán: trượt dựa trọn vào hai ô Anatum
-AJ,AJ5,3.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/gr1_era_20261208/SUMMARY_VI.md:1012,
-AJ,AJ6,3.0,60.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr1_era_20261208/SUMMARY_VI.md:91,
-AK,AK1,4.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:540,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AK,AK2,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
-AK,AK3,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
-AK,AK4,4.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:563,"kiểm toán: bỏ Enteritidis thì p 0,81"
-AK,AK5,4.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:567,
-AK,AK6,4.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AK.md,results/gr1_catalog_20261208/SUMMARY_VI.md:540,
-AL,AL1,4.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AL,AL2,4.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AL,AL3,4.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:630,
-AL,AL4,4.0,50.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AL,AL5,4.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr1_catalog_20261208/SUMMARY_VI.md:63,
-AM,AM1,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:694,
-AM,AM2,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
-AM,AM3,5.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
-AM,AM4,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:701,
-AM,AM5,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:708,
-AM,AM6,5.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:704,
-AM,AM7,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AM.md,results/gr1_catalog_20261208/SUMMARY_VI.md:702,
-AN,AN1,5.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN2,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN3,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN4,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:747,
-AN,AN5,5.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN6,5.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN7,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN8,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN9,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
-AN,AN10,5.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AN.md,results/gr1_catalog_20261208/SUMMARY_VI.md:765,
-AO,AO1,5.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:787,
-AO,AO2,5.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:790,
-AO,AO3,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:791,
-AO,AO4,5.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:790,
-AO,AO5,5.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:793,
-AO,AO6,5.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:795,chỉ chấm nếu AO5 trượt; AO5 trượt nên được chấm
-AP,AP1,5.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
-AP,AP2,5.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
-AP,AP3,5.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
-AP,AP4,5.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
-AP,AP5,5.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr1_era_20261208/SUMMARY_VI.md:1026,
-AP,AP6,5.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AP.md,results/gr1_era_20261208/SUMMARY_VI.md:1060,
-AQ,AQ1,5.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1081,
-AQ,AQ2,5.0,45.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
-AQ,AQ3,5.0,40.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
-AQ,AQ4,5.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
-AQ,AQ5,5.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
-AQ,AQ6,5.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1085,đạt kiểu không gene không kháng: không có ô kháng để thử
-AQ,AQ7,5.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1067,
-AR,AR1,6.0,45.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
-AR,AR2,6.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:846,
-AR,AR3,6.0,30.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:848,
-AR,AR4,6.0,35.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
-AR,AR5,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:851,
-AR,AR6,6.0,30.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AR.md,results/gr1_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
-AS,AS1,6.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:887 ; results/DEM_20261208_VI.md:381,
-AS,AS2,6.0,75.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/DEM_20261208_VI.md:381 ; results/gr1_catalog_20261208/SUMMARY_VI.md:907,chấm trượt nhưng không phải phép thử mới
-AS,AS3,6.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:913 ; results/DEM_20261208_VI.md:378,SUMMARY nói thực ra không chấm được (1 bộ gen kháng); nhật ký vẫn đếm là trượt thật
-AS,AS4,6.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
-AS,AS5,6.0,75.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
-AS,AS6,6.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AS.md,results/gr1_catalog_20261208/SUMMARY_VI.md:904,
-AT,AT1,6.0,45.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:946,
-AT,AT2,6.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:947,
-AT,AT3,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:951,
-AT,AT4,6.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AT.md,results/gr1_catalog_20261208/SUMMARY_VI.md:943 ; results/DEM_20261208_VI.md:382,
-AU,AU1,6.0,30.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AU.md,results/gr1_catalog_20261208/SUMMARY_VI.md:968,
-AU,AU2,6.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AU.md,results/gr1_catalog_20261208/SUMMARY_VI.md:970,
-AV,AV1,7.0,85.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1001 ; results/DEM_20261208_VI.md:419,
-AV,AV2,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:999,
-AV,AV3,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:999,
-AV,AV4,7.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AV.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1000,
-AW,AW1,7.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1070,"bỏ 131 bản trùng BioSample thì 0,0803, trượt sát; ghi đạt trên cohort như giao"
-AW,AW2,7.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1072,
-AW,AW3,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1072,
-AW,AW4,7.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1073,
-AW,AW5,7.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1074,vế độ nhạy không chấm vì chỉ 3 ô kháng (dưới cổng 10)
-AW,AW6,7.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1076 ; results/DEM_20261208_VI.md:419,
-AW,AW7,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AW.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1077,
-AX,AX1,7.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1160,
-AX,AX2,7.0,85.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1162,
-AX,AX3,7.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1132,
-AX,AX4,7.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1163,
-AY,AY1,8.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1121,
-AY,AY2,8.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1123,
-AY,AY3,8.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1125,
-AY,AY4,8.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
-AY,AY5,8.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1127,
-AY,AY6,8.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
-AY,AY7,8.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_AY.md,results/gr1_era_20261208/SUMMARY_VI.md:1102,
-AZ,AZ1,8.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
-AZ,AZ2,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1206,
-AZ,AZ3,8.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
-AZ,AZ4,8.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,
-AZ,AZ5,8.0,35.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1207,
-AZ,AZ6,8.0,50.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1178,SUMMARY ghi không chấm được; nhật ký xếp vào không phải phép thử
-BA,BA1,8.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,
-BA,BA2,8.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
-BA,BA3,8.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1255,
-BA,BA4,8.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1244,
-BA,BA5,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1241,
-BA,BA6,8.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BA.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1242,
-BB,BB1,9.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1211,
-BB,BB2,9.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1232,
-BB,BB3,9.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1237,
-BB,BB4,9.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/DEM_20261208_VI.md:500 ; results/gr1_era_20261208/SUMMARY_VI.md:1222,"chấm trượt nhưng là phép tái lập, không phải phép thử mới"
-BB,BB5,9.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1243,
-BB,BB6,9.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1245,
-BB,BB7,9.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BB.md,results/gr1_era_20261208/SUMMARY_VI.md:1246,
-BC,BC1,9.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
-BC,BC2,9.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
-BC,BC3,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1312,
-BC,BC4,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1314,
-BC,BC5,9.0,95.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1317 ; results/DEM_20261208_VI.md:508,
-BC,BC6,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1310,
-BD,BD1,9.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1354,
-BD,BD2,9.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1355,
-BD,BD3,9.0,80.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
-BD,BD4,9.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
-BD,BD5,9.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1357,
-BD,BD6,9.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BD.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1359,
-BE,BE1,10.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
-BE,BE2,10.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
-BE,BE3,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1400 ; results/DEM_20261208_VI.md:537,"trượt sát (p 0,088); bảng gần suy biến"
-BE,BE4,10.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
-BE,BE5,10.0,65.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/DEM_20261208_VI.md:517 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1399,không chấm được (tỉ số chênh nan); nhật ký xếp vào không phải phép thử
-BE,BE6,10.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1402,
-BE,BE7,10.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1404,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
-BF,BF1,10.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1441,trượt; bản sửa hậu nghiệm thì đạt nhưng không tính
-BF,BF2,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1441,
-BF,BF3,10.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1431,
-BF,BF4,10.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1457,
-BF,BF5,10.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1458,"khai trước là được thông tin một phần (đợt AX), vẫn đếm là phép thử thật"
-BF,BF6,10.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BF.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1460,
-BG,BG1,10.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1274,
-BG,BG2,10.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1278,
-BG,BG3,10.0,95.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1289 ; results/DEM_20261208_VI.md:517,
-BG,BG4,10.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1284,
-BG,BG5,10.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1276,
-BG,BG6,10.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BG.md,results/gr1_era_20261208/SUMMARY_VI.md:1277,
-BH,BH1,11.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1493,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
-BH,BH2,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1508,
-BH,BH3,11.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1508,
-BH,BH4,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1510,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
-BH,BH5,11.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
-BH,BH6,11.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BH.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
-BI,BI1,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
-BI,BI2,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
-BI,BI3,11.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1533,
-BI,BI4,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1534,
-BI,BI5,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1535,
-BI,BI6,11.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1536,
-BJ,BJ1,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1564,
-BJ,BJ2,11.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1567,
-BJ,BJ3,11.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1567,
-BJ,BJ4,11.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1575,
-BJ,BJ5,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1583,
-BJ,BJ6,11.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1572,
-BK,BK1,12.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1326,
-BK,BK2,12.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1327,
-BK,BK3,12.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1327,
-BK,BK4,12.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1330,
-BK,BK5,12.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1328,
-BK,BK6,12.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_BK.md,results/gr1_era_20261208/SUMMARY_VI.md:1326,
-BL,BL1,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1612,
-BL,BL2,12.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1617,
-BL,BL3,12.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1620,
-BL,BL4,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1613,
-BL,BL5,12.0,45.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1621,
-BL,BL6,12.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BL.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1615,
-BM,BM1,12.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1378,"khai trước là được thông tin một phần (đợt AF), vẫn đếm là phép thử thật"
-BM,BM2,12.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1378,
-BM,BM3,12.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1379,
-BM,BM4,12.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1385,
-BM,BM5,12.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1380,
-BM,BM6,12.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BM.md,results/gr1_era_20261208/SUMMARY_VI.md:1381,
-BN,BN1,13.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
-BN,BN2,13.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
-BN,BN3,13.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1419,
-BN,BN4,13.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1422,
-BN,BN5,13.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1397,
-BN,BN6,13.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BN.md,results/gr1_era_20261208/SUMMARY_VI.md:1422,
-BO,BO1,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1658,
-BO,BO2,13.0,70.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1661,
-BO,BO3,13.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1658,
-BO,BO4,13.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1665,
-BO,BO5,13.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1663,
-BO,BO6,13.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BO.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1667,
-BP,BP1,13.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1691,
-BP,BP2,13.0,70.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/DEM_20261208_VI.md:641 ; results/gr1_catalog_20261208/SUMMARY_VI.md:1679,
-BP,BP3,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1694,
-BP,BP4,13.0,60.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1697,
-BP,BP5,13.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1695,
-BP,BP6,13.0,85.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BP.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1696,
-BQ,BQ1,14.0,75.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1491,
-BQ,BQ2,14.0,75.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1492,
-BQ,BQ3,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1493,
-BQ,BQ4,14.0,65.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1494,
-BQ,BQ5,14.0,80.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1495,
-BQ,BQ6,14.0,65.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1496,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
-BQ,BQ7,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1497,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
-BQ,BQ8,14.0,60.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1498,
-BQ,BQ9,14.0,80.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1499,
-BQ,BQ10,14.0,55.0,khong_phai_phep_thu,results/gr1_audit_20261208/PREREGISTRATION_BQ.md,results/gr1_era_20261208/SUMMARY_VI.md:1460 ; results/gr1_era_20261208/SUMMARY_VI.md:1500,
-BR,BR1,14.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1527,
-BR,BR2,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1529,
-BR,BR3,14.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BR.md,results/gr1_era_20261208/SUMMARY_VI.md:1530,
-BS,BS1,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1565,
-BS,BS2,14.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1566,
-BS,BS3,14.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1568,
-BS,BS4,14.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BS.md,results/gr1_era_20261208/SUMMARY_VI.md:1569,
-BT,BT1,15.0,50.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1596,
-BT,BT2,15.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
-BT,BT3,15.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1600,
-BT,BT4,15.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1602,
-BT,BT5,15.0,70.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BT.md,results/gr1_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
-BU,BU1,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1635,
-BU,BU2,15.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1636,
-BU,BU3,15.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1637,
-BU,BU4,15.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BU.md,results/gr1_era_20261208/SUMMARY_VI.md:1638,
-BV,BV1,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1660,
-BV,BV2,15.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1662,
-BV,BV3,15.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1663,
-BV,BV4,15.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_BV.md,results/gr1_era_20261208/SUMMARY_VI.md:1664,
-BW,BW1,16.0,50.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:1705,"đêm 20, sau phản biện: input_probe_20261107 đã có bảy con số tóm tắt đồ thị, diện tích ROC 0,822"
-BW,BW2,16.0,55.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
-BW,BW3,16.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
-BW,BW4,16.0,85.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_BW.md,results/gr1_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
-BX,BX1,16.0,40.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1727,
-BX,BX2,16.0,65.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1728,
-BX,BX3,16.0,30.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1729,
-BX,BX4,16.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_BX.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1731,
-BY,BY1,16.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1731,
-BY,BY2,16.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1732,
-BY,BY3,16.0,45.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1733,
-BY,BY4,16.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BY.md,results/gr1_era_20261208/SUMMARY_VI.md:1734,
-BZ,BZ1,17.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1764,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-BZ,BZ2,17.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-BZ,BZ3,17.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-BZ,BZ4,17.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_BZ.md,results/gr1_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-CA,CA1,17.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1792,
-CA,CA2,17.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1793,
-CA,CA3,17.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1794,
-CA,CA4,17.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CA.md,results/gr1_era_20261208/SUMMARY_VI.md:1795,
-CB,CB1,17.0,50.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1763,
-CB,CB2,17.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1764,
-CB,CB3,17.0,35.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CB.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1765,
-CC,CC1,18.0,75.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1784,
-CC,CC2,18.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1785,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
-CC,CC3,18.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1787,
-CC,CC4,18.0,50.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CC.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1788,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
-CD,CD1,18.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CD.md,results/gr1_era_20261208/SUMMARY_VI.md:1807,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-CD,CD2,18.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_CD.md,results/gr1_era_20261208/SUMMARY_VI.md:1808,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
-CE,CE1,18.0,60.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1808,
-CE,CE2,18.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: đáp án đã có ở SUMMARY_20261129 và gr1_newgap_20261206 mục 2
-CE,CE3,18.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CE.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1810,
-CG,CG1,19.0,55.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1826,
-CG,CG2,19.0,45.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1827,
-CG,CG3,19.0,55.0,dat,results/gr1_catalog_20261208/PREREGISTRATION_CG.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1828,
-CH,CH1,19.0,70.0,truot,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1824,
-CH,CH2,19.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1825,
-CH,CH3,19.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CH.md,results/gr1_era_20261208/SUMMARY_VI.md:1826,
-CI,CI1,19.0,65.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837,
-CI,CI2,19.0,60.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
-CI,CI3,19.0,55.0,khong_phai_phep_thu,results/gr1_catalog_20261208/PREREGISTRATION_CI.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
-CF,CF1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CF,CF2,20.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CF,CF3,20.0,55.0,truot,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CF,CF4,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CF.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CJ,CJ1,20.0,70.0,truot,results/gr1_catalog_20261208/PREREGISTRATION_CJ.md,results/gr1_catalog_20261208/SUMMARY_VI.md:1856,
-CK,CK1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1844,
-CK,CK2,20.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1844,
-CK,CK3,20.0,50.0,truot,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1845,
-CK,CK4,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CK.md,results/gr1_era_20261208/SUMMARY_VI.md:1846,
-CL,CL1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CL,CL2,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CL,CL3,20.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CL.md,results/gr1_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
-CM,CM1,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
-CM,CM2,21.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
-CM,CM3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
-CM,CM4,21.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
-CM,CM5,21.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CM.md,results/gr1_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
-CN,CN1,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/SUMMARY_VI.md:1878 ; results/DEM_20261208_VI.md:851,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
-CN,CN2,20.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/SUMMARY_VI.md:1879 ; results/DEM_20261208_VI.md:852,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
-CN,CN3,20.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CN.md,results/gr1_era_20261208/part_cn_console.txt,chấm khi CL xong
-CO,CO1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/gr1_era_20261208/part_co_console.txt,đợt mới trong lúc trích; nhật ký: điền khi huấn luyện xong
-CO,CO2,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:854,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
-CO,CO3,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:855,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
-CP,CP1,21.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CP.md,results/gr1_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
-CP,CP2,21.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CP.md,results/gr1_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
-CQ,CQ1,20.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,"đêm 20, sau phản biện: dự đoán đã lưu ở 0,5 đã bỏ sót 36; bảng tháng 11 có cột VME"
-CQ,CQ2,20.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,
-CQ,CQ3,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CQ.md,results/gr1_era_20261208/part_cq_console.txt,"chốt khi chỉ biết diện tích ROC AMP và AUG của CF; ngay sau khi chốt, hai thuốc ấy đã cho 19 ca bỏ sót"
-CR,CR1,20.0,80.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr1_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
-CR,CR2,20.0,75.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr1_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
-CR,CR3,20.0,60.0,truot,results/gr1_era_20261208/PREREGISTRATION_CR.md,results/gr1_era_20261208/part_cr_console.txt,
-CS,CS1,20.0,70.0,dat,results/gr1_era_20261208/PREREGISTRATION_CS.md,results/gr1_era_20261208/part_cs_console.txt,
-CU,CU1,20.0,65.0,dat,results/gr1_era_20261208/PREREGISTRATION_CU.md,results/gr1_era_20261208/part_cu_console.txt,
-CU,CU2,20.0,95.0,khong_phai_phep_thu,results/gr1_era_20261208/PREREGISTRATION_CU.md,results/gr1_era_20261208/part_cu_console.txt,"đêm 20, sau phản biện: đã định sẵn bởi tổng 94 so với 16 ô sai"
-CV,CV1,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
-CV,CV2,21.0,75.0,truot,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
-CV,CV3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
-CV,CV4,21.0,80.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
-CV,CV5,21.0,60.0,dat,results/gr1_era_20261208/PREREGISTRATION_CV.md,results/gr1_era_20261208/part_cv_console.txt,
-CT,CT1,21.0,75.0,dat,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
-CT,CT2,21.0,45.0,truot,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
-CT,CT3,21.0,85.0,dat,results/gr1_era_20261208/PREREGISTRATION_CT.md,results/gr1_era_20261208/part_ct_console.txt,
-CW,CW1,20.0,55.0,dat,results/gr1_era_20261208/PREREGISTRATION_CW.md,results/gr1_era_20261208/part_cw_console.txt,
-CW,CW2,20.0,65.0,truot,results/gr1_era_20261208/PREREGISTRATION_CW.md,results/gr1_era_20261208/part_cw_console.txt,
-CX,CX1,22.0,75.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,da co thong tin: phep thu khoi ba epoch tren AMP
-CX,CX2,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
-CX,CX3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
-CX,CX4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
-CX,CX5,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
-CX,CX6,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_CX.md,results/gr1_era_20261209/part_cx_console.txt,
-CY,CY1,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
-CY,CY2,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,hai tap bo sot trung khit
-CY,CY3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
-CY,CY4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
-CY,CY5,22.0,75.0,dat,results/gr1_era_20261209/PREREGISTRATION_CY.md,results/gr1_era_20261209/part_cy_console.txt,
-CZ,CZ1,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
-CZ,CZ2,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
-CZ,CZ3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,
-CZ,CZ4,22.0,40.0,truot,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,duong cong khong don dieu
-CZ,CZ5,22.0,50.0,truot,results/gr1_era_20261209/PREREGISTRATION_CZ.md,results/gr1_era_20261209/part_cz_console.txt,co nho nhat la 400 chu khong phai 200
-DA,DA1,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
-DA,DA2,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,van dat voi danh muc ngoai mau (part_da2)
-DA,DA3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
-DA,DA4,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,"ngoai cohort cao hon noi bo, nguoc chieu em doan"
-DA,DA5,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DA.md,results/gr1_era_20261209/part_da_console.txt,
-DB,DB1,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,
-DB,DB2,22.0,50.0,khong_phai_phep_thu,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
-DB,DB3,22.0,45.0,khong_phai_phep_thu,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
-DB,DB4,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DB.md,results/gr1_era_20261209/part_db_console.txt,
-DC,DC1,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
-DC,DC2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
-DC,DC3,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
-DC,DC4,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DC.md,results/gr1_era_20261209/part_dc_console.txt,
-DD,DD1,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ba tren nam thuoc khong co cap nao
-DD,DD2,22.0,40.0,truot,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ca phep thu chay tren bon cap
-DD,DD3,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,
-DD,DD4,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DD.md,results/gr1_era_20261209/part_dd_console.txt,
-DE,DE1,22.0,65.0,truot,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,"trung vi bang 1,000, nguoc chieu em doan"
-DE,DE2,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,
-DE,DE3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,
-DE,DE4,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DE.md,results/gr1_era_20261209/part_de_console.txt,"ho giai thich ca bo sot hay gap hon, khong hiem hon"
-DG,DG1,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,da co thong tin: co che pha loang da biet
-DG,DG2,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
-DG,DG3,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
-DG,DG4,22.0,45.0,truot,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
-DG,DG5,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DG.md,results/gr1_era_20261209/part_dg_console.txt,
-DH,DH1,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,
-DH,DH2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,
-DH,DH3,22.0,60.0,truot,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,"gap 1,78 lan chu khong phai ba lan"
-DH,DH4,22.0,70.0,truot,results/gr1_era_20261209/PREREGISTRATION_DH.md,results/gr1_era_20261209/part_dh_console.txt,"56 toi 64 to hop, em doan duoi 60"
-DI,DI1,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
-DI,DI2,22.0,65.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
-DI,DI3,22.0,60.0,dat,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,
-DI,DI4,22.0,55.0,truot,results/gr1_era_20261209/PREREGISTRATION_DI.md,results/gr1_era_20261209/part_di_console.txt,CHL o Infantis keo xuong
-DF,DF1,22.0,55.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
-DF,DF2,22.0,45.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
-DF,DF3,22.0,70.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,
-DF,DF4,22.0,50.0,dat,results/gr1_era_20261209/PREREGISTRATION_DF.md,results/gr1_era_20261209/part_df_console.txt,"chia 2026094 cho CX hon CL, nen cho hon cua nut protein khong dung duoc"
-DJ,DJ1,23.0,55.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,
-DJ,DJ2,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,"chi mot cap khac doi, NAL qnr"
-DJ,DJ3,23.0,65.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,bien do bang 0
-DJ,DJ4,23.0,55.0,dat,results/gr1_era_20261210/PREREGISTRATION_DJ.md,results/gr1_era_20261210/part_dj_console.txt,bien do bang 0
-DK,DK1,23.0,50.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,"floR mot minh cho 1,0000"
-DK,DK2,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,
-DK,DK3,23.0,65.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,"chi 62,2 phan tram"
-DK,DK4,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DK.md,results/gr1_era_20261210/part_dk_console.txt,
-DL,DL1,23.0,65.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,
-DL,DL2,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,"0,579 len 0,973"
-DL,DL3,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,"AMP tu 12,0 len 19,0"
-DL,DL4,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DL.md,results/gr1_era_20261210/part_dl_console.txt,
-DM,DM1,23.0,60.0,dat,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,
-DM,DM2,23.0,45.0,truot,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,
-DM,DM3,23.0,70.0,dat,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,bat duoc 0 tren 41
-DM,DM4,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DM.md,results/gr1_era_20261210/part_dm_console.txt,tet manh nhat o ca AMP lan FIS
-DN,DN1,23.0,60.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,"49,0 o co 500"
-DN,DN2,23.0,65.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,
-DN,DN3,23.0,55.0,truot,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,"37,9 o co 100"
-DN,DN4,23.0,75.0,dat,results/gr1_era_20261210/PREREGISTRATION_DN.md,results/gr1_era_20261210/part_dn_console.txt,
-DO,DO1,24.0,80.0,dat,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
-DO,DO2,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
-DO,DO3,24.0,60.0,truot,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,"bo nhom trong allele thi ti le GIAM, ve dung san AZ"
-DO,DO4,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DO.md,results/gr1_era_20261211/part_do_console.txt,
-DP,DP1,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,"gan tu dung o nhom trong allele; ban han che van cho 28,6"
-DP,DP2,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
-DP,DP3,24.0,55.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
-DP,DP4,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DP.md,results/gr1_era_20261211/part_dp_console.txt,
-DQ,DQ1,24.0,75.0,dat,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,
-DQ,DQ2,24.0,60.0,truot,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,"0,455 thap hon 0,481 cua muc ho"
-DQ,DQ3,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,van bat duoc 0 tren 41
-DQ,DQ4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DQ.md,results/gr1_era_20261211/part_dq_console.txt,
-DR,DR1,24.0,80.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,hat 42 sap o AXO
-DR,DR2,24.0,65.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,
-DR,DR3,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,
-DR,DR4,24.0,70.0,truot,results/gr1_era_20261211/PREREGISTRATION_DR.md,results/gr1_era_20261211/part_dr_console.txt,"bien do 0,0248"
-DS,DS1,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
-DS,DS2,24.0,75.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
-DS,DS3,24.0,55.0,truot,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,"chi bat 16,7 phan tram ca bao nham"
-DS,DS4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DS.md,results/gr1_era_20261211/part_ds_console.txt,
-DT,DT1,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,38 xuong 2
-DT,DT2,24.0,65.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,
-DT,DT3,24.0,60.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,ca hai ve 0
-DT,DT4,24.0,70.0,dat,results/gr1_era_20261211/PREREGISTRATION_DT.md,results/gr1_era_20261211/part_dt_console.txt,
-DU,DU1,25.0,55.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,bien do bang 0
-DU,DU2,25.0,50.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,bien do bang 0
-DU,DU3,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,chi 2 danh muc
-DU,DU4,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DU.md,results/gr1_era_20261212/part_du_console.txt,
-DV,DV1,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
-DV,DV2,25.0,55.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
-DV,DV3,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
-DV,DV4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DV.md,results/gr1_era_20261212/part_dv_console.txt,
-DW,DW1,25.0,65.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
-DW,DW2,25.0,75.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
-DW,DW3,25.0,60.0,truot,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,xep hang theo ti le thieu so te hon ngau nhien
-DW,DW4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DW.md,results/gr1_era_20261212/part_dw_console.txt,
-DX,DX1,25.0,85.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
-DX,DX2,25.0,60.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
-DX,DX3,25.0,45.0,truot,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,"noi bo AUG, ngoai cohort AXO"
-DX,DX4,25.0,70.0,dat,results/gr1_era_20261212/PREREGISTRATION_DX.md,results/gr1_era_20261212/part_dx_console.txt,
-EA,EA1,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
-EA,EA2,26.0,50.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
-EA,EA3,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
-EA,EA4,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_EA.md,results/gr1_era_20261213/part_ea_console.txt,
-EB,EB1,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
-EB,EB2,26.0,45.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
-EB,EB3,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,
-EB,EB4,26.0,60.0,truot,results/gr1_era_20261213/PREREGISTRATION_EB.md,results/gr1_era_20261213/part_eb_console.txt,"so contig dat 0,761"
-EC,EC1,26.0,70.0,truot,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,"0,7510, truot dung mot phan nghin"
-EC,EC2,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
-EC,EC3,26.0,60.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
-EC,EC4,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_EC.md,results/gr1_era_20261213/part_ec_console.txt,
-ED,ED1,26.0,75.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
-ED,ED2,26.0,65.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
-ED,ED3,26.0,55.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
-ED,ED4,26.0,70.0,dat,results/gr1_era_20261213/PREREGISTRATION_ED.md,results/gr1_era_20261213/part_ed_console.txt,
-EE,EE1,27.0,85.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
-EE,EE2,27.0,55.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
-EE,EE3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,ba nam cuoi khong co ca duong nao
-EE,EE4,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EE.md,results/gr1_era_20261214/part_ee_console.txt,
-EF,EF1,27.0,70.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,ba cach bat duoc dung cung so ca
-EF,EF2,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,
-EF,EF3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,chuyen tiep lai RE hon
-EF,EF4,27.0,55.0,truot,results/gr1_era_20261214/PREREGISTRATION_EF.md,results/gr1_era_20261214/part_ef_console.txt,
-EG,EG1,27.0,55.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,giam 40 phan tram
-EG,EG2,27.0,75.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,
-EG,EG3,27.0,60.0,truot,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,2017 chu khong phai 2016
-EG,EG4,27.0,50.0,dat,results/gr1_era_20261214/PREREGISTRATION_EG.md,results/gr1_era_20261214/part_eg_console.txt,
-EH,EH1,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
-EH,EH2,27.0,70.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
-EH,EH3,27.0,65.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
-EH,EH4,27.0,50.0,dat,results/gr1_era_20261214/PREREGISTRATION_EH.md,results/gr1_era_20261214/part_eh_console.txt,
-EI,EI1,28.0,85.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
-EI,EI2,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
-EI,EI3,28.0,60.0,truot,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_luoi_day_console.txt,"CHL đi ngược trên lưới có nhãn; hiệu chỉnh cùng đêm cho thấy đó là vì dự án bỏ ô trung gian nên lưới mất bậc 16, trên lưới đầy thì CHL có trung vị 2 và không cặp nào kề nhau"
-EI,EI4,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EI.md,results/gr1_era_20261215/part_ei_console.txt,
-EJ,EJ1,28.0,72.0,truot,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,mệnh đề nối hai điều kiện; cờ MIC bắt nhiều ô sai hơn nhưng ngân sách gấp bảy mươi lần
-EJ,EJ2,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,
-EJ,EJ3,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,
-EJ,EJ4,28.0,30.0,dat,results/gr1_era_20261215/PREREGISTRATION_EJ.md,results/gr1_era_20261215/part_ej_console.txt,đạt dễ vì cờ MIC rộng quá
-EK,EK1,28.0,78.0,truot,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,"thang MIC bị ép, mọi thuốc có trung vị hạng bằng nhau"
-EK,EK2,28.0,62.0,khong_phai_phep_thu,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,"năm trên bảy thuốc chỉ có một giá trị MIC mang nhãn kháng; ở hai thuốc còn nghĩa thì 0 trên 10, tức sẽ trượt"
-EK,EK3,28.0,65.0,truot,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,0 trên 4 thuốc đủ ca
-EK,EK4,28.0,55.0,dat,results/gr1_era_20261215/PREREGISTRATION_EK.md,results/gr1_era_20261215/part_ek_console.txt,
-EL,EL1,28.0,70.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,
-EL,EL2,28.0,55.0,truot,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,"cohort ngoài sạch hơn chín lần, không nhiễu hơn"
-EL,EL3,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,
-EL,EL4,28.0,60.0,dat,results/gr1_era_20261215/PREREGISTRATION_EL.md,results/gr1_era_20261215/part_el_console.txt,đúng chiều nhưng chỉ tăng 14 phần trăm tương đối
-EM,EM1,29.0,72.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
-EM,EM2,29.0,78.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
-EM,EM3,29.0,60.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
-EM,EM4,29.0,55.0,dat,results/gr1_era_20261216/PREREGISTRATION_EM.md,results/gr1_era_20261216/part_em_console.txt,
-EN2,EN2.1,29.0,80.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
-EN2,EN2.2,29.0,70.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
-EN2,EN2.3,29.0,62.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
-EN2,EN2.4,29.0,55.0,dat,results/gr1_era_20261216/PREREGISTRATION_EN2.md,results/gr1_era_20261216/part_en2_console.txt,
-EO,EO1,29.0,75.0,khong_phai_phep_thu,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,cấu trúc ba lớp quy định sẵn: ô trung gian hiếm nên gần như mọi cặp có trung gian đều lệch
-EO,EO2,29.0,65.0,dat,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,
-EO,EO3,29.0,60.0,khong_phai_phep_thu,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,cùng lý do với EO1
-EO,EO4,29.0,50.0,truot,results/gr1_era_20261216/PREREGISTRATION_EO.md,results/gr1_era_20261216/part_eo_console.txt,"bỏ ô trung gian làm tỉ lệ lệch giảm 50,5 phần trăm tương đối, không phải dưới 10"
-EP,EP1,29.0,70.0,dat,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,
-EP,EP2,29.0,60.0,truot,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,"giá giảm từ 3,8 xuống 1,8 chứ không tăng"
-EP,EP3,29.0,55.0,truot,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,"số ô đánh dấu tăng 135 phần trăm, không phải dưới 20"
-EP,EP4,29.0,50.0,dat,results/gr1_era_20261216/PREREGISTRATION_EP.md,results/gr1_era_20261216/part_ep_console.txt,
-EQ,EQ1,30.0,70.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
-EQ,EQ2,30.0,65.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
-EQ,EQ3,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,
-EQ,EQ4,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_EQ.md,results/gr1_era_20261217/part_eq_console.txt,"sát ngưỡng, 6 trên 8"
-ER,ER1,30.0,70.0,truot,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,"cắt 0,2100 chứ không phải từ 0,30; thành phần lỗi ngoài chủ yếu là báo nhầm"
-ER,ER2,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,
-ER,ER3,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,
-ER,ER4,30.0,50.0,truot,results/gr1_era_20261217/PREREGISTRATION_ER.md,results/gr1_era_20261217/part_er_console.txt,không serovar nào đủ ngưỡng kết thúc sạch
-ES,ES1,30.0,70.0,truot,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,"số ô đánh dấu chỉ tăng 31,3 phần trăm"
-ES,ES2,30.0,60.0,dat,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,
-ES,ES3,30.0,62.0,dat,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,
-ES,ES4,30.0,55.0,truot,results/gr1_era_20261217/PREREGISTRATION_ES.md,results/gr1_era_20261217/part_es_console.txt,"83 ô, dưới ngưỡng 100"
-ET,ET1,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,đổi chiều so với đợt EH và đổi đúng
-ET,ET2,30.0,55.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,
-ET,ET3,30.0,60.0,khong_phai_phep_thu,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,luật rỗng đòi từ 5 cặp khác nhau; chỉ có 1 cặp
-ET,ET4,30.0,50.0,dat,results/gr1_era_20261217/PREREGISTRATION_ET.md,results/gr1_era_20261217/part_et_console.txt,
-EU,EU1,31.0,70.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
-EU,EU2,31.0,62.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
-EU,EU3,31.0,58.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
-EU,EU4,31.0,55.0,dat,results/gr1_era_20261218/PREREGISTRATION_EU.md,results/gr1_era_20261218/part_eu_console.txt,
-EV,EV1,31.0,75.0,dat,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"đạt nhưng vì lý do khác: nguyên nhân thật là nhóm rỗng, không phải nhóm nhất quán"
-EV,EV2,31.0,60.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"chỉ 9,86 phần trăm có nhóm nhất quán"
-EV,EV3,31.0,55.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,"ngược hẳn: 0,8451 so với 0,4138"
-EV,EV4,31.0,50.0,truot,results/gr1_era_20261218/PREREGISTRATION_EV.md,results/gr1_era_20261218/part_ev_console.txt,một trên bảy ô
-EW,EW1,31.0,68.0,dat,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,"sít sao, giảm đúng 2 ô"
-EW,EW2,31.0,72.0,truot,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,"báo nhầm chỉ giảm 2,82 phần trăm"
-EW,EW3,31.0,60.0,truot,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_console.txt,bỏ sót không đổi
-EW,EW4,31.0,52.0,dat,results/gr1_era_20261218/PREREGISTRATION_EW.md,results/gr1_era_20261218/part_ew_hau_kiem_console.txt,"0,2100 lên 0,2143"
-EX,EX1,31.0,65.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,"bắt 2 ô, không phải từ 20"
-EX,EX2,31.0,70.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,2 so với 4
-EX,EX3,31.0,55.0,khong_phai_phep_thu,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,giá tính trên 2 ô đánh dấu không phải một phép đo
-EX,EX4,31.0,50.0,truot,results/gr1_era_20261218/PREREGISTRATION_EX.md,results/gr1_era_20261218/part_ex_console.txt,"23 phần trăm, không phải từ 40"
-EY,EY1,32.0,72.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
-EY,EY2,32.0,65.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
-EY,EY3,32.0,60.0,dat,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,
-EY,EY4,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_EY.md,results/gr1_era_20261219/part_ey_console.txt,"lãi ròng lớn nhất là 23, hơn mốc 20"
-EZ,EZ1,32.0,70.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
-EZ,EZ2,32.0,60.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
-EZ,EZ3,32.0,65.0,dat,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,
-EZ,EZ4,32.0,50.0,truot,results/gr1_era_20261219/PREREGISTRATION_EZ.md,results/gr1_era_20261219/part_ez_console.txt,"báo nhầm còn 48, không dưới một nửa của 71"
-FA,FA1,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,chuyển sang cohort ngoài thì lỗ 17 ô
-FA,FA2,32.0,45.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,"chuyển sang cohort nội bộ thì lãi 0, vì nền đã bỏ sẵn cặp ấy"
-FA,FA3,32.0,70.0,dat,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,
-FA,FA4,32.0,58.0,truot,results/gr1_era_20261219/PREREGISTRATION_FA.md,results/gr1_era_20261219/part_fa_console.txt,hai tập cặp bị bỏ không giao nhau
-FB,FB1,32.0,65.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"96 ô sai còn lại, không dưới 79"
-FB,FB2,32.0,55.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"tỉ lệ bắt giảm xuống 0,1795"
-FB,FB3,32.0,62.0,truot,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,"giá không hề đổi (265 chia 21 ở cả ba danh mục); mốc 12,6 là chính con số nền đã làm tròn nên phép thử bị hỏng, em chấm trượt"
-FB,FB4,32.0,50.0,dat,results/gr1_era_20261219/PREREGISTRATION_FB.md,results/gr1_era_20261219/part_fb_console.txt,
-FC,FC1,33.0,70.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,
-FC,FC2,33.0,65.0,truot,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,"N90 bằng đúng 1.500, mốc là trên 1.500"
-FC,FC3,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,
-FC,FC4,33.0,55.0,dat,results/gr1_era_20261220/PREREGISTRATION_FC.md,results/gr1_era_20261220/part_fc_console.txt,"đường thật bám đường siêu bội trong vòng 0,072"
-FD,FD1,33.0,72.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
-FD,FD2,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
-FD,FD3,33.0,65.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,không có lần cải thiện nào nên tập cần kiểm là rỗng
-FD,FD4,33.0,50.0,dat,results/gr1_era_20261220/PREREGISTRATION_FD.md,results/gr1_era_20261220/part_fd_console.txt,
-FE,FE1,33.0,68.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,"serovar lớn nhất chỉ có 349 bộ gen, không serovar nào đủ cỡ 800 mà bản chốt đặt"
-FE,FE2,33.0,55.0,truot,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,"mẫu theo thời gian thấy 1,00 so với 0,15 của mẫu ngẫu nhiên, ngược hẳn chiều em đoán"
-FE,FE3,33.0,60.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,cùng lý do FE1
-FE,FE4,33.0,45.0,khong_phai_phep_thu,results/gr1_era_20261220/PREREGISTRATION_FE.md,results/gr1_era_20261220/part_fe_console.txt,cùng lý do FE1; phần làm sau ở cỡ 200 cho thấy Saintpaul sinh ra cặp mà mẫu ngẫu nhiên không
-FF,FF1,33.0,75.0,truot,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,"11 trên 20 cặp soát được, không phải dưới một nửa"
-FF,FF2,33.0,60.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
-FF,FF3,33.0,55.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
-FF,FF4,33.0,50.0,dat,results/gr1_era_20261220/PREREGISTRATION_FF.md,results/gr1_era_20261220/part_ff_console.txt,
+E,E1,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:63,"gần như chắc trước khi chạy; đêm 07/12, ngoài nhật ký 20 đêm"
+E,E2,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:64,"đêm 07/12, ngoài nhật ký 20 đêm"
+E,E3,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:65,"đêm 07/12, ngoài nhật ký 20 đêm"
+E,E4,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:66,"đêm 07/12, ngoài nhật ký 20 đêm; độ tin chỉ ghi bằng chữ: thấp"
+E,E5,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:67,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F1,,,truot,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:68,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F2,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:69,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F3,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:70,"đêm 07/12, ngoài nhật ký 20 đêm"
+F,F4,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:71,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G1,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:72,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G2,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:73,"đêm 07/12, ngoài nhật ký 20 đêm"
+G,G3,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:74,"đêm 07/12, ngoài nhật ký 20 đêm"
+H,H1,,,truot,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:75,"sai chiều; đêm 07/12, ngoài nhật ký 20 đêm"
+H,H2,,,dat,results/gr2_transfer_20261207/PREREGISTRATION.md,results/gr2_transfer_20261207/SUMMARY_VI.md:76,"đêm 07/12, ngoài nhật ký 20 đêm"
+J,J1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:202,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
+J,J2,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:203,gần như chắc trước khi chạy (không khai là không phải phép thử); độ tin chỉ ghi bằng chữ: vừa
+J,J3,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:204,gần như chắc trước khi chạy (không khai là không phải phép thử)
+J,J4,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:205,
+K,K1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:206,
+K,K2,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:207,
+K,K3,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:208,
+L,L1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:209,
+L,L2,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:210,
+M,M1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:211,
+M,M2,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:212,
+N,N1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION.md,results/gr2_catalog_20261208/SUMMARY_VI.md:213,
+P,P1,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION.md,results/gr2_era_20261208/SUMMARY_VI.md:214,độ tin chỉ ghi bằng chữ: cao
+P,P2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION.md,results/gr2_era_20261208/SUMMARY_VI.md:215,độ tin chỉ ghi bằng chữ: vừa
+P,P3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION.md,results/gr2_era_20261208/SUMMARY_VI.md:216,độ tin chỉ ghi bằng chữ: vừa
+P,P4,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION.md,results/gr2_era_20261208/SUMMARY_VI.md:217,độ tin chỉ ghi bằng chữ: vừa
+P,P5,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION.md,results/gr2_era_20261208/SUMMARY_VI.md:218,"sau thừa nhận chấm bằng thống kê sai (đếm thuốc), vẫn giữ trượt theo ngưỡng đã chốt; độ tin chỉ ghi bằng chữ: vừa"
+R,R1,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_R.md,results/gr2_era_20261208/SUMMARY_VI.md:288,
+R,R2,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_R.md,results/gr2_era_20261208/SUMMARY_VI.md:289,
+R,R3,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_R.md,results/gr2_era_20261208/SUMMARY_VI.md:290,đạt ở K300 nhưng phép chốt là K150 nên trượt
+T,T1,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_T.md,results/gr2_era_20261208/SUMMARY_VI.md:324,
+T,T2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_T.md,results/gr2_era_20261208/SUMMARY_VI.md:324,
+T,T3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_T.md,results/gr2_era_20261208/SUMMARY_VI.md:329,
+U,U1,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_U.md,results/gr2_era_20261208/SUMMARY_VI.md:393,
+U,U2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_U.md,results/gr2_era_20261208/SUMMARY_VI.md:394,
+U,U3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_U.md,results/gr2_era_20261208/SUMMARY_VI.md:395,
+V,V1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION_V.md,results/gr2_catalog_20261208/SUMMARY_VI.md:297,kiểm toán: 42 tới 64 phần trăm tùy quy ước phá hòa
+V,V2,1.0,,truot,results/gr2_catalog_20261208/PREREGISTRATION_V.md,results/gr2_catalog_20261208/SUMMARY_VI.md:301,
+W,W1,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_W.md,results/gr2_era_20261208/SUMMARY_VI.md:458,độ tin chỉ ghi bằng chữ: vừa
+W,W2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_W.md,results/gr2_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
+W,W3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_W.md,results/gr2_era_20261208/SUMMARY_VI.md:465,độ tin chỉ ghi bằng chữ: vừa
+W,W4,1.0,,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_W.md,results/gr2_era_20261208/SUMMARY_VI.md:461,"suy biến (trung vị Jaccard bằng 0), không tính là đạt; độ tin chỉ ghi bằng chữ: vừa"
+X,X1,1.0,,truot,code/gr2_era/part_w4.py,results/gr2_era_20261208/SUMMARY_VI.md:470 ; results/gr2_era_20261208/part_w4_console.txt:22,"chốt trong code/gr2_era/part_w4.py, không có PREREGISTRATION_X.md"
+X,X2,1.0,,truot,code/gr2_era/part_w4.py,results/gr2_era_20261208/SUMMARY_VI.md:39 ; results/DEM_20261208_VI.md:41,chốt trong part_w4.py; ghi đạt rồi đêm 14 (đợt BQ) chấm lại là trượt vì lỗi mã
+Y,Y1,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_Y.md,results/gr2_era_20261208/SUMMARY_VI.md:511,
+Y,Y2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_Y.md,results/gr2_era_20261208/SUMMARY_VI.md:513,
+Y,Y3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_Y.md,results/gr2_era_20261208/SUMMARY_VI.md:515,
+Z,Z1,1.0,,dat,code/gr2_era/part_z.py,results/gr2_era_20261208/part_z_console.txt:8,chốt trong code/gr2_era/part_z.py; chỉ console ghi chấm
+Z,Z2,1.0,,truot,code/gr2_era/part_z.py,results/gr2_era_20261208/part_z_console.txt:10,chốt trong code/gr2_era/part_z.py; chỉ console ghi chấm
+AA,AA1,1.0,,truot,results/gr2_era_20261208/PREREGISTRATION_AA.md,results/gr2_era_20261208/SUMMARY_VI.md:556,
+AA,AA2,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_AA.md,results/gr2_era_20261208/SUMMARY_VI.md:569,
+AA,AA3,1.0,,dat,results/gr2_era_20261208/PREREGISTRATION_AA.md,results/gr2_era_20261208/SUMMARY_VI.md:572,
+AB,AB1,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION_AB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: thấp
+AB,AB2,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION_AB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: vừa
+AB,AB3,1.0,,dat,results/gr2_catalog_20261208/PREREGISTRATION_AB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:333,độ tin chỉ ghi bằng chữ: cao
+AC,AC1,2.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:847,kiểm toán: sát ngưỡng khi dùng 100 hạt
+AC,AC2,2.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:849,kiểm toán: sát ngưỡng khi dùng 100 hạt
+AC,AC3,2.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:850,
+AC,AC4,2.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:851,
+AC,AC5,2.0,50.0,truot,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:879,
+AC,AC6,2.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:874,
+AC,AC7,2.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_AC.md,results/gr2_era_20261208/SUMMARY_VI.md:885,
+AD,AD1,2.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_AD.md,results/gr2_era_20261208/SUMMARY_VI.md:690,kiểm toán: so hai thiết kế khác nhau; cùng thiết kế thì G3 mất ít nhất bằng; không chấm lại
+AD,AD2,2.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_AD.md,results/gr2_era_20261208/SUMMARY_VI.md:703,
+AD,AD3,2.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_AD.md,results/gr2_era_20261208/SUMMARY_VI.md:692,
+AD,AD4,2.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_AD.md,results/gr2_era_20261208/SUMMARY_VI.md:695,
+AD,AD5,2.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_AD.md,results/gr2_era_20261208/SUMMARY_VI.md:698,
+AE,AE1,2.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:359,
+AE,AE2,2.0,40.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:369,
+AE,AE3,2.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:381,
+AE,AE4,2.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:388,
+AE,AE5,2.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:385,
+AE,AE6,2.0,65.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:372,chấm lại là trượt ở đêm 20: bản kiểm toán đêm năm (KIEM_TOAN_VI.md:76) nói theo quy ước phá hòa của dự án thì trượt
+AF,AF1,2.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_AF.md,results/gr2_era_20261208/SUMMARY_VI.md:795,
+AF,AF2,2.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_AF.md,results/gr2_era_20261208/SUMMARY_VI.md:799,
+AF,AF3,2.0,50.0,dat,results/gr2_era_20261208/PREREGISTRATION_AF.md,results/gr2_era_20261208/SUMMARY_VI.md:813,
+AF,AF4,2.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AF.md,results/gr2_era_20261208/SUMMARY_VI.md:813,
+AF,AF5,2.0,75.0,truot,results/gr2_era_20261208/PREREGISTRATION_AF.md,results/gr2_era_20261208/SUMMARY_VI.md:817,kiểm toán: cả 19 ô là một ô LOSO (AMP Infantis); không chấm lại
+AG,AG1,2.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AG.md,results/gr2_era_20261208/SUMMARY_VI.md:762,
+AG,AG2,2.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_AG.md,results/gr2_era_20261208/SUMMARY_VI.md:739,
+AG,AG3,2.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AG.md,results/gr2_era_20261208/SUMMARY_VI.md:736,
+AG,AG4,2.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_AG.md,results/gr2_era_20261208/SUMMARY_VI.md:742,
+AG,AG5,2.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_AG.md,results/gr2_era_20261208/SUMMARY_VI.md:743,
+AH,AH1,3.0,70.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH2,3.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH3,3.0,85.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH4,3.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,
+AH,AH5,3.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AH,AH6,3.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AH,AH7,3.0,55.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH8,3.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH9,3.0,80.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AH,AH10,3.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:428,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AI,AI1,3.0,75.0,truot,results/gr2_era_20261208/PREREGISTRATION_AI.md,results/gr2_era_20261208/SUMMARY_VI.md:925,
+AI,AI2,3.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AI.md,results/gr2_era_20261208/SUMMARY_VI.md:933,kiểm toán: tỉ số AUC trên AP vô nghĩa ở thiết kế này; vẫn đếm trượt
+AI,AI3,3.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AI.md,results/gr2_era_20261208/SUMMARY_VI.md:919,
+AI,AI4,3.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_AI.md,results/gr2_era_20261208/SUMMARY_VI.md:938,
+AI,AI5,3.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AI.md,results/gr2_era_20261208/SUMMARY_VI.md:895,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AJ,AJ1,3.0,70.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr2_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ2,3.0,80.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr2_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ3,3.0,75.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr2_era_20261208/SUMMARY_VI.md:91,
+AJ,AJ4,3.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/gr2_era_20261208/SUMMARY_VI.md:1016,kiểm toán: trượt dựa trọn vào hai ô Anatum
+AJ,AJ5,3.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/gr2_era_20261208/SUMMARY_VI.md:1012,
+AJ,AJ6,3.0,60.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_AJ.md,results/DEM_20261208_VI.md:25 ; results/gr2_era_20261208/SUMMARY_VI.md:91,
+AK,AK1,4.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:540,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AK,AK2,4.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
+AK,AK3,4.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:563,kiểm toán: đạt nhờ một ô
+AK,AK4,4.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:563,"kiểm toán: bỏ Enteritidis thì p 0,81"
+AK,AK5,4.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:567,
+AK,AK6,4.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AK.md,results/gr2_catalog_20261208/SUMMARY_VI.md:540,
+AL,AL1,4.0,65.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL2,4.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL3,4.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:630,
+AL,AL4,4.0,50.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AL,AL5,4.0,60.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AL.md,results/DEM_20261208_VI.md:25 ; results/gr2_catalog_20261208/SUMMARY_VI.md:63,
+AM,AM1,5.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:694,
+AM,AM2,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM3,5.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM4,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:701,
+AM,AM5,5.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:708,
+AM,AM6,5.0,65.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:704,
+AM,AM7,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AM.md,results/gr2_catalog_20261208/SUMMARY_VI.md:702,
+AN,AN1,5.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN2,5.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN3,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN4,5.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:747,
+AN,AN5,5.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN6,5.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN7,5.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN8,5.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN9,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:727,đạt suy từ dòng tổng của đợt (chỉ liệt kê cái trượt)
+AN,AN10,5.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AN.md,results/gr2_catalog_20261208/SUMMARY_VI.md:765,
+AO,AO1,5.0,80.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:787,
+AO,AO2,5.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:790,
+AO,AO3,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:791,
+AO,AO4,5.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:790,
+AO,AO5,5.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:793,
+AO,AO6,5.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:795,chỉ chấm nếu AO5 trượt; AO5 trượt nên được chấm
+AP,AP1,5.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr2_era_20261208/SUMMARY_VI.md:1026,
+AP,AP2,5.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr2_era_20261208/SUMMARY_VI.md:1026,
+AP,AP3,5.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr2_era_20261208/SUMMARY_VI.md:1026,
+AP,AP4,5.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr2_era_20261208/SUMMARY_VI.md:1026,
+AP,AP5,5.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/DEM_20261208_VI.md:340 ; results/gr2_era_20261208/SUMMARY_VI.md:1026,
+AP,AP6,5.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AP.md,results/gr2_era_20261208/SUMMARY_VI.md:1060,
+AQ,AQ1,5.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1081,
+AQ,AQ2,5.0,45.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ3,5.0,40.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ4,5.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ5,5.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1067,
+AQ,AQ6,5.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1085,đạt kiểu không gene không kháng: không có ô kháng để thử
+AQ,AQ7,5.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_AQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1067,
+AR,AR1,6.0,45.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AR,AR2,6.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:846,
+AR,AR3,6.0,30.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:848,
+AR,AR4,6.0,35.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AR,AR5,6.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:851,
+AR,AR6,6.0,30.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AR.md,results/gr2_catalog_20261208/SUMMARY_VI.md:818 ; results/DEM_20261208_VI.md:381,
+AS,AS1,6.0,85.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/gr2_catalog_20261208/SUMMARY_VI.md:887 ; results/DEM_20261208_VI.md:381,
+AS,AS2,6.0,75.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/DEM_20261208_VI.md:381 ; results/gr2_catalog_20261208/SUMMARY_VI.md:907,chấm trượt nhưng không phải phép thử mới
+AS,AS3,6.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/gr2_catalog_20261208/SUMMARY_VI.md:913 ; results/DEM_20261208_VI.md:378,SUMMARY nói thực ra không chấm được (1 bộ gen kháng); nhật ký vẫn đếm là trượt thật
+AS,AS4,6.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/gr2_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
+AS,AS5,6.0,75.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/gr2_catalog_20261208/SUMMARY_VI.md:888 ; results/DEM_20261208_VI.md:381,
+AS,AS6,6.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AS.md,results/gr2_catalog_20261208/SUMMARY_VI.md:904,
+AT,AT1,6.0,45.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AT.md,results/gr2_catalog_20261208/SUMMARY_VI.md:946,
+AT,AT2,6.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AT.md,results/gr2_catalog_20261208/SUMMARY_VI.md:947,
+AT,AT3,6.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AT.md,results/gr2_catalog_20261208/SUMMARY_VI.md:951,
+AT,AT4,6.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AT.md,results/gr2_catalog_20261208/SUMMARY_VI.md:943 ; results/DEM_20261208_VI.md:382,
+AU,AU1,6.0,30.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AU.md,results/gr2_catalog_20261208/SUMMARY_VI.md:968,
+AU,AU2,6.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AU.md,results/gr2_catalog_20261208/SUMMARY_VI.md:970,
+AV,AV1,7.0,85.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AV.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1001 ; results/DEM_20261208_VI.md:419,
+AV,AV2,7.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AV.md,results/gr2_catalog_20261208/SUMMARY_VI.md:999,
+AV,AV3,7.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AV.md,results/gr2_catalog_20261208/SUMMARY_VI.md:999,
+AV,AV4,7.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AV.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1000,
+AW,AW1,7.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1070,"bỏ 131 bản trùng BioSample thì 0,0803, trượt sát; ghi đạt trên cohort như giao"
+AW,AW2,7.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1072,
+AW,AW3,7.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1072,
+AW,AW4,7.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1073,
+AW,AW5,7.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1074,vế độ nhạy không chấm vì chỉ 3 ô kháng (dưới cổng 10)
+AW,AW6,7.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1076 ; results/DEM_20261208_VI.md:419,
+AW,AW7,7.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AW.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1077,
+AX,AX1,7.0,80.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1160,
+AX,AX2,7.0,85.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1162,
+AX,AX3,7.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1132,
+AX,AX4,7.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1163,
+AY,AY1,8.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1121,
+AY,AY2,8.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1123,
+AY,AY3,8.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1125,
+AY,AY4,8.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1102,
+AY,AY5,8.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1127,
+AY,AY6,8.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1102,
+AY,AY7,8.0,50.0,truot,results/gr2_era_20261208/PREREGISTRATION_AY.md,results/gr2_era_20261208/SUMMARY_VI.md:1102,
+AZ,AZ1,8.0,60.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ2,8.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1206,
+AZ,AZ3,8.0,65.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ4,8.0,60.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1178,
+AZ,AZ5,8.0,35.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1207,
+AZ,AZ6,8.0,50.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_AZ.md,results/DEM_20261208_VI.md:463 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1178,SUMMARY ghi không chấm được; nhật ký xếp vào không phải phép thử
+BA,BA1,8.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1241,
+BA,BA2,8.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1241,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
+BA,BA3,8.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1255,
+BA,BA4,8.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1244,
+BA,BA5,8.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1241,
+BA,BA6,8.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BA.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1242,
+BB,BB1,9.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1211,
+BB,BB2,9.0,50.0,dat,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1232,
+BB,BB3,9.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1237,
+BB,BB4,9.0,75.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/DEM_20261208_VI.md:500 ; results/gr2_era_20261208/SUMMARY_VI.md:1222,"chấm trượt nhưng là phép tái lập, không phải phép thử mới"
+BB,BB5,9.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1243,
+BB,BB6,9.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1245,
+BB,BB7,9.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BB.md,results/gr2_era_20261208/SUMMARY_VI.md:1246,
+BC,BC1,9.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1310,
+BC,BC2,9.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1310,
+BC,BC3,9.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1312,
+BC,BC4,9.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1314,
+BC,BC5,9.0,95.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1317 ; results/DEM_20261208_VI.md:508,
+BC,BC6,9.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1310,
+BD,BD1,9.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1354,
+BD,BD2,9.0,45.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1355,
+BD,BD3,9.0,80.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD4,9.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD5,9.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1357,
+BD,BD6,9.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BD.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1359,
+BE,BE1,10.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE2,10.0,45.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE3,10.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1400 ; results/DEM_20261208_VI.md:537,"trượt sát (p 0,088); bảng gần suy biến"
+BE,BE4,10.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1399 ; results/DEM_20261208_VI.md:537,bảng suy biến (không có gì để đoán); vẫn đếm là trượt thật
+BE,BE5,10.0,65.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/DEM_20261208_VI.md:517 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1399,không chấm được (tỉ số chênh nan); nhật ký xếp vào không phải phép thử
+BE,BE6,10.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1402,
+BE,BE7,10.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1404,"khai trước là được thông tin một phần (đợt AM), vẫn đếm là phép thử thật"
+BF,BF1,10.0,65.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1441,trượt; bản sửa hậu nghiệm thì đạt nhưng không tính
+BF,BF2,10.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1441,
+BF,BF3,10.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1431,
+BF,BF4,10.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1457,
+BF,BF5,10.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1458,"khai trước là được thông tin một phần (đợt AX), vẫn đếm là phép thử thật"
+BF,BF6,10.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BF.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1460,
+BG,BG1,10.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1274,
+BG,BG2,10.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1278,
+BG,BG3,10.0,95.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1289 ; results/DEM_20261208_VI.md:517,
+BG,BG4,10.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1284,
+BG,BG5,10.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1276,
+BG,BG6,10.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BG.md,results/gr2_era_20261208/SUMMARY_VI.md:1277,
+BH,BH1,11.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1493,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
+BH,BH2,11.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1508,
+BH,BH3,11.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1508,
+BH,BH4,11.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1510,không hỏi được vì MIC nội bộ bị chặn trên; vẫn đếm là trượt
+BH,BH5,11.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
+BH,BH6,11.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BH.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1497,trượt kéo theo BH1 (chỉ 2 thuốc đo được); vẫn đếm là trượt
+BI,BI1,11.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI2,11.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI3,11.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1533,
+BI,BI4,11.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1534,
+BI,BI5,11.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1535,
+BI,BI6,11.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1536,
+BJ,BJ1,11.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1564,
+BJ,BJ2,11.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1567,
+BJ,BJ3,11.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1567,
+BJ,BJ4,11.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1575,
+BJ,BJ5,11.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1583,
+BJ,BJ6,11.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1572,
+BK,BK1,12.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1326,
+BK,BK2,12.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1327,
+BK,BK3,12.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1327,
+BK,BK4,12.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1330,
+BK,BK5,12.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1328,
+BK,BK6,12.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_BK.md,results/gr2_era_20261208/SUMMARY_VI.md:1326,
+BL,BL1,12.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1612,
+BL,BL2,12.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1617,
+BL,BL3,12.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1620,
+BL,BL4,12.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1613,
+BL,BL5,12.0,45.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1621,
+BL,BL6,12.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BL.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1615,
+BM,BM1,12.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1378,"khai trước là được thông tin một phần (đợt AF), vẫn đếm là phép thử thật"
+BM,BM2,12.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1378,
+BM,BM3,12.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1379,
+BM,BM4,12.0,50.0,dat,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1385,
+BM,BM5,12.0,50.0,truot,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1380,
+BM,BM6,12.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BM.md,results/gr2_era_20261208/SUMMARY_VI.md:1381,
+BN,BN1,13.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1397,
+BN,BN2,13.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1397,
+BN,BN3,13.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1419,
+BN,BN4,13.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1422,
+BN,BN5,13.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1397,
+BN,BN6,13.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_BN.md,results/gr2_era_20261208/SUMMARY_VI.md:1422,
+BO,BO1,13.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1658,
+BO,BO2,13.0,70.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1661,
+BO,BO3,13.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1658,
+BO,BO4,13.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1665,
+BO,BO5,13.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1663,
+BO,BO6,13.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BO.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1667,
+BP,BP1,13.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1691,
+BP,BP2,13.0,70.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/DEM_20261208_VI.md:641 ; results/gr2_catalog_20261208/SUMMARY_VI.md:1679,
+BP,BP3,13.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1694,
+BP,BP4,13.0,60.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1697,
+BP,BP5,13.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1695,
+BP,BP6,13.0,85.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BP.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1696,
+BQ,BQ1,14.0,75.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1491,
+BQ,BQ2,14.0,75.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1492,
+BQ,BQ3,14.0,60.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1493,
+BQ,BQ4,14.0,65.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1494,
+BQ,BQ5,14.0,80.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1495,
+BQ,BQ6,14.0,65.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1496,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
+BQ,BQ7,14.0,60.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1497,chấm trượt nhưng cả đợt BQ không phải phép thử mới (đáp án đã trên đĩa)
+BQ,BQ8,14.0,60.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1498,
+BQ,BQ9,14.0,80.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1499,
+BQ,BQ10,14.0,55.0,khong_phai_phep_thu,results/gr2_audit_20261208/PREREGISTRATION_BQ.md,results/gr2_era_20261208/SUMMARY_VI.md:1460 ; results/gr2_era_20261208/SUMMARY_VI.md:1500,
+BR,BR1,14.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_BR.md,results/gr2_era_20261208/SUMMARY_VI.md:1527,
+BR,BR2,14.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BR.md,results/gr2_era_20261208/SUMMARY_VI.md:1529,
+BR,BR3,14.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BR.md,results/gr2_era_20261208/SUMMARY_VI.md:1530,
+BS,BS1,14.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BS.md,results/gr2_era_20261208/SUMMARY_VI.md:1565,
+BS,BS2,14.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BS.md,results/gr2_era_20261208/SUMMARY_VI.md:1566,
+BS,BS3,14.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BS.md,results/gr2_era_20261208/SUMMARY_VI.md:1568,
+BS,BS4,14.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BS.md,results/gr2_era_20261208/SUMMARY_VI.md:1569,
+BT,BT1,15.0,50.0,dat,results/gr2_era_20261208/PREREGISTRATION_BT.md,results/gr2_era_20261208/SUMMARY_VI.md:1596,
+BT,BT2,15.0,80.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BT.md,results/gr2_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
+BT,BT3,15.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BT.md,results/gr2_era_20261208/SUMMARY_VI.md:1600,
+BT,BT4,15.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_BT.md,results/gr2_era_20261208/SUMMARY_VI.md:1602,
+BT,BT5,15.0,70.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BT.md,results/gr2_era_20261208/SUMMARY_VI.md:1587 ; results/DEM_20261208_VI.md:723,
+BU,BU1,15.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_BU.md,results/gr2_era_20261208/SUMMARY_VI.md:1635,
+BU,BU2,15.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BU.md,results/gr2_era_20261208/SUMMARY_VI.md:1636,
+BU,BU3,15.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BU.md,results/gr2_era_20261208/SUMMARY_VI.md:1637,
+BU,BU4,15.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BU.md,results/gr2_era_20261208/SUMMARY_VI.md:1638,
+BV,BV1,15.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_BV.md,results/gr2_era_20261208/SUMMARY_VI.md:1660,
+BV,BV2,15.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BV.md,results/gr2_era_20261208/SUMMARY_VI.md:1662,
+BV,BV3,15.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_BV.md,results/gr2_era_20261208/SUMMARY_VI.md:1663,
+BV,BV4,15.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_BV.md,results/gr2_era_20261208/SUMMARY_VI.md:1664,
+BW,BW1,16.0,50.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BW.md,results/gr2_era_20261208/SUMMARY_VI.md:1705,"đêm 20, sau phản biện: input_probe_20261107 đã có bảy con số tóm tắt đồ thị, diện tích ROC 0,822"
+BW,BW2,16.0,55.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BW.md,results/gr2_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BW,BW3,16.0,75.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BW.md,results/gr2_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BW,BW4,16.0,85.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_BW.md,results/gr2_era_20261208/SUMMARY_VI.md:12 ; results/DEM_20261208_VI.md:61,"đạt, rồi đính chính đêm 20 chuyển thành không phải phép thử mới"
+BX,BX1,16.0,40.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1727,
+BX,BX2,16.0,65.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_BX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1728,
+BX,BX3,16.0,30.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1729,
+BX,BX4,16.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_BX.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1731,
+BY,BY1,16.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BY.md,results/gr2_era_20261208/SUMMARY_VI.md:1731,
+BY,BY2,16.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_BY.md,results/gr2_era_20261208/SUMMARY_VI.md:1732,
+BY,BY3,16.0,45.0,dat,results/gr2_era_20261208/PREREGISTRATION_BY.md,results/gr2_era_20261208/SUMMARY_VI.md:1733,
+BY,BY4,16.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BY.md,results/gr2_era_20261208/SUMMARY_VI.md:1734,
+BZ,BZ1,17.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BZ.md,results/gr2_era_20261208/SUMMARY_VI.md:1764,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ2,17.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_BZ.md,results/gr2_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ3,17.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_BZ.md,results/gr2_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+BZ,BZ4,17.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_BZ.md,results/gr2_era_20261208/SUMMARY_VI.md:1766,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CA,CA1,17.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CA.md,results/gr2_era_20261208/SUMMARY_VI.md:1792,
+CA,CA2,17.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_CA.md,results/gr2_era_20261208/SUMMARY_VI.md:1793,
+CA,CA3,17.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CA.md,results/gr2_era_20261208/SUMMARY_VI.md:1794,
+CA,CA4,17.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_CA.md,results/gr2_era_20261208/SUMMARY_VI.md:1795,
+CB,CB1,17.0,50.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1763,
+CB,CB2,17.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1764,
+CB,CB3,17.0,35.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CB.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1765,
+CC,CC1,18.0,75.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1784,
+CC,CC2,18.0,65.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1785,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
+CC,CC3,18.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1787,
+CC,CC4,18.0,50.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CC.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1788,thước đo ở ngân sách của luật suy biến (lỗi thiết kế); vẫn đếm là trượt
+CD,CD1,18.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CD.md,results/gr2_era_20261208/SUMMARY_VI.md:1807,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CD,CD2,18.0,50.0,truot,results/gr2_era_20261208/PREREGISTRATION_CD.md,results/gr2_era_20261208/SUMMARY_VI.md:1808,đính chính đêm 20: vẫn là phép thử thật nhưng về bản GCN đã sụp
+CE,CE1,18.0,60.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1808,
+CE,CE2,18.0,55.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_CE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: đáp án đã có ở SUMMARY_20261129 và gr2_newgap_20261206 mục 2
+CE,CE3,18.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CE.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1810,
+CG,CG1,19.0,55.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CG.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1826,
+CG,CG2,19.0,45.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CG.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1827,
+CG,CG3,19.0,55.0,dat,results/gr2_catalog_20261208/PREREGISTRATION_CG.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1828,
+CH,CH1,19.0,70.0,truot,results/gr2_era_20261208/PREREGISTRATION_CH.md,results/gr2_era_20261208/SUMMARY_VI.md:1824,
+CH,CH2,19.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CH.md,results/gr2_era_20261208/SUMMARY_VI.md:1825,
+CH,CH3,19.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_CH.md,results/gr2_era_20261208/SUMMARY_VI.md:1826,
+CI,CI1,19.0,65.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1837,
+CI,CI2,19.0,60.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_CI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
+CI,CI3,19.0,55.0,khong_phai_phep_thu,results/gr2_catalog_20261208/PREREGISTRATION_CI.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1837 ; results/DEM_20261208_VI.md:822,
+CF,CF1,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CF.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF2,20.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_CF.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF3,20.0,55.0,truot,results/gr2_era_20261208/PREREGISTRATION_CF.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CF,CF4,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CF.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CJ,CJ1,20.0,70.0,truot,results/gr2_catalog_20261208/PREREGISTRATION_CJ.md,results/gr2_catalog_20261208/SUMMARY_VI.md:1856,
+CK,CK1,20.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CK.md,results/gr2_era_20261208/SUMMARY_VI.md:1844,
+CK,CK2,20.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_CK.md,results/gr2_era_20261208/SUMMARY_VI.md:1844,
+CK,CK3,20.0,50.0,truot,results/gr2_era_20261208/PREREGISTRATION_CK.md,results/gr2_era_20261208/SUMMARY_VI.md:1845,
+CK,CK4,20.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CK.md,results/gr2_era_20261208/SUMMARY_VI.md:1846,
+CL,CL1,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CL.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CL,CL2,20.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CL.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CL,CL3,20.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_CL.md,results/gr2_era_20261208/part_cf_cl_console.txt,"tệp chốt ghi đêm 19, nhật ký xếp vào đêm 20; nhật ký: điền khi huấn luyện xong"
+CM,CM1,21.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_CM.md,results/gr2_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM2,21.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_CM.md,results/gr2_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM3,21.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_CM.md,results/gr2_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM4,21.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_CM.md,results/gr2_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CM,CM5,21.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_CM.md,results/gr2_era_20261208/part_cm_console.txt,"đợt mới trong lúc trích; tệp chốt ghi đêm 21, nhật ký liệt vào đêm 20; chưa chấm"
+CN,CN1,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CN.md,results/gr2_era_20261208/SUMMARY_VI.md:1878 ; results/DEM_20261208_VI.md:851,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
+CN,CN2,20.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_CN.md,results/gr2_era_20261208/SUMMARY_VI.md:1879 ; results/DEM_20261208_VI.md:852,đợt mới xuất hiện trong lúc trích (tệp chốt 20:46)
+CN,CN3,20.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_CN.md,results/gr2_era_20261208/part_cn_console.txt,chấm khi CL xong
+CO,CO1,20.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CO.md,results/gr2_era_20261208/part_co_console.txt,đợt mới trong lúc trích; nhật ký: điền khi huấn luyện xong
+CO,CO2,20.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:854,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
+CO,CO3,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CO.md,results/DEM_20261208_VI.md:855,"đợt mới trong lúc trích; chấm ở nhật ký, chưa có mục trong SUMMARY"
+CP,CP1,21.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_CP.md,results/gr2_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
+CP,CP2,21.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CP.md,results/gr2_era_20261208/part_cp_console.txt,"đợt mới trong lúc trích (21:00), chưa chấm"
+CQ,CQ1,20.0,75.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_CQ.md,results/gr2_era_20261208/part_cq_console.txt,"đêm 20, sau phản biện: dự đoán đã lưu ở 0,5 đã bỏ sót 36; bảng tháng 11 có cột VME"
+CQ,CQ2,20.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CQ.md,results/gr2_era_20261208/part_cq_console.txt,
+CQ,CQ3,20.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_CQ.md,results/gr2_era_20261208/part_cq_console.txt,"chốt khi chỉ biết diện tích ROC AMP và AUG của CF; ngay sau khi chốt, hai thuốc ấy đã cho 19 ca bỏ sót"
+CR,CR1,20.0,80.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_CR.md,results/gr2_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr2_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
+CR,CR2,20.0,75.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_CR.md,results/gr2_era_20261208/SUMMARY_VI.md:1,đính chính thứ hai đêm 20: gr2_newgap_20261206 mục 9 đã so bảng tra MIC với GCN hồi quy
+CR,CR3,20.0,60.0,truot,results/gr2_era_20261208/PREREGISTRATION_CR.md,results/gr2_era_20261208/part_cr_console.txt,
+CS,CS1,20.0,70.0,dat,results/gr2_era_20261208/PREREGISTRATION_CS.md,results/gr2_era_20261208/part_cs_console.txt,
+CU,CU1,20.0,65.0,dat,results/gr2_era_20261208/PREREGISTRATION_CU.md,results/gr2_era_20261208/part_cu_console.txt,
+CU,CU2,20.0,95.0,khong_phai_phep_thu,results/gr2_era_20261208/PREREGISTRATION_CU.md,results/gr2_era_20261208/part_cu_console.txt,"đêm 20, sau phản biện: đã định sẵn bởi tổng 94 so với 16 ô sai"
+CV,CV1,21.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_CV.md,results/gr2_era_20261208/part_cv_console.txt,
+CV,CV2,21.0,75.0,truot,results/gr2_era_20261208/PREREGISTRATION_CV.md,results/gr2_era_20261208/part_cv_console.txt,
+CV,CV3,21.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_CV.md,results/gr2_era_20261208/part_cv_console.txt,
+CV,CV4,21.0,80.0,dat,results/gr2_era_20261208/PREREGISTRATION_CV.md,results/gr2_era_20261208/part_cv_console.txt,
+CV,CV5,21.0,60.0,dat,results/gr2_era_20261208/PREREGISTRATION_CV.md,results/gr2_era_20261208/part_cv_console.txt,
+CT,CT1,21.0,75.0,dat,results/gr2_era_20261208/PREREGISTRATION_CT.md,results/gr2_era_20261208/part_ct_console.txt,
+CT,CT2,21.0,45.0,truot,results/gr2_era_20261208/PREREGISTRATION_CT.md,results/gr2_era_20261208/part_ct_console.txt,
+CT,CT3,21.0,85.0,dat,results/gr2_era_20261208/PREREGISTRATION_CT.md,results/gr2_era_20261208/part_ct_console.txt,
+CW,CW1,20.0,55.0,dat,results/gr2_era_20261208/PREREGISTRATION_CW.md,results/gr2_era_20261208/part_cw_console.txt,
+CW,CW2,20.0,65.0,truot,results/gr2_era_20261208/PREREGISTRATION_CW.md,results/gr2_era_20261208/part_cw_console.txt,
+CX,CX1,22.0,75.0,dat,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,da co thong tin: phep thu khoi ba epoch tren AMP
+CX,CX2,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,
+CX,CX3,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,
+CX,CX4,22.0,45.0,truot,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,
+CX,CX5,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,
+CX,CX6,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_CX.md,results/gr2_era_20261209/part_cx_console.txt,
+CY,CY1,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_CY.md,results/gr2_era_20261209/part_cy_console.txt,
+CY,CY2,22.0,70.0,truot,results/gr2_era_20261209/PREREGISTRATION_CY.md,results/gr2_era_20261209/part_cy_console.txt,hai tap bo sot trung khit
+CY,CY3,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_CY.md,results/gr2_era_20261209/part_cy_console.txt,
+CY,CY4,22.0,45.0,truot,results/gr2_era_20261209/PREREGISTRATION_CY.md,results/gr2_era_20261209/part_cy_console.txt,
+CY,CY5,22.0,75.0,dat,results/gr2_era_20261209/PREREGISTRATION_CY.md,results/gr2_era_20261209/part_cy_console.txt,
+CZ,CZ1,22.0,50.0,dat,results/gr2_era_20261209/PREREGISTRATION_CZ.md,results/gr2_era_20261209/part_cz_console.txt,
+CZ,CZ2,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_CZ.md,results/gr2_era_20261209/part_cz_console.txt,
+CZ,CZ3,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_CZ.md,results/gr2_era_20261209/part_cz_console.txt,
+CZ,CZ4,22.0,40.0,truot,results/gr2_era_20261209/PREREGISTRATION_CZ.md,results/gr2_era_20261209/part_cz_console.txt,duong cong khong don dieu
+CZ,CZ5,22.0,50.0,truot,results/gr2_era_20261209/PREREGISTRATION_CZ.md,results/gr2_era_20261209/part_cz_console.txt,co nho nhat la 400 chu khong phai 200
+DA,DA1,22.0,50.0,dat,results/gr2_era_20261209/PREREGISTRATION_DA.md,results/gr2_era_20261209/part_da_console.txt,
+DA,DA2,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DA.md,results/gr2_era_20261209/part_da_console.txt,van dat voi danh muc ngoai mau (part_da2)
+DA,DA3,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_DA.md,results/gr2_era_20261209/part_da_console.txt,
+DA,DA4,22.0,70.0,truot,results/gr2_era_20261209/PREREGISTRATION_DA.md,results/gr2_era_20261209/part_da_console.txt,"ngoai cohort cao hon noi bo, nguoc chieu em doan"
+DA,DA5,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_DA.md,results/gr2_era_20261209/part_da_console.txt,
+DB,DB1,22.0,55.0,truot,results/gr2_era_20261209/PREREGISTRATION_DB.md,results/gr2_era_20261209/part_db_console.txt,
+DB,DB2,22.0,50.0,khong_phai_phep_thu,results/gr2_era_20261209/PREREGISTRATION_DB.md,results/gr2_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
+DB,DB3,22.0,45.0,khong_phai_phep_thu,results/gr2_era_20261209/PREREGISTRATION_DB.md,results/gr2_era_20261209/part_db_console.txt,luat rong chot truoc: nhom (a) co 0 bo gen
+DB,DB4,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_DB.md,results/gr2_era_20261209/part_db_console.txt,
+DC,DC1,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DC.md,results/gr2_era_20261209/part_dc_console.txt,
+DC,DC2,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DC.md,results/gr2_era_20261209/part_dc_console.txt,
+DC,DC3,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DC.md,results/gr2_era_20261209/part_dc_console.txt,
+DC,DC4,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DC.md,results/gr2_era_20261209/part_dc_console.txt,
+DD,DD1,22.0,55.0,truot,results/gr2_era_20261209/PREREGISTRATION_DD.md,results/gr2_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ba tren nam thuoc khong co cap nao
+DD,DD2,22.0,40.0,truot,results/gr2_era_20261209/PREREGISTRATION_DD.md,results/gr2_era_20261209/part_dd_console.txt,gan nhu khong hoi duoc: ca phep thu chay tren bon cap
+DD,DD3,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DD.md,results/gr2_era_20261209/part_dd_console.txt,
+DD,DD4,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_DD.md,results/gr2_era_20261209/part_dd_console.txt,
+DE,DE1,22.0,65.0,truot,results/gr2_era_20261209/PREREGISTRATION_DE.md,results/gr2_era_20261209/part_de_console.txt,"trung vi bang 1,000, nguoc chieu em doan"
+DE,DE2,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DE.md,results/gr2_era_20261209/part_de_console.txt,
+DE,DE3,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_DE.md,results/gr2_era_20261209/part_de_console.txt,
+DE,DE4,22.0,60.0,truot,results/gr2_era_20261209/PREREGISTRATION_DE.md,results/gr2_era_20261209/part_de_console.txt,"ho giai thich ca bo sot hay gap hon, khong hiem hon"
+DG,DG1,22.0,70.0,truot,results/gr2_era_20261209/PREREGISTRATION_DG.md,results/gr2_era_20261209/part_dg_console.txt,da co thong tin: co che pha loang da biet
+DG,DG2,22.0,60.0,truot,results/gr2_era_20261209/PREREGISTRATION_DG.md,results/gr2_era_20261209/part_dg_console.txt,
+DG,DG3,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_DG.md,results/gr2_era_20261209/part_dg_console.txt,
+DG,DG4,22.0,45.0,truot,results/gr2_era_20261209/PREREGISTRATION_DG.md,results/gr2_era_20261209/part_dg_console.txt,
+DG,DG5,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DG.md,results/gr2_era_20261209/part_dg_console.txt,
+DH,DH1,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_DH.md,results/gr2_era_20261209/part_dh_console.txt,
+DH,DH2,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DH.md,results/gr2_era_20261209/part_dh_console.txt,
+DH,DH3,22.0,60.0,truot,results/gr2_era_20261209/PREREGISTRATION_DH.md,results/gr2_era_20261209/part_dh_console.txt,"gap 1,78 lan chu khong phai ba lan"
+DH,DH4,22.0,70.0,truot,results/gr2_era_20261209/PREREGISTRATION_DH.md,results/gr2_era_20261209/part_dh_console.txt,"56 toi 64 to hop, em doan duoi 60"
+DI,DI1,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DI.md,results/gr2_era_20261209/part_di_console.txt,
+DI,DI2,22.0,65.0,dat,results/gr2_era_20261209/PREREGISTRATION_DI.md,results/gr2_era_20261209/part_di_console.txt,
+DI,DI3,22.0,60.0,dat,results/gr2_era_20261209/PREREGISTRATION_DI.md,results/gr2_era_20261209/part_di_console.txt,
+DI,DI4,22.0,55.0,truot,results/gr2_era_20261209/PREREGISTRATION_DI.md,results/gr2_era_20261209/part_di_console.txt,CHL o Infantis keo xuong
+DF,DF1,22.0,55.0,dat,results/gr2_era_20261209/PREREGISTRATION_DF.md,results/gr2_era_20261209/part_df_console.txt,
+DF,DF2,22.0,45.0,dat,results/gr2_era_20261209/PREREGISTRATION_DF.md,results/gr2_era_20261209/part_df_console.txt,
+DF,DF3,22.0,70.0,dat,results/gr2_era_20261209/PREREGISTRATION_DF.md,results/gr2_era_20261209/part_df_console.txt,
+DF,DF4,22.0,50.0,dat,results/gr2_era_20261209/PREREGISTRATION_DF.md,results/gr2_era_20261209/part_df_console.txt,"chia 2026094 cho CX hon CL, nen cho hon cua nut protein khong dung duoc"
+DJ,DJ1,23.0,55.0,dat,results/gr2_era_20261210/PREREGISTRATION_DJ.md,results/gr2_era_20261210/part_dj_console.txt,
+DJ,DJ2,23.0,60.0,truot,results/gr2_era_20261210/PREREGISTRATION_DJ.md,results/gr2_era_20261210/part_dj_console.txt,"chi mot cap khac doi, NAL qnr"
+DJ,DJ3,23.0,65.0,dat,results/gr2_era_20261210/PREREGISTRATION_DJ.md,results/gr2_era_20261210/part_dj_console.txt,bien do bang 0
+DJ,DJ4,23.0,55.0,dat,results/gr2_era_20261210/PREREGISTRATION_DJ.md,results/gr2_era_20261210/part_dj_console.txt,bien do bang 0
+DK,DK1,23.0,50.0,truot,results/gr2_era_20261210/PREREGISTRATION_DK.md,results/gr2_era_20261210/part_dk_console.txt,"floR mot minh cho 1,0000"
+DK,DK2,23.0,60.0,truot,results/gr2_era_20261210/PREREGISTRATION_DK.md,results/gr2_era_20261210/part_dk_console.txt,
+DK,DK3,23.0,65.0,truot,results/gr2_era_20261210/PREREGISTRATION_DK.md,results/gr2_era_20261210/part_dk_console.txt,"chi 62,2 phan tram"
+DK,DK4,23.0,55.0,truot,results/gr2_era_20261210/PREREGISTRATION_DK.md,results/gr2_era_20261210/part_dk_console.txt,
+DL,DL1,23.0,65.0,dat,results/gr2_era_20261210/PREREGISTRATION_DL.md,results/gr2_era_20261210/part_dl_console.txt,
+DL,DL2,23.0,70.0,dat,results/gr2_era_20261210/PREREGISTRATION_DL.md,results/gr2_era_20261210/part_dl_console.txt,"0,579 len 0,973"
+DL,DL3,23.0,55.0,truot,results/gr2_era_20261210/PREREGISTRATION_DL.md,results/gr2_era_20261210/part_dl_console.txt,"AMP tu 12,0 len 19,0"
+DL,DL4,23.0,70.0,dat,results/gr2_era_20261210/PREREGISTRATION_DL.md,results/gr2_era_20261210/part_dl_console.txt,
+DM,DM1,23.0,60.0,dat,results/gr2_era_20261210/PREREGISTRATION_DM.md,results/gr2_era_20261210/part_dm_console.txt,
+DM,DM2,23.0,45.0,truot,results/gr2_era_20261210/PREREGISTRATION_DM.md,results/gr2_era_20261210/part_dm_console.txt,
+DM,DM3,23.0,70.0,dat,results/gr2_era_20261210/PREREGISTRATION_DM.md,results/gr2_era_20261210/part_dm_console.txt,bat duoc 0 tren 41
+DM,DM4,23.0,55.0,truot,results/gr2_era_20261210/PREREGISTRATION_DM.md,results/gr2_era_20261210/part_dm_console.txt,tet manh nhat o ca AMP lan FIS
+DN,DN1,23.0,60.0,truot,results/gr2_era_20261210/PREREGISTRATION_DN.md,results/gr2_era_20261210/part_dn_console.txt,"49,0 o co 500"
+DN,DN2,23.0,65.0,truot,results/gr2_era_20261210/PREREGISTRATION_DN.md,results/gr2_era_20261210/part_dn_console.txt,
+DN,DN3,23.0,55.0,truot,results/gr2_era_20261210/PREREGISTRATION_DN.md,results/gr2_era_20261210/part_dn_console.txt,"37,9 o co 100"
+DN,DN4,23.0,75.0,dat,results/gr2_era_20261210/PREREGISTRATION_DN.md,results/gr2_era_20261210/part_dn_console.txt,
+DO,DO1,24.0,80.0,dat,results/gr2_era_20261211/PREREGISTRATION_DO.md,results/gr2_era_20261211/part_do_console.txt,
+DO,DO2,24.0,65.0,dat,results/gr2_era_20261211/PREREGISTRATION_DO.md,results/gr2_era_20261211/part_do_console.txt,
+DO,DO3,24.0,60.0,truot,results/gr2_era_20261211/PREREGISTRATION_DO.md,results/gr2_era_20261211/part_do_console.txt,"bo nhom trong allele thi ti le GIAM, ve dung san AZ"
+DO,DO4,24.0,55.0,truot,results/gr2_era_20261211/PREREGISTRATION_DO.md,results/gr2_era_20261211/part_do_console.txt,
+DP,DP1,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DP.md,results/gr2_era_20261211/part_dp_console.txt,"gan tu dung o nhom trong allele; ban han che van cho 28,6"
+DP,DP2,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DP.md,results/gr2_era_20261211/part_dp_console.txt,
+DP,DP3,24.0,55.0,dat,results/gr2_era_20261211/PREREGISTRATION_DP.md,results/gr2_era_20261211/part_dp_console.txt,
+DP,DP4,24.0,60.0,dat,results/gr2_era_20261211/PREREGISTRATION_DP.md,results/gr2_era_20261211/part_dp_console.txt,
+DQ,DQ1,24.0,75.0,dat,results/gr2_era_20261211/PREREGISTRATION_DQ.md,results/gr2_era_20261211/part_dq_console.txt,
+DQ,DQ2,24.0,60.0,truot,results/gr2_era_20261211/PREREGISTRATION_DQ.md,results/gr2_era_20261211/part_dq_console.txt,"0,455 thap hon 0,481 cua muc ho"
+DQ,DQ3,24.0,55.0,truot,results/gr2_era_20261211/PREREGISTRATION_DQ.md,results/gr2_era_20261211/part_dq_console.txt,van bat duoc 0 tren 41
+DQ,DQ4,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DQ.md,results/gr2_era_20261211/part_dq_console.txt,
+DR,DR1,24.0,80.0,truot,results/gr2_era_20261211/PREREGISTRATION_DR.md,results/gr2_era_20261211/part_dr_console.txt,hat 42 sap o AXO
+DR,DR2,24.0,65.0,truot,results/gr2_era_20261211/PREREGISTRATION_DR.md,results/gr2_era_20261211/part_dr_console.txt,
+DR,DR3,24.0,60.0,dat,results/gr2_era_20261211/PREREGISTRATION_DR.md,results/gr2_era_20261211/part_dr_console.txt,
+DR,DR4,24.0,70.0,truot,results/gr2_era_20261211/PREREGISTRATION_DR.md,results/gr2_era_20261211/part_dr_console.txt,"bien do 0,0248"
+DS,DS1,24.0,65.0,dat,results/gr2_era_20261211/PREREGISTRATION_DS.md,results/gr2_era_20261211/part_ds_console.txt,
+DS,DS2,24.0,75.0,dat,results/gr2_era_20261211/PREREGISTRATION_DS.md,results/gr2_era_20261211/part_ds_console.txt,
+DS,DS3,24.0,55.0,truot,results/gr2_era_20261211/PREREGISTRATION_DS.md,results/gr2_era_20261211/part_ds_console.txt,"chi bat 16,7 phan tram ca bao nham"
+DS,DS4,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DS.md,results/gr2_era_20261211/part_ds_console.txt,
+DT,DT1,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DT.md,results/gr2_era_20261211/part_dt_console.txt,38 xuong 2
+DT,DT2,24.0,65.0,dat,results/gr2_era_20261211/PREREGISTRATION_DT.md,results/gr2_era_20261211/part_dt_console.txt,
+DT,DT3,24.0,60.0,dat,results/gr2_era_20261211/PREREGISTRATION_DT.md,results/gr2_era_20261211/part_dt_console.txt,ca hai ve 0
+DT,DT4,24.0,70.0,dat,results/gr2_era_20261211/PREREGISTRATION_DT.md,results/gr2_era_20261211/part_dt_console.txt,
+DU,DU1,25.0,55.0,dat,results/gr2_era_20261212/PREREGISTRATION_DU.md,results/gr2_era_20261212/part_du_console.txt,bien do bang 0
+DU,DU2,25.0,50.0,dat,results/gr2_era_20261212/PREREGISTRATION_DU.md,results/gr2_era_20261212/part_du_console.txt,bien do bang 0
+DU,DU3,25.0,60.0,dat,results/gr2_era_20261212/PREREGISTRATION_DU.md,results/gr2_era_20261212/part_du_console.txt,chi 2 danh muc
+DU,DU4,25.0,65.0,dat,results/gr2_era_20261212/PREREGISTRATION_DU.md,results/gr2_era_20261212/part_du_console.txt,
+DV,DV1,25.0,60.0,dat,results/gr2_era_20261212/PREREGISTRATION_DV.md,results/gr2_era_20261212/part_dv_console.txt,
+DV,DV2,25.0,55.0,dat,results/gr2_era_20261212/PREREGISTRATION_DV.md,results/gr2_era_20261212/part_dv_console.txt,
+DV,DV3,25.0,65.0,dat,results/gr2_era_20261212/PREREGISTRATION_DV.md,results/gr2_era_20261212/part_dv_console.txt,
+DV,DV4,25.0,70.0,dat,results/gr2_era_20261212/PREREGISTRATION_DV.md,results/gr2_era_20261212/part_dv_console.txt,
+DW,DW1,25.0,65.0,dat,results/gr2_era_20261212/PREREGISTRATION_DW.md,results/gr2_era_20261212/part_dw_console.txt,
+DW,DW2,25.0,75.0,dat,results/gr2_era_20261212/PREREGISTRATION_DW.md,results/gr2_era_20261212/part_dw_console.txt,
+DW,DW3,25.0,60.0,truot,results/gr2_era_20261212/PREREGISTRATION_DW.md,results/gr2_era_20261212/part_dw_console.txt,xep hang theo ti le thieu so te hon ngau nhien
+DW,DW4,25.0,70.0,dat,results/gr2_era_20261212/PREREGISTRATION_DW.md,results/gr2_era_20261212/part_dw_console.txt,
+DX,DX1,25.0,85.0,dat,results/gr2_era_20261212/PREREGISTRATION_DX.md,results/gr2_era_20261212/part_dx_console.txt,
+DX,DX2,25.0,60.0,dat,results/gr2_era_20261212/PREREGISTRATION_DX.md,results/gr2_era_20261212/part_dx_console.txt,
+DX,DX3,25.0,45.0,truot,results/gr2_era_20261212/PREREGISTRATION_DX.md,results/gr2_era_20261212/part_dx_console.txt,"noi bo AUG, ngoai cohort AXO"
+DX,DX4,25.0,70.0,dat,results/gr2_era_20261212/PREREGISTRATION_DX.md,results/gr2_era_20261212/part_dx_console.txt,
+EA,EA1,26.0,65.0,dat,results/gr2_era_20261213/PREREGISTRATION_EA.md,results/gr2_era_20261213/part_ea_console.txt,
+EA,EA2,26.0,50.0,dat,results/gr2_era_20261213/PREREGISTRATION_EA.md,results/gr2_era_20261213/part_ea_console.txt,
+EA,EA3,26.0,55.0,dat,results/gr2_era_20261213/PREREGISTRATION_EA.md,results/gr2_era_20261213/part_ea_console.txt,
+EA,EA4,26.0,70.0,dat,results/gr2_era_20261213/PREREGISTRATION_EA.md,results/gr2_era_20261213/part_ea_console.txt,
+EB,EB1,26.0,55.0,dat,results/gr2_era_20261213/PREREGISTRATION_EB.md,results/gr2_era_20261213/part_eb_console.txt,
+EB,EB2,26.0,45.0,dat,results/gr2_era_20261213/PREREGISTRATION_EB.md,results/gr2_era_20261213/part_eb_console.txt,
+EB,EB3,26.0,70.0,dat,results/gr2_era_20261213/PREREGISTRATION_EB.md,results/gr2_era_20261213/part_eb_console.txt,
+EB,EB4,26.0,60.0,truot,results/gr2_era_20261213/PREREGISTRATION_EB.md,results/gr2_era_20261213/part_eb_console.txt,"so contig dat 0,761"
+EC,EC1,26.0,70.0,truot,results/gr2_era_20261213/PREREGISTRATION_EC.md,results/gr2_era_20261213/part_ec_console.txt,"0,7510, truot dung mot phan nghin"
+EC,EC2,26.0,55.0,dat,results/gr2_era_20261213/PREREGISTRATION_EC.md,results/gr2_era_20261213/part_ec_console.txt,
+EC,EC3,26.0,60.0,dat,results/gr2_era_20261213/PREREGISTRATION_EC.md,results/gr2_era_20261213/part_ec_console.txt,
+EC,EC4,26.0,65.0,dat,results/gr2_era_20261213/PREREGISTRATION_EC.md,results/gr2_era_20261213/part_ec_console.txt,
+ED,ED1,26.0,75.0,dat,results/gr2_era_20261213/PREREGISTRATION_ED.md,results/gr2_era_20261213/part_ed_console.txt,
+ED,ED2,26.0,65.0,dat,results/gr2_era_20261213/PREREGISTRATION_ED.md,results/gr2_era_20261213/part_ed_console.txt,
+ED,ED3,26.0,55.0,dat,results/gr2_era_20261213/PREREGISTRATION_ED.md,results/gr2_era_20261213/part_ed_console.txt,
+ED,ED4,26.0,70.0,dat,results/gr2_era_20261213/PREREGISTRATION_ED.md,results/gr2_era_20261213/part_ed_console.txt,
+EE,EE1,27.0,85.0,dat,results/gr2_era_20261214/PREREGISTRATION_EE.md,results/gr2_era_20261214/part_ee_console.txt,
+EE,EE2,27.0,55.0,dat,results/gr2_era_20261214/PREREGISTRATION_EE.md,results/gr2_era_20261214/part_ee_console.txt,
+EE,EE3,27.0,60.0,truot,results/gr2_era_20261214/PREREGISTRATION_EE.md,results/gr2_era_20261214/part_ee_console.txt,ba nam cuoi khong co ca duong nao
+EE,EE4,27.0,65.0,dat,results/gr2_era_20261214/PREREGISTRATION_EE.md,results/gr2_era_20261214/part_ee_console.txt,
+EF,EF1,27.0,70.0,truot,results/gr2_era_20261214/PREREGISTRATION_EF.md,results/gr2_era_20261214/part_ef_console.txt,ba cach bat duoc dung cung so ca
+EF,EF2,27.0,65.0,dat,results/gr2_era_20261214/PREREGISTRATION_EF.md,results/gr2_era_20261214/part_ef_console.txt,
+EF,EF3,27.0,60.0,truot,results/gr2_era_20261214/PREREGISTRATION_EF.md,results/gr2_era_20261214/part_ef_console.txt,chuyen tiep lai RE hon
+EF,EF4,27.0,55.0,truot,results/gr2_era_20261214/PREREGISTRATION_EF.md,results/gr2_era_20261214/part_ef_console.txt,
+EG,EG1,27.0,55.0,dat,results/gr2_era_20261214/PREREGISTRATION_EG.md,results/gr2_era_20261214/part_eg_console.txt,giam 40 phan tram
+EG,EG2,27.0,75.0,dat,results/gr2_era_20261214/PREREGISTRATION_EG.md,results/gr2_era_20261214/part_eg_console.txt,
+EG,EG3,27.0,60.0,truot,results/gr2_era_20261214/PREREGISTRATION_EG.md,results/gr2_era_20261214/part_eg_console.txt,2017 chu khong phai 2016
+EG,EG4,27.0,50.0,dat,results/gr2_era_20261214/PREREGISTRATION_EG.md,results/gr2_era_20261214/part_eg_console.txt,
+EH,EH1,27.0,65.0,dat,results/gr2_era_20261214/PREREGISTRATION_EH.md,results/gr2_era_20261214/part_eh_console.txt,
+EH,EH2,27.0,70.0,dat,results/gr2_era_20261214/PREREGISTRATION_EH.md,results/gr2_era_20261214/part_eh_console.txt,
+EH,EH3,27.0,65.0,dat,results/gr2_era_20261214/PREREGISTRATION_EH.md,results/gr2_era_20261214/part_eh_console.txt,
+EH,EH4,27.0,50.0,dat,results/gr2_era_20261214/PREREGISTRATION_EH.md,results/gr2_era_20261214/part_eh_console.txt,
+EI,EI1,28.0,85.0,dat,results/gr2_era_20261215/PREREGISTRATION_EI.md,results/gr2_era_20261215/part_ei_console.txt,
+EI,EI2,28.0,70.0,dat,results/gr2_era_20261215/PREREGISTRATION_EI.md,results/gr2_era_20261215/part_ei_console.txt,
+EI,EI3,28.0,60.0,truot,results/gr2_era_20261215/PREREGISTRATION_EI.md,results/gr2_era_20261215/part_ei_luoi_day_console.txt,"CHL đi ngược trên lưới có nhãn; hiệu chỉnh cùng đêm cho thấy đó là vì dự án bỏ ô trung gian nên lưới mất bậc 16, trên lưới đầy thì CHL có trung vị 2 và không cặp nào kề nhau"
+EI,EI4,28.0,60.0,dat,results/gr2_era_20261215/PREREGISTRATION_EI.md,results/gr2_era_20261215/part_ei_console.txt,
+EJ,EJ1,28.0,72.0,truot,results/gr2_era_20261215/PREREGISTRATION_EJ.md,results/gr2_era_20261215/part_ej_console.txt,mệnh đề nối hai điều kiện; cờ MIC bắt nhiều ô sai hơn nhưng ngân sách gấp bảy mươi lần
+EJ,EJ2,28.0,70.0,dat,results/gr2_era_20261215/PREREGISTRATION_EJ.md,results/gr2_era_20261215/part_ej_console.txt,
+EJ,EJ3,28.0,60.0,dat,results/gr2_era_20261215/PREREGISTRATION_EJ.md,results/gr2_era_20261215/part_ej_console.txt,
+EJ,EJ4,28.0,30.0,dat,results/gr2_era_20261215/PREREGISTRATION_EJ.md,results/gr2_era_20261215/part_ej_console.txt,đạt dễ vì cờ MIC rộng quá
+EK,EK1,28.0,78.0,truot,results/gr2_era_20261215/PREREGISTRATION_EK.md,results/gr2_era_20261215/part_ek_console.txt,"thang MIC bị ép, mọi thuốc có trung vị hạng bằng nhau"
+EK,EK2,28.0,62.0,khong_phai_phep_thu,results/gr2_era_20261215/PREREGISTRATION_EK.md,results/gr2_era_20261215/part_ek_console.txt,"năm trên bảy thuốc chỉ có một giá trị MIC mang nhãn kháng; ở hai thuốc còn nghĩa thì 0 trên 10, tức sẽ trượt"
+EK,EK3,28.0,65.0,truot,results/gr2_era_20261215/PREREGISTRATION_EK.md,results/gr2_era_20261215/part_ek_console.txt,0 trên 4 thuốc đủ ca
+EK,EK4,28.0,55.0,dat,results/gr2_era_20261215/PREREGISTRATION_EK.md,results/gr2_era_20261215/part_ek_console.txt,
+EL,EL1,28.0,70.0,dat,results/gr2_era_20261215/PREREGISTRATION_EL.md,results/gr2_era_20261215/part_el_console.txt,
+EL,EL2,28.0,55.0,truot,results/gr2_era_20261215/PREREGISTRATION_EL.md,results/gr2_era_20261215/part_el_console.txt,"cohort ngoài sạch hơn chín lần, không nhiễu hơn"
+EL,EL3,28.0,60.0,dat,results/gr2_era_20261215/PREREGISTRATION_EL.md,results/gr2_era_20261215/part_el_console.txt,
+EL,EL4,28.0,60.0,dat,results/gr2_era_20261215/PREREGISTRATION_EL.md,results/gr2_era_20261215/part_el_console.txt,đúng chiều nhưng chỉ tăng 14 phần trăm tương đối
+EM,EM1,29.0,72.0,dat,results/gr2_era_20261216/PREREGISTRATION_EM.md,results/gr2_era_20261216/part_em_console.txt,
+EM,EM2,29.0,78.0,dat,results/gr2_era_20261216/PREREGISTRATION_EM.md,results/gr2_era_20261216/part_em_console.txt,
+EM,EM3,29.0,60.0,dat,results/gr2_era_20261216/PREREGISTRATION_EM.md,results/gr2_era_20261216/part_em_console.txt,
+EM,EM4,29.0,55.0,dat,results/gr2_era_20261216/PREREGISTRATION_EM.md,results/gr2_era_20261216/part_em_console.txt,
+EN2,EN2.1,29.0,80.0,dat,results/gr2_era_20261216/PREREGISTRATION_EN2.md,results/gr2_era_20261216/part_en2_console.txt,
+EN2,EN2.2,29.0,70.0,dat,results/gr2_era_20261216/PREREGISTRATION_EN2.md,results/gr2_era_20261216/part_en2_console.txt,
+EN2,EN2.3,29.0,62.0,dat,results/gr2_era_20261216/PREREGISTRATION_EN2.md,results/gr2_era_20261216/part_en2_console.txt,
+EN2,EN2.4,29.0,55.0,dat,results/gr2_era_20261216/PREREGISTRATION_EN2.md,results/gr2_era_20261216/part_en2_console.txt,
+EO,EO1,29.0,75.0,khong_phai_phep_thu,results/gr2_era_20261216/PREREGISTRATION_EO.md,results/gr2_era_20261216/part_eo_console.txt,cấu trúc ba lớp quy định sẵn: ô trung gian hiếm nên gần như mọi cặp có trung gian đều lệch
+EO,EO2,29.0,65.0,dat,results/gr2_era_20261216/PREREGISTRATION_EO.md,results/gr2_era_20261216/part_eo_console.txt,
+EO,EO3,29.0,60.0,khong_phai_phep_thu,results/gr2_era_20261216/PREREGISTRATION_EO.md,results/gr2_era_20261216/part_eo_console.txt,cùng lý do với EO1
+EO,EO4,29.0,50.0,truot,results/gr2_era_20261216/PREREGISTRATION_EO.md,results/gr2_era_20261216/part_eo_console.txt,"bỏ ô trung gian làm tỉ lệ lệch giảm 50,5 phần trăm tương đối, không phải dưới 10"
+EP,EP1,29.0,70.0,dat,results/gr2_era_20261216/PREREGISTRATION_EP.md,results/gr2_era_20261216/part_ep_console.txt,
+EP,EP2,29.0,60.0,truot,results/gr2_era_20261216/PREREGISTRATION_EP.md,results/gr2_era_20261216/part_ep_console.txt,"giá giảm từ 3,8 xuống 1,8 chứ không tăng"
+EP,EP3,29.0,55.0,truot,results/gr2_era_20261216/PREREGISTRATION_EP.md,results/gr2_era_20261216/part_ep_console.txt,"số ô đánh dấu tăng 135 phần trăm, không phải dưới 20"
+EP,EP4,29.0,50.0,dat,results/gr2_era_20261216/PREREGISTRATION_EP.md,results/gr2_era_20261216/part_ep_console.txt,
+EQ,EQ1,30.0,70.0,dat,results/gr2_era_20261217/PREREGISTRATION_EQ.md,results/gr2_era_20261217/part_eq_console.txt,
+EQ,EQ2,30.0,65.0,dat,results/gr2_era_20261217/PREREGISTRATION_EQ.md,results/gr2_era_20261217/part_eq_console.txt,
+EQ,EQ3,30.0,60.0,dat,results/gr2_era_20261217/PREREGISTRATION_EQ.md,results/gr2_era_20261217/part_eq_console.txt,
+EQ,EQ4,30.0,55.0,dat,results/gr2_era_20261217/PREREGISTRATION_EQ.md,results/gr2_era_20261217/part_eq_console.txt,"sát ngưỡng, 6 trên 8"
+ER,ER1,30.0,70.0,truot,results/gr2_era_20261217/PREREGISTRATION_ER.md,results/gr2_era_20261217/part_er_console.txt,"cắt 0,2100 chứ không phải từ 0,30; thành phần lỗi ngoài chủ yếu là báo nhầm"
+ER,ER2,30.0,60.0,dat,results/gr2_era_20261217/PREREGISTRATION_ER.md,results/gr2_era_20261217/part_er_console.txt,
+ER,ER3,30.0,55.0,dat,results/gr2_era_20261217/PREREGISTRATION_ER.md,results/gr2_era_20261217/part_er_console.txt,
+ER,ER4,30.0,50.0,truot,results/gr2_era_20261217/PREREGISTRATION_ER.md,results/gr2_era_20261217/part_er_console.txt,không serovar nào đủ ngưỡng kết thúc sạch
+ES,ES1,30.0,70.0,truot,results/gr2_era_20261217/PREREGISTRATION_ES.md,results/gr2_era_20261217/part_es_console.txt,"số ô đánh dấu chỉ tăng 31,3 phần trăm"
+ES,ES2,30.0,60.0,dat,results/gr2_era_20261217/PREREGISTRATION_ES.md,results/gr2_era_20261217/part_es_console.txt,
+ES,ES3,30.0,62.0,dat,results/gr2_era_20261217/PREREGISTRATION_ES.md,results/gr2_era_20261217/part_es_console.txt,
+ES,ES4,30.0,55.0,truot,results/gr2_era_20261217/PREREGISTRATION_ES.md,results/gr2_era_20261217/part_es_console.txt,"83 ô, dưới ngưỡng 100"
+ET,ET1,30.0,55.0,dat,results/gr2_era_20261217/PREREGISTRATION_ET.md,results/gr2_era_20261217/part_et_console.txt,đổi chiều so với đợt EH và đổi đúng
+ET,ET2,30.0,55.0,dat,results/gr2_era_20261217/PREREGISTRATION_ET.md,results/gr2_era_20261217/part_et_console.txt,
+ET,ET3,30.0,60.0,khong_phai_phep_thu,results/gr2_era_20261217/PREREGISTRATION_ET.md,results/gr2_era_20261217/part_et_console.txt,luật rỗng đòi từ 5 cặp khác nhau; chỉ có 1 cặp
+ET,ET4,30.0,50.0,dat,results/gr2_era_20261217/PREREGISTRATION_ET.md,results/gr2_era_20261217/part_et_console.txt,
+EU,EU1,31.0,70.0,dat,results/gr2_era_20261218/PREREGISTRATION_EU.md,results/gr2_era_20261218/part_eu_console.txt,
+EU,EU2,31.0,62.0,dat,results/gr2_era_20261218/PREREGISTRATION_EU.md,results/gr2_era_20261218/part_eu_console.txt,
+EU,EU3,31.0,58.0,dat,results/gr2_era_20261218/PREREGISTRATION_EU.md,results/gr2_era_20261218/part_eu_console.txt,
+EU,EU4,31.0,55.0,dat,results/gr2_era_20261218/PREREGISTRATION_EU.md,results/gr2_era_20261218/part_eu_console.txt,
+EV,EV1,31.0,75.0,dat,results/gr2_era_20261218/PREREGISTRATION_EV.md,results/gr2_era_20261218/part_ev_console.txt,"đạt nhưng vì lý do khác: nguyên nhân thật là nhóm rỗng, không phải nhóm nhất quán"
+EV,EV2,31.0,60.0,truot,results/gr2_era_20261218/PREREGISTRATION_EV.md,results/gr2_era_20261218/part_ev_console.txt,"chỉ 9,86 phần trăm có nhóm nhất quán"
+EV,EV3,31.0,55.0,truot,results/gr2_era_20261218/PREREGISTRATION_EV.md,results/gr2_era_20261218/part_ev_console.txt,"ngược hẳn: 0,8451 so với 0,4138"
+EV,EV4,31.0,50.0,truot,results/gr2_era_20261218/PREREGISTRATION_EV.md,results/gr2_era_20261218/part_ev_console.txt,một trên bảy ô
+EW,EW1,31.0,68.0,dat,results/gr2_era_20261218/PREREGISTRATION_EW.md,results/gr2_era_20261218/part_ew_console.txt,"sít sao, giảm đúng 2 ô"
+EW,EW2,31.0,72.0,truot,results/gr2_era_20261218/PREREGISTRATION_EW.md,results/gr2_era_20261218/part_ew_console.txt,"báo nhầm chỉ giảm 2,82 phần trăm"
+EW,EW3,31.0,60.0,truot,results/gr2_era_20261218/PREREGISTRATION_EW.md,results/gr2_era_20261218/part_ew_console.txt,bỏ sót không đổi
+EW,EW4,31.0,52.0,dat,results/gr2_era_20261218/PREREGISTRATION_EW.md,results/gr2_era_20261218/part_ew_hau_kiem_console.txt,"0,2100 lên 0,2143"
+EX,EX1,31.0,65.0,truot,results/gr2_era_20261218/PREREGISTRATION_EX.md,results/gr2_era_20261218/part_ex_console.txt,"bắt 2 ô, không phải từ 20"
+EX,EX2,31.0,70.0,truot,results/gr2_era_20261218/PREREGISTRATION_EX.md,results/gr2_era_20261218/part_ex_console.txt,2 so với 4
+EX,EX3,31.0,55.0,khong_phai_phep_thu,results/gr2_era_20261218/PREREGISTRATION_EX.md,results/gr2_era_20261218/part_ex_console.txt,giá tính trên 2 ô đánh dấu không phải một phép đo
+EX,EX4,31.0,50.0,truot,results/gr2_era_20261218/PREREGISTRATION_EX.md,results/gr2_era_20261218/part_ex_console.txt,"23 phần trăm, không phải từ 40"
+EY,EY1,32.0,72.0,dat,results/gr2_era_20261219/PREREGISTRATION_EY.md,results/gr2_era_20261219/part_ey_console.txt,
+EY,EY2,32.0,65.0,dat,results/gr2_era_20261219/PREREGISTRATION_EY.md,results/gr2_era_20261219/part_ey_console.txt,
+EY,EY3,32.0,60.0,dat,results/gr2_era_20261219/PREREGISTRATION_EY.md,results/gr2_era_20261219/part_ey_console.txt,
+EY,EY4,32.0,55.0,truot,results/gr2_era_20261219/PREREGISTRATION_EY.md,results/gr2_era_20261219/part_ey_console.txt,"lãi ròng lớn nhất là 23, hơn mốc 20"
+EZ,EZ1,32.0,70.0,dat,results/gr2_era_20261219/PREREGISTRATION_EZ.md,results/gr2_era_20261219/part_ez_console.txt,
+EZ,EZ2,32.0,60.0,dat,results/gr2_era_20261219/PREREGISTRATION_EZ.md,results/gr2_era_20261219/part_ez_console.txt,
+EZ,EZ3,32.0,65.0,dat,results/gr2_era_20261219/PREREGISTRATION_EZ.md,results/gr2_era_20261219/part_ez_console.txt,
+EZ,EZ4,32.0,50.0,truot,results/gr2_era_20261219/PREREGISTRATION_EZ.md,results/gr2_era_20261219/part_ez_console.txt,"báo nhầm còn 48, không dưới một nửa của 71"
+FA,FA1,32.0,55.0,truot,results/gr2_era_20261219/PREREGISTRATION_FA.md,results/gr2_era_20261219/part_fa_console.txt,chuyển sang cohort ngoài thì lỗ 17 ô
+FA,FA2,32.0,45.0,truot,results/gr2_era_20261219/PREREGISTRATION_FA.md,results/gr2_era_20261219/part_fa_console.txt,"chuyển sang cohort nội bộ thì lãi 0, vì nền đã bỏ sẵn cặp ấy"
+FA,FA3,32.0,70.0,dat,results/gr2_era_20261219/PREREGISTRATION_FA.md,results/gr2_era_20261219/part_fa_console.txt,
+FA,FA4,32.0,58.0,truot,results/gr2_era_20261219/PREREGISTRATION_FA.md,results/gr2_era_20261219/part_fa_console.txt,hai tập cặp bị bỏ không giao nhau
+FB,FB1,32.0,65.0,truot,results/gr2_era_20261219/PREREGISTRATION_FB.md,results/gr2_era_20261219/part_fb_console.txt,"96 ô sai còn lại, không dưới 79"
+FB,FB2,32.0,55.0,truot,results/gr2_era_20261219/PREREGISTRATION_FB.md,results/gr2_era_20261219/part_fb_console.txt,"tỉ lệ bắt giảm xuống 0,1795"
+FB,FB3,32.0,62.0,truot,results/gr2_era_20261219/PREREGISTRATION_FB.md,results/gr2_era_20261219/part_fb_console.txt,"giá không hề đổi (265 chia 21 ở cả ba danh mục); mốc 12,6 là chính con số nền đã làm tròn nên phép thử bị hỏng, em chấm trượt"
+FB,FB4,32.0,50.0,dat,results/gr2_era_20261219/PREREGISTRATION_FB.md,results/gr2_era_20261219/part_fb_console.txt,
+FC,FC1,33.0,70.0,dat,results/gr2_era_20261220/PREREGISTRATION_FC.md,results/gr2_era_20261220/part_fc_console.txt,
+FC,FC2,33.0,65.0,truot,results/gr2_era_20261220/PREREGISTRATION_FC.md,results/gr2_era_20261220/part_fc_console.txt,"N90 bằng đúng 1.500, mốc là trên 1.500"
+FC,FC3,33.0,60.0,dat,results/gr2_era_20261220/PREREGISTRATION_FC.md,results/gr2_era_20261220/part_fc_console.txt,
+FC,FC4,33.0,55.0,dat,results/gr2_era_20261220/PREREGISTRATION_FC.md,results/gr2_era_20261220/part_fc_console.txt,"đường thật bám đường siêu bội trong vòng 0,072"
+FD,FD1,33.0,72.0,dat,results/gr2_era_20261220/PREREGISTRATION_FD.md,results/gr2_era_20261220/part_fd_console.txt,
+FD,FD2,33.0,60.0,dat,results/gr2_era_20261220/PREREGISTRATION_FD.md,results/gr2_era_20261220/part_fd_console.txt,
+FD,FD3,33.0,65.0,khong_phai_phep_thu,results/gr2_era_20261220/PREREGISTRATION_FD.md,results/gr2_era_20261220/part_fd_console.txt,không có lần cải thiện nào nên tập cần kiểm là rỗng
+FD,FD4,33.0,50.0,dat,results/gr2_era_20261220/PREREGISTRATION_FD.md,results/gr2_era_20261220/part_fd_console.txt,
+FE,FE1,33.0,68.0,khong_phai_phep_thu,results/gr2_era_20261220/PREREGISTRATION_FE.md,results/gr2_era_20261220/part_fe_console.txt,"serovar lớn nhất chỉ có 349 bộ gen, không serovar nào đủ cỡ 800 mà bản chốt đặt"
+FE,FE2,33.0,55.0,truot,results/gr2_era_20261220/PREREGISTRATION_FE.md,results/gr2_era_20261220/part_fe_console.txt,"mẫu theo thời gian thấy 1,00 so với 0,15 của mẫu ngẫu nhiên, ngược hẳn chiều em đoán"
+FE,FE3,33.0,60.0,khong_phai_phep_thu,results/gr2_era_20261220/PREREGISTRATION_FE.md,results/gr2_era_20261220/part_fe_console.txt,cùng lý do FE1
+FE,FE4,33.0,45.0,khong_phai_phep_thu,results/gr2_era_20261220/PREREGISTRATION_FE.md,results/gr2_era_20261220/part_fe_console.txt,cùng lý do FE1; phần làm sau ở cỡ 200 cho thấy Saintpaul sinh ra cặp mà mẫu ngẫu nhiên không
+FF,FF1,33.0,75.0,truot,results/gr2_era_20261220/PREREGISTRATION_FF.md,results/gr2_era_20261220/part_ff_console.txt,"11 trên 20 cặp soát được, không phải dưới một nửa"
+FF,FF2,33.0,60.0,dat,results/gr2_era_20261220/PREREGISTRATION_FF.md,results/gr2_era_20261220/part_ff_console.txt,
+FF,FF3,33.0,55.0,dat,results/gr2_era_20261220/PREREGISTRATION_FF.md,results/gr2_era_20261220/part_ff_console.txt,
+FF,FF4,33.0,50.0,dat,results/gr2_era_20261220/PREREGISTRATION_FF.md,results/gr2_era_20261220/part_ff_console.txt,
 FK,FK1,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"dat theo chu nhung hieu ung gan bang khong: trung vi am 350 bp, p 0,26"
 FK,FK2,34.0,50.0,truot,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"Wilcoxon mot phia p 0,2577"
 FK,FK3,34.0,55.0,truot,results/doc_tho_20261222/PREREGISTRATION_FK.md,results/doc_tho_20261222/part_fk_console.txt,"trung vi hieu so contig la duong 5,5"
@@ -675,14 +675,14 @@ FL,FL1,34.0,65.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_
 FL,FL2,34.0,60.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,0 tren 11 bo gen
 FL,FL3,34.0,80.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,9 tren 9
 FL,FL4,34.0,75.0,dat,results/doc_tho_20261222/PREREGISTRATION_FL.md,results/doc_tho_20261222/part_fl_console.txt,0 tren 13
-FM,FM1,35.0,35.0,khong_phai_phep_thu,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"chi 2 bo gen Z trong cac tang 2014 toi 2018, can tu 5"
-FM,FM2,35.0,70.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"sat nguong: 11 tren 1530 so voi 1 tren 782, OR 5,66, p 0,0499; bi thoi ky chi phoi, Z deu la chung cu"
-FM,FM3,35.0,60.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"trong tang OR 3,35, p 0,17; nhung tho thi bao nham con don manh hon (hau nghiem, OR 8,23)"
-FM,FM4,35.0,30.0,truot,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,T bang 0: khong hai bo gen Z nao lech so hieu BioSample khong qua 2
-FN,FN1,35.0,40.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"doi chung trong serovar: Q 1,00, P 0,00"
-FN,FN2,35.0,55.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"pi 0,00; hau nghiem: chi 3 tren 12 bo gen co dong MLST phan biet duoc, ca 3 giong chung nhay"
-FN,FN3,35.0,75.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"doi chung gop: Q 1,00, P 0,00"
-FN,FN4,35.0,70.0,dat,results/gr1_era_20261223/PREREGISTRATION_FM_FN.md,results/gr1_era_20261223/part_fm_fn_console.txt,"pi 0,00; khong mu voi serovar"
+FM,FM1,35.0,35.0,khong_phai_phep_thu,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"chi 2 bo gen Z trong cac tang 2014 toi 2018, can tu 5"
+FM,FM2,35.0,70.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"sat nguong: 11 tren 1530 so voi 1 tren 782, OR 5,66, p 0,0499; bi thoi ky chi phoi, Z deu la chung cu"
+FM,FM3,35.0,60.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"trong tang OR 3,35, p 0,17; nhung tho thi bao nham con don manh hon (hau nghiem, OR 8,23)"
+FM,FM4,35.0,30.0,truot,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,T bang 0: khong hai bo gen Z nao lech so hieu BioSample khong qua 2
+FN,FN1,35.0,40.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"doi chung trong serovar: Q 1,00, P 0,00"
+FN,FN2,35.0,55.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"pi 0,00; hau nghiem: chi 3 tren 12 bo gen co dong MLST phan biet duoc, ca 3 giong chung nhay"
+FN,FN3,35.0,75.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"doi chung gop: Q 1,00, P 0,00"
+FN,FN4,35.0,70.0,dat,results/gr2_era_20261223/PREREGISTRATION_FM_FN.md,results/gr2_era_20261223/part_fm_fn_console.txt,"pi 0,00; khong mu voi serovar"
 FO,FO1,36.0,75.0,truot,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"66 tren 77 o bao nham o muc du (0,857), can tu 0,90"
 FO,FO2,36.0,70.0,truot,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"5 o o muc vet; 6 o o muc mot phan; 7 trong 11 o duoi muc du la noi bo, o ba bo gen"
 FO,FO3,36.0,60.0,dat,results/doc_tho_20261224/PREREGISTRATION_FO.md,results/doc_tho_20261224/part_fo_console.txt,"trung vi 0,952 so voi 1,228, ti so 0,775"
@@ -771,7 +771,7 @@ GP,GP1,55.0,60.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/
 GP,GP2,55.0,40.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"sau ung vien co bon chieu lech khac nhau, khong chieu nao qua hai phan ba"
 GP,GP3,55.0,35.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"chuoi dai nhat la 2 ban ghi, duoi nguong 3"
 GP,GP4,55.0,55.0,truot,results/du_an_moi_20270112/PREREGISTRATION_GP.md,results/du_an_moi_20270112/part_gp_console.txt,"ti le ban ghi co o sai 12,90 phan tram, gan bang 13,0 phan tram cua doi chung dem 51"
-GR,GR1,57.0,65.0,dat,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"PRJNA183847: trai co o sai 9/21 so voi khop 53/328; ti so ti le 2,65; p 0,0051; CHI MU MOT NUA: console dem 51 da in 7/18 ban ghi trai co o sai truoc khi viet tien dang ky"
+GR,GR_1,57.0,65.0,dat,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"PRJNA183847: trai co o sai 9/21 so voi khop 53/328; ti so ti le 2,65; p 0,0051; CHI MU MOT NUA: console dem 51 da in 7/18 ban ghi trai co o sai truoc khi viet tien dang ky"
 GR,GR2,57.0,55.0,truot,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"chi 2 tren 21 ban ghi trai hop mot ban ghi trong muoi vi tri, duoi nguong 15 phan tram"
 GR,GR3,57.0,70.0,dat,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"0 tren 100 ban ghi khop serovar hop mot ban ghi gan do, lap lai dung ket qua cua dem 55"
 GR,GR4,57.0,60.0,khong_phai_phep_thu,results/lap_lai_du_an_20270114/PREREGISTRATION_GR.md,results/lap_lai_du_an_20270114/part_gr_console.txt,"chi 2 ca hop, duoi nguong 5 cua quy tac rong"

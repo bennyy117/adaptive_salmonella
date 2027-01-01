@@ -1,7 +1,7 @@
 # Chốt trước đợt HAH: kiểm soát rủi ro conformal cho chính lỗi lâm sàng
 
 Viết 19:08 ngày 14/12/2026, đêm 91. Phép đếm khả thi chạy lúc 19:05 (`kha_thi_hah.txt`,
-`kha_thi_hah.csv`, mã `code/gr1_mic/hah_kha_thi.py`), chỉ đếm, chưa khớp mô hình nào. **Chưa có con
+`kha_thi_hah.csv`, mã `code/gr2_mic/hah_kha_thi.py`), chỉ đếm, chưa khớp mô hình nào. **Chưa có con
 số kết quả nào của đợt này khi viết tệp này.** KHÔNG sửa tệp này sau khi có bất kỳ kết quả nào; nếu
 thấy lỗ hổng trước khi có kết quả thì sửa ngay trong tệp, ghi giờ và lý do.
 

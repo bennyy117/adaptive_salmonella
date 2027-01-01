@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện:** 29/12/2026
 - **Tệp chốt trước:** [PREREGISTRATION_HBA.md](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_tauprior_panel_20270302/PREREGISTRATION_HBA.md) (khóa trước khi chạy, không sửa đổi)
-- **Mã nguồn:** [hba_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hba_chay.py), [hba_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hba_cham.py)
+- **Mã nguồn:** [hba_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hba_chay.py), [hba_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hba_cham.py)
 - **Kiểm chứng độc lập:** [verify_hba.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_tauprior_panel_20270302/verify_hba.py) — **`18/18` phép kiểm `TAT CA KHOP`** (`0` sai lệch).
 - **Cổng kỹ thuật:**
   - **G0a (tái lập `HAZ`):** `E_coli_NA->EU_ll_diff = 0,00e+00`, `K_pneumoniae_SEA->EUAm_ll_diff = 2,22e-16`.

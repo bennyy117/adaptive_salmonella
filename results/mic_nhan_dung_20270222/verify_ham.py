@@ -8,7 +8,7 @@ import pandas as pd
 
 D = Path(__file__).resolve().parent
 ROOT = D.parents[1]
-sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+sys.path.insert(0, str(ROOT / "code/gr2_mic"))
 LOI = []
 THUOC = {}
 NHAN_THO = {}

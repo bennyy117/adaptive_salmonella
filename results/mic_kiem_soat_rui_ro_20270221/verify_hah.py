@@ -9,7 +9,7 @@ from scipy.stats import spearmanr
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+sys.path.insert(0, str(ROOT / "code/gr2_mic"))
 TOL = 1e-12
 LOI = []
 

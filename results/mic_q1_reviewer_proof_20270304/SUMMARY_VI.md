@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện:** 29/12/2026
 - **Tệp chốt trước:** [PREREGISTRATION_HBC.md](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_q1_reviewer_proof_20270304/PREREGISTRATION_HBC.md) (khóa trước khi chạy)
-- **Mã nguồn:** [hbc_lay_du_lieu.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hbc_lay_du_lieu.py), [hbc_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hbc_chay.py), [hbc_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hbc_cham.py)
+- **Mã nguồn:** [hbc_lay_du_lieu.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hbc_lay_du_lieu.py), [hbc_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hbc_chay.py), [hbc_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hbc_cham.py)
 - **Kiểm chứng độc lập:** [verify_hbc.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_q1_reviewer_proof_20270304/verify_hbc.py) — **`17/17` `TAT CA KHOP`** (`G0a Sal10 sot = 46`, `LL diff = 1,23e-7`).
 
 ---

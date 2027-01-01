@@ -3,7 +3,7 @@
 Chạy ngày 27/12/2026 trên dữ liệu *Salmonella* BV-BRC thật (`1.677` bộ gen huấn luyện 8 serovar LOSO + `2.120` bộ gen 10 serovar mới; `179/179` trình tự protein RefSeq NDARO thật từ NCBI; `22` SMILES kháng sinh chuẩn từ PubChem; `7` thuốc có điểm gãy CLSI, nhãn kháng khoảng).
 
 - **Chốt trước:** [PREREGISTRATION_HAU.md](PREREGISTRATION_HAU.md) (viết trước mọi lần khớp).
-- **Mã nguồn:** `code/gr1_mic/{hau_tai_du_lieu,hau_bpe,hau_cross_attn,hau_dual_graph,hau_chay,hau_cham}.py`.
+- **Mã nguồn:** `code/gr2_mic/{hau_tai_du_lieu,hau_bpe,hau_cross_attn,hau_dual_graph,hau_chay,hau_cham}.py`.
 - **Cổng kiểm kỹ thuật G0a:** Đạo hàm giải tích khớp sai phân hữu hạn trung tâm tới `1,77e-08` (`BPE-CrossAttn`, sai khác bản nhanh/đầy đủ `1,04e-17`) và `6,07e-09`–`1,34e-08` (`DualEmbGraph`), đồng thời khớp hàm tham chiếu `mo_hinh_thu_tu.loglik` dưới `1e-11` trên cả 3 kiểu kiểm duyệt `{0, 1, 2}`.
 - **Kiểm chứng độc lập:** `verify_hau.py` → `verify_hau.txt`: **`64/64` phép kiểm khớp (`0` lệch, `TAT CA KHOP`)**.
 

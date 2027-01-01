@@ -2,7 +2,7 @@
 
 Numbers in this section are structural (cohort sizes, grids, splits) and do not depend on any result.
 Every figure traces to a file under `results/` and is independently recomputed in
-`code/gr1_catalog/verify.py`.
+`code/gr2_catalog/verify.py`.
 
 ## Cohort
 
@@ -273,7 +273,7 @@ stated confidences, explicit emptiness rules that declare in advance when a pred
 and reading rules that say how to interpret particular outcome patterns, including at least one
 internal-consistency check against an earlier round's stored results. Outcomes are appended to a
 cumulative ledger (`results/du_doan_tat_ca.csv`) and scored without revision. Independent recomputation
-of every reported figure runs in `code/gr1_catalog/verify.py`.
+of every reported figure runs in `code/gr2_catalog/verify.py`.
 
 One preregistration was amended after being written, and we record it here rather than leave it to be
 found. It had named Breslow-Day as the heterogeneity test while fixing the unit of analysis as a

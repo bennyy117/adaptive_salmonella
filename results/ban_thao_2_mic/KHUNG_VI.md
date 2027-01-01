@@ -1,7 +1,7 @@
 # Khung bài thứ hai: độ bất định có bảo đảm cho dự đoán MIC từ bộ gen
 
 Viết 10:32 ngày 14/12/2026. Đây là **khung**, không phải bản thảo. Mọi con số dưới đây truy được về
-một tệp trong `results/` và đã được `code/gr1_catalog/verify.py` tính lại độc lập.
+một tệp trong `results/` và đã được `code/gr2_catalog/verify.py` tính lại độc lập.
 
 ## Vì sao đây là bài riêng, không phải một mục của bài một
 
@@ -268,7 +268,7 @@ Hướng chưa thử: tăng cường gradient trên chính hàm hợp lý có ki
 - ~~Chưa có hình~~. Xong: bốn hình kèm tệp số liệu và chú thích tiếng Anh.
 - ~~Chưa có Bảng 1~~. Xong: `bang_1.csv`.
 - ~~Chưa có thư gửi toà soạn~~. Xong: `THU_GUI_TOA_SOAN_EN.md`, còn các chỗ trong ngoặc vuông.
-- ~~Chưa có mã người khác chạy lại được~~. Xong: `code/gr1_mic/bo_du_doan_mic.py`, đã chạy thử trên
+- ~~Chưa có mã người khác chạy lại được~~. Xong: `code/gr2_mic/bo_du_doan_mic.py`, đã chạy thử trên
   dữ liệu thật và dựng lại được bảng giai thừa.
 
 **Còn lại:**
@@ -285,7 +285,7 @@ Hướng chưa thử: tăng cường gradient trên chính hàm hợp lý có ki
   `results/seqgraph_data/lineage_clusters.csv` cho 6 cụm đạt từ 20 bộ gen ở cả K bằng 150 lẫn K bằng
   200, tức đủ gấp để chia kiểu bỏ một cụm, gần bằng tám serovar của đoàn hệ ngoài.
 
-  Nhưng **thang MIC thì không**. Theo `results/gr1_era_20261215/ek_thang_mic.csv`, thang đo của
+  Nhưng **thang MIC thì không**. Theo `results/gr2_era_20261215/ek_thang_mic.csv`, thang đo của
   NARMS thưa và đứt quãng chứ không phải thang nhân đôi liên tục:
 
   | thuốc | các mức đo được |
@@ -333,7 +333,7 @@ với 0,837). Dự án tự dặn không được tuyên mechanism hơn, vì ch�
 họ quyết định: F1 0,519 so với 0,724, thua ở 5 trên 7 thuốc. Nhưng phép so ở mức **nhị phân**, nên nó
 **không** đóng câu hỏi cho bài toán MIC thứ tự. → viết vào Giới hạn, kèm đúng chỗ hẹp còn mở. Đã viết.
 
-Cả ba đều có phép kiểm trong `code/gr1_catalog/verify.py` tính lại từ tệp nguồn.
+Cả ba đều có phép kiểm trong `code/gr2_catalog/verify.py` tính lại từ tệp nguồn.
 
 **Bài học khung:** trước khi viết "bài này không làm X" vào phần Giới hạn, hãy tìm trong chính dự án
 xem X đã làm chưa. Lần này tìm ra ba thứ, và một trong ba biến một chỗ yếu thành một chỗ dựa.
@@ -408,7 +408,7 @@ bơm tống.
 thống kê. Đây là câu trả lời sắc nhất bài có cho câu hỏi "vậy phải làm gì tiếp".
 
 → `results/ban_thao_2_mic/bang_2.csv`, `vi_du_dung_thu.csv`, dựng bằng
-`code/gr1_mic/vi_du_dung_thu.py`, có phép kiểm trong `verify.py`.
+`code/gr2_mic/vi_du_dung_thu.py`, có phép kiểm trong `verify.py`.
 
 ## Sửa 15:14 ngày 14/12/2026 sau đợt HAE: M25 đúng chiều nhưng sai cấp độ
 

@@ -11,7 +11,7 @@ from sklearn.model_selection import StratifiedKFold
 
 D = Path(__file__).resolve().parent
 ROOT = D.parents[1]
-sys.path.insert(0, str(ROOT / "code/gr1_mic"))
+sys.path.insert(0, str(ROOT / "code/gr2_mic"))
 import chay_hc as H
 
 ALPHA = 0.10
@@ -482,7 +482,7 @@ def vn(x, d=4):
     return ("−" + s) if x < 0 else s
 
 
-# cac dong bang va cau trong summaryvi.md, dung lai nguyen van tu so tinh lai
+# thực hiện xử lý cho hàm dung lai
 def dung_lai(S, hinh):
     g = S.get
     yc = [

@@ -7,7 +7,7 @@ hien TRUOC khi co ket qua dung nhan nao, ghi ngay trong tep kem gio va ly do.
 
 Quy uoc nhan khang `t >= log2(R)` dung o moi dot truoc goi sai ca kiem duyet phai "> v" khi 2v bang R
 (phien HAH phat hien, phien dieu phoi xac nhan). Nhan dung la `nhan_khang(t, kind, rmin, "kiem_duyet")`
-trong `code/gr1_mic/hah_kha_thi.py`. Ty le bo sot, va do do gia moi don vi bo sot tranh duoc tren Hinh
+trong `code/gr2_mic/hah_kha_thi.py`. Ty le bo sot, va do do gia moi don vi bo sot tranh duoc tren Hinh
 5A, deu dung tren quy uoc sai. Dot nay cham lai: tang cuong (HAB), bo ti le odds (HAA), bon nhanh cua
 HAI, va, de tra loi cau hoi thu tu cua bon phep chua, ca dot giai thua HY (trong so can bang lop, gop
 cheo dong cong trong so).
@@ -39,17 +39,17 @@ cheo dong cong trong so).
 
 ## Lam gi
 
-- `code/gr1_mic/han_chay.py`: chay lai can tren mot phia (gop diem lech cheo dong, nguong khong trong
+- `code/gr2_mic/han_chay.py`: chay lai can tren mot phia (gop diem lech cheo dong, nguong khong trong
   so) cua lin, tang cuong (`mo_hinh_tang_cuong.fit_tang_cuong`) va bo ti le odds
   (`mo_hinh_khong_ti_le.fit_khong_ti_le`), dung cach chon o cua `chay_hab.py`/`chay_haa.py`, tren 51 o
   co nguong; cham ca hai nhan; luu ma tran xac suat va diem lech tung bo gen.
-- `code/gr1_mic/han_hy.py`: chep `chay_hy.py`, chay hai lan, mot lan moi nhan. Lan nhan dung thi trong
+- `code/gr2_mic/han_hy.py`: chep `chay_hy.py`, chay hai lan, mot lan moi nhan. Lan nhan dung thi trong
   so can bang lop cung dung nhan dung.
 - Gop dung kieu cua tung dot goc: HAB va HAA gop ti le bo sot theo so ca khang va ti le dam quyet theo
   so bo gen giu lai, ban KHONG loc, roi gia = |chenh dam quyet / chenh bo sot|. Ti so be rong cua HAB la
   trung binh theo thuoc da loc (1,011), cua HAA la gop khong loc (1,922). HY: bo o co tap vo dung tren
   0,50 hay dam quyet duoi 0,50 o bat ky nhanh nao, trung binh theo thuoc; gia tren cac thuoc co it nhat
-  20 ca khang, ti so be rong tren cac thuoc co du do phu, dung nhu `code/gr1_catalog/verify.py`.
+  20 ca khang, ti so be rong tren cac thuoc co du do phu, dung nhu `code/gr2_catalog/verify.py`.
 
 ## Cong vao
 

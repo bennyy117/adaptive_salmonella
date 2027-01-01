@@ -2,7 +2,7 @@
 
 - **Ngày thực hiện:** 29/12/2026
 - **Tệp chốt trước:** [PREREGISTRATION_HAY.md](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_coremask_fewshot_20270228/PREREGISTRATION_HAY.md) (khóa trước khi chạy, không sửa đổi)
-- **Mã nguồn:** [hay_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hay_chay.py), [hay_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hay_cham.py), [hay_phan_tich.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr1_mic/hay_phan_tich.py)
+- **Mã nguồn:** [hay_chay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hay_chay.py), [hay_cham.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hay_cham.py), [hay_phan_tich.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/code/gr2_mic/hay_phan_tich.py)
 - **Kiểm chứng độc lập:** [verify_hay.py](file:///c:/Users/naryl/Downloads/adaptive_salmonella/results/mic_coremask_fewshot_20270228/verify_hay.py) — **`18/18` phép kiểm `TAT CA KHOP`** (`0` sai lệch).
 - **Cổng kỹ thuật:**
   - **G0a (tái lập `HAW` & `HAX`):** `sal_sot_diff = 0` (`46`), `ec_sot_diff = 0` (`23`), `kp_sot_diff = 0` (`634`).

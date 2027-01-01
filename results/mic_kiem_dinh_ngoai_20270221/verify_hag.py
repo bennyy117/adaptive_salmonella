@@ -116,7 +116,7 @@ def main():
     mm = a1.merge(M[["genome_id", "antibiotic", "t", "sign"]], on=["genome_id", "antibiotic"],
                   suffixes=("", "_f"))
     dat("t_khop_tep", bool(len(mm) == len(M) and (mm.t == mm.t_f).all() and (mm.sign == mm.sign_f).all()))
-    raw = pd.read_csv(ROOT / "results/gr1_evidence_20261129/external_amr_raw.csv", dtype=str,
+    raw = pd.read_csv(ROOT / "results/gr2_evidence_20261129/external_amr_raw.csv", dtype=str,
                       usecols=["genome_id"])
     da_co = set(raw.genome_id)
     G["nhom"] = G.serovar.map(lambda s: GOP.get(s, s))
@@ -159,10 +159,10 @@ def main():
     hoi = pd.read_csv(D / "hag_sp_gene_da_hoi.csv", dtype=str).genome_id
     dat("sp_gene_bo_gen_hoi", len(hoi))
     dat("sp_gene_bo_gen_co_ban_ghi", S.genome_id.nunique())
-    uni = pd.read_csv(ROOT / "results/gr1_reannot_20261120/unified_family_amr.csv", dtype=str)
+    uni = pd.read_csv(ROOT / "results/gr2_reannot_20261120/unified_family_amr.csv", dtype=str)
     X = (uni[uni.cohort == "external"].drop(columns="cohort").set_index("key").apply(pd.to_numeric) > 0
          ).astype(int)
-    r0 = pd.read_csv(ROOT / "results/gr1_evidence_20261129/external_amr_raw.csv", dtype=str)
+    r0 = pd.read_csv(ROOT / "results/gr2_evidence_20261129/external_amr_raw.csv", dtype=str)
     r0["v"] = pd.to_numeric(r0.measurement_value, errors="coerce")
     lab = r0[(r0.evidence == "Laboratory Method") & r0.v.notna() & (r0.measurement_unit == "mg/L")]
     m0 = pd.read_csv(ROOT / "results/seqgraph_data/external_meta.csv", dtype=str)
