@@ -19,6 +19,7 @@
 \usepackage{array}
 \usepackage{booktabs}
 \usepackage{longtable}
+\usepackage{etoolbox}
 \usepackage{enumitem}
 \usepackage{subfiles}
 \usepackage{titlesec}
@@ -39,6 +40,10 @@
 \let\OldUnderscore\_
 \renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
 \raggedbottom
+\AtBeginEnvironment{table}{\singlespacing}
+\AtBeginEnvironment{longtable}{\singlespacing}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{8pt}
 \setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
 \setlength{\intextsep}{10pt plus 2pt minus 2pt}
 \setlength{\floatsep}{8pt plus 2pt minus 2pt}

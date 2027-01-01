@@ -243,6 +243,7 @@ def write_all_files():
 \usepackage{array}
 \usepackage{booktabs}
 \usepackage{longtable}
+\usepackage{etoolbox}
 \usepackage{enumitem}
 \usepackage{subfiles}
 \usepackage{titlesec}
@@ -263,6 +264,10 @@ def write_all_files():
 \let\OldUnderscore\_
 \renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
 \raggedbottom
+\AtBeginEnvironment{table}{\singlespacing}
+\AtBeginEnvironment{longtable}{\singlespacing}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{8pt}
 \setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
 \setlength{\intextsep}{10pt plus 2pt minus 2pt}
 \setlength{\floatsep}{8pt plus 2pt minus 2pt}
@@ -1548,35 +1553,49 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
     \label{fig:hinh6}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
-\label{tab:exp1_fair}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
+\begin{longtable}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
+\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\label{tab:exp1_fair} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
-""" + T["tbl5"] + r"""
+\endfirsthead
+\multicolumn{7}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl5"] + r"""
+\end{longtable}}
 
-\begin{table}[!htbp]
-\centering
-\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
-\label{tab:exp1_fair_wilc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.5cm}L{3.3cm}ccc@{}}
+\begin{longtable}{@{}L{2.5cm}L{3.3cm}ccc@{}}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
+\label{tab:exp1_fair_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
 \midrule
-""" + T["tbl5w"] + r"""
+\endfirsthead
+\multicolumn{5}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Benchmark} & \textbf{Baseline} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl5w"] + r"""
+\end{longtable}}
 
 \section{Experiment 2: Unsupervised \texttt{SelfCoreDecouple} Across Four Genera and Three Orders}
 \label{sec:ch5_exp2}
@@ -1612,20 +1631,27 @@ Looking at the inner CV selections confirms why this works. On \textit{K.\ pneum
     \label{fig:hinh3}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Cross genus few shot adaptation results on \textit{E.\ coli} (6 drugs) and \textit{K.\ pneumoniae} (4 drugs).}
-\label{tab:exp3_fewshot}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{1.85cm}cL{3.85cm}ccccc@{}}
+\begin{longtable}{@{}L{1.85cm}cL{3.85cm}ccccc@{}}
+\caption{Cross genus few shot adaptation results on \textit{E.\ coli} (6 drugs) and \textit{K.\ pneumoniae} (4 drugs).}
+\label{tab:exp3_fewshot} \\
 \toprule
 \textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
-""" + T["tbl2"] + r"""
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl2"] + r"""
+\end{longtable}}
 
 \section{Experiment 4: Four Real Cross Continent Shifts and Vitek Causal Test}
 \label{sec:ch5_exp4}
@@ -1644,20 +1670,27 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
     \label{fig:hinh4}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Four real cross continent deployments (\textit{E.\ coli} NA$\leftrightarrow$EU and \textit{K.\ pneumoniae} EU/Am$\leftrightarrow$SEA).}
-\label{tab:exp4_cc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{2.2pt}
-\begin{tabular}{@{}L{1.45cm}L{1.95cm}L{3.65cm}ccccc@{}}
+\begin{longtable}{@{}L{1.45cm}L{1.95cm}L{3.65cm}ccccc@{}}
+\caption{Four real cross continent deployments (\textit{E.\ coli} NA$\leftrightarrow$EU and \textit{K.\ pneumoniae} EU/Am$\leftrightarrow$SEA).}
+\label{tab:exp4_cc} \\
 \toprule
 \textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
-""" + T["tbl3"] + r"""
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl3"] + r"""
+\end{longtable}}
 
 \section{Experiment 5: Multi Order Generalization, Temporal Shift, and Modular \texttt{QRDR/Porin}}
 \label{sec:ch5_exp5}
@@ -1684,35 +1717,49 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
     \label{fig:hinh7}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
-\label{tab:exp5_hbe}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{2.6pt}
-\begin{tabular}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
+\begin{longtable}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
+\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
+\label{tab:exp5_hbe} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
-""" + T["tbl6"] + r"""
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl6"] + r"""
+\end{longtable}}
 
-\begin{table}[!htbp]
-\centering
-\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
-\label{tab:exp5_wilc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.6cm}L{3.1cm}cccc@{}}
+\begin{longtable}{@{}L{2.6cm}L{3.1cm}cccc@{}}
+\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
+\label{tab:exp5_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
 \midrule
-""" + T["tbl6w"] + r"""
+\endfirsthead
+\multicolumn{6}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
 \bottomrule
-\end{tabular}
-\end{table}
+\endlastfoot
+""" + T["tbl6w"] + r"""
+\end{longtable}}
 
 \section{Honest Negative Results and Observed Limits}
 \label{sec:ch5_negative}

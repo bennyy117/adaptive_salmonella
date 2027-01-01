@@ -279,16 +279,25 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
     \label{fig:hinh6}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
-\label{tab:exp1_fair}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
+\begin{longtable}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
+\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\label{tab:exp1_fair} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
+\endfirsthead
+\multicolumn{7}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 \textbf{Sal10\_ZeroShot\_Fair} & \textbf{UniMIC\_ZeroShot\_SelfTau} & \textbf{-0.9606} & \textbf{2.12\%} & \textbf{91.51\%} & \textbf{0.9847} & \textbf{0.7580} \\
 Sal10\_ZeroShot\_Fair & GBDT\_Fair & -1.1797 & 49.36\% & 90.35\% & 0.9116 & 0.4494 \\
 Sal10\_ZeroShot\_Fair & RF\_Fair & -1.0320 & 49.40\% & 93.27\% & 0.8759 & 0.3527 \\
@@ -311,20 +320,27 @@ Abau\_n100\_Fair & AdaptiveTransfer\_SelfTau & -0.5381 & 2.29\% & 90.96\% & 0.92
 Abau\_n100\_Fair & GBDT\_Fair & -0.7383 & 3.89\% & 75.14\% & 0.9238 & N/A \\
 Abau\_n100\_Fair & RF\_Fair & -0.5877 & 2.57\% & 84.16\% & 0.9294 & N/A \\
 Abau\_n100\_Fair & GBDT\_on\_ESM2\_HomGraph & -0.7668 & 2.09\% & 78.94\% & 0.9318 & N/A \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
-\begin{table}[!htbp]
-\centering
-\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
-\label{tab:exp1_fair_wilc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.5cm}L{3.3cm}ccc@{}}
+\begin{longtable}{@{}L{2.5cm}L{3.3cm}ccc@{}}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
+\label{tab:exp1_fair_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
 \midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Benchmark} & \textbf{Baseline} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 Sal10\_Fair\_LL & GBDT\_Fair & +0.1465 & [+0.0586, +0.2475] & 1.91e-03 \\
 Sal10\_Fair\_LL & RF\_Fair & +0.0817 & [+0.0231, +0.1487] & 3.04e-03 \\
 Sal10\_Fair\_LL & MLP\_Fair & +0.1081 & [+0.0331, +0.1909] & 2.13e-02 \\
@@ -337,9 +353,7 @@ CG\_n50\_100\_Fair\_LL & GBDT\_on\_ESM2\_HomGraph & +0.4004 & [+0.3391, +0.4632]
 Abau\_n100\_Fair\_LL & GBDT\_Fair & +0.2002 & [+0.1282, +0.2813] & 1.95e-03 \\
 Abau\_n100\_Fair\_LL & RF\_Fair & +0.0497 & [+0.0021, +0.1043] & 1.60e-01 \\
 Abau\_n100\_Fair\_LL & GBDT\_on\_ESM2\_HomGraph & +0.2287 & [+0.1650, +0.2896] & 1.95e-03 \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
 \section{Experiment 2: Unsupervised \texttt{SelfCoreDecouple} Across Four Genera and Three Orders}
 \label{sec:ch5_exp2}
@@ -375,16 +389,25 @@ Looking at the inner CV selections confirms why this works. On \textit{K.\ pneum
     \label{fig:hinh3}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Cross genus few shot adaptation results on \textit{E.\ coli} (6 drugs) and \textit{K.\ pneumoniae} (4 drugs).}
-\label{tab:exp3_fewshot}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{1.85cm}cL{3.85cm}ccccc@{}}
+\begin{longtable}{@{}L{1.85cm}cL{3.85cm}ccccc@{}}
+\caption{Cross genus few shot adaptation results on \textit{E.\ coli} (6 drugs) and \textit{K.\ pneumoniae} (4 drugs).}
+\label{tab:exp3_fewshot} \\
 \toprule
 \textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 \textit{E. coli} & 0 & ZeroShot\_CoreMask & -1.8074 & 72.56\% & 7.37\% & 77.90\% & 3.41 \\
 \textit{E. coli} & 20 & AdaptiveTransfer\_NoTau & -2.1205 & 82.55\% & 4.69\% & 91.61\% & 5.07 \\
 \textbf{\textit{E. coli}} & \textbf{20} & \textbf{AdaptiveTransfer\_SelfTau} & \textbf{-1.2644} & \textbf{75.18\%} & \textbf{4.41\%} & \textbf{90.67\%} & \textbf{4.47} \\
@@ -419,9 +442,7 @@ Looking at the inner CV selections confirms why this works. On \textit{K.\ pneum
 \textbf{\textit{K. pneumoniae}} & \textbf{200} & \textbf{AdaptiveTransfer\_SelfTau} & \textbf{-0.7742} & \textbf{72.33\%} & \textbf{1.57\%} & \textbf{91.95\%} & \textbf{4.23} \\
 \textit{K. pneumoniae} & 200 & Scratch\_ESM2\_Decoupled\_SelfTau & -0.7776 & 72.13\% & 1.73\% & 91.18\% & 4.06 \\
 \textit{K. pneumoniae} & 200 & Scratch\_LinRaw & -0.8495 & 70.12\% & 1.42\% & 92.41\% & 4.36 \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
 \section{Experiment 4: Four Real Cross Continent Shifts and Vitek Causal Test}
 \label{sec:ch5_exp4}
@@ -440,16 +461,25 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
     \label{fig:hinh4}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Four real cross continent deployments (\textit{E.\ coli} NA$\leftrightarrow$EU and \textit{K.\ pneumoniae} EU/Am$\leftrightarrow$SEA).}
-\label{tab:exp4_cc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{2.2pt}
-\begin{tabular}{@{}L{1.45cm}L{1.95cm}L{3.65cm}ccccc@{}}
+\begin{longtable}{@{}L{1.45cm}L{1.95cm}L{3.65cm}ccccc@{}}
+\caption{Four real cross continent deployments (\textit{E.\ coli} NA$\leftrightarrow$EU and \textit{K.\ pneumoniae} EU/Am$\leftrightarrow$SEA).}
+\label{tab:exp4_cc} \\
 \toprule
 \textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 \textit{E. coli} & NA->EU & ZeroShot\_SelfDecouple & -2.1348 & 70.22\% & 10.62\% & 77.66\% & 4.35 \\
 \textit{E. coli} & NA->EU & Scratch\_LinRaw & -1.4127 & 65.22\% & 10.03\% & 75.80\% & 4.20 \\
 \textit{E. coli} & NA->EU & AdaptiveTransfer\_NoTau\_Unw & -1.2669 & 82.30\% & 7.37\% & 84.77\% & 3.64 \\
@@ -480,9 +510,7 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
 \textit{K. pneumoniae} & MEAN\_4\_DIRS & AdaptiveTransfer\_NoTau\_ProgESS & -2.2885 & 67.30\% & 6.21\% & 89.94\% & 5.16 \\
 \textbf{\textit{K. pneumoniae}} & \textbf{MEAN\_4\_DIRS} & \textbf{AdaptiveTransfer\_SelfTau\_ProgESS} & \textbf{-1.3551} & \textbf{67.23\%} & \textbf{6.76\%} & \textbf{90.50\%} & \textbf{5.14} \\
 \textit{K. pneumoniae} & MEAN\_4\_DIRS & AdaptiveTransfer\_SalTau\_ProgESS & -1.4653 & 67.90\% & 7.76\% & 87.55\% & 5.09 \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
 \section{Experiment 5: Multi Order Generalization, Temporal Shift, and Modular \texttt{QRDR/Porin}}
 \label{sec:ch5_exp5}
@@ -509,16 +537,25 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
     \label{fig:hinh7}
 \end{figure}
 
-\begin{table}[!htbp]
-\centering
-\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
-\label{tab:exp5_hbe}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{2.6pt}
-\begin{tabular}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
+\begin{longtable}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
+\caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
+\label{tab:exp5_hbe} \\
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
+\endfirsthead
+\multicolumn{8}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 QRDR\_E\_coli\_n100 & GBDT\_Fair\_QRDR\_Porin & -1.2770 & 89.88\% & 7.61\% & 94.00\% & 0.9324 & 0.8455 \\
 QRDR\_E\_coli\_n100 & RF\_Fair\_QRDR\_Porin & -1.0682 & 88.74\% & 8.40\% & 92.54\% & 0.9353 & 0.7768 \\
 QRDR\_E\_coli\_n100 & UniMIC\_CDS\_Only & -0.9983 & 87.74\% & 4.59\% & 92.03\% & 0.9552 & 0.8805 \\
@@ -543,20 +580,27 @@ Paer6\_Order3\_n100 & NoTau & -1.6151 & 57.87\% & 3.55\% & 93.95\% & 0.7545 & 0.
 Paer6\_Order3\_n100 & RF\_Fair & -1.4736 & 68.65\% & 6.15\% & 94.31\% & 0.7434 & 0.5543 \\
 Paer6\_Order3\_n100 & Scratch\_LinRaw & -1.6369 & 58.61\% & 5.61\% & 92.83\% & 0.7378 & 0.6242 \\
 \textbf{Paer6\_Order3\_n100} & \textbf{UniMIC\_SelfTau} & \textbf{-1.4327} & \textbf{62.57\%} & \textbf{4.54\%} & \textbf{91.12\%} & \textbf{0.7548} & \textbf{0.6321} \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
-\begin{table}[!htbp]
-\centering
-\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
-\label{tab:exp5_wilc}
-\footnotesize
+{\footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}L{2.6cm}L{3.1cm}cccc@{}}
+\begin{longtable}{@{}L{2.6cm}L{3.1cm}cccc@{}}
+\caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
+\label{tab:exp5_wilc} \\
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
 \midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\textit{\small Table~\thetable\ (continued)}} \\
+\toprule
+\textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r@{}}{\textit{\small Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
 QRDR\_E\_coli\_LL & UniMIC\_CDS\_Only & 26/30 & +0.0362 & [+0.0205, +0.0529] & 1.40e-05 \\
 QRDR\_E\_coli\_LL & GBDT\_Fair\_QRDR\_Porin & 29/30 & +0.3149 & [+0.2422, +0.3901] & 9.31e-09 \\
 QRDR\_E\_coli\_LL & RF\_Fair\_QRDR\_Porin & 27/30 & +0.1061 & [+0.0661, +0.1514] & 2.69e-05 \\
@@ -573,9 +617,7 @@ Paer6\_Order3\_LL & Scratch\_LinRaw & 25/30 & +0.2043 & [+0.1202, +0.3030] & 4.4
 Paer6\_Order3\_LL & GBDT\_Fair & 30/30 & +0.4815 & [+0.3749, +0.5986] & 1.86e-09 \\
 Paer6\_Order3\_LL & RF\_Fair & 19/30 & +0.0409 & [+0.0016, +0.0787] & 5.77e-02 \\
 Paer6\_Order3\_LL & GBDT\_on\_ESM2\_HomGraph & 30/30 & +0.9539 & [+0.8125, +1.1037] & 1.86e-09 \\
-\bottomrule
-\end{tabular}
-\end{table}
+\end{longtable}}
 
 \section{Honest Negative Results and Observed Limits}
 \label{sec:ch5_negative}
