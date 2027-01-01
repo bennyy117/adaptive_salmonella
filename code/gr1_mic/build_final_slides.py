@@ -103,13 +103,9 @@ def add_panel(sl, x, y, w, h, title, lines, accent=NAVY, font_pt=22):
     r0 = p0.add_run(); r0.text = title
     r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 3, 25)); r0.font.bold = True; r0.font.color.rgb = accent
 
-    line = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.50), Inches(min(w * 0.45, 2.2)), Inches(0.04))
-    line.fill.solid(); line.fill.fore_color.rgb = accent
-    line.line.fill.background()
-
     for idx, ln in enumerate(lines):
         p = tf.add_paragraph()
-        p.space_before = Pt(8 if idx == 0 else 0)
+        p.space_before = Pt(4 if idx == 0 else 0)
         p.space_after = Pt(8)
         r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK

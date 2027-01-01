@@ -112,13 +112,9 @@ def add_panel(sl, x, y, w, h, header, lines, accent=NAVY, font_pt=21):
     r0 = p0.add_run(); r0.text = header
     r0.font.name = FONT; r0.font.size = Pt(max(font_pt + 2, 23)); r0.font.bold = True; r0.font.color.rgb = accent
 
-    bar = sl.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y + 0.44), Inches(min(w * 0.42, 2.4)), Inches(0.04))
-    bar.fill.solid(); bar.fill.fore_color.rgb = accent
-    bar.line.fill.background()
-
     for idx, ln in enumerate(lines):
         p = tf.add_paragraph()
-        p.space_before = Pt(6 if idx == 0 else 0)
+        p.space_before = Pt(2 if idx == 0 else 0)
         p.space_after = Pt(5)
         r = p.add_run(); r.text = ln
         r.font.name = FONT; r.font.size = Pt(font_pt); r.font.color.rgb = DARK
@@ -270,7 +266,30 @@ def build_walkthrough():
     for idx in reversed(range(len(prs.slides))):
         delete_slide(prs, idx)
 
-    sl = add_slide(prs, "MÔ TẢ MÃ NGUỒN UniMIC-ESM2: THÔNG TIN & LIÊN KẾT BẮT BUỘC")
+    sl_cov = prs.slides.add_slide(prs.slide_layouts[0])
+    clean_placeholders(sl_cov)
+    if logo_path.exists():
+        sl_cov.shapes.add_picture(str(logo_path), Inches(0.42), Inches(0.36), Inches(3.47), Inches(1.04))
+    tbc1 = sl_cov.shapes.add_textbox(Inches(0.45), Inches(1.75), Inches(8.6), Inches(2.15))
+    tfc1 = tbc1.text_frame; tfc1.word_wrap = True
+    rc = tfc1.paragraphs[0].add_run()
+    rc.text = "MÔ TẢ CHI TIẾT MÃ NGUỒN\nUniMIC-ESM2:\nDự báo MIC có khoảng tin cậy Conformal"
+    rc.font.name = FONT; rc.font.size = Pt(29); rc.font.bold = True; rc.font.color.rgb = CRIMSON
+
+    tbc2 = sl_cov.shapes.add_textbox(Inches(0.45), Inches(4.15), Inches(8.6), Inches(2.5))
+    tfc2 = tbc2.text_frame; tfc2.word_wrap = True
+    for i, (txt, bld, col) in enumerate([
+        ("GRADUATION RESEARCH II (GR2) | MÔ TẢ MÃ NGUỒN", True, NAVY),
+        ("Sinh viên: Nguyễn Bích Loan (20235966), Global ICT, SoICT, HUST", False, DARK),
+        ("Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang, Kỹ thuật Máy tính", False, DARK),
+        ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, DARK),
+    ]):
+        p = tfc2.paragraphs[0] if i == 0 else tfc2.add_paragraph()
+        p.space_after = Pt(8)
+        rr = p.add_run(); rr.text = txt
+        rr.font.name = FONT; rr.font.size = Pt(20); rr.font.bold = bld; rr.font.color.rgb = col
+
+    sl = add_slide(prs, "THÔNG TIN & LIÊN KẾT BẮT BUỘC (MÃ NGUỒN, DATASET & AI)")
     add_panel(sl, 0.38, 0.95, 12.56, 1.30, "Đề tài: UniMIC-ESM2 (Dự báo MIC có khoảng tin cậy Conformal xuyên bộ và châu lục)", [
         "SV: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST) | GVHD: TS. Nguyễn Hồng Quang | Học phần: GR2 (2026)",
     ], accent=NAVY, font_pt=20)
