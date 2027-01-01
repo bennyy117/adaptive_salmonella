@@ -11,21 +11,21 @@ Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} pas
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{01_arch_overview_en.png}
-    \caption{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
+    \caption[High level seven block architecture of UniMIC-ESM2]{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
     \label{fig:arch_overview}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{02_arch_stage1_en.png}
-    \caption{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
+    \caption[Stage 1 atomic block diagram (Blocks 1 to 4)]{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
     \label{fig:arch_stage1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{03_arch_stage2_en.png}
-    \caption{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
+    \caption[Stage 2 atomic block diagram (Blocks 5 to 7)]{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
     \label{fig:arch_stage2}
 \end{figure}
 
@@ -37,7 +37,7 @@ Table~\ref{tab:io_contracts} summarizes the exact input and output tensor format
 \label{tab:io_contracts}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{1.2cm}p{2.9cm}p{3.6cm}p{3.6cm}p{3.2cm}}
+\begin{tabular}{L{1.1cm}L{3.4cm}L{3.5cm}L{3.7cm}L{3.6cm}}
 \toprule
 \textbf{Block} & \textbf{Module Name} & \textbf{Input Tensor / Format} & \textbf{Output Tensor / Format} & \textbf{Primary Code File} \\
 \midrule
@@ -176,7 +176,7 @@ Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together w
 \end{itemize}
 These eight columns are appended directly to the decoupled homology matrix, $\mathbf{X}_{\text{ft}} = [\tilde{\mathbf{X}}_{\text{sal}}, \tilde{\mathbf{X}}_{\text{new}}, \mathbf{X}_{\text{qp}}]$, without changing any other module.
 
-\section{Block 5: Censored Ordinal Regression, \texttt{AdaptiveTransfer}, and \texttt{SelfTau}}
+\section[Block 5: Censored Ordinal Regression and SelfTau]{Block 5: Censored Ordinal Regression, \texttt{AdaptiveTransfer}, and \texttt{SelfTau}}
 \label{sec:ch3_ordinal}
 
 \subsection{Smooth Cutpoints and Censored Likelihood}
@@ -264,8 +264,8 @@ To see how every block works together in practice, consider a real clinical isol
     \item \textbf{Block 1 (Input vector):} The binary row $\mathbf{X}_{\text{raw}}[i, :] \in \{0,1\}^{669}$ equals $1$ at native RefSeq protein \texttt{WP\_000246032.1} (\texttt{blaEC-15}) and $0$ at plasmid \texttt{WP\_000018329.1} (\texttt{blaCMY-2}).
     \item \textbf{Block 2 (Homology graph):} Frozen \texttt{ESM-2 150M} computes centered cosine $0.954 \geq 0.85$ between \texttt{blaEC-15} and \texttt{blaCMY-2}. Without decoupling, $[\mathbf{A}_{\text{hom}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.954$, which falsely activates the plasmid resistance weight.
     \item \textbf{Block 3 (Core decoupling):} Across 600 unlabeled \textit{E.\ coli} genomes, the tight cluster ($\cos \geq 0.97$) around \texttt{blaEC-15} contains 10 alleles present in $95.5\% \geq 80\%$ of genomes, setting $m_{\text{core}}(\text{blaEC-15}) = 1$. Plasmid \texttt{blaCMY-2} appears in only $8.2\% < 80\%$, so $m_{\text{core}}(\text{blaCMY-2}) = 0$. \texttt{SelfCoreDecouple} sets $[\mathbf{A}_{\text{dec}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.0$ and stops the false signal.
-    \item \textbf{Block 4 (QRDR and porin check):} Parsing \texttt{PGF\_03272313} (\textit{gyrA}) finds wild type \texttt{HPHGDSAVYD}, giving $(\texttt{gyrA\_S83}, \texttt{gyrA\_D87}) = (0, 0)$, and both porins are intact ($L_{\text{ompF}} = 362$ aa, $L_{\text{ompC}} = 367$ aa). Thus $\mathbf{X}_{\text{qp}}[i, :] = [0,0,0,0,0,0,0,0] \in \{0,1\}^8$.
-    \item \textbf{Block 5 (Ordinal MIC probabilities):} The linear score is $\eta_i = \tilde{\mathbf{x}}_i^\top \hat{\boldsymbol{\beta}} \approx -0.18$. Together with \texttt{SelfTau} cutpoints $\hat{\boldsymbol{\tau}} \in \mathbb{R}^6$, the model predicts $\hat{\mathbf{P}}_i = [0.04, 0.28, 0.49, 0.14, 0.03, 0.01, 0.01] \in \Delta^6$, peaking cleanly at $4$ mg/L.
+    \item \textbf{Block 4 (QRDR and porin check):} Parsing \texttt{PGF\_03272313} (\textit{gyrA}) finds wild type \texttt{HPHGDSAVYD}, giving $(\texttt{gyrA\_S83}, \texttt{gyrA\_D87}) = (0, 0)$, and both porins are intact ($L_{\text{ompF}} = 362$ aa, $L_{\text{ompC}} = 367$ aa). Thus $\mathbf{X}_{\text{qp}}[i, :] = [0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0] \in \{0,1\}^8$.
+    \item \textbf{Block 5 (Ordinal MIC probabilities):} The linear score is $\eta_i = \tilde{\mathbf{x}}_i^\top \hat{\boldsymbol{\beta}} \approx -0.18$. Together with \texttt{SelfTau} cutpoints $\hat{\boldsymbol{\tau}} \in \mathbb{R}^6$, the model predicts $\hat{\mathbf{P}}_i = [0.04,\allowbreak 0.28,\allowbreak 0.49,\allowbreak 0.14,\allowbreak 0.03,\allowbreak 0.01,\allowbreak 0.01] \in \Delta^6$, peaking cleanly at $4$ mg/L.
     \item \textbf{Block 6 (Conformal set and clinical call):} With weighted threshold $q_1(i) = 0.08$, the probability mass above index $3$ ($8$ mg/L) is $0.05 \leq 0.08$. The safe upper bound is therefore $U_i = 3$ ($8$ mg/L $\leq S_{\max}$), yielding a Confident Susceptible call and a 90\% prediction interval $\mathcal{C}_{0.90}(i) = \{2, 4, 8\}$ mg/L (width 3 dilutions) that contains the true laboratory \gls{MIC} of $4$ mg/L.
 \end{enumerate}
 

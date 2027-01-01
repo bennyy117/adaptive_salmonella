@@ -16,7 +16,6 @@
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{amsbsy}
-\usepackage{times}
 \usepackage{array}
 \usepackage{booktabs}
 \usepackage{longtable}
@@ -35,6 +34,17 @@
 \usepackage{listings}
 \usepackage{float}
 \usepackage{subcaption}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\let\OldUnderscore\_
+\renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
+\emergencystretch=3.5em
+\tolerance=2000
+\hbadness=10000
+\makeatletter
+\renewcommand*\l@figure{\@dottedtocline{1}{0em}{5.4em}}
+\renewcommand*\l@table{\@dottedtocline{1}{0em}{5.0em}}
+\makeatother
 
 \usepackage[nonumberlist, nopostdot, nogroupskip, acronym]{glossaries}
 \usepackage{glossary-superragged}
@@ -186,7 +196,7 @@
 
 \newpage
 \renewcommand\bibname{REFERENCES}
-\printbibliography
+{\sloppy\printbibliography}
 \phantomsection\addcontentsline{toc}{chapter}{REFERENCES}
 
 \appendixpage
@@ -195,7 +205,7 @@
 \titleformat{\chapter}[hang]{\centering\bfseries}{APPENDIX \thechapter.\ }{0pt}{}[]
 \titlespacing*{\chapter}{0pt}{-20pt}{20pt}
 
-\chapter{PREREGISTERED TEST LEDGER AND REPRODUCIBILITY AUDIT}
+\chapter[PREREGISTERED LEDGER AND AUDIT]{PREREGISTERED TEST LEDGER AND REPRODUCIBILITY AUDIT}
 \label{app:ledger}
 \subfile{Chapter/Appendix_A}
 

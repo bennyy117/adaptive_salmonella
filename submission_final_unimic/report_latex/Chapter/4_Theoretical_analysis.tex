@@ -15,10 +15,11 @@ Fast and stable optimization of censored ordinal regression over hundreds of cor
 \end{cases}
 \end{equation}
 with boundary values $S'_{i,-1} = S'_{i, K-1} = 0$. The gradient with respect to each cutpoint $\tau_k$ collects sparse terms from the observations touching bin $k$:
-\begin{equation}
+\begin{align}
 \label{eq:ch4_dtau}
-\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} = \sum_{i : k_i=0, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=0, j_i-1=k} \frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=1, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=2, j_i=k} \frac{w_i}{p_i} S'_{i,k}.
-\end{equation}
+\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} &= \sum_{i : k_i=0, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=0, j_i-1=k} \frac{w_i}{p_i} S'_{i,k} \nonumber \\
+&\quad + \sum_{i : k_i=1, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=2, j_i=k} \frac{w_i}{p_i} S'_{i,k}.
+\end{align}
 Applying the chain rule through $\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{softplus}(r_m)$ gives the exact derivative with respect to the unconstrained vector $\boldsymbol{\theta}_\tau$:
 \begin{equation}
 \label{eq:ch4_chain}
@@ -85,13 +86,13 @@ Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} an
 \label{tab:antileakage}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{2.8cm}p{4.0cm}p{4.6cm}p{3.0cm}}
+\begin{tabular}{L{2.7cm}L{3.7cm}L{4.5cm}L{3.7cm}}
 \toprule
 \textbf{Leakage Vector} & \textbf{How Typical Pipelines Leak} & \textbf{Exact Barrier in \texttt{UniMIC-ESM2}} & \textbf{Automated Audit Check} \\
 \midrule
 1. Duplicate BioSamples & Same isolate sequenced twice appears in train \& test & Global BioSample deduplication prior to splitting across all 4,503 external genomes & \texttt{soat\_ban\_thao\_3.py}: 0 BioSample overlap \\
 \addlinespace
-2. Phylogenetic / Clonal Split & Random split within 1 serovar (e.g., You et al.\ 2025) & Strictly serovar disjoint (10 unseen serovars), genus disjoint, order disjoint, and continent disjoint splits & Explicit disjoint set assertions in \texttt{hav/hax/haz/hbe\_chay.py} \\
+2. Phylogenetic / Clonal Split & Random split within 1 serovar (e.g., You et al.\ 2025) & Strictly serovar disjoint (10 unseen serovars), genus disjoint, order disjoint, and continent disjoint splits & Explicit disjoint set assertions in \texttt{hav\slash hax\slash haz\slash hbe\_chay.py} \\
 \addlinespace
 3. Preprocessing / Graph Centering & Computing embedding mean $\boldsymbol{\mu}$ or $\chi^2$/CMIM over train+test & $\boldsymbol{\mu}_{\text{tr}}$ and $\mathbf{A}_{\text{hom}}$ fitted exclusively on \texttt{tr\_prot\_idx}; zero supervised feature filtering & Code audit in \texttt{hav\_models.py} lines 386 to 400 \\
 \addlinespace

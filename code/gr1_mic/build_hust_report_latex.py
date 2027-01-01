@@ -227,7 +227,6 @@ def write_all_files():
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{amsbsy}
-\usepackage{times}
 \usepackage{array}
 \usepackage{booktabs}
 \usepackage{longtable}
@@ -246,6 +245,17 @@ def write_all_files():
 \usepackage{listings}
 \usepackage{float}
 \usepackage{subcaption}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\let\OldUnderscore\_
+\renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
+\emergencystretch=3.5em
+\tolerance=2000
+\hbadness=10000
+\makeatletter
+\renewcommand*\l@figure{\@dottedtocline{1}{0em}{5.4em}}
+\renewcommand*\l@table{\@dottedtocline{1}{0em}{5.0em}}
+\makeatother
 
 \usepackage[nonumberlist, nopostdot, nogroupskip, acronym]{glossaries}
 \usepackage{glossary-superragged}
@@ -397,7 +407,7 @@ def write_all_files():
 
 \newpage
 \renewcommand\bibname{REFERENCES}
-\printbibliography
+{\sloppy\printbibliography}
 \phantomsection\addcontentsline{toc}{chapter}{REFERENCES}
 
 \appendixpage
@@ -406,7 +416,7 @@ def write_all_files():
 \titleformat{\chapter}[hang]{\centering\bfseries}{APPENDIX \thechapter.\ }{0pt}{}[]
 \titlespacing*{\chapter}{0pt}{-20pt}{20pt}
 
-\chapter{PREREGISTERED TEST LEDGER AND REPRODUCIBILITY AUDIT}
+\chapter[PREREGISTERED LEDGER AND AUDIT]{PREREGISTERED TEST LEDGER AND REPRODUCIBILITY AUDIT}
 \label{app:ledger}
 \subfile{Chapter/Appendix_A}
 
@@ -927,7 +937,7 @@ Computational methods for predicting \gls{AST} from \gls{WGS} data have develope
 \label{tab:lit_comparison}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{2.7cm}p{2.6cm}p{2.4cm}p{2.4cm}p{2.6cm}p{2.4cm}}
+\begin{tabular}{L{2.7cm}L{3.5cm}L{2.5cm}L{2.4cm}L{2.6cm}L{2.6cm}}
 \toprule
 \textbf{Approach / Study} & \textbf{Input Features} & \textbf{Output Target} & \textbf{Unseen Gene Transfer} & \textbf{Uncertainty / Shift Control} & \textbf{Main Limitation} \\
 \midrule
@@ -939,7 +949,7 @@ Pan Genome ML (Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Hicks
 \addlinespace
 LLM + QSMOTEN (\gls{SARPLLM}, You et al.\ 2025 \cite{you2025sarpllm}) & $\chi^2$+CMIM genes + QSMOTEN + Qwen2/LoRA & Binary S/R (5 drugs, 1 serovar) & Not tested & None & Heavy GPU cost; selection leakage risk; no MIC \\
 \addlinespace
-\textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter/efflux ceiling (clearly bounded)} \\
+\textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter\slash efflux ceiling (clearly bounded)} \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -951,7 +961,7 @@ Tools such as \texttt{AMRFinderPlus} \cite{feldgarden2021amrfinderplus}, \texttt
 Nguyen et al.\ \cite{nguyen2019using} showed that XGBoost trained on 10-mer DNA counts from 5,278 \textit{Salmonella} genomes can predict \gls{MIC} within $\pm 1$ twofold dilution. Later studies by Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Drouin et al.\ \cite{drouin2019interpretable}, and Hicks et al.\ \cite{hicks2019evaluation} confirmed that accessory genes carry strong resistance signals, while also uncovering three practical issues:
 \begin{itemize}[leftmargin=20pt]
     \item Treating censored lab results ($\leq 0.25$ or $> 32$ mg/L) as exact numbers introduces bias whenever hospitals use different test cards.
-    \item Standard binary tree ensembles (\gls{GBDT}, Random Forest, and \gls{MLP}) face a tough tradeoff between calibration and safety. Using \texttt{class\_weight="balanced"} distorts probabilities and harms log likelihood, while leaving weights off (\texttt{class\_weight=None}) leads to 41.7\% to 49.4\% \gls{VME} on imbalanced cohorts.
+    \item Standard binary tree ensembles (\gls{GBDT}, Random Forest, and \gls{MLP}) face a tough tradeoff between calibration and safety. Using \texttt{class\_weight=\allowbreak"balanced"} distorts probabilities and harms log likelihood, while leaving weights off (\texttt{class\_weight=\allowbreak None}) leads to 41.7\% to 49.4\% \gls{VME} on imbalanced cohorts.
     \item Discrete gene indicators and DNA $k$-mers cannot connect a new resistance family to a known one, resulting in 0 out of 5 unseen family transfers in \texttt{LOFO} tests.
 \end{itemize}
 
@@ -961,7 +971,7 @@ In 2025, You et al.\ \cite{you2025sarpllm} published \gls{SARPLLM} in \textit{En
 \section{Protein Language Models and Embedding Geometry}
 \label{sec:ch2_plm}
 
-Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook/esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
+Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook\slash esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
 
 A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Chemical models such as \texttt{ChemBERTa-2} \cite{ahmad2022chemberta2} provide parallel SMILES vectors ($d=384$) for antibiotics, useful for exploratory cross attention studies and future drug transfer.
 
@@ -1019,21 +1029,21 @@ Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} pas
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{01_arch_overview_en.png}
-    \caption{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
+    \caption[High level seven block architecture of UniMIC-ESM2]{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
     \label{fig:arch_overview}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{02_arch_stage1_en.png}
-    \caption{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
+    \caption[Stage 1 atomic block diagram (Blocks 1 to 4)]{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
     \label{fig:arch_stage1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{03_arch_stage2_en.png}
-    \caption{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
+    \caption[Stage 2 atomic block diagram (Blocks 5 to 7)]{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
     \label{fig:arch_stage2}
 \end{figure}
 
@@ -1045,7 +1055,7 @@ Table~\ref{tab:io_contracts} summarizes the exact input and output tensor format
 \label{tab:io_contracts}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{1.2cm}p{2.9cm}p{3.6cm}p{3.6cm}p{3.2cm}}
+\begin{tabular}{L{1.1cm}L{3.4cm}L{3.5cm}L{3.7cm}L{3.6cm}}
 \toprule
 \textbf{Block} & \textbf{Module Name} & \textbf{Input Tensor / Format} & \textbf{Output Tensor / Format} & \textbf{Primary Code File} \\
 \midrule
@@ -1184,7 +1194,7 @@ Single amino acid point mutations in \textit{gyrA} and \textit{parC}, together w
 \end{itemize}
 These eight columns are appended directly to the decoupled homology matrix, $\mathbf{X}_{\text{ft}} = [\tilde{\mathbf{X}}_{\text{sal}}, \tilde{\mathbf{X}}_{\text{new}}, \mathbf{X}_{\text{qp}}]$, without changing any other module.
 
-\section{Block 5: Censored Ordinal Regression, \texttt{AdaptiveTransfer}, and \texttt{SelfTau}}
+\section[Block 5: Censored Ordinal Regression and SelfTau]{Block 5: Censored Ordinal Regression, \texttt{AdaptiveTransfer}, and \texttt{SelfTau}}
 \label{sec:ch3_ordinal}
 
 \subsection{Smooth Cutpoints and Censored Likelihood}
@@ -1272,8 +1282,8 @@ To see how every block works together in practice, consider a real clinical isol
     \item \textbf{Block 1 (Input vector):} The binary row $\mathbf{X}_{\text{raw}}[i, :] \in \{0,1\}^{669}$ equals $1$ at native RefSeq protein \texttt{WP\_000246032.1} (\texttt{blaEC-15}) and $0$ at plasmid \texttt{WP\_000018329.1} (\texttt{blaCMY-2}).
     \item \textbf{Block 2 (Homology graph):} Frozen \texttt{ESM-2 150M} computes centered cosine $0.954 \geq 0.85$ between \texttt{blaEC-15} and \texttt{blaCMY-2}. Without decoupling, $[\mathbf{A}_{\text{hom}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.954$, which falsely activates the plasmid resistance weight.
     \item \textbf{Block 3 (Core decoupling):} Across 600 unlabeled \textit{E.\ coli} genomes, the tight cluster ($\cos \geq 0.97$) around \texttt{blaEC-15} contains 10 alleles present in $95.5\% \geq 80\%$ of genomes, setting $m_{\text{core}}(\text{blaEC-15}) = 1$. Plasmid \texttt{blaCMY-2} appears in only $8.2\% < 80\%$, so $m_{\text{core}}(\text{blaCMY-2}) = 0$. \texttt{SelfCoreDecouple} sets $[\mathbf{A}_{\text{dec}}]_{\text{blaEC-15}, \text{blaCMY-2}} = 0.0$ and stops the false signal.
-    \item \textbf{Block 4 (QRDR and porin check):} Parsing \texttt{PGF\_03272313} (\textit{gyrA}) finds wild type \texttt{HPHGDSAVYD}, giving $(\texttt{gyrA\_S83}, \texttt{gyrA\_D87}) = (0, 0)$, and both porins are intact ($L_{\text{ompF}} = 362$ aa, $L_{\text{ompC}} = 367$ aa). Thus $\mathbf{X}_{\text{qp}}[i, :] = [0,0,0,0,0,0,0,0] \in \{0,1\}^8$.
-    \item \textbf{Block 5 (Ordinal MIC probabilities):} The linear score is $\eta_i = \tilde{\mathbf{x}}_i^\top \hat{\boldsymbol{\beta}} \approx -0.18$. Together with \texttt{SelfTau} cutpoints $\hat{\boldsymbol{\tau}} \in \mathbb{R}^6$, the model predicts $\hat{\mathbf{P}}_i = [0.04, 0.28, 0.49, 0.14, 0.03, 0.01, 0.01] \in \Delta^6$, peaking cleanly at $4$ mg/L.
+    \item \textbf{Block 4 (QRDR and porin check):} Parsing \texttt{PGF\_03272313} (\textit{gyrA}) finds wild type \texttt{HPHGDSAVYD}, giving $(\texttt{gyrA\_S83}, \texttt{gyrA\_D87}) = (0, 0)$, and both porins are intact ($L_{\text{ompF}} = 362$ aa, $L_{\text{ompC}} = 367$ aa). Thus $\mathbf{X}_{\text{qp}}[i, :] = [0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0] \in \{0,1\}^8$.
+    \item \textbf{Block 5 (Ordinal MIC probabilities):} The linear score is $\eta_i = \tilde{\mathbf{x}}_i^\top \hat{\boldsymbol{\beta}} \approx -0.18$. Together with \texttt{SelfTau} cutpoints $\hat{\boldsymbol{\tau}} \in \mathbb{R}^6$, the model predicts $\hat{\mathbf{P}}_i = [0.04,\allowbreak 0.28,\allowbreak 0.49,\allowbreak 0.14,\allowbreak 0.03,\allowbreak 0.01,\allowbreak 0.01] \in \Delta^6$, peaking cleanly at $4$ mg/L.
     \item \textbf{Block 6 (Conformal set and clinical call):} With weighted threshold $q_1(i) = 0.08$, the probability mass above index $3$ ($8$ mg/L) is $0.05 \leq 0.08$. The safe upper bound is therefore $U_i = 3$ ($8$ mg/L $\leq S_{\max}$), yielding a Confident Susceptible call and a 90\% prediction interval $\mathcal{C}_{0.90}(i) = \{2, 4, 8\}$ mg/L (width 3 dilutions) that contains the true laboratory \gls{MIC} of $4$ mg/L.
 \end{enumerate}
 
@@ -1298,10 +1308,11 @@ Fast and stable optimization of censored ordinal regression over hundreds of cor
 \end{cases}
 \end{equation}
 with boundary values $S'_{i,-1} = S'_{i, K-1} = 0$. The gradient with respect to each cutpoint $\tau_k$ collects sparse terms from the observations touching bin $k$:
-\begin{equation}
+\begin{align}
 \label{eq:ch4_dtau}
-\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} = \sum_{i : k_i=0, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=0, j_i-1=k} \frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=1, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=2, j_i=k} \frac{w_i}{p_i} S'_{i,k}.
-\end{equation}
+\frac{\partial \mathcal{L}_{\text{NLL}}}{\partial \tau_k} &= \sum_{i : k_i=0, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=0, j_i-1=k} \frac{w_i}{p_i} S'_{i,k} \nonumber \\
+&\quad + \sum_{i : k_i=1, j_i=k} -\frac{w_i}{p_i} S'_{i,k} + \sum_{i : k_i=2, j_i=k} \frac{w_i}{p_i} S'_{i,k}.
+\end{align}
 Applying the chain rule through $\tau_k = \tau_0 + \sum_{m=1}^{k} \operatorname{softplus}(r_m)$ gives the exact derivative with respect to the unconstrained vector $\boldsymbol{\theta}_\tau$:
 \begin{equation}
 \label{eq:ch4_chain}
@@ -1368,13 +1379,13 @@ Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} an
 \label{tab:antileakage}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{2.8cm}p{4.0cm}p{4.6cm}p{3.0cm}}
+\begin{tabular}{L{2.7cm}L{3.7cm}L{4.5cm}L{3.7cm}}
 \toprule
 \textbf{Leakage Vector} & \textbf{How Typical Pipelines Leak} & \textbf{Exact Barrier in \texttt{UniMIC-ESM2}} & \textbf{Automated Audit Check} \\
 \midrule
 1. Duplicate BioSamples & Same isolate sequenced twice appears in train \& test & Global BioSample deduplication prior to splitting across all 4,503 external genomes & \texttt{soat\_ban\_thao\_3.py}: 0 BioSample overlap \\
 \addlinespace
-2. Phylogenetic / Clonal Split & Random split within 1 serovar (e.g., You et al.\ 2025) & Strictly serovar disjoint (10 unseen serovars), genus disjoint, order disjoint, and continent disjoint splits & Explicit disjoint set assertions in \texttt{hav/hax/haz/hbe\_chay.py} \\
+2. Phylogenetic / Clonal Split & Random split within 1 serovar (e.g., You et al.\ 2025) & Strictly serovar disjoint (10 unseen serovars), genus disjoint, order disjoint, and continent disjoint splits & Explicit disjoint set assertions in \texttt{hav\slash hax\slash haz\slash hbe\_chay.py} \\
 \addlinespace
 3. Preprocessing / Graph Centering & Computing embedding mean $\boldsymbol{\mu}$ or $\chi^2$/CMIM over train+test & $\boldsymbol{\mu}_{\text{tr}}$ and $\mathbf{A}_{\text{hom}}$ fitted exclusively on \texttt{tr\_prot\_idx}; zero supervised feature filtering & Code audit in \texttt{hav\_models.py} lines 386 to 400 \\
 \addlinespace
@@ -1435,7 +1446,7 @@ Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out va
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{plot_loss_lbfgs.png}
-    \caption{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
+    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
     \label{fig:loss_lbfgs}
 \end{figure}
 
@@ -1444,13 +1455,13 @@ To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{plot_sensitivity_plateaus.png}
-    \caption{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
+    \caption[Hyperparameter sensitivity plateaus from Round HBD]{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
     \label{fig:plateaus}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Sensitivity of \texttt{SelfCoreDecouple} across $(\tau_{\text{tight}}, p_{\text{core}})$ (Table S1): all 5 settings match to 4 decimal places.}
+\caption[Sensitivity of SelfCoreDecouple (Table S1)]{Sensitivity of \texttt{SelfCoreDecouple} across $(\tau_{\text{tight}}, p_{\text{core}})$ (Table S1): all 5 settings match to 4 decimal places.}
 \label{tab:s1}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -1467,29 +1478,31 @@ $\tau_{\text{tight}}$ & $p_{\text{core}}$ & Sal Core & EC Core & Sal Misses & Sa
 \centering
 \begin{minipage}{0.48\textwidth}
 \centering
-\caption{Sensitivity of \texttt{SelfTau} $\lambda_\delta$ across 4 continents (Table S2).}
+\caption[Sensitivity of SelfTau across 4 continents (Table S2)]{Sensitivity of \texttt{SelfTau} $\lambda_\delta$ across 4 continents (Table S2).}
 \label{tab:s2}
 \footnotesize
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{ccccc}
 \toprule
 $\lambda_\delta$ & 4-Cont LL & EA & Cov & VME \\
 \midrule
 """ + T["tbl_s2"] + r"""
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{minipage}\hfill
 \begin{minipage}{0.49\textwidth}
 \centering
-\caption{Sensitivity of \texttt{w\_prog\_ess} $\rho_{\min}$ (Table S3).}
+\caption[Sensitivity of w\_prog\_ess floor (Table S3)]{Sensitivity of \texttt{w\_prog\_ess} $\rho_{\min}$ (Table S3).}
 \label{tab:s3}
 \footnotesize
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{cccccc}
 \toprule
 $\rho_{\min}$ & 4C Cov & 4C VME & Width & Sal Miss & Sal Cov \\
 \midrule
 """ + T["tbl_s3"] + r"""
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{minipage}
 \end{table}
 
@@ -1531,13 +1544,13 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_6_fair_ml_sensitivity.png}
-    \caption{Fair unweighted machine learning comparison (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
+    \caption[Fair unweighted ML comparison and sensitivity plateaus (Round HBD)]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
     \label{fig:hinh6}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
 \label{tab:exp1_fair}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -1552,7 +1565,7 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
 
 \begin{table}[H]
 \centering
-\caption{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
 \label{tab:exp1_fair_wilc}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -1581,7 +1594,7 @@ Across all four target genera spanning three bacterial orders, \texttt{SelfCoreD
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_2_selfcore_decouple.png}
-    \caption{Effect of unsupervised \texttt{SelfCoreDecouple} on blind zero shot \textit{E.\ coli} transfer and scratch adaptation, achieving 225 out of 225 (100.0\%) core precision across 4 target genera and 3 orders.}
+    \caption[Effect of SelfCoreDecouple across 4 genera and 3 orders]{Effect of unsupervised \texttt{SelfCoreDecouple} on blind zero shot \textit{E.\ coli} transfer and scratch adaptation, achieving 225 out of 225 (100.0\%) core precision across 4 target genera and 3 orders.}
     \label{fig:hinh2}
 \end{figure}
 
@@ -1595,7 +1608,7 @@ Looking at the inner CV selections confirms why this works. On \textit{K.\ pneum
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_3_fewshot_curves.png}
-    \caption{Cross genus few shot learning curves ($n_{\text{lab}} \in \{0, 20, 50, 100, 200\}$) on \textit{E.\ coli} and \textit{K.\ pneumoniae}, showing smooth adaptation and zero negative transfer.}
+    \caption[Cross genus few shot learning curves on E. coli and K. pneumoniae]{Cross genus few shot learning curves ($n_{\text{lab}} \in \{0, 20, 50, 100, 200\}$) on \textit{E.\ coli} and \textit{K.\ pneumoniae}, showing smooth adaptation and zero negative transfer.}
     \label{fig:hinh3}
 \end{figure}
 
@@ -1660,14 +1673,14 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_5_ml_crossorder_temporal.png}
-    \caption{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
+    \caption[Cross order transfer, ML comparison, and temporal splits (Round HBC)]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
     \label{fig:hinh5}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_7_hbe_extensions.png}
-    \caption{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
+    \caption[Round HBE results: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
     \label{fig:hinh7}
 \end{figure}
 
@@ -1771,7 +1784,7 @@ Every major hypothesis in this project was locked in an immutable \texttt{PREREG
 \label{tab:app_rounds}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{llccp{6.8cm}}
+\begin{tabular}{llccL{6.8cm}}
 \toprule
 \textbf{Round} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
 \midrule

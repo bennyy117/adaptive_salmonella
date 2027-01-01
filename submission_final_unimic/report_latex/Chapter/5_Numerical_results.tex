@@ -158,7 +158,7 @@ Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out va
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{plot_loss_lbfgs.png}
-    \caption{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
+    \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
     \label{fig:loss_lbfgs}
 \end{figure}
 
@@ -167,13 +167,13 @@ To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{plot_sensitivity_plateaus.png}
-    \caption{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
+    \caption[Hyperparameter sensitivity plateaus from Round HBD]{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
     \label{fig:plateaus}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Sensitivity of \texttt{SelfCoreDecouple} across $(\tau_{\text{tight}}, p_{\text{core}})$ (Table S1): all 5 settings match to 4 decimal places.}
+\caption[Sensitivity of SelfCoreDecouple (Table S1)]{Sensitivity of \texttt{SelfCoreDecouple} across $(\tau_{\text{tight}}, p_{\text{core}})$ (Table S1): all 5 settings match to 4 decimal places.}
 \label{tab:s1}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -194,9 +194,10 @@ $\tau_{\text{tight}}$ & $p_{\text{core}}$ & Sal Core & EC Core & Sal Misses & Sa
 \centering
 \begin{minipage}{0.48\textwidth}
 \centering
-\caption{Sensitivity of \texttt{SelfTau} $\lambda_\delta$ across 4 continents (Table S2).}
+\caption[Sensitivity of SelfTau across 4 continents (Table S2)]{Sensitivity of \texttt{SelfTau} $\lambda_\delta$ across 4 continents (Table S2).}
 \label{tab:s2}
 \footnotesize
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{ccccc}
 \toprule
 $\lambda_\delta$ & 4-Cont LL & EA & Cov & VME \\
@@ -208,13 +209,14 @@ $\lambda_\delta$ & 4-Cont LL & EA & Cov & VME \\
 4.0 & -1.3482 & 67.02\% & 90.35\% & 6.65\% \\
 8.0 & -1.3424 & 66.93\% & 90.43\% & 6.10\% \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{minipage}\hfill
 \begin{minipage}{0.49\textwidth}
 \centering
-\caption{Sensitivity of \texttt{w\_prog\_ess} $\rho_{\min}$ (Table S3).}
+\caption[Sensitivity of w\_prog\_ess floor (Table S3)]{Sensitivity of \texttt{w\_prog\_ess} $\rho_{\min}$ (Table S3).}
 \label{tab:s3}
 \footnotesize
+\resizebox{\linewidth}{!}{%
 \begin{tabular}{cccccc}
 \toprule
 $\rho_{\min}$ & 4C Cov & 4C VME & Width & Sal Miss & Sal Cov \\
@@ -225,7 +227,7 @@ $\rho_{\min}$ & 4C Cov & 4C VME & Width & Sal Miss & Sal Cov \\
 0.25 & 90.58\% & 6.50\% & 5.09 & 46 & 91.40\% \\
 0.35 & 90.35\% & 6.94\% & 5.01 & 46 & 91.49\% \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 \end{minipage}
 \end{table}
 
@@ -275,13 +277,13 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_6_fair_ml_sensitivity.png}
-    \caption{Fair unweighted machine learning comparison (\texttt{class\_weight=None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
+    \caption[Fair unweighted ML comparison and sensitivity plateaus (Round HBD)]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
     \label{fig:hinh6}
 \end{figure}
 
 \begin{table}[H]
 \centering
-\caption{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
+\caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
 \label{tab:exp1_fair}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -317,7 +319,7 @@ Abau\_n100\_Fair & GBDT\_on\_ESM2\_HomGraph & -0.7668 & 2.09\% & 78.94\% & 0.931
 
 \begin{table}[H]
 \centering
-\caption{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
+\caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
 \label{tab:exp1_fair_wilc}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -357,7 +359,7 @@ Across all four target genera spanning three bacterial orders, \texttt{SelfCoreD
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_2_selfcore_decouple.png}
-    \caption{Effect of unsupervised \texttt{SelfCoreDecouple} on blind zero shot \textit{E.\ coli} transfer and scratch adaptation, achieving 225 out of 225 (100.0\%) core precision across 4 target genera and 3 orders.}
+    \caption[Effect of SelfCoreDecouple across 4 genera and 3 orders]{Effect of unsupervised \texttt{SelfCoreDecouple} on blind zero shot \textit{E.\ coli} transfer and scratch adaptation, achieving 225 out of 225 (100.0\%) core precision across 4 target genera and 3 orders.}
     \label{fig:hinh2}
 \end{figure}
 
@@ -371,7 +373,7 @@ Looking at the inner CV selections confirms why this works. On \textit{K.\ pneum
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_3_fewshot_curves.png}
-    \caption{Cross genus few shot learning curves ($n_{\text{lab}} \in \{0, 20, 50, 100, 200\}$) on \textit{E.\ coli} and \textit{K.\ pneumoniae}, showing smooth adaptation and zero negative transfer.}
+    \caption[Cross genus few shot learning curves on E. coli and K. pneumoniae]{Cross genus few shot learning curves ($n_{\text{lab}} \in \{0, 20, 50, 100, 200\}$) on \textit{E.\ coli} and \textit{K.\ pneumoniae}, showing smooth adaptation and zero negative transfer.}
     \label{fig:hinh3}
 \end{figure}
 
@@ -498,14 +500,14 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_5_ml_crossorder_temporal.png}
-    \caption{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
+    \caption[Cross order transfer, ML comparison, and temporal splits (Round HBC)]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
     \label{fig:hinh5}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\textwidth]{hinh_7_hbe_extensions.png}
-    \caption{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
+    \caption[Round HBE results: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
     \label{fig:hinh7}
 \end{figure}
 

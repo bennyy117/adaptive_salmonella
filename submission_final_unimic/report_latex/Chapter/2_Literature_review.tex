@@ -26,7 +26,7 @@ Computational methods for predicting \gls{AST} from \gls{WGS} data have develope
 \label{tab:lit_comparison}
 \footnotesize
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{p{2.7cm}p{2.6cm}p{2.4cm}p{2.4cm}p{2.6cm}p{2.4cm}}
+\begin{tabular}{L{2.7cm}L{3.5cm}L{2.5cm}L{2.4cm}L{2.6cm}L{2.6cm}}
 \toprule
 \textbf{Approach / Study} & \textbf{Input Features} & \textbf{Output Target} & \textbf{Unseen Gene Transfer} & \textbf{Uncertainty / Shift Control} & \textbf{Main Limitation} \\
 \midrule
@@ -38,7 +38,7 @@ Pan Genome ML (Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Hicks
 \addlinespace
 LLM + QSMOTEN (\gls{SARPLLM}, You et al.\ 2025 \cite{you2025sarpllm}) & $\chi^2$+CMIM genes + QSMOTEN + Qwen2/LoRA & Binary S/R (5 drugs, 1 serovar) & Not tested & None & Heavy GPU cost; selection leakage risk; no MIC \\
 \addlinespace
-\textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter/efflux ceiling (clearly bounded)} \\
+\textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter\slash efflux ceiling (clearly bounded)} \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -50,7 +50,7 @@ Tools such as \texttt{AMRFinderPlus} \cite{feldgarden2021amrfinderplus}, \texttt
 Nguyen et al.\ \cite{nguyen2019using} showed that XGBoost trained on 10-mer DNA counts from 5,278 \textit{Salmonella} genomes can predict \gls{MIC} within $\pm 1$ twofold dilution. Later studies by Moradigaravand et al.\ \cite{moradigaravand2018prediction}, Drouin et al.\ \cite{drouin2019interpretable}, and Hicks et al.\ \cite{hicks2019evaluation} confirmed that accessory genes carry strong resistance signals, while also uncovering three practical issues:
 \begin{itemize}[leftmargin=20pt]
     \item Treating censored lab results ($\leq 0.25$ or $> 32$ mg/L) as exact numbers introduces bias whenever hospitals use different test cards.
-    \item Standard binary tree ensembles (\gls{GBDT}, Random Forest, and \gls{MLP}) face a tough tradeoff between calibration and safety. Using \texttt{class\_weight="balanced"} distorts probabilities and harms log likelihood, while leaving weights off (\texttt{class\_weight=None}) leads to 41.7\% to 49.4\% \gls{VME} on imbalanced cohorts.
+    \item Standard binary tree ensembles (\gls{GBDT}, Random Forest, and \gls{MLP}) face a tough tradeoff between calibration and safety. Using \texttt{class\_weight=\allowbreak"balanced"} distorts probabilities and harms log likelihood, while leaving weights off (\texttt{class\_weight=\allowbreak None}) leads to 41.7\% to 49.4\% \gls{VME} on imbalanced cohorts.
     \item Discrete gene indicators and DNA $k$-mers cannot connect a new resistance family to a known one, resulting in 0 out of 5 unseen family transfers in \texttt{LOFO} tests.
 \end{itemize}
 
@@ -60,7 +60,7 @@ In 2025, You et al.\ \cite{you2025sarpllm} published \gls{SARPLLM} in \textit{En
 \section{Protein Language Models and Embedding Geometry}
 \label{sec:ch2_plm}
 
-Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook/esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
+Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook\slash esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
 
 A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Chemical models such as \texttt{ChemBERTa-2} \cite{ahmad2022chemberta2} provide parallel SMILES vectors ($d=384$) for antibiotics, useful for exploratory cross attention studies and future drug transfer.
 
