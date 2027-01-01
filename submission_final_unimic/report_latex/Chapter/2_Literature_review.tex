@@ -20,13 +20,13 @@ This four part biological picture directly explains our architecture design: \te
 
 Computational methods for predicting \gls{AST} from \gls{WGS} data have developed through four main stages, compared in Table~\ref{tab:lit_comparison}.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Comparison of major genomic \gls{AST} modeling approaches and \texttt{UniMIC-ESM2}.}
 \label{tab:lit_comparison}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{2.7cm}L{3.5cm}L{2.5cm}L{2.4cm}L{2.6cm}L{2.6cm}}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}L{2.3cm}L{3.2cm}L{1.95cm}L{1.95cm}L{2.35cm}L{2.15cm}@{}}
 \toprule
 \textbf{Approach / Study} & \textbf{Input Features} & \textbf{Output Target} & \textbf{Unseen Gene Transfer} & \textbf{Uncertainty / Shift Control} & \textbf{Main Limitation} \\
 \midrule
@@ -40,7 +40,7 @@ LLM + QSMOTEN (\gls{SARPLLM}, You et al.\ 2025 \cite{you2025sarpllm}) & $\chi^2$
 \addlinespace
 \textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter\slash efflux ceiling (clearly bounded)} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \subsection{Rule Based Catalogs}
@@ -62,7 +62,7 @@ In 2025, You et al.\ \cite{you2025sarpllm} published \gls{SARPLLM} in \textit{En
 
 Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook\slash esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
 
-A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Chemical models such as \texttt{ChemBERTa-2} \cite{ahmad2022chemberta2} provide parallel SMILES vectors ($d=384$) for antibiotics, useful for exploratory cross attention studies and future drug transfer.
+A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Pretrained chemical language models such as \texttt{ChemBERTa-2} can also supply SMILES vectors ($d=384$) for antibiotics in exploratory cross attention studies and future drug transfer.
 
 \section{Censored Ordinal Regression and Weighted Conformal Prediction}
 \label{sec:ch2_stats}
@@ -76,9 +76,9 @@ Because \gls{MIC} values lie on an ordered discrete grid $\mathcal{M}_d = \{0, 1
 where $\sigma(z) = (1 + e^{-z})^{-1}$ is the logistic sigmoid and $\eta_i = \mathbf{x}_i^\top \boldsymbol{\beta}$ is the linear score. Using smooth softplus increments keeps the cutpoints $\boldsymbol{\tau}$ strictly ordered while letting us keep every censored sample during training. However, when a hospital card leaves some dilution bins unobserved, standard maximum likelihood collapses those cutpoint gaps to zero. Our \texttt{SelfTau} penalty in Chapter~\ref{ch:method} directly fixes this issue.
 
 \subsection{Conformal Prediction Under Covariate Shift}
-Conformal prediction \cite{vovk2005algorithmic, angelopoulos2023conformal} wraps any statistical predictor to produce prediction sets with finite sample coverage $\geq 1 - \alpha$ under exchangeability, without assuming Gaussian errors. In hospital deployment across serovars or continents, exchangeability fails because of covariate shift: $P_{\text{test}}(X) \neq P_{\text{cal}}(X)$ while $P(Y \mid X)$ stays similar. Tibshirani et al.\ \cite{tibshirani2019conformal} showed that weighting each calibration score by the density ratio $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$ restores exact coverage.
+Conformal prediction \cite{angelopoulos2023conformal} wraps any statistical predictor to produce prediction sets with finite sample coverage $\geq 1 - \alpha$ under exchangeability, without assuming Gaussian errors. In hospital deployment across serovars or continents, exchangeability fails because of covariate shift: $P_{\text{test}}(X) \neq P_{\text{cal}}(X)$ while $P(Y \mid X)$ stays similar. Tibshirani et al.\ \cite{tibshirani2019conformal} showed that weighting each calibration score by the density ratio $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$ restores exact coverage.
 
-In high dimensional genomic data ($P > 100$ genes), direct density ratios often become extreme, giving almost all weight to a few isolates and shrinking the Kish Effective Sample Size \cite{kish1965survey}:
+In high dimensional genomic data ($P > 100$ genes), direct density ratios often become extreme, giving almost all weight to a few isolates and shrinking the Kish Effective Sample Size:
 \begin{equation}
 \label{eq:ch2_kish}
 \text{ESS}(\mathbf{w}) = \frac{\left(\sum_{i=1}^{n_{\text{cal}}} w_i\right)^2}{\sum_{i=1}^{n_{\text{cal}}} w_i^2}
@@ -88,7 +88,7 @@ toward 1, which causes noisy or infinite intervals. Our \texttt{w\_prog\_ess} me
 \section{Data Leakage and Reproducibility in Biomedical Machine Learning}
 \label{sec:ch2_leakage}
 
-Recent reviews by Kapoor and Narayanan \cite{kapoor2023leakage}, along with DOME-ML \cite{walsh2021dome}, TRIPOD+AI \cite{collins2024tripodai}, and practical leakage guides such as Ultralytics \cite{ultralytics2024leakage}, emphasize that data leakage is a major reason published models fail in real life. In bacterial genomics, seven leakage paths must be guarded against:
+Recent reviews by Kapoor and Narayanan \cite{kapoor2023leakage}, along with DOME-ML \cite{walsh2021dome} and TRIPOD+AI \cite{collins2024tripodai}, emphasize that data leakage is a major reason published models fail in real life. In bacterial genomics, seven leakage paths must be guarded against:
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Duplicate BioSamples:} The same bacterial isolate uploaded under two assembly IDs ends up in both training and test sets.
     \item \textbf{Clonal split leakage:} Randomly splitting one serovar or outbreak lets models memorize clonal backgrounds instead of true resistance genes \cite{earle2016identifying}.

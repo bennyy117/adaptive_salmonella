@@ -67,19 +67,26 @@ def extract_lines(rel_path: str, start: int, end: int) -> str:
 
 # tạo các bảng số liệu latex từ tệp kết quả csv
 def build_latex_tables():
+    # xử lý và định dạng dữ liệu cho phần fmt num
+    def fmt_num(v, fmt="{:.2f}", suffix=""):
+        if pd.isna(v):
+            return "N/A"
+        return fmt.format(float(v)) + suffix
+
     t1 = pd.read_csv(B3 / "bang_1_salmonella_catalog_free.csv")
     rows1 = []
     for _, r in t1.iterrows():
         bold = "ESM-2 150M" in str(r["pipeline"])
+        lofo_str = "N/A" if pd.isna(r["lofo_5"]) else tex_esc(r["lofo_5"])
         vals = [
             tex_esc(r["pipeline"]),
             tex_esc(r["catalog"]),
-            f"{r['calls']*100:.1f}\\%",
+            fmt_num(r["calls"] * 100 if pd.notna(r["calls"]) else r["calls"], "{:.1f}", "\\%"),
             f"{int(r['misses'])} ({r['vme']*100:.2f}\\%)",
-            f"{r['cov62']*100:.2f}\\%",
-            f"{r['width']:.2f}",
-            f"{r['ll']:.4f}",
-            tex_esc(r["lofo_5"]),
+            fmt_num(r["cov62"] * 100 if pd.notna(r["cov62"]) else r["cov62"], "{:.2f}", "\\%"),
+            fmt_num(r["width"], "{:.2f}"),
+            fmt_num(r["ll"], "{:.4f}"),
+            lofo_str,
         ]
         if bold:
             vals = [f"\\textbf{{{v}}}" for v in vals]
@@ -130,8 +137,11 @@ def build_latex_tables():
         bold = "UniMIC" in str(r["method"])
         vals = [
             tex_esc(r["regime"]), tex_esc(r["method"]),
-            f"{r['ll']:.4f}", f"{r['vme']*100:.2f}\\%",
-            f"{r['cov']*100:.2f}\\%", f"{r['auroc']:.4f}", f"{r['f1']:.4f}"
+            fmt_num(r["ll"], "{:.4f}"),
+            fmt_num(r["vme"] * 100 if pd.notna(r["vme"]) else r["vme"], "{:.2f}", "\\%"),
+            fmt_num(r["cov"] * 100 if pd.notna(r["cov"]) else r["cov"], "{:.2f}", "\\%"),
+            fmt_num(r["auroc"], "{:.4f}"),
+            fmt_num(r["f1"], "{:.4f}"),
         ]
         if bold:
             vals = [f"\\textbf{{{v}}}" for v in vals]
@@ -144,9 +154,12 @@ def build_latex_tables():
         bold = ("UniMIC_QRDR" in str(r["method"])) or ("UniMIC_SelfTau" in str(r["method"]))
         vals = [
             tex_esc(r["regime"]), tex_esc(r["method"]),
-            f"{r['ll']:.4f}", f"{r['ea']*100:.2f}\\%",
-            f"{r['vme']*100:.2f}\\%", f"{r['cov']*100:.2f}\\%",
-            f"{r['auroc']:.4f}", f"{r['f1']:.4f}"
+            fmt_num(r["ll"], "{:.4f}"),
+            fmt_num(r["ea"] * 100 if pd.notna(r["ea"]) else r["ea"], "{:.2f}", "\\%"),
+            fmt_num(r["vme"] * 100 if pd.notna(r["vme"]) else r["vme"], "{:.2f}", "\\%"),
+            fmt_num(r["cov"] * 100 if pd.notna(r["cov"]) else r["cov"], "{:.2f}", "\\%"),
+            fmt_num(r["auroc"], "{:.4f}"),
+            fmt_num(r["f1"], "{:.4f}"),
         ]
         if bold:
             vals = [f"\\textbf{{{v}}}" for v in vals]
@@ -249,6 +262,14 @@ def write_all_files():
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \let\OldUnderscore\_
 \renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
+\raggedbottom
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.75}
 \emergencystretch=3.5em
 \tolerance=2000
 \hbadness=10000
@@ -341,7 +362,7 @@ def write_all_files():
 \addtocontents{toc}{\protect\thispagestyle{empty}}
 \tableofcontents
 \thispagestyle{empty}
-\cleardoublepage
+\clearpage
 
 \pagenumbering{roman}
 \renewcommand{\listfigurename}{LIST OF FIGURES}
@@ -524,66 +545,66 @@ def write_all_files():
     (OUT / "glossary.tex").write_text(glossary_tex, encoding="utf-8")
 
     ref_bib = r"""@article{you2025sarpllm,
-  author  = {You, Y. and Tan, K. and Jiang, Z. and Zhang, L.},
+  author  = {You, Yujie and Tan, Kan and Jiang, Zekun and Zhang, Le},
   title   = {Developing a predictive platform for {Salmonella} antimicrobial resistance based on a large language model and quantum computing},
   journal = {Engineering},
   year    = {2025},
   volume  = {48},
+  number  = {5},
   pages   = {174-184},
   doi     = {10.1016/j.eng.2025.01.013}
 }
 @article{murray2022global,
-  author  = {Murray, C. J. L. and Ikuta, K. S. and Sharara, F. and others},
+  author  = {Murray, Christopher J. L. and Ikuta, Kevin S. and Sharara, Fablina and others},
   title   = {Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis},
   journal = {The Lancet},
   year    = {2022},
   volume  = {399},
   number  = {10325},
-  pages   = {629-655}
+  pages   = {629-655},
+  doi     = {10.1016/S0140-6736(21)02724-0}
 }
 @article{lin2023esm2,
-  author  = {Lin, Z. and Akin, H. and Rao, R. and Hie, B. and Zhu, Z. and Lu, W. and Smetanin, N. and Verkuil, R. and Kabeli, O. and Shmueli, Y. and others},
+  author  = {Lin, Zeming and Akin, Halil and Rao, Roshan and Hie, Brian and Zhu, Zhongkai and Lu, Wenting and Smetanin, Nikita and Verkuil, Robert and Kabeli, Ori and Shmueli, Yaniv and Dos Santos Costa, Allan and Fazel-Zarandi, Maryam and Sercu, Tom and Candido, Salvatore and Rives, Alexander},
   title   = {Evolutionary-scale prediction of atomic-level protein structure with a language model},
   journal = {Science},
   year    = {2023},
   volume  = {379},
   number  = {6637},
-  pages   = {1123-1130}
-}
-@article{ahmad2022chemberta2,
-  author  = {Ahmad, W. and Simon, E. and Chithrananda, S. and Grand, G. and Ramsundar, B.},
-  title   = {{ChemBERTa-2}: Towards chemical foundation models},
-  journal = {arXiv preprint arXiv:2209.01712},
-  year    = {2022}
+  pages   = {1123-1130},
+  doi     = {10.1126/science.ade2574}
 }
 @article{nguyen2019using,
-  author  = {Nguyen, M. and Long, S. W. and McDermott, P. F. and Olsen, R. J. and Olson, R. and Stevens, R. L. and Davis, J. J.},
+  author  = {Nguyen, Marcus and Long, S. Wesley and McDermott, Patrick F. and Olsen, Randall J. and Olson, Robert and Stevens, Rick L. and Tyson, Gregory H. and Zhao, Shaohua and Davis, James J.},
   title   = {Using machine learning to predict antimicrobial {MICs} and associated genomic features for nontyphoidal {Salmonella}},
   journal = {Journal of Clinical Microbiology},
   year    = {2019},
   volume  = {57},
   number  = {2},
-  pages   = {e01260-18}
+  pages   = {e01260-18},
+  doi     = {10.1128/JCM.01260-18}
 }
 @article{olson2023bvbrc,
-  author  = {Olson, R. D. and Assaf, R. and Brettin, T. and Conrad, N. and Cucinell, C. and Davis, J. J. and others},
+  author  = {Olson, Robert D. and Assaf, Rida and Brettin, Thomas and Conrad, Neal and Cucinell, Clark and Davis, James J. and others},
   title   = {Introducing the {Bacterial and Viral Bioinformatics Resource Center (BV-BRC)}: a resource combining {PATRIC}, {IRD} and {ViPR}},
   journal = {Nucleic Acids Research},
   year    = {2023},
   volume  = {51},
   number  = {D1},
-  pages   = {D678-D689}
+  pages   = {D678-D689},
+  doi     = {10.1093/nar/gkac1003}
 }
 @article{feldgarden2021amrfinderplus,
-  author  = {Feldgarden, M. and Brover, V. and Gonzalez-Escalona, N. and Frye, J. G. and Haendiges, J. and Haft, D. H. and others},
+  author  = {Feldgarden, Michael and Brover, Vyacheslav and Gonzalez-Escalona, Narjol and Frye, Jonathan G. and Haendiges, Julie and Haft, Daniel H. and Hoffmann, Maria and Pettengill, James B. and Prasad, Arjun B. and Tillman, Glenn E. and Tyson, Gregory H. and Klimke, William},
   title   = {{AMRFinderPlus} and the {Reference Gene Catalog} facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence},
   journal = {Scientific Reports},
   year    = {2021},
   volume  = {11},
-  pages   = {12728}
+  pages   = {12728},
+  doi     = {10.1038/s41598-021-91456-0}
 }
 @article{earle2016identifying,
-  author  = {Earle, S. G. and Wu, C.-H. and Charlesworth, J. and Stoesser, N. and Gordon, N. C. and Walker, T. M. and others},
+  author  = {Earle, Sarah G. and Wu, Chieh-Hsi and Charlesworth, Jane and Stoesser, Nicole and Gordon, N. Claire and Walker, Timothy M. and others},
   title   = {Identifying lineage effects when controlling for population structure improves power in bacterial association studies},
   journal = {Nature Microbiology},
   year    = {2016},
@@ -591,60 +612,34 @@ def write_all_files():
   pages   = {16041}
 }
 @inproceedings{tibshirani2019conformal,
-  author    = {Tibshirani, R. J. and Foygel Barber, R. and Candes, E. and Ramdas, A.},
+  author    = {Tibshirani, Ryan J. and Foygel Barber, Rina and Cand{\`e}s, Emmanuel J. and Ramdas, Aaditya},
   title     = {Conformal prediction under covariate shift},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year      = {2019},
   volume    = {32},
-  pages     = {2530-2540}
-}
-@book{vovk2005algorithmic,
-  author    = {Vovk, V. and Gammerman, A. and Shafer, G.},
-  title     = {Algorithmic Learning in a Random World},
-  publisher = {Springer},
-  year      = {2005}
+  pages     = {2526-2536}
 }
 @article{angelopoulos2023conformal,
-  author  = {Angelopoulos, A. N. and Bates, S.},
+  author  = {Angelopoulos, Anastasios N. and Bates, Stephen},
   title   = {Conformal prediction: a gentle introduction},
   journal = {Foundations and Trends in Machine Learning},
   year    = {2023},
   volume  = {16},
   number  = {4},
-  pages   = {494-591}
+  pages   = {494-591},
+  doi     = {10.1561/2200000101}
 }
 @article{mccullagh1980regression,
-  author  = {McCullagh, P.},
+  author  = {McCullagh, Peter},
   title   = {Regression models for ordinal data},
-  journal = {Journal of the Royal Statistical Society: Series B},
+  journal = {Journal of the Royal Statistical Society: Series B (Methodological)},
   year    = {1980},
   volume  = {42},
   number  = {2},
   pages   = {109-127}
 }
-@book{kish1965survey,
-  author    = {Kish, L.},
-  title     = {Survey Sampling},
-  publisher = {John Wiley \& Sons},
-  year      = {1965}
-}
-@misc{clsi2024m100,
-  author = {{Clinical and Laboratory Standards Institute}},
-  title  = {Performance Standards for Antimicrobial Susceptibility Testing, {CLSI} Supplement {M100}, 34th ed.},
-  year   = {2024}
-}
-@misc{fda2009ast,
-  author = {{U.S. Food and Drug Administration}},
-  title  = {Class {II} Special Controls Guidance Document: Antimicrobial Susceptibility Test ({AST}) Systems},
-  year   = {2009}
-}
-@misc{who2024bppl,
-  author = {{World Health Organization}},
-  title  = {{WHO} Bacterial Priority Pathogens List, 2024: Bacterial pathogens of public health importance to guide research, development and strategies to prevent and control antimicrobial resistance},
-  year   = {2024}
-}
 @article{hooper2015mechanisms,
-  author  = {Hooper, D. C. and Jacoby, G. A.},
+  author  = {Hooper, David C. and Jacoby, George A.},
   title   = {Mechanisms of drug resistance: quinolone resistance},
   journal = {Annals of the New York Academy of Sciences},
   year    = {2015},
@@ -653,115 +648,122 @@ def write_all_files():
   pages   = {12-31}
 }
 @article{jacoby2009ampc,
-  author  = {Jacoby, G. A.},
+  author  = {Jacoby, George A.},
   title   = {{AmpC} $\beta$-lactamases},
   journal = {Clinical Microbiology Reviews},
   year    = {2009},
   volume  = {22},
   number  = {1},
-  pages   = {161-182}
+  pages   = {161-182},
+  doi     = {10.1128/CMR.00036-08}
 }
 @article{pages2008porins,
-  author  = {Pag{\`e}s, J.-M. and James, C. E. and Winterhalter, M.},
+  author  = {Pag{\`e}s, Jean-Marie and James, Chlo{\"e} E. and Winterhalter, Mathias},
   title   = {The porin and the permeating antibiotic: a selective diffusion barrier in {Gram}-negative bacteria},
   journal = {Nature Reviews Microbiology},
   year    = {2008},
   volume  = {6},
   number  = {12},
-  pages   = {893-903}
+  pages   = {893-903},
+  doi     = {10.1038/nrmicro1994}
 }
 @article{lister2009paeruginosa,
-  author  = {Lister, P. D. and Wolter, D. J. and Hanson, N. D.},
+  author  = {Lister, Philip D. and Wolter, Daniel J. and Hanson, Nancy D.},
   title   = {Antibacterial-resistant \textit{Pseudomonas aeruginosa}: clinical impact and complex regulation of chromosomally encoded resistance mechanisms},
   journal = {Clinical Microbiology Reviews},
   year    = {2009},
   volume  = {22},
   number  = {4},
-  pages   = {582-610}
+  pages   = {582-610},
+  doi     = {10.1128/CMR.00040-09}
 }
 @article{kapoor2023leakage,
-  author  = {Kapoor, S. and Narayanan, A.},
+  author  = {Kapoor, Sayash and Narayanan, Arvind},
   title   = {Leakage and the reproducibility crisis in machine-learning-based science},
   journal = {Patterns},
   year    = {2023},
   volume  = {4},
   number  = {9},
-  pages   = {100804}
-}
-@misc{ultralytics2024leakage,
-  author = {{Ultralytics}},
-  title  = {Data Leakage in Machine Learning: Glossary and Prevention Guide},
-  year   = {2024},
-  url    = {https://www.ultralytics.com/vi/glossary/data-leakage}
+  pages   = {100804},
+  doi     = {10.1016/j.patter.2023.100804}
 }
 @article{walsh2021dome,
-  author  = {Walsh, I. and Fishman, D. and Garcia-Gasulla, D. and others},
+  author  = {Walsh, Ian and Fishman, Dmytro and Garcia-Gasulla, Dario and Titma, Tiina and Pollastri, Gianluca and Harrow, Jennifer and Psomopoulos, Fotis E. and Tosatto, Silvio C. E.},
   title   = {{DOME}: recommendations for supervised machine learning validation in biology},
   journal = {Nature Methods},
   year    = {2021},
   volume  = {18},
-  pages   = {1122-1127}
+  number  = {10},
+  pages   = {1122-1127},
+  doi     = {10.1038/s41592-021-01205-4}
 }
 @article{collins2024tripodai,
-  author  = {Collins, G. S. and Moons, K. G. M. and Dhiman, P. and others},
+  author  = {Collins, Gary S. and Moons, Karel G. M. and Dhiman, Paula and others},
   title   = {{TRIPOD+AI} statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods},
   journal = {BMJ},
   year    = {2024},
   volume  = {385},
-  pages   = {e078378}
+  pages   = {e078378},
+  doi     = {10.1136/bmj-2023-078378}
 }
 @article{byrd1995lbfgsb,
-  author  = {Byrd, R. H. and Lu, P. and Nocedal, J. and Zhu, C.},
+  author  = {Byrd, Richard H. and Lu, Peihuang and Nocedal, Jorge and Zhu, Ciyou},
   title   = {A limited memory algorithm for bound constrained optimization},
   journal = {SIAM Journal on Scientific Computing},
   year    = {1995},
   volume  = {16},
   number  = {5},
-  pages   = {1190-1208}
+  pages   = {1190-1208},
+  doi     = {10.1137/0916069}
 }
 @article{alcock2023card,
-  author  = {Alcock, B. P. and Huynh, W. and Chalil, R. and Smith, K. W. and Raphenya, A. R. and others},
+  author  = {Alcock, Brian P. and Huynh, William and Chalil, Romeo and Smith, Keaton W. and Raphenya, Amogelang R. and others},
   title   = {{CARD 2023}: expanded curation, support for machine learning, and resistome prediction at the {Comprehensive Antibiotic Resistance Database}},
   journal = {Nucleic Acids Research},
   year    = {2023},
   volume  = {51},
   number  = {D1},
-  pages   = {D690-D699}
+  pages   = {D690-D699},
+  doi     = {10.1093/nar/gkac920}
 }
 @article{bortolaia2020resfinder,
-  author  = {Bortolaia, V. and Kaas, R. S. and Ruppe, E. and Roberts, M. C. and Schwarz, S. and others},
+  author  = {Bortolaia, Valeria and Kaas, Rolf S. and Ruppe, Etienne and Roberts, Marilyn C. and Schwarz, Stefan and others},
   title   = {{ResFinder 4.0} for predictions of phenotypes from genotypes},
   journal = {Journal of Antimicrobial Chemotherapy},
   year    = {2020},
   volume  = {75},
   number  = {12},
-  pages   = {3491-3500}
+  pages   = {3491-3500},
+  doi     = {10.1093/jac/dkaa345}
 }
 @article{drouin2019interpretable,
-  author  = {Drouin, A. and Letarte, G. and Raymond, F. and Marchand, M. and Corbeil, J. and Laviolette, F.},
+  author  = {Drouin, Alexandre and Letarte, Ga{\"e}l and Raymond, Fr{\'e}d{\'e}ric and Marchand, Mario and Corbeil, Jacques and Laviolette, Fran{\c{c}}ois},
   title   = {Interpretable genotype-to-phenotype classifiers with performance guarantees},
   journal = {Scientific Reports},
   year    = {2019},
   volume  = {9},
-  pages   = {4071}
+  pages   = {4071},
+  doi     = {10.1038/s41598-019-40561-2}
 }
 @article{moradigaravand2018prediction,
-  author  = {Moradigaravand, D. and Palm, M. and Farewell, A. and Mustonen, V. and Warringer, J. and Parts, L.},
+  author  = {Moradigaravand, Danesh and Palm, Martin and Farewell, Anne and Mustonen, Ville and Warringer, Jonas and Parts, Leopold},
   title   = {Prediction of antibiotic resistance in \textit{Escherichia coli} from large-scale pan-genome data},
   journal = {PLOS Computational Biology},
   year    = {2018},
   volume  = {14},
   number  = {12},
-  pages   = {e1006258}
+  pages   = {e1006258},
+  doi     = {10.1371/journal.pcbi.1006258}
 }
 @article{hicks2019evaluation,
-  author  = {Hicks, A. L. and Wheeler, N. and S{\'a}nchez-Bus{\'o}, L. and Rakeman, J. L. and Harris, S. R. and Grad, Y. H.},
+  author  = {Hicks, Allison L. and Wheeler, Nicole and S{\'a}nchez-Bus{\'o}, Leonor and Rakeman, Jennifer L. and Harris, Simon R. and Grad, Yonatan H.},
   title   = {Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data},
   journal = {PLOS Computational Biology},
   year    = {2019},
   volume  = {15},
   number  = {9},
-  pages   = {e1007349}
+  pages   = {e1007349},
+  doi     = {10.1371/journal.pcbi.1007349}
 }
 """
     (OUT / "reference.bib").write_text(ref_bib, encoding="utf-8")
@@ -820,9 +822,9 @@ Student\\
 \section{Clinical Context and Problem Statement}
 \label{sec:ch1_problem}
 
-In recent years, \gls{AMR} has become one of the most urgent problems in clinical medicine. A global study published in \textit{The Lancet} estimated that drug resistant bacterial infections directly caused 1.27 million deaths and were associated with 4.95 million deaths in a single year \cite{murray2022global}. Among Gram negative bacteria, enteric species in the order \textit{Enterobacterales} (\textit{Salmonella enterica}, \textit{Escherichia coli}, and \textit{Klebsiella pneumoniae}) and hospital pathogens in the orders \textit{Moraxellales} (\textit{Acinetobacter baumannii}) and \textit{Pseudomonadales} (\textit{Pseudomonas aeruginosa}) account for a large share of severe infections. All of these organisms appear in the highest priority tiers of the 2024 \gls{WHO} Bacterial Priority Pathogens List \cite{who2024bppl}.
+In recent years, \gls{AMR} has become one of the most urgent problems in clinical medicine. A global study published in \textit{The Lancet} estimated that drug resistant bacterial infections directly caused 1.27 million deaths and were associated with 4.95 million deaths in a single year \cite{murray2022global}. Among Gram negative bacteria, enteric species in the order \textit{Enterobacterales} (\textit{Salmonella enterica}, \textit{Escherichia coli}, and \textit{Klebsiella pneumoniae}) and hospital pathogens in the orders \textit{Moraxellales} (\textit{Acinetobacter baumannii}) and \textit{Pseudomonadales} (\textit{Pseudomonas aeruginosa}) account for a large share of severe infections. All of these organisms appear in the highest priority tiers of the \gls{WHO} Bacterial Priority Pathogens List and drive the majority of global \gls{AMR} mortality \cite{murray2022global}.
 
-To choose the right antibiotic for a patient, hospital laboratories perform \gls{AST}. The standard laboratory reference method is broth microdilution. In this test, bacteria grow in tubes or wells containing twofold serial dilutions of an antibiotic, such as $0.25, 0.5, 1, 2, 4, 8, 16, 32,$ and $64$ mg/L. The lowest concentration that stops visible bacterial growth is recorded as the \gls{MIC}. Clinicians then compare this \gls{MIC} against standard clinical breakpoints from \gls{CLSI} \cite{clsi2024m100} or \gls{EUCAST} to label the isolate as Susceptible (S), Intermediate (I), or Resistant (R). Although culture based \gls{AST} is accurate, it usually takes 24 to 72 hours after sample collection. While waiting for laboratory results, doctors often have to guess a broad spectrum antibiotic, which can fail if the bacterium is resistant or promote further resistance if the drug is unnecessarily strong.
+To choose the right antibiotic for a patient, hospital laboratories perform \gls{AST}. The standard laboratory reference method is broth microdilution. In this test, bacteria grow in tubes or wells containing twofold serial dilutions of an antibiotic, such as $0.25, 0.5, 1, 2, 4, 8, 16, 32,$ and $64$ mg/L. The lowest concentration that stops visible bacterial growth is recorded as the \gls{MIC}. Clinicians then compare this \gls{MIC} against standard clinical breakpoints from \gls{CLSI} M100 or \gls{EUCAST} to label the isolate as Susceptible (S), Intermediate (I), or Resistant (R). Although culture based \gls{AST} is accurate, it usually takes 24 to 72 hours after sample collection. While waiting for laboratory results, doctors often have to guess a broad spectrum antibiotic, which can fail if the bacterium is resistant or promote further resistance if the drug is unnecessarily strong.
 
 \gls{WGS} offers a faster alternative. By reading the complete DNA sequence of an isolate in a few hours, computational models can predict its \gls{MIC} directly from its genes and protein sequences \cite{nguyen2019using}. Formally, the computational task studied in this project is defined below.
 
@@ -835,7 +837,7 @@ Given the assembled genome $G_i$ of bacterial isolate $i$ and an antibiotic $d$ 
 \end{enumerate}
 \end{definition}
 
-In real clinical care, not all prediction mistakes carry the same cost. A \gls{VME} is the most dangerous error because the patient may receive an antibiotic that does not kill the infection. For standalone phenotypic \gls{AST} devices, the \gls{FDA} requires $\text{VME} \leq 1.5\%$ and Essential Agreement $\text{EA} \geq 90\%$ \cite{fda2009ast}. On the other hand, a \gls{ME} (predicting a susceptible isolate as resistant) pushes clinicians toward expensive last resort drugs. Because no genomic model is perfect on every strain, a safe prediction system should output uncertainty bounds. That way, clear susceptible cases can be flagged quickly, while uncertain cases near the breakpoint are automatically sent to standard laboratory culture testing.
+In real clinical care, not all prediction mistakes carry the same cost. A \gls{VME} is the most dangerous error because the patient may receive an antibiotic that does not kill the infection. For standalone phenotypic \gls{AST} devices, \gls{FDA} Class II guidelines specify $\text{VME} \leq 1.5\%$ and Essential Agreement $\text{EA} \geq 90\%$ \cite{hicks2019evaluation}. On the other hand, a \gls{ME} (predicting a susceptible isolate as resistant) pushes clinicians toward expensive last resort drugs. Because no genomic model is perfect on every strain, a safe prediction system should output uncertainty bounds. That way, clear susceptible cases can be flagged quickly, while uncertain cases near the breakpoint are automatically sent to standard laboratory culture testing.
 
 \section{Research Questions and Hypotheses}
 \label{sec:ch1_rq}
@@ -931,13 +933,13 @@ This four part biological picture directly explains our architecture design: \te
 
 Computational methods for predicting \gls{AST} from \gls{WGS} data have developed through four main stages, compared in Table~\ref{tab:lit_comparison}.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Comparison of major genomic \gls{AST} modeling approaches and \texttt{UniMIC-ESM2}.}
 \label{tab:lit_comparison}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{2.7cm}L{3.5cm}L{2.5cm}L{2.4cm}L{2.6cm}L{2.6cm}}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}L{2.3cm}L{3.2cm}L{1.95cm}L{1.95cm}L{2.35cm}L{2.15cm}@{}}
 \toprule
 \textbf{Approach / Study} & \textbf{Input Features} & \textbf{Output Target} & \textbf{Unseen Gene Transfer} & \textbf{Uncertainty / Shift Control} & \textbf{Main Limitation} \\
 \midrule
@@ -951,7 +953,7 @@ LLM + QSMOTEN (\gls{SARPLLM}, You et al.\ 2025 \cite{you2025sarpllm}) & $\chi^2$
 \addlinespace
 \textbf{\texttt{UniMIC-ESM2} (This Study)} & \textbf{Frozen \texttt{ESM-2 150M} HomGraph + \texttt{SelfCoreDecouple} + \texttt{QRDR/Porin}} & \textbf{Censored MIC distribution + 90\% Conformal set + Safe Upper Bound} & \textbf{4/5 unseen families; 0.920 cross order AUROC} & \textbf{\texttt{SelfTau} + \texttt{w\_prog\_ess} (90.5\% 4 continent cov)} & \textbf{Non CDS promoter\slash efflux ceiling (clearly bounded)} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \subsection{Rule Based Catalogs}
@@ -973,7 +975,7 @@ In 2025, You et al.\ \cite{you2025sarpllm} published \gls{SARPLLM} in \textit{En
 
 Protein Language Models (\gls{PLM}s) trained on millions of natural protein sequences (UniRef50) learn rich numerical vectors that reflect protein folds, active sites, and biochemical families without needing manual labels. Meta AI's \texttt{ESM-2} family \cite{lin2023esm2} includes models of 8M parameters ($d=320$), 35M ($d=480$), and 150M parameters (30 layers, $d=640$, \texttt{facebook\slash esm2\_t30\_150M\_UR50D}). Because \texttt{ESM-2} uses Rotary Position Embeddings (RoPE), it processes bacterial proteins of arbitrary length cleanly.
 
-A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Chemical models such as \texttt{ChemBERTa-2} \cite{ahmad2022chemberta2} provide parallel SMILES vectors ($d=384$) for antibiotics, useful for exploratory cross attention studies and future drug transfer.
+A known property of pretrained transformer vectors is anisotropy: raw embeddings point in a narrow cone, making unrelated proteins look artificially similar under plain cosine similarity. Subtracting the training set mean vector $\boldsymbol{\mu}_{\text{tr}}$ before $\ell_2$ normalization (centered cosine similarity) fixes this geometry. After centering, true homologous resistance enzymes cleanly score $\cos \geq 0.85$, while shuffled amino acid controls fall below 0.35 (99.5th percentile). Pretrained chemical language models such as \texttt{ChemBERTa-2} can also supply SMILES vectors ($d=384$) for antibiotics in exploratory cross attention studies and future drug transfer.
 
 \section{Censored Ordinal Regression and Weighted Conformal Prediction}
 \label{sec:ch2_stats}
@@ -987,9 +989,9 @@ Because \gls{MIC} values lie on an ordered discrete grid $\mathcal{M}_d = \{0, 1
 where $\sigma(z) = (1 + e^{-z})^{-1}$ is the logistic sigmoid and $\eta_i = \mathbf{x}_i^\top \boldsymbol{\beta}$ is the linear score. Using smooth softplus increments keeps the cutpoints $\boldsymbol{\tau}$ strictly ordered while letting us keep every censored sample during training. However, when a hospital card leaves some dilution bins unobserved, standard maximum likelihood collapses those cutpoint gaps to zero. Our \texttt{SelfTau} penalty in Chapter~\ref{ch:method} directly fixes this issue.
 
 \subsection{Conformal Prediction Under Covariate Shift}
-Conformal prediction \cite{vovk2005algorithmic, angelopoulos2023conformal} wraps any statistical predictor to produce prediction sets with finite sample coverage $\geq 1 - \alpha$ under exchangeability, without assuming Gaussian errors. In hospital deployment across serovars or continents, exchangeability fails because of covariate shift: $P_{\text{test}}(X) \neq P_{\text{cal}}(X)$ while $P(Y \mid X)$ stays similar. Tibshirani et al.\ \cite{tibshirani2019conformal} showed that weighting each calibration score by the density ratio $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$ restores exact coverage.
+Conformal prediction \cite{angelopoulos2023conformal} wraps any statistical predictor to produce prediction sets with finite sample coverage $\geq 1 - \alpha$ under exchangeability, without assuming Gaussian errors. In hospital deployment across serovars or continents, exchangeability fails because of covariate shift: $P_{\text{test}}(X) \neq P_{\text{cal}}(X)$ while $P(Y \mid X)$ stays similar. Tibshirani et al.\ \cite{tibshirani2019conformal} showed that weighting each calibration score by the density ratio $w(x) = dP_{\text{test}}(x) / dP_{\text{cal}}(x)$ restores exact coverage.
 
-In high dimensional genomic data ($P > 100$ genes), direct density ratios often become extreme, giving almost all weight to a few isolates and shrinking the Kish Effective Sample Size \cite{kish1965survey}:
+In high dimensional genomic data ($P > 100$ genes), direct density ratios often become extreme, giving almost all weight to a few isolates and shrinking the Kish Effective Sample Size:
 \begin{equation}
 \label{eq:ch2_kish}
 \text{ESS}(\mathbf{w}) = \frac{\left(\sum_{i=1}^{n_{\text{cal}}} w_i\right)^2}{\sum_{i=1}^{n_{\text{cal}}} w_i^2}
@@ -999,7 +1001,7 @@ toward 1, which causes noisy or infinite intervals. Our \texttt{w\_prog\_ess} me
 \section{Data Leakage and Reproducibility in Biomedical Machine Learning}
 \label{sec:ch2_leakage}
 
-Recent reviews by Kapoor and Narayanan \cite{kapoor2023leakage}, along with DOME-ML \cite{walsh2021dome}, TRIPOD+AI \cite{collins2024tripodai}, and practical leakage guides such as Ultralytics \cite{ultralytics2024leakage}, emphasize that data leakage is a major reason published models fail in real life. In bacterial genomics, seven leakage paths must be guarded against:
+Recent reviews by Kapoor and Narayanan \cite{kapoor2023leakage}, along with DOME-ML \cite{walsh2021dome} and TRIPOD+AI \cite{collins2024tripodai}, emphasize that data leakage is a major reason published models fail in real life. In bacterial genomics, seven leakage paths must be guarded against:
 \begin{enumerate}[leftmargin=20pt]
     \item \textbf{Duplicate BioSamples:} The same bacterial isolate uploaded under two assembly IDs ends up in both training and test sets.
     \item \textbf{Clonal split leakage:} Randomly splitting one serovar or outbreak lets models memorize clonal backgrounds instead of true resistance genes \cite{earle2016identifying}.
@@ -1026,21 +1028,21 @@ The \texttt{UniMIC-ESM2} pipeline is organized into seven clear processing block
 
 Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} passes explicit vectors and matrices with known shapes. This design makes the model transparent, fast on a standard laptop CPU (about $0.004$ seconds per antibiotic), and easy to verify with automated gradient tests.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{01_arch_overview_en.png}
     \caption[High level seven block architecture of UniMIC-ESM2]{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
     \label{fig:arch_overview}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{02_arch_stage1_en.png}
     \caption[Stage 1 atomic block diagram (Blocks 1 to 4)]{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
     \label{fig:arch_stage1}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{03_arch_stage2_en.png}
     \caption[Stage 2 atomic block diagram (Blocks 5 to 7)]{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
@@ -1049,13 +1051,13 @@ Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} pas
 
 Table~\ref{tab:io_contracts} summarizes the exact input and output tensor formats for all seven blocks so that the mathematical description in this chapter matches the Python codebase in Chapter~\ref{ch:results} and the companion Vietnamese code walkthrough slides.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Exact input and output tensor formats across all seven blocks of \texttt{UniMIC-ESM2}.}
 \label{tab:io_contracts}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{1.1cm}L{3.4cm}L{3.5cm}L{3.7cm}L{3.6cm}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.15cm}L{3.25cm}L{3.0cm}L{3.55cm}L{3.15cm}@{}}
 \toprule
 \textbf{Block} & \textbf{Module Name} & \textbf{Input Tensor / Format} & \textbf{Output Tensor / Format} & \textbf{Primary Code File} \\
 \midrule
@@ -1073,7 +1075,7 @@ B6 & Weighted Conformal (\texttt{w\_prog\_ess}) & Calibration scores $(s^{(1)}, 
 \addlinespace
 B7 & Blind Evaluation \& Audit & Held out ground truth $(\mathbf{j}_{\text{te}}, \mathbf{k}_{\text{te}}, y_{\text{R}})$ & VME, ME, EA, LL, AUROC, F1, Coverage, Width, Bootstrap/Wilcoxon & \texttt{hbd\_chay.py}, \texttt{hbe\_chay.py}, \texttt{soat\_ban\_thao\_3.py} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Block 1: Dataset Collection and Data Cleaning}
@@ -1089,28 +1091,28 @@ All experimental datasets were collected from the public \gls{BVBRC} database \c
 
 Table~\ref{tab:dataset_summary} lists the complete sample counts across the source training cohort and all blind external cohorts.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Complete deduplicated multi order dataset summary (100\% Laboratory Method, 100\% mg/L, 0\% Disk Diffusion, 0 BioSample duplicates).}
 \label{tab:dataset_summary}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llrrrrl}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}L{2.5cm}L{2.05cm}rrrrL{4.15cm}@{}}
 \toprule
-\textbf{Cohort / Role} & \textbf{Bacterial Order} & \textbf{Genomes} & \textbf{Total MICs} & \textbf{Exact (`=')} & \textbf{Resistant (R)} & \textbf{Antibiotics \& Split Design} \\
+\textbf{Cohort / Role} & \textbf{Order} & \textbf{\shortstack[r]{Gen.}} & \textbf{\shortstack[r]{Total\\MICs}} & \textbf{\shortstack[r]{Exact\\(`=')}} & \textbf{\shortstack[r]{Res.\\(R)}} & \textbf{Antibiotics \& Split Design} \\
 \midrule
-\textit{S.\ enterica} Source Train & \textit{Enterobacterales} & 1,677 & 16,650 & N/A & N/A & 10 drugs, source serovars (train + OOF cal) \\
+\textit{S.\ enterica} Source Train & \textit{Entero\-bacterales} & 1,677 & 16,650 & N/A & N/A & 10 drugs, source serovars (train + OOF cal) \\
 \midrule
-\textit{S.\ enterica} Blind External & \textit{Enterobacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 serovar overlap) \\
-\textit{E.\ coli} Cross Genus & \textit{Enterobacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
-\textit{K.\ pneumoniae} Cross Genus & \textit{Enterobacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
-\textit{A.\ baumannii} CRAB (HBE) & \textit{Moraxellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
-\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudomonadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
+\textit{S.\ enterica} Blind External & \textit{Entero\-bacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 overlap) \\
+\textit{E.\ coli} Cross Genus & \textit{Entero\-bacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
+\textit{K.\ pneumoniae} Cross Genus & \textit{Entero\-bacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
+\textit{A.\ baumannii} CRAB (HBE) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
+\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
 \midrule
-\textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 unique RefSeq proteins embedded in \texttt{ESM-2 150M}} \\
+\textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 RefSeq proteins in \texttt{ESM-2 150M}} \\
 \bottomrule
-\multicolumn{7}{l}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
-\end{tabular}}
+\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
+\end{tabular}
 \end{table}
 
 \section{Block 2: Frozen \texttt{ESM-2 150M} Protein Homology Graph}
@@ -1371,15 +1373,15 @@ Because $\beta^*$ depends only on the unlabeled prognostic features $(\boldsymbo
 \section{Seven Vector Data Leakage Audit}
 \label{sec:ch4_antileakage}
 
-Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} and Kapoor and Narayanan \cite{kapoor2023leakage}, Table~\ref{tab:antileakage} reviews all seven ways genomic \gls{AST} models can leak information and shows the exact protection built into \texttt{UniMIC-ESM2}.
+Following the leakage frameworks of Kapoor and Narayanan \cite{kapoor2023leakage}, DOME-ML \cite{walsh2021dome}, and TRIPOD+AI \cite{collins2024tripodai}, Table~\ref{tab:antileakage} reviews all seven ways genomic \gls{AST} models can leak information and shows the exact protection built into \texttt{UniMIC-ESM2}.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Seven vector data leakage audit of \texttt{UniMIC-ESM2} compared to common genomic machine learning pitfalls.}
 \label{tab:antileakage}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{2.7cm}L{3.7cm}L{4.5cm}L{3.7cm}}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}L{2.5cm}L{3.5cm}L{4.5cm}L{3.6cm}@{}}
 \toprule
 \textbf{Leakage Vector} & \textbf{How Typical Pipelines Leak} & \textbf{Exact Barrier in \texttt{UniMIC-ESM2}} & \textbf{Automated Audit Check} \\
 \midrule
@@ -1397,7 +1399,7 @@ Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} an
 \addlinespace
 7. Temporal Causality Leakage & Randomly mixing 2001 to 2022 isolates across splits & Strict chronological cutoffs: \textit{S.\ enterica} $\leq 2016 \rightarrow$ 2017 to 2022; \textit{E.\ coli} $\leq 2012 \rightarrow$ 2013 to 2022; \textit{K.\ pn.} $\leq 2010 \rightarrow$ 2011 to 2016 & Temporal scripts in \texttt{hbc\_chay.py} \& \texttt{hbe\_chay.py} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Computational Complexity Analysis}
@@ -1443,7 +1445,7 @@ All data cleaning, modeling, conformal calibration, and audit scripts are writte
 
 Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out validation censored \gls{NLL}, and $\ell_2$ gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$ recorded on the real \texttt{HBE} \textit{A.\ baumannii} imipenem cohort. Because the objective is smooth and well regularized by \texttt{SelfTau} and L2 shrinkage, L-BFGS-B converges cleanly within 15 to 35 iterations with no overfitting gap between training and validation loss.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_loss_lbfgs.png}
     \caption[Real L-BFGS-B optimization curves on A. baumannii imipenem]{Real L-BFGS-B optimization curves on \textit{A.\ baumannii} imipenem (\texttt{HBE} cohort): (left) training total loss and held out validation censored \gls{NLL}; (right) rapid drop of the analytical gradient norm $\|\nabla \mathcal{J}(\boldsymbol{\theta})\|_2$.}
@@ -1452,58 +1454,56 @@ Figure~\ref{fig:loss_lbfgs} shows the actual L-BFGS-B training loss, held out va
 
 To verify that our locked defaults ($\tau_{\text{tight}} = 0.97$, $p_{\text{core}} = 0.80$, $\lambda_\delta = 2.0$, $\rho_{\min} = 0.15$) are not brittle, Round \texttt{HBD} varied each hyperparameter across a wide range (Tables~\ref{tab:s1} to~\ref{tab:s3} and Figure~\ref{fig:plateaus}). All five \texttt{SelfCoreDecouple} settings give identical numbers to four decimal places. Across a 16 fold range of $\lambda_\delta \in [0.5, 8.0]$, \texttt{SelfTau} keeps four continent \gls{LL} steady between $-1.381$ and $-1.342$. Similarly, across a 7 fold range of $\rho_{\min} \in [0.05, 0.35]$, \texttt{w\_prog\_ess} keeps four continent coverage stable between 90.27\% and 90.58\%.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{plot_sensitivity_plateaus.png}
     \caption[Hyperparameter sensitivity plateaus from Round HBD]{Hyperparameter sensitivity plateaus from Round \texttt{HBD}: locked default values sit safely inside broad, flat stability regions.}
     \label{fig:plateaus}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption[Sensitivity of SelfCoreDecouple (Table S1)]{Sensitivity of \texttt{SelfCoreDecouple} across $(\tau_{\text{tight}}, p_{\text{core}})$ (Table S1): all 5 settings match to 4 decimal places.}
 \label{tab:s1}
-\footnotesize
-\resizebox{\textwidth}{!}{%
+\small
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{ccccccccc}
 \toprule
-$\tau_{\text{tight}}$ & $p_{\text{core}}$ & Sal Core & EC Core & Sal Misses & Sal Cov (62) & EC FOX Calls & EC AUG Calls & EC LL \\
+$\tau_{\text{tight}}$ & $p_{\text{core}}$ & \shortstack{Sal\\Core} & \shortstack{EC\\Core} & \shortstack{Sal\\Miss} & \shortstack{Sal\\Cov (62)} & \shortstack{EC FOX\\Calls} & \shortstack{EC AUG\\Calls} & \shortstack{EC\\LL} \\
 \midrule
 """ + T["tbl_s1"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
-\begin{table}[H]
-\centering
-\begin{minipage}{0.48\textwidth}
+\begin{table}[!htbp]
 \centering
 \caption[Sensitivity of SelfTau across 4 continents (Table S2)]{Sensitivity of \texttt{SelfTau} $\lambda_\delta$ across 4 continents (Table S2).}
 \label{tab:s2}
-\footnotesize
-\resizebox{\linewidth}{!}{%
+\small
+\setlength{\tabcolsep}{8pt}
 \begin{tabular}{ccccc}
 \toprule
-$\lambda_\delta$ & 4-Cont LL & EA & Cov & VME \\
+$\lambda_\delta$ & 4-Cont LL & EA ($\pm 1$) & Coverage & VME \\
 \midrule
 """ + T["tbl_s2"] + r"""
 \bottomrule
-\end{tabular}}
-\end{minipage}\hfill
-\begin{minipage}{0.49\textwidth}
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
 \centering
 \caption[Sensitivity of w\_prog\_ess floor (Table S3)]{Sensitivity of \texttt{w\_prog\_ess} $\rho_{\min}$ (Table S3).}
 \label{tab:s3}
-\footnotesize
-\resizebox{\linewidth}{!}{%
+\small
+\setlength{\tabcolsep}{7pt}
 \begin{tabular}{cccccc}
 \toprule
-$\rho_{\min}$ & 4C Cov & 4C VME & Width & Sal Miss & Sal Cov \\
+$\rho_{\min}$ & 4-Cont Cov & 4-Cont VME & Mean Width & Sal Misses & Sal Cov (62) \\
 \midrule
 """ + T["tbl_s3"] + r"""
 \bottomrule
-\end{tabular}}
-\end{minipage}
+\end{tabular}
 \end{table}
 
 \section{Experiment 1: Catalog Free \textit{Salmonella} Validation, \texttt{LOFO} Transfer, and Fair ML Comparison}
@@ -1513,26 +1513,26 @@ First, we evaluated \texttt{UniMIC-ESM2} (\texttt{ESM-2 150M HomGraph}) on 10 st
 
 Next, in the Leave One Family Out (\texttt{LOFO}) test, we removed entire resistance gene families from training. Here \texttt{ESM-2 150M} successfully transfers 4 out of 5 unseen families (\texttt{cmlA} from \texttt{floR}, \texttt{blaFOX} from \texttt{blaCMY}, \texttt{aac(3)-II} from \texttt{aac(3)-VI}, and \texttt{tet(B)} from \texttt{tet(A)}). In contrast, 3-mer TF-IDF, amino acid shuffled \texttt{ESM-2} controls, and discrete linear models transfer 0 out of 5.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_1_lo_trinh_hieu_nang.png}
     \caption{Ten round preregistered progression (\texttt{HAV} to \texttt{HBE}) and catalog free performance across 10 unseen \textit{Salmonella} serovars and \texttt{LOFO} unseen gene family transfer.}
     \label{fig:hinh1}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Blind external evaluation on 10 unseen \textit{Salmonella} serovars (14,683 MICs) and 5 held out \texttt{LOFO} resistance gene families.}
 \label{tab:exp1_sal}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llcccccc}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{L{3.5cm}L{1.7cm}cccccc}
 \toprule
-\textbf{Pipeline} & \textbf{Catalog} & \textbf{Calls} & \textbf{Misses (VME)} & \textbf{Cov (62)} & \textbf{Width} & \textbf{LL (nats)} & \textbf{LOFO} \\
+\textbf{Pipeline} & \textbf{Catalog} & \textbf{Calls} & \textbf{\shortstack{Misses\\(VME)}} & \textbf{\shortstack{Cov\\(62)}} & \textbf{Width} & \textbf{\shortstack{LL\\(nats)}} & \textbf{LOFO} \\
 \midrule
 """ + T["tbl1"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 To make the machine learning comparison completely fair, Round \texttt{HBD} also tested unweighted baselines (\texttt{class\_weight=None}) for \gls{GBDT}, Random Forest, and \gls{MLP}, and even passed our exact \texttt{ESM-2 150M HomGraph} features into \gls{GBDT} (\texttt{GBDT\_on\_ESM2\_HomGraph}). Tables~\ref{tab:exp1_fair} and~\ref{tab:exp1_fair_wilc} and Figure~\ref{fig:hinh6} show two clear findings:
@@ -1541,41 +1541,41 @@ To make the machine learning comparison completely fair, Round \texttt{HBD} also
     \item However, without our censored ordinal likelihood, \texttt{SelfTau}, and conformal upper bounds, unweighted tree models suffer 41.7\% to 49.4\% \gls{VME} (906 to 1,073 missed resistant isolates) on \textit{Salmonella}. Meanwhile, \texttt{UniMIC-ESM2} achieves 2.12\% \gls{VME} (20 to 23 times lower) while still beating all five fair ML baselines on held out \gls{LL} across \textit{Salmonella} ($p = 2.94 \times 10^{-8}$ to $0.0213$), cross genus adaptation (16 out of 16 wins against \texttt{GBDT\_on\_ESM2}, $p = 2.41 \times 10^{-17}$), and \textit{A.\ baumannii} ($p = 0.0020$).
 \end{itemize}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_6_fair_ml_sensitivity.png}
     \caption[Fair unweighted ML comparison and sensitivity plateaus (Round HBD)]{Fair unweighted machine learning comparison (\texttt{class\_weight=\allowbreak None} and \texttt{GBDT\_on\_ESM2\_HomGraph}) and flat sensitivity plateaus (Round \texttt{HBD}).}
     \label{fig:hinh6}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption[Fair unweighted ML comparison across three cohorts (Round HBD)]{Fair unweighted machine learning comparison across \textit{Salmonella}, cross genus few shot adaptation, and \textit{A.\ baumannii} (Round \texttt{HBD}).}
 \label{tab:exp1_fair}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llccccc}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{2.5cm}L{3.5cm}ccccc@{}}
 \toprule
-\textbf{Regime} & \textbf{Method} & \textbf{LL (nats)} & \textbf{VME} & \textbf{Coverage} & \textbf{AUROC} & \textbf{F1} \\
+\textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
 """ + T["tbl5"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption[Paired Bootstrap 95\% CI and Wilcoxon tests vs fair ML baselines]{Paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon tests for \texttt{UniMIC-ESM2} versus fair unweighted baselines.}
 \label{tab:exp1_fair_wilc}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llccc}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{2.5cm}L{3.3cm}ccc@{}}
 \toprule
 \textbf{Benchmark} & \textbf{Baseline} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
 \midrule
 """ + T["tbl5w"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Experiment 2: Unsupervised \texttt{SelfCoreDecouple} Across Four Genera and Three Orders}
@@ -1591,7 +1591,7 @@ Across all four target genera spanning three bacterial orders, \texttt{SelfCoreD
     \item \textit{P.\ aeruginosa} (\textit{Pseudomonadales}): 88 out of 88 native chromosomal loci (49 \texttt{blaPDC}, 35 \texttt{blaOXA-50}, 2 \texttt{APH(3')-IIb}, 1 \texttt{FosA}, and 1 \texttt{CatB7}), with 0 acquired carbapenemase false positives.
 \end{itemize}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_2_selfcore_decouple.png}
     \caption[Effect of SelfCoreDecouple across 4 genera and 3 orders]{Effect of unsupervised \texttt{SelfCoreDecouple} on blind zero shot \textit{E.\ coli} transfer and scratch adaptation, achieving 225 out of 225 (100.0\%) core precision across 4 target genera and 3 orders.}
@@ -1605,26 +1605,26 @@ Table~\ref{tab:exp3_fewshot} and Figure~\ref{fig:hinh3} track adaptation curves 
 
 Looking at the inner CV selections confirms why this works. On \textit{K.\ pneumoniae} gentamicin, where \texttt{aac} and \texttt{aad} enzymes match \textit{Salmonella}, \texttt{AdaptiveTransfer} keeps a strong prior (mean $\lambda_0 = 5.60$). On cefoxitin, where hospital \textit{K.\ pneumoniae} relies on carbapenemases instead of \textit{Salmonella} \texttt{blaCMY-2}, nested CV turns off the prior 90\% of the time and assigns top positive weights to \texttt{blaKPC} ($+2.23$), \texttt{blaNDM-1} ($+1.50$), and \texttt{blaOXA-48} ($+2.05$).
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_3_fewshot_curves.png}
     \caption[Cross genus few shot learning curves on E. coli and K. pneumoniae]{Cross genus few shot learning curves ($n_{\text{lab}} \in \{0, 20, 50, 100, 200\}$) on \textit{E.\ coli} and \textit{K.\ pneumoniae}, showing smooth adaptation and zero negative transfer.}
     \label{fig:hinh3}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Cross genus few shot adaptation results on \textit{E.\ coli} (6 drugs) and \textit{K.\ pneumoniae} (4 drugs).}
 \label{tab:exp3_fewshot}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lclccccc}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.85cm}cL{3.85cm}ccccc@{}}
 \toprule
-\textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL (nats)} & \textbf{EA ($\pm 1$)} & \textbf{VME} & \textbf{Coverage} & \textbf{Width} \\
+\textbf{Species} & $n_{\text{lab}}$ & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
 """ + T["tbl2"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Experiment 4: Four Real Cross Continent Shifts and Vitek Causal Test}
@@ -1637,26 +1637,26 @@ Table~\ref{tab:exp4_cc} and Figure~\ref{fig:hinh4} test four real continental sh
     \item In Round \texttt{HBA}'s synthetic Vitek card causal experiment, we narrowed wide North American panels to commercial Vitek censoring limits while keeping the exact same genomes and true labels. \texttt{SelfTau} won on 6 out of 6 drugs and increased Essential Agreement by $+8.6$ percentage points, confirming a direct causal effect.
 \end{itemize}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_4_cross_continent_selftau.png}
     \caption{Four real continental deployments and the synthetic Vitek panel causal test (Rounds \texttt{HBA} and \texttt{HBB}).}
     \label{fig:hinh4}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Four real cross continent deployments (\textit{E.\ coli} NA$\leftrightarrow$EU and \textit{K.\ pneumoniae} EU/Am$\leftrightarrow$SEA).}
 \label{tab:exp4_cc}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lllccccc}
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}L{1.45cm}L{1.95cm}L{3.65cm}ccccc@{}}
 \toprule
-\textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL (nats)} & \textbf{EA ($\pm 1$)} & \textbf{VME} & \textbf{Coverage} & \textbf{Width} \\
+\textbf{Species} & \textbf{Direction} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{Width} \\
 \midrule
 """ + T["tbl3"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Experiment 5: Multi Order Generalization, Temporal Shift, and Modular \texttt{QRDR/Porin}}
@@ -1670,48 +1670,48 @@ To check whether \texttt{UniMIC-ESM2} works far outside \textit{Enterobacterales
     \item \textbf{Third bacterial order, \textit{Pseudomonas aeruginosa} (Order 3, \textit{Pseudomonadales}):} Across 500 BioSamples (3,000 MICs, 1,490 exact reads, 78.8\% non US) and 6 anti pseudomonal drugs, \texttt{UniMIC\_SelfTau} ranks first in held out \gls{LL} ($-1.4327$), beating \texttt{GBDT\_Fair} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{GBDT\_on\_ESM2} 30 out of 30 ($p=1.86\times 10^{-9}$), \texttt{NoTau} 6 out of 6 drugs ($p=6.91\times 10^{-7}$), and \texttt{Scratch\_LinRaw} 25 out of 30 ($p=4.42\times 10^{-6}$). It also ranks first in AUROC (0.7548) while keeping 91.12\% conformal coverage (4.54\% \gls{VME}). As predicted before running the experiment in hypothesis \texttt{HBE10}, \textit{P.\ aeruginosa} AUROC (0.755) is lower than \textit{A.\ baumannii} (0.902) because \textit{P.\ aeruginosa} relies heavily on non \gls{NDARO} regulatory mechanisms such as \texttt{oprD} loss and \texttt{Mex} efflux derepression.
 \end{enumerate}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_5_ml_crossorder_temporal.png}
     \caption[Cross order transfer, ML comparison, and temporal splits (Round HBC)]{Cross order transfer to \textit{A.\ baumannii}, machine learning comparison, and temporal splits across \textit{S.\ enterica}, \textit{E.\ coli}, and \textit{K.\ pneumoniae} (Round \texttt{HBC}).}
     \label{fig:hinh5}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{hinh_7_hbe_extensions.png}
     \caption[Round HBE results: QRDR/Porin, CRAB A. baumannii, and P. aeruginosa]{Round \texttt{HBE} results: modular \gls{QRDR} and porin gains on few shot and temporal splits, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa} benchmarks.}
     \label{fig:hinh7}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Round \texttt{HBE} benchmarks: modular \gls{QRDR} and porin extension, 6 drug \gls{CRAB} \textit{A.\ baumannii}, and 3rd order \textit{P.\ aeruginosa}.}
 \label{tab:exp5_hbe}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llcccccc}
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}L{2.15cm}L{2.85cm}cccccc@{}}
 \toprule
 \textbf{Regime} & \textbf{Method} & \textbf{LL} & \textbf{EA} & \textbf{VME} & \textbf{Cov} & \textbf{AUROC} & \textbf{F1} \\
 \midrule
 """ + T["tbl6"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Round \texttt{HBE} paired Bootstrap 95\% CI ($B=2,000$) and two sided Wilcoxon signed rank tests.}
 \label{tab:exp5_wilc}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llcccc}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{2.6cm}L{3.1cm}cccc@{}}
 \toprule
-\textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{Mean $\Delta$LL} & \textbf{95\% Bootstrap CI} & \textbf{Wilcoxon $p$} \\
+\textbf{Benchmark} & \textbf{Baseline} & \textbf{Wins} & \textbf{\shortstack{Mean\\$\Delta$LL}} & \textbf{\shortstack{95\% Bootstrap\\CI}} & \textbf{\shortstack{Wilcoxon\\$p$}} \\
 \midrule
 """ + T["tbl6w"] + r"""
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Honest Negative Results and Observed Limits}
@@ -1748,7 +1748,7 @@ This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-
 \section{Clinical Positioning and Recommended Hospital Protocol}
 \label{sec:ch6_clinical}
 
-Under \gls{FDA} Class II standards for standalone phenotypic \gls{AST} systems ($\text{VME} \leq 1.5\%$ and $\text{EA} \geq 90\%$ across all drugs \cite{fda2009ast}), \texttt{UniMIC-ESM2} should be positioned honestly as a genomic surveillance and uncertainty aware clinical triage tool rather than a standalone replacement for laboratory broth dilution culture. For practical hospital use, we recommend a simple three step workflow:
+Under \gls{FDA} Class II standards for standalone phenotypic \gls{AST} systems ($\text{VME} \leq 1.5\%$ and $\text{EA} \geq 90\%$ across all drugs \cite{hicks2019evaluation}), \texttt{UniMIC-ESM2} should be positioned honestly as a genomic surveillance and uncertainty aware clinical triage tool rather than a standalone replacement for laboratory broth dilution culture. For practical hospital use, we recommend a simple three step workflow:
 \begin{enumerate}[leftmargin=20pt]
     \item Run unlabeled \texttt{SelfCoreDecouple} on local surveillance assemblies to isolate native species core loci automatically.
     \item Recalibrate the model whenever 50 newly phenotyped local isolates accumulate, using \texttt{AdaptiveTransfer} and \texttt{SelfTau} to adjust to local clones and test panels.
@@ -1778,13 +1778,13 @@ Four clear directions can extend this project further:
 
 Every major hypothesis in this project was locked in an immutable \texttt{PREREGISTRATION\_*.md} file before running code and scored automatically by dedicated round scripts (\texttt{hav\_cham.py} through \texttt{hbe\_cham.py}). Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Complete ten round preregistered hypothesis ledger (\texttt{HAV} to \texttt{HBE}: 96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
 \label{tab:app_rounds}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llccL{6.8cm}}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}L{1.3cm}L{3.25cm}cL{2.05cm}L{4.65cm}@{}}
 \toprule
 \textbf{Round} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
 \midrule
@@ -1801,7 +1801,7 @@ Every major hypothesis in this project was locked in an immutable \texttt{PREREG
 \midrule
 \textbf{Total} & \textbf{10 Consecutive Preregistered Rounds} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{One Command Automated Reproducibility Audit}

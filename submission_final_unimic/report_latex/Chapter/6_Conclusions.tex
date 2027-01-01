@@ -17,7 +17,7 @@ This Graduation Research II thesis built, formalized, and tested \texttt{UniMIC-
 \section{Clinical Positioning and Recommended Hospital Protocol}
 \label{sec:ch6_clinical}
 
-Under \gls{FDA} Class II standards for standalone phenotypic \gls{AST} systems ($\text{VME} \leq 1.5\%$ and $\text{EA} \geq 90\%$ across all drugs \cite{fda2009ast}), \texttt{UniMIC-ESM2} should be positioned honestly as a genomic surveillance and uncertainty aware clinical triage tool rather than a standalone replacement for laboratory broth dilution culture. For practical hospital use, we recommend a simple three step workflow:
+Under \gls{FDA} Class II standards for standalone phenotypic \gls{AST} systems ($\text{VME} \leq 1.5\%$ and $\text{EA} \geq 90\%$ across all drugs \cite{hicks2019evaluation}), \texttt{UniMIC-ESM2} should be positioned honestly as a genomic surveillance and uncertainty aware clinical triage tool rather than a standalone replacement for laboratory broth dilution culture. For practical hospital use, we recommend a simple three step workflow:
 \begin{enumerate}[leftmargin=20pt]
     \item Run unlabeled \texttt{SelfCoreDecouple} on local surveillance assemblies to isolate native species core loci automatically.
     \item Recalibrate the model whenever 50 newly phenotyped local isolates accumulate, using \texttt{AdaptiveTransfer} and \texttt{SelfTau} to adjust to local clones and test panels.

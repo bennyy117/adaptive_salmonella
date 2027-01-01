@@ -78,15 +78,15 @@ Because $\beta^*$ depends only on the unlabeled prognostic features $(\boldsymbo
 \section{Seven Vector Data Leakage Audit}
 \label{sec:ch4_antileakage}
 
-Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} and Kapoor and Narayanan \cite{kapoor2023leakage}, Table~\ref{tab:antileakage} reviews all seven ways genomic \gls{AST} models can leak information and shows the exact protection built into \texttt{UniMIC-ESM2}.
+Following the leakage frameworks of Kapoor and Narayanan \cite{kapoor2023leakage}, DOME-ML \cite{walsh2021dome}, and TRIPOD+AI \cite{collins2024tripodai}, Table~\ref{tab:antileakage} reviews all seven ways genomic \gls{AST} models can leak information and shows the exact protection built into \texttt{UniMIC-ESM2}.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Seven vector data leakage audit of \texttt{UniMIC-ESM2} compared to common genomic machine learning pitfalls.}
 \label{tab:antileakage}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{2.7cm}L{3.7cm}L{4.5cm}L{3.7cm}}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}L{2.5cm}L{3.5cm}L{4.5cm}L{3.6cm}@{}}
 \toprule
 \textbf{Leakage Vector} & \textbf{How Typical Pipelines Leak} & \textbf{Exact Barrier in \texttt{UniMIC-ESM2}} & \textbf{Automated Audit Check} \\
 \midrule
@@ -104,7 +104,7 @@ Following the leakage checklists of Ultralytics \cite{ultralytics2024leakage} an
 \addlinespace
 7. Temporal Causality Leakage & Randomly mixing 2001 to 2022 isolates across splits & Strict chronological cutoffs: \textit{S.\ enterica} $\leq 2016 \rightarrow$ 2017 to 2022; \textit{E.\ coli} $\leq 2012 \rightarrow$ 2013 to 2022; \textit{K.\ pn.} $\leq 2010 \rightarrow$ 2011 to 2016 & Temporal scripts in \texttt{hbc\_chay.py} \& \texttt{hbe\_chay.py} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Computational Complexity Analysis}

@@ -38,6 +38,14 @@
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \let\OldUnderscore\_
 \renewcommand{\_}{\OldUnderscore\penalty0\hspace{0pt}}
+\raggedbottom
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.75}
 \emergencystretch=3.5em
 \tolerance=2000
 \hbadness=10000
@@ -130,7 +138,7 @@
 \addtocontents{toc}{\protect\thispagestyle{empty}}
 \tableofcontents
 \thispagestyle{empty}
-\cleardoublepage
+\clearpage
 
 \pagenumbering{roman}
 \renewcommand{\listfigurename}{LIST OF FIGURES}

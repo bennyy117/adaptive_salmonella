@@ -6,13 +6,13 @@
 
 Every major hypothesis in this project was locked in an immutable \texttt{PREREGISTRATION\_*.md} file before running code and scored automatically by dedicated round scripts (\texttt{hav\_cham.py} through \texttt{hbe\_cham.py}). Table~\ref{tab:app_rounds} summarizes the full 96 test ledger.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Complete ten round preregistered hypothesis ledger (\texttt{HAV} to \texttt{HBE}: 96 falsifiable tests, 64 passed, 32 failed versus 23.55 expected misses).}
 \label{tab:app_rounds}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llccL{6.8cm}}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}L{1.3cm}L{3.25cm}cL{2.05cm}L{4.65cm}@{}}
 \toprule
 \textbf{Round} & \textbf{Core Scientific Focus} & \textbf{Passed / Total} & \textbf{Verifier Script} & \textbf{Key Verified Finding / Negative Result} \\
 \midrule
@@ -29,7 +29,7 @@ Every major hypothesis in this project was locked in an immutable \texttt{PREREG
 \midrule
 \textbf{Total} & \textbf{10 Consecutive Preregistered Rounds} & \textbf{64 / 96} & \textbf{12 Suites} & \textbf{32 failed vs.\ 23.55 expected misses; 104/104 \texttt{soat\_ban\_thao\_3.py} PASS} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{One Command Automated Reproducibility Audit}

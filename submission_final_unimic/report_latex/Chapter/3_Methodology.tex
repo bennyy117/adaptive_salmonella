@@ -8,21 +8,21 @@ The \texttt{UniMIC-ESM2} pipeline is organized into seven clear processing block
 
 Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} passes explicit vectors and matrices with known shapes. This design makes the model transparent, fast on a standard laptop CPU (about $0.004$ seconds per antibiotic), and easy to verify with automated gradient tests.
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{01_arch_overview_en.png}
     \caption[High level seven block architecture of UniMIC-ESM2]{High level seven block architecture of \texttt{UniMIC-ESM2} showing the flow from raw \gls{BVBRC} genome and \gls{MIC} tables through protein homology graphs, unsupervised core decoupling, censored ordinal modeling, weighted conformal calibration, and blind evaluation.}
     \label{fig:arch_overview}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{02_arch_stage1_en.png}
     \caption[Stage 1 atomic block diagram (Blocks 1 to 4)]{Stage 1 atomic block diagram (Blocks 1 to 4): frozen \texttt{ESM-2 150M} protein embedding, train only centering, cosine graph construction, unsupervised \texttt{SelfCoreDecouple}, max pooling, and the optional eight feature \gls{QRDR} and porin branch.}
     \label{fig:arch_stage1}
 \end{figure}
 
-\begin{figure}[H]
+\begin{figure}[!htbp]
     \centering
     \includegraphics[width=\textwidth]{03_arch_stage2_en.png}
     \caption[Stage 2 atomic block diagram (Blocks 5 to 7)]{Stage 2 atomic block diagram (Blocks 5 to 7): nested 3 fold \texttt{AdaptiveTransfer}, censored ordinal likelihood with \texttt{SelfTau}, L-BFGS-B optimization, 5 fold OOF prognostic density ratio estimation, Kish \gls{ESS} bisection, and 90\% conformal clinical calling.}
@@ -31,13 +31,13 @@ Unlike fine tuned large language models, every block in \texttt{UniMIC-ESM2} pas
 
 Table~\ref{tab:io_contracts} summarizes the exact input and output tensor formats for all seven blocks so that the mathematical description in this chapter matches the Python codebase in Chapter~\ref{ch:results} and the companion Vietnamese code walkthrough slides.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Exact input and output tensor formats across all seven blocks of \texttt{UniMIC-ESM2}.}
 \label{tab:io_contracts}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{L{1.1cm}L{3.4cm}L{3.5cm}L{3.7cm}L{3.6cm}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.15cm}L{3.25cm}L{3.0cm}L{3.55cm}L{3.15cm}@{}}
 \toprule
 \textbf{Block} & \textbf{Module Name} & \textbf{Input Tensor / Format} & \textbf{Output Tensor / Format} & \textbf{Primary Code File} \\
 \midrule
@@ -55,7 +55,7 @@ B6 & Weighted Conformal (\texttt{w\_prog\_ess}) & Calibration scores $(s^{(1)}, 
 \addlinespace
 B7 & Blind Evaluation \& Audit & Held out ground truth $(\mathbf{j}_{\text{te}}, \mathbf{k}_{\text{te}}, y_{\text{R}})$ & VME, ME, EA, LL, AUROC, F1, Coverage, Width, Bootstrap/Wilcoxon & \texttt{hbd\_chay.py}, \texttt{hbe\_chay.py}, \texttt{soat\_ban\_thao\_3.py} \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
 \end{table}
 
 \section{Block 1: Dataset Collection and Data Cleaning}
@@ -71,28 +71,28 @@ All experimental datasets were collected from the public \gls{BVBRC} database \c
 
 Table~\ref{tab:dataset_summary} lists the complete sample counts across the source training cohort and all blind external cohorts.
 
-\begin{table}[H]
+\begin{table}[!htbp]
 \centering
 \caption{Complete deduplicated multi order dataset summary (100\% Laboratory Method, 100\% mg/L, 0\% Disk Diffusion, 0 BioSample duplicates).}
 \label{tab:dataset_summary}
 \footnotesize
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{llrrrrl}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}L{2.5cm}L{2.05cm}rrrrL{4.15cm}@{}}
 \toprule
-\textbf{Cohort / Role} & \textbf{Bacterial Order} & \textbf{Genomes} & \textbf{Total MICs} & \textbf{Exact (`=')} & \textbf{Resistant (R)} & \textbf{Antibiotics \& Split Design} \\
+\textbf{Cohort / Role} & \textbf{Order} & \textbf{\shortstack[r]{Gen.}} & \textbf{\shortstack[r]{Total\\MICs}} & \textbf{\shortstack[r]{Exact\\(`=')}} & \textbf{\shortstack[r]{Res.\\(R)}} & \textbf{Antibiotics \& Split Design} \\
 \midrule
-\textit{S.\ enterica} Source Train & \textit{Enterobacterales} & 1,677 & 16,650 & N/A & N/A & 10 drugs, source serovars (train + OOF cal) \\
+\textit{S.\ enterica} Source Train & \textit{Entero\-bacterales} & 1,677 & 16,650 & N/A & N/A & 10 drugs, source serovars (train + OOF cal) \\
 \midrule
-\textit{S.\ enterica} Blind External & \textit{Enterobacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 serovar overlap) \\
-\textit{E.\ coli} Cross Genus & \textit{Enterobacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
-\textit{K.\ pneumoniae} Cross Genus & \textit{Enterobacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
-\textit{A.\ baumannii} CRAB (HBE) & \textit{Moraxellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
-\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudomonadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
+\textit{S.\ enterica} Blind External & \textit{Entero\-bacterales} & 1,663 & 14,683 & 9,854 & 2,172 & 10 unseen serovars $\times$ 10 drugs (0 overlap) \\
+\textit{E.\ coli} Cross Genus & \textit{Entero\-bacterales} & 600 & 3,522 & 1,394 & 965 & 6 drugs (AMP, AUG, AXO, CIP, FOX, GEN, NAL); NA$\leftrightarrow$EU \\
+\textit{K.\ pneumoniae} Cross Genus & \textit{Entero\-bacterales} & 600 & 2,405 & 375 & 1,422 & 4 drugs (AXO, CIP, FOX, GEN); 97.3\% non US (EU/Am$\leftrightarrow$SEA) \\
+\textit{A.\ baumannii} CRAB (HBE) & \textit{Morax\-ellales} & 600 & 3,170 & 828 & 2,216 & 6 CRAB drugs (IMP, MEM, CAZ, TOB, AMK, GEN) \\
+\textit{P.\ aeruginosa} Order 3 (HBE) & \textit{Pseudo\-monadales} & 500 & 3,000 & 1,490 & 1,660 & 6 anti pseudomonal drugs (MEM, IMP, CAZ, FEP, AMK, CIP; 78.8\% non US) \\
 \midrule
-\textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 unique RefSeq proteins embedded in \texttt{ESM-2 150M}} \\
+\textbf{Total Blind External} & \textbf{3 Orders (5 Genera)} & \textbf{4,503*} & \textbf{26,780} & \textbf{13,941} & \textbf{8,435} & \textbf{669 RefSeq proteins in \texttt{ESM-2 150M}} \\
 \bottomrule
-\multicolumn{7}{l}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
-\end{tabular}}
+\multicolumn{7}{@{}L{14.8cm}@{}}{\scriptsize *Includes additional deduplicated \textit{A.\ baumannii} gentamicin and ciprofloxacin genomes from Round \texttt{HBC} in the unified 4,503 BioSample archive.}
+\end{tabular}
 \end{table}
 
 \section{Block 2: Frozen \texttt{ESM-2 150M} Protein Homology Graph}
