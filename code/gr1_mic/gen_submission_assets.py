@@ -161,12 +161,12 @@ def render_minimal_diagram(stem: str, page_name: str, nodes: list, edges: list,
         sub = n.get("sub", "")
         if sub:
             ax.text(
-                x + w / 2.0, y + h * 0.68, n["title"],
+                x + w / 2.0, y + h * 0.63, n["title"],
                 ha="center", va="center", fontsize=title_fs, fontweight="bold",
                 color=tcol, zorder=5,
             )
             ax.text(
-                x + w / 2.0, y + h * 0.28, sub,
+                x + w / 2.0, y + h * 0.33, sub,
                 ha="center", va="center", fontsize=sub_fs,
                 color=scol, linespacing=1.15, zorder=5,
             )
@@ -242,14 +242,14 @@ def build_visual_q1_overview(lang: str = "en"):
     ax.axis("off")
 
     # thực hiện xử lý cho hàm box
-    def box(x, y, w, h, title, sub="", ec=NAVY, fc=WHITE, lw=2.0, fs=12.5, sub_fs=10.5):
+    def box(x, y, w, h, title, sub="", ec=NAVY, fc=WHITE, lw=2.0, fs=15.8, sub_fs=12.0):
         tcol = WHITE if fc == NAVY else BLACK
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.12",
                                     facecolor=fc, edgecolor=ec, linewidth=lw, zorder=3))
         if sub:
-            ax.text(x + w / 2, y + h * 0.67, title, ha="center", va="center",
+            ax.text(x + w / 2, y + h * 0.63, title, ha="center", va="center",
                     fontsize=fs, fontweight="bold", color=tcol, zorder=5)
-            ax.text(x + w / 2, y + h * 0.28, sub, ha="center", va="center",
+            ax.text(x + w / 2, y + h * 0.33, sub, ha="center", va="center",
                     fontsize=sub_fs, color=tcol, zorder=5)
         else:
             ax.text(x + w / 2, y + h / 2, title, ha="center", va="center",
@@ -261,13 +261,13 @@ def build_visual_q1_overview(lang: str = "en"):
                                      color=col, linestyle=ls, linewidth=lw, zorder=5))
         if lbl:
             lx, ly = lxy if lxy else ((p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2 + 0.24)
-            ax.text(lx, ly, lbl, ha="center", va="center", fontsize=10.5, fontweight="bold",
+            ax.text(lx, ly, lbl, ha="center", va="center", fontsize=10.8, fontweight="bold",
                     color=BLACK, bbox=dict(boxstyle="round,pad=0.08", fc=WHITE, ec="none"), zorder=7)
 
-    ax.text(0.25, 8.32, "a  " + ("Dữ liệu WGS & MIC" if vi else "WGS & Censored MICs"),
-            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
-    ax.text(5.15, 8.32, "b  " + ("Đồ thị ESM-2 & Tách lõi (0% nhãn)" if vi else "ESM-2 Graph & SelfCoreDecouple (0% labels)"),
-            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(0.22, 8.36, "a  " + ("Dữ liệu WGS & MIC" if vi else "WGS & Censored MICs"),
+            fontsize=15.5, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(5.10, 8.36, "b  " + ("Đồ thị ESM-2 & Tách lõi (0% nhãn)" if vi else "ESM-2 Graph & SelfCoreDecouple (0% labels)"),
+            fontsize=15.5, fontweight="bold", color=BLACK, ha="left", va="top")
 
     t_x = np.linspace(0.38, 2.38, 90)
     ax.plot(t_x, 7.30 + 0.22 * np.sin(8.5 * (t_x - 0.38)), color=NAVY, lw=2.4, zorder=4)
@@ -276,8 +276,8 @@ def build_visual_q1_overview(lang: str = "en"):
         y1 = 7.30 + 0.22 * np.sin(8.5 * (xi - 0.38))
         y2 = 7.30 - 0.22 * np.sin(8.5 * (xi - 0.38))
         ax.plot([xi, xi], [y1, y2], color=BLACK, lw=1.1, zorder=3)
-    ax.text(3.45, 7.46, "4,503 WGS" if not vi else "4.503 bộ gen", fontsize=12.0, fontweight="bold", color=BLACK, ha="center")
-    ax.text(3.45, 7.06, "669 FASTA", fontsize=11.0, color=BLACK, ha="center")
+    ax.text(3.42, 7.43, "4,503 WGS" if not vi else "4.503 bộ gen", fontsize=13.5, fontweight="bold", color=BLACK, ha="center")
+    ax.text(3.42, 7.12, "669 FASTA", fontsize=11.5, color=BLACK, ha="center")
 
     concs = ["0.5", "1", "2", "4", "8", "16", "32"]
     for idx, c in enumerate(concs):
@@ -288,12 +288,12 @@ def build_visual_q1_overview(lang: str = "en"):
         ax.add_patch(Circle((cx, cy), 0.24, facecolor=fc_c, edgecolor=ec_c, lw=2.2 if idx in (3, 4) else 1.6, zorder=4))
         ax.text(cx, cy, c, ha="center", va="center", fontsize=9.8, fontweight="bold",
                 color=WHITE if idx == 3 else BLACK, zorder=5)
-    ax.text(2.88, 5.38, "S_max", fontsize=10.0, fontweight="bold", color=BLACK, ha="center")
+    ax.text(2.88, 5.38, "S_max", fontsize=10.5, fontweight="bold", color=BLACK, ha="center")
     ax.text(2.30, 5.00, "26,780 MICs  (<=, =, >)" if not vi else "26.780 MIC  (<=, =, >)",
-            fontsize=11.5, fontweight="bold", color=BLACK, ha="center")
+            fontsize=12.0, fontweight="bold", color=BLACK, ha="center")
 
-    box(5.15, 6.72, 2.35, 1.12, "ESM-2 150M", "669 x 640", ec=NAVY)
-    arr((4.25, 7.28), (5.15, 7.28), col=NAVY, lbl="FASTA", lxy=(4.68, 7.56))
+    box(5.10, 6.76, 2.48, 1.04, "ESM-2 150M", "669 x 640", ec=NAVY)
+    arr((4.25, 7.28), (5.10, 7.28), col=NAVY, lbl="FASTA", lxy=(4.66, 7.56))
 
     core_pts = [(8.95, 7.32, "blaEC"), (8.72, 6.32, "Core"), (9.65, 6.72, "")]
     acc_pts = [(11.82, 7.32, "blaCMY"), (12.45, 6.62, "blaFOX"), (11.70, 6.08, "blaKPC")]
@@ -322,7 +322,7 @@ def build_visual_q1_overview(lang: str = "en"):
     ax.text(10.35, 7.62, "cos 0.95 -> CUT", fontsize=10.5, fontweight="bold", color=BLACK, ha="center")
     ax.text(10.45, 5.58, "Core >= 80%  |  225 / 225" if not vi else "Lõi >= 80%  |  225 / 225",
             fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
-    arr((7.50, 7.28), (8.55, 7.28), col=NAVY, lbl="A_hom", lxy=(8.02, 7.56))
+    arr((7.58, 7.28), (8.55, 7.28), col=NAVY, lbl="A_hom", lxy=(8.06, 7.56))
 
     bits = [1, 0, 1, 0, 0, 1, 0, 0]
     for bi, bv in enumerate(bits):
@@ -333,72 +333,72 @@ def build_visual_q1_overview(lang: str = "en"):
     ax.text(6.32, 5.20, "QRDR / Porin (N x 8)", fontsize=10.8, fontweight="bold", color=BLACK, ha="center")
     arr((4.38, 5.73), (5.12, 5.73), col=BLACK, ls="--", lbl="AA", lxy=(4.75, 5.98))
 
-    box(13.65, 6.22, 2.10, 1.25, "Max-Pool", "X_ft", ec=NAVY, fc=NAVY, fs=13.0, sub_fs=11.5)
-    arr((12.75, 6.84), (13.65, 6.84), col=NAVY, lbl="A_dec", lxy=(13.18, 7.12))
-    ax.plot([6.32, 6.32, 14.70, 14.70], [4.95, 4.78, 4.78, 6.22], color=BLACK, lw=1.6, ls="--", zorder=3)
-    ax.text(10.50, 4.78, "X_qp", fontsize=10.5, fontweight="bold", color=BLACK,
+    box(13.55, 6.30, 2.25, 1.08, "Max-Pool", "X_ft", ec=NAVY, fc=NAVY, fs=16.0, sub_fs=12.5)
+    arr((12.72, 6.84), (13.55, 6.84), col=NAVY, lbl="A_dec", lxy=(13.12, 7.12))
+    ax.plot([6.32, 6.32, 14.68, 14.68], [4.95, 4.78, 4.78, 6.30], color=BLACK, lw=1.6, ls="--", zorder=3)
+    ax.text(10.50, 4.78, "X_qp", fontsize=10.8, fontweight="bold", color=BLACK,
             ha="center", va="center", bbox=dict(fc=WHITE, ec="none", pad=1.0), zorder=6)
 
-    ax.plot([0.25, 15.75], [4.42, 4.42], color=BLACK, lw=0.8, ls=":", alpha=0.35)
+    ax.plot([0.22, 15.78], [4.42, 4.42], color=BLACK, lw=0.8, ls=":", alpha=0.35)
 
-    ax.text(0.25, 4.18, "c  " + ("Hồi quy MIC & SelfTau" if vi else "Censored MIC & SelfTau"),
-            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
-    ax.text(8.15, 4.18, "d  " + ("Conformal 90% & Quyết định" if vi else "90% Conformal & Clinical Call"),
-            fontsize=14.0, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(0.22, 4.20, "c  " + ("Hồi quy MIC & SelfTau" if vi else "Censored MIC & SelfTau"),
+            fontsize=15.5, fontweight="bold", color=BLACK, ha="left", va="top")
+    ax.text(8.10, 4.20, "d  " + ("Conformal 90% & Quyết định" if vi else "90% Conformal & Clinical Call"),
+            fontsize=15.5, fontweight="bold", color=BLACK, ha="left", va="top")
 
-    box(0.32, 2.38, 2.55, 1.15, "AdaptiveTransfer", "3-fold CV", ec=NAVY)
-    box(0.32, 0.55, 2.55, 1.15, "Censored NLL", "=, <=, >", ec=NAVY)
-    arr((1.60, 2.38), (1.60, 1.70), col=NAVY, lbl="prior", lxy=(2.08, 2.04))
+    box(0.24, 2.46, 2.86, 1.02, "AdaptiveTransfer", "3-fold CV", ec=NAVY)
+    box(0.24, 0.62, 2.86, 1.02, "Censored NLL", "=, <=, >", ec=NAVY)
+    arr((1.67, 2.46), (1.67, 1.64), col=NAVY, lbl="prior", lxy=(2.18, 2.05))
 
-    ax.plot([14.70, 14.70, 0.08, 0.08, 0.32], [6.22, 4.42, 4.42, 2.95, 2.95], color=NAVY, lw=1.8, zorder=3)
-    ax.annotate("", xy=(0.32, 2.95), xytext=(0.14, 2.95), arrowprops=dict(arrowstyle="-|>", color=NAVY, lw=2.0), zorder=6)
+    ax.plot([14.68, 14.68, 0.06, 0.06, 0.24], [6.30, 4.42, 4.42, 2.97, 2.97], color=NAVY, lw=1.8, zorder=3)
+    ax.annotate("", xy=(0.24, 2.97), xytext=(0.10, 2.97), arrowprops=dict(arrowstyle="-|>", color=NAVY, lw=2.0), zorder=6)
     ax.text(7.50, 4.42, "X_ft (N x P_ft)", fontsize=10.8, fontweight="bold", color=BLACK,
             ha="center", va="center", bbox=dict(fc=WHITE, ec="none", pad=1.2), zorder=7)
 
-    ax.plot([3.45, 7.45], [2.72, 2.72], color=BLACK, lw=1.8, zorder=3)
-    ax.text(5.45, 3.12, "NoTau: gap -> 0 (-13.85)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
-    for tx in [4.05, 4.16, 4.27, 6.30, 7.10]:
+    ax.plot([3.62, 7.45], [2.72, 2.72], color=BLACK, lw=1.8, zorder=3)
+    ax.text(5.54, 3.12, "NoTau: gap -> 0 (-13.85)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
+    for tx in [4.15, 4.26, 4.37, 6.32, 7.10]:
         ax.plot([tx, tx], [2.46, 2.98], color=CRIMSON, lw=3.0, zorder=5)
 
-    ax.plot([3.45, 7.45], [1.22, 1.22], color=BLACK, lw=1.8, zorder=3)
-    ax.text(5.45, 1.66, "SelfTau: 1 logit / 2x (-1.355)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
-    for ki, tx in enumerate([3.80, 4.62, 5.44, 6.26, 7.08]):
+    ax.plot([3.62, 7.45], [1.22, 1.22], color=BLACK, lw=1.8, zorder=3)
+    ax.text(5.54, 1.66, "SelfTau: 1 logit / 2x (-1.355)", fontsize=11.0, fontweight="bold", color=BLACK, ha="center")
+    for ki, tx in enumerate([3.92, 4.71, 5.50, 6.29, 7.08]):
         ax.plot([tx, tx], [0.96, 1.48], color=NAVY, lw=3.0, zorder=5)
         ax.text(tx, 0.72, f"t{ki}", fontsize=10.5, fontweight="bold", color=BLACK, ha="center")
-    arr((2.87, 1.15), (3.42, 1.15), col=NAVY)
+    arr((3.10, 1.13), (3.58, 1.13), col=NAVY)
 
-    box(8.18, 2.38, 2.45, 1.15, "w_prog_ess", "ESS >= 15%", ec=NAVY)
-    box(8.18, 0.55, 2.45, 1.15, "90% Quantile" if not vi else "Phân vị 90%", "90.5% cov", ec=NAVY)
-    arr((9.40, 2.38), (9.40, 1.70), col=BLACK, ls="--", lbl="w^b", lxy=(9.80, 2.04))
-    arr((7.45, 2.95), (8.18, 2.95), col=NAVY, lbl="eta, P", lxy=(7.80, 3.22))
+    box(8.12, 2.46, 2.62, 1.02, "w_prog_ess", "ESS >= 15%", ec=NAVY)
+    box(8.12, 0.62, 2.62, 1.02, "90% Quantile" if not vi else "Phân vị 90%", "90.5% cov", ec=NAVY)
+    arr((9.43, 2.46), (9.43, 1.64), col=BLACK, ls="--", lbl="w^b", lxy=(9.85, 2.05))
+    arr((7.45, 2.97), (8.12, 2.97), col=NAVY, lbl="eta, P", lxy=(7.78, 3.24))
 
     probs = [0.04, 0.26, 0.48, 0.15, 0.04, 0.02, 0.01]
     bins = ["1", "2", "4", "8", "16", "32", "64"]
     base_y = 1.28
     max_h = 1.95
     for idx, (pr, bn) in enumerate(zip(probs, bins)):
-        bx = 11.15 + idx * 0.65
+        bx = 11.20 + idx * 0.64
         bh = pr / 0.50 * max_h
         in_set = idx in (1, 2, 3)
         fc_b = NAVY if in_set else WHITE
-        ax.add_patch(Rectangle((bx, base_y), 0.46, bh, facecolor=fc_b, edgecolor=BLACK, lw=1.4, zorder=4))
-        ax.text(bx + 0.23, base_y - 0.16, bn, ha="center", va="top", fontsize=10.5, fontweight="bold", color=BLACK, zorder=5)
+        ax.add_patch(Rectangle((bx, base_y), 0.45, bh, facecolor=fc_b, edgecolor=BLACK, lw=1.4, zorder=4))
+        ax.text(bx + 0.225, base_y - 0.16, bn, ha="center", va="top", fontsize=10.5, fontweight="bold", color=BLACK, zorder=5)
 
-    ax.add_patch(Rectangle((11.72, base_y - 0.04), 1.94, max_h + 0.14,
+    ax.add_patch(Rectangle((11.76, base_y - 0.04), 1.91, max_h + 0.14,
                            facecolor="#E2E8F0", edgecolor=NAVY, lw=1.6, ls="--", alpha=0.35, zorder=3))
-    ax.text(12.69, base_y + max_h + 0.22, "90% [L, U]", ha="center", va="bottom",
+    ax.text(12.71, base_y + max_h + 0.22, "90% [L, U]", ha="center", va="bottom",
             fontsize=11.5, fontweight="bold", color=BLACK, zorder=6)
 
-    bp_x = 13.72
+    bp_x = 13.74
     ax.plot([bp_x, bp_x], [base_y - 0.08, base_y + max_h + 0.30], color=CRIMSON, lw=2.8, ls="--", zorder=5)
     ax.text(bp_x + 0.12, base_y + max_h + 0.04, "S_max", ha="left", va="center",
             fontsize=11.5, fontweight="bold", color=BLACK, zorder=6)
 
-    ax.text(13.45, 0.72, "U <= S_max -> Clear S (2.12% VME)" if not vi else "U <= S_max -> Gọi chắc S (VME 2,12%)",
+    ax.text(13.48, 0.72, "U <= S_max -> Clear S (2.12% VME)" if not vi else "U <= S_max -> Gọi chắc S (VME 2,12%)",
             ha="center", va="center", fontsize=11.0, fontweight="bold", color=BLACK)
-    ax.text(13.45, 0.34, "U > S_max -> Defer AST" if not vi else "U > S_max -> Cấy AST",
+    ax.text(13.48, 0.34, "U > S_max -> Defer AST" if not vi else "U > S_max -> Cấy AST",
             ha="center", va="center", fontsize=11.0, fontweight="bold", color=BLACK)
-    arr((10.63, 1.15), (11.10, 1.15), col=BLACK, ls="--")
+    arr((10.74, 1.13), (11.16, 1.13), col=BLACK, ls="--")
 
     plt.tight_layout(pad=0.08)
     stem = "01_arch_overview_vi" if vi else "01_arch_overview_en"
@@ -504,7 +504,7 @@ def build_architecture_diagrams():
     ]
     render_minimal_diagram(
         "02_arch_stage1_en", "Stage 1 Features EN", s1_nodes_en, s1_edges_en,
-        canvas_w=21.2, canvas_h=6.85, title_fs=21.5, sub_fs=18.0, edge_fs=14.8, groups=s1_groups_en,
+        canvas_w=21.2, canvas_h=6.85, title_fs=23.5, sub_fs=18.0, edge_fs=14.8, groups=s1_groups_en,
     )
 
     s1_groups_vi = [
@@ -546,7 +546,7 @@ def build_architecture_diagrams():
     ]
     render_minimal_diagram(
         "02_arch_stage1_vi", "Stage 1 Features VI", s1_nodes_vi, s1_edges_vi,
-        canvas_w=21.2, canvas_h=6.85, title_fs=21.5, sub_fs=18.0, edge_fs=14.8, groups=s1_groups_vi,
+        canvas_w=21.2, canvas_h=6.85, title_fs=23.5, sub_fs=18.0, edge_fs=14.8, groups=s1_groups_vi,
     )
 
     s2_groups_en = [
@@ -580,7 +580,7 @@ def build_architecture_diagrams():
     ]
     render_minimal_diagram(
         "03_arch_stage2_en", "Stage 2 Model Conformal EN", s2_nodes_en, s2_edges_en,
-        canvas_w=21.2, canvas_h=5.95, title_fs=22.0, sub_fs=18.2, edge_fs=15.0, groups=s2_groups_en,
+        canvas_w=21.2, canvas_h=5.95, title_fs=24.0, sub_fs=18.2, edge_fs=15.0, groups=s2_groups_en,
     )
 
     s2_groups_vi = [
@@ -614,7 +614,7 @@ def build_architecture_diagrams():
     ]
     render_minimal_diagram(
         "03_arch_stage2_vi", "Stage 2 Model Conformal VI", s2_nodes_vi, s2_edges_vi,
-        canvas_w=21.2, canvas_h=5.95, title_fs=22.0, sub_fs=18.2, edge_fs=15.0, groups=s2_groups_vi,
+        canvas_w=21.2, canvas_h=5.95, title_fs=24.0, sub_fs=18.2, edge_fs=15.0, groups=s2_groups_vi,
     )
 
     block_focus_specs = [
@@ -685,14 +685,14 @@ def build_architecture_diagrams():
 
     for stem, pname, left_b, mids, right_b, elabels in block_focus_specs:
         nodes = [
-            dict(id="L", x=0.20, y=0.42, w=3.15, h=1.62, role="muted", title=left_b["title"], sub=left_b["sub"]),
-            dict(id="M1", x=4.95, y=0.42, w=3.55, h=1.62, role="main", title=mids[0]["title"], sub=mids[0]["sub"]),
-            dict(id="M2", x=10.10, y=0.42, w=3.65, h=1.62, role="highlight", title=mids[1]["title"], sub=mids[1]["sub"]),
-            dict(id="M3", x=15.35, y=0.42, w=3.55, h=1.62, role="main", title=mids[2]["title"], sub=mids[2]["sub"]),
-            dict(id="R", x=20.50, y=0.42, w=3.15, h=1.62, role="muted", title=right_b["title"], sub=right_b["sub"]),
+            dict(id="L", x=0.20, y=0.42, w=3.35, h=1.50, role="muted", title=left_b["title"], sub=left_b["sub"]),
+            dict(id="M1", x=5.15, y=0.42, w=3.95, h=1.50, role="main", title=mids[0]["title"], sub=mids[0]["sub"]),
+            dict(id="M2", x=10.70, y=0.42, w=4.15, h=1.50, role="highlight", title=mids[1]["title"], sub=mids[1]["sub"]),
+            dict(id="M3", x=16.45, y=0.42, w=3.95, h=1.50, role="main", title=mids[2]["title"], sub=mids[2]["sub"]),
+            dict(id="R", x=22.00, y=0.42, w=3.35, h=1.50, role="muted", title=right_b["title"], sub=right_b["sub"]),
         ]
         groups = [
-            dict(x=4.95, y=0.18, w=13.95, h=2.62, lx_off=0.0, label=pname),
+            dict(x=5.15, y=0.18, w=15.25, h=2.55, lx_off=0.0, label=pname),
         ]
         edges = [
             dict(src="L", dst="M1", s_side="R", d_side="L", label=elabels[0], dy=0.38, active=False),
@@ -702,7 +702,7 @@ def build_architecture_diagrams():
         ]
         render_minimal_diagram(
             stem, pname, nodes, edges,
-            canvas_w=23.90, canvas_h=3.05, title_fs=22.0, sub_fs=18.5, edge_fs=15.5, groups=groups,
+            canvas_w=25.60, canvas_h=2.95, title_fs=24.5, sub_fs=18.5, edge_fs=15.5, groups=groups,
         )
 
     build_visual_q1_overview("en")
