@@ -229,7 +229,7 @@ def build_deck():
         prs, logo_path,
         "UniMIC-ESM2:\nDrug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents",
         [
-            ("GRADUATION RESEARCH I — FINAL PROJECT DEFENSE", True, NAVY, 21),
+            ("GRADUATION RESEARCH II — FINAL PROJECT DEFENSE", True, NAVY, 21),
             ("Student: Nguyen Bich Loan (20235966) — Global ICT, SoICT, HUST", False, DARK, 20),
             ("Supervisor: Dr. Nguyen Hong Quang — Dept. of Computer Engineering", False, DARK, 20),
             ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, TEAL, 20),

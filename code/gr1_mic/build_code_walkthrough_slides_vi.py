@@ -295,7 +295,7 @@ def build_walkthrough():
 
     sl = add_slide(prs, "MÔ TẢ MÃ NGUỒN UniMIC-ESM2 — THÔNG TIN & LIÊN KẾT BẮT BUỘC")
     add_card(sl, 0.38, 0.92, 12.56, 1.25, "Đề tài: UniMIC-ESM2 — Dự báo MIC có khoảng tin cậy Conformal xuyên bộ vi khuẩn & châu lục", [
-        "SV: Nguyễn Bích Loan (20235966 • Global ICT, SoICT, HUST)  |  GVHD: TS. Nguyễn Hồng Quang  |  Học phần: GR1 (2026)",
+        "SV: Nguyễn Bích Loan (20235966 • Global ICT, SoICT, HUST)  |  GVHD: TS. Nguyễn Hồng Quang  |  Học phần: GR2 (2026)",
     ], fill=SOFT_BG, accent=NAVY, font_pt=20)
     add_bullets(sl, 0.42, 2.28, 12.50, 4.35, [
         ("Link mã nguồn nhóm (GitHub)", "https://github.com/bennyy117/adaptive_salmonella  (mã nguồn chính trong code/gr1_mic/)"),

@@ -35,7 +35,7 @@ adaptive_salmonella/
 │   ├── ban_thao_2_mic/                # Manuscript 2 artifacts (verified by soat_ban_thao_2.py)
 │   ├── du_doan_tat_ca.csv             # Immutable Manuscript 2 ledger [993, 311]
 │   └── mic_* / gr1_* / seqgraph_data  # Clean cohorts, preregistrations & 11 independent verify_ha*.py suites
-└── submission_final_unimic/           # Final HUST SoICT GR1 report (PDF + LaTeX) & slides (PPTX + PDF)
+└── submission_final_unimic/           # Final HUST SoICT GR2 report (PDF + LaTeX) & slides (PPTX + PDF)
 ```
 
 ---

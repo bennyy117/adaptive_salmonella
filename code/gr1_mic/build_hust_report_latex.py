@@ -421,7 +421,7 @@ def write_all_files():
 \thispagestyle{empty}
 \begin{center}
 {\textbf{\large{HANOI UNIVERSITY OF SCIENCE AND TECHNOLOGY}}}\\[3.2cm]
-{\textbf{\huge{GRADUATION RESEARCH I}}}\\[0.9cm]
+{\textbf{\huge{GRADUATION RESEARCH II}}}\\[0.9cm]
 {\textbf{\Large{UniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents}}}\\[1.2cm]
 
 {\textbf{\large{NGUYEN BICH LOAN}}}\\
@@ -764,7 +764,7 @@ def write_all_files():
 \end{center}
 \vspace{1.0cm}
 
-I would like to express my deepest gratitude to my supervisor, Dr.\ Nguyen Hong Quang, Department of Computer Engineering, School of Information and Communications Technology (SoICT), Hanoi University of Science and Technology (HUST), for his dedicated mentorship, critical scientific feedback, and continuous encouragement throughout Graduation Research I. His rigorous insistence on preventing data leakage, documenting exact tensor specifications, and verifying every experimental claim directly shaped the preregistered methodology and automated verification suite presented in this thesis.
+I would like to express my deepest gratitude to my supervisor, Dr.\ Nguyen Hong Quang, Department of Computer Engineering, School of Information and Communications Technology (SoICT), Hanoi University of Science and Technology (HUST), for his dedicated mentorship, critical scientific feedback, and continuous encouragement throughout Graduation Research II. His rigorous insistence on preventing data leakage, documenting exact tensor specifications, and verifying every experimental claim directly shaped the preregistered methodology and automated verification suite presented in this thesis.
 
 I am also grateful to the faculty members of the Global ICT program at SoICT--HUST for providing a strong foundation in machine learning, statistical modeling, and software engineering. Furthermore, I acknowledge the open scientific resources that made this large-scale multi-order validation possible: the Bacterial and Viral Bioinformatics Resource Center (BV-BRC) for curated laboratory broth-dilution antimicrobial susceptibility data, the National Center for Biotechnology Information (NCBI) RefSeq/NDARO protein repository, and Meta AI for releasing the open-source ESM-2 protein language models.
 
@@ -844,7 +844,7 @@ A prominent recent benchmark in this domain is the \gls{SARPLLM} platform introd
 \section{Research Objectives and Ten-Round Preregistered Discipline}
 \label{sec:ch1_objectives}
 
-The overarching objective of this Graduation Research I project is to engineer, mathematically formalize, and rigorously validate a \textbf{drug-mapping catalog-free}, uncertainty-calibrated, CPU-efficient censored ordinal \gls{MIC} framework---\textbf{\texttt{UniMIC-ESM2}}---that systematically resolves all five bottlenecks identified above while remaining 100\% transparent about biological and statistical boundaries.
+The overarching objective of this Graduation Research II project is to engineer, mathematically formalize, and rigorously validate a \textbf{drug-mapping catalog-free}, uncertainty-calibrated, CPU-efficient censored ordinal \gls{MIC} framework---\textbf{\texttt{UniMIC-ESM2}}---that systematically resolves all five bottlenecks identified above while remaining 100\% transparent about biological and statistical boundaries.
 
 To eliminate hindsight bias and selective reporting (\textit{p}-hacking), the entire research program was executed across \textbf{ten consecutive preregistered, falsifiable experimental rounds (\texttt{HAV} through \texttt{HBE})}. Before executing code in each round, an immutable \texttt{PREREGISTRATION\_*.md} protocol specifying exact primary hypotheses, negative-control sanity gates (\texttt{G0a}/\texttt{G0b}), prior confidence probabilities, and pass/fail thresholds was written and locked. Across all ten rounds, \textbf{96 falsifiable predictions} were scored prospectively: \textbf{64 passed and 32 failed} against a prior expected miss count of \textbf{23.55} (well-calibrated scientific humility). Every failure drove a principled mechanistic discovery rather than post-hoc tuning:
 \begin{itemize}[leftmargin=20pt]
