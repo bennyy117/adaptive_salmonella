@@ -194,7 +194,7 @@ def save_speaker_scripts(notes_list):
         "",
         "Sinh viên: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST)",
         "Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang",
-        "Thời lượng dự kiến: 12 đến 15 phút (20 slide)",
+        f"Thời lượng dự kiến: 12 đến 15 phút ({len(notes_list)} slide)",
         "",
     ]
     for snum, title, script in notes_list:
@@ -211,7 +211,7 @@ def save_speaker_scripts(notes_list):
     p_meta = doc.add_paragraph(
         "Sinh viên: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST)\n"
         "Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang\n"
-        "Thời lượng dự kiến: 12 đến 15 phút (20 slide)"
+        f"Thời lượng dự kiến: 12 đến 15 phút ({len(notes_list)} slide)"
     )
     for run in p_meta.runs:
         run.font.size = DocPt(11)
@@ -451,15 +451,20 @@ def build_deck():
     ], font_pt=20, space_after=4)
 
     sl = add_slide(
-        prs, "Training Convergence & Flat Hyperparameter Plateaus", notes_list,
-        "Hình bên trái ghi lại đường cong hội tụ thực tế của bộ tối ưu L-BFGS-B trên dữ liệu thật A. baumannii imipenem: "
-        "cả hàm mất mát huấn luyện lẫn tập kiểm định đều giảm trơn tru và hội tụ trong vòng 15 đến 35 bước lặp, chuẩn đạo hàm "
-        "giảm nhanh xuống dưới ngưỡng dừng. Hình bên phải chứng minh các siêu tham số mặc định không hề bị chọn theo cảm tính: "
-        "SelfCoreDecouple cho kết quả giống hệt nhau trên cả 5 điểm lưới, còn SelfTau và w_prog_ess đều nằm trên vùng cao nguyên "
-        "phẳng rộng gấp 7 đến 16 lần."
+        prs, "Training Convergence: Real L-BFGS-B Optimization", notes_list,
+        "Biểu đồ này ghi lại đường cong hội tụ thực tế của bộ tối ưu L-BFGS-B trên dữ liệu thật A. baumannii imipenem. "
+        "Cả hàm mất mát huấn luyện lẫn kiểm định đều giảm trơn tru và hội tụ nhanh trong vòng 15 đến 35 bước lặp, "
+        "trong khi chuẩn đạo hàm giải tích giảm nhanh xuống dưới ngưỡng dừng."
     )
-    add_pic_fit(sl, ARCH / "plot_loss_lbfgs.png", 0.35, 1.05, 6.25, 5.35)
-    add_pic_fit(sl, ARCH / "plot_sensitivity_plateaus.png", 6.72, 1.05, 6.25, 5.35)
+    add_pic_fit(sl, ARCH / "plot_loss_lbfgs.png", 0.35, 1.00, 12.62, 5.55)
+
+    sl = add_slide(
+        prs, "Hyperparameter Stability: Wide Flat Sensitivity Plateaus", notes_list,
+        "Slide này chứng minh các siêu tham số mặc định không hề bị chọn theo cảm tính hay ăn khớp tập test. "
+        "SelfCoreDecouple cho kết quả chính xác 100% giống hệt nhau trên cả 5 điểm lưới, còn SelfTau và w_prog_ess "
+        "đều nằm giữa vùng cao nguyên phẳng rộng gấp 7 đến 16 lần."
+    )
+    add_pic_fit(sl, ARCH / "plot_sensitivity_plateaus.png", 0.35, 1.00, 12.62, 5.55)
 
     sl = add_slide(
         prs, "4. Result 1: Catalog-Free Salmonella & LOFO Transfer", notes_list,
@@ -469,15 +474,15 @@ def build_deck():
         "log-likelihood đạt -0,9606 nats. Đặc biệt ở bài kiểm tra che hoàn toàn cả họ gen LOFO, mô hình chuyển giao thành công "
         "4 trên 5 họ gen trong khi 3-mer và mô hình rời rạc chỉ đạt 0 trên 5."
     )
-    add_pic_fit(sl, B3 / "hinh_1_salmonella_lofo.png", 0.35, 1.00, 7.75, 5.60)
-    add_panel(sl, 8.25, 1.10, 4.65, 5.40, "10 Unseen Serovars", [
-        "• VME: 2.12% (46 / 2,172)",
-        "• Resistant sens: 97.88%",
-        "• Clear S calls: 83.05%",
-        "• S/R AUROC: 0.9847",
-        "• Coverage: 91.51% (w = 2.70)",
-        "• Held-out LL: -0.9606 nats",
-        "• LOFO: 4 / 5 (vs 0 / 5 base)",
+    add_pic_fit(sl, ARCH / "slide_chart_1_sal_lofo.png", 0.30, 1.05, 8.20, 5.45)
+    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "10 Unseen Serovars", [
+        "• VME: 2.12% (46/2,172)",
+        "• Res. sens: 97.88%",
+        "• Clear S: 83.05%",
+        "• AUROC: 0.9847",
+        "• Coverage: 91.51%",
+        "• LL: -0.9606 nats",
+        "• LOFO: 4 / 5 families",
     ], accent=NAVY)
 
     sl = add_slide(
@@ -488,15 +493,15 @@ def build_deck():
         "cận trên Conformal, các mô hình cây không trọng số bị vọt VME lên tới 41,7% đến 49,4%, bỏ sót khoảng 1.000 ca kháng thuốc. "
         "UniMIC-ESM2 vừa giảm VME từ 20 đến 23 lần, vừa thắng có ý nghĩa thống kê toàn bộ 5 đối thủ về log-likelihood."
     )
-    add_pic_fit(sl, B3 / "hinh_6_fair_ml_sensitivity.png", 0.35, 1.00, 7.65, 5.60)
-    add_panel(sl, 8.15, 1.10, 4.75, 5.40, "Graph vs. Head Gains", [
-        "• ESM-2 graph lifts fair GBDT",
-        "  AUROC +7.1 pp (0.912 -> 0.982).",
-        "• Fair trees suffer 41.7% to 49.4%",
-        "  VME (906 to 1,073 missed R).",
-        "• UniMIC cuts VME 20 to 23x",
-        "  AND beats all 5 on LL",
-        "  (p = 2.94e-8 to 0.021).",
+    add_pic_fit(sl, ARCH / "slide_chart_2_fair_ml.png", 0.30, 1.05, 8.20, 5.45)
+    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "Graph vs. Head", [
+        "• ESM-2 boosts GBDT",
+        "  AUROC +7.1 pp.",
+        "• Fair trees hit 41.7%",
+        "  to 49.4% VME!",
+        "• UniMIC cuts VME",
+        "  20 to 23x AND wins",
+        "  LL (p <= 0.021).",
     ], accent=CRIMSON)
 
     sl = add_slide(
@@ -506,10 +511,9 @@ def build_deck():
         "tăng 195 lần từ 0,3% lên 50,8%. Khi có thêm ít mẫu gán nhãn từ 20 đến 50 chủng đích, AdaptiveTransfer giảm VME trên "
         "K. pneumoniae đa kháng gấp 10 lần ngay tại 20 mẫu (từ 33,8% xuống 3,3%) và không hề gặp hiện tượng chuyển giao âm."
     )
-    add_pic_fit(sl, B3 / "hinh_2_selfcore_decouple.png", 0.35, 1.00, 6.20, 4.45)
-    add_pic_fit(sl, B3 / "hinh_3_fewshot_curves.png", 6.72, 1.00, 6.20, 4.45)
-    add_bullets(sl, 0.45, 5.58, 12.4, 1.05, [
-        ("Key Takeaway", "Zero-label E. coli FOX calls jump 15x (5.2% -> 77.5%) and AUG 195x (0.3% -> 50.8%); K. pn. VME drops 10x at n = 20 (33.8% -> 3.3%)."),
+    add_pic_fit(sl, ARCH / "slide_chart_3_core_fewshot.png", 0.32, 1.00, 12.68, 4.55)
+    add_bullets(sl, 0.45, 5.65, 12.4, 0.95, [
+        ("Takeaway", "225/225 (100%) core precision across 4 genera & 3 orders; K. pn. FOX shuts off prior 90% to learn blaKPC/NDM-1/OXA-48."),
     ], font_pt=20, space_after=4)
 
     sl = add_slide(
@@ -520,16 +524,15 @@ def build_deck():
         "cả phiên bản dùng ngưỡng Salmonella, còn độ phủ Conformal hồi phục chuẩn lên 90,50%. Phép thử nhân quả thu hẹp khung đo "
         "theo chuẩn máy Vitek khẳng định SelfTau thắng tuyệt đối 6 trên 6 kháng sinh."
     )
-    add_pic_fit(sl, B3 / "hinh_4_cross_continent.png", 0.35, 1.00, 7.75, 5.60)
-    add_panel(sl, 8.25, 1.10, 4.65, 5.40, "4-Continent Rescue", [
-        "• EU -> NA NAL: +11.85 nats",
-        "  (-13.85 -> -1.995).",
-        "• 4-continent LL: -1.355",
-        "  (beats SalTau -1.465).",
-        "• Coverage: 76.48% -> 90.50%",
-        "  (NAL: 16.3% -> 99.9%).",
-        "• Vitek causal test: 6 / 6 wins",
-        "  (+8.6 pp EA).",
+    add_pic_fit(sl, ARCH / "slide_chart_4_continent.png", 0.30, 1.05, 8.20, 5.45)
+    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "4-Continent Rescue", [
+        "• EU->NA NAL: +11.85",
+        "  (-13.85 -> -2.00).",
+        "• Mean LL: -1.355",
+        "  (beats SalTau).",
+        "• Cov: 76.5% -> 90.5%.",
+        "• Vitek causal test:",
+        "  6/6 wins (+8.6 pp).",
     ], accent=NAVY)
 
     sl = add_slide(
@@ -540,16 +543,15 @@ def build_deck():
         "A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi "
         "khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT."
     )
-    add_pic_fit(sl, B3 / "hinh_7_qrdr_crab_paer.png", 0.35, 1.00, 7.65, 5.60)
-    add_panel(sl, 8.15, 1.10, 4.75, 5.40, "Order 2, Order 3 & Time", [
-        "• Future E. coli + QRDR/Porin:",
-        "  +0.404 nats LL, 0.00% CIP VME.",
-        "• Abau6 CRAB (Order 2, 828 eq):",
-        "  #1 LL (-0.9061), 89.9% Cov,",
-        "  0.9045 carbapenem AUROC.",
-        "• Paer6 (Order 3, 1,490 eq):",
-        "  #1 LL (-1.4327, 30/30 GBDT),",
-        "  #1 AUROC (0.7548), 91.1% Cov.",
+    add_pic_fit(sl, ARCH / "slide_chart_5_multiorder.png", 0.30, 1.05, 8.20, 5.45)
+    add_panel(sl, 8.65, 1.12, 4.30, 5.30, "Order 2, 3 & Time", [
+        "• Future E. coli QRDR:",
+        "  +0.404 nats, 0% VME.",
+        "• Abau6 (Order 2):",
+        "  #1 LL, 89.9% Cov,",
+        "  0.905 carb AUROC.",
+        "• Paer6 (Order 3):",
+        "  #1 LL, 30/30 GBDT.",
     ], accent=NAVY)
 
     sl = add_slide(

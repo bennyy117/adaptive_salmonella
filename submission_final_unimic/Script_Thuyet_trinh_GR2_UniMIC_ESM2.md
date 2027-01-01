@@ -2,7 +2,7 @@
 
 Sinh viên: Nguyễn Bích Loan (20235966, Global ICT, SoICT, HUST)
 Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang
-Thời lượng dự kiến: 12 đến 15 phút (20 slide)
+Thời lượng dự kiến: 12 đến 15 phút (21 slide)
 
 ## Slide 1: Title Slide
 
@@ -48,38 +48,42 @@ Hai mảnh ghép cuối cùng giải quyết dịch chuyển phân bố và đ�
 
 Về dữ liệu, toàn bộ 26.780 mẫu MIC kiểm thử ngoài đều được lọc nghiêm ngặt: 100% đo bằng phương pháp phòng thí nghiệm pha loãng mg/L, 0% khoanh giấy khuếch tán và 0 trùng lặp BioSample trên toàn bộ 4.503 bộ gen. Dữ liệu phủ ba bộ vi khuẩn khác nhau gồm Enterobacterales, Moraxellales và Pseudomonadales với 669 protein RefSeq duy nhất. Mọi thống kê tiền xử lý, tâm hóa đồ thị, chọn siêu tham số và hiệu chuẩn Conformal đều được khóa chặt bên trong tập huấn luyện để chống rò rỉ tuyệt đối.
 
-## Slide 12: Training Convergence & Flat Hyperparameter Plateaus
+## Slide 12: Training Convergence: Real L-BFGS-B Optimization
 
-Hình bên trái ghi lại đường cong hội tụ thực tế của bộ tối ưu L-BFGS-B trên dữ liệu thật A. baumannii imipenem: cả hàm mất mát huấn luyện lẫn tập kiểm định đều giảm trơn tru và hội tụ trong vòng 15 đến 35 bước lặp, chuẩn đạo hàm giảm nhanh xuống dưới ngưỡng dừng. Hình bên phải chứng minh các siêu tham số mặc định không hề bị chọn theo cảm tính: SelfCoreDecouple cho kết quả giống hệt nhau trên cả 5 điểm lưới, còn SelfTau và w_prog_ess đều nằm trên vùng cao nguyên phẳng rộng gấp 7 đến 16 lần.
+Biểu đồ này ghi lại đường cong hội tụ thực tế của bộ tối ưu L-BFGS-B trên dữ liệu thật A. baumannii imipenem. Cả hàm mất mát huấn luyện lẫn kiểm định đều giảm trơn tru và hội tụ nhanh trong vòng 15 đến 35 bước lặp, trong khi chuẩn đạo hàm giải tích giảm nhanh xuống dưới ngưỡng dừng.
 
-## Slide 13: 4. Result 1: Catalog-Free Salmonella & LOFO Transfer
+## Slide 13: Hyperparameter Stability: Wide Flat Sensitivity Plateaus
+
+Slide này chứng minh các siêu tham số mặc định không hề bị chọn theo cảm tính hay ăn khớp tập test. SelfCoreDecouple cho kết quả chính xác 100% giống hệt nhau trên cả 5 điểm lưới, còn SelfTau và w_prog_ess đều nằm giữa vùng cao nguyên phẳng rộng gấp 7 đến 16 lần.
+
+## Slide 14: 4. Result 1: Catalog-Free Salmonella & LOFO Transfer
 
 Bước sang phần kết quả thực nghiệm. Trước hết, trên 10 serovar Salmonella hoàn toàn chưa thấy với 14.683 mẫu MIC, UniMIC-ESM2 không dùng bảng tra gen thuốc đạt tỉ lệ VME chỉ 2,12%, tức 46 ca sót trên 2.172 ca kháng, tương ứng độ nhạy ca kháng 97,88% đồng thời vẫn loại trừ chắc chắn 83,05% ca nhạy cảm. Độ phủ Conformal đạt 91,51%, AUROC đạt 0,9847 và log-likelihood đạt -0,9606 nats. Đặc biệt ở bài kiểm tra che hoàn toàn cả họ gen LOFO, mô hình chuyển giao thành công 4 trên 5 họ gen trong khi 3-mer và mô hình rời rạc chỉ đạt 0 trên 5.
 
-## Slide 14: Result 1B: Fair Unweighted ML Decomposition (Round HBD)
+## Slide 15: Result 1B: Fair Unweighted ML Decomposition (Round HBD)
 
 Để đối chứng công bằng nhất với các mô hình học máy cổ điển, chúng em loại bỏ hoàn toàn trọng số lớp gây lệch xác suất trên GBDT, Random Forest và MLP, thậm chí đưa chính đặc trưng đồ thị ESM-2 của chúng em vào cho GBDT. Kết quả tách bạch rất rõ: đồ thị ESM-2 tự nó giúp GBDT tăng 7,1 điểm phần trăm AUROC. Tuy nhiên, nếu thiếu mô hình hồi quy kiểm duyệt và cận trên Conformal, các mô hình cây không trọng số bị vọt VME lên tới 41,7% đến 49,4%, bỏ sót khoảng 1.000 ca kháng thuốc. UniMIC-ESM2 vừa giảm VME từ 20 đến 23 lần, vừa thắng có ý nghĩa thống kê toàn bộ 5 đối thủ về log-likelihood.
 
-## Slide 15: Result 2 & 3: SelfCoreDecouple & Cross-Genus Few-Shot
+## Slide 16: Result 2 & 3: SelfCoreDecouple & Cross-Genus Few-Shot
 
 Khi chuyển sang các chi vi khuẩn khác là E. coli và K. pneumoniae, SelfCoreDecouple lập tức giải cứu dự báo không cần nhãn trên E. coli: số ca kết luận chắc chắn với cefoxitin tăng 15 lần từ 5,2% lên 77,5%, và với amoxicillin/clavulanate tăng 195 lần từ 0,3% lên 50,8%. Khi có thêm ít mẫu gán nhãn từ 20 đến 50 chủng đích, AdaptiveTransfer giảm VME trên K. pneumoniae đa kháng gấp 10 lần ngay tại 20 mẫu (từ 33,8% xuống 3,3%) và không hề gặp hiện tượng chuyển giao âm.
 
-## Slide 16: Result 4: Four Real Cross-Continent Shifts & Vitek Causal Test
+## Slide 17: Result 4: Four Real Cross-Continent Shifts & Vitek Causal Test
 
 Ở kịch bản triển khai xuyên lục địa giữa Bắc Mỹ, Châu Âu và Đông Nam Á, mô hình không điều chuẩn ngưỡng bị sụp đổ nặng tới -13,85 nats trên thuốc nalidixic acid và độ phủ Conformal tụt xuống 76,48%. Nhờ kết hợp SelfTau và w_prog_ess, log-likelihood trên nalidixic acid tăng vọt +11,85 nats, trung bình 4 chiều lục địa tăng từ -2,289 lên -1,355 nats, vượt cả phiên bản dùng ngưỡng Salmonella, còn độ phủ Conformal hồi phục chuẩn lên 90,50%. Phép thử nhân quả thu hẹp khung đo theo chuẩn máy Vitek khẳng định SelfTau thắng tuyệt đối 6 trên 6 kháng sinh.
 
-## Slide 17: Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin
+## Slide 18: Result 5: Multi-Order (CRAB6, Paer6), Temporal & QRDR/Porin
 
 Trong đợt kiểm thử mở rộng HBE, chúng em chứng minh hệ thống mở rộng tốt sang hai bộ vi khuẩn xa hơn và biến đổi theo thời gian. Với nhánh QRDR và Porin trên E. coli tương lai giai đoạn 2013 đến 2022, mọi độ đo đều tăng đồng loạt: log-likelihood tăng +0,404 nats, EA tăng lên 84,3% và VME ciprofloxacin giảm về đúng 0,00%. Trên bộ vi khuẩn thứ hai A. baumannii CRAB gồm 6 thuốc, UniMIC đứng số 1 về log-likelihood (-0,9061) với AUROC carbapenem 0,9045. Trên bộ vi khuẩn thứ ba P. aeruginosa, UniMIC đứng số 1 cả về log-likelihood lẫn AUROC, thắng tuyệt đối 30 trên 30 trước GBDT.
 
-## Slide 18: Statistical Verification: Paired Bootstrap & Wilcoxon Tests
+## Slide 19: Statistical Verification: Paired Bootstrap & Wilcoxon Tests
 
 Mọi khẳng định vượt trội đều được kiểm định thống kê chặt chẽ bằng paired Bootstrap 2.000 lần lặp và kiểm định Wilcoxon hai phía trên từng cặp đơn vị đánh giá. Như bảng tóm tắt cho thấy, khoảng tin cậy 95% đều dương rõ rệt và giá trị p rất nhỏ trên cả Salmonella, chuyển giao liên chi, mở rộng QRDR và hai bộ vi khuẩn Order 2, Order 3.
 
-## Slide 19: 5. Honest Limits, Clinical SOP & Future Work
+## Slide 20: 5. Honest Limits, Clinical SOP & Future Work
 
 Cuối cùng, chúng em trình bày thẳng thắn những giới hạn thực tế của hệ thống. Theo chuẩn FDA cho thiết bị xét nghiệm độc lập, VME phải dưới 1,5% và EA đạt ít nhất 90% trên mọi thuốc. Vì các cơ chế ngoài vùng mã hóa như đột biến promoter hay bơm đẩy điều hòa ở P. aeruginosa vẫn tạo trần sinh học, UniMIC-ESM2 được định vị trung thực là công cụ giám sát bộ gen và phân tầng rủi ro lâm sàng. Quy trình triển khai khuyến nghị gồm tách lõi không nhãn tại bệnh viện, hiệu chuẩn lại sau mỗi 50 chủng mới và chuyển các ca giáp ranh đi nuôi cấy. Hướng mở rộng tiếp theo là mã hóa vùng promoter, dự báo kháng sinh mới với ChemBERTa-2 và kiểm chứng tiến cứu tại bệnh viện.
 
-## Slide 20: Thank You & Q&A
+## Slide 21: Thank You & Q&A
 
 Phần trình bày của em đến đây là kết thúc. Em xin trân trọng cảm ơn thầy cô đã lắng nghe và rất mong nhận được câu hỏi cũng như góp ý từ hội đồng ạ.
