@@ -238,7 +238,7 @@ def build_deck():
     tb2 = sl0.shapes.add_textbox(Inches(0.45), Inches(4.15), Inches(8.6), Inches(2.5))
     tf2 = tb2.text_frame; tf2.word_wrap = True
     for i, (txt, bld, col) in enumerate([
-        ("GRADUATION RESEARCH II | FINAL DEFENSE", True, NAVY),
+        ("GRADUATION RESEARCH II", True, NAVY),
         ("Student: Nguyen Bich Loan (20235966), Global ICT, SoICT, HUST", False, DARK),
         ("Supervisor: Dr. Nguyen Hong Quang, Dept. of Computer Engineering", False, DARK),
         ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, MUTED),
@@ -606,16 +606,18 @@ def build_deck():
 
     sl_end = prs.slides.add_slide(prs.slide_layouts[10])
     clean_placeholders(sl_end)
-    tb = sl_end.shapes.add_textbox(Inches(5.2), Inches(2.25), Inches(7.6), Inches(3.5))
-    tf = tb.text_frame; tf.word_wrap = True
-    r0 = tf.paragraphs[0].add_run(); r0.text = "THANK YOU!"
-    r0.font.name = FONT; r0.font.size = Pt(46); r0.font.bold = True; r0.font.color.rgb = CRIMSON
-    p1 = tf.add_paragraph(); p1.space_before = Pt(18)
-    r1 = p1.add_run(); r1.text = "Questions & Discussion"
-    r1.font.name = FONT; r1.font.size = Pt(28); r1.font.bold = True; r1.font.color.rgb = NAVY
-    p2 = tf.add_paragraph(); p2.space_before = Pt(16)
-    r2 = p2.add_run(); r2.text = "Code & 104/104 Audit: https://github.com/bennyy117/adaptive_salmonella"
-    r2.font.name = FONT; r2.font.size = Pt(20); r2.font.color.rgb = DARK
+    tb = sl_end.shapes.add_textbox(Inches(4.95), Inches(2.65), Inches(7.90), Inches(2.0))
+    tf = tb.text_frame
+    tf.word_wrap = True
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    p0 = tf.paragraphs[0]
+    p0.alignment = PP_ALIGN.CENTER
+    r0 = p0.add_run()
+    r0.text = "THANK YOU!"
+    r0.font.name = FONT
+    r0.font.size = Pt(52)
+    r0.font.bold = True
+    r0.font.color.rgb = CRIMSON
     end_script = (
         "Phần trình bày của em đến đây là kết thúc. Em xin trân trọng cảm ơn thầy cô đã lắng nghe và "
         "rất mong nhận được câu hỏi cũng như góp ý từ hội đồng ạ."

@@ -279,7 +279,7 @@ def build_walkthrough():
     tbc2 = sl_cov.shapes.add_textbox(Inches(0.45), Inches(4.15), Inches(8.6), Inches(2.5))
     tfc2 = tbc2.text_frame; tfc2.word_wrap = True
     for i, (txt, bld, col) in enumerate([
-        ("GRADUATION RESEARCH II (GR2) | MÔ TẢ MÃ NGUỒN", True, NAVY),
+        ("GRADUATION RESEARCH II (GR2)", True, NAVY),
         ("Sinh viên: Nguyễn Bích Loan (20235966), Global ICT, SoICT, HUST", False, DARK),
         ("Giảng viên hướng dẫn: TS. Nguyễn Hồng Quang, Kỹ thuật Máy tính", False, DARK),
         ("GitHub: https://github.com/bennyy117/adaptive_salmonella", False, DARK),
@@ -800,16 +800,18 @@ def build_walkthrough():
 
     sl = prs.slides.add_slide(prs.slide_layouts[10])
     clean_placeholders(sl)
-    tb = sl.shapes.add_textbox(Inches(5.15), Inches(2.15), Inches(7.70), Inches(3.8))
-    tf = tb.text_frame; tf.word_wrap = True
-    r0 = tf.paragraphs[0].add_run(); r0.text = "XIN CẢM ƠN!"
-    r0.font.name = FONT; r0.font.size = Pt(44); r0.font.bold = True; r0.font.color.rgb = CRIMSON
-    p1 = tf.add_paragraph(); p1.space_before = Pt(16)
-    r1 = p1.add_run(); r1.text = "Nguyễn Bích Loan (20235966) | Global ICT, SoICT, HUST"
-    r1.font.name = FONT; r1.font.size = Pt(22); r1.font.bold = True; r1.font.color.rgb = NAVY
-    p2 = tf.add_paragraph(); p2.space_before = Pt(14)
-    r2 = p2.add_run(); r2.text = "Mã nguồn: https://github.com/bennyy117/adaptive_salmonella"
-    r2.font.name = FONT; r2.font.size = Pt(20); r2.font.color.rgb = DARK
+    tb = sl.shapes.add_textbox(Inches(4.95), Inches(2.65), Inches(7.90), Inches(2.0))
+    tf = tb.text_frame
+    tf.word_wrap = True
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    p0 = tf.paragraphs[0]
+    p0.alignment = PP_ALIGN.CENTER
+    r0 = p0.add_run()
+    r0.text = "XIN CẢM ƠN!"
+    r0.font.name = FONT
+    r0.font.size = Pt(50)
+    r0.font.bold = True
+    r0.font.color.rgb = CRIMSON
 
     n_slides = len(prs.slides)
     min_pt = 999.0
