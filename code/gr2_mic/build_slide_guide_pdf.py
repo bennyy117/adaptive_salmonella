@@ -26,7 +26,7 @@ def render_slide_images():
         check=True, env=env,
     )
     imgs = sorted(IMG_DIR.glob("slide-*.png"))
-    assert len(imgs) == 21, f"Expected 21 slide images, got {len(imgs)}"
+    assert len(imgs) == 22, f"Expected 22 slide images, got {len(imgs)}"
     return imgs
 
 
@@ -247,17 +247,40 @@ def get_slide_guides():
         ),
         dict(
             num=11,
-            title="Slide 11: Blind Multi-Order Dataset & Anti-Leakage Design",
-            goal="Chứng minh chất lượng dữ liệu sạch 100%, quy mô đa bộ vi khuẩn và quy trình chống rò rỉ dữ liệu 7 lớp.",
+            title="Slide 11: 3A. Data Sources & All 5 Data Types Used (5 loại dữ liệu & nguồn gốc)",
+            goal="Giải thích tường minh tất cả 5 loại dữ liệu hệ thống sử dụng, định dạng cụ thể và nguồn công khai lấy từ đâu.",
             items=[
-                ("Bảng 5 tập kiểm thử mù (Total 4,503 genomes, 26,780 MICs, 13,941 Exact)", "Gồm S. enterica (10 serovar mới), E. coli (NA <-> EU và tương lai 2013 đến 2022), K. pneumoniae (97,3% ngoài Mỹ, gồm Việt Nam và Thái Lan), A. baumannii CRAB (bộ thứ 2, ưu tiên số 1 của WHO), P. aeruginosa (bộ thứ 3, 78,8% ngoài Mỹ)."),
-                ("100% Laboratory Method, 100% mg/L, 0% Disk Diffusion", "Loại bỏ sạch mọi bản ghi dự đoán máy tính và phép đo khoanh giấy khuếch tán; chỉ giữ đúng dữ liệu nuôi cấy pha loãng chuẩn phòng thí nghiệm."),
-                ("7-Layer Anti-Leakage (7 lớp chống rò rỉ dữ liệu)", "1) 0 trùng BioSample (1 chủng không bao giờ vừa ở train vừa ở test); 2) Tách rời hoàn toàn serovar/lục địa/năm; 3) Tâm hóa ESM-2 chỉ trên tập train; 4) Chọn siêu tham số bằng 3-fold CV lồng trong train; 5) SelfCoreDecouple và w_prog_ess dùng 0% nhãn test; 6) Hiệu chuẩn Conformal dùng 5-fold OOF (out-of-fold, không tính trên chính điểm vừa học); 7) Tách thời gian nghiêm ngặt quá khứ đoán tương lai."),
+                ("1. Broth MICs (Nhãn nồng độ MIC nuôi cấy pha loãng)", "Lấy từ bảng genome_amr trên cơ sở dữ liệu công khai BV-BRC (https://www.bv-brc.org, tiền thân là PATRIC, Olson et al., Nucleic Acids Research 2023). Gồm 16.650 MIC huấn luyện nguồn và 26.780 MIC kiểm thử mù (đơn vị mg/L), mã hóa thành cặp (chỉ số bậc j, loại kiểm duyệt k thuộc {=, <=, >})."),
+                ("2. Gene Matrix (Ma trận nhị phân 0/1 sự có mặt của gen kháng)", "Lấy tự động từ chú giải gen đặc hiệu NCBI NDARO tích hợp trên BV-BRC, tạo ma trận X_raw kích thước N x 669 (mỗi cột là một mã protein NCBI RefSeq WP_*, tuyệt đối không dùng bảng tra gen nào kháng thuốc nào)."),
+                ("3. Protein FASTA (Chuỗi axit amin của 669 protein)", "Tải chuỗi axit amin gốc từ NCBI RefSeq / BV-BRC cho đúng 669 protein duy nhất, đưa 1 lần qua mô hình ESM-2 150M tiền huấn luyện trên UniRef50 (Meta AI, Lin et al., Science 2023) để ra ma trận 669 x 640 và lưu đệm (cache) có kiểm tra mã băm SHA-256."),
+                ("4. PGFam Seqs (Chuỗi 4 họ protein nhiễm sắc thể cho QRDR/Porin)", "Lấy trực tiếp từ BV-BRC cho 4 họ protein bảo tồn: gyrA (PGF_03272313), parC (PGF_00057270), ompF/ompK35 (PGF_00027887), ompC/ompK36 (PGF_05544637). Quét không giám sát thành 8 cột nhị phân N x 8."),
+                ("5. Metadata (Siêu dữ liệu dịch tễ & mã BioSample)", "Gồm Serovar (kiểu huyết thanh), Quốc gia/Châu lục, Năm thu thập (2001 đến 2022) và mã định danh NCBI BioSample. Loại dữ liệu này CHỈ dùng để khử trùng lặp toàn cục (0 trùng giữa train và test) và tạo các phép chia mù khắc nghiệt, KHÔNG BAO GIỜ đưa làm đặc trưng đầu vào cho mô hình."),
+                ("Strict Hygiene (Bộ lọc làm sạch 100%)", "100% Laboratory Method (chỉ giữ thí nghiệm thật), 100% mg/L, 0% Disk Diffusion (bỏ hết khoanh giấy), 0 bảng tra gen thuốc thủ công, 0 BioSample trùng lặp."),
             ],
             script=(
-                "Về dữ liệu kiểm chứng, toàn bộ 26.780 phép đo MIC kiểm thử ngoài đều được lọc chuẩn phòng thí nghiệm pha loãng mg/L, "
-                "0% khoanh giấy và 0 trùng lặp BioSample trên cả 4.503 bộ gen thuộc 3 bộ vi khuẩn. Mọi khâu tiền xử lý, tâm hóa đồ thị, "
-                "chọn siêu tham số và hiệu chuẩn Conformal đều tuân thủ 7 lớp chống rò rỉ nghiêm ngặt."
+                "Trước khi xem quy mô từng loài, slide này tổng hợp đầy đủ năm loại dữ liệu dùng trong bài và nguồn gốc công khai của từng loại. "
+                "Toàn bộ bảng đo MIC pha loãng mg/L, chuỗi 4 họ protein PGFam và siêu dữ liệu dịch tễ được lấy từ cơ sở dữ liệu công khai BV-BRC. "
+                "Ma trận nhị phân 669 protein và chuỗi axit amin FASTA được trích tự động từ NCBI NDARO và RefSeq rồi mã hóa một lần qua ESM-2 150M "
+                "của Meta AI. Đặc biệt, siêu dữ liệu châu lục, năm và mã BioSample chỉ dùng để khử trùng lặp và chia tập kiểm thử mù, tuyệt đối không đưa vào mô hình."
+            ),
+            qa=(
+                "Thầy hỏi: Dữ liệu này em tự đo hay lấy ở đâu, có tin cậy không?",
+                "Trả lời: Toàn bộ dữ liệu được tải trực tiếp từ BV-BRC (trung tâm dữ liệu vi sinh công khai do Viện Dị ứng và Bệnh truyền nhiễm Quốc gia Mỹ NIAID tài trợ, công bố trên Nucleic Acids Research 2023) và NCBI NDARO/RefSeq. Em lọc bỏ 100% các bản ghi suy đoán bằng máy tính, chỉ giữ các kết quả đo pha loãng phòng thí nghiệm chuẩn mg/L và khử trùng lặp theo mã NCBI BioSample."
+            ),
+        ),
+        dict(
+            num=12,
+            title="Slide 12: 3B. Multi-Order Cohorts & 7-Layer Anti-Leakage",
+            goal="Chứng minh quy mô tập huấn luyện nguồn, 5 tập kiểm thử mù đa bộ vi khuẩn và quy trình chống rò rỉ dữ liệu 7 lớp.",
+            items=[
+                ("Tập huấn luyện nguồn (S. enterica Train)", "1.677 bộ gen Salmonella với 16.650 phép đo MIC trên 10 kháng sinh, dùng để học mô hình nguồn và tập hiệu chuẩn tách riêng."),
+                ("5 tập kiểm thử mù ngoài (Total 4,503 genomes, 26,780 MICs, 13,941 Exact)", "Gồm S. enterica (10 serovar mới), E. coli (NA <-> EU và tương lai 2013 đến 2022), K. pneumoniae (97,3% ngoài Mỹ, gồm Việt Nam và Thái Lan), A. baumannii CRAB (bộ thứ 2, ưu tiên số 1 của WHO), P. aeruginosa (bộ thứ 3, 78,8% ngoài Mỹ)."),
+                ("7-Layer Anti-Leakage (7 lớp chống rò rỉ dữ liệu)", "1) 0 trùng BioSample; 2) Tách rời hoàn toàn serovar/lục địa/năm; 3) Tâm hóa ESM-2 chỉ trên tập train; 4) Chọn siêu tham số bằng 3-fold CV lồng trong train; 5) SelfCoreDecouple và w_prog_ess dùng 0% nhãn test; 6) Hiệu chuẩn Conformal dùng 5-fold OOF; 7) Tách thời gian nghiêm ngặt quá khứ đoán tương lai."),
+            ],
+            script=(
+                "Slide này liệt kê chi tiết quy mô từng tập dữ liệu theo ba bộ vi khuẩn. Tập huấn luyện nguồn gồm 1.677 bộ gen Salmonella "
+                "với 16.650 mẫu MIC, còn tập kiểm thử mù bên ngoài gồm 4.503 bộ gen và 26.780 mẫu MIC phủ 5 chi và 3 bộ vi khuẩn. "
+                "Mọi bước tiền xử lý, tâm hóa đồ thị, chọn siêu tham số và hiệu chuẩn Conformal đều tuân thủ 7 lớp chống rò rỉ nghiêm ngặt."
             ),
             qa=(
                 "Thầy hỏi: Làm sao em chắc chắn không có hiện tượng rò rỉ dữ liệu (data leakage) khi hiệu chuẩn Conformal?",
@@ -265,8 +288,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=12,
-            title="Slide 12: Training Convergence (Đường cong hội tụ L-BFGS-B thật)",
+            num=13,
+            title="Slide 13: Training Convergence (Đường cong hội tụ L-BFGS-B thật)",
             goal="Trình bày minh chứng huấn luyện thật: hàm loss giảm trơn, không quá khớp (overfitting) và chuẩn đạo hàm hội tụ nhanh.",
             items=[
                 ("Biểu đồ trái (Training Total Loss & Validation Censored NLL)", "Đường xanh đậm (tổng hàm mất mát huấn luyện) và đường đỏ đứt (NLL kiểm định trên tập giữ lại) cùng giảm đều và đi ngang nhanh chóng chỉ sau 15 đến 35 vòng lặp L-BFGS-B trên dữ liệu thật A. baumannii imipenem, không có khoảng cách quá khớp."),
@@ -283,8 +306,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=13,
-            title="Slide 13: Hyperparameter Stability (Cao nguyên độ nhạy phẳng)",
+            num=14,
+            title="Slide 14: Hyperparameter Stability (Cao nguyên độ nhạy phẳng)",
             goal="Chứng minh các siêu tham số mặc định (0,97 / 80% / lam_d=2 / ESS=15%) hoàn toàn bền vững, không phải chọn ăn may theo tập test.",
             items=[
                 ("Khung 1: SelfCoreDecouple (5 bộ lưới tau_tight và p_core)", "Khi thay đổi ngưỡng gom cụm (0,95 đến 0,98) và ngưỡng độ phổ biến lõi (75% đến 85%), kết quả trên cả Salmonella lẫn E. coli đều phẳng tuyệt đối, giống hệt nhau tới 4 chữ số thập phân."),
@@ -302,8 +325,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=14,
-            title="Slide 14: Result 1 (Salmonella không bảng tra & LOFO)",
+            num=15,
+            title="Slide 15: Result 1 (Salmonella không bảng tra & LOFO)",
             goal="Trình bày kết quả cốt lõi đầu tiên: vượt bảng tra thủ công trên 10 serovar mới và chuyển giao 4/5 họ gen bị che hoàn toàn.",
             items=[
                 ("Biểu đồ trái (VME trên 10 serovar Salmonella mới)", "So sánh tỉ lệ bỏ sót ca kháng (càng thấp càng tốt): mô hình rời rạc Lin179 (7,64%) và chuỗi xáo trộn ShufESM2 (7,69%) sót rất nhiều; bảng tra thủ công P1a sót 3,22% (70 ca); UniMIC-ESM2 không dùng bảng tra chỉ còn 2,12% (46/2.172 ca)."),
@@ -321,8 +344,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=15,
-            title="Slide 15: Result 1B (Đối chứng công bằng với ML không trọng số)",
+            num=16,
+            title="Slide 16: Result 1B (Đối chứng công bằng với ML không trọng số)",
             goal="Trả lời trước câu hỏi phản biện gắt nhất của reviewer: 'Có chắc thắng nhờ kiến trúc chứ không phải do ép trọng số bất lợi cho GBDT/RF?'",
             items=[
                 ("Biểu đồ trái (VME %) và Biểu đồ phải (AUROC)", "Tất cả đối thủ (GBDT, Random Forest, MLP) đều tắt class_weight=None để không bị méo xác suất, thậm chí đưa luôn đặc trưng đồ thị ESM-2 của mình vào cho GBDT (GBDT_on_ESM2)."),
@@ -342,8 +365,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=16,
-            title="Slide 16: Result 2 & 3 (SelfCoreDecouple & Thích nghi ít mẫu liên chi)",
+            num=17,
+            title="Slide 17: Result 2 & 3 (SelfCoreDecouple & Thích nghi ít mẫu liên chi)",
             goal="Chứng minh hệ thống vượt sang hai chi vi khuẩn hoàn toàn mới (E. coli và K. pneumoniae) cả khi 0 nhãn lẫn khi chỉ có 20 đến 50 nhãn.",
             items=[
                 ("Biểu đồ trái (Giải cứu 0 nhãn trên E. coli)", "Trước khi bật SelfCoreDecouple (cột đỏ), gen lõi blaEC gây báo động giả làm số ca chốt chắc nhạy cảm của cefoxitin (FOX) tụt còn 5,2% và amoxicillin/clavulanate (AUG) còn 0,3%. Sau khi bật (cột xanh, 0% nhãn), FOX vọt lên 77,5% (tăng 15 lần) và AUG lên 50,8% (tăng 195 lần)."),
@@ -361,8 +384,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=17,
-            title="Slide 17: Result 4 (4 dịch chuyển xuyên lục địa & Phép thử nhân quả Vitek)",
+            num=18,
+            title="Slide 18: Result 4 (4 dịch chuyển xuyên lục địa & Phép thử nhân quả Vitek)",
             goal="Chứng minh SelfTau và w_prog_ess cứu được triển khai xuyên châu lục (Bắc Mỹ <-> Châu Âu, Châu Âu/Mỹ <-> Đông Nam Á) với bằng chứng nhân quả trực tiếp.",
             items=[
                 ("Biểu đồ trái (4-Continent Mean LL)", "Không điều chuẩn ngưỡng (NoTau) bị tụt trung bình xuống -2,289 nats (riêng nalidixic acid EU -> NA sập tới -13,85 nats). SelfTau (cột xanh đậm) nâng lên -1,355 nats, thậm chí thắng cả SalTau (-1,465 nats)."),
@@ -380,8 +403,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=18,
-            title="Slide 18: Result 5 (Đa bộ vi khuẩn Order 2 & 3, Thời gian & QRDR/Porin)",
+            num=19,
+            title="Slide 19: Result 5 (Đa bộ vi khuẩn Order 2 & 3, Thời gian & QRDR/Porin)",
             goal="Chứng minh hệ thống mở rộng vượt ra ngoài họ Enterobacterales sang 2 bộ vi khuẩn cực khó của WHO và theo dòng thời gian 10 năm.",
             items=[
                 ("Future E. coli + QRDR: +0.404 nats, 0% CIP VME", "Huấn luyện trên E. coli <= 2012 để dự báo tương lai 2013 đến 2022: gắn thêm 8 đặc trưng QRDR/Porin cải thiện đồng loạt mọi độ đo (+0,404 nats LL, EA từ 80,0% lên 84,3%, AUROC lên 0,931, VME ciprofloxacin 0,00%)."),
@@ -399,8 +422,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=19,
-            title="Slide 19: Statistical Verification (Kiểm định Paired Bootstrap & Wilcoxon)",
+            num=20,
+            title="Slide 20: Statistical Verification (Kiểm định Paired Bootstrap & Wilcoxon)",
             goal="Khẳng định mọi chiến thắng đều có ý nghĩa thống kê chặt chẽ (không phải ngẫu nhiên do chia tập may rủi).",
             items=[
                 ("Paired Bootstrap (2.000 lần) & Two-sided Wilcoxon test", "So sánh từng cặp cùng thuốc và cùng lần chia (paired) để tính khoảng tin cậy 95% của chênh lệch Mean dLL và giá trị p hai phía (p < 0,05 là có ý nghĩa thống kê; p < 10^-5 là cực kỳ mạnh)."),
@@ -420,8 +443,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=20,
-            title="Slide 20: Honest Limits, Clinical SOP & Future Work",
+            num=21,
+            title="Slide 21: Honest Limits, Clinical SOP & Future Work",
             goal="Thể hiện tư duy khoa học trung thực, chín chắn: chỉ rõ giới hạn thật, quy trình vận hành bệnh viện và hướng phát triển tiếp theo.",
             items=[
                 ("Clinical triage tool, not standalone FDA AST", "Định vị trung thực: vì chuẩn FDA yêu cầu VME <= 1,5% và EA >= 90% trên mọi thuốc, hệ thống đóng vai trò sàng lọc sớm và giám sát bộ gen (chuyển ca giáp ranh đi nuôi cấy), chưa thay thế hoàn toàn phòng lab."),
@@ -443,8 +466,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=21,
-            title="Slide 21: Thank You & Q&A (Lời cảm ơn và Hỏi đáp)",
+            num=22,
+            title="Slide 22: Thank You & Q&A (Lời cảm ơn và Hỏi đáp)",
             goal="Kết thúc gọn gàng, lịch sự, giữ đường link GitHub và kiểm toán 104/104 ngay trên màn hình trong suốt phần hỏi đáp.",
             items=[
                 ("THANK YOU! / Questions & Discussion", "Kết thúc rõ ràng, mời hội đồng đặt câu hỏi."),
@@ -582,12 +605,12 @@ def build_guide_pdf():
 \textbf{Sinh viên thực hiện:} & Nguyễn Bích Loan (MSSV: 20235966) \\
 \textbf{Chương trình:} & Global ICT, SoICT, HUST \\
 \textbf{Giảng viên hướng dẫn:} & TS. Nguyễn Hồng Quang \\
-\textbf{Tài liệu đối chiếu:} & \texttt{Slide\_Bao\_cao\_Cuoi\_ky\_UniMIC\_ESM2.pptx} (21 slide) \\
+\textbf{Tài liệu đối chiếu:} & \texttt{Slide\_Bao\_cao\_Cuoi\_ky\_UniMIC\_ESM2.pptx} (22 slide) \\
 \textbf{Mã nguồn \& Kiểm toán:} & \url{https://github.com/bennyy117/adaptive\_salmonella} \\
 \end{tabular}
 
 \vfill
-{\normalsize Tài liệu tự học, giải thích từng thuật ngữ, con số, sơ đồ, biểu đồ,\\lời thuyết trình gợi ý và câu hỏi phản biện cho đủ 21/21 slide.}\\[0.6cm]
+{\normalsize Tài liệu tự học, giải thích từng thuật ngữ, con số, sơ đồ, biểu đồ,\\lời thuyết trình gợi ý và câu hỏi phản biện cho đủ 22/22 slide.}\\[0.6cm]
 {\normalsize Hà Nội, 2026}
 \end{titlepage}
 

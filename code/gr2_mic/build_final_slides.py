@@ -410,22 +410,45 @@ def build_deck():
     ], accent=CRIMSON, font_pt=23)
 
     sl = add_slide(
-        prs, "3. Blind Multi-Order Dataset & Anti-Leakage Design", notes_list,
-        "Về dữ liệu, toàn bộ 26.780 mẫu MIC kiểm thử ngoài đều được lọc nghiêm ngặt: 100% đo bằng phương pháp phòng thí nghiệm "
-        "pha loãng mg/L, 0% khoanh giấy khuếch tán và 0 trùng lặp BioSample trên toàn bộ 4.503 bộ gen. Dữ liệu phủ ba bộ vi khuẩn "
-        "khác nhau gồm Enterobacterales, Moraxellales và Pseudomonadales với 669 protein RefSeq duy nhất. Mọi thống kê tiền xử lý, "
-        "tâm hóa đồ thị, chọn siêu tham số và hiệu chuẩn Conformal đều được khóa chặt bên trong tập huấn luyện để chống rò rỉ tuyệt đối."
+        prs, "3A. Data Sources & All 5 Data Types Used", notes_list,
+        "Trước khi đi vào kết quả, slide này trình bày rõ tất cả năm loại dữ liệu dùng trong hệ thống và nguồn gốc công khai "
+        "của từng loại. Toàn bộ bộ gen, bảng đo MIC nuôi cấy pha loãng, siêu dữ liệu địa lý năm thu thập và chuỗi 4 họ protein "
+        "PGFam đều được trích trực tiếp từ cơ sở dữ liệu công khai BV-BRC (PATRIC, đăng trên Nucleic Acids Research 2023). "
+        "Danh sách 669 protein kháng thuốc và chuỗi axit amin FASTA được lấy tự động từ NCBI NDARO và RefSeq, hoàn toàn không dùng "
+        "bảng tra nối gen với thuốc. Cuối cùng, mô hình ESM-2 150M tiền huấn luyện trên UniRef50 của Meta AI chỉ dùng một lần để biến "
+        "669 chuỗi protein thành ma trận 669 nhân 640, còn mã NCBI BioSample dùng để khử trùng lặp toàn cục và chia tách mù tuyệt đối."
+    )
+    add_table(sl, 0.42, 1.08, 12.48, 4.45,
+              ["Data Type", "Source / Origin", "Format & Scale", "Role in Pipeline"],
+              [
+                  ["1. Broth MICs", "BV-BRC (genome_amr)", "16,650 train + 26,780 blind (mg/L)", "Censored targets (j, k in {=, <=, >})"],
+                  ["2. Gene Matrix", "NCBI NDARO / BV-BRC", "X_raw in {0,1}^(N x 669)", "Automated RefSeq WP_* presence"],
+                  ["3. Protein FASTA", "NCBI RefSeq + ESM-2", "669 sequences -> 669 x 640", "Frozen ESM-2 150M graph & core cut"],
+                  ["4. PGFam Seqs", "BV-BRC (4 PGFams)", "gyrA, parC, ompF, ompC -> N x 8", "Optional unsupervised QRDR/Porin"],
+                  ["5. Metadata", "BV-BRC & BioSample", "Serovar, Continent, Year, ID", "Dedup & blind splits only (0 features)"],
+              ], font_pt=20, col_widths=[2.35, 2.95, 3.65, 3.53], hi_row_fn=lambda r: False)
+    add_bullets(sl, 0.45, 5.65, 12.4, 0.95, [
+        ("Strict Hygiene", "100% Laboratory Method, 100% mg/L, 0% Disk Diffusion, 0% manual gene-to-drug tables, 0 BioSample duplicates."),
+    ], font_pt=20, space_after=4)
+
+    sl = add_slide(
+        prs, "3B. Multi-Order Cohorts & 7-Layer Anti-Leakage", notes_list,
+        "Slide này liệt kê chi tiết quy mô từng tập dữ liệu theo ba bộ vi khuẩn khác nhau. Tập huấn luyện nguồn gồm 1.677 bộ gen "
+        "Salmonella với 16.650 mẫu MIC. Tập kiểm thử mù bên ngoài gồm 4.503 bộ gen và 26.780 mẫu MIC trải dài trên 10 serovar "
+        "Salmonella mới, E. coli xuyên lục địa và theo thời gian, K. pneumoniae đa kháng, A. baumannii CRAB bộ thứ hai và "
+        "P. aeruginosa bộ thứ ba. Mọi bước tiền xử lý, tâm hóa đồ thị, chọn siêu tham số và hiệu chuẩn Conformal đều tuân thủ 7 lớp chống rò rỉ."
     )
     add_table(sl, 0.42, 1.08, 12.48, 4.35,
-              ["External Cohort", "Order", "Genomes", "MICs", "Exact", "Stress Test"],
+              ["Cohort (Role)", "Order", "Genomes", "MICs", "Exact", "Stress Test"],
               [
-                  ["S. enterica", "Enterobacterales", "1,663", "14,683", "9,854", "10 unseen serovars, LOFO"],
-                  ["E. coli", "Enterobacterales", "600", "3,522", "1,394", "NA <-> EU, 2013 to 2022"],
+                  ["S. enterica (Train)", "Enterobacterales", "1,677", "16,650", "N/A", "Source serovars + OOF cal"],
+                  ["S. enterica (Blind)", "Enterobacterales", "1,663", "14,683", "9,854", "10 unseen serovars, LOFO"],
+                  ["E. coli (Blind)", "Enterobacterales", "600", "3,522", "1,394", "NA <-> EU, 2013 to 2022"],
                   ["K. pneumoniae", "Enterobacterales", "600", "2,405", "375", "97.3% non US, SEA shift"],
                   ["A. baumannii CRAB", "Moraxellales", "600", "3,170", "828", "WHO Priority 1, 6 drugs"],
                   ["P. aeruginosa", "Pseudomonadales", "500", "3,000", "1,490", "3rd order, 78.8% non US"],
                   ["Total Blind", "3 Orders, 5 Genera", "4,503*", "26,780", "13,941", "669 proteins, 0 BioSample dups"],
-              ], font_pt=20, col_widths=[2.55, 2.35, 1.40, 1.30, 1.25, 3.63], hi_row_fn=lambda r: "Total" in r[0])
+              ], font_pt=20, col_widths=[2.65, 2.30, 1.35, 1.30, 1.25, 3.63], hi_row_fn=lambda r: "Total" in r[0])
     add_bullets(sl, 0.45, 5.60, 12.4, 1.0, [
         ("7-Layer Anti-Leakage", "0 BioSample overlap, disjoint serovars/continents/years, train-only centering, nested 3-fold CV, 5-fold OOF conformal."),
     ], font_pt=20, space_after=4)
