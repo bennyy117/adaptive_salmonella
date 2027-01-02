@@ -479,10 +479,7 @@ def write_all_files():
 \end{titlepage}
 \end{document}
 """
-    cover2 = cover1.replace(
-        r"\textbf{Supervisor:} & Nguyen Hong Quang \hspace{0.5cm} \\[0.45cm]",
-        r"\textbf{Supervisor:} & Nguyen Hong Quang \hspace{0.5cm} \underline{\hspace{3cm}} \\[0.25cm] & \multicolumn{1}{r}{Signature} \\[0.35cm]"
-    )
+    cover2 = cover1
     (OUT / "Cover.tex").write_text(cover1, encoding="utf-8")
     (OUT / "Cover2.tex").write_text(cover2, encoding="utf-8")
 
