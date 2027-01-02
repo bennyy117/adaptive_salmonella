@@ -416,7 +416,7 @@ def build_deck():
         "PGFam đều được trích trực tiếp từ cơ sở dữ liệu công khai BV-BRC (PATRIC, đăng trên Nucleic Acids Research 2023). "
         "Danh sách 669 protein kháng thuốc và chuỗi axit amin FASTA được lấy tự động từ NCBI NDARO và RefSeq, hoàn toàn không dùng "
         "bảng tra nối gen với thuốc. Cuối cùng, mô hình ESM-2 150M tiền huấn luyện trên UniRef50 của Meta AI chỉ dùng một lần để biến "
-        "669 chuỗi protein thành ma trận 669 nhân 640, còn mã NCBI BioSample dùng để khử trùng lặp toàn cục và chia tách mù tuyệt đối."
+        "669 chuỗi protein thành ma trận 669 nhân 640, còn mã NCBI BioSample dùng để loại bỏ trùng lặp toàn cục và chia tách mù tuyệt đối."
     )
     add_table(sl, 0.42, 1.08, 12.48, 4.45,
               ["Data Type", "Source / Origin", "Format & Scale", "Role in Pipeline"],
@@ -437,7 +437,7 @@ def build_deck():
         "BV-BRC và RefSeq của dự án. Với nhãn MIC pha loãng, ta có đủ cả ba dạng: đo chính xác bằng 4 mg/L ở chủng 562.144621, bị chặn trên "
         "lớn hơn 32 mg/L trên máy Sensititre ở Mỹ, và bị chặn dưới nhỏ hơn bằng 4 mg/L ở Đan Mạch. Ma trận gen là các cột nhị phân 0 và 1 theo "
         "mã RefSeq như blaEC-15 hay blaCMY-2; chuỗi FASTA là chuỗi axit amin thô đưa qua ESM-2 ra vector 640 chiều; nhánh QRDR đối chiếu thẳng "
-        "motif HPHGDSAVYD so với đột biến S83L; còn siêu dữ liệu BioSample, quốc gia và năm chỉ dùng để khử trùng lặp và chia tập mù."
+        "motif HPHGDSAVYD so với đột biến S83L; còn siêu dữ liệu BioSample, quốc gia và năm chỉ dùng để loại bỏ trùng lặp và chia tập mù."
     )
     add_table(sl, 0.42, 1.08, 12.48, 5.45,
               ["Data Type", "Actual Record from Dataset", "Encoded Representation"],

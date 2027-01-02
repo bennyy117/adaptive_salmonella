@@ -622,7 +622,7 @@ def build_architecture_diagrams():
          dict(title="Nguồn thô", sub="BV-BRC"),
          [
              dict(title="1A. Lọc Lab", sub="mg/L"),
-             dict(title="1B. Khử trùng", sub="4.503 mẫu"),
+             dict(title="1B. Lọc trùng", sub="4.503 mẫu"),
              dict(title="1C. Mã hóa", sub="X_raw, j, k"),
          ],
          dict(title="Khối 2 & 4", sub="ESM-2/QRDR"),

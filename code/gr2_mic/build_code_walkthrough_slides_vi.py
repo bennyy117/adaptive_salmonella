@@ -299,7 +299,7 @@ def build_walkthrough():
 
     sl = add_slide(prs, "PHẦN 1: Tổng quan toàn bộ Dataset (5 Chi, 3 Bộ, 26.780 MIC mù)")
     add_table(sl, 0.35, 1.00, 12.62, 5.45,
-              ["Tập dữ liệu", "Bộ vi khuẩn", "Số bộ gen", "Tổng MIC", "Đọc '='", "Số ca Kháng"],
+              ["Tập dữ liệu", "Bộ vi khuẩn", "Số bộ gen", "Tổng MIC", "Đo '='", "Số ca Kháng"],
               [
                   ["Salmonella Train (Nguồn)", "Enterobacterales", "1.677", "16.650", "N/A", "10 thuốc nguồn"],
                   ["Salmonella Test (10 sv mới)", "Enterobacterales", "1.663", "14.683", "9.854", "2.172"],
@@ -307,16 +307,16 @@ def build_walkthrough():
                   ["K. pneumoniae (97,3% ngoài Mỹ)", "Enterobacterales", "600", "2.405", "375", "1.422"],
                   ["A. baumannii CRAB (6 thuốc)", "Moraxellales", "600", "3.170", "828", "2.216"],
                   ["P. aeruginosa (Bộ thứ 3)", "Pseudomonadales", "500", "3.000", "1.490", "1.660"],
-                  ["TỔNG KIỂM ĐỊNH MÙ", "3 Bộ / 5 Chi", "4.503*", "26.780", "13.941", "8.435"],
+                  ["TỔNG KIỂM THỬ MÙ", "3 Bộ / 5 Chi", "4.503*", "26.780", "13.941", "8.435"],
               ], font_pt=20, col_widths=[3.65, 2.35, 1.55, 1.55, 1.45, 2.07])
 
-    sl = add_slide(prs, "1.2. Tiêu chuẩn vệ sinh dữ liệu bắt buộc (100% Thực nghiệm Lab)")
+    sl = add_slide(prs, "1.2. Tiêu chuẩn làm sạch dữ liệu bắt buộc (100% Thực nghiệm Lab)")
     add_bullets(sl, 0.45, 1.10, 12.45, 5.35, [
-        ("100% Laboratory Method", "Loại bỏ hoàn toàn nhãn dự đoán máy tính trên BV-BRC."),
-        ("100% mg/L và 0% Disk diffusion", "Chỉ giữ phép đo pha loãng vi lượng canh thang chuẩn vàng."),
-        ("0 trùng lặp BioSample", "Mỗi BioSample chỉ xuất hiện tối đa 1 lần trong 4.503 bộ gen ngoài."),
-        ("669 protein RefSeq duy nhất", "Mở rộng nhất quán: 179 (Sal) -> 362 (+EC/KP) -> 492 (+Abau) -> 669 (+Abau6/Paer6)."),
-        ("Kiểm toán tự động", "Mọi tệp sạch được kiểm tra trong soat_ban_thao_3.py."),
+        ("100% Laboratory Method", "Loại bỏ hoàn toàn các nhãn suy đoán bằng máy tính trên BV-BRC."),
+        ("100% mg/L và 0% Disk diffusion", "Chỉ giữ phép đo nuôi cấy pha loãng chuẩn phòng thí nghiệm (đơn vị mg/L)."),
+        ("0 trùng lặp BioSample", "Mỗi mã BioSample chỉ xuất hiện tối đa 1 lần trong 4.503 bộ gen kiểm thử."),
+        ("669 protein RefSeq duy nhất", "Mở rộng dần theo từng tập loài: 179 (Sal) -> 362 (+EC/KP) -> 492 (+Abau) -> 669 (+Abau6/Paer6)."),
+        ("Kiểm toán tự động", "Mọi tệp dữ liệu sạch đều được đối chiếu tự động trong soat_ban_thao_3.py."),
     ], font_pt=20, space_after=14)
 
     sl = add_slide(prs, "1.3. Định dạng tệp MIC sạch (*.csv) và Ví dụ thực tế")
@@ -328,14 +328,14 @@ def build_walkthrough():
               ["genome_id", "antibiotic", "sign", "value", "log2_MIC", "kind (mã hóa)"],
               [
                   ["470.1328", "gentamicin", ">", "8.0", "3.0", "2 (kiểm duyệt phải)"],
-                  ["470.2268", "imipenem", "=", "16.0", "4.0", "0 (đọc chính xác)"],
-                  ["562.12961", "cefoxitin", "=", "4.0", "2.0", "0 (đọc chính xác)"],
+                  ["470.2268", "imipenem", "=", "16.0", "4.0", "0 (đo chính xác)"],
+                  ["562.12961", "cefoxitin", "=", "4.0", "2.0", "0 (đo chính xác)"],
                   ["562.10412", "nalidixic acid", "<=", "4.0", "2.0", "1 (kiểm duyệt trái)"],
               ], font_pt=20, col_widths=[2.0, 2.4, 1.1, 1.3, 1.65, 4.10])
 
     sl = add_slide(prs, "1.4. Định dạng tệp chú giải protein NDARO (*.csv) và FASTA")
     add_bullets(sl, 0.42, 1.00, 12.5, 2.15, [
-        ("Tệp sp_gene_ndaro.csv", "Ghi nhận cặp (genome_id, source_id RefSeq WP_*). Không dùng bảng tra gen thuốc thủ công."),
+        ("Tệp sp_gene_ndaro.csv", "Ghi nhận cặp (genome_id, source_id RefSeq WP_*). Không dùng bảng tra gen kháng thuốc thủ công."),
         ("Tệp *.fasta", "Chứa 669 chuỗi axit amin thô để đưa vào mô hình ESM-2 150M đóng băng."),
     ], font_pt=20, space_after=10)
     add_panel(sl, 0.40, 3.32, 12.52, 3.20, "Ví dụ thật từ hbe_abau6_sp_gene_ndaro.csv và ndaro_proteins.fasta", [
@@ -345,15 +345,15 @@ def build_walkthrough():
         "Đầu ra: Ma trận nhị phân X_raw (N x 669) và từ điển chuỗi seq_dict[source_id].",
     ], accent=NAVY, font_pt=20)
 
-    sl = add_slide(prs, "1.5. Định dạng tệp nhúng ESM-2 (*.npy/*.npz) và QRDR/Porin")
+    sl = add_slide(prs, "1.5. Định dạng tệp vector đặc trưng ESM-2 (*.npy/*.npz) và QRDR/Porin")
     add_table(sl, 0.38, 1.02, 12.55, 5.45,
               ["Tên tệp", "Định dạng", "Kích thước (Shape)", "Kiểu", "Vai trò"],
               [
-                  ["esm2_150m_mean_real.npy", "NumPy .npy", "(669, 640)", "float32", "Nhúng trung bình ESM-2 150M thật"],
-                  ["esm2_150m_mean_shuf.npy", "NumPy .npy", "(669, 640)", "float32", "Đối chứng âm xáo trộn axit amin"],
-                  ["esm2_res_real.npz", "Nén .npz", "179 khóa x (L_p, 480)", "float16", "Nhúng từng axit amin (đợt HAV)"],
+                  ["esm2_150m_mean_real.npy", "NumPy .npy", "(669, 640)", "float32", "Vector đặc trưng trung bình ESM-2 150M"],
+                  ["esm2_150m_mean_shuf.npy", "NumPy .npy", "(669, 640)", "float32", "Đối chứng âm (xáo trộn axit amin)"],
+                  ["esm2_res_real.npz", "Nén .npz", "179 khóa x (L_p, 480)", "float16", "Vector đặc trưng từng axit amin"],
                   ["hbe_cg_qrdr_porin_features.csv", "CSV bảng", "(1200, 13)", "int64", "8 bit đột biến gyrA, parC, Omp"],
-                  ["provenance_*.json", "JSON", "Hash SHA-256", "utf-8", "Khóa dấu vân tay toàn bộ nhúng"],
+                  ["provenance_*.json", "JSON", "Mã băm SHA-256", "utf-8", "Kiểm tra tính toàn vẹn tệp đặc trưng"],
               ], font_pt=20, col_widths=[3.75, 1.65, 2.35, 1.35, 3.45])
 
     sl = add_slide(prs, "1.6. Chiến lược chia tập Train, Calibration và Test (5 Kịch bản)")
@@ -361,19 +361,19 @@ def build_walkthrough():
               ["Kịch bản", "Tập Train / Adapt", "Tập Calibration", "Tập Test Mù", "Rào chống rò rỉ"],
               [
                   ["1. Salmonella 10 sv", "1.677 chủng nguồn", "Tách riêng nguồn", "1.663 chủng (10 sv mới)", "0 serovar trùng"],
-                  ["2. Xuyên chi Few-shot", "n in {20,50,100,200}", "5-fold OOF nội bộ", "Phần còn lại (5 splits)", "Nested 3-fold CV"],
+                  ["2. Xuyên chi Few-shot", "n in {20,50,100,200}", "5-fold OOF nội bộ", "Phần còn lại (5 lần chia)", "Nested 3-fold CV"],
                   ["3. 4 chiều Châu lục", "n <= 100 châu lục A", "5-fold OOF lục địa A", "Toàn bộ châu lục B", "Độc lập địa lý"],
-                  ["4. Xuyên bộ (2 & 3)", "100 mẫu đích / 5 splits", "5-fold OOF trong 100", "500 hoặc 400 mẫu còn", "0 mẫu trùng lặp"],
-                  ["5. Trượt thời gian", "Năm cũ (<=2016/12/10)", "OOF trong năm cũ", "Tương lai (2011..22)", "Đúng chiều thời gian"],
+                  ["4. Xuyên bộ (2 & 3)", "100 mẫu đích / 5 lần", "5-fold OOF trong 100", "500 hoặc 400 mẫu còn", "0 mẫu trùng lặp"],
+                  ["5. Theo thời gian", "Năm cũ (<=2016/12/10)", "OOF trong năm cũ", "Tương lai (2011..22)", "Đúng chiều thời gian"],
               ], font_pt=20, col_widths=[2.85, 2.55, 2.45, 2.50, 2.27])
 
     sl = add_slide(prs, "1.7. Quy tắc ánh xạ MIC sang lưới log2 và mã hóa Censoring")
     add_bullets(sl, 0.42, 1.05, 12.5, 5.40, [
         ("Lưới pha loãng 2x (muc)", "muc = np.arange(floor(min_log2), ceil(max_log2) + 1.5, 1.0) gồm K bậc tăng đều 1 bước log2."),
         ("Chỉ số bậc j_i", "Làm tròn log2(value) và tìm vị trí trên lưới muc bằng np.searchsorted."),
-        ("Mã kiểm duyệt kind_i", "0: đọc chính xác '=' | 1: kiểm duyệt trái '<=' hoặc '<' | 2: kiểm duyệt phải '>' hoặc '>='."),
-        ("Ràng buộc biên phải", "Với kind == 2, ép j_i = min(j_i, K - 2) để P(Y > j_i) = 1 - sigma(tau_{j_i} - eta_i) luôn dương."),
-        ("Ý nghĩa thực tế", "Giữ lại 100% mẫu bị kiểm duyệt (chiếm tới 91% ở A. baumannii) thay vì vứt bỏ."),
+        ("Mã kiểm duyệt kind_i", "0: đo chính xác '=' | 1: kiểm duyệt trái '<=' hoặc '<' | 2: kiểm duyệt phải '>' hoặc '>='."),
+        ("Ràng buộc biên phải", "Với kind == 2, giới hạn j_i = min(j_i, K - 2) để P(Y > j_i) = 1 - sigma(tau_{j_i} - eta_i) luôn dương."),
+        ("Ý nghĩa thực tế", "Giữ lại 100% mẫu bị kiểm duyệt (chiếm tới 91% ở A. baumannii) thay vì loại bỏ."),
     ], font_pt=20, space_after=12)
 
     sl = add_slide(prs, "PHẦN 2: 2.0A. Sơ đồ Kiến trúc Tổng thể UniMIC-ESM2 (7 Khối)")
@@ -385,7 +385,7 @@ def build_walkthrough():
     sl = add_slide(prs, "2.0C. Sơ đồ Kiến trúc Giai đoạn 2: Hồi quy MIC & Conformal")
     add_pic_fit(sl, ARCH / "03_arch_stage2_vi.png", 0.30, 0.94, 12.72, 5.75)
 
-    sl = add_slide(prs, "2.0D. Hợp đồng kích thước Vector và Ma trận xuyên suốt 7 Khối")
+    sl = add_slide(prs, "2.0D. Quy cách kích thước Vector và Ma trận xuyên suốt 7 Khối")
     add_table(sl, 0.35, 1.00, 12.62, 5.45,
               ["Khối", "Đầu vào (Shape / dtype)", "Đầu ra (Shape / dtype)", "Tệp Python chính"],
               [
@@ -426,22 +426,22 @@ def build_walkthrough():
 
     sl = add_slide(prs, "KHỐI 2: Vai trò, Kích thước Ma trận & Ví dụ số cụ thể")
     add_bullets(sl, 0.42, 0.98, 12.50, 3.05, [
-        ("Vai trò", "Bỏ hoàn toàn bảng tra gen thuốc thủ công; dùng đồ thị nhúng ESM-2 150M chuyển giao sang họ gen mới chưa học (4/5 LOFO)."),
+        ("Vai trò", "Bỏ hoàn toàn bảng tra gen kháng thuốc thủ công; dùng đồ thị ESM-2 150M để chuyển giao sang họ gen mới chưa học (4/5 LOFO)."),
         ("Chuỗi kích thước", "FASTA (669 chuỗi) -> E (669 x 640) -> Cosine tâm hóa C (669 x P_tr) -> A_hom (669 x P_tr) -> X_tilde (N x P_tr)."),
     ], font_pt=20, space_after=10)
     add_panel(sl, 0.42, 4.18, 12.50, 2.35, "Ví dụ thật (Họ gen mới cmlA1 chưa từng xuất hiện trong tập train)", [
-        "Input : Chủng test mang cmlA1 (chỉ số u=142); tập train có floR (cột v=19, bậc nút d_v = 2,85).",
-        "Tính  : Centered cosine C[cmlA1, floR] = 0,950 >= 0,85 -> A_hom[142, 19] = 0,950.",
+        "Input : Chủng test mang cmlA1 (chỉ số u=142); tập train có floR (cột v=19, bậc đỉnh d_v = 2,85).",
+        "Tính  : Cosine sau tâm hóa C[cmlA1, floR] = 0,950 >= 0,85 -> A_hom[142, 19] = 0,950.",
         "Output: X_tilde[i, 19] = (1 / sqrt(2,85)) x 0,950 = 0,563 -> kích hoạt đúng trọng số kháng của floR!",
     ], accent=NAVY, font_pt=20)
 
     sl = add_slide(prs, "KHỐI 2: Thuật toán & Công thức ESM-2 HomGraph")
     add_bullets(sl, 0.42, 1.05, 12.50, 5.40, [
-        ("Bước 1: Nhúng đóng băng", "e_u = trung bình các vector axit amin từ ESM-2 150M (bỏ <cls>, <eos>, chạy torch.no_grad())."),
-        ("Bước 2: Tâm hóa tập Train", "mu_tr = trung bình e_v trên protein train; chuẩn hóa L2 vector (e_u - mu_tr) để khử dị hướng."),
-        ("Bước 3: Đồ thị cosine", "C_{u,v} = e_hat_u^T e_hat_v; giữ cạnh >= 0,85 trong A_hom và ép tự vòng A_hom[v, v] = 1,0."),
-        ("Bước 4: Max-pooling chuẩn bậc", "d_v = max(tổng cột v trên train, 1); X_tilde[i, v] = d_v^(-1/2) * max_{u in P_i} A_hom[u, v]."),
-        ("Lý do dùng Max-pool", "Giữ trọn tín hiệu mạnh nhất của alen tương đồng gần nhất, không bị pha loãng theo cỡ cụm alen."),
+        ("Bước 1: Trích xuất đặc trưng đóng băng", "e_u = trung bình các vector axit amin từ ESM-2 150M (bỏ <cls>, <eos>, chạy torch.no_grad())."),
+        ("Bước 2: Tâm hóa chỉ trên tập Train", "mu_tr = trung bình e_v trên protein train; chuẩn hóa L2 vector (e_u - mu_tr) để khử lệch hướng (anisotropy)."),
+        ("Bước 3: Dựng đồ thị cosine", "C_{u,v} = e_hat_u^T e_hat_v; giữ cạnh >= 0,85 trong A_hom và gán cạnh tự nối A_hom[v, v] = 1,0."),
+        ("Bước 4: Max-pooling chuẩn hóa bậc", "d_v = max(tổng cột v trên train, 1); X_tilde[i, v] = d_v^(-1/2) * max_{u in P_i} A_hom[u, v]."),
+        ("Lý do dùng Max-pool", "Giữ trọn tín hiệu mạnh nhất từ protein tương đồng gần nhất, không bị pha loãng bởi số lượng gen."),
     ], font_pt=20, space_after=11)
 
     add_code_and_explain_slides(
@@ -458,8 +458,8 @@ def build_walkthrough():
         extract_code("code/gr2_mic/hav_models.py", 386, 397),
         [
             ("Dòng 386 đến 391", "Tính vector trung bình mu CHỈ trên E[tr_prot_idx] (protein tập train) nhằm chống rò rỉ dữ liệu test."),
-            ("Dòng 392 đến 395", "Tính ma trận cosine C (P_all x P_tr), giữ các cạnh >= 0,85 và ép cạnh tự vòng 1,0."),
-            ("Dòng 396 đến 400", "Tính bậc nút deg trên khối train và hệ số chuẩn hóa inv_sqrt_deg = 1 / sqrt(deg)."),
+            ("Dòng 392 đến 395", "Tính ma trận cosine C (P_all x P_tr), giữ các cạnh >= 0,85 và gán cạnh tự nối bằng 1,0."),
+            ("Dòng 396 đến 400", "Tính bậc đỉnh deg trên tập train và hệ số chuẩn hóa inv_sqrt_deg = 1 / sqrt(deg)."),
         ]
     )
 
@@ -467,8 +467,8 @@ def build_walkthrough():
         prs, "KHỐI 2C (apply_homology_max_pool)", "code/gr2_mic/hav_models.py (dòng 438 đến 449)",
         extract_code("code/gr2_mic/hav_models.py", 438, 449),
         [
-            ("Dòng 438 đến 441", "Chuyển X_bin_all sang Boolean và nén các dòng giống nhau bằng np.unique để tăng tốc 5 đến 10 lần."),
-            ("Dòng 442 đến 449", "Với mỗi hồ sơ protein duy nhất, tính cực đại A_hom[p_idx].max(axis=0) * inv_sqrt_deg rồi ánh xạ ngược về (N, P_tr)."),
+            ("Dòng 438 đến 441", "Chuyển X_bin_all sang Boolean và gộp các dòng giống nhau bằng np.unique để tăng tốc 5 đến 10 lần."),
+            ("Dòng 442 đến 449", "Với mỗi tổ hợp protein duy nhất, tính cực đại A_hom[p_idx].max(axis=0) * inv_sqrt_deg rồi ánh xạ ngược về (N, P_tr)."),
         ]
     )
 
@@ -478,8 +478,8 @@ def build_walkthrough():
     sl = add_slide(prs, "KHỐI 3: Vai trò, Kích thước Input/Output & Ví dụ thực tế")
     add_bullets(sl, 0.42, 0.98, 12.50, 3.00, [
         ("Vấn đề sinh học", "Gen lõi blaEC có mặt ở 95,5% E. coli (thường không gây kháng) nhưng giống 95% với plasmid blaCMY-2 -> báo động giả."),
-        ("Input (0% nhãn)", "E (669 x 640), ma trận protein không nhãn của loài đích X_unlab (N_u x 669), toán tử A_hom."),
-        ("Output", "Mặt nạ Boolean is_core (669,) và toán tử đã cắt cạnh chéo A_dec (669 x P_tr)."),
+        ("Input (0% nhãn)", "E (669 x 640), ma trận protein chưa gán nhãn của loài đích X_unlab (N_u x 669), ma trận đồ thị A_hom."),
+        ("Output", "Mảng đánh dấu Boolean is_core (669,) và ma trận đồ thị đã cắt cạnh chéo A_dec (669 x P_tr)."),
     ], font_pt=20, space_after=8)
     add_panel(sl, 0.42, 4.10, 12.50, 2.45, "Ví dụ thật trên 600 bộ gen E. coli (không dùng nhãn MIC)", [
         "Cụm chặt cos >= 0,97 quanh blaEC-15 gom đúng 10 alen blaEC -> xuất hiện ở 573/600 = 95,5% >= 80% -> is_core = True.",
@@ -489,18 +489,18 @@ def build_walkthrough():
 
     sl = add_slide(prs, "KHỐI 3: Thuật toán & Công thức SelfCoreDecouple")
     add_bullets(sl, 0.42, 1.05, 12.50, 5.40, [
-        ("Bước 1: Lọc protein hiện diện", "Chỉ xét tập pres gồm các protein xuất hiện ít nhất 1 lần trong tập bộ gen loài đích."),
-        ("Bước 2: Cosine nội loài", "Tâm hóa và chuẩn hóa L2 các vector nhúng trên tập pres, rồi tính ma trận cosine C."),
-        ("Bước 3: Gom cụm chặt (0,97)", "Với mỗi protein u, gom lân cận chặt N_tight(u) gồm mọi protein có cosine >= 0,97 với u."),
-        ("Bước 4: Đánh dấu lõi (80%)", "Gán is_core[u] = True nếu tỷ lệ bộ gen mang ít nhất 1 protein trong N_tight(u) đạt >= 80%."),
-        ("Bước 5: Cắt cạnh chéo", "Đặt A_dec[u, v] = 0 khi is_core[u] khác is_core[v]. Giữ nguyên cột lõi để vẫn học được khi có nhãn đích."),
+        ("Bước 1: Lọc protein hiện diện", "Chỉ xét tập pres gồm các protein xuất hiện ít nhất 1 lần trong tập bộ gen của loài đích."),
+        ("Bước 2: Tính cosine nội loài", "Tâm hóa và chuẩn hóa L2 các vector đặc trưng trên tập pres, rồi tính ma trận cosine C."),
+        ("Bước 3: Gom cụm chặt (0,97)", "Với mỗi protein u, gom nhóm lân cận chặt N_tight(u) gồm mọi protein có cosine >= 0,97 với u."),
+        ("Bước 4: Đánh dấu gen lõi (80%)", "Gán is_core[u] = True nếu tỷ lệ bộ gen mang ít nhất 1 protein trong N_tight(u) đạt >= 80%."),
+        ("Bước 5: Cắt cạnh nối chéo", "Đặt A_dec[u, v] = 0 khi is_core[u] khác is_core[v]. Giữ nguyên cột lõi để vẫn học được khi có nhãn đích."),
     ], font_pt=20, space_after=11)
 
     add_code_and_explain_slides(
         prs, "KHỐI 3A (compute_self_core_mask)", "code/gr2_mic/haz_chay.py (dòng 38 đến 52)",
         extract_code("code/gr2_mic/haz_chay.py", 38, 52),
         [
-            ("Dòng 38 đến 46", "Nhận đúng 2 đầu vào không nhãn (E_all, X_unlab) và 2 ngưỡng khóa trước tau_tight=0.97, p_core=0.80; lọc tập pres."),
+            ("Dòng 38 đến 46", "Nhận đúng 2 đầu vào không nhãn (E_all, X_unlab) và 2 ngưỡng cố định tau_tight=0.97, p_core=0.80; lọc tập pres."),
             ("Dòng 47 đến 54", "Tính cosine nội loài C = En @ En.T; gom cụm chặt cl (cos >= 0,97) và đánh dấu is_core[u] = True nếu tần suất >= 0,80."),
         ]
     )
@@ -509,8 +509,8 @@ def build_walkthrough():
         prs, "KHỐI 3B (decouple_homology_operator)", "code/gr2_mic/haz_chay.py (dòng 57 đến 67)",
         extract_code("code/gr2_mic/haz_chay.py", 57, 67),
         [
-            ("Dòng 57 đến 64", "Tạo mặt nạ bất tương đồng mismatch = (is_core[:, None] != core_col[None, :]) và gán A_new[mismatch] = 0.0."),
-            ("Dòng 65 đến 67", "Tính lại bậc nút deg và hệ số chuẩn hóa inv_d = 1 / sqrt(deg) sau khi cắt cạnh chéo."),
+            ("Dòng 57 đến 64", "Tạo mảng đánh dấu các cặp cạnh nối chéo giữa lõi và phụ kiện mismatch = (is_core[:, None] != core_col[None, :]) rồi gán A_new[mismatch] = 0.0."),
+            ("Dòng 65 đến 67", "Tính lại bậc đỉnh deg và hệ số chuẩn hóa inv_d = 1 / sqrt(deg) sau khi cắt cạnh chéo."),
         ]
     )
 
@@ -520,13 +520,13 @@ def build_walkthrough():
     sl = add_slide(prs, "KHỐI 4: Vai trò, Kích thước Input/Output & Ví dụ thực tế")
     add_bullets(sl, 0.42, 0.98, 12.50, 3.05, [
         ("Vai trò", "Bổ sung 2 cơ chế nhiễm sắc thể ngoài NDARO: đột biến điểm vùng QRDR (gyrA, parC) và mất kênh màng ngoài Porin."),
-        ("Input (0% nhãn)", "Chuỗi axit amin và độ dài của 4 họ PGFam phổ quát (gyrA, parC, ompF/ompK35, ompC/ompK36)."),
+        ("Input (0% nhãn)", "Chuỗi axit amin và độ dài của 4 họ PGFam phổ biến (gyrA, parC, ompF/ompK35, ompC/ompK36)."),
         ("Output", "Ma trận nhị phân X_qp (N x 8), ghép ngang trực tiếp vào ma trận đặc trưng X_ft = [X_tilde, X_qp]."),
     ], font_pt=20, space_after=8)
     add_panel(sl, 0.42, 4.18, 12.50, 2.35, "Ví dụ thật (E. coli 562.14802 kháng mạnh Ciprofloxacin)", [
         "Input : gyrA chứa motif '...HPHGDLAVYI...' (S83->L, D87->I); parC chứa '...HPHGDLACYE...' (S80->L); porin bình thường.",
         "Output: X_qp = [gyrA_S83=1, gyrA_D87=1, gyrA_dbl=1, parC_S80=1, parC_E84=0, ompF=0, ompC=0, dual=0].",
-        "Kết quả HBE: E. coli tương lai (2013 đến 2022) tăng +0,404 nats LL, EA +4,34 đpt, CIP VME về 0,00%.",
+        "Kết quả thực tế: E. coli tương lai (2013 đến 2022) tăng +0,404 nats LL, EA tăng +4,34 điểm phần trăm, CIP VME về 0,00%.",
     ], accent=NAVY, font_pt=20)
 
     add_code_and_explain_slides(
@@ -543,7 +543,7 @@ def build_walkthrough():
 
     sl = add_slide(prs, "KHỐI 5: Vai trò, Kích thước Input/Output & Ví dụ số")
     add_bullets(sl, 0.42, 1.00, 12.50, 3.10, [
-        ("Vai trò", "Dự báo phân phối K mức MIC có kiểm duyệt (Exact, Left, Right), chống chuyển giao âm và chống sập ngưỡng thẻ máy."),
+        ("Vai trò", "Dự báo phân phối xác suất trên K bậc MIC kiểm duyệt (=, <=, >), chống chuyển giao âm và chống sụp đổ ngưỡng thẻ máy."),
         ("Input", "X_tr (N_tr x P_ft), nhãn (j, kind), trọng số cân bằng lớp w (N_tr,), tiên nghiệm beta_sal (P_sal,)."),
         ("Output", "Trọng số beta (P_ft,), tham số ngưỡng tau (K-1,), điểm rủi ro eta (N,), xác suất P (N x K)."),
     ], font_pt=20, space_after=8)
@@ -557,8 +557,8 @@ def build_walkthrough():
         ("Ngưỡng tăng chặt", "tau_k = tau_0 + tổng_{m=1..k} softplus(r_m) với softplus(r) = ln(1 + e^r) > 0."),
         ("Xác suất tích lũy", "S_{i,k} = P(Y_i <= k | x_i) = sigma(tau_k - eta_i), với eta_i = x_i^T beta."),
         ("3 loại quan sát", "Exact (kind=0): p_i = S_{i,j} - S_{i,j-1} | Left (kind=1): p_i = S_{i,j} | Right (kind=2): p_i = 1 - S_{i,j}."),
-        ("Hàm mất mát cân bằng", "L_NLL = - tổng w_i ln max(p_i, 1e-15), với w_i = N / (2 N_{y_i}) bảo vệ lớp kháng thiểu số."),
-        ("Đạo hàm giải tích", "Cung cấp trực tiếp cho L-BFGS-B; sai số so với sai phân hữu hạn < 1e-6 tại cổng G0a/G0b."),
+        ("Hàm mất mát cân bằng", "L_NLL = - tổng w_i ln max(p_i, 1e-15), với w_i = N / (2 N_{y_i}) để tránh bỏ sót nhóm kháng thuốc ít mẫu."),
+        ("Đạo hàm giải tích", "Cung cấp trực tiếp cho L-BFGS-B; sai số so với sai phân hữu hạn < 1e-6 tại kiểm tra tự động G0a/G0b."),
     ], font_pt=20, space_after=11)
 
     sl = add_slide(prs, "KHỐI 5B: Công thức AdaptiveTransfer & SelfTau")
@@ -570,12 +570,12 @@ def build_walkthrough():
         "• Tự tắt tiên nghiệm 90% trên K. pn. FOX",
         "  để học blaKPC, blaNDM-1, blaOXA-48.",
     ], accent=NAVY, font_pt=20)
-    add_panel(sl, 6.80, 1.05, 6.12, 5.40, "SelfTau (Chống sập ngưỡng thẻ máy)", [
+    add_panel(sl, 6.80, 1.05, 6.12, 5.40, "SelfTau (Chống sụp đổ ngưỡng thẻ máy)", [
         "• Phạt giãn cách ngưỡng (0% loài nguồn):",
         "  0.025 tau_0^2 + (lam_d / 2) sum (r_m - r_bar)^2",
         "• Hằng số r_bar = ln(e - 1) ~ 0,5413",
         "  -> softplus(r_bar) = 1,0 logit / bậc 2x.",
-        "• Mặc định khóa trước: lam_d = 2,0.",
+        "• Giá trị mặc định cố định: lam_d = 2,0.",
         "• Cứu EU->NA NAL +11,85 nats & thắng 6/6 Vitek.",
     ], accent=CRIMSON, font_pt=20)
 
@@ -583,8 +583,8 @@ def build_walkthrough():
         prs, "KHỐI 5A (_censored_nll_and_grad: Softplus & Exact)", "code/gr2_mic/hau_cross_attn.py (dòng 15 đến 24 & 39 đến 50)",
         extract_code("code/gr2_mic/hau_cross_attn.py", 15, 24) + extract_code("code/gr2_mic/hau_cross_attn.py", 39, 50),
         [
-            ("Dòng 15 đến 24", "Giải mã tau_params thành ngưỡng tăng chặt tau bằng softplus ổn định số học và np.cumsum(sp)."),
-            ("Dòng 39 đến 50", "Nhánh đọc chính xác (kind == 0): tính xác suất p0 = max(s_hi - s_lo, 1e-15) và đạo hàm d_eta."),
+            ("Dòng 15 đến 24", "Biến đổi tau_params thành dãy ngưỡng tăng chặt tau bằng softplus ổn định số học và np.cumsum(sp)."),
+            ("Dòng 39 đến 50", "Nhánh đo chính xác (kind == 0): tính xác suất p0 = max(s_hi - s_lo, 1e-15) và đạo hàm d_eta."),
         ]
     )
 
@@ -593,7 +593,7 @@ def build_walkthrough():
         extract_code("code/gr2_mic/hau_cross_attn.py", 60, 67) + extract_code("code/gr2_mic/hau_cross_attn.py", 90, 95),
         [
             ("Dòng 59 đến 69", "Nhánh kiểm duyệt trái (kind == 1): pL = S[jL], đạo hàm d_eta = +(wL/pL)*ds_hi (tương tự nhánh phải ở dòng 74 đến 88)."),
-            ("Dòng 89 đến 95", "Tổng hợp nll = -sum(w * log(p)) và lan truyền ngược quy tắc dây chuyền từ d_tau về d_tp."),
+            ("Dòng 89 đến 95", "Tổng hợp nll = -sum(w * log(p)) và lan truyền ngược theo quy tắc đạo hàm hợp từ d_tau về d_tp."),
         ]
     )
 
@@ -601,8 +601,8 @@ def build_walkthrough():
         prs, "KHỐI 5C (SelfTau & L-BFGS-B fit)", "code/gr2_mic/hba_chay.py (dòng 41 đến 44 & 65 đến 83)",
         extract_code("code/gr2_mic/hba_chay.py", 41, 44) + extract_code("code/gr2_mic/hba_chay.py", 65, 83),
         [
-            ("Dòng 41 đến 44", "SelfTau thả lỏng tau_0 (phạt 0,05) và neo mọi bước r_m về R_BAR_UNIT = ln(e-1) với lực phạt 2,0."),
-            ("Dòng 65 đến 83", "Hàm mục tiêu fg(th) ghép NLL + Empirical Bayes + SelfTau; gọi L-BFGS-B (jac=True) chạy ~0,004s CPU."),
+            ("Dòng 41 đến 44", "SelfTau thả lỏng tau_0 (phạt 0,05) và kéo mọi bước r_m về R_BAR_UNIT = ln(e-1) với hệ số phạt 2,0."),
+            ("Dòng 65 đến 83", "Hàm mục tiêu fg(th) kết hợp NLL + Empirical Bayes + SelfTau; gọi L-BFGS-B (jac=True) chạy ~0,004s trên CPU."),
         ]
     )
 
@@ -611,7 +611,7 @@ def build_walkthrough():
         extract_code("code/gr2_mic/hba_chay.py", 134, 156),
         [
             ("Dòng 134 đến 152", "Thử 4 cặp ứng viên (a0, l0) trên 3 fold lồng hoàn toàn trong tập X_tr (tuyệt đối không chạm tập test)."),
-            ("Dòng 154 đến 156", "Chọn cặp (a0_b, l0_b) có LL nội bộ cao nhất rồi khớp bản cuối trên toàn X_tr (dòng 157 đến 161)."),
+            ("Dòng 154 đến 156", "Chọn cặp (a0_b, l0_b) có LL nội bộ cao nhất rồi huấn luyện mô hình cuối trên toàn X_tr (dòng 157 đến 161)."),
         ]
     )
 
@@ -620,23 +620,23 @@ def build_walkthrough():
 
     sl = add_slide(prs, "KHỐI 6: Vai trò, Kích thước Input/Output & Ví dụ thực tế")
     add_bullets(sl, 0.42, 0.98, 12.50, 3.05, [
-        ("Vai trò", "Chuyển phân phối P thành khoảng tin cậy 90% có bảo đảm hữu hạn mẫu dưới dịch phân bố và cận trên U chặn VME."),
+        ("Vai trò", "Chuyển phân phối P thành khoảng tin cậy 90% đảm bảo độ phủ khi phân bố dữ liệu dịch chuyển và cận trên U chặn VME."),
         ("Input (0% nhãn test)", "Điểm hiệu chuẩn (diem1, diem2), đặc trưng tiên lượng phi_hc (n_cal x (K+1)), phi_te (n_te x (K+1)), alpha=0,10, rho_min=0,15."),
-        ("Output", "Trọng số dịu w^beta, ngưỡng q1, q2, cận trên U (n_te,), tập C_90 (n_te x K), cờ gọi chắc S."),
+        ("Output", "Trọng số đã làm mềm w^beta, ngưỡng q1, q2, cận trên U (n_te,), tập C_90 (n_te x K), nhãn gọi chắc nhạy cảm S."),
     ], font_pt=20, space_after=8)
     add_panel(sl, 0.42, 4.18, 12.50, 2.35, "Ví dụ thật (Hiệu chuẩn 4 châu lục, thuốc Nalidixic acid EU -> NA)", [
         "Không trọng số: Độ phủ tụt còn 16,3% (trung bình 4 châu lục chỉ 76,48%).",
-        "Trọng số thô  : Kish ESS tụt còn ~0,02 -> khoảng dự báo phình vô cực.",
+        "Trọng số thô  : Kish ESS tụt còn ~0,02 -> khoảng dự báo phình ra vô cực.",
         "w_prog_ess    : Nén về phi=[eta, P] và ép sàn ESS >= 15% -> cứu độ phủ NAL 16,3% -> 99,9% (4 châu lục 90,50%).",
     ], accent=NAVY, font_pt=20)
 
     sl = add_slide(prs, "KHỐI 6: Công thức Conformal có trọng số & Kish ESS")
     add_bullets(sl, 0.42, 1.02, 12.50, 5.45, [
-        ("Điểm không tương hợp", "1 phía (chặn VME): s^(1)_c = sum_{k > j_c} P_{c,k} | 2 phía (tập C_90): s^(2)_c = 1 - P_{c, j_c}."),
+        ("Điểm bất tương hợp", "1 phía (chặn VME): s^(1)_c = sum_{k > j_c} P_{c,k} | 2 phía (tập C_90): s^(2)_c = 1 - P_{c, j_c}."),
         ("Không gian tiên lượng", "phi_i = [eta_i, P_{i,0}, ..., P_{i,K-1}] trong R^(K+1), chuẩn hóa Z-score đối xứng trên [Phi_cal; Phi_te]."),
-        ("Tỉ số mật độ OOF", "Logistic 5-fold phân biệt test và hiệu chuẩn -> w(phi) = [d/(1-d)] * (n_cal / n_te)."),
-        ("Chia đôi Kish ESS", "ESS(w^beta) = (sum w_c^beta)^2 / sum w_c^(2 beta). 60 bước chia đôi tìm beta lớn nhất để ESS/n_cal >= 0,15."),
-        ("Phân vị trọng số", "Đặt khối lượng w_t^beta ở +vô cực để lấy phân vị 90% q_2(t) -> C_90(t) = {k : P_{t,k} >= 1 - q_2(t)}."),
+        ("Tỉ số mật độ OOF", "Hồi quy Logistic 5-fold phân biệt tập test và tập hiệu chuẩn -> w(phi) = [d/(1-d)] * (n_cal / n_te)."),
+        ("Chia đôi Kish ESS", "ESS(w^beta) = (sum w_c^beta)^2 / sum w_c^(2 beta). 60 bước chia đôi tìm beta lớn nhất sao cho ESS/n_cal >= 0,15."),
+        ("Phân vị có trọng số", "Đặt khối lượng w_t^beta ở +vô cực để lấy phân vị 90% q_2(t) -> C_90(t) = {k : P_{t,k} >= 1 - q_2(t)}."),
     ], font_pt=20, space_after=11)
 
     add_code_and_explain_slides(
@@ -653,7 +653,7 @@ def build_walkthrough():
         extract_code("code/gr2_mic/haw_conformal.py", 33, 45),
         [
             ("Dòng 33 đến 39", "Khi ESS < rho_min (0,15), chạy 60 bước chia đôi trên [0, 1] giúp nghiệm hội tụ dưới 1e-6."),
-            ("Dòng 40 đến 45", "Dịch cả log_wc và log_wt cùng hằng số scale = beta * max(log_wc) trước exp() để chống tràn số và giữ nguyên tỷ số."),
+            ("Dòng 40 đến 45", "Dịch cả log_wc và log_wt cùng hằng số scale = beta * max(log_wc) trước exp() để tránh tràn số và giữ nguyên tỷ số."),
         ]
     )
 
@@ -661,47 +661,47 @@ def build_walkthrough():
         prs, "KHỐI 6C (oof_conformal_bundle_safe: OOF 5-fold)", "code/gr2_mic/hba_chay.py (dòng 179 đến 191)",
         extract_code("code/gr2_mic/hba_chay.py", 179, 191),
         [
-            ("Dòng 179 đến 187", "Tính điểm hiệu chuẩn ngoài mẫu (5-fold OOF) chỉ trên các mẫu đọc chính xác (kind == 0) của fold kiểm định va."),
-            ("Dòng 188 đến 191", "Nếu tập đích có ít hơn 10 mẫu chính xác, tự động quay về gói hiệu chuẩn an toàn của nguồn."),
+            ("Dòng 179 đến 187", "Tính điểm hiệu chuẩn ngoài mẫu (5-fold OOF) chỉ trên các mẫu đo chính xác (kind == 0) của fold kiểm định va."),
+            ("Dòng 188 đến 191", "Nếu tập đích có ít hơn 10 mẫu đo chính xác, tự động quay về gói hiệu chuẩn an toàn của tập nguồn."),
         ]
     )
 
     add_code_and_explain_slides(
-        prs, "PHẦN 3: 3.1. Cổng kiểm tra đạo hàm G0b (< 1e-6)", "code/gr2_mic/hba_chay.py (dòng 105 đến 115)",
+        prs, "PHẦN 3: 3.1. Kiểm tra đạo hàm giải tích (< 1e-6)", "code/gr2_mic/hba_chay.py (dòng 105 đến 115)",
         extract_code("code/gr2_mic/hba_chay.py", 105, 115),
         [
-            ("Dòng 105 đến 115", "Đối chiếu đạo hàm giải tích g với sai phân hữu hạn trung tâm gn tại eps = 1e-6; cổng assert < 1e-6 bắt buộc qua trước khi chạy."),
+            ("Dòng 105 đến 115", "Đối chiếu đạo hàm giải tích g với sai phân hữu hạn trung tâm gn tại eps = 1e-6; bắt buộc đạt assert < 1e-6 trước khi chạy thử nghiệm."),
         ]
     )
 
     sl = add_slide(prs, "3.2. Đồ thị Hàm mất mát (Loss) & Hội tụ L-BFGS-B thực tế")
     add_pic_fit(sl, ARCH / "plot_loss_lbfgs.png", 0.32, 0.96, 12.68, 4.35)
-    add_panel(sl, 0.40, 5.38, 12.52, 1.18, "Nhận xét hội tụ thực tế (A. baumannii Imipenem, dữ liệu HBE)", [
-        "Mất mát Train và Val NLL giảm trơn tru, hội tụ trong 15 đến 35 bước lặp (không overfitting); chuẩn đạo hàm ||grad L||_2 giảm nhanh.",
+    add_panel(sl, 0.40, 5.38, 12.52, 1.18, "Nhận xét hội tụ thực tế (A. baumannii Imipenem)", [
+        "Hàm mất mát trên tập Train và tập Validation giảm trơn tru, hội tụ trong 15 đến 35 bước lặp (không overfitting); chuẩn đạo hàm ||grad L||_2 giảm nhanh.",
     ], accent=NAVY, font_pt=20)
 
     sl = add_slide(prs, "3.3. Chiến lược chọn & Fine-tune Hyper-parameter (0% rò rỉ Test)")
     add_table(sl, 0.35, 1.00, 12.62, 5.45,
-              ["Siêu tham số", "Giá trị", "Cách chọn (0% nhìn Test)", "Kiểm chứng độ nhạy (HBD)"],
+              ["Siêu tham số", "Giá trị", "Cách chọn (0% nhìn Test)", "Kiểm chứng độ nhạy"],
               [
                   ["tau_hom (ESM-2)", "0,85", "Phân vị 99,5% xáo trộn AA train (<0,35)", "Bền vững, 4/5 họ LOFO"],
-                  ["tau_tight, p_core", "0,97 | 0,80", "Khóa trước theo sinh học gen lõi", "5/5 điểm lưới trùng 4 chữ số"],
+                  ["tau_tight, p_core", "0,97 | 0,80", "Cố định trước theo sinh học gen lõi", "5/5 điểm lưới trùng 4 chữ số"],
                   ["(a0, lam0) Transfer", "Động / loài", "Nested 3-fold CV thuần trong X_tr", "5,60 (GEN) và tắt 90% (FOX)"],
-                  ["lam_d (SelfTau)", "2,0", "Khóa trước ở đợt HBA", "Cao nguyên phẳng rộng 16x"],
-                  ["rho_min (Kish ESS)", "0,15", "Khóa trước ở đợt HAW", "Cao nguyên phẳng rộng 7x"],
+                  ["lam_d (SelfTau)", "2,0", "Cố định trước khi chạy thử nghiệm", "Cao nguyên phẳng rộng 16x"],
+                  ["rho_min (Kish ESS)", "0,15", "Cố định trước khi chạy thử nghiệm", "Cao nguyên phẳng rộng 7x"],
               ], font_pt=20, col_widths=[2.55, 1.75, 4.10, 4.22])
 
-    sl = add_slide(prs, "3.4. Đồ thị Cao nguyên Độ nhạy Siêu tham số (Đợt HBD)")
+    sl = add_slide(prs, "3.4. Đồ thị Cao nguyên Độ nhạy Siêu tham số")
     add_pic_fit(sl, ARCH / "plot_sensitivity_plateaus.png", 0.32, 0.96, 12.68, 4.35)
     add_panel(sl, 0.40, 5.38, 12.52, 1.18, "Bằng chứng chống Overfitting siêu tham số", [
-        "Mặc định khóa trước nằm giữa vùng phẳng rộng: SelfTau giữ LL trong [-1,381; -1,342] (16x); w_prog_ess giữ phủ 90,27% đến 90,58% (7x).",
+        "Giá trị mặc định nằm giữa vùng phẳng rộng: SelfTau giữ LL trong [-1,381; -1,342] (16x); w_prog_ess giữ độ phủ 90,27% đến 90,58% (7x).",
     ], accent=NAVY, font_pt=20)
 
-    sl = add_slide(prs, "3.5. So sánh với Đối chứng Học máy Công bằng (Đợt HBD)")
+    sl = add_slide(prs, "3.5. So sánh với Đối chứng Học máy Công bằng (Không trọng số lớp)")
     add_bullets(sl, 0.42, 1.05, 12.50, 5.40, [
         ("Vấn đề của cây truyền thống", "Dùng class_weight='balanced' cho GBDT/RF làm méo xác suất nặng (LL tụt hơn 1,5 nats)."),
-        ("Đối chứng công bằng (Fair ML)", "Bỏ class_weight (None) cho GBDT_Fair, RF_Fair, MLP_Fair và cấp chính đồ thị ESM-2 cho GBDT_on_ESM2_HomGraph."),
-        ("Tách bạch 2 đóng góp", "Đồ thị ESM-2 giúp GBDT tăng AUROC +7,1 đpt (0,912 -> 0,982), nhưng cây không trọng số nổ VME lên 41,7% đến 49,4%."),
+        ("Đối chứng công bằng (Fair ML)", "Tắt class_weight (None) cho GBDT_Fair, RF_Fair, MLP_Fair và cấp chính đồ thị ESM-2 cho GBDT_on_ESM2_HomGraph."),
+        ("Tách bạch 2 đóng góp", "Đồ thị ESM-2 giúp GBDT tăng AUROC +7,1 điểm phần trăm (0,912 -> 0,982), nhưng cây không trọng số bị vọt VME lên 41,7% đến 49,4%."),
         ("Ưu thế UniMIC-ESM2", "Thắng cả 5 đối thủ về LL (p = 2,94e-8 đến 0,021) VÀ hạ VME xuống 2,12% (giảm 20 đến 23 lần)."),
     ], font_pt=20, space_after=12)
 
@@ -711,18 +711,18 @@ def build_walkthrough():
     sl = add_slide(prs, "4.1. Quy trình từng bước đưa 1 mẫu mới vào quá trình Test")
     add_bullets(sl, 0.42, 1.02, 12.50, 5.45, [
         ("Bước 1: Đọc bộ gen", "Nhận bộ gen test i (0 trùng BioSample train) -> tạo hàng X_te[i, :] (669,) và tùy chọn 8 bit QRDR/Porin."),
-        ("Bước 2: Chiếu qua đồ thị tách lõi", "Áp dụng A_dec (đã khóa từ train và SelfCoreDecouple không nhãn) bằng max-pooling -> X_te_ft[i, :]."),
-        ("Bước 3: Suy luận phân phối MIC", "Tính eta_te = X_te_ft @ beta -> phân phối K mức P_te = predict_probs_from_eta(eta_te, tau, K)."),
+        ("Bước 2: Chiếu qua đồ thị tách lõi", "Áp dụng A_dec (đã chốt từ train và SelfCoreDecouple không nhãn) bằng max-pooling -> X_te_ft[i, :]."),
+        ("Bước 3: Suy luận phân phối MIC", "Tính eta_te = X_te_ft @ beta -> phân phối K bậc P_te = predict_probs_from_eta(eta_te, tau, K)."),
         ("Bước 4: Tính ngưỡng Conformal", "Ghép phi_te = [eta_te, P_te] -> trọng số w_prog_ess (0% nhãn test) -> cận trên U_i và tập C_90(i)."),
-        ("Bước 5: Đối chiếu nhãn thật mù", "Chỉ lúc này mới mở khóa nhãn thật (j_te, kind_te, khang_te) để tính 8 độ đo và kiểm định Bootstrap/Wilcoxon."),
+        ("Bước 5: Đối chiếu nhãn thật mù", "Chỉ lúc này mới mở nhãn thật (j_te, kind_te, khang_te) để tính 8 độ đo và kiểm định Bootstrap/Wilcoxon."),
     ], font_pt=20, space_after=10)
 
     add_code_and_explain_slides(
         prs, "4.2. Suy luận & đánh giá (run_adaptive_with_extra)", "code/gr2_mic/hbe_chay.py (dòng 116 đến 133)",
         extract_code("code/gr2_mic/hbe_chay.py", 116, 133),
         [
-            ("Dòng 116 đến 125", "Tạo gói hiệu chuẩn Conformal 5-fold OOF thuần bên trong X_ad, cô lập hoàn toàn tập test X_te."),
-            ("Dòng 126 đến 133", "Khớp mô hình cuối (bf, tf), suy luận phân phối P_te trên X_te_ft, tính VME, EA, LL, Coverage, AUROC và F1."),
+            ("Dòng 116 đến 125", "Tạo gói hiệu chuẩn Conformal 5-fold OOF hoàn toàn bên trong X_ad, tách biệt tuyệt đối khỏi tập test X_te."),
+            ("Dòng 126 đến 133", "Huấn luyện mô hình cuối (bf, tf), suy luận phân phối P_te trên X_te_ft, tính VME, EA, LL, Coverage, AUROC và F1."),
         ]
     )
 
@@ -730,7 +730,7 @@ def build_walkthrough():
         prs, "4.3. Conformal & Bootstrap/Wilcoxon", "code/gr2_mic/haw_conformal.py (91..101) & hbe_chay.py (56..66)",
         extract_code("code/gr2_mic/haw_conformal.py", 91, 101) + extract_code("code/gr2_mic/hbe_chay.py", 56, 66),
         [
-            ("Dòng 91 đến 101", "Tính ngưỡng 1 phía q1 suy ra cận trên U và cờ gọi chắc S; tính ngưỡng 2 phía q2 dựng tập C_90 trên mẫu đọc chính xác."),
+            ("Dòng 91 đến 101", "Tính ngưỡng 1 phía q1 suy ra cận trên U và nhãn gọi chắc S; tính ngưỡng 2 phía q2 dựng tập C_90 trên mẫu đo chính xác."),
             ("Dòng 56 đến 66", "Hàm bootstrap_wilcoxon tính khoảng tin cậy 95% (B = 2.000) và p-value Wilcoxon ghép cặp hai phía."),
         ]
     )
@@ -741,48 +741,48 @@ def build_walkthrough():
               [
                   ["VME (Bỏ sót kháng)", "sum(chac=1 & R=1) / sum(R=1)", "Lỗi nguy hiểm nhất; càng thấp càng tốt (UniMIC: 2,12%)"],
                   ["Clearance (Gọi chắc S)", "sum(chac=1 & S=1) / sum(S=1)", "Tỷ lệ ca nhạy được báo an toàn ngay (UniMIC: 83,05%)"],
-                  ["LL (Censored Log-Lik)", "(1/N) sum ln p_i(j_i, kind_i)", "Đo độ chuẩn phân phối kiểm duyệt (càng gần 0 càng tốt)"],
-                  ["EA (+/- 1 bậc 2x)", "Tỷ lệ |j_mode - j_true| <= 1", "Độ khớp định lượng MIC trong sai số +/- 1 giếng"],
+                  ["LL (Censored Log-Lik)", "(1/N) sum ln p_i(j_i, kind_i)", "Chất lượng dự báo phân phối kiểm duyệt (càng gần 0 càng tốt)"],
+                  ["EA (+/- 1 bậc 2x)", "Tỷ lệ |j_mode - j_true| <= 1", "Độ khớp định lượng MIC trong sai số +/- 1 bậc nồng độ"],
                   ["Coverage & Width", "P(j_true in C_90) & E[|C_90|]", "Độ phủ mục tiêu >= 90% với khoảng hẹp (~2,7 bậc)"],
                   ["AUROC & F1 (S/R)", "Diện tích ROC từ P(MIC >= R)", "Khả năng phân tách kháng/nhạy (Sal10: 0,9847)"],
               ], font_pt=20, col_widths=[3.10, 3.80, 5.72])
 
     sl = add_slide(prs, "4.5. Chống Data Leakage (Tham khảo Ultralytics)")
     add_panel(sl, 0.40, 1.00, 12.52, 1.50, "Định nghĩa (https://www.ultralytics.com/vi/glossary/data-leakage)", [
-        "Data Leakage xảy ra khi thông tin từ tập kiểm thử hoặc tương lai lọt vào tiền xử lý hay huấn luyện, làm điểm số cao giả tạo nhưng thất bại thực tế.",
+        "Data Leakage xảy ra khi thông tin từ tập kiểm thử hoặc tương lai lọt vào tiền xử lý hay huấn luyện, làm điểm số cao giả tạo nhưng thất bại khi triển khai.",
     ], accent=CRIMSON, font_pt=20)
     add_bullets(sl, 0.42, 2.68, 12.50, 3.85, [
         ("Hai nhóm chính", "(1) Target Leakage (rò rỉ nhãn vào đặc trưng/siêu tham số) và (2) Train-Test Contamination (nhiễm chéo mẫu/thống kê)."),
-        ("Rủi ro ở bài gốc You et al. (2025)", "Lọc gen chi2 + CMIM toàn cục trên 1.167 mẫu và chia ngẫu nhiên trong 1 serovar gần vô tính."),
-        ("Nguyên tắc UniMIC-ESM2", "Chặn đồng thời cả 7 vector rò rỉ ngay từ kiến trúc mã nguồn và kiểm toán tự động."),
+        ("Rủi ro ở bài gốc You et al. (2025)", "Lọc gen chi2 + CMIM trên toàn bộ 1.167 mẫu và chia ngẫu nhiên trong 1 serovar gần như giống hệt nhau."),
+        ("Nguyên tắc UniMIC-ESM2", "Chặn đồng thời cả 7 đường rò rỉ ngay từ kiến trúc mã nguồn và kiểm toán tự động."),
     ], font_pt=20, space_after=11)
 
     sl = add_slide(prs, "4.6. Cơ chế Chống Data Leakage trong UniMIC-ESM2 (Lớp 1 đến 4)")
     add_table(sl, 0.35, 1.00, 12.62, 5.45,
-              ["Vector rò rỉ", "Hàng rào kỹ thuật trong mã nguồn", "Tệp mã nguồn kiểm chứng"],
+              ["Nguồn rò rỉ", "Hàng rào kỹ thuật trong mã nguồn", "Tệp mã nguồn kiểm chứng"],
               [
-                  ["1. Trùng BioSample", "Khử trùng toàn cục 1 BioSample = 1 bộ gen (0 trùng trên 4.503 mẫu)", "hax/hbc/hbe_lay_du_lieu.py"],
-                  ["2. Nhiễm dòng vô tính", "Tách theo 10 serovar mới, khác chi, khác bộ và khác châu lục", "hav_chay.py, haz_chay.py, hbe_chay.py"],
+                  ["1. Trùng BioSample", "Loại bỏ trùng lặp toàn cục: 1 BioSample = 1 bộ gen (0 trùng trên 4.503 mẫu)", "hax/hbc/hbe_lay_du_lieu.py"],
+                  ["2. Trùng dòng vi khuẩn", "Tách theo 10 serovar mới, khác chi, khác bộ và khác châu lục", "hav_chay.py, haz_chay.py, hbe_chay.py"],
                   ["3. Rò rỉ tiền xử lý", "mu = E[tr_prot_idx].mean(0) CHỈ tính trên train; 0 lọc đặc trưng dùng nhãn", "hav_models.py (dòng 386 đến 400)"],
-                  ["4. Rò rỉ siêu tham số", "Chọn (a0, lam0) bằng Nested 3-fold CV trong X_tr; mặc định khóa trước", "hba_chay.py (dòng 121 đến 161)"],
+                  ["4. Rò rỉ siêu tham số", "Chọn (a0, lam0) bằng Nested 3-fold CV trong X_tr; mặc định cố định trước", "hba_chay.py (dòng 121 đến 161)"],
               ], font_pt=20, col_widths=[2.65, 6.25, 3.72])
 
     sl = add_slide(prs, "4.7. Cơ chế Chống Data Leakage trong UniMIC-ESM2 (Lớp 5 đến 7)")
     add_table(sl, 0.35, 1.00, 12.62, 4.25,
-              ["Vector rò rỉ", "Hàng rào kỹ thuật trong mã nguồn", "Tệp mã nguồn kiểm chứng"],
+              ["Nguồn rò rỉ", "Hàng rào kỹ thuật trong mã nguồn", "Tệp mã nguồn kiểm chứng"],
               [
-                  ["5. Rò rỉ nhãn thích nghi", "SelfCoreDecouple, QRDR/Porin và w_prog_ess dùng 0% nhãn MIC đích", "haz_chay.py:38, haw_conformal.py:12"],
-                  ["6. Rò rỉ hiệu chuẩn", "Điểm Conformal chỉ lấy ngoài mẫu (5-fold OOF) hoặc tập tách rời", "hba_chay.py (dòng 164 đến 192)"],
+                  ["5. Rò rỉ nhãn thích nghi", "SelfCoreDecouple, QRDR/Porin và w_prog_ess dùng 0% nhãn MIC của loài đích", "haz_chay.py:38, haw_conformal.py:12"],
+                  ["6. Rò rỉ hiệu chuẩn", "Điểm Conformal chỉ tính ngoài mẫu (5-fold OOF) hoặc trên tập tách riêng", "hba_chay.py (dòng 164 đến 192)"],
                   ["7. Rò rỉ thời gian", "Tách đúng chiều thời gian: Train năm cũ -> Test năm tương lai", "hbc_chay.py & hbe_chay.py"],
               ], font_pt=20, col_widths=[2.85, 5.85, 3.92])
     add_panel(sl, 0.38, 5.42, 12.55, 1.15, "Chống gian lận số liệu (Anti p-hacking)", [
-        "10 đợt chốt trước giả thuyết (từ HAV đến HBE): 96 phép thử thật -> 64 đạt, 32 trượt (rất sát kỳ vọng 23,55); công khai mọi kết quả âm.",
+        "10 giai đoạn chốt trước giả thuyết: 96 phép thử thật -> 64 đạt, 32 trượt (rất sát kỳ vọng 23,55); công khai mọi kết quả âm.",
     ], accent=NAVY, font_pt=20)
 
     sl = add_slide(prs, "4.8. Tổng hợp Kết quả Kiểm thử Mù & Kiểm toán Tự động 104/104")
     add_panel(sl, 0.40, 1.02, 6.12, 5.40, "Kết quả Kiểm thử Mù (26.780 MIC)", [
         "• Sal10: VME 2,12%, AUROC 0,9847, LL -0,9606,",
-        "  phủ 91,51%, LOFO 4/5 họ gen mới.",
+        "  độ phủ 91,51%, LOFO 4/5 họ gen mới.",
         "• SelfCoreDecouple: 225/225 = 100% (4 chi, 3 bộ).",
         "• 4 Châu lục: LL -2,289 -> -1,355; phủ 90,5%.",
         "• QRDR/Porin tương lai: +0,404 nats; CIP VME 0%.",
@@ -793,8 +793,8 @@ def build_walkthrough():
         "  python code/gr2_mic/soat_ban_thao_3.py",
         "",
         "Đầu ra xác thực:",
-        "• 12/12 bộ kiểm chứng độc lập XANH",
-        "• 96 phép thử HAV đến HBE khớp sổ cái",
+        "• 12/12 bộ kiểm chứng độc lập ĐẠT",
+        "• 96 phép thử chốt trước khớp sổ cái",
         "• 104 / 104 tiêu chí: TAT CA KHOP!",
     ], accent=CRIMSON, font_pt=20)
 

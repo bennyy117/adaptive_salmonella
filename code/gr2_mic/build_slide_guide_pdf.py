@@ -254,18 +254,18 @@ def get_slide_guides():
                 ("2. Gene Matrix (Ma trận nhị phân 0/1 sự có mặt của gen kháng)", "Lấy tự động từ chú giải gen đặc hiệu NCBI NDARO tích hợp trên BV-BRC, tạo ma trận X_raw kích thước N x 669 (mỗi cột là một mã protein NCBI RefSeq WP_*, tuyệt đối không dùng bảng tra gen nào kháng thuốc nào)."),
                 ("3. Protein FASTA (Chuỗi axit amin của 669 protein)", "Tải chuỗi axit amin gốc từ NCBI RefSeq / BV-BRC cho đúng 669 protein duy nhất, đưa 1 lần qua mô hình ESM-2 150M tiền huấn luyện trên UniRef50 (Meta AI, Lin et al., Science 2023) để ra ma trận 669 x 640 và lưu đệm (cache) có kiểm tra mã băm SHA-256."),
                 ("4. PGFam Seqs (Chuỗi 4 họ protein nhiễm sắc thể cho QRDR/Porin)", "Lấy trực tiếp từ BV-BRC cho 4 họ protein bảo tồn: gyrA (PGF_03272313), parC (PGF_00057270), ompF/ompK35 (PGF_00027887), ompC/ompK36 (PGF_05544637). Quét không giám sát thành 8 cột nhị phân N x 8."),
-                ("5. Metadata (Siêu dữ liệu dịch tễ & mã BioSample)", "Gồm Serovar (kiểu huyết thanh), Quốc gia/Châu lục, Năm thu thập (2001 đến 2022) và mã định danh NCBI BioSample. Loại dữ liệu này CHỈ dùng để khử trùng lặp toàn cục (0 trùng giữa train và test) và tạo các phép chia mù khắc nghiệt, KHÔNG BAO GIỜ đưa làm đặc trưng đầu vào cho mô hình."),
+                ("5. Metadata (Siêu dữ liệu dịch tễ & mã BioSample)", "Gồm Serovar (kiểu huyết thanh), Quốc gia/Châu lục, Năm thu thập (2001 đến 2022) và mã định danh NCBI BioSample. Loại dữ liệu này CHỈ dùng để loại bỏ trùng lặp toàn cục (0 trùng giữa train và test) và tạo các phép chia mù khắc nghiệt, KHÔNG BAO GIỜ đưa làm đặc trưng đầu vào cho mô hình."),
                 ("Strict Hygiene (Bộ lọc làm sạch 100%)", "100% Laboratory Method (chỉ giữ thí nghiệm thật), 100% mg/L, 0% Disk Diffusion (bỏ hết khoanh giấy), 0 bảng tra gen thuốc thủ công, 0 BioSample trùng lặp."),
             ],
             script=(
                 "Trước khi xem quy mô từng loài, slide này tổng hợp đầy đủ năm loại dữ liệu dùng trong bài và nguồn gốc công khai của từng loại. "
                 "Toàn bộ bảng đo MIC pha loãng mg/L, chuỗi 4 họ protein PGFam và siêu dữ liệu dịch tễ được lấy từ cơ sở dữ liệu công khai BV-BRC. "
                 "Ma trận nhị phân 669 protein và chuỗi axit amin FASTA được trích tự động từ NCBI NDARO và RefSeq rồi mã hóa một lần qua ESM-2 150M "
-                "của Meta AI. Đặc biệt, siêu dữ liệu châu lục, năm và mã BioSample chỉ dùng để khử trùng lặp và chia tập kiểm thử mù, tuyệt đối không đưa vào mô hình."
+                "của Meta AI. Đặc biệt, siêu dữ liệu châu lục, năm và mã BioSample chỉ dùng để loại bỏ trùng lặp và chia tập kiểm thử mù, tuyệt đối không đưa vào mô hình."
             ),
             qa=(
                 "Thầy hỏi: Dữ liệu này em tự đo hay lấy ở đâu, có tin cậy không?",
-                "Trả lời: Toàn bộ dữ liệu được tải trực tiếp từ BV-BRC (trung tâm dữ liệu vi sinh công khai do Viện Dị ứng và Bệnh truyền nhiễm Quốc gia Mỹ NIAID tài trợ, công bố trên Nucleic Acids Research 2023) và NCBI NDARO/RefSeq. Em lọc bỏ 100% các bản ghi suy đoán bằng máy tính, chỉ giữ các kết quả đo pha loãng phòng thí nghiệm chuẩn mg/L và khử trùng lặp theo mã NCBI BioSample."
+                "Trả lời: Toàn bộ dữ liệu được tải trực tiếp từ BV-BRC (trung tâm dữ liệu vi sinh công khai do Viện Dị ứng và Bệnh truyền nhiễm Quốc gia Mỹ NIAID tài trợ, công bố trên Nucleic Acids Research 2023) và NCBI NDARO/RefSeq. Em lọc bỏ 100% các bản ghi suy đoán bằng máy tính, chỉ giữ các kết quả đo pha loãng phòng thí nghiệm chuẩn mg/L và loại bỏ trùng lặp theo mã NCBI BioSample."
             ),
         ),
         dict(
@@ -277,13 +277,13 @@ def get_slide_guides():
                 ("2. Gene Matrix (Vector nhị phân X_raw)", "Chủng E. coli 562.12961 mang gen lõi blaEC-15 (= 1) và không mang plasmid blaCMY-2 (= 0), được biểu diễn thành vector nhị phân 669 chiều X_raw[i] thuộc {0,1}^669."),
                 ("3. Protein FASTA (>WP_000018321.1)", "Chuỗi axit amin thô MSHIQRETSCSRPRLNSNLDADLY... đưa qua ESM-2 150M đóng băng thành vector số thực 640 chiều (lưu đệm và kiểm tra mã băm SHA-256)."),
                 ("4. PGFam Seqs (Motif QRDR & chiều dài Porin)", "Đoạn motif gyrA nguyên bản là HPHGDSAVYD (gyrA_S83 = 0); khi chữ S ở vị trí +5 đột biến thành L (HPHGDLAVYD) thì bật bit gyrA_S83 = 1; kênh ompF dài 362 axit amin (>= 85% chuẩn) nên ompF_loss = 0."),
-                ("5. Metadata (BioSample, Quốc gia, Năm)", "Ví dụ SAMN03177624 (USA, 2011) và SAMEA104205900 (Denmark, 2016): chỉ dùng để khử trùng lặp toàn cục và chia tách mù NA <-> EU hoặc quá khứ -> tương lai, không làm đặc trưng đầu vào."),
+                ("5. Metadata (BioSample, Quốc gia, Năm)", "Ví dụ SAMN03177624 (USA, 2011) và SAMEA104205900 (Denmark, 2016): chỉ dùng để loại bỏ trùng lặp toàn cục và chia tách mù NA <-> EU hoặc quá khứ -> tương lai, không làm đặc trưng đầu vào."),
             ],
             script=(
                 "Để minh họa trực quan, slide này trích năm ví dụ thật trực tiếp từ dữ liệu BV-BRC và RefSeq của đồ án. "
                 "Ở dòng đầu, nhãn MIC có đủ cả ba dạng bằng, lớn hơn và nhỏ hơn bằng giữa thẻ đo Mỹ và Đan Mạch. "
                 "Ma trận gen là vector nhị phân 669 chiều theo mã RefSeq; chuỗi FASTA là chuỗi axit amin thô được ESM-2 nén thành vector 640 chiều; "
-                "nhánh QRDR bắt trực tiếp đột biến điểm S83L trong motif gyrA; còn mã BioSample, quốc gia và năm chỉ dùng để khử trùng lặp và chia tập mù."
+                "nhánh QRDR bắt trực tiếp đột biến điểm S83L trong motif gyrA; còn mã BioSample, quốc gia và năm chỉ dùng để loại bỏ trùng lặp và chia tập mù."
             ),
             qa=(
                 "Thầy hỏi: Tại sao bản ghi Đan Mạch lại có dấu <= 4 còn bản ghi Mỹ có dấu > 32 trên cùng thuốc nalidixic acid?",
