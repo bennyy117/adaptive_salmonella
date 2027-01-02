@@ -26,7 +26,7 @@ def render_slide_images():
         check=True, env=env,
     )
     imgs = sorted(IMG_DIR.glob("slide-*.png"))
-    assert len(imgs) == 22, f"Expected 22 slide images, got {len(imgs)}"
+    assert len(imgs) == 23, f"Expected 23 slide images, got {len(imgs)}"
     return imgs
 
 
@@ -270,7 +270,29 @@ def get_slide_guides():
         ),
         dict(
             num=12,
-            title="Slide 12: 3B. Multi-Order Cohorts & 7-Layer Anti-Leakage",
+            title="Slide 12: 3B. Concrete Real Data Examples (Ví dụ dữ liệu thật BV-BRC & RefSeq)",
+            goal="Minh họa trực quan bằng bản ghi thật lấy trực tiếp từ dữ liệu dự án cho cả 5 loại dữ liệu để hội đồng thấy ngay hình thù input và output.",
+            items=[
+                ("1. Broth MICs (3 bản ghi thật đủ cả 3 dấu =, >, <=)", "Chủng 562.144621 (E. coli, Canada) đo cefoxitin = 4.0 mg/L -> mã hóa (j=2, k=0, chính xác); chủng 562.546600 (Mỹ, máy Sensititre) đo nalidixic acid > 32 mg/L -> (j=5, k=2, kiểm duyệt phải); chủng 562.141307 (Đan Mạch, thẻ đo hẹp Châu Âu) đo nalidixic acid <= 4 mg/L -> (j=2, k=1, kiểm duyệt trái)."),
+                ("2. Gene Matrix (Vector nhị phân X_raw)", "Chủng E. coli 562.12961 mang gen lõi blaEC-15 (= 1) và không mang plasmid blaCMY-2 (= 0), được biểu diễn thành vector nhị phân 669 chiều X_raw[i] thuộc {0,1}^669."),
+                ("3. Protein FASTA (>WP_000018321.1)", "Chuỗi axit amin thô MSHIQRETSCSRPRLNSNLDADLY... đưa qua ESM-2 150M đóng băng thành vector số thực 640 chiều (lưu đệm và kiểm tra mã băm SHA-256)."),
+                ("4. PGFam Seqs (Motif QRDR & chiều dài Porin)", "Đoạn motif gyrA nguyên bản là HPHGDSAVYD (gyrA_S83 = 0); khi chữ S ở vị trí +5 đột biến thành L (HPHGDLAVYD) thì bật bit gyrA_S83 = 1; kênh ompF dài 362 axit amin (>= 85% chuẩn) nên ompF_loss = 0."),
+                ("5. Metadata (BioSample, Quốc gia, Năm)", "Ví dụ SAMN03177624 (USA, 2011) và SAMEA104205900 (Denmark, 2016): chỉ dùng để khử trùng lặp toàn cục và chia tách mù NA <-> EU hoặc quá khứ -> tương lai, không làm đặc trưng đầu vào."),
+            ],
+            script=(
+                "Để minh họa trực quan, slide này trích năm ví dụ thật trực tiếp từ dữ liệu BV-BRC và RefSeq của đồ án. "
+                "Ở dòng đầu, nhãn MIC có đủ cả ba dạng bằng, lớn hơn và nhỏ hơn bằng giữa thẻ đo Mỹ và Đan Mạch. "
+                "Ma trận gen là vector nhị phân 669 chiều theo mã RefSeq; chuỗi FASTA là chuỗi axit amin thô được ESM-2 nén thành vector 640 chiều; "
+                "nhánh QRDR bắt trực tiếp đột biến điểm S83L trong motif gyrA; còn mã BioSample, quốc gia và năm chỉ dùng để khử trùng lặp và chia tập mù."
+            ),
+            qa=(
+                "Thầy hỏi: Tại sao bản ghi Đan Mạch lại có dấu <= 4 còn bản ghi Mỹ có dấu > 32 trên cùng thuốc nalidixic acid?",
+                "Trả lời: Vì phòng thí nghiệm Châu Âu và Bắc Mỹ dùng các thẻ kháng sinh đồ thương mại khác nhau với dải nồng độ khác nhau. Chính sự chênh lệch này làm mô hình chuẩn bị sụp đổ ngưỡng, và là lý do trực tiếp để em thiết kế mô đun SelfTau."
+            ),
+        ),
+        dict(
+            num=13,
+            title="Slide 13: 3C. Multi-Order Cohorts & 7-Layer Anti-Leakage",
             goal="Chứng minh quy mô tập huấn luyện nguồn, 5 tập kiểm thử mù đa bộ vi khuẩn và quy trình chống rò rỉ dữ liệu 7 lớp.",
             items=[
                 ("Tập huấn luyện nguồn (S. enterica Train)", "1.677 bộ gen Salmonella với 16.650 phép đo MIC trên 10 kháng sinh, dùng để học mô hình nguồn và tập hiệu chuẩn tách riêng."),
@@ -288,8 +310,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=13,
-            title="Slide 13: Training Convergence (Đường cong hội tụ L-BFGS-B thật)",
+            num=14,
+            title="Slide 14: Training Convergence (Đường cong hội tụ L-BFGS-B thật)",
             goal="Trình bày minh chứng huấn luyện thật: hàm loss giảm trơn, không quá khớp (overfitting) và chuẩn đạo hàm hội tụ nhanh.",
             items=[
                 ("Biểu đồ trái (Training Total Loss & Validation Censored NLL)", "Đường xanh đậm (tổng hàm mất mát huấn luyện) và đường đỏ đứt (NLL kiểm định trên tập giữ lại) cùng giảm đều và đi ngang nhanh chóng chỉ sau 15 đến 35 vòng lặp L-BFGS-B trên dữ liệu thật A. baumannii imipenem, không có khoảng cách quá khớp."),
@@ -306,8 +328,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=14,
-            title="Slide 14: Hyperparameter Stability (Cao nguyên độ nhạy phẳng)",
+            num=15,
+            title="Slide 15: Hyperparameter Stability (Cao nguyên độ nhạy phẳng)",
             goal="Chứng minh các siêu tham số mặc định (0,97 / 80% / lam_d=2 / ESS=15%) hoàn toàn bền vững, không phải chọn ăn may theo tập test.",
             items=[
                 ("Khung 1: SelfCoreDecouple (5 bộ lưới tau_tight và p_core)", "Khi thay đổi ngưỡng gom cụm (0,95 đến 0,98) và ngưỡng độ phổ biến lõi (75% đến 85%), kết quả trên cả Salmonella lẫn E. coli đều phẳng tuyệt đối, giống hệt nhau tới 4 chữ số thập phân."),
@@ -325,8 +347,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=15,
-            title="Slide 15: Result 1 (Salmonella không bảng tra & LOFO)",
+            num=16,
+            title="Slide 16: Result 1 (Salmonella không bảng tra & LOFO)",
             goal="Trình bày kết quả cốt lõi đầu tiên: vượt bảng tra thủ công trên 10 serovar mới và chuyển giao 4/5 họ gen bị che hoàn toàn.",
             items=[
                 ("Biểu đồ trái (VME trên 10 serovar Salmonella mới)", "So sánh tỉ lệ bỏ sót ca kháng (càng thấp càng tốt): mô hình rời rạc Lin179 (7,64%) và chuỗi xáo trộn ShufESM2 (7,69%) sót rất nhiều; bảng tra thủ công P1a sót 3,22% (70 ca); UniMIC-ESM2 không dùng bảng tra chỉ còn 2,12% (46/2.172 ca)."),
@@ -344,8 +366,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=16,
-            title="Slide 16: Result 1B (Đối chứng công bằng với ML không trọng số)",
+            num=17,
+            title="Slide 17: Result 1B (Đối chứng công bằng với ML không trọng số)",
             goal="Trả lời trước câu hỏi phản biện gắt nhất của reviewer: 'Có chắc thắng nhờ kiến trúc chứ không phải do ép trọng số bất lợi cho GBDT/RF?'",
             items=[
                 ("Biểu đồ trái (VME %) và Biểu đồ phải (AUROC)", "Tất cả đối thủ (GBDT, Random Forest, MLP) đều tắt class_weight=None để không bị méo xác suất, thậm chí đưa luôn đặc trưng đồ thị ESM-2 của mình vào cho GBDT (GBDT_on_ESM2)."),
@@ -365,8 +387,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=17,
-            title="Slide 17: Result 2 & 3 (SelfCoreDecouple & Thích nghi ít mẫu liên chi)",
+            num=18,
+            title="Slide 18: Result 2 & 3 (SelfCoreDecouple & Thích nghi ít mẫu liên chi)",
             goal="Chứng minh hệ thống vượt sang hai chi vi khuẩn hoàn toàn mới (E. coli và K. pneumoniae) cả khi 0 nhãn lẫn khi chỉ có 20 đến 50 nhãn.",
             items=[
                 ("Biểu đồ trái (Giải cứu 0 nhãn trên E. coli)", "Trước khi bật SelfCoreDecouple (cột đỏ), gen lõi blaEC gây báo động giả làm số ca chốt chắc nhạy cảm của cefoxitin (FOX) tụt còn 5,2% và amoxicillin/clavulanate (AUG) còn 0,3%. Sau khi bật (cột xanh, 0% nhãn), FOX vọt lên 77,5% (tăng 15 lần) và AUG lên 50,8% (tăng 195 lần)."),
@@ -384,8 +406,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=18,
-            title="Slide 18: Result 4 (4 dịch chuyển xuyên lục địa & Phép thử nhân quả Vitek)",
+            num=19,
+            title="Slide 19: Result 4 (4 dịch chuyển xuyên lục địa & Phép thử nhân quả Vitek)",
             goal="Chứng minh SelfTau và w_prog_ess cứu được triển khai xuyên châu lục (Bắc Mỹ <-> Châu Âu, Châu Âu/Mỹ <-> Đông Nam Á) với bằng chứng nhân quả trực tiếp.",
             items=[
                 ("Biểu đồ trái (4-Continent Mean LL)", "Không điều chuẩn ngưỡng (NoTau) bị tụt trung bình xuống -2,289 nats (riêng nalidixic acid EU -> NA sập tới -13,85 nats). SelfTau (cột xanh đậm) nâng lên -1,355 nats, thậm chí thắng cả SalTau (-1,465 nats)."),
@@ -403,8 +425,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=19,
-            title="Slide 19: Result 5 (Đa bộ vi khuẩn Order 2 & 3, Thời gian & QRDR/Porin)",
+            num=20,
+            title="Slide 20: Result 5 (Đa bộ vi khuẩn Order 2 & 3, Thời gian & QRDR/Porin)",
             goal="Chứng minh hệ thống mở rộng vượt ra ngoài họ Enterobacterales sang 2 bộ vi khuẩn cực khó của WHO và theo dòng thời gian 10 năm.",
             items=[
                 ("Future E. coli + QRDR: +0.404 nats, 0% CIP VME", "Huấn luyện trên E. coli <= 2012 để dự báo tương lai 2013 đến 2022: gắn thêm 8 đặc trưng QRDR/Porin cải thiện đồng loạt mọi độ đo (+0,404 nats LL, EA từ 80,0% lên 84,3%, AUROC lên 0,931, VME ciprofloxacin 0,00%)."),
@@ -422,8 +444,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=20,
-            title="Slide 20: Statistical Verification (Kiểm định Paired Bootstrap & Wilcoxon)",
+            num=21,
+            title="Slide 21: Statistical Verification (Kiểm định Paired Bootstrap & Wilcoxon)",
             goal="Khẳng định mọi chiến thắng đều có ý nghĩa thống kê chặt chẽ (không phải ngẫu nhiên do chia tập may rủi).",
             items=[
                 ("Paired Bootstrap (2.000 lần) & Two-sided Wilcoxon test", "So sánh từng cặp cùng thuốc và cùng lần chia (paired) để tính khoảng tin cậy 95% của chênh lệch Mean dLL và giá trị p hai phía (p < 0,05 là có ý nghĩa thống kê; p < 10^-5 là cực kỳ mạnh)."),
@@ -443,8 +465,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=21,
-            title="Slide 21: Honest Limits, Clinical SOP & Future Work",
+            num=22,
+            title="Slide 22: Honest Limits, Clinical SOP & Future Work",
             goal="Thể hiện tư duy khoa học trung thực, chín chắn: chỉ rõ giới hạn thật, quy trình vận hành bệnh viện và hướng phát triển tiếp theo.",
             items=[
                 ("Clinical triage tool, not standalone FDA AST", "Định vị trung thực: vì chuẩn FDA yêu cầu VME <= 1,5% và EA >= 90% trên mọi thuốc, hệ thống đóng vai trò sàng lọc sớm và giám sát bộ gen (chuyển ca giáp ranh đi nuôi cấy), chưa thay thế hoàn toàn phòng lab."),
@@ -466,8 +488,8 @@ def get_slide_guides():
             ),
         ),
         dict(
-            num=22,
-            title="Slide 22: Thank You & Q&A (Lời cảm ơn và Hỏi đáp)",
+            num=23,
+            title="Slide 23: Thank You & Q&A (Lời cảm ơn và Hỏi đáp)",
             goal="Kết thúc gọn gàng, lịch sự, giữ đường link GitHub và kiểm toán 104/104 ngay trên màn hình trong suốt phần hỏi đáp.",
             items=[
                 ("THANK YOU! / Questions & Discussion", "Kết thúc rõ ràng, mời hội đồng đặt câu hỏi."),
@@ -605,12 +627,12 @@ def build_guide_pdf():
 \textbf{Sinh viên thực hiện:} & Nguyễn Bích Loan (MSSV: 20235966) \\
 \textbf{Chương trình:} & Global ICT, SoICT, HUST \\
 \textbf{Giảng viên hướng dẫn:} & TS. Nguyễn Hồng Quang \\
-\textbf{Tài liệu đối chiếu:} & \texttt{Slide\_Bao\_cao\_Cuoi\_ky\_UniMIC\_ESM2.pptx} (22 slide) \\
+\textbf{Tài liệu đối chiếu:} & \texttt{Slide\_Bao\_cao\_Cuoi\_ky\_UniMIC\_ESM2.pptx} (23 slide) \\
 \textbf{Mã nguồn \& Kiểm toán:} & \url{https://github.com/bennyy117/adaptive\_salmonella} \\
 \end{tabular}
 
 \vfill
-{\normalsize Tài liệu tự học, giải thích từng thuật ngữ, con số, sơ đồ, biểu đồ,\\lời thuyết trình gợi ý và câu hỏi phản biện cho đủ 22/22 slide.}\\[0.6cm]
+{\normalsize Tài liệu tự học, giải thích từng thuật ngữ, con số, sơ đồ, biểu đồ,\\lời thuyết trình gợi ý và câu hỏi phản biện cho đủ 23/23 slide.}\\[0.6cm]
 {\normalsize Hà Nội, 2026}
 \end{titlepage}
 

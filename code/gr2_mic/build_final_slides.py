@@ -432,7 +432,25 @@ def build_deck():
     ], font_pt=20, space_after=4)
 
     sl = add_slide(
-        prs, "3B. Multi-Order Cohorts & 7-Layer Anti-Leakage", notes_list,
+        prs, "3B. Concrete Real Data Examples (BV-BRC & RefSeq)", notes_list,
+        "Để hội đồng hình dung trực quan dữ liệu thật trông như thế nào, slide này trích nguyên bản năm ví dụ thật trực tiếp từ tập dữ liệu "
+        "BV-BRC và RefSeq của dự án. Với nhãn MIC pha loãng, ta có đủ cả ba dạng: đo chính xác bằng 4 mg/L ở chủng 562.144621, bị chặn trên "
+        "lớn hơn 32 mg/L trên máy Sensititre ở Mỹ, và bị chặn dưới nhỏ hơn bằng 4 mg/L ở Đan Mạch. Ma trận gen là các cột nhị phân 0 và 1 theo "
+        "mã RefSeq như blaEC-15 hay blaCMY-2; chuỗi FASTA là chuỗi axit amin thô đưa qua ESM-2 ra vector 640 chiều; nhánh QRDR đối chiếu thẳng "
+        "motif HPHGDSAVYD so với đột biến S83L; còn siêu dữ liệu BioSample, quốc gia và năm chỉ dùng để khử trùng lặp và chia tập mù."
+    )
+    add_table(sl, 0.42, 1.08, 12.48, 5.45,
+              ["Data Type", "Actual Record from Dataset", "Encoded Representation"],
+              [
+                  ["1. Broth MICs", "562.144621 | FOX | = 4.0 mg/L\n562.546600 | NAL | > 32 (USA)\n562.141307 | NAL | <= 4 (Denmark)", "j=2, k=0 (exact =)\nj=5, k=2 (right >)\nj=2, k=1 (left <=)"],
+                  ["2. Gene Matrix", "Isolate 562.12961: blaEC-15=1,\nblaCMY-2=0 (across 669 RefSeq IDs)", "X_raw[i] = [0, 1, ..., 0]\nin {0,1}^669"],
+                  ["3. Protein FASTA", ">WP_000018321.1\nMSHIQRETSCSRPRLNSNLDADLY...", "ESM-2 150M -> e_u in R^640\n(cached, SHA-256 verified)"],
+                  ["4. PGFam Seqs", "gyrA: HPHGDSAVYD (wild-type)\nvs HPHGDLAVYD (S83L); ompF 362 aa", "X_qp = [0,0,0,0,0,0,0,0]\nvs gyrA_S83 = 1 (N x 8)"],
+                  ["5. Metadata", "SAMN03177624 | USA | 2011\nSAMEA104205900 | Denmark | 2016", "Global dedup (0 dups) &\nNA <-> EU / temporal splits"],
+              ], font_pt=20, col_widths=[2.35, 5.85, 4.28], hi_row_fn=lambda r: False)
+
+    sl = add_slide(
+        prs, "3C. Multi-Order Cohorts & 7-Layer Anti-Leakage", notes_list,
         "Slide này liệt kê chi tiết quy mô từng tập dữ liệu theo ba bộ vi khuẩn khác nhau. Tập huấn luyện nguồn gồm 1.677 bộ gen "
         "Salmonella với 16.650 mẫu MIC. Tập kiểm thử mù bên ngoài gồm 4.503 bộ gen và 26.780 mẫu MIC trải dài trên 10 serovar "
         "Salmonella mới, E. coli xuyên lục địa và theo thời gian, K. pneumoniae đa kháng, A. baumannii CRAB bộ thứ hai và "
