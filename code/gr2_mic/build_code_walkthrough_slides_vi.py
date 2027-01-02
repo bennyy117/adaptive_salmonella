@@ -273,8 +273,8 @@ def build_walkthrough():
     tbc1 = sl_cov.shapes.add_textbox(Inches(0.45), Inches(1.75), Inches(8.6), Inches(2.15))
     tfc1 = tbc1.text_frame; tfc1.word_wrap = True
     rc = tfc1.paragraphs[0].add_run()
-    rc.text = "MÔ TẢ CHI TIẾT MÃ NGUỒN\nUniMIC-ESM2:\nDự báo MIC có khoảng tin cậy Conformal"
-    rc.font.name = FONT; rc.font.size = Pt(29); rc.font.bold = True; rc.font.color.rgb = CRIMSON
+    rc.text = "MÔ TẢ CHI TIẾT MÃ NGUỒN\nUniMIC-ESM2: Drug-Catalog-Free Conformal MIC Prediction Across Bacterial Orders and Continents"
+    rc.font.name = FONT; rc.font.size = Pt(26); rc.font.bold = True; rc.font.color.rgb = CRIMSON
 
     tbc2 = sl_cov.shapes.add_textbox(Inches(0.45), Inches(4.15), Inches(8.6), Inches(2.5))
     tfc2 = tbc2.text_frame; tfc2.word_wrap = True
