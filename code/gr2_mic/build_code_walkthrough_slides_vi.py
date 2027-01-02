@@ -294,7 +294,7 @@ def build_walkthrough():
         ("Link mã nguồn (GitHub)", "https://github.com/bennyy117/adaptive_salmonella (thư mục chính code/gr2_mic/)"),
         ("Link Dataset sử dụng", "BV-BRC (https://www.bv-brc.org/) | NCBI RefSeq/NDARO (https://www.ncbi.nlm.nih.gov/pathogens/refgene/) | You et al. 2025 (https://doi.org/10.1016/j.eng.2025.01.013)"),
         ("Link mã nguồn & mô hình tham khảo", "ESM-2 150M (https://huggingface.co/facebook/esm2_t30_150M_UR50D) | ChemBERTa-2 (https://huggingface.co/DeepChem/ChemBERTa-77M-MTR) | SciPy, Scikit-learn, PyTorch"),
-        ("Công cụ AI hỗ trợ", "Claude (Anthropic) và Antigravity (Google Gemini) hỗ trợ viết khung Python, tạo script kiểm toán tự động (soat_ban_thao_3.py: 104/104 khớp) và kiểm tra đạo hàm (< 1e-6)."),
+        ("Công cụ AI hỗ trợ", "Claude (Anthropic) và Antigravity (Google Gemini) hỗ trợ viết mã nguồn."),
     ], font_pt=22, space_after=16)
 
     sl = add_slide(prs, "PHẦN 1: Tổng quan toàn bộ Dataset (5 Chi, 3 Bộ, 26.780 MIC mù)")
